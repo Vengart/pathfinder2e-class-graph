@@ -5,10 +5,10 @@
 // (поборник — tools/fetch-pf2.mjs, волшебник — tools/fetch-wizard-aon.mjs).
 // ============================================================
 
-/** Вкладки классов. Новый класс: data/<id>-data.js + строка здесь и в index.html. */
+/** Классы для выпадающего списка; названия — как у корня класса в каждом переводе (data/<класс>/build/text-<язык>.js). */
 const CLASSES = [
-    { id: 'champion', name: 'Поборник' },
-    { id: 'wizard', name: 'Волшебник', note: 'EN · 1–20' },
+    { id: 'champion', names: { aon: 'Champion', pf2ru: 'Поборник', doc: 'Чемпион' } },
+    { id: 'wizard', names: { aon: 'Wizard', pf2ru: 'Волшебник', doc: 'Волшебник' } },
 ];
 const DATA = window.CLASS_DATA;
 const META = DATA.meta;
@@ -46,7 +46,7 @@ const state = {
     level: 1,
     chosen: new Set(),
     search: '',
-    showUncommon: true,
+    onlyCommon: false,
     showUnholy: true,
     onlyAvailable: false,
 };
@@ -325,7 +325,9 @@ const RARITY_LABEL = { common: '', uncommon: 'Необычный', rare: 'Ред
 // Граф один на все переводы: при переключении меняются только поля текста узлов (название, описание,
 // критерии, поля, дескрипторы, ссылка) — они целиком берутся из текста выбранного перевода.
 const TEXT_FIELDS = ['name', 'short', 'html', 'prereqText', 'prereqHtml', 'fields', 'traits', 'url', 'source', 'hint', 'note'];
-const LANG_KEY = `pf2e-${CLASS_ID}-lang`;
+/** Перевод общий для всех классов. */
+const LANG_KEY = 'pf2e-lang';
+const OLD_LANG_KEY = `pf2e-${CLASS_ID}-lang`;
 const DEFAULT_TERMS = { feat: 'черта', feats: 'черты', Feat: 'Черта', Feats: 'Черты', prereq: 'Требования' };
 let lang = DEFAULT_LANG;
 /** Термины текущего перевода: «черта» (AoN, pf2.ru) или «способность» (Док и Юра). */
@@ -348,7 +350,9 @@ function otherNames(n) {
         return name ? [l.label, name] : null;
     }).filter((x) => x && x[1] !== n.name);
 }
-try { applyLang(localStorage.getItem(LANG_KEY) || DEFAULT_LANG); } catch { applyLang(DEFAULT_LANG); }
+// если у класса нет выбранного перевода, показываем перевод по умолчанию, но выбор не перезаписываем —
+// на другом классе он сохранится
+try { applyLang(localStorage.getItem(LANG_KEY) || localStorage.getItem(OLD_LANG_KEY) || DEFAULT_LANG); } catch { applyLang(DEFAULT_LANG); }
 
 /** Подзаголовок карточки: что это за узел. */
 function cardSubtitle(n) {
@@ -700,7 +704,7 @@ function render() {
             : n.kind === 'hub' ? DATA.nodes.some((x) => x.theme === n.id && satisfied(x.id))
             : state.chosen.has(n.id) || !!grantedBy(n);
         const avail = !on && isChoice(n) && blockers(n).length === 0;
-        const hiddenByFilter = (!state.showUncommon && n.rarity === 'uncommon' && !on)
+        const hiddenByFilter = (state.onlyCommon && n.rarity && n.rarity !== 'common' && !on)
             || (!state.showUnholy && isUnholy(n) && !on);
         const match = searchQ && [n.name, n.nameEn, ...otherNames(n).map((x) => x[1])]
             .some((v) => (v || '').toLowerCase().includes(searchQ));
@@ -902,7 +906,7 @@ const MAX_K = 2;
 // FREEZE_K. Дальше размер узла в координатах дерева застывает: холст отдаляется до MIN_K, и узлы
 // уменьшаются вместе с ним, так что всё дерево помещается на экран.
 const SEMANTIC = {
-    NODE: { base: 36, min: 28, max: 48, power: 0.3 },     // экранный диаметр черты, px
+    NODE: { base: 50, min: 40, max: 60, power: 0.3 },     // экранный диаметр черты, px
     CAPTION: { base: 13, min: 11, max: 15, power: 0.3 },  // экранный кегль подписи черты, px (у тем и корня — пропорционально)
     HIT_MIN: 32,          // зона нажатия узла не меньше, px на экране
     LOCK_MIN: 32,         // узел мельче — значка замка нет, статус только обводкой
@@ -910,6 +914,7 @@ const SEMANTIC = {
     LOD_PARTIAL: 0.5,     // zoom от LOD_PARTIAL до LOD_FULL — подписи взятых и доступных, у закрытых по наведению;
                           // ниже — подписи только у заголовков веток
     ART_MIN_K: 0,         // ниже этого zoom черты без иконок — точки цвета статуса (0 — иконки видны всегда)
+    HEADING_MIN_PX: 9,    // заголовки веток мельче (px на экране) прячутся; ниже порога FREEZE_K они уменьшаются вместе с холстом
     GAP_MIN: 8,           // зазор между соседними узлами на пороге FREEZE_K, px на экране
     MIN_K: 0.05,          // предельное отдаление холста
 };
@@ -1050,8 +1055,11 @@ function updateLabels() {
     // подпись внутри узла и масштабируется вместе с ним (ns): её коэффициент — до нужного экранного кегля
     const ns = applySemantic(k);
     const capPx = clampPow(SEMANTIC.CAPTION, k);                       // кегль подписи черты на экране
-    const capScale = (fs) => (capPx * fs / LABEL.fs) / (fs * ns * k);  // темы и корень — пропорционально своему кеглю
-    const scale = { feat: capScale(LABEL.fs), option: capScale(LABEL.fs), hub: capScale(LABEL.fsHub), root: capScale(LABEL.fs) };
+    // заголовки веток и корня: до порога — по формуле, ниже FREEZE_K уменьшаются вместе с холстом (как узлы)
+    const headPx = k >= FREEZE_K ? capPx : clampPow(SEMANTIC.CAPTION, FREEZE_K) * k / FREEZE_K;
+    const capScale = (fs, px = capPx) => (px * fs / LABEL.fs) / (fs * ns * k);  // темы и корень — пропорционально своему кеглю
+    const scale = { feat: capScale(LABEL.fs), option: capScale(LABEL.fs), hub: capScale(LABEL.fsHub, headPx), root: capScale(LABEL.fs, headPx) };
+    const headingsVisible = headPx * LABEL.fsHub / LABEL.fs >= SEMANTIC.HEADING_MIN_PX;
     viewport.style.setProperty('--cap-s-feat', scale.feat);
     viewport.style.setProperty('--cap-s-hub', scale.hub);
     viewport.style.setProperty('--cap-s-option', scale.option);
@@ -1067,9 +1075,10 @@ function updateLabels() {
     const lodShows = (b) => heading(b) || k > SEMANTIC.LOD_FULL || (k >= SEMANTIC.LOD_PARTIAL && status(b) !== 'locked');
 
     // жадная расстановка подписей по приоритету, без наложений:
-    // заголовки веток (не скрываются никогда) → взятые → доступные → закрытые
+    // корень → заголовки веток → взятые → доступные → закрытые. Заголовки веток уступают только корню
+    // и друг другу (при сильном отдалении), а когда становятся мельче HEADING_MIN_PX — прячутся все
     const pad = 4 / k;   // зазор между подписями — 4px на экране
-    const rank = (b) => (heading(b) ? 0 : { on: 1, avail: 2, locked: 3 }[status(b)]);
+    const rank = (b) => (b.n.kind === 'root' ? -1 : heading(b) ? 0 : { on: 1, avail: 2, locked: 3 }[status(b)]);
     const order = labels.boxes.filter((b) => !b.el.classList.contains('filtered'))
         .sort((a, b) => rank(a) - rank(b) || (a.n.level || 0) - (b.n.level || 0));
     const nodeRects = order.map((b) => {
@@ -1081,8 +1090,9 @@ function updateLabels() {
     for (const b of order) {
         const s = scale[b.n.kind] || scale.option;
         const r = captionRect(b, s, ns);
-        const ok = heading(b) || (lodShows(b)
-            && !placed.some((p) => hit(r, p)) && !nodeRects.some((nr) => nr.id !== b.n.id && hit(r, nr)));
+        const ok = b.n.kind === 'root' ? true
+            : heading(b) ? headingsVisible && !placed.some((p) => hit(r, p))
+                : lodShows(b) && !placed.some((p) => hit(r, p)) && !nodeRects.some((nr) => nr.id !== b.n.id && hit(r, nr));
         b.cap.classList.toggle('cap-off', !ok);
         if (ok) placed.push(r);
     }
@@ -1266,7 +1276,7 @@ $('#search').addEventListener('keydown', (ev) => {
     const first = [...nodeEls.entries()].find(([, el]) => el.classList.contains('match'));
     if (first) focusNode(first[0]);
 });
-$('#f-uncommon').addEventListener('change', (ev) => { state.showUncommon = ev.target.checked; render(); });
+$('#f-common').addEventListener('change', (ev) => { state.onlyCommon = ev.target.checked; render(); });
 $('#f-unholy').addEventListener('change', (ev) => { state.showUnholy = ev.target.checked; render(); });
 $('#f-avail').addEventListener('change', (ev) => { state.onlyAvailable = ev.target.checked; render(); });
 function resetBuild() {
@@ -1521,6 +1531,7 @@ function setLang(id) {
     refreshDetails();
     refreshTooltip();
     measureLabels();   // ширина подписей изменилась — пересчитать, какие помещаются
+    buildClassMenu();
     toast(`Локализация: ${langInfo().title}`);
 }
 /** Переписать тексты, которые были вставлены в DOM при построении. */
@@ -1564,6 +1575,11 @@ function setTermLabels() {
     $('#class-note').textContent = src && src.id !== DEFAULT_LANG ? `Тексты: ${src.label}` : (META.note || '');
 }
 
+/** Выпадающий список классов: названия в текущем переводе (нет перевода — как в оригинале). */
+function buildClassMenu() {
+    $('#class-menu').innerHTML = CLASSES.map((c) => `<a class="class-item${c.id === CLASS_ID ? ' active' : ''}" href="?class=${c.id}"` +
+        `${c.id === CLASS_ID ? ' aria-current="page"' : ''}>${esc(c.id === CLASS_ID ? NODES.get('root').name : c.names[lang] || c.names.aon)}</a>`).join('');
+}
 function setupClass() {
     const root = NODES.get('root');
     document.title = `${META.className} — дерево черт`;
@@ -1572,8 +1588,7 @@ function setupClass() {
     if (root.image) $('.crest').style.backgroundImage = `url("images/${root.image}")`;
     $('#level').max = MAX_LEVEL;
     // выбор класса — выпадающий список у названия в шапке
-    $('#class-menu').innerHTML = CLASSES.map((c) => `<a class="class-item${c.id === CLASS_ID ? ' active' : ''}" href="?class=${c.id}"` +
-        `${c.id === CLASS_ID ? ' aria-current="page"' : ''}>${esc(c.name)}</a>`).join('');
+    buildClassMenu();
     // фильтры и легенда, относящиеся к другим классам, прячем
     for (const el of document.querySelectorAll('[data-filter]')) el.hidden = !(META.filters || []).includes(el.dataset.filter);
     for (const el of document.querySelectorAll('[data-legend]')) el.hidden = !(META.legend || []).includes(el.dataset.legend);
