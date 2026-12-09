@@ -198,29 +198,33 @@
   "source": "Player Core",
   "short": "Посох-проводник"
  },
- "theme-metamagic": {
-  "name": "Метамагия",
-  "html": "Feats with the spellshape trait: they alter the next spell you cast — its range, area, damage or how noticeable it is."
+ "theme-destruction": {
+  "name": "Разрушение",
+  "html": "Raw damage and the spellshapes that widen, extend and sharpen your offensive spells."
  },
- "theme-battle": {
-  "name": "Контрзаклинания и защита",
-  "html": "Counterspelling, protective arrays and the senses and reflexes a wizard relies on in a fight."
+ "theme-defense": {
+  "name": "Защита",
+  "html": "Counterspells, wards and magical senses that keep the wizard alive."
  },
- "theme-book": {
-  "name": "Книга и ячейки",
-  "html": "Your spellbook, cantrips, scrolls and the way you prepare and recover spell slots."
+ "theme-transgression": {
+  "name": "Трансгрессия",
+  "html": "Teleportation, displacement and control over where things — and spells — end up."
  },
- "theme-bond": {
-  "name": "Мистическая связь и школа",
+ "theme-grimoire": {
+  "name": "Гримуар",
+  "html": "Your spellbook and prepared spells: extra slots, scrolls, re-preparing and reshaping what you have prepared."
+ },
+ "theme-focus": {
+  "name": "Фокусировка",
   "html": "Your bonded item, school spells and focus points. Every wizard has an arcane bond from 1st level."
  },
  "theme-mind": {
-  "name": "Иллюзии и влияние",
-  "html": "Illusions, words and performances that bend the minds of others."
+  "name": "Ментализм",
+  "html": "Illusions, invisibility and influence: spells that go unnoticed and minds that bend."
  },
  "theme-necro": {
-  "name": "Нежить",
-  "html": "Uncommon feats for those who create or control undead (Book of the Dead)."
+  "name": "Некромантия",
+  "html": "Legacy (pre-Remaster) feats for those who create or control undead (Book of the Dead)."
  },
  "theme-familiar": {
   "name": "Фамильяр",

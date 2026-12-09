@@ -30,17 +30,20 @@ window.CLASS_DATA = {
   "cardGroups": [
    {
     "id": "group-school",
-    "compact": true,
-    "noImages": true
+    "compact": true
    },
    {
     "id": "group-thesis",
-    "compact": true,
-    "noImages": true
+    "compact": true
    }
   ],
   "filters": [
-   "uncommon"
+   "uncommon",
+   "legacy",
+   "spellshape"
+  ],
+  "legacyThemes": [
+   "theme-necro"
   ],
   "legend": [
    "card"
@@ -96,10 +99,10 @@ window.CLASS_DATA = {
    "crossings": 0
   },
   "bounds": {
-   "minX": -1260,
-   "maxX": 1260,
+   "minX": -1380,
+   "maxX": 1380,
    "minY": -1820,
-   "maxY": 1580
+   "maxY": 1710
   },
   "grid": {
    "halves": [
@@ -107,8 +110,8 @@ window.CLASS_DATA = {
      "v": -1,
      "after": -44,
      "start": -365,
-     "minX": -1240,
-     "maxX": 1240,
+     "minX": -1360,
+     "maxX": 1360,
      "rows": [
       {
        "level": 1,
@@ -196,8 +199,12 @@ window.CLASS_DATA = {
        "y": 1340
       },
       {
-       "level": 18,
+       "level": 16,
        "y": 1470
+      },
+      {
+       "level": 18,
+       "y": 1600
       }
      ]
     }
@@ -264,7 +271,7 @@ window.CLASS_DATA = {
    "level": 0
   },
   {
-   "image": null,
+   "image": "wizard/Class_Rogue_Assassin_Badge_Icon.png",
    "id": "school-red-mantis-magic-school",
    "kind": "option",
    "group": "group-school",
@@ -272,7 +279,7 @@ window.CLASS_DATA = {
    "requires": []
   },
   {
-   "image": null,
+   "image": "wizard/Class_Bard_Lore_Badge_Icon.png",
    "id": "school-ars-grammatica",
    "kind": "option",
    "group": "group-school",
@@ -280,7 +287,7 @@ window.CLASS_DATA = {
    "requires": []
   },
   {
-   "image": null,
+   "image": "wizard/Class_Wizard_Evocation_Badge_Icon.png",
    "id": "school-battle-magic",
    "kind": "option",
    "group": "group-school",
@@ -288,7 +295,7 @@ window.CLASS_DATA = {
    "requires": []
   },
   {
-   "image": null,
+   "image": "wizard/Class_Wizard_Enchantment_Badge_Icon.png",
    "id": "school-breathtaking-influence",
    "kind": "option",
    "group": "group-school",
@@ -296,7 +303,7 @@ window.CLASS_DATA = {
    "requires": []
   },
   {
-   "image": null,
+   "image": "wizard/Class_Paladin_Crown_Badge_Icon.png",
    "id": "school-civic-wizardry",
    "kind": "option",
    "group": "group-school",
@@ -304,7 +311,7 @@ window.CLASS_DATA = {
    "requires": []
   },
   {
-   "image": null,
+   "image": "wizard/Class_Cleric_Tempest_Badge_Icon.png",
    "id": "school-corentyn-armada",
    "kind": "option",
    "group": "group-school",
@@ -312,7 +319,7 @@ window.CLASS_DATA = {
    "requires": []
   },
   {
-   "image": null,
+   "image": "wizard/Class_Wizard_Conjuration_Badge_Icon.png",
    "id": "school-gates",
    "kind": "option",
    "group": "group-school",
@@ -320,7 +327,7 @@ window.CLASS_DATA = {
    "requires": []
   },
   {
-   "image": null,
+   "image": "wizard/Class_Paladin_Devotion_Badge_Icon.png",
    "id": "school-kalistrade",
    "kind": "option",
    "group": "group-school",
@@ -328,7 +335,7 @@ window.CLASS_DATA = {
    "requires": []
   },
   {
-   "image": null,
+   "image": "wizard/Class_Wizard_Divination_Badge_Icon.png",
    "id": "school-keen-inquiry",
    "kind": "option",
    "group": "group-school",
@@ -336,7 +343,7 @@ window.CLASS_DATA = {
    "requires": []
   },
   {
-   "image": null,
+   "image": "wizard/Class_Sorcerer_Storm_Sorcery_Badge_Icon.png",
    "id": "school-magical-technologies",
    "kind": "option",
    "group": "group-school",
@@ -344,7 +351,7 @@ window.CLASS_DATA = {
    "requires": []
   },
   {
-   "image": null,
+   "image": "wizard/Class_Warlock_Great_Old_One_Badge_Icon.png",
    "id": "school-mentalism",
    "kind": "option",
    "group": "group-school",
@@ -352,7 +359,7 @@ window.CLASS_DATA = {
    "requires": []
   },
   {
-   "image": null,
+   "image": "wizard/Class_Druid_Stars_Badge_Icon.png",
    "id": "school-nexian-spaces",
    "kind": "option",
    "group": "group-school",
@@ -360,7 +367,7 @@ window.CLASS_DATA = {
    "requires": []
   },
   {
-   "image": null,
+   "image": "wizard/Class_Wizard_Transmutation_Badge_Icon.png",
    "id": "school-protean-form",
    "kind": "option",
    "group": "group-school",
@@ -368,7 +375,7 @@ window.CLASS_DATA = {
    "requires": []
   },
   {
-   "image": null,
+   "image": "wizard/Class_Sorcerer_Wild_Magic_Badge_Icon.png",
    "id": "school-quantic-control",
    "kind": "option",
    "group": "group-school",
@@ -376,7 +383,7 @@ window.CLASS_DATA = {
    "requires": []
   },
   {
-   "image": null,
+   "image": "wizard/Class_Druid_Land_Badge_Icon.png",
    "id": "school-rooted-wisdom",
    "kind": "option",
    "group": "group-school",
@@ -384,7 +391,7 @@ window.CLASS_DATA = {
    "requires": []
   },
   {
-   "image": null,
+   "image": "wizard/Class_Wizard_Illusion_Badge_Icon.png",
    "id": "school-shadow-veils",
    "kind": "option",
    "group": "group-school",
@@ -392,7 +399,7 @@ window.CLASS_DATA = {
    "requires": []
   },
   {
-   "image": null,
+   "image": "wizard/Class_Warlock_Fiend_Badge_Icon.png",
    "id": "school-thassilonian-rune-magic",
    "kind": "option",
    "group": "group-school",
@@ -400,7 +407,7 @@ window.CLASS_DATA = {
    "requires": []
   },
   {
-   "image": null,
+   "image": "wizard/Class_Wizard_Abjuration_Badge_Icon.png",
    "id": "school-boundary",
    "kind": "option",
    "group": "group-school",
@@ -408,7 +415,7 @@ window.CLASS_DATA = {
    "requires": []
   },
   {
-   "image": null,
+   "image": "wizard/Class_Wizard_Necromancy_Badge_Icon.png",
    "id": "school-reclamation",
    "kind": "option",
    "group": "group-school",
@@ -416,7 +423,7 @@ window.CLASS_DATA = {
    "requires": []
   },
   {
-   "image": null,
+   "image": "wizard/Class_Cleric_Knowledge_Badge_Icon.png",
    "id": "school-unified-magical-theory",
    "kind": "option",
    "group": "group-school",
@@ -430,7 +437,7 @@ window.CLASS_DATA = {
    "level": 0
   },
   {
-   "image": null,
+   "image": "wizard/Investigation_Icon.png",
    "id": "thesis-experimental-spellshaping",
    "kind": "option",
    "group": "group-thesis",
@@ -438,7 +445,7 @@ window.CLASS_DATA = {
    "requires": []
   },
   {
-   "image": null,
+   "image": "wizard/Animal_Handling_Icon.png",
    "id": "thesis-improved-familiar-attunement",
    "kind": "option",
    "group": "group-thesis",
@@ -446,7 +453,7 @@ window.CLASS_DATA = {
    "requires": []
   },
   {
-   "image": null,
+   "image": "wizard/Arcana_Icon.png",
    "id": "thesis-spell-blending",
    "kind": "option",
    "group": "group-thesis",
@@ -454,7 +461,7 @@ window.CLASS_DATA = {
    "requires": []
   },
   {
-   "image": null,
+   "image": "wizard/Sleight_of_Hand_Icon.png",
    "id": "thesis-spell-substitution",
    "kind": "option",
    "group": "group-thesis",
@@ -462,7 +469,7 @@ window.CLASS_DATA = {
    "requires": []
   },
   {
-   "image": null,
+   "image": "wizard/Quarterstaves_Icon.png",
    "id": "thesis-staff-nexus",
    "kind": "option",
    "group": "group-thesis",
@@ -470,51 +477,62 @@ window.CLASS_DATA = {
    "requires": []
   },
   {
-   "image": "wizard/Sculpt_Spells_Icon.webp",
-   "id": "theme-metamagic",
+   "image": "wizard/Disintegrate_Icon.webp",
+   "id": "theme-destruction",
    "kind": "hub",
    "level": 0,
    "requires": [],
-   "x": -1040,
+   "x": -1160,
+   "y": -300,
+   "captionSide": "right",
+   "captionW": 147
+  },
+  {
+   "image": "wizard/Transmuters_Stone_Constitution_Icon.webp",
+   "id": "theme-defense",
+   "kind": "hub",
+   "level": 0,
+   "requires": [],
+   "x": -720,
    "y": -300,
    "captionSide": "right",
    "captionW": 133
   },
   {
-   "image": "wizard/Class_Wizard_Abjuration_Badge_Icon.png",
-   "id": "theme-battle",
+   "image": "wizard/Dimension_Door_Icon.webp",
+   "id": "theme-transgression",
    "kind": "hub",
    "level": 0,
    "requires": [],
-   "x": -600,
+   "x": 120,
    "y": -300,
    "captionSide": "right",
    "captionW": 170
   },
   {
-   "image": "wizard/Oghma_Icon.webp",
-   "id": "theme-book",
+   "image": "wizard/Improved_Abjuration_Icon.webp",
+   "id": "theme-grimoire",
    "kind": "hub",
    "level": 0,
    "requires": [],
-   "x": 440,
+   "x": 560,
    "y": -300,
    "captionSide": "right",
-   "captionW": 170
+   "captionW": 107
   },
   {
-   "image": "wizard/Transmuters_Stone_passive_feature_Icon.webp",
-   "id": "theme-bond",
+   "image": "wizard/Glyph_of_Warding_Icon.webp",
+   "id": "theme-focus",
    "kind": "hub",
    "level": 0,
    "requires": [],
    "x": -710,
    "y": 300,
    "captionSide": "right",
-   "captionW": 170
+   "captionW": 160
   },
   {
-   "image": "wizard/Class_Wizard_Illusion_Badge_Icon.png",
+   "image": "wizard/Hypnotic_Gaze_Icon.webp",
    "id": "theme-mind",
    "kind": "hub",
    "level": 0,
@@ -522,10 +540,10 @@ window.CLASS_DATA = {
    "x": -270,
    "y": 300,
    "captionSide": "right",
-   "captionW": 170
+   "captionW": 120
   },
   {
-   "image": "wizard/Class_Wizard_Necromancy_Badge_Icon.png",
+   "image": "wizard/Toll_the_Dead_Icon.webp",
    "id": "theme-necro",
    "kind": "hub",
    "level": 0,
@@ -533,10 +551,10 @@ window.CLASS_DATA = {
    "x": 170,
    "y": 300,
    "captionSide": "right",
-   "captionW": 94
+   "captionW": 133
   },
   {
-   "image": "wizard/Find_Familiar_Cat_Icon.webp",
+   "image": "wizard/Speak_with_Animals.webp",
    "id": "theme-familiar",
    "kind": "hub",
    "level": 0,
@@ -557,15 +575,15 @@ window.CLASS_DATA = {
    "legacy": false,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-battle",
-   "theme": "theme-battle",
-   "x": -100,
+   "parentId": "theme-defense",
+   "theme": "theme-defense",
+   "x": -420,
    "y": -430,
    "captionSide": "below",
    "captionW": 126
   },
   {
-   "image": "wizard/Benign_Transposition_Teleport_Icon.webp",
+   "image": "wizard/Find_Familiar_Cat_Icon.webp",
    "id": "feat-5024",
    "kind": "feat",
    "nameEn": "Familiar",
@@ -592,17 +610,18 @@ window.CLASS_DATA = {
    "actions": "1",
    "rarity": "common",
    "legacy": false,
+   "spellshape": true,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-metamagic",
-   "theme": "theme-metamagic",
-   "x": -940,
+   "parentId": "theme-destruction",
+   "theme": "theme-destruction",
+   "x": -1060,
    "y": -430,
    "captionSide": "below",
    "captionW": 116
   },
   {
-   "image": "wizard/Oghma_Icon.webp",
+   "image": "wizard/Arcane_Ward_Icon.webp",
    "id": "feat-5025",
    "kind": "feat",
    "nameEn": "Spellbook Prodigy",
@@ -612,9 +631,9 @@ window.CLASS_DATA = {
    "legacy": false,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-book",
-   "theme": "theme-book",
-   "x": 340,
+   "parentId": "theme-grimoire",
+   "theme": "theme-grimoire",
+   "x": 460,
    "y": -430,
    "captionSide": "below",
    "captionW": 150
@@ -628,11 +647,12 @@ window.CLASS_DATA = {
    "actions": "1",
    "rarity": "common",
    "legacy": false,
+   "spellshape": true,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-metamagic",
-   "theme": "theme-metamagic",
-   "x": -1140,
+   "parentId": "theme-destruction",
+   "theme": "theme-destruction",
+   "x": -1260,
    "y": -430,
    "captionSide": "below",
    "captionW": 116
@@ -648,9 +668,9 @@ window.CLASS_DATA = {
    "legacy": false,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-book",
-   "theme": "theme-book",
-   "x": 540,
+   "parentId": "theme-grimoire",
+   "theme": "theme-grimoire",
+   "x": 660,
    "y": -560,
    "captionSide": "below",
    "captionW": 150
@@ -664,12 +684,13 @@ window.CLASS_DATA = {
    "actions": "1",
    "rarity": "common",
    "legacy": false,
+   "spellshape": true,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-metamagic",
-   "theme": "theme-metamagic",
-   "x": -940,
-   "y": -560,
+   "parentId": "theme-mind",
+   "theme": "theme-mind",
+   "x": -170,
+   "y": 560,
    "captionSide": "below",
    "captionW": 137
   },
@@ -682,11 +703,12 @@ window.CLASS_DATA = {
    "actions": "1",
    "rarity": "common",
    "legacy": false,
+   "spellshape": true,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-battle",
-   "theme": "theme-battle",
-   "x": -700,
+   "parentId": "theme-defense",
+   "theme": "theme-defense",
+   "x": -820,
    "y": -560,
    "captionSide": "below",
    "captionW": 150
@@ -700,11 +722,12 @@ window.CLASS_DATA = {
    "actions": "1",
    "rarity": "common",
    "legacy": false,
+   "spellshape": true,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-battle",
-   "theme": "theme-battle",
-   "x": -500,
+   "parentId": "theme-defense",
+   "theme": "theme-defense",
+   "x": -620,
    "y": -560,
    "captionSide": "below",
    "captionW": 150
@@ -741,12 +764,13 @@ window.CLASS_DATA = {
    "actions": "1",
    "rarity": "common",
    "legacy": false,
+   "spellshape": true,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-metamagic",
-   "theme": "theme-metamagic",
-   "x": -1140,
-   "y": -560,
+   "parentId": "theme-mind",
+   "theme": "theme-mind",
+   "x": -370,
+   "y": 560,
    "captionSide": "below",
    "captionW": 150
   },
@@ -761,9 +785,9 @@ window.CLASS_DATA = {
    "legacy": false,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-battle",
-   "theme": "theme-battle",
-   "x": -700,
+   "parentId": "theme-destruction",
+   "theme": "theme-destruction",
+   "x": -1060,
    "y": -690,
    "captionSide": "below",
    "captionW": 150
@@ -779,8 +803,8 @@ window.CLASS_DATA = {
    "legacy": false,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-bond",
-   "theme": "theme-bond",
+   "parentId": "theme-focus",
+   "theme": "theme-focus",
    "x": -610,
    "y": 690,
    "captionSide": "below",
@@ -795,12 +819,13 @@ window.CLASS_DATA = {
    "actions": "1",
    "rarity": "common",
    "legacy": false,
+   "spellshape": true,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-metamagic",
-   "theme": "theme-metamagic",
-   "x": -940,
-   "y": -690,
+   "parentId": "theme-mind",
+   "theme": "theme-mind",
+   "x": -170,
+   "y": 690,
    "captionSide": "below",
    "captionW": 150
   },
@@ -821,8 +846,8 @@ window.CLASS_DATA = {
    "forbids": [
     "school-unified-magical-theory"
    ],
-   "parentId": "theme-bond",
-   "theme": "theme-bond",
+   "parentId": "theme-focus",
+   "theme": "theme-focus",
    "x": -810,
    "y": 690,
    "captionSide": "below",
@@ -839,9 +864,9 @@ window.CLASS_DATA = {
    "legacy": false,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-battle",
-   "theme": "theme-battle",
-   "x": -500,
+   "parentId": "theme-defense",
+   "theme": "theme-defense",
+   "x": -820,
    "y": -690,
    "captionSide": "below",
    "captionW": 150
@@ -877,7 +902,7 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-mind",
    "theme": "theme-mind",
-   "x": -170,
+   "x": -370,
    "y": 820,
    "captionSide": "below",
    "captionW": 150
@@ -891,11 +916,12 @@ window.CLASS_DATA = {
    "actions": "1",
    "rarity": "uncommon",
    "legacy": true,
+   "spellshape": true,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-metamagic",
-   "theme": "theme-metamagic",
-   "x": -1140,
+   "parentId": "theme-destruction",
+   "theme": "theme-destruction",
+   "x": -1260,
    "y": -820,
    "captionSide": "below",
    "captionW": 150
@@ -909,11 +935,12 @@ window.CLASS_DATA = {
    "actions": "4",
    "rarity": "common",
    "legacy": false,
+   "spellshape": true,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-metamagic",
-   "theme": "theme-metamagic",
-   "x": -940,
+   "parentId": "theme-transgression",
+   "theme": "theme-transgression",
+   "x": 220,
    "y": -820,
    "captionSide": "below",
    "captionW": 150
@@ -929,9 +956,9 @@ window.CLASS_DATA = {
    "legacy": false,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-battle",
-   "theme": "theme-battle",
-   "x": -700,
+   "parentId": "theme-destruction",
+   "theme": "theme-destruction",
+   "x": -1060,
    "y": -820,
    "captionSide": "below",
    "captionW": 150
@@ -952,8 +979,8 @@ window.CLASS_DATA = {
    ],
    "forbids": [],
    "parentId": "feat-4994",
-   "theme": "theme-battle",
-   "x": 100,
+   "theme": "theme-defense",
+   "x": -220,
    "y": -820,
    "captionSide": "below",
    "captionW": 126
@@ -969,9 +996,9 @@ window.CLASS_DATA = {
    "legacy": false,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-book",
-   "theme": "theme-book",
-   "x": 340,
+   "parentId": "theme-grimoire",
+   "theme": "theme-grimoire",
+   "x": 460,
    "y": -820,
    "captionSide": "below",
    "captionW": 105
@@ -987,9 +1014,9 @@ window.CLASS_DATA = {
    "legacy": false,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-battle",
-   "theme": "theme-battle",
-   "x": -500,
+   "parentId": "theme-defense",
+   "theme": "theme-defense",
+   "x": -620,
    "y": -820,
    "captionSide": "below",
    "captionW": 150
@@ -1005,8 +1032,8 @@ window.CLASS_DATA = {
    "legacy": false,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-bond",
-   "theme": "theme-bond",
+   "parentId": "theme-focus",
+   "theme": "theme-focus",
    "x": -610,
    "y": 950,
    "captionSide": "below",
@@ -1021,10 +1048,11 @@ window.CLASS_DATA = {
    "actions": "1",
    "rarity": "common",
    "legacy": false,
+   "spellshape": true,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-bond",
-   "theme": "theme-bond",
+   "parentId": "theme-focus",
+   "theme": "theme-focus",
    "x": -810,
    "y": 950,
    "captionSide": "below",
@@ -1039,11 +1067,12 @@ window.CLASS_DATA = {
    "actions": "1",
    "rarity": "uncommon",
    "legacy": true,
+   "spellshape": true,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-metamagic",
-   "theme": "theme-metamagic",
-   "x": -1140,
+   "parentId": "theme-destruction",
+   "theme": "theme-destruction",
+   "x": -1260,
    "y": -950,
    "captionSide": "below",
    "captionW": 137
@@ -1059,9 +1088,9 @@ window.CLASS_DATA = {
    "legacy": false,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-book",
-   "theme": "theme-book",
-   "x": 540,
+   "parentId": "theme-grimoire",
+   "theme": "theme-grimoire",
+   "x": 660,
    "y": -950,
    "captionSide": "below",
    "captionW": 147
@@ -1079,7 +1108,7 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-mind",
    "theme": "theme-mind",
-   "x": -370,
+   "x": -170,
    "y": 950,
    "captionSide": "below",
    "captionW": 150
@@ -1093,11 +1122,12 @@ window.CLASS_DATA = {
    "actions": "1",
    "rarity": "common",
    "legacy": false,
+   "spellshape": true,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-metamagic",
-   "theme": "theme-metamagic",
-   "x": -940,
+   "parentId": "theme-transgression",
+   "theme": "theme-transgression",
+   "x": 20,
    "y": -950,
    "captionSide": "below",
    "captionW": 150
@@ -1113,9 +1143,9 @@ window.CLASS_DATA = {
    "legacy": false,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-book",
-   "theme": "theme-book",
-   "x": 340,
+   "parentId": "theme-grimoire",
+   "theme": "theme-grimoire",
+   "x": 460,
    "y": -950,
    "captionSide": "below",
    "captionW": 150
@@ -1133,7 +1163,7 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-mind",
    "theme": "theme-mind",
-   "x": -170,
+   "x": -370,
    "y": 950,
    "captionSide": "below",
    "captionW": 150
@@ -1147,11 +1177,12 @@ window.CLASS_DATA = {
    "actions": "1",
    "rarity": "common",
    "legacy": false,
+   "spellshape": true,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-metamagic",
-   "theme": "theme-metamagic",
-   "x": -1140,
+   "parentId": "theme-destruction",
+   "theme": "theme-destruction",
+   "x": -1060,
    "y": -1080,
    "captionSide": "below",
    "captionW": 150
@@ -1165,17 +1196,18 @@ window.CLASS_DATA = {
    "actions": "4",
    "rarity": "common",
    "legacy": false,
+   "spellshape": true,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-metamagic",
-   "theme": "theme-metamagic",
-   "x": -940,
+   "parentId": "theme-grimoire",
+   "theme": "theme-grimoire",
+   "x": 660,
    "y": -1080,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "wizard/Glyph_of_Warding_Icon.webp",
+   "image": "wizard/Hold_Person_Icon.webp",
    "id": "feat-5040",
    "kind": "feat",
    "nameEn": "Scroll Adept",
@@ -1185,9 +1217,9 @@ window.CLASS_DATA = {
    "legacy": false,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-book",
-   "theme": "theme-book",
-   "x": 540,
+   "parentId": "theme-grimoire",
+   "theme": "theme-grimoire",
+   "x": 460,
    "y": -1080,
    "captionSide": "below",
    "captionW": 126
@@ -1203,8 +1235,8 @@ window.CLASS_DATA = {
    "legacy": false,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-bond",
-   "theme": "theme-bond",
+   "parentId": "theme-focus",
+   "theme": "theme-focus",
    "x": -610,
    "y": 1080,
    "captionSide": "below",
@@ -1221,9 +1253,9 @@ window.CLASS_DATA = {
    "legacy": false,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-battle",
-   "theme": "theme-battle",
-   "x": -700,
+   "parentId": "theme-transgression",
+   "theme": "theme-transgression",
+   "x": 220,
    "y": -1080,
    "captionSide": "below",
    "captionW": 150
@@ -1244,8 +1276,8 @@ window.CLASS_DATA = {
    ],
    "forbids": [],
    "parentId": "feat-4994",
-   "theme": "theme-battle",
-   "x": 100,
+   "theme": "theme-defense",
+   "x": -220,
    "y": -1210,
    "captionSide": "below",
    "captionW": 150
@@ -1259,11 +1291,12 @@ window.CLASS_DATA = {
    "actions": "1",
    "rarity": "common",
    "legacy": false,
+   "spellshape": true,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-metamagic",
-   "theme": "theme-metamagic",
-   "x": -1140,
+   "parentId": "theme-destruction",
+   "theme": "theme-destruction",
+   "x": -1260,
    "y": -1210,
    "captionSide": "below",
    "captionW": 150
@@ -1279,9 +1312,9 @@ window.CLASS_DATA = {
    "legacy": false,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-battle",
-   "theme": "theme-battle",
-   "x": -500,
+   "parentId": "theme-defense",
+   "theme": "theme-defense",
+   "x": -820,
    "y": -1210,
    "captionSide": "below",
    "captionW": 150
@@ -1297,9 +1330,9 @@ window.CLASS_DATA = {
    "legacy": false,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-battle",
-   "theme": "theme-battle",
-   "x": -700,
+   "parentId": "theme-defense",
+   "theme": "theme-defense",
+   "x": -620,
    "y": -1210,
    "captionSide": "below",
    "captionW": 116
@@ -1333,9 +1366,9 @@ window.CLASS_DATA = {
    "legacy": false,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-battle",
-   "theme": "theme-battle",
-   "x": -300,
+   "parentId": "theme-transgression",
+   "theme": "theme-transgression",
+   "x": 20,
    "y": -1210,
    "captionSide": "below",
    "captionW": 150
@@ -1351,8 +1384,8 @@ window.CLASS_DATA = {
    "legacy": false,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-bond",
-   "theme": "theme-bond",
+   "parentId": "theme-focus",
+   "theme": "theme-focus",
    "x": -810,
    "y": 1340,
    "captionSide": "below",
@@ -1367,11 +1400,12 @@ window.CLASS_DATA = {
    "actions": "1",
    "rarity": "common",
    "legacy": false,
+   "spellshape": true,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-metamagic",
-   "theme": "theme-metamagic",
-   "x": -940,
+   "parentId": "theme-destruction",
+   "theme": "theme-destruction",
+   "x": -1060,
    "y": -1340,
    "captionSide": "below",
    "captionW": 147
@@ -1392,8 +1426,8 @@ window.CLASS_DATA = {
    ],
    "forbids": [],
    "parentId": "feat-4994",
-   "theme": "theme-battle",
-   "x": 100,
+   "theme": "theme-defense",
+   "x": -220,
    "y": -1340,
    "captionSide": "below",
    "captionW": 137
@@ -1407,11 +1441,12 @@ window.CLASS_DATA = {
    "actions": "1",
    "rarity": "common",
    "legacy": false,
+   "spellshape": true,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-metamagic",
-   "theme": "theme-metamagic",
-   "x": -1140,
+   "parentId": "theme-destruction",
+   "theme": "theme-destruction",
+   "x": -1260,
    "y": -1340,
    "captionSide": "below",
    "captionW": 150
@@ -1425,6 +1460,7 @@ window.CLASS_DATA = {
    "actions": "1",
    "rarity": "uncommon",
    "legacy": true,
+   "spellshape": true,
    "requires": [],
    "forbids": [],
    "parentId": "theme-necro",
@@ -1445,9 +1481,9 @@ window.CLASS_DATA = {
    "legacy": true,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-battle",
-   "theme": "theme-battle",
-   "x": -700,
+   "parentId": "theme-transgression",
+   "theme": "theme-transgression",
+   "x": 220,
    "y": -1340,
    "captionSide": "below",
    "captionW": 116
@@ -1463,8 +1499,8 @@ window.CLASS_DATA = {
    "legacy": false,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-bond",
-   "theme": "theme-bond",
+   "parentId": "theme-focus",
+   "theme": "theme-focus",
    "x": -610,
    "y": 1340,
    "captionSide": "below",
@@ -1481,10 +1517,10 @@ window.CLASS_DATA = {
    "legacy": false,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-book",
-   "theme": "theme-book",
-   "x": 340,
-   "y": -1470,
+   "parentId": "theme-mind",
+   "theme": "theme-mind",
+   "x": -170,
+   "y": 1470,
    "captionSide": "below",
    "captionW": 150
   },
@@ -1497,11 +1533,12 @@ window.CLASS_DATA = {
    "actions": "1",
    "rarity": "common",
    "legacy": false,
+   "spellshape": true,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-metamagic",
-   "theme": "theme-metamagic",
-   "x": -940,
+   "parentId": "theme-destruction",
+   "theme": "theme-destruction",
+   "x": -1060,
    "y": -1470,
    "captionSide": "below",
    "captionW": 150
@@ -1517,9 +1554,9 @@ window.CLASS_DATA = {
    "legacy": false,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-book",
-   "theme": "theme-book",
-   "x": 540,
+   "parentId": "theme-grimoire",
+   "theme": "theme-grimoire",
+   "x": 660,
    "y": -1470,
    "captionSide": "below",
    "captionW": 126
@@ -1535,9 +1572,9 @@ window.CLASS_DATA = {
    "legacy": false,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-book",
-   "theme": "theme-book",
-   "x": 340,
+   "parentId": "theme-grimoire",
+   "theme": "theme-grimoire",
+   "x": 460,
    "y": -1600,
    "captionSide": "below",
    "captionW": 150
@@ -1553,9 +1590,9 @@ window.CLASS_DATA = {
    "legacy": false,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-book",
-   "theme": "theme-book",
-   "x": 940,
+   "parentId": "theme-grimoire",
+   "theme": "theme-grimoire",
+   "x": 1060,
    "y": -1600,
    "captionSide": "below",
    "captionW": 150
@@ -1574,7 +1611,7 @@ window.CLASS_DATA = {
    "parentId": "theme-mind",
    "theme": "theme-mind",
    "x": -370,
-   "y": 1470,
+   "y": 1600,
    "captionSide": "below",
    "captionW": 150
   },
@@ -1589,9 +1626,9 @@ window.CLASS_DATA = {
    "legacy": false,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-book",
-   "theme": "theme-book",
-   "x": 540,
+   "parentId": "theme-grimoire",
+   "theme": "theme-grimoire",
+   "x": 660,
    "y": -1730,
    "captionSide": "below",
    "captionW": 150
@@ -1612,8 +1649,8 @@ window.CLASS_DATA = {
    ],
    "forbids": [],
    "parentId": "feat-5051",
-   "theme": "theme-book",
-   "x": 1140,
+   "theme": "theme-grimoire",
+   "x": 1260,
    "y": -1730,
    "captionSide": "below",
    "captionW": 137
@@ -1629,9 +1666,9 @@ window.CLASS_DATA = {
    "legacy": false,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-book",
-   "theme": "theme-book",
-   "x": 340,
+   "parentId": "theme-grimoire",
+   "theme": "theme-grimoire",
+   "x": 460,
    "y": -1730,
    "captionSide": "below",
    "captionW": 150
@@ -1647,9 +1684,9 @@ window.CLASS_DATA = {
    "legacy": false,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-book",
-   "theme": "theme-book",
-   "x": 740,
+   "parentId": "theme-grimoire",
+   "theme": "theme-grimoire",
+   "x": 860,
    "y": -1730,
    "captionSide": "below",
    "captionW": 137
@@ -1665,9 +1702,9 @@ window.CLASS_DATA = {
    "legacy": false,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-metamagic",
-   "theme": "theme-metamagic",
-   "x": -1140,
+   "parentId": "theme-destruction",
+   "theme": "theme-destruction",
+   "x": -1260,
    "y": -1730,
    "captionSide": "below",
    "captionW": 150
@@ -1681,11 +1718,12 @@ window.CLASS_DATA = {
    "actions": "1",
    "rarity": "uncommon",
    "legacy": true,
+   "spellshape": true,
    "requires": [],
    "forbids": [],
-   "parentId": "theme-metamagic",
-   "theme": "theme-metamagic",
-   "x": -940,
+   "parentId": "theme-transgression",
+   "theme": "theme-transgression",
+   "x": 20,
    "y": -1730,
    "captionSide": "below",
    "captionW": 150
@@ -1694,7 +1732,7 @@ window.CLASS_DATA = {
  "edges": [
   {
    "from": "root",
-   "to": "theme-metamagic",
+   "to": "theme-destruction",
    "kind": "struct",
    "primary": true,
    "points": [
@@ -1707,18 +1745,18 @@ window.CLASS_DATA = {
      -190
     ],
     [
-     -1040,
+     -1160,
      -190
     ],
     [
-     -1040,
+     -1160,
      -300
     ]
    ]
   },
   {
    "from": "root",
-   "to": "theme-battle",
+   "to": "theme-defense",
    "kind": "struct",
    "primary": true,
    "points": [
@@ -1731,18 +1769,18 @@ window.CLASS_DATA = {
      -190
     ],
     [
-     -600,
+     -720,
      -190
     ],
     [
-     -600,
+     -720,
      -300
     ]
    ]
   },
   {
    "from": "root",
-   "to": "theme-book",
+   "to": "theme-transgression",
    "kind": "struct",
    "primary": true,
    "points": [
@@ -1755,18 +1793,42 @@ window.CLASS_DATA = {
      -190
     ],
     [
-     440,
+     120,
      -190
     ],
     [
-     440,
+     120,
      -300
     ]
    ]
   },
   {
    "from": "root",
-   "to": "theme-bond",
+   "to": "theme-grimoire",
+   "kind": "struct",
+   "primary": true,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     -190
+    ],
+    [
+     560,
+     -190
+    ],
+    [
+     560,
+     -300
+    ]
+   ]
+  },
+  {
+   "from": "root",
+   "to": "theme-focus",
    "kind": "struct",
    "primary": true,
    "points": [
@@ -1861,29 +1923,21 @@ window.CLASS_DATA = {
    ]
   },
   {
-   "from": "theme-battle",
+   "from": "theme-defense",
    "to": "feat-4994",
    "kind": "theme",
    "primary": true,
    "points": [
     [
-     -600,
+     -720,
      -300
     ],
     [
-     -600,
-     -470
-    ],
-    [
-     -200,
-     -470
-    ],
-    [
-     -200,
+     -720,
      -430
     ],
     [
-     -100,
+     -420,
      -430
     ]
    ]
@@ -1909,141 +1963,141 @@ window.CLASS_DATA = {
    ]
   },
   {
-   "from": "theme-metamagic",
+   "from": "theme-destruction",
    "to": "feat-4577",
    "kind": "theme",
    "primary": true,
    "points": [
     [
-     -1040,
+     -1160,
      -300
     ],
     [
-     -1040,
+     -1160,
      -430
     ],
     [
-     -940,
+     -1060,
      -430
     ]
    ]
   },
   {
-   "from": "theme-book",
+   "from": "theme-grimoire",
    "to": "feat-5025",
    "kind": "theme",
    "primary": true,
    "points": [
     [
-     440,
+     560,
      -300
     ],
     [
-     440,
+     560,
      -430
     ],
     [
-     340,
+     460,
      -430
     ]
    ]
   },
   {
-   "from": "theme-metamagic",
+   "from": "theme-destruction",
    "to": "feat-4715",
    "kind": "theme",
    "primary": true,
    "points": [
     [
-     -1040,
+     -1160,
      -300
     ],
     [
-     -1040,
+     -1160,
      -430
     ],
     [
-     -1140,
+     -1260,
      -430
     ]
    ]
   },
   {
-   "from": "theme-book",
+   "from": "theme-grimoire",
    "to": "feat-4580",
    "kind": "theme",
    "primary": true,
    "points": [
     [
-     440,
+     560,
      -300
     ],
     [
-     440,
+     560,
      -560
     ],
     [
-     540,
+     660,
      -560
     ]
    ]
   },
   {
-   "from": "theme-metamagic",
+   "from": "theme-mind",
    "to": "feat-4997",
    "kind": "theme",
    "primary": true,
    "points": [
     [
-     -1040,
-     -300
+     -270,
+     300
     ],
     [
-     -1040,
-     -560
+     -270,
+     560
     ],
     [
-     -940,
-     -560
+     -170,
+     560
     ]
    ]
   },
   {
-   "from": "theme-battle",
+   "from": "theme-defense",
    "to": "feat-9388",
    "kind": "theme",
    "primary": true,
    "points": [
     [
-     -600,
+     -720,
      -300
     ],
     [
-     -600,
+     -720,
      -560
     ],
     [
-     -700,
+     -820,
      -560
     ]
    ]
   },
   {
-   "from": "theme-battle",
+   "from": "theme-defense",
    "to": "feat-5026",
    "kind": "theme",
    "primary": true,
    "points": [
     [
-     -600,
+     -720,
      -300
     ],
     [
-     -600,
+     -720,
      -560
     ],
     [
-     -500,
+     -620,
      -560
     ]
    ]
@@ -2073,47 +2127,47 @@ window.CLASS_DATA = {
    ]
   },
   {
-   "from": "theme-metamagic",
+   "from": "theme-mind",
    "to": "feat-5027",
    "kind": "theme",
    "primary": true,
    "points": [
     [
-     -1040,
-     -300
+     -270,
+     300
     ],
     [
-     -1040,
-     -560
+     -270,
+     560
     ],
     [
-     -1140,
-     -560
+     -370,
+     560
     ]
    ]
   },
   {
-   "from": "theme-battle",
+   "from": "theme-destruction",
    "to": "feat-5028",
    "kind": "theme",
    "primary": true,
    "points": [
     [
-     -600,
+     -1160,
      -300
     ],
     [
-     -600,
+     -1160,
      -690
     ],
     [
-     -700,
+     -1060,
      -690
     ]
    ]
   },
   {
-   "from": "theme-bond",
+   "from": "theme-focus",
    "to": "feat-5029",
    "kind": "theme",
    "primary": true,
@@ -2133,27 +2187,27 @@ window.CLASS_DATA = {
    ]
   },
   {
-   "from": "theme-metamagic",
+   "from": "theme-mind",
    "to": "feat-9389",
    "kind": "theme",
    "primary": true,
    "points": [
     [
-     -1040,
-     -300
+     -270,
+     300
     ],
     [
-     -1040,
-     -690
+     -270,
+     690
     ],
     [
-     -940,
-     -690
+     -170,
+     690
     ]
    ]
   },
   {
-   "from": "theme-bond",
+   "from": "theme-focus",
    "to": "feat-5030",
    "kind": "theme",
    "primary": true,
@@ -2173,21 +2227,21 @@ window.CLASS_DATA = {
    ]
   },
   {
-   "from": "theme-battle",
+   "from": "theme-defense",
    "to": "feat-5031",
    "kind": "theme",
    "primary": true,
    "points": [
     [
-     -600,
+     -720,
      -300
     ],
     [
-     -600,
+     -720,
      -690
     ],
     [
-     -500,
+     -820,
      -690
     ]
    ]
@@ -2227,67 +2281,67 @@ window.CLASS_DATA = {
      820
     ],
     [
-     -170,
+     -370,
      820
     ]
    ]
   },
   {
-   "from": "theme-metamagic",
+   "from": "theme-destruction",
    "to": "feat-3632",
    "kind": "theme",
    "primary": true,
    "points": [
     [
-     -1040,
+     -1160,
      -300
     ],
     [
-     -1040,
+     -1160,
      -820
     ],
     [
-     -1140,
+     -1260,
      -820
     ]
    ]
   },
   {
-   "from": "theme-metamagic",
+   "from": "theme-transgression",
    "to": "feat-5033",
    "kind": "theme",
    "primary": true,
    "points": [
     [
-     -1040,
+     120,
      -300
     ],
     [
-     -1040,
+     120,
      -820
     ],
     [
-     -940,
+     220,
      -820
     ]
    ]
   },
   {
-   "from": "theme-battle",
+   "from": "theme-destruction",
    "to": "feat-5034",
    "kind": "theme",
    "primary": true,
    "points": [
     [
-     -600,
+     -1160,
      -300
     ],
     [
-     -600,
+     -1160,
      -820
     ],
     [
-     -700,
+     -1060,
      -820
     ]
    ]
@@ -2299,65 +2353,65 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -100,
+     -420,
      -430
     ],
     [
-     0,
+     -320,
      -430
     ],
     [
-     0,
+     -320,
      -820
     ],
     [
-     100,
+     -220,
      -820
     ]
    ]
   },
   {
-   "from": "theme-book",
+   "from": "theme-grimoire",
    "to": "feat-5035",
    "kind": "theme",
    "primary": true,
    "points": [
     [
-     440,
+     560,
      -300
     ],
     [
-     440,
+     560,
      -820
     ],
     [
-     340,
+     460,
      -820
     ]
    ]
   },
   {
-   "from": "theme-battle",
+   "from": "theme-defense",
    "to": "feat-4602",
    "kind": "theme",
    "primary": true,
    "points": [
     [
-     -600,
+     -720,
      -300
     ],
     [
-     -600,
+     -720,
      -820
     ],
     [
-     -500,
+     -620,
      -820
     ]
    ]
   },
   {
-   "from": "theme-bond",
+   "from": "theme-focus",
    "to": "feat-5036",
    "kind": "theme",
    "primary": true,
@@ -2377,7 +2431,7 @@ window.CLASS_DATA = {
    ]
   },
   {
-   "from": "theme-bond",
+   "from": "theme-focus",
    "to": "feat-5037",
    "kind": "theme",
    "primary": true,
@@ -2397,41 +2451,41 @@ window.CLASS_DATA = {
    ]
   },
   {
-   "from": "theme-metamagic",
+   "from": "theme-destruction",
    "to": "feat-4386",
    "kind": "theme",
    "primary": true,
    "points": [
     [
-     -1040,
+     -1160,
      -300
     ],
     [
-     -1040,
+     -1160,
      -950
     ],
     [
-     -1140,
+     -1260,
      -950
     ]
    ]
   },
   {
-   "from": "theme-book",
+   "from": "theme-grimoire",
    "to": "feat-5038",
    "kind": "theme",
    "primary": true,
    "points": [
     [
-     440,
+     560,
      -300
     ],
     [
-     440,
+     560,
      -950
     ],
     [
-     540,
+     660,
      -950
     ]
    ]
@@ -2451,47 +2505,47 @@ window.CLASS_DATA = {
      950
     ],
     [
-     -370,
+     -170,
      950
     ]
    ]
   },
   {
-   "from": "theme-metamagic",
+   "from": "theme-transgression",
    "to": "feat-9390",
    "kind": "theme",
    "primary": true,
    "points": [
     [
-     -1040,
+     120,
      -300
     ],
     [
-     -1040,
+     120,
      -950
     ],
     [
-     -940,
+     20,
      -950
     ]
    ]
   },
   {
-   "from": "theme-book",
+   "from": "theme-grimoire",
    "to": "feat-5039",
    "kind": "theme",
    "primary": true,
    "points": [
     [
-     440,
+     560,
      -300
     ],
     [
-     440,
+     560,
      -950
     ],
     [
-     340,
+     460,
      -950
     ]
    ]
@@ -2511,73 +2565,73 @@ window.CLASS_DATA = {
      950
     ],
     [
-     -170,
+     -370,
      950
     ]
    ]
   },
   {
-   "from": "theme-metamagic",
+   "from": "theme-destruction",
    "to": "feat-4743",
    "kind": "theme",
    "primary": true,
    "points": [
     [
-     -1040,
+     -1160,
      -300
     ],
     [
-     -1040,
+     -1160,
      -1080
     ],
     [
-     -1140,
+     -1060,
      -1080
     ]
    ]
   },
   {
-   "from": "theme-metamagic",
+   "from": "theme-grimoire",
    "to": "feat-4614",
    "kind": "theme",
    "primary": true,
    "points": [
     [
-     -1040,
+     560,
      -300
     ],
     [
-     -1040,
+     560,
      -1080
     ],
     [
-     -940,
+     660,
      -1080
     ]
    ]
   },
   {
-   "from": "theme-book",
+   "from": "theme-grimoire",
    "to": "feat-5040",
    "kind": "theme",
    "primary": true,
    "points": [
     [
-     440,
+     560,
      -300
     ],
     [
-     440,
+     560,
      -1080
     ],
     [
-     540,
+     460,
      -1080
     ]
    ]
   },
   {
-   "from": "theme-bond",
+   "from": "theme-focus",
    "to": "feat-9392",
    "kind": "theme",
    "primary": true,
@@ -2597,21 +2651,21 @@ window.CLASS_DATA = {
    ]
   },
   {
-   "from": "theme-battle",
+   "from": "theme-transgression",
    "to": "feat-9394",
    "kind": "theme",
    "primary": true,
    "points": [
     [
-     -600,
+     120,
      -300
     ],
     [
-     -600,
+     120,
      -1080
     ],
     [
-     -700,
+     220,
      -1080
     ]
    ]
@@ -2623,79 +2677,79 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -100,
+     -420,
      -430
     ],
     [
-     0,
+     -320,
      -430
     ],
     [
-     0,
+     -320,
      -1210
     ],
     [
-     100,
+     -220,
      -1210
     ]
    ]
   },
   {
-   "from": "theme-metamagic",
+   "from": "theme-destruction",
    "to": "feat-5042",
    "kind": "theme",
    "primary": true,
    "points": [
     [
-     -1040,
+     -1160,
      -300
     ],
     [
-     -1040,
+     -1160,
      -1210
     ],
     [
-     -1140,
+     -1260,
      -1210
     ]
    ]
   },
   {
-   "from": "theme-battle",
+   "from": "theme-defense",
    "to": "feat-5043",
    "kind": "theme",
    "primary": true,
    "points": [
     [
-     -600,
+     -720,
      -300
     ],
     [
-     -600,
+     -720,
      -1210
     ],
     [
-     -500,
+     -820,
      -1210
     ]
    ]
   },
   {
-   "from": "theme-battle",
+   "from": "theme-defense",
    "to": "feat-5044",
    "kind": "theme",
    "primary": true,
    "points": [
     [
-     -600,
+     -720,
      -300
     ],
     [
-     -600,
+     -720,
      -1210
     ],
     [
-     -700,
+     -620,
      -1210
     ]
    ]
@@ -2721,35 +2775,27 @@ window.CLASS_DATA = {
    ]
   },
   {
-   "from": "theme-battle",
+   "from": "theme-transgression",
    "to": "feat-9391",
    "kind": "theme",
    "primary": true,
    "points": [
     [
-     -600,
+     120,
      -300
     ],
     [
-     -600,
-     -1250
-    ],
-    [
-     -400,
-     -1250
-    ],
-    [
-     -400,
+     120,
      -1210
     ],
     [
-     -300,
+     20,
      -1210
     ]
    ]
   },
   {
-   "from": "theme-bond",
+   "from": "theme-focus",
    "to": "feat-5045",
    "kind": "theme",
    "primary": true,
@@ -2769,21 +2815,21 @@ window.CLASS_DATA = {
    ]
   },
   {
-   "from": "theme-metamagic",
+   "from": "theme-destruction",
    "to": "feat-9387",
    "kind": "theme",
    "primary": true,
    "points": [
     [
-     -1040,
+     -1160,
      -300
     ],
     [
-     -1040,
+     -1160,
      -1340
     ],
     [
-     -940,
+     -1060,
      -1340
     ]
    ]
@@ -2795,39 +2841,39 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -100,
+     -420,
      -430
     ],
     [
-     0,
+     -320,
      -430
     ],
     [
-     0,
+     -320,
      -1340
     ],
     [
-     100,
+     -220,
      -1340
     ]
    ]
   },
   {
-   "from": "theme-metamagic",
+   "from": "theme-destruction",
    "to": "feat-5046",
    "kind": "theme",
    "primary": true,
    "points": [
     [
-     -1040,
+     -1160,
      -300
     ],
     [
-     -1040,
+     -1160,
      -1340
     ],
     [
-     -1140,
+     -1260,
      -1340
     ]
    ]
@@ -2853,27 +2899,27 @@ window.CLASS_DATA = {
    ]
   },
   {
-   "from": "theme-battle",
+   "from": "theme-transgression",
    "to": "feat-2731",
    "kind": "theme",
    "primary": true,
    "points": [
     [
-     -600,
+     120,
      -300
     ],
     [
-     -600,
+     120,
      -1340
     ],
     [
-     -700,
+     220,
      -1340
     ]
    ]
   },
   {
-   "from": "theme-bond",
+   "from": "theme-focus",
    "to": "feat-5047",
    "kind": "theme",
    "primary": true,
@@ -2893,109 +2939,101 @@ window.CLASS_DATA = {
    ]
   },
   {
-   "from": "theme-book",
+   "from": "theme-mind",
    "to": "feat-4629",
    "kind": "theme",
    "primary": true,
    "points": [
     [
-     440,
-     -300
+     -270,
+     300
     ],
     [
-     440,
-     -1470
+     -270,
+     1470
     ],
     [
-     340,
-     -1470
+     -170,
+     1470
     ]
    ]
   },
   {
-   "from": "theme-metamagic",
+   "from": "theme-destruction",
    "to": "feat-5048",
    "kind": "theme",
    "primary": true,
    "points": [
     [
-     -1040,
+     -1160,
      -300
     ],
     [
-     -1040,
+     -1160,
      -1470
     ],
     [
-     -940,
+     -1060,
      -1470
     ]
    ]
   },
   {
-   "from": "theme-book",
+   "from": "theme-grimoire",
    "to": "feat-5049",
    "kind": "theme",
    "primary": true,
    "points": [
     [
-     440,
+     560,
      -300
     ],
     [
-     440,
+     560,
      -1470
     ],
     [
-     540,
+     660,
      -1470
     ]
    ]
   },
   {
-   "from": "theme-book",
+   "from": "theme-grimoire",
    "to": "feat-5050",
    "kind": "theme",
    "primary": true,
    "points": [
     [
-     440,
+     560,
      -300
     ],
     [
-     440,
+     560,
      -1600
     ],
     [
-     340,
+     460,
      -1600
     ]
    ]
   },
   {
-   "from": "theme-book",
+   "from": "theme-grimoire",
    "to": "feat-5051",
    "kind": "theme",
    "primary": true,
    "points": [
     [
-     440,
+     560,
      -300
     ],
     [
-     440,
-     -1640
-    ],
-    [
-     840,
-     -1640
-    ],
-    [
-     840,
+     560,
      -1600
     ],
     [
-     940,
+     1060,
      -1600
     ]
    ]
@@ -3012,30 +3050,30 @@ window.CLASS_DATA = {
     ],
     [
      -270,
-     1470
+     1600
     ],
     [
      -370,
-     1470
+     1600
     ]
    ]
   },
   {
-   "from": "theme-book",
+   "from": "theme-grimoire",
    "to": "feat-5053",
    "kind": "theme",
    "primary": true,
    "points": [
     [
-     440,
+     560,
      -300
     ],
     [
-     440,
+     560,
      -1730
     ],
     [
-     540,
+     660,
      -1730
     ]
    ]
@@ -3047,107 +3085,107 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     940,
+     1060,
      -1600
     ],
     [
-     1040,
+     1160,
      -1600
     ],
     [
-     1040,
+     1160,
      -1730
     ],
     [
-     1140,
+     1260,
      -1730
     ]
    ]
   },
   {
-   "from": "theme-book",
+   "from": "theme-grimoire",
    "to": "feat-5054",
    "kind": "theme",
    "primary": true,
    "points": [
     [
-     440,
+     560,
      -300
     ],
     [
-     440,
+     560,
      -1730
     ],
     [
-     340,
+     460,
      -1730
     ]
    ]
   },
   {
-   "from": "theme-book",
+   "from": "theme-grimoire",
    "to": "feat-5055",
    "kind": "theme",
    "primary": true,
    "points": [
     [
-     440,
+     560,
      -300
     ],
     [
-     440,
-     -1770
+     560,
+     -1644
     ],
     [
-     640,
-     -1770
+     760,
+     -1644
     ],
     [
-     640,
+     760,
      -1730
     ],
     [
-     740,
+     860,
      -1730
     ]
    ]
   },
   {
-   "from": "theme-metamagic",
+   "from": "theme-destruction",
    "to": "feat-5056",
    "kind": "theme",
    "primary": true,
    "points": [
     [
-     -1040,
+     -1160,
      -300
     ],
     [
-     -1040,
+     -1160,
      -1730
     ],
     [
-     -1140,
+     -1260,
      -1730
     ]
    ]
   },
   {
-   "from": "theme-metamagic",
+   "from": "theme-transgression",
    "to": "feat-2759",
    "kind": "theme",
    "primary": true,
    "points": [
     [
-     -1040,
+     120,
      -300
     ],
     [
-     -1040,
+     120,
      -1730
     ],
     [
-     -940,
+     20,
      -1730
     ]
    ]

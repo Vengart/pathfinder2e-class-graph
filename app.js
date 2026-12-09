@@ -49,7 +49,28 @@ const state = {
     onlyCommon: false,
     showUnholy: true,
     onlyAvailable: false,
+    spellshape: false,   // выделить формы заклинаний (как при поиске)
+    legacyOn: false,     // доремастерные ветки (meta.legacyThemes) разблокированы
 };
+/** Доремастерные ветки: видны всегда, брать черты из них — после подтверждения (запоминается). */
+const LEGACY_KEY = 'pf2e-legacy';
+try { state.legacyOn = localStorage.getItem(LEGACY_KEY) === '1'; } catch { /* нет доступа */ }
+const LEGACY_THEMES = new Set(META.legacyThemes || []);
+const isLegacyBranch = (n) => LEGACY_THEMES.has(n.kind === 'hub' ? n.id : n.theme);
+const isGated = (n) => !state.legacyOn && isLegacyBranch(n);
+function setLegacyOn(on) {
+    state.legacyOn = on;
+    try { localStorage.setItem(LEGACY_KEY, on ? '1' : '0'); } catch { /* нет доступа */ }
+    const cb = document.getElementById('f-legacy');
+    if (cb) cb.checked = on;
+}
+/** Подтверждение для доремастерных черт; resolve(true) — пользователь согласился. */
+function confirmLegacy(n) {
+    const dlg = $('#legacy-dialog');
+    $('#legacy-dialog-branch').textContent = NODES.get(n.kind === 'hub' ? n.id : n.theme)?.name || '';
+    dlg.showModal();
+    return new Promise((resolve) => dlg.addEventListener('close', () => resolve(dlg.returnValue === 'ok'), { once: true }));
+}
 
 const isGranted = (n) => n.kind === 'root';
 /** Узел даётся другим выбором (например, «Фамильяр» — диссертацией). */
@@ -210,6 +231,14 @@ function toggle(n) {
     }
     if (grantedBy(n)) {
         toast(`«${n.name}» уже даёт «${grantedBy(n).name}» — ячейка черты не тратится`);
+        return;
+    }
+    if (!state.chosen.has(n.id) && isGated(n)) {
+        confirmLegacy(n).then((ok) => {
+            if (!ok) return;
+            setLegacyOn(true);
+            toggle(n);
+        });
         return;
     }
     if (state.chosen.has(n.id)) {
@@ -708,14 +737,18 @@ function render() {
             || (!state.showUnholy && isUnholy(n) && !on);
         const match = searchQ && [n.name, n.nameEn, ...otherNames(n).map((x) => x[1])]
             .some((v) => (v || '').toLowerCase().includes(searchQ));
-        const dim = (searchQ && !match) || (state.onlyAvailable && isChoice(n) && !on && !avail);
+        const shapeMatch = state.spellshape && n.kind === 'feat' && !!n.spellshape;
+        const dim = (searchQ && !match) || (state.onlyAvailable && isChoice(n) && !on && !avail)
+            || (state.spellshape && !shapeMatch && n.kind !== 'root');
         el.classList.toggle('on', on);
         el.classList.toggle('avail', avail);
         el.classList.toggle('locked', isChoice(n) && !on && !avail);
         el.classList.toggle('over-level', isChoice(n) && n.level > state.level);
         el.classList.toggle('filtered', hiddenByFilter);
         el.classList.toggle('dim', !!dim);
-        el.classList.toggle('match', !!match);
+        el.classList.toggle('match', !!match || shapeMatch);
+        el.classList.toggle('gated', isLegacyBranch(n) && !state.legacyOn && !on);
+        el.classList.toggle('legacy-branch', isLegacyBranch(n));
         el.classList.toggle('in-path', !!pathIds && pathIds.has(n.id));
     }
     const raised = [];
@@ -728,13 +761,14 @@ function render() {
         const avail = fromOn && !toOn && toEl.classList.contains('avail');
         const inPath = !!pathIds && pathIds.has(e.from) && pathIds.has(e.to);
         const filtered = nodeEls.get(e.from).classList.contains('filtered') || toEl.classList.contains('filtered');
-        const dim = !!searchQ && !toEl.classList.contains('match');
+        const dim = (!!searchQ || state.spellshape) && !toEl.classList.contains('match');
         for (const g of gs) {
             g.classList.toggle('on', on);
             g.classList.toggle('avail', avail);
             g.classList.toggle('in-path', inPath);
             g.classList.toggle('filtered', filtered);
             g.classList.toggle('dim', dim);
+            g.classList.toggle('legacy-branch', toEl.classList.contains('legacy-branch'));
         }
         // на общем стволе подсвеченная связь должна лежать поверх обычных
         const rank = inPath ? 3 : on ? 2 : avail ? 1 : 0;
@@ -1279,6 +1313,9 @@ $('#search').addEventListener('keydown', (ev) => {
 $('#f-common').addEventListener('change', (ev) => { state.onlyCommon = ev.target.checked; render(); });
 $('#f-unholy').addEventListener('change', (ev) => { state.showUnholy = ev.target.checked; render(); });
 $('#f-avail').addEventListener('change', (ev) => { state.onlyAvailable = ev.target.checked; render(); });
+$('#f-spellshape').addEventListener('change', (ev) => { state.spellshape = ev.target.checked; render(); });
+$('#f-legacy').checked = state.legacyOn;
+$('#f-legacy').addEventListener('change', (ev) => { setLegacyOn(ev.target.checked); render(); refreshDetails(); });
 function resetBuild() {
     const before = encodeBuild();
     state.chosen.clear();

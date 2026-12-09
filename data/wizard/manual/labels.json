@@ -55,33 +55,37 @@
         "name": "Arcane Thesis",
         "hint": "Pick one thesis."
       },
-      "theme-metamagic": {
-        "name": "Spellshape",
-        "html": "Feats with the spellshape trait: they alter the next spell you cast — its range, area, damage or how noticeable it is."
-      },
-      "theme-battle": {
-        "name": "Counterspell & Defense",
-        "html": "Counterspelling, protective arrays and the senses and reflexes a wizard relies on in a fight."
-      },
-      "theme-book": {
-        "name": "Spellbook & Slots",
-        "html": "Your spellbook, cantrips, scrolls and the way you prepare and recover spell slots."
-      },
-      "theme-bond": {
-        "name": "Arcane Bond & School",
-        "html": "Your bonded item, school spells and focus points. Every wizard has an arcane bond from 1st level."
-      },
       "theme-mind": {
-        "name": "Illusion & Influence",
-        "html": "Illusions, words and performances that bend the minds of others."
+        "name": "Mentalism",
+        "html": "Illusions, invisibility and influence: spells that go unnoticed and minds that bend."
       },
       "theme-necro": {
-        "name": "Undeath",
-        "html": "Uncommon feats for those who create or control undead (Book of the Dead)."
+        "name": "Necromancy",
+        "html": "Legacy (pre-Remaster) feats for those who create or control undead (Book of the Dead)."
       },
       "theme-familiar": {
         "name": "Familiar",
         "html": "Your familiar and its growth. The Improved Familiar Attunement thesis also grants the Familiar feat."
+      },
+      "theme-destruction": {
+        "name": "Destruction",
+        "html": "Raw damage and the spellshapes that widen, extend and sharpen your offensive spells."
+      },
+      "theme-defense": {
+        "name": "Protection",
+        "html": "Counterspells, wards and magical senses that keep the wizard alive."
+      },
+      "theme-transgression": {
+        "name": "Translocation",
+        "html": "Teleportation, displacement and control over where things — and spells — end up."
+      },
+      "theme-grimoire": {
+        "name": "Grimoire",
+        "html": "Your spellbook and prepared spells: extra slots, scrolls, re-preparing and reshaping what you have prepared."
+      },
+      "theme-focus": {
+        "name": "Focus & Bond",
+        "html": "Your bonded item, school spells and focus points. Every wizard has an arcane bond from 1st level."
       }
     },
     "pf2ru": {
@@ -96,26 +100,29 @@
         "name": "Магическая диссертация",
         "hint": "Выберите одну диссертацию."
       },
-      "theme-metamagic": {
-        "name": "Метамагия"
-      },
-      "theme-battle": {
-        "name": "Контрзаклинания и защита"
-      },
-      "theme-book": {
-        "name": "Книга и ячейки"
-      },
-      "theme-bond": {
-        "name": "Мистическая связь и школа"
-      },
       "theme-mind": {
-        "name": "Иллюзии и влияние"
+        "name": "Ментализм"
       },
       "theme-necro": {
-        "name": "Нежить"
+        "name": "Некромантия"
       },
       "theme-familiar": {
         "name": "Фамильяр"
+      },
+      "theme-destruction": {
+        "name": "Разрушение"
+      },
+      "theme-defense": {
+        "name": "Защита"
+      },
+      "theme-transgression": {
+        "name": "Трансгрессия"
+      },
+      "theme-grimoire": {
+        "name": "Гримуар"
+      },
+      "theme-focus": {
+        "name": "Фокусировка"
       }
     },
     "doc": {
@@ -130,26 +137,29 @@
         "name": "Диссертация",
         "hint": "Выберите одну диссертацию."
       },
-      "theme-metamagic": {
-        "name": "Формы заклинаний"
-      },
-      "theme-battle": {
-        "name": "Контрзаклинания и защита"
-      },
-      "theme-book": {
-        "name": "Книга и слоты"
-      },
-      "theme-bond": {
-        "name": "Арканная связь и школа"
-      },
       "theme-mind": {
-        "name": "Иллюзии и влияние"
+        "name": "Ментализм"
       },
       "theme-necro": {
-        "name": "Нежить"
+        "name": "Некромантия"
       },
       "theme-familiar": {
         "name": "Фамильяр"
+      },
+      "theme-destruction": {
+        "name": "Разрушение"
+      },
+      "theme-defense": {
+        "name": "Защита"
+      },
+      "theme-transgression": {
+        "name": "Трансгрессия"
+      },
+      "theme-grimoire": {
+        "name": "Гримуар"
+      },
+      "theme-focus": {
+        "name": "Фокусировка"
       }
     }
   },

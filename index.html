@@ -69,6 +69,8 @@
                     <label data-filter="uncommon"><input type="checkbox" id="f-common"> только обычные</label>
                     <label data-filter="unholy"><input type="checkbox" id="f-unholy" checked> нечестивые</label>
                     <label><input type="checkbox" id="f-avail"> только доступные</label>
+                    <label data-filter="spellshape"><input type="checkbox" id="f-spellshape"> выделить формы заклинаний</label>
+                    <label data-filter="legacy"><input type="checkbox" id="f-legacy"> доремастерные черты</label>
                 </div>
             </section>
         </div>
@@ -83,6 +85,18 @@
     <!-- Всплывающая подсказка -->
     <div id="tooltip" class="tooltip hidden" role="tooltip"></div>
     <div id="toast" class="toast hidden"></div>
+    <!-- Подтверждение: доремастерная ветка (meta.legacyThemes) -->
+    <dialog id="legacy-dialog" class="frame">
+        <form method="dialog">
+            <h3>Доремастерные черты</h3>
+            <p>Ветка «<span id="legacy-dialog-branch"></span>» собрана из черт, изданных до ремастера (Legacy). В текущих правилах их не убрали, но они могут не сочетаться с правилами ремастера — согласуйте их с мастером.</p>
+            <p class="muted small">Разрешение запоминается; отключить его можно галочкой «доремастерные черты» в фильтрах.</p>
+            <div class="dialog-actions">
+                <button value="cancel" class="btn">Отмена</button>
+                <button value="ok" class="btn btn-primary">Понимаю, разблокировать</button>
+            </div>
+        </form>
+    </dialog>
     <!-- Компактная легенда: состояния узлов и виды связей -->
     <details id="map-legend" class="frame" open>
         <summary>Легенда</summary>
@@ -118,6 +132,8 @@
                 var langs = (window.CLASS_DATA && window.CLASS_DATA.meta.langs) || [];
                 langs.forEach(function (l) { load(dir + 'text-' + l.id + '.js'); });
                 load('app.js');
+                // ?dev — выбор иконок узлов (dev/image-picker.js, нужен node tools/serve.mjs)
+                if (new URLSearchParams(location.search).has('dev')) load('dev/image-picker.js');
             });
         })();
     </script>

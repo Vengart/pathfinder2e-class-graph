@@ -58,6 +58,7 @@ export function computeTreeLayout(nodes, edges, { log = false, themeOrder = THEM
     const half = G.STEP / 2;
     const setPos = (id, x, y) => { const n = byId.get(id); n.x = Math.round(x); n.y = Math.round(y); };
     const paths = new Map(); // "from>to" → точки ломаной
+    const routeInfo = new Map(); // "from>to" → { start, sx, cx, from, to } — для упрощения ломаных (simplifyRoutes)
 
     // ---------- строки: одна на уровень ----------
     // Дорожки раздаются по общему порядку уровней (row); при расстановке каждая половина дерева
@@ -215,16 +216,21 @@ export function computeTreeLayout(nodes, edges, { log = false, themeOrder = THEM
                 return !((a[0] === p[0] && p[0] === b[0]) || (a[1] === p[1] && p[1] === b[1]));
             });
         };
+        const info = (key, start, spineB, c) => routeInfo.set(key, {
+            start, sx: bX(sideOf.get(c), spineB), cx: bX(sideOf.get(c), lane.get(c)), from: key.split('>')[0], to: c,
+        });
         const walk = (pid) => {
             const p = byId.get(pid), spineB = spineOf.get(pid);
             for (const c of kids.get(pid)) {
                 const sx = bX(sideOf.get(c), spineB);
+                info(`${pid}>${c}`, [[p.x, p.y], [sx, p.y]], spineB, c);
                 paths.set(`${pid}>${c}`, route([[p.x, p.y], [sx, p.y]], spineB, c));
                 if (kids.get(c).length) walk(c);
             }
         };
         for (const sd of [-1, 1]) {
             for (const id of col.sides[sd]) {
+                info(`${col.hub}>${id}`, [[hx, hy]], 0, id);
                 paths.set(`${col.hub}>${id}`, route([[hx, hy]], 0, id));
                 if (kids.get(id).length) walk(id);
             }
@@ -243,6 +249,8 @@ export function computeTreeLayout(nodes, edges, { log = false, themeOrder = THEM
         });
     }
     }
+
+    simplifyRoutes(byId, paths, routeInfo);
 
     // связи: основные — по ломаным дерева; дополнительные (вторая черта-критерий,
     // например «любая клятва») на холсте не рисуются — они есть в подсказке
@@ -271,6 +279,118 @@ export function computeTreeLayout(nodes, edges, { log = false, themeOrder = THEM
         `высота ${Math.round(bounds.maxY - bounds.minY)}px; наложений узлов ${stats.overlaps}, ` +
         `задетых подписей ${stats.captions}, пересечений связей ${stats.crossings}`);
     return { stats, bounds, grid: { halves: gridHalves } };
+}
+
+// ---------- упрощение ломаных ----------
+// Базовая раскладка ведёт связь к дальней дорожке по рельсу над строкой черты — даже когда хватило бы
+// одного поворота (прямо по строке) или рельса с другой стороны строки (ближе к стволу, без петли
+// «через верх»). Здесь для каждой связи пробуются варианты:
+//   • один поворот: по стволу до строки черты и прямо к ней;
+//   • рельс выше строки (между узлами и подписями соседней строки) или ниже (под подписями строки);
+// и берётся тот, у которого меньше поворотов, затем — короче. Вариант годится, только если он не задевает
+// чужие узлы и подписи и не пересекает и не касается чужих связей (общий ствол братьев — можно).
+
+const RAIL_UP = G.RAIL;
+const RAIL_DOWN = Math.round((G.SIZE.feat / 2 + G.CAPTION_GAP + G.CAPTION.feat.lines * G.CAPTION.feat.fs * 1.15 + G.ROW - G.SIZE.feat / 2) / 2);
+
+function clean(pts) {
+    const out = [];
+    for (const p of pts) {
+        const q = out[out.length - 1];
+        if (q && q[0] === p[0] && q[1] === p[1]) continue;
+        out.push(p);
+    }
+    return out.filter((p, i) => {
+        if (i === 0 || i === out.length - 1) return true;
+        const a = out[i - 1], b = out[i + 1];
+        return !((a[0] === p[0] && p[0] === b[0]) || (a[1] === p[1] && p[1] === b[1]));
+    });
+}
+const pathLen = (pts) => pts.slice(1).reduce((sum, p, i) => sum + Math.abs(p[0] - pts[i][0]) + Math.abs(p[1] - pts[i][1]), 0);
+
+function simplifyRoutes(byId, paths, routeInfo) {
+    const placed = [...byId.values()].filter((n) => n.x !== undefined && (n.kind === 'feat' || n.kind === 'hub' || n.kind === 'root'));
+    const radius = (n) => (G.SIZE[n.kind] || G.SIZE.feat) / 2 + 6;
+    const capRect = (n) => {
+        if (n.kind === 'root') return null;
+        const c = captionBox(n), r = (G.SIZE[n.kind] || G.SIZE.feat) / 2;
+        if (n.kind === 'hub') { const left = n.x + r + G.CAPTION_GAP; return [left - 2, n.y - c.h / 2 - 2, left + c.w + 2, n.y + c.h / 2 + 2]; }
+        const top = n.y + r + G.CAPTION_GAP;
+        return [n.x - c.w / 2 - 2, top - 2, n.x + c.w / 2 + 2, top + c.h + 2];
+    };
+    const caps = placed.map(capRect).filter(Boolean);
+    const segsOf = (pts) => pts.slice(1).map((b, i) => [pts[i], b]);
+    const inCircle = (pt, n) => n && Math.hypot(pt[0] - n.x, pt[1] - n.y) <= radius(n);
+    /** Пересечение/касание двух осевых отрезков: точка или null; для наложения на одной прямой — 'overlap'. */
+    function meet([a, b], [c, d]) {
+        const ah = a[1] === b[1], ch = c[1] === d[1];
+        const [ax0, ax1] = [Math.min(a[0], b[0]), Math.max(a[0], b[0])], [ay0, ay1] = [Math.min(a[1], b[1]), Math.max(a[1], b[1])];
+        const [cx0, cx1] = [Math.min(c[0], d[0]), Math.max(c[0], d[0])], [cy0, cy1] = [Math.min(c[1], d[1]), Math.max(c[1], d[1])];
+        if (ah === ch) {
+            if (ah && a[1] === c[1] && Math.min(ax1, cx1) - Math.max(ax0, cx0) > 0) return 'overlap';
+            if (!ah && a[0] === c[0] && Math.min(ay1, cy1) - Math.max(ay0, cy0) > 0) return 'overlap';
+            if (ah ? a[1] === c[1] : a[0] === c[0]) {   // касание концами на одной прямой
+                const touch = [a, b].find((p) => (p[0] === c[0] && p[1] === c[1]) || (p[0] === d[0] && p[1] === d[1]));
+                return touch || null;
+            }
+            return null;
+        }
+        const [h, v] = ah ? [[a, b], [c, d]] : [[c, d], [a, b]];
+        const x = v[0][0], y = h[0][1];
+        const hx0 = Math.min(h[0][0], h[1][0]), hx1 = Math.max(h[0][0], h[1][0]);
+        const vy0 = Math.min(v[0][1], v[1][1]), vy1 = Math.max(v[0][1], v[1][1]);
+        return x >= hx0 && x <= hx1 && y >= vy0 && y <= vy1 ? [x, y] : null;
+    }
+    function ok(key, pts) {
+        const me = routeInfo.get(key), from = byId.get(me.from), to = byId.get(me.to);
+        const own = segsOf(pts).slice(me.start.length - 1);   // общий с братьями начальный отрезок уже проверен
+        for (const [a, b] of own) {
+            for (const n of placed) {
+                if (n === from || n === to) continue;
+                // расстояние от центра узла до осевого отрезка
+                const px = Math.max(Math.min(a[0], b[0]), Math.min(n.x, Math.max(a[0], b[0])));
+                const py = Math.max(Math.min(a[1], b[1]), Math.min(n.y, Math.max(a[1], b[1])));
+                if (Math.hypot(n.x - px, n.y - py) < radius(n)) return false;
+            }
+            for (const [x0, y0, x1, y1] of caps) {
+                if (Math.max(a[0], b[0]) > x0 && Math.min(a[0], b[0]) < x1 && Math.max(a[1], b[1]) > y0 && Math.min(a[1], b[1]) < y1) return false;
+            }
+        }
+        for (const [k, other] of paths) {
+            if (k === key) continue;
+            const oi = routeInfo.get(k);
+            const sibling = oi && oi.from === me.from;
+            const oFrom = byId.get(k.split('>')[0]), oTo = byId.get(k.split('>')[1]);
+            for (const s1 of own) for (const s2 of segsOf(other)) {
+                const m = meet(s1, s2);
+                if (!m) continue;
+                if (m === 'overlap') {
+                    // братья делят ствол — вертикаль у spine
+                    if (sibling && s1[0][0] === me.sx && s1[1][0] === me.sx) continue;
+                    return false;
+                }
+                if (inCircle(m, from) || inCircle(m, to) || inCircle(m, oFrom) || inCircle(m, oTo)) continue;
+                if (sibling && m[0] === me.sx) continue;   // ответвление от общего ствола
+                return false;
+            }
+        }
+        return true;
+    }
+    const score = (pts) => pts.length * 1e6 + pathLen(pts);
+    for (let pass = 0; pass < 2; pass++) {
+        for (const [key, info] of routeInfo) {
+            const n = byId.get(info.to);
+            const { start, sx, cx } = info;
+            const cands = [clean([...start, [sx, n.y], [n.x, n.y]])];
+            if (cx !== sx) for (const ry of [n.y - RAIL_UP, n.y + RAIL_DOWN]) cands.push(clean([...start, [sx, ry], [cx, ry], [cx, n.y], [n.x, n.y]]));
+            let best = paths.get(key);
+            for (const c of cands.sort((p, q) => score(p) - score(q))) {
+                if (score(c) >= score(best)) break;
+                if (ok(key, c)) { best = c; break; }
+            }
+            paths.set(key, best);
+        }
+    }
 }
 
 // ---------- проверка результата ----------

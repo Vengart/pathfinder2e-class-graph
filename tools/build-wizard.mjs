@@ -31,13 +31,11 @@ const THESIS_FAMILIAR = rules.thesisFamiliar;
 
 const THEMES = rules.themes.map((id) => ({ id, name: LA[id].name, html: LA[id].html, image: images.nodes[id] }));
 const THEME_ORDER = rules.themes;
-/** Тема черты по названию; остальные черты с дескриптором spellshape → «Spellshape». */
+/** Тема (ветка) черты — по английскому названию; черта без темы попадает в предупреждения сборки. */
 const THEME_BY_NAME = rules.themeByName;
-function themeOf(f) {
-    if (THEME_BY_NAME[f.nameEn]) return THEME_BY_NAME[f.nameEn];
-    if (f.traits.some((t) => t.slug === 'spellshape' || t.slug === 'metamagic')) return 'theme-metamagic';
-    return null;
-}
+const themeOf = (f) => THEME_BY_NAME[f.nameEn] || null;
+/** Формы заклинаний (spellshape, до ремастера — metamagic): отдельный фильтр в сайдбаре. */
+const isSpellshape = (f) => f.traits.some((t) => t.slug === 'spellshape' || t.slug === 'metamagic');
 /** Иконки — из BG3 wiki (images/wizard/). Черта без иконки получает иконку своей темы. */
 const FEAT_IMAGES = images.feats;
 const THEME_IMAGE = Object.fromEntries(THEMES.map((t) => [t.id, t.image]));
@@ -56,7 +54,7 @@ const cardId = (prefix, slug) => `${prefix}-${slug.replace(/^school-of-(the-)?/,
 export function buildWizardGraph(raw) {
     const nodes = [];
     const warnings = [];
-    const add = (n) => { nodes.push({ image: null, ...n }); return n; };
+    const add = (n) => { nodes.push({ image: images.nodes[n.id] || null, ...n }); return n; };
 
     add({
         id: 'root', kind: 'root', name: LA.root.name, nameEn: 'Wizard', level: 0, image: images.nodes.root,
@@ -109,7 +107,7 @@ export function buildWizardGraph(raw) {
         add({
             id: `feat-${f.id}`, kind: 'feat', name: f.name, nameEn: f.nameEn, level: f.level, url: f.url,
             actions: f.actions, traits: f.traits.filter((t) => t.slug !== 'wizard'), rarity: f.rarity,
-            legacy: f.legacy, source: f.source,
+            legacy: f.legacy, source: f.source, ...(isSpellshape(f) ? { spellshape: true } : {}),
             prereqText: f.prerequisitesText, prereqHtml: f.prerequisitesHtml,
             fields: f.fields, html: f.html, requires, forbids,
             image: FEAT_IMAGES[f.nameEn] || null,
@@ -158,6 +156,7 @@ export function buildWizardGraph(raw) {
             bonusSlots: rules.bonusSlots,
             cardGroups: rules.cardGroups,
             filters: rules.filters,
+            legacyThemes: rules.legacyThemes || [],
             legend: rules.legend,
             updateCmd: 'node tools/fetch-wizard-aon.mjs',
             geometry: GEOMETRY, layout: layout.stats, bounds: layout.bounds, grid: layout.grid,

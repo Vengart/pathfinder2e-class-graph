@@ -869,7 +869,7 @@ h2 {
 }
 .nav-item:hover { background: var(--c-surface-hi); }
 .nav-name { flex: 1; min-width: 0; }
-.nav-icon { flex: none; width: 20px; height: 20px; border-radius: var(--r-round); background: var(--c-bg-deep) center / cover no-repeat; }
+.nav-icon { flex: none; width: 32px; height: 32px; border-radius: var(--r-round); background: var(--c-bg-deep) center / contain no-repeat; }
 .nav-item .badge { position: static; flex: none; width: 10px; height: 10px; border: 0; }
 .nav-item.on { border-left-color: var(--c-accent); background: var(--c-accent-bg); color: var(--c-accent); font-weight: 600; }
 .nav-item.locked { color: var(--c-text-2); }
@@ -1231,3 +1231,24 @@ input[type=search]:focus { outline: none; border-color: var(--bronze-hi); box-sh
 
 /* у класса без переводов уровень и кнопки — к правому краю */
 .lang-switch[hidden] + .hdr-actions { margin-left: auto; }
+
+/* ---------- доремастерные ветки (meta.legacyThemes): пунктир; закрыты, пока не подтверждено ---------- */
+.node.legacy-branch { border-style: dashed; }
+.node.gated { --ring: var(--c-muted); }
+.node.gated .art { opacity: var(--locked-art-opacity); filter: grayscale(0.6); }
+.edge.legacy-branch .edge-core { stroke-dasharray: 4 5; }
+
+#legacy-dialog {
+    max-width: min(440px, calc(100vw - 32px));
+    padding: var(--sp-4, 16px);
+    color: var(--c-text);
+    background: var(--c-surface);
+    border: 1px solid var(--c-border-hi);
+    border-radius: var(--r-sm);
+}
+#legacy-dialog::backdrop { background: rgb(0 0 0 / 0.55); }
+#legacy-dialog h3 { margin: 0 0 var(--sp-2, 8px); color: var(--c-accent); }
+#legacy-dialog p { margin: 0 0 var(--sp-2, 8px); line-height: 1.45; }
+.dialog-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: var(--sp-2, 8px); margin-top: var(--sp-3, 12px); }
+.btn-primary { background: var(--c-accent); border-color: var(--c-accent); color: var(--c-on-accent); }
+.btn-primary:hover { background: var(--c-accent-hi); border-color: var(--c-accent-hi); }

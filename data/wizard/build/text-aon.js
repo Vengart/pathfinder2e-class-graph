@@ -185,29 +185,33 @@
   "url": "https://2e.aonprd.com/ArcaneThesis.aspx?ID=10",
   "source": "Player Core"
  },
- "theme-metamagic": {
-  "name": "Spellshape",
-  "html": "Feats with the spellshape trait: they alter the next spell you cast — its range, area, damage or how noticeable it is."
+ "theme-destruction": {
+  "name": "Destruction",
+  "html": "Raw damage and the spellshapes that widen, extend and sharpen your offensive spells."
  },
- "theme-battle": {
-  "name": "Counterspell & Defense",
-  "html": "Counterspelling, protective arrays and the senses and reflexes a wizard relies on in a fight."
+ "theme-defense": {
+  "name": "Protection",
+  "html": "Counterspells, wards and magical senses that keep the wizard alive."
  },
- "theme-book": {
-  "name": "Spellbook & Slots",
-  "html": "Your spellbook, cantrips, scrolls and the way you prepare and recover spell slots."
+ "theme-transgression": {
+  "name": "Translocation",
+  "html": "Teleportation, displacement and control over where things — and spells — end up."
  },
- "theme-bond": {
-  "name": "Arcane Bond & School",
+ "theme-grimoire": {
+  "name": "Grimoire",
+  "html": "Your spellbook and prepared spells: extra slots, scrolls, re-preparing and reshaping what you have prepared."
+ },
+ "theme-focus": {
+  "name": "Focus & Bond",
   "html": "Your bonded item, school spells and focus points. Every wizard has an arcane bond from 1st level."
  },
  "theme-mind": {
-  "name": "Illusion & Influence",
-  "html": "Illusions, words and performances that bend the minds of others."
+  "name": "Mentalism",
+  "html": "Illusions, invisibility and influence: spells that go unnoticed and minds that bend."
  },
  "theme-necro": {
-  "name": "Undeath",
-  "html": "Uncommon feats for those who create or control undead (Book of the Dead)."
+  "name": "Necromancy",
+  "html": "Legacy (pre-Remaster) feats for those who create or control undead (Book of the Dead)."
  },
  "theme-familiar": {
   "name": "Familiar",

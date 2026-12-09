@@ -73,7 +73,8 @@
         "properties": { "id": { "$ref": "#/definitions/nodeId" }, "level": { "type": "integer", "minimum": 1 } }
       }
     },
-    "filters": { "type": "array", "items": { "enum": ["uncommon", "unholy"] } },
+    "filters": { "type": "array", "items": { "enum": ["uncommon", "unholy", "legacy", "spellshape"] } },
+    "legacyThemes": { "type": "array", "description": "ветки доремастерных черт: видны всегда, брать — после подтверждения", "items": { "type": "string" } },
     "legend": { "type": "array", "items": { "enum": ["sanct", "card"] } },
 
     "causeSanct": {
