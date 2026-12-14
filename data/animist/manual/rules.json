@@ -1,0 +1,126 @@
+{
+  "$schema": "../../schema/rules.schema.json",
+  "class": {
+    "id": "animist",
+    "gen": "анимиста",
+    "featLevels": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20
+    ],
+    "maxLevel": 20
+  },
+  "aon": {
+    "classId": 64,
+    "className": "Animist",
+    "trait": "Animist",
+    "features": [
+      "Apparition Attunement",
+      "Animist Spellcasting",
+      "Apparition Spellcasting",
+      "Vessel Spells",
+      "Third Apparition",
+      "Expert Protections",
+      "Master of Mind and Spirit",
+      "Fourth Apparition",
+      "Supreme Incarnation"
+    ],
+    "subclass": {
+      "category": "practice",
+      "feature": "Animistic Practice",
+      "group": "group-practice",
+      "prefix": "practice",
+      "prereqSuffix": " practice"
+    },
+    "cards": [
+      {
+        "category": "apparition",
+        "prefix": "apparition",
+        "group": "group-apparition",
+        "feature": "Apparition Attunement"
+      }
+    ]
+  },
+  "themes": [
+    "theme-apparition",
+    "theme-wandering",
+    "theme-spells"
+  ],
+  "themeByName": {
+    "Relinquish Control": "theme-apparition",
+    "Circle of Spirits": "theme-apparition",
+    "Apparition Sense": "theme-apparition",
+    "Apparition's Enhancement": "theme-apparition",
+    "Apparition Stabilization": "theme-apparition",
+    "Instinctive Maneuvers": "theme-apparition",
+    "Spirit Walk": "theme-apparition",
+    "Fly on Shadowed Wings": "theme-apparition",
+    "Apparition Cloud": "theme-apparition",
+    "Monstrous Inclinations": "theme-apparition",
+    "Spirit's Sacrifice": "theme-apparition",
+    "Eternal Guide": "theme-apparition",
+    "Cycle of Souls": "theme-apparition",
+    "Cardinal Guardians": "theme-apparition",
+    "Banish Falsehoods of Flesh": "theme-apparition",
+    "Grudge Strike": "theme-wandering",
+    "Medium's Awareness": "theme-wandering",
+    "Roaring Heart": "theme-wandering",
+    "Blazing Spirit": "theme-wandering",
+    "Shadows Within Shadows": "theme-wandering",
+    "Whisper of Warning": "theme-wandering",
+    "Forest's Heart": "theme-wandering",
+    "Jester's Gambol": "theme-wandering",
+    "Spiritual Spellshape Stance": "theme-wandering",
+    "Channeler's Stance": "theme-wandering",
+    "Channeled Protection": "theme-wandering",
+    "Spirit Familiar (Animist)": "theme-spells",
+    "Enhanced Familiar": "theme-spells",
+    "Incredible Familiar (Animist)": "theme-spells",
+    "Grasping Spirits Spell": "theme-spells",
+    "Spiritual Expansion Spell": "theme-spells",
+    "Conceal Spell": "theme-spells",
+    "Apparition's Reflection": "theme-spells",
+    "Apparition's Quickening": "theme-spells",
+    "Embodiment Of The Balance": "theme-spells",
+    "Echoing Channel": "theme-spells",
+    "True Channel Spell": "theme-spells",
+    "Walk the Wilds": "theme-spells",
+    "Wind Seeker": "theme-spells"
+  },
+  "overrides": {},
+  "prereqAlias": {},
+  "passivePrereq": [
+    "^(trained|expert|master|legendary) in ",
+    "^a familiar",
+    "at least one animist stance$"
+  ],
+  "outsideFeats": [],
+  "excludeFeats": [],
+  "cardGroups": [
+    {
+      "id": "group-practice",
+      "compact": true
+    },
+    {
+      "id": "group-apparition",
+      "multi": true,
+      "limit": 2,
+      "levelLimits": {
+        "7": 3,
+        "15": 4
+      },
+      "compact": true
+    }
+  ],
+  "filters": [
+    "uncommon"
+  ],
+  "legend": []
+}

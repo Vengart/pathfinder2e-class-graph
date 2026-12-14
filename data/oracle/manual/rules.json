@@ -1,0 +1,153 @@
+{
+  "$schema": "../../schema/rules.schema.json",
+  "class": {
+    "id": "oracle",
+    "gen": "оракула",
+    "featLevels": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20
+    ],
+    "maxLevel": 20
+  },
+  "aon": {
+    "classId": 61,
+    "className": "Oracle",
+    "trait": "Oracle",
+    "features": [
+      "Oracle Spellcasting",
+      "Revelation Spells",
+      "Oracular Curse",
+      "Mysterious Resolve",
+      "Divine Access",
+      "Major Curse",
+      "Oracular Senses",
+      "Extreme Curse",
+      "Greater Mysterious Resolve",
+      "Oracular Clarity"
+    ],
+    "subclass": {
+      "category": "mystery",
+      "feature": "Mystery",
+      "group": "group-mystery",
+      "prefix": "mystery",
+      "prereqSuffix": " mystery"
+    }
+  },
+  "themes": [
+    "theme-curse",
+    "theme-revelation",
+    "theme-sight",
+    "theme-spellshape"
+  ],
+  "themeByName": {
+    "Foretell Harm": "theme-curse",
+    "Whispers of Weakness": "theme-curse",
+    "Trance of Celerity": "theme-curse",
+    "Nudge the Scales": "theme-curse",
+    "Oracular Warning": "theme-curse",
+    "Meddling Futures": "theme-curse",
+    "Knowledge of Shapes": "theme-curse",
+    "Thousand Visions": "theme-curse",
+    "Debilitating Dichotomy": "theme-curse",
+    "The Dead Walk": "theme-curse",
+    "On Borrowed Time": "theme-curse",
+    "Roll the Bones of Fate": "theme-curse",
+    "Trial by Skyfire": "theme-curse",
+    "Waters of Creation": "theme-curse",
+    "Conduit of Void and Vitality": "theme-curse",
+    "Mystery Conduit": "theme-curse",
+    "Forestall Curse": "theme-curse",
+    "Advanced Revelation": "theme-revelation",
+    "Greater Revelation": "theme-revelation",
+    "Revelation's Focus": "theme-revelation",
+    "Mysterious Repertoire": "theme-revelation",
+    "Diverse Mystery": "theme-revelation",
+    "Paradoxical Mystery": "theme-revelation",
+    "Blaze of Revelation": "theme-revelation",
+    "Divine Effusion": "theme-revelation",
+    "Oracular Providence": "theme-revelation",
+    "Gifted Power": "theme-revelation",
+    "Epiphany at the Crossroads": "theme-revelation",
+    "Domain Acumen": "theme-revelation",
+    "Domain Fluency": "theme-revelation",
+    "Glean Lore": "theme-sight",
+    "Divine Aegis": "theme-sight",
+    "Spiritual Sense": "theme-sight",
+    "Read Disaster": "theme-sight",
+    "Magic Sense": "theme-sight",
+    "Water Walker": "theme-sight",
+    "Lighter than Air": "theme-sight",
+    "Sacral Lord": "theme-sight",
+    "Sacral Monarch": "theme-sight",
+    "Prayer-Touched Weapon": "theme-sight",
+    "Undying Conviction": "theme-sight",
+    "Necromancer's Visage": "theme-sight",
+    "Sepulchral Sublimation": "theme-sight",
+    "Scapegoat Parallel Self": "theme-sight",
+    "Purifying Breeze": "theme-sight",
+    "Widen Spell": "theme-spellshape",
+    "Reach Spell": "theme-spellshape",
+    "Cantrip Expansion": "theme-spellshape",
+    "Bespell Strikes": "theme-spellshape",
+    "Detonating Spell": "theme-spellshape",
+    "Steady Spellcasting": "theme-spellshape",
+    "Surging Might": "theme-spellshape",
+    "Chaotic Spell": "theme-spellshape",
+    "Consecrate Spell": "theme-spellshape",
+    "Quickened Casting": "theme-spellshape",
+    "Portentous Spell": "theme-spellshape"
+  },
+  "overrides": {
+    "Knowledge of Shapes": {
+      "requires": [
+        [
+          "@Reach Spell",
+          "@Widen Spell"
+        ]
+      ]
+    },
+    "Trial by Skyfire": {
+      "requires": [
+        [
+          "mystery-cosmos",
+          "mystery-flames"
+        ]
+      ]
+    }
+  },
+  "prereqAlias": {},
+  "passivePrereq": [
+    "^(trained|expert|master|legendary) in ",
+    "^initial revelation spell$",
+    "^divine spells",
+    "^you follow a",
+    "^able to create or control undead",
+    "^any oracle mystery$",
+    "^oracular clarity$",
+    "^ability to cast focus spells",
+    "^(ability to |able to )?create or control undead",
+    "necromancer wizard$"
+  ],
+  "outsideFeats": [],
+  "excludeFeats": [
+    "Irezoko Tattoo"
+  ],
+  "cardGroups": [
+    {
+      "id": "group-mystery",
+      "compact": true
+    }
+  ],
+  "filters": [
+    "uncommon"
+  ],
+  "legend": []
+}

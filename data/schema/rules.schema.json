@@ -34,6 +34,11 @@
           "requires": { "type": "array", "items": { "type": "array", "items": { "type": "string" } }, "description": "[[A, B], [C]] — (A или B) и C" },
           "forbids": { "type": "array", "items": { "type": "string" } },
           "grantedBy": { "type": "array", "items": { "type": "string" } },
+          "levelWith": {
+            "type": "object", "required": ["id", "level"], "additionalProperties": false,
+            "description": "с этим выбором черту можно взять раньше (Magical Trickster у Eldritch Trickster — со 2 уровня)",
+            "properties": { "id": { "$ref": "#/definitions/nodeId" }, "level": { "type": "integer", "minimum": 1, "maximum": 20 } }
+          },
           "theme": { "$ref": "#/definitions/nodeId" }
         }
       }
@@ -52,7 +57,9 @@
           "compact": { "type": "boolean" },
           "noImages": { "type": "boolean" },
           "fromLevel": { "type": "integer", "minimum": 1 },
+          "showWith": { "$ref": "#/definitions/nodeId", "description": "группа видна только при этом выборе (традиция — у Eldritch Trickster)" },
           "limit": { "type": "integer", "minimum": 1 },
+          "levelLimits": { "type": "object", "additionalProperties": { "type": "integer", "minimum": 1 }, "description": "уровень → сколько можно взять с этого уровня (инструменты тауматурга: {\"5\": 2, \"15\": 3})" },
           "bonus": {
             "type": "object",
             "required": ["id", "add"],
@@ -100,7 +107,89 @@
     "outsideFeats": { "type": "array", "items": { "type": "string" }, "description": "волшебник: черты-критерии вне дерева" },
     "foundryNames": { "type": "object", "additionalProperties": { "type": "string" }, "description": "волшебник: название черты в Foundry VTT, если отличается от AoN (для экспорта)" },
     "extraFeats": { "type": "array", "items": { "type": "string" }, "description": "поборник: черты с AoN (английские названия), которых нет на pf2.ru, но они есть в другом переводе — добавляются в дерево" },
-    "excludeFeats": { "type": "array", "items": { "type": "string" }, "description": "волшебник: черты (английские названия), которые не входят в дерево" }
+    "excludeFeats": { "type": "array", "items": { "type": "string" }, "description": "волшебник: черты (английские названия), которые не входят в дерево" },
+    "aon": {
+      "type": "object",
+      "required": ["classId", "className", "trait", "features"],
+      "additionalProperties": false,
+      "description": "классы с AoN (tools/fetch-class-aon.mjs): что качать",
+      "properties": {
+        "classId": { "type": "integer", "minimum": 1, "description": "ID класса: 2e.aonprd.com/Classes.aspx?ID=…" },
+        "className": { "type": "string", "description": "английское название класса" },
+        "trait": { "type": "string", "description": "дескриптор черт класса на AoN (Fighter, Monk)" },
+        "features": { "type": "array", "items": { "type": "string" }, "description": "особенности класса для описания корня (английские названия на AoN)" },
+        "cards": {
+          "type": "array",
+          "description": "прочие выборы 1 уровня из одной особенности класса (у жреца — источник, освящение); черта требует карточку, если часть её критериев подходит под match",
+          "items": {
+            "type": "object",
+            "required": ["group"],
+            "additionalProperties": false,
+            "properties": {
+              "category": { "type": "string", "description": "карточки — записи этой категории AoN со своими описаниями (subconscious-mind, implement); вместо options" },
+              "levelByType": { "type": "object", "additionalProperties": { "type": "integer", "minimum": 1 }, "description": "уровень карточки по её типу на AoN (тактики: Expert — 7, Master — 15, Legendary — 19)" },
+              "traitRequires": { "type": "boolean", "description": "черта с признаком, совпадающим с карточкой (fire → element-fire), требует эту карточку — импульсы кинетика" },
+              "type": { "type": "string", "description": "только карточки категории этого типа на AoN (Exemplar Root Epithet)" },
+              "matchNames": { "type": "boolean", "description": "черта, в критериях которой названа карточка группы, требует её" },
+              "prefix": { "type": "string", "description": "с category: id карточки = <prefix>-<slug названия>" },
+              "feature": { "type": "string", "description": "особенность класса на AoN (из features) — описание карточек" },
+              "featureFrom": { "$ref": "#/definitions/nodeId", "description": "или описание — из другой карточки (racket-eldritch-trickster)" },
+              "group": { "$ref": "#/definitions/nodeId" },
+              "options": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": ["id", "name"],
+                  "additionalProperties": false,
+                  "properties": {
+                    "id": { "$ref": "#/definitions/nodeId" },
+                    "name": { "type": "string" },
+                    "match": { "type": "string", "description": "регулярное выражение по части критериев (без учёта регистра)" },
+                    "requires": { "type": "array", "items": { "$ref": "#/definitions/nodeId" }, "description": "карточку можно взять только при одном из этих выборов" },
+                    "feats": { "type": "array", "items": { "type": "string" }, "description": "черты с AoN, перечисляемые на карточке (посвящения архетипов)" },
+                    "sanct": { "enum": ["holy", "unholy"], "description": "освящение карточки (значок и фильтр нечестивого)" }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "choices": {
+          "type": "array",
+          "description": "особенность класса — выбор одной из черт (Voice of Nature: Animal Empathy или Plant Empathy); карточка даёт черту бесплатно",
+          "items": {
+            "type": "object",
+            "required": ["feature", "group", "prefix", "feats"],
+            "additionalProperties": false,
+            "properties": {
+              "feature": { "type": "string", "description": "особенность класса на AoN (из features)" },
+              "group": { "$ref": "#/definitions/nodeId" },
+              "prefix": { "type": "string", "pattern": "^[a-z]+$" },
+              "feats": { "type": "array", "items": { "type": "string" }, "description": "английские названия черт на выбор" }
+            }
+          }
+        },
+        "subclass": {
+          "type": "object",
+          "required": ["category", "feature", "group", "prefix", "prereqSuffix"],
+          "additionalProperties": false,
+          "description": "подкласс: карточки выбора (у магуса — гибридное учение)",
+          "properties": {
+            "category": { "type": "string", "description": "категория карточек в индексе AoN (hybrid-study)" },
+            "feature": { "type": "string", "description": "особенность класса с описанием выбора (Hybrid Study)" },
+            "group": { "$ref": "#/definitions/nodeId", "description": "id группы карточек (group-study)" },
+            "prefix": { "type": "string", "pattern": "^[a-z]+$", "description": "начало id карточек (study → study-inexorable-iron)" },
+            "prereqSuffix": { "type": "string", "description": "что идёт в критериях черты после названия карточки (« hybrid study»)" },
+            "grants": { "type": "object", "additionalProperties": { "type": "string" }, "description": "карточка → английское название черты, которую она даёт бесплатно (Animal → Animal Companion)" },
+            "grantLabel": { "type": "string", "description": "подпись строки о выданной черте на карточке (Druid Feat)" },
+            "anyTradition": { "type": "array", "items": { "type": "string" }, "description": "карточки, чья традиция выбирается позже (Draconic) — подходят под любое условие традиции" },
+            "traditionLabel": { "type": "string", "description": "строка описания карточки с её традицией (Spell List у покровителя ведьмы); «divine or occult patron» требует любую карточку этих традиций" },
+            "countsAs": { "type": "object", "additionalProperties": { "type": "array", "items": { "type": "string" } }, "description": "карточка → карточки-варианты, которые считаются ею (Leaf → Cultivation, Spore)" }
+          }
+        }
+      }
+    },
+    "prereqAlias": { "type": "object", "additionalProperties": { "type": "string" }, "description": "критерий-текст без ссылки (без учёта регистра) → английское название черты дерева" }
   },
   "definitions": {
     "nodeId": { "type": "string", "pattern": "^[a-z]+(-[a-z0-9]+)*$" }

@@ -1,0 +1,145 @@
+{
+  "$schema": "../../schema/rules.schema.json",
+  "class": {
+    "id": "investigator",
+    "gen": "сыщика",
+    "featLevels": [
+      1,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20
+    ],
+    "maxLevel": 20
+  },
+  "aon": {
+    "classId": 59,
+    "className": "Investigator",
+    "trait": "Investigator",
+    "features": [
+      "On the Case",
+      "Devise a Stratagem",
+      "Strategic Strike",
+      "Keen Recollection",
+      "Skillful Lessons",
+      "Vigilant Senses",
+      "Deductive Improvisation",
+      "Incredible Senses",
+      "Master Detective"
+    ],
+    "subclass": {
+      "category": "methodology",
+      "feature": "Methodology",
+      "group": "group-method",
+      "prefix": "method",
+      "prereqSuffix": " methodology",
+      "grantLabel": "Investigator Feat",
+      "grants": {
+        "Empiricism": "That's Odd"
+      }
+    }
+  },
+  "themes": [
+    "theme-stratagem",
+    "theme-case",
+    "theme-research",
+    "theme-method",
+    "theme-greenwatch"
+  ],
+  "themeByName": {
+    "Certain Strategem": "theme-stratagem",
+    "Shared Stratagem": "theme-stratagem",
+    "Didactic Strike": "theme-stratagem",
+    "Defensive Stratagem": "theme-stratagem",
+    "Strategic Assessment": "theme-stratagem",
+    "Strategic Bypass": "theme-stratagem",
+    "Ongoing Strategy": "theme-stratagem",
+    "Takedown Expert": "theme-stratagem",
+    "Athletic Strategist": "theme-stratagem",
+    "Exploit Blunder": "theme-stratagem",
+    "Just As Planned": "theme-stratagem",
+    "Trickster's Ace": "theme-stratagem",
+    "Foresee Danger": "theme-stratagem",
+    "Reason Rapidly": "theme-stratagem",
+    "Detective's Readiness": "theme-stratagem",
+    "Eliminate Red Herrings": "theme-case",
+    "That's Odd": "theme-case",
+    "Person of Interest": "theme-case",
+    "Suspect of Opportunity": "theme-case",
+    "Solid Lead": "theme-case",
+    "Ongoing Investigation": "theme-case",
+    "Connect the Dots": "theme-case",
+    "Clue Them All In": "theme-case",
+    "Lead Investigator": "theme-case",
+    "Just One More Thing": "theme-case",
+    "Whodunnit?": "theme-case",
+    "Everyone's a Suspect": "theme-case",
+    "Reconstruct The Scene": "theme-case",
+    "Read the Dust": "theme-case",
+    "Plot the Future": "theme-case",
+    "Deduce Habits": "theme-case",
+    "Flexible Studies": "theme-research",
+    "Known Weaknesses": "theme-research",
+    "Thorough Research": "theme-research",
+    "Just the Facts": "theme-research",
+    "Underworld Investigator": "theme-research",
+    "Predictive Purchase": "theme-research",
+    "Implausible Purchase": "theme-research",
+    "Undead Spotter": "theme-research",
+    "Trap Finder": "theme-research",
+    "Blind-Fight": "theme-research",
+    "Sense the Unseen": "theme-research",
+    "All the Time in the World": "theme-research",
+    "Personalized Poisoning": "theme-method",
+    "Alchemical Discoveries": "theme-method",
+    "Share Tincture": "theme-method",
+    "Lie Detector": "theme-method",
+    "Make 'em Sweat": "theme-method",
+    "Empiricist's Eye": "theme-method",
+    "Forensic Countermeasures": "theme-method",
+    "Scalpel's Point": "theme-method",
+    "Surgical Shock": "theme-method",
+    "Deadly Casework": "theme-method",
+    "Strategic Repose": "theme-method",
+    "Greenwatch Initiate": "theme-greenwatch",
+    "Defy Fey": "theme-greenwatch",
+    "Fey Tracker": "theme-greenwatch",
+    "Greenwatch Veteran": "theme-greenwatch",
+    "Unseen Passage": "theme-greenwatch",
+    "Greenwatcher": "theme-greenwatch"
+  },
+  "overrides": {
+    "Lie Detector": {
+      "requires": [
+        [
+          "method-empiricism",
+          "method-interrogation"
+        ]
+      ]
+    }
+  },
+  "prereqAlias": {},
+  "passivePrereq": [
+    "^(trained|expert|master|legendary) in ",
+    "^strategic strike$",
+    "^member of the red mantis"
+  ],
+  "outsideFeats": [],
+  "excludeFeats": [],
+  "cardGroups": [
+    {
+      "id": "group-method",
+      "compact": true
+    }
+  ],
+  "filters": [
+    "uncommon"
+  ],
+  "legend": []
+}

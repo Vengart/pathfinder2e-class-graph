@@ -1,0 +1,141 @@
+{
+  "$schema": "../../schema/labels.schema.json",
+  "langs": [
+    {
+      "id": "aon",
+      "label": "оригинал",
+      "title": "Оригинал (Archives of Nethys)",
+      "source": "Archives of Nethys",
+      "terms": {
+        "feat": "черта",
+        "feats": "черты",
+        "Feat": "Черта",
+        "Feats": "Черты",
+        "prereq": "Требования",
+        "fCommon": "только обычные (Common)",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить формы заклинаний (Spellshape)",
+        "fLegacy": "доремастерные черты (Legacy)",
+        "fUnholy": "нечестивые (Unholy)"
+      }
+    },
+    {
+      "id": "pf2ru",
+      "label": "pf2.ru",
+      "title": "Офф. перевод Hobby Games (pf2.ru)",
+      "source": "pf2.ru",
+      "terms": {
+        "feat": "черта",
+        "feats": "черты",
+        "Feat": "Черта",
+        "Feats": "Черты",
+        "prereq": "Критерии",
+        "fCommon": "только обычные",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить метамагию",
+        "fLegacy": "доремастерные черты",
+        "fUnholy": "нечестивые"
+      }
+    },
+    {
+      "id": "doc",
+      "label": "pf2e.ru",
+      "title": "Фан. перевод Юры и Дока (pf2e.ru)",
+      "source": "перевод Дока и Юры (Foundry)",
+      "terms": {
+        "feat": "способность",
+        "feats": "способности",
+        "Feat": "Способность",
+        "Feats": "Способности",
+        "prereq": "Предварительные условия",
+        "fCommon": "только обычные",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить формы заклинаний",
+        "fLegacy": "доремастерные способности",
+        "fUnholy": "нечестивые"
+      }
+    }
+  ],
+  "texts": {
+    "aon": {
+      "root": {
+        "name": "Investigator",
+        "html": "A detective who pursues leads and devises stratagems, striking with Intelligence instead of brawn. The methodology is chosen at 1st level (cards above the tree); some feats require a particular methodology."
+      },
+      "group-method": {
+        "name": "Methodology"
+      },
+      "theme-stratagem": {
+        "name": "Stratagems",
+        "html": "Devise a Stratagem and strategic strikes: planning the blow before it lands."
+      },
+      "theme-case": {
+        "name": "On the Case",
+        "html": "Pursuing leads, suspects and clues to the solution of the case."
+      },
+      "theme-research": {
+        "name": "Knowledge & Research",
+        "html": "Studies, research and preparation: known weaknesses, purchases planned in advance, eyes for the unseen."
+      },
+      "theme-method": {
+        "name": "Methodologies",
+        "html": "Feats of the methodologies: alchemy, empiricism, interrogation and forensic medicine."
+      },
+      "theme-greenwatch": {
+        "name": "Greenwatch",
+        "html": "Rare feats of the Greenwatch: tracking and defying the fey."
+      }
+    },
+    "pf2ru": {
+      "root": {
+        "name": "Сыщик"
+      },
+      "group-method": {
+        "name": "Методология"
+      },
+      "theme-stratagem": {
+        "name": "Стратагемы"
+      },
+      "theme-case": {
+        "name": "Расследование"
+      },
+      "theme-research": {
+        "name": "Знание и изыскания"
+      },
+      "theme-method": {
+        "name": "Методологии"
+      },
+      "theme-greenwatch": {
+        "name": "Зелёный дозор"
+      }
+    },
+    "doc": {
+      "root": {
+        "name": "Сыщик"
+      },
+      "group-method": {
+        "name": "Методология"
+      },
+      "theme-stratagem": {
+        "name": "Стратагемы"
+      },
+      "theme-case": {
+        "name": "Расследование"
+      },
+      "theme-research": {
+        "name": "Знание и изыскания"
+      },
+      "theme-method": {
+        "name": "Методологии"
+      },
+      "theme-greenwatch": {
+        "name": "Зелёный дозор"
+      }
+    }
+  },
+  "notes": {
+    "noRu": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys.",
+    "noDoc": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys.",
+    "ownEn": "Описание есть только в оригинале Archives of Nethys."
+  }
+}

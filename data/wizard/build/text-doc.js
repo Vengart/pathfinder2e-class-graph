@@ -1,4 +1,4 @@
-// Сгенерировано tools/build-wizard.mjs — не редактируйте вручную (правьте data/wizard/manual или source и пересоберите).
+// Сгенерировано tools/fetch-wizard-aon.mjs — не редактируйте вручную (правьте data/wizard/manual или source и пересоберите).
 (window.CLASS_TEXT = window.CLASS_TEXT || {})["doc"] = {
  "root": {
   "name": "Волшебник",
@@ -14,27 +14,24 @@
  },
  "school-red-mantis-magic-school": {
   "name": "Школа Красного Богомола",
-  "short": "Красного Богомола",
-  "html": "<p>While any thug can commit a murder, proper assassination requires finesse and guile. Deep within the Crimson Citadel, the Red Mantis assassins have developed a specific selection of spells they teach to all magically capable members. These spells complement the assassins’ clandestine and deadly methods.</p><p><b>Curriculum</b></p><ul><li>Cantrips:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1528\">Figment</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1546\">Gouging Claw</a></p><ul><li>1st:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1531\">Fleet Step</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1568\">Illusory Disguise</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1709\">Sure Strike</a></p><ul><li>2nd:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1577\">Invisibility</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1606\">Mist</a></p><ul><li>3rd:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1465\">Clairaudience</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1622\">Paralyze</a></p><ul><li>4th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1466\">Clairvoyance</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1724\">Translocate</a></p><ul><li>5th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1551\">Hallucination</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1570\">Illusory Scene</a></p><ul><li>6th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1605\">Mislead</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1630\">Phantasmal Calamity</a></p><ul><li>7th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1505\">Duplicate Foe</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1640\">Project Image</a></p><ul><li>8th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1490\">Disappearance</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1734\">Unrelenting Observation</a></p><ul><li>9th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1629\">Phantasmagoria</a></p><p><b>School Spells</b></p><ul><li>Initial: <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2130\">Debilitating Terror</a></li><li>Advanced: <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2131\">Shroud of the Mantis</a></li></ul>",
+  "short": "Школа Красного Богомола",
+  "html": "<p>Убийство может совершить любой головорез, но правильное убийство требует тонкости и хитрости. В глубинах Багровой Цитадели (Crimson Citadel), убийцы Красного Богомола разработали особый набор заклинаний, которым обучают всех способных к магии членов. Эти заклинания дополняют тайные и смертельные методы ассасинов.</p><p><b>Заклинания факультета</b></p><ul><li><b>Чары:</b> <i>Вымысел</i>, <i>Раздирающий коготь</i></li><li><b>1-й:</b> <i>Быстрый шаг</i>, <i>Верный удар</i>, <i>Иллюзорная маскировка</i></li><li><b>2-й:</b> <i>Невидимость</i>, <i>Туман</i></li><li><b>3-й:</b> <i>Паралич</i>, <i>Яснослышание</i></li><li><b>4-й:</b> <i>Смещение</i>, <i>Ясновидение</i></li><li><b>5-й:</b> <i>Галлюцинация</i>, <i>Иллюзорная сцена</i></li><li><b>6-й:</b> <i>Обманка</i>, <i>Призрачное бедствие</i></li><li><b>7-й:</b> <i>Копия врага</i>, <i>Проецирование образа</i></li><li><b>8-й:</b> <i>Исчезновение</i>, <i>Неутомимое наблюдение</i></li><li><b>9-й:</b> <i>Фантасмагория</i></li></ul><p><b>Заклинания школы:</b></p><ul><li><b>Начальное:</b> <i>Изнуряющий ужас</i></li><li><b>Продвинутое:</b> <i>Покров богомола</i></li></ul>",
   "url": "https://2e.aonprd.com/ArcaneSchools.aspx?ID=23",
-  "source": "Prey for Death",
-  "note": "В переводе Дока и Юры есть только название — описание из оригинала Archives of Nethys."
+  "source": "Prey for Death"
  },
  "school-ars-grammatica": {
   "name": "Школа искусства языкознания",
-  "short": "Искусства языкознания",
-  "html": "<p>Runes and wards, numbers and letters—they underpin all magic, making them the logical subject for a wizard who studies fundamental forces. Perhaps you studied at the Pathfinder Society's School of Spells or a similar institution, but whether you're lacing your words with magic to compel others, casting wards around your workshop, or destabilizing the very structure of an opponent's spells, you know this unassuming school carries elegant power.</p><p><b>Curriculum</b></p><ul><li>Cantrips:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1598\">Message</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1673\">Sigil</a></p><ul><li>1st:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1470\">Command</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1491\">Disguise Magic</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1657\">Runic Body</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1658\">Runic Weapon</a></p><ul><li>2nd:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1493\">Dispel Magic</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1723\">Translate</a></p><ul><li>3rd:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1516\">Enthrall</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1739\">Veil of Privacy</a></p><ul><li>4th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1494\">Dispelling Globe</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1693\">Suggestion</a></p><ul><li>5th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1665\">Sending</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1728\">Truespeech</a></p><ul><li>6th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1650\">Repulsion</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1683\">Spellwrack</a></p><ul><li>7th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1472\">Contingency</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1635\">Planar Seal</a></p><ul><li>8th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1644\">Quandary</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1734\">Unrelenting Observation</a></p><ul><li>9th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1488\">Detonate Magic</a></p><p><b>School Spells</b></p><ul><li>Initial: <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1894\">Protective Wards</a></li><li>Advanced: <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1895\">Rune of Observation</a></li></ul>",
+  "short": "Школа искусства языкознания",
+  "html": "<p>Руны и заклятия, цифры и буквы — они лежат в основе любой магии, что делает их закономерным предметом исследования для мага, изучающего фундаментальные силы. Возможно, вы учились в \"Школе Заклинаний\" Общества Искателей или в другом подобном учебном заведении, но вне зависимости от того, подкрепляете ли вы свои слова магией, чтобы подчинять окружающих, занимаетесь ли возведением защитных оберегов вокруг своей мастерской или дестабилизируете саму структуру заклинаний противника, вы знаете, что эта непритязательная школа обладает элегантной силой.</p><p><b>Заклинания факультета</b></p><ul><li><b>Чары:</b> <i>Сигил</i>, <i>Сообщение</i></li><li><b>1-й:</b> <i>Маскировка магии</i>, <i>Приказ</i>, <i>Руническое оружие</i>, <i>Руническое тело</i></li><li><b>2-й:</b> <i>Перевод</i>, <i>Рассеять магию</i></li><li><b>3-й:</b> <i>Завеса уединения</i>, <i>Захватывающая речь</i></li><li><b>4-й:</b> <i>Внушение</i>, <i>Рассеивающая сфера</i></li><li><b>5-й:</b> <i>Истинная речь</i>, <i>Послание</i></li><li><b>6-й:</b> <i>Отторжение</i>, <i>Разрушение заклинаний</i></li><li><b>7-й:</b> <i>Планарная печать</i>, <i>Сопряжённость</i></li><li><b>8-й:</b> <i>Загадка</i>, <i>Неутомимое наблюдение</i></li><li><b>9-й:</b> <i>Взорвать магию</i></li></ul><p><b>Заклинания школы:</b></p><ul><li><b>Начальное:</b> <i>Защитные чары</i></li><li><b>Продвинутое:</b> <i>Руна наблюдения</i></li></ul>",
   "url": "https://2e.aonprd.com/ArcaneSchools.aspx?ID=16",
-  "source": "Player Core",
-  "note": "В переводе Дока и Юры есть только название — описание из оригинала Archives of Nethys."
+  "source": "Player Core"
  },
  "school-battle-magic": {
   "name": "Школа боевой магии",
-  "short": "Боевой магии",
-  "html": "<p>Magic is power, and there are always those who will use power for the art of battle. You may have studied in the military of a nation of the brink of war—Cheliax and Andoran perhaps, or Geb and Nex. You summon whirling energies that can lay waste to both soldiers and armies, while being sure not to neglect arcane countermeasures for common tactical complications or the shields and defenses that keep combatants alive on the battlefield.</p><p><b>Curriculum</b></p><ul><li>Cantrips:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1671\">Shield</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1718\">Telekinetic Projectile</a></p><ul><li>1st:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1457\">Breathe Fire</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1536\">Force Barrage</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1611\">Mystic Armor</a></p><ul><li>2nd:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1606\">Mist</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1651\">Resist Energy</a></p><ul><li>3rd:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1506\">Earthbind</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1530\">Fireball</a></p><ul><li>4th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1748\">Wall of Fire</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1758\">Weapon Storm</a></p><ul><li>5th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1559\">Howling Blizzard</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1571\">Impaling Spike</a></p><ul><li>6th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1462\">Chain Lightning</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1492\">Disintegrate</a></p><ul><li>7th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1512\">Energy Aegis</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1726\">True Target</a></p><ul><li>8th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1444\">Arctic Rift</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1484\">Desiccate</a></p><ul><li>9th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1521\">Falling Stars</a></p><p><b>School Spells</b></p><ul><li>Initial: <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1896\">Force Bolt</a></li><li>Advanced: <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1897\">Energy Absorption</a></li></ul>",
+  "short": "Школа боевой магии",
+  "html": "<p>Магия — это сила, и всегда найдутся те, кто будет использовать силу в искусстве сражения. Возможно, вы учились в армии страны, находящейся на грани войны — Челии и Андорана, или Геба и Некса. Вы вызываете вихрящиеся энергии, способные уничтожать солдат и армии, не пренебрегая при этом арканными мерами против обычных тактических сложностей, а также щитами и обороной, сохраняющими жизнь бойцам на поле боя.</p><p><b>Заклинания факультета</b></p><ul><li><b>Чары:</b> <i>Телекинетический бросок</i>, <i>Щит</i></li><li><b>1-й:</b> <i>Дыхание огнём</i>, <i>Мистический доспех</i>, <i>Шквал силы</i></li><li><b>2-й:</b> <i>Сопротивление энергии</i>, <i>Туман</i></li><li><b>3-й:</b> <i>Земные оковы</i>, <i>Огненный шар</i></li><li><b>4-й:</b> <i>Огненная стена</i>, <i>Оружейная буря</i></li><li><b>5-й:</b> <i>Воющая метель</i>, <i>Пронзающий кол</i></li><li><b>6-й:</b> <i>Дезинтеграция</i>, <i>Цепь молний</i></li><li><b>7-й:</b> <i>Истинная цель</i>, <i>Энергетическая защита</i></li><li><b>8-й:</b> <i>Арктический разлом</i>, <i>Иссушение</i></li><li><b>9-й:</b> <i>Падающие звёзды</i></li></ul><p><b>Заклинания школы:</b></p><ul><li><b>Начальное:</b> <i>Дротик силы</i></li><li><b>Продвинутое:</b> <i>Поглощение энергии</i></li></ul>",
   "url": "https://2e.aonprd.com/ArcaneSchools.aspx?ID=22",
-  "source": "Player Core",
-  "note": "В переводе Дока и Юры есть только название — описание из оригинала Archives of Nethys."
+  "source": "Player Core"
  },
  "school-breathtaking-influence": {
   "name": "School of Breathtaking Influence",
@@ -46,11 +43,10 @@
  },
  "school-civic-wizardry": {
   "name": "Школа городской магии",
-  "short": "Городской магии",
-  "html": "<p>Whether you studied in Manaket's Occularium or the Academy of Applied Magic, you learned that the fruits of arcane studies—like any other field—should ultimately help the common citizen. You've learned the humble art of construction, of finding lost people and things, of moving speedily among buildings and moats—yet these same arts can be turned to demolition, and the constructs you animate to build bridges can just as easily tear them down.</p><p><b>Curriculum</b></p><ul><li>Cantrips:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1639\">Prestidigitation</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1646\">Read Aura</a></p><ul><li>1st:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1561\">Hydraulic Push</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1642\">Pummeling Rubble</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1696\">Summon Construct</a></p><ul><li>2nd:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1653\">Revealing Light</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1756\">Water Walk</a></p><ul><li>3rd:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1474\">Cozy Cabin</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1659\">Safe Passage</a></p><ul><li>4th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1477\">Creation</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1732\">Unfettered Movement</a></p><ul><li>5th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1473\">Control Water</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1751\">Wall of Stone</a></p><ul><li>6th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1492\">Disintegrate</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1749\">Wall of Force</a></p><ul><li>7th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1634\">Planar Palace</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1652\">Retrocognition</a></p><ul><li>8th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1507\">Earthquake</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1633\">Pinpoint</a></p><ul><li>9th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1537\">Foresight</a></p><p><b>School Spells</b></p><ul><li>Initial: <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1900\">Earthworks</a></li><li>Advanced: <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1901\">Community Restoration</a></li></ul>",
+  "short": "Школа городской магии",
+  "html": "<p>Где бы вы ни учились — в Оккуляриуме Манакета или в Академии прикладной магии, вы узнали, что плоды арканных исследований, как и в любой другой области, должны в конечном итоге помогать простым гражданам. Вы научились скромному искусству строительства, поиску пропавших персон и вещей, быстрому перемещению среди зданий и рвов — но это же искусство может быть обращено и на разрушение, и конструкты, которые вы оживляете для возведения мостов, могут так же легко их разрушать.</p><p><b>Заклинания факультета</b></p><ul><li><b>Чары:</b> <i>Престидижитация</i>, <i>Чтение ауры</i></li><li><b>1-й:</b> <i>Бьющие обломки</i>, <i>Водный толчок</i>, <i>Призыв конструкта</i></li><li><b>2-й:</b> <i>Разоблачающий свет</i>, <i>Хождение по воде</i></li><li><b>3-й:</b> <i>Безопасный проход</i>, <i>Уютная хижина</i></li><li><b>4-й:</b> <i>Свободное движение</i>, <i>Созидание</i></li><li><b>5-й:</b> <i>Стена из камня</i>, <i>Управление водой</i></li><li><b>6-й:</b> <i>Дезинтеграция</i>, <i>Стена силы</i></li><li><b>7-й:</b> <i>Видение прошлого</i>, <i>Планарный дворец</i></li><li><b>8-й:</b> <i>Землетрясение</i>, <i>Точный ориентир</i></li><li><b>9-й:</b> <i>Предвидение</i></li></ul><p><b>Заклинания школы:</b></p><ul><li><b>Начальное:</b> <i>Земляные работы</i></li><li><b>Продвинутое:</b> <i>Общественное восстановление</i></li></ul>",
   "url": "https://2e.aonprd.com/ArcaneSchools.aspx?ID=18",
-  "source": "Player Core",
-  "note": "В переводе Дока и Юры есть только название — описание из оригинала Archives of Nethys."
+  "source": "Player Core"
  },
  "school-corentyn-armada": {
   "name": "School of Corentyn Armada",
@@ -62,19 +58,17 @@
  },
  "school-gates": {
   "name": "Школа врат",
-  "short": "Врат",
-  "html": "<p><i><a href=\"https://2e.aonprd.com/pathfinder-society\"><b>PFS Note</b></a> Characters from Kyonin have access to this option.</i></p><p>Some are content to stay in place and let the world shape them, but you prefer to move at your own pace. You’ve studied the ancient aiudara and other structures to learn the magic of transposition, using your knowledge to move across great distances and even planes. With knowledge as your path and magic as your key, there’s no door you can’t open, and no world you won’t explore.</p><p><b>Curriculum</b></p><ul><li>Cantrips:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1598\">Message</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1715\">Telekinetic Hand</a></p><ul><li>1st:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1531\">Fleet Step</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1589\">Lock</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2037\">Thoughtful Gift</a></p><ul><li>2nd:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1581\">Knock</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2486\">Warping Pull</a></p><ul><li>3rd:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=2481\">Echo Jump</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2485\">Trade Items</a></p><ul><li>4th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1532\">Flicker</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1724\">Translocate</a></p><ul><li>5th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=2483\">King's Castle</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1591\">Magic Passage</a></p><ul><li>6th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1978\">Collective Transposition</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1720\">Teleport</a></p><ul><li>7th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1576\">Interplanar Teleport</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1635\">Planar Seal</a></p><ul><li>8th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1644\">Quandary</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2484\">Sudden Transposition</a></p><ul><li>9th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=2482\">Forest of Gates</a></p><p><b>School Spells</b></p><ul><li>Initial: <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2479\">Friendly Push</a></li><li>Advanced: <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2480\">Rapid Retreat</a></li></ul>",
+  "short": "Школа врат",
+  "html": "<p>Некоторые довольствуются тем, что остаются на месте, позволяя миру формировать их, но вы предпочитаете двигаться в собственном темпе. Вы изучали древние <i>аюдары</i> и другие структуры, чтобы научиться магии переноса и использовать свои знания для перемещения на огромные расстояния и даже между планами. Знания — ваш путь, а магия — ваш ключ, и нет такой двери, которую вы не смогли бы открыть, и мира, который вы не исследовали бы.</p><p><b>Заклинания факультета</b></p><ul><li><b>Чары:</b> <i>Сообщение</i>, <i>Телекинетическая рука</i></li><li><b>1-й:</b> <i>Быстрый шаг</i>, <i>Замок</i>, <i>Продуманный подарок</i></li><li><b>2-й:</b> <i>Искривлённое вытягивание</i>, <i>Стук</i></li><li><b>3-й:</b> <i>Обмен предметами</i>, <i>Эхо-прыжок</i></li><li><b>4-й:</b> <i>Мерцание</i>, <i>Смещение</i></li><li><b>5-й:</b> <i>Магический проход</i>, <i>Рокировка</i></li><li><b>6-й:</b> <i>Коллективный перенос</i>, <i>Телепортация</i></li><li><b>7-й:</b> <i>Межпланарный телепорт</i>, <i>Планарная печать</i></li><li><b>8-й:</b> <i>Внезапная транспозиция</i>, <i>Загадка</i></li><li><b>9-й:</b> <i>Лес врат</i></li></ul><p><b>Заклинания школы:</b></p><ul><li><b>Начальное:</b> <i>Дружеское подталкивание</i></li><li><b>Продвинутое:</b> <i>Быстрое отступление</i></li></ul>",
   "url": "https://2e.aonprd.com/ArcaneSchools.aspx?ID=28",
-  "source": "Shining Kingdoms",
-  "note": "В переводе Дока и Юры есть только название — описание из оригинала Archives of Nethys."
+  "source": "Shining Kingdoms"
  },
  "school-kalistrade": {
   "name": "Школа Калистрада",
-  "short": "Калистрада",
-  "html": "<p>Power and money are closely intertwined, and you recognize the potential for magic to assist in your pursuit of wealth and influence. Though you might study this school without joining the <a href=\"https://2e.aonprd.com/Deities.aspx?ID=23\">Prophets of Kalistrade</a>, most who do so are either a part of the organization or local to Kerse and therefore used to the customs and culture of the Kalistocrats. You deploy magic to help you see through the illusions and trickery of others. At the same time, you push boundaries and exploit loopholes to get ahead of your competitors.</p><p><b>Curriculum</b></p><ul><li>Cantrips:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1639\">Prestidigitation</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1646\">Read Aura</a></p><ul><li>1st:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1439\">Alarm</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1463\">Charm</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1579\">Item Facade</a></p><ul><li>2nd:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1543\">Ghostly Carrier</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1577\">Invisibility</a></p><ul><li>3rd:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1465\">Clairaudience</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1739\">Veil of Privacy</a></p><ul><li>4th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1620\">Outcast's Curse</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1693\">Suggestion</a></p><ul><li>5th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=2002\">Imaginary Lockbox</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1692\">Subconscious Suggestion</a></p><ul><li>6th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1650\">Repulsion</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1662\">Scrying</a></p><ul><li>7th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1640\">Project Image</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1652\">Retrocognition</a></p><ul><li>8th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1490\">Disappearance</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1556\">Hidden Mind</a></p><ul><li>9th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=2018\">Resplendent Mansion</a></p><p><b>School Spells</b></p><ul><li>Initial: <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2465\">Unexpected Windfall</a></li><li>Advanced: <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2466\">Capital Dividend</a></li></ul>",
+  "short": "Школа Калистрада",
+  "html": "<p>Власть и деньги тесно переплетены, и вы осознаете, что магия может помочь в вашем стремлении к богатству и влиянию. Хотя вы можете изучать эту школу, не вступая в ряды Пророков Калистрада (Prophets of Kalistrade), большинство из них либо состоят в этой организации, либо живут в Керсе и поэтому привыкли к обычаям и культуре Калистократов. Вы используете магию, которая помогает вам видеть сквозь иллюзии и хитрость других. В то же время вы расширяете границы и используете лазейки, чтобы опередить своих конкурентов.</p><p><b>Заклинания факультета</b></p><ul><li><b>Чары:</b> <i>Престидижитация</i>, <i>Чтение ауры</i></li><li><b>1-й:</b> <i>Внешний вид предмета</i>, <i>Очаровать</i>, <i>Тревога</i></li><li><b>2-й:</b> <i>Невидимость</i>, <i>Призрачный носильщик</i></li><li><b>3-й:</b> <i>Завеса уединения</i>, <i>Яснослышание</i></li><li><b>4-й:</b> <i>Внушение</i>, <i>Проклятие изгнанника</i></li><li><b>5-й:</b> <i>Воображаемая шкатулка</i>, <i>Подсознательное внушение</i></li><li><b>6-й:</b> <i>Видение</i>, <i>Отторжение</i></li><li><b>7-й:</b> <i>Видение прошлого</i>, <i>Проецирование образа</i></li><li><b>8-й:</b> <i>Исчезновение</i>, <i>Скрытый разум</i></li><li><b>9-й:</b> <i>Великолепный особняк</i></li></ul><p><b>Заклинания школы:</b></p><ul><li><b>Начальное:</b> <i>Неожиданный доход</i></li><li><b>Продвинутое:</b> <i>Дивиденд с капитала</i></li></ul>",
   "url": "https://2e.aonprd.com/ArcaneSchools.aspx?ID=27",
-  "source": "Shining Kingdoms",
-  "note": "В переводе Дока и Юры есть только название — описание из оригинала Archives of Nethys."
+  "source": "Shining Kingdoms"
  },
  "school-keen-inquiry": {
   "name": "Школа глубокого исследования",
@@ -86,19 +80,17 @@
  },
  "school-magical-technologies": {
   "name": "Школа магической технологии",
-  "short": "Магической технологии",
-  "html": "<p>At the height of ancient Azlant, the study of magical technologies—better known as magitech—was considered among the most prestigious of arcane specializations, and practitioners were both well regarded and well paid. While some magitech specialists trained in academies or as apprentices, others studied at religious cloisters dedicated to the worship of <a href=\"https://2e.aonprd.com/Deities.aspx?ID=404\">Amaznen</a>, a now-dead god of invention and <a href=\"https://2e.aonprd.com/Domains.aspx?ID=82\">magic</a>. Today, practitioners are more likely to learn from scraps of ancient spellbooks, forgotten lore unearthed in Azlanti ruins, or from a time‑displaced graduate like Anoreth Zorillen. Modern magitech schools exist today, divorced from their ancient Azlanti origins but no less prestigious, including the famed Clockwork Cathedral in Absalom and temples of <a href=\"https://2e.aonprd.com/Deities.aspx?ID=333\">Brigh</a>, goddess of clockwork and invention.</p><p>As a student of magical technologies, you’ve learned the art of fusing magic with mundane technology to create something truly unique.</p><p><b>Curriculum</b></p><ul><li>Cantrips:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1375\">Needle Darts</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1671\">Shield</a></p><ul><li>1st:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1597\">Mending</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1658\">Runic Weapon</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1696\">Summon Construct</a></p><ul><li>2nd:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1964\">Animated Assault</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1987\">Dismantle</a></p><ul><li>3rd:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=2026\">Shrink Item</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1416\">Wooden Double</a></p><ul><li>4th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1477\">Creation</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1758\">Weapon Storm</a></p><ul><li>5th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1571\">Impaling Spike</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1751\">Wall of Stone</a></p><ul><li>6th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1370\">Field of Razors</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1628\">Petrify</a></p><ul><li>7th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1365\">Beheading Buzz Saw</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2006\">Lifewood Cage</a></p><ul><li>8th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1369\">Ferrous Form</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1644\">Quandary</a></p><ul><li>9th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=2018\">Resplendent Mansion</a></p><p><b>School Spells</b></p><ul><li>Initial: <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2488\">Augmented Body</a></li><li>Advanced: <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2487\">Conjured Clockwork</a></li></ul>",
+  "short": "Школа магической технологии",
+  "html": "<p>В эпоху расцвета Ацланта изучение магических технологий — более известной как техномагия — считалось одной из самых престижных арканных специализаций, а практикующие специалисты пользовались заслуженным уважением и хорошо оплачивались. Некоторые специалисты по магической технологии обучались в академиях или подмастерьями, другие — в религиозных монастырях, посвящённых поклонению Амазнену, ныне почившему богу изобретений и магии. Сегодня практикующие маги чаще всего учатся по обрывкам древних книг заклинаний, забытым преданиям, найденным в руинах Ацланта, или у перемещенных во времени выпускников, вроде Анорета Зориллена. Сегодня существуют современные школы магической технологии, оторванные от своих древних ацлантийских истоков, но не менее престижные, включая знаменитый Заводной Собор (Clockwork Cathedral) в Абсаломе и храмы Брай, богини заводных механизмов и изобретений.</p><p>Изучая магические технологии, вы научились искусству соединять магию с обыденными технологиями, чтобы создать нечто поистине уникальное.</p><p><b>Заклинания факультета</b></p><ul><li><b>Чары:</b> <i>Иглы-дротики</i>, <i>Щит</i></li><li><b>1-й:</b> <i>Починка</i>, <i>Призыв конструкта</i>, <i>Руническое оружие</i></li><li><b>2-й:</b> <i>Нападение оживших предметов</i>, <i>Разобрать</i></li><li><b>3-й:</b> <i>Деревянный двойник</i>, <i>Уменьшение предмета</i></li><li><b>4-й:</b> <i>Оружейная буря</i>, <i>Созидание</i></li><li><b>5-й:</b> <i>Пронзающий кол</i>, <i>Стена из камня</i></li><li><b>6-й:</b> <i>Окаменеть</i>, <i>Поле бритв</i></li><li><b>7-й:</b> <i>Клетка из живого дерева</i>, <i>Обезглавливающая пила</i></li><li><b>8-й:</b> <i>Железная форма</i>, <i>Загадка</i></li><li><b>9-й:</b> <i>Великолепный особняк</i></li></ul><p><b>Заклинания школы:</b></p><ul><li><b>Начальное:</b> <i>Аугментация тела</i></li><li><b>Продвинутое:</b> <i>Воплощённый заводной механизм</i></li></ul>",
   "url": "https://2e.aonprd.com/ArcaneSchools.aspx?ID=29",
-  "source": "Pathfinder #215: To Blot Out the Sun",
-  "note": "В переводе Дока и Юры есть только название — описание из оригинала Archives of Nethys."
+  "source": "Pathfinder #215: To Blot Out the Sun"
  },
  "school-mentalism": {
   "name": "Школа ментализма",
-  "short": "Ментализма",
-  "html": "<p>As a scholar, you know all too well the importance of a sound mind. Thus, you attended a school—like the Farseer Tower or the Stone of the Seers—that taught the arts of befuddling lesser minds with figments and illusions or implanted sensations and memories.</p><p><b>Curriculum</b></p><ul><li>Cantrips:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1482\">Daze</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1528\">Figment</a></p><ul><li>1st:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1500\">Dizzying Colors</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1675\">Sleep</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1709\">Sure Strike</a></p><ul><li>2nd:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1567\">Illusory Creature</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1691\">Stupefy</a></p><ul><li>3rd:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1503\">Dream Message</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1602\">Mind Reading</a></p><ul><li>4th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1615\">Nightmare</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1742\">Vision of Death</a></p><ul><li>5th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1551\">Hallucination</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1570\">Illusory Scene</a></p><ul><li>6th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1614\">Never Mind</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1630\">Phantasmal Calamity</a></p><ul><li>7th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1640\">Project Image</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1754\">Warp Mind</a></p><ul><li>8th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1490\">Disappearance</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1730\">Uncontrollable Dance</a></p><ul><li>9th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1629\">Phantasmagoria</a></p><p><b>School Spells</b></p><ul><li>Initial: <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1902\">Charming Push</a></li><li>Advanced: <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1903\">Invisibility Cloak</a></li></ul>",
+  "short": "Школа ментализма",
+  "html": "<p>Как учёный, вы прекрасно знаете, как важен здравый ум. Поэтому вы посещали школу, подобную Башне Дальновидца или Камню Провидцев, где обучались искусству приводить в замешательство более слабые умы наваждениями и иллюзиями, либо внедренными ощущениями и воспоминаниями.</p><p><b>Заклинания факультета</b></p><ul><li><b>Чары:</b> <i>Вымысел</i>, <i>Ступор</i></li><li><b>1-й:</b> <i>Верный удар</i>, <i>Головокружительные цвета</i>, <i>Сон</i></li><li><b>2-й:</b> <i>Иллюзорное существо</i>, <i>Одурманивание</i></li><li><b>3-й:</b> <i>Послание во сне</i>, <i>Чтение разума</i></li><li><b>4-й:</b> <i>Видение смерти</i>, <i>Кошмар</i></li><li><b>5-й:</b> <i>Галлюцинация</i>, <i>Иллюзорная сцена</i></li><li><b>6-й:</b> <i>Не бери в голову</i>, <i>Призрачное бедствие</i></li><li><b>7-й:</b> <i>Искривление разума</i>, <i>Проецирование образа</i></li><li><b>8-й:</b> <i>Исчезновение</i>, <i>Неудержимый танец</i></li><li><b>9-й:</b> <i>Фантасмагория</i></li></ul><p><b>Заклинания школы:</b></p><ul><li><b>Начальное:</b> <i>Чарующее давление</i></li><li><b>Продвинутое:</b> <i>Покров невидимости</i></li></ul>",
   "url": "https://2e.aonprd.com/ArcaneSchools.aspx?ID=19",
-  "source": "Player Core",
-  "note": "В переводе Дока и Юры есть только название — описание из оригинала Archives of Nethys."
+  "source": "Player Core"
  },
  "school-nexian-spaces": {
   "name": "Школа нексийских пространств",
@@ -110,11 +102,10 @@
  },
  "school-protean-form": {
   "name": "Школа изменчивой формы",
-  "short": "Изменчивой формы",
-  "html": "<p>The uninitiated often think of wizards as cerebral, focused on their studies more than the body, yet your school of magic taught of the relationship between the two. Your magic, whether learned at a storied institution like Kintargo's Alabaster Academy or someplace more sinister, like the Fleshforges of Nex, focuses on the ways that living matter can be convinced into another shape for a time, allowing you to polymorph a seed into a vine, a human into a beast, or a harmless germ into a deadly toxin.</p><p><b>Curriculum</b></p><ul><li>Cantrips:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1546\">Gouging Claw</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1713\">Tangle Vine</a></p><ul><li>1st:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1580\">Jump</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1626\">Pest Form</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1684\">Spider Sting</a></p><ul><li>2nd:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1514\">Enlarge</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1560\">Humanoid Form</a></p><ul><li>3rd:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1525\">Feet to Fins</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1736\">Vampiric Feast</a></p><ul><li>4th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1610\">Mountain Resilience</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1738\">Vapor Form</a></p><ul><li>5th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1510\">Elemental Form</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1722\">Toxic Cloud</a></p><ul><li>6th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1479\">Cursed Metamorphosis</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1628\">Petrify</a></p><ul><li>7th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1505\">Duplicate Foe</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1527\">Fiery Body</a></p><ul><li>8th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1484\">Desiccate</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1608\">Monstrosity Form</a></p><ul><li>9th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1599\">Metamorphosis</a></p><p><b>School Spells</b></p><ul><li>Initial: <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1904\">Scramble Body</a></li><li>Advanced: <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1905\">Shifting Form</a></li></ul>",
+  "short": "Школа изменчивой формы",
+  "html": "<p>Непосвященные часто считают волшебников мозговитыми личностями, сосредоточенными на учебе больше, чем на своем теле, но в вашей школе магии преподавали взаимосвязь между ними. Ваша магия, изучаемая в таких известных учебных заведениях, как Алебастровая академия Кинтарго, или в более зловещих местах — например в Кузнецах плоти Некса, сосредоточена на том, как живую материю можно заставить на время принять другую форму, что позволяет превращать семя в лозу, человека в зверя или безобидный микроб в смертельный токсин.</p><p><b>Заклинания факультета</b></p><ul><li><b>Чары:</b> <i>Оплетающая лоза</i>, <i>Раздирающий коготь</i></li><li><b>1-й:</b> <i>Паучье жало</i>, <i>Прыжок</i>, <i>Форма вредителя</i></li><li><b>2-й:</b> <i>Увеличение</i>, <i>Форма гуманоида</i></li><li><b>3-й:</b> <i>Вампирическое пиршество</i>, <i>Ноги-ласты</i></li><li><b>4-й:</b> <i>Горная устойчивость</i>, <i>Форма пара</i></li><li><b>5-й:</b> <i>Токсичное облако</i>, <i>Форма элементаля</i></li><li><b>6-й:</b> <i>Окаменеть</i>, <i>Проклятая метаморфоза</i></li><li><b>7-й:</b> <i>Копия врага</i>, <i>Огненное тело</i></li><li><b>8-й:</b> <i>Иссушение</i>, <i>Чудовищная форма</i></li><li><b>9-й:</b> <i>Метаморфоза</i></li></ul><p><b>Заклинания школы:</b></p><ul><li><b>Начальное:</b> <i>Взболтать тело</i></li><li><b>Продвинутое:</b> <i>Меняющаяся форма</i></li></ul>",
   "url": "https://2e.aonprd.com/ArcaneSchools.aspx?ID=20",
-  "source": "Player Core",
-  "note": "В переводе Дока и Юры есть только название — описание из оригинала Archives of Nethys."
+  "source": "Player Core"
  },
  "school-quantic-control": {
   "name": "Школа квантического контроля",
@@ -141,20 +132,18 @@
   "note": "В переводе Дока и Юры есть только название — описание из оригинала Archives of Nethys."
  },
  "school-thassilonian-rune-magic": {
-  "name": "Рунный лорд",
-  "short": "Рунный лорд",
-  "html": "<p>This curriculum, taught at a few select academies in New Thassilon, can be learned only by wizards with the <a href=\"https://2e.aonprd.com/Archetypes.aspx?ID=303\">runelord</a> class archetype. You have begun to study one of the seven runes of sin, granting you great power but at the cost of anathematic magic. All runelords gain the below curriculum and school spells. In addition, you must choose one of the seven sins to specialize in. You add your sin’s spells and initial school spells to your curriculum. The addictive nature of sin magic prevents you from using magic in ways aligned with other sins, represented by that sin’s anathema. Casting a sin spell never invokes the anathema of its school of sin.</p><p>Unlike other wizards, some of your curriculum spells may be spells that don’t typically appear on the arcane spell list (marked with an asterisk). You still cast these spells as arcane spells, the unifying knowledge of sin bridging the gap between disparate magics.</p><p><b>Curriculum</b></p><ul><li>Cantrips:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1485\">Detect Magic</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1673\">Sigil</a></p><ul><li>1st:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1611\">Mystic Armor</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1657\">Runic Body</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1658\">Runic Weapon</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1709\">Sure Strike</a></p><ul><li>2nd:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1481\">Darkvision</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1663\">See the Unseen</a></p><ul><li>3rd:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1465\">Clairaudience</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1739\">Veil of Privacy</a></p><ul><li>4th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1466\">Clairvoyance</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1534\">Fly</a></p><ul><li>5th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1601\">Mind Probe</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1665\">Sending</a></p><ul><li>6th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1662\">Scrying</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1727\">Truesight</a></p><ul><li>7th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1472\">Contingency</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2027\">Spell Riposte</a></p><ul><li>8th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1556\">Hidden Mind</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1734\">Unrelenting Observation</a></p><ul><li>9th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1537\">Foresight</a></p><p><b>School Spells</b></p><ul><li>Advanced: <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2325\">Personal Runewell</a></li></ul>",
+  "name": "Школа тассилонской рунной магии",
+  "short": "Школа тассилонской рунной магии",
+  "html": "<p>Этот факультет, преподаваемый в нескольких избранных академиях Нового Тассилона, могут изучать только волшебники с классовым архетипом рунного лорда. Вы начали изучать одну из семи рун греха, дающих вам великую силу, но ценой анатематической магии. Все рунные лорды получают нижеперечисленные заклинания факультета и школы. Кроме того, вы должны выбрать один из семи грехов в качестве собственного. Вы добавляете заклинания греха и начальное заклинание школы в свой учебный план. Зависимость природа магии греха не позволяет вам использовать магию, связанную с другими грехами, представленными анафемой этого греха. Сотворение заклинаний греха никогда не вызывают анафему этого греха.</p><p>В отличие от других волшебников, некоторые из ваших заклинаний факультета могут быть заклинаниями, обычно не входящими в список арканных заклинаний (отмечено *). Вы все равно сотворяете эти заклинания как арканные, а объединяющее знание греха устраняет разрыв между разрозненными магиями.</p><p><b>Заклинания факультета</b></p><ul><li><b>Чары:</b> <i>Обнаружение магии</i>, <i>Сигил</i></li><li><b>1-й:</b> <i>Верный удар</i>, <i>Мистический доспех</i>, <i>Руническое оружие</i>, <i>Руническое тело</i></li><li><b>2-й:</b> <i>Ночное зрение</i>, <i>Увидеть невидимое</i></li><li><b>3-й:</b> <i>Завеса уединения</i>, <i>Яснослышание</i></li><li><b>4-й:</b> <i>Полёт</i>, <i>Ясновидение</i></li><li><b>5-й:</b> <i>Исследование разума</i>, <i>Послание</i></li><li><b>6-й:</b> <i>Видение</i>, <i>Истинное зрение</i></li><li><b>7-й:</b> <i>Ответное заклинание</i>, <i>Сопряжённость</i></li><li><b>8-й:</b> <i>Неутомимое наблюдение</i>, <i>Скрытый разум</i></li><li><b>9-й:</b> <i>Предвидение</i></li></ul><p><b>Продвинутое заклинание школы:</b> <i>Личный рунный колодец</i></p>",
   "url": "https://2e.aonprd.com/ArcaneSchools.aspx?ID=25",
-  "source": "Rival Academies",
-  "note": "В переводе Дока и Юры есть только название — описание из оригинала Archives of Nethys."
+  "source": "Rival Academies"
  },
  "school-boundary": {
   "name": "Школа пределов",
-  "short": "Пределов",
-  "html": "<p>Why use your magic to affect something as pedestrian as the physical world? Whether you studied at the College of Dimensional Studies in Katapesh or an underground school in haunted Ustalav, you've turned your magic past the Universe to the forces beyond, summoning spirits and shades, manipulating dimensions and planes, and treading in a place not meant for mortals.</p><p><b>Curriculum</b></p><ul><li>Cantrips:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1715\">Telekinetic Hand</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1745\">Void Warp</a></p><ul><li>1st:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1548\">Grim Tendrils</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1631\">Phantasmal Minion</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1706\">Summon Undead</a></p><ul><li>2nd:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1480\">Darkness</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1663\">See the Unseen</a></p><ul><li>3rd:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1449\">Bind Undead</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1544\">Ghostly Weapon</a></p><ul><li>4th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1532\">Flicker</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1724\">Translocate</a></p><ul><li>5th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1448\">Banishment</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1578\">Invoke Spirits</a></p><ul><li>6th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1720\">Teleport</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1735\">Vampiric Exsanguination</a></p><ul><li>7th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1508\">Eclipse Burst</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1576\">Interplanar Teleport</a></p><ul><li>8th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1644\">Quandary</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1734\">Unrelenting Observation</a></p><ul><li>9th:</li></ul><p><a href=\"https://2e.aonprd.com/Spells.aspx?ID=1596\">Massacre</a></p><p><b>School Spells</b></p><ul><li>Initial: <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1898\">Fortify Summoning</a></li><li>Advanced: <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1899\">Spiral of Horrors</a></li></ul>",
+  "short": "Школа пределов",
+  "html": "<p>Зачем использовать свою магию для воздействия на что-то столь же обыденное, как физический мир? Где бы вы ни учились — в Колледже Изучения Измерений в Катапеше или в подпольной школе в зловещем Устававе, — вы обращали свою магию за пределы Мироздания к потусторонним силам, вызывая духов и тени, манипулируя измерениями и планами, ступая в места, не предназначенные для смертных.</p><p><b>Заклинания факультета</b></p><ul><li><b>Чары:</b> <i>Искажение пустотой</i>, <i>Телекинетическая рука</i></li><li><b>1-й:</b> <i>Мрачные щупальца</i>, <i>Призрачный приспешник</i>, <i>Призыв нежити</i></li><li><b>2-й:</b> <i>Тьма</i>, <i>Увидеть невидимое</i></li><li><b>3-й:</b> <i>Захватить нежить</i>, <i>Призрачное оружие</i></li><li><b>4-й:</b> <i>Мерцание</i>, <i>Смещение</i></li><li><b>5-й:</b> <i>Вызов духов</i>, <i>Изгнание</i></li><li><b>6-й:</b> <i>Вампирическое обескровливание</i>, <i>Телепортация</i></li><li><b>7-й:</b> <i>Взрыв затмения</i>, <i>Межпланарный телепорт</i></li><li><b>8-й:</b> <i>Загадка</i>, <i>Неутомимое наблюдение</i></li><li><b>9-й:</b> <i>Резня</i></li></ul><p><b>Заклинания школы:</b></p><ul><li><b>Начальное:</b> <i>Усиленный призыв</i></li><li><b>Продвинутое:</b> <i>Спираль ужасов</i></li></ul>",
   "url": "https://2e.aonprd.com/ArcaneSchools.aspx?ID=17",
-  "source": "Player Core",
-  "note": "В переводе Дока и Юры есть только название — описание из оригинала Archives of Nethys."
+  "source": "Player Core"
  },
  "school-reclamation": {
   "name": "Школа восстановления",
@@ -167,10 +156,9 @@
  "school-unified-magical-theory": {
   "name": "Учение единой магической теории",
   "short": "Учение единой магической теории",
-  "html": "<p>You eschew the idea that magic can be neatly expressed by the teachings of any single school or college, instead directing your self-study to pick up the best of every school of magic. In doing so, you'll find the truths that lie at the intersection of each school, coming closer to the ideal nature of arcane magic. One day, you'll uncover that single elegant theory detailing all magic (perhaps a theory bearing your name?), but until then, your studies continue.</p><p><b>No Curriculum</b> You don't have a set curriculum, and so you don't have curriculum spells and can't benefit from abilities that specifically affect them. Instead, you gain an additional 1st-level wizard class feat, and you add one 1st- rank spell of your choice to your spellbook to represent your diverse studies. Your studies into the very nature of magic itself have let you use it more efficiently—instead of using Drain Bonded Item only once per day, you can use it once per day for each rank of spell you can cast, recalling a spell of that rank each time.</p><p><b>School Spells</b></p><ul><li>Initial: <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1906\">Hand of the Apprentice</a></li><li>Advanced: <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1907\">Interdisciplinary Incantation</a></li></ul>",
+  "html": "<p>Вы отрицаете идею того, что магия может быть четко выражена в учениях какой-либо одной школы или колледжа, вместо этого направляя свое самообучение на то, чтобы взять лучшее от каждой школы магии. Так вы сможете найти истины, лежащие на пересечении всех школ, и приблизиться к идеальной природе арканной магии. Когда-нибудь вы откроете ту единственную элегантную теорию, которая будет описывать всю магию (возможно, теорию, носящую ваше имя?), а пока вы продолжаете учиться.</p><p><b>Без факультета:</b> У вас нет установленной учебной программы, поэтому у вас нет заклинаний факультета и вы не можете получать преимущества от умений, которые влияют конкретно на них. Вместо этого вы получаете дополнительную классовую способность волшебника 1-го уровня и добавляете в свою книгу заклинаний одно заклинание 1-го ранга по вашему выбору, чтобы отразить свои разносторонние исследования.</p><p>Изучение самой природы магии позволило вам использовать её более эффективно — вместо того, чтобы использовать <i>Истощить предмет силы</i> только один раз в день, вы можете использовать его один раз в день для каждого ранга заклинаний, которые вы можете сотворять, каждый раз восстанавливая заклинание этого ранга.</p><p><b>Заклинания школы:</b></p><ul><li><b>Начальное:</b> <i>Рука ученика</i></li><li><b>Продвинутое:</b> <i>Междисциплинарное колдовство</i></li></ul>",
   "url": "https://2e.aonprd.com/ArcaneSchools.aspx?ID=21",
-  "source": "Player Core",
-  "note": "В переводе Дока и Юры есть только название — описание из оригинала Archives of Nethys."
+  "source": "Player Core"
  },
  "group-thesis": {
   "name": "Диссертация",
@@ -180,43 +168,38 @@
  },
  "thesis-experimental-spellshaping": {
   "name": "Экспериментальные формы заклинаний",
-  "html": "<p>Your thesis posits that the magical practice of spellshaping can be realized more efficiently by altering variables and parameters as you cast, imitating the wizards of long ago who had to work out their own spells themselves. This allows you efficient access to various spellshape effects. You gain one 1st-level <a href=\"https://2e.aonprd.com/Traits.aspx?ID=513\">spellshape</a> wizard feat of your choice. Starting at 4th level, during your daily preparations, you can gain a spellshape wizard feat of your choice that has a level requirement of no more than half your level, which you can use until your next daily preparations.</p>",
+  "html": "<p>В вашей диссертации утверждается, что магическая практика изменения формы заклинаний может быть реализована более эффективно путем замены переменных и параметров в процессе сотворения заклинания, подражая волшебникам давних времен, которым приходилось самим разрабатывать свои заклинания. Это позволяет эффективно использовать различные эффекты формы заклинаний.</p><p>Вы получаете одну способность формы заклинаний волшебника 1-го уровня на свой выбор. Начиная с 4-го уровня, во время ежедневных приготовлений вы можете получить одну способность формы заклинаний волшебника рангом не выше половины наивысшего, и использовать ее до следующих ежедневных приготовлений.</p>",
   "url": "https://2e.aonprd.com/ArcaneThesis.aspx?ID=6",
   "source": "Player Core",
-  "short": "Экспериментальные формы заклинаний",
-  "note": "В переводе Дока и Юры есть только название — описание из оригинала Archives of Nethys."
+  "short": "Экспериментальные формы заклинаний"
  },
  "thesis-improved-familiar-attunement": {
   "name": "Улучшенная связь с фамильяром",
-  "html": "<p>You've long held that fine-tuning the magic that bonds a wizard and their familiar can improve the mystic connection and yield greater results, compared to the safe yet generic bond most wizards currently use. You've formed such a pact with your familiar, gaining more advantages from it than most wizards. You gain the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5024\">Familiar</a> wizard feat. Your familiar gains an extra ability, and it gains an additional extra ability when you reach 6th, 12th, and 18th levels. Your connection with your familiar alters your arcane bond class feature so that you store your magical energy in your familiar, rather than an item you own; you also gain the Drain Familiar free action instead of Drain Bonded Item. Drain Familiar can be used any time an ability would allow you to use Drain Bonded Item and functions identically, except that you draw magic from your familiar instead of an item.</p>",
+  "html": "<p>Вы уже давно считаете, что по сравнению с безопасной общепринятой мистической связью волшебника и фамильяра, которую в настоящее время использует большинство волшебников, более тонкая настройка магии может улучшить эту связь. Вы заключили такой договор со своим фамильяром, получив от него больше преимуществ, чем большинство волшебников. Вы получаете способность волшебника <i>Фамильяр</i>. Ваш фамильяр получает дополнительную способность, а еще по 1 дополнительной способности при достижении вами 6-го, 12-го и 18-го уровней.</p><p>Ваша связь с фамильяром изменяет особенность класса <i>Арканная связь</i> так, что вы храните магическую энергию в фамильяре, а не в предмете; а еще получаете свободное действие <i>\"Истощить фамильяра\"</i> вместо <i>Истощить предмет силы</i>. <i>\"Истощить фамильяра\"</i> может быть использована точно так же, как и <i>\"Истощить предмет силы\"</i> и функционирует идентично, за исключением того, что вы берете энергию из фамильяра, а не предмета.</p>",
   "url": "https://2e.aonprd.com/ArcaneThesis.aspx?ID=7",
   "source": "Player Core",
-  "short": "Улучшенная связь с фамильяром",
-  "note": "В переводе Дока и Юры есть только название — описание из оригинала Archives of Nethys."
+  "short": "Улучшенная связь с фамильяром"
  },
  "thesis-spell-blending": {
   "name": "Смешивание заклинаний",
-  "html": "<p>You theorize that spell slots are a shorthand for an underlying energy that powers all spellcasting, and you've found a way to tinker with the hierarchy of spell slots, combining them to fuel more powerful spells. During your daily preparations, you can trade two spell slots of the same spell rank for a bonus spell slot of up to 2 spell ranks higher than the traded spell slots. You can exchange as many spell slots as you have available. Bonus spell slots must be of a spell rank you can normally cast, and each bonus spell slot must be of a different spell rank. You can also trade any spell slot for two additional cantrips, though you can't trade more than one spell slot at a time for additional cantrips in this way.</p>",
+  "html": "<p>Вы теоретизируете, что слоты заклинаний — сложная базовая энергия, которая питает все заклинания, и вы нашли способ обращаться с иерархией слотов заклинаний, объединяя их, чтобы подпитывать более мощные заклинания.</p><p>Во время дневных приготовлений, вы можете обменять 2 слота одного ранга на бонусный слот вплоть до 2 рангов выше обменянных слотов. Вы можете обменять столько слотов, сколько у вас доступно. Бонусные слоты должны быть тех рангов, которые вы можете колдовать с помощью своих слотов, и каждый бонусный слот должен быть разного ранга. Также вы можете обменять любой слот заклинания на 2 дополнительных чары, однако вы таким способом не можете обменять более одного слота заклинаний, чтобы получить больше чар.</p>",
   "url": "https://2e.aonprd.com/ArcaneThesis.aspx?ID=8",
   "source": "Player Core",
-  "short": "Смешивание заклинаний",
-  "note": "В переводе Дока и Юры есть только название — описание из оригинала Archives of Nethys."
+  "short": "Смешивание заклинаний"
  },
  "thesis-spell-substitution": {
   "name": "Подмена заклинаний",
-  "html": "<p>You don't accept the fact that once spells are prepared, they can't be changed until your next daily preparations, and you have uncovered a shortcut allowing you to substitute new spells for those you originally prepared. You can spend 10 minutes to empty one of your prepared spell slots and prepare a different spell from your spellbook in its place. If you are interrupted during such a swap, the original spell remains prepared and can still be cast. You can try again to swap out the spell later, but you must start the process over again.</p>",
+  "html": "<p>Вы не принимаете тот факт, что после того, как заклинания подготовлены, они не могут быть изменены до следующих ежедневных приготовлений, и вы обнаружили лазейку, позволяющую вам заменить подготовленные заклинания на новые.</p><p>Вы можете потратить 10 минут, чтобы освободить один из ваших подготовленных слотов и подготовить в нём другое заклинание. Если вас прервали во время замены, оригинальное заклинание остаётся подготовленным и все еще может быть использовано. Вы можете попытаться заменить заклинание позднее, но вам надо начинать процесс с начала.</p>",
   "url": "https://2e.aonprd.com/ArcaneThesis.aspx?ID=9",
   "source": "Player Core",
-  "short": "Подмена заклинаний",
-  "note": "В переводе Дока и Юры есть только название — описание из оригинала Archives of Nethys."
+  "short": "Подмена заклинаний"
  },
  "thesis-staff-nexus": {
   "name": "Узы посоха",
-  "html": "<p>Your thesis maintains that early and intense adoption of staves from the first days of study can create a symbiotic bond between spellcaster and staff, allowing them to create remarkable magic together. You've formed such a connection with a makeshift staff you built, and you are ready to infuse any staff you encounter with greater power.</p><p>You begin play with a makeshift <a href=\"https://2e.aonprd.com/Rules.aspx?ID=3211\">staff</a> of your own invention. It has the magical trait and contains one cantrip and one 1st-rank spell, both from your spellbook. During your daily preparations, you can expend one spell to grant the staff a number of charges equal to that spell's rank, which dissipate after 24 hours. While you are holding the staff, you can Cast the Spells it contains. The 1st-rank spell consumes 1 charge but the cantrip doesn't require charges. If your staff is destroyed, you can create a new one over the course of 1 hour, though it has no charges.</p><p>During your daily preparations, you can merge your makeshift staff with another staff in your possession, adding the two chosen spells to it. This staff gains charges from preparing it and from expending spells. Magical staves are described on <a href=\"https://2e.aonprd.com/Rules.aspx?ID=3211\">the Staves page</a> of <i>GM Core</i>.</p><p>At 8th level, you can expend two spells instead of one when preparing any staff, adding additional charges equal to the combined ranks of the expended spells. At 16th level, you can expend up to a total of three spells to add charges to the staff, adding additional charges equal to the combined ranks of all three spells.</p>",
+  "html": "<p>Ваша диссертация утверждает, что раннее и интенсивное использование посохов, с первых дней обучения может создать симбиотическую связь между заклинателем и посохом, позволяя им вместе создавать замечательную магию. Вы образовали такую связь с созданным вами импровизированным посохом, и готовы наполнить большей силой любой посох, с которым вы сталкиваетесь.</p><p>Вы начинаете игру с импровизированным посохом собственной разработки. Он содержит 1 чары и 1 заклинание 1-го ранга, оба из вашей книги заклинаний, но он не получает заряды как обычно во время ваших ежедневных приготовлений; вы можете потратить слот заклинания, чтобы дать ему заряды таким же образом, как вы бы добавили дополнительные заряды в обычный посох (см. <i>Подготовка посоха</i>). Пока вы держите посох, вы можете <i>Сотворять</i> находящиеся в нём заклинания. Заклинание 1-го ранга расходует 1 заряд, но чары не требуют зарядов. Если ваш посох уничтожен, вы можете создать новый в течение 1 часа, но он не будет содержать зарядов.</p><p>Во время своих ежедневных приготовлений вы можете объединить свой импровизированный посох с другим имеющимся у вас посохом, добавляя к нему 2 выбранных заклинания. Этот посох получает заряды от подготовки и от расходования заклинаний.</p><p>На 8-м уровне, при подготовке посоха, вы можете израсходовать 2 заклинания, вместо одного, добавляя дополнительные заряды, в количестве общего ранга израсходованных заклинаний. На 16-м уровне, вы можете израсходовать вплоть до 3 заклинаний, добавляя дополнительные заряды, в количестве общего ранга всех 3 заклинаний израсходованных при подготовке.</p>",
   "url": "https://2e.aonprd.com/ArcaneThesis.aspx?ID=10",
   "source": "Player Core",
-  "short": "Узы посоха",
-  "note": "В переводе Дока и Юры есть только название — описание из оригинала Archives of Nethys."
+  "short": "Узы посоха"
  },
  "theme-destruction": {
   "name": "Разрушение",
@@ -261,7 +244,7 @@
   "traits": [
    {
     "slug": "witch",
-    "name": "Witch"
+    "name": "Ведьма"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4994",
@@ -276,15 +259,15 @@
   "traits": [
    {
     "slug": "magus",
-    "name": "Magus"
+    "name": "Магус"
    },
    {
     "slug": "sorcerer",
-    "name": "Sorcerer"
+    "name": "Чародей"
    },
    {
     "slug": "thaumaturge",
-    "name": "Thaumaturge"
+    "name": "Тауматург"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5024",
@@ -299,35 +282,35 @@
   "traits": [
    {
     "slug": "bard",
-    "name": "Bard"
+    "name": "Бард"
    },
    {
     "slug": "cleric",
-    "name": "Cleric"
+    "name": "Жрец"
    },
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "druid",
-    "name": "Druid"
+    "name": "Друид"
    },
    {
     "slug": "oracle",
-    "name": "Oracle"
+    "name": "Оракул"
    },
    {
     "slug": "sorcerer",
-    "name": "Sorcerer"
+    "name": "Чародей"
    },
    {
     "slug": "spellshape",
-    "name": "Spellshape"
+    "name": "Форма заклинаний"
    },
    {
     "slug": "witch",
-    "name": "Witch"
+    "name": "Ведьма"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4577",
@@ -352,27 +335,27 @@
   "traits": [
    {
     "slug": "druid",
-    "name": "Druid"
+    "name": "Друид"
    },
    {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Воздействие"
    },
    {
     "slug": "oracle",
-    "name": "Oracle"
+    "name": "Оракул"
    },
    {
     "slug": "sorcerer",
-    "name": "Sorcerer"
+    "name": "Чародей"
    },
    {
     "slug": "spellshape",
-    "name": "Spellshape"
+    "name": "Форма заклинаний"
    },
    {
     "slug": "witch",
-    "name": "Witch"
+    "name": "Ведьма"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4715",
@@ -387,31 +370,31 @@
   "traits": [
    {
     "slug": "bard",
-    "name": "Bard"
+    "name": "Бард"
    },
    {
     "slug": "cleric",
-    "name": "Cleric"
+    "name": "Жрец"
    },
    {
     "slug": "magus",
-    "name": "Magus"
+    "name": "Магус"
    },
    {
     "slug": "oracle",
-    "name": "Oracle"
+    "name": "Оракул"
    },
    {
     "slug": "psychic",
-    "name": "Psychic"
+    "name": "Экстрасенс"
    },
    {
     "slug": "sorcerer",
-    "name": "Sorcerer"
+    "name": "Чародей"
    },
    {
     "slug": "witch",
-    "name": "Witch"
+    "name": "Ведьма"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4580",
@@ -426,23 +409,23 @@
   "traits": [
    {
     "slug": "animist",
-    "name": "Animist"
+    "name": "Анимист"
    },
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "necromancer",
-    "name": "Necromancer"
+    "name": "Некромант"
    },
    {
     "slug": "spellshape",
-    "name": "Spellshape"
+    "name": "Форма заклинаний"
    },
    {
     "slug": "witch",
-    "name": "Witch"
+    "name": "Ведьма"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4997",
@@ -457,7 +440,7 @@
   "traits": [
    {
     "slug": "spellshape",
-    "name": "Spellshape"
+    "name": "Форма заклинаний"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9388",
@@ -472,7 +455,7 @@
   "traits": [
    {
     "slug": "spellshape",
-    "name": "Spellshape"
+    "name": "Форма заклинаний"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5026",
@@ -487,27 +470,27 @@
   "traits": [
    {
     "slug": "animist",
-    "name": "Animist"
+    "name": "Анимист"
    },
    {
     "slug": "druid",
-    "name": "Druid"
+    "name": "Друид"
    },
    {
     "slug": "magus",
-    "name": "Magus"
+    "name": "Магус"
    },
    {
     "slug": "sorcerer",
-    "name": "Sorcerer"
+    "name": "Чародей"
    },
    {
     "slug": "thaumaturge",
-    "name": "Thaumaturge"
+    "name": "Тауматург"
    },
    {
     "slug": "witch",
-    "name": "Witch"
+    "name": "Ведьма"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4717",
@@ -522,11 +505,11 @@
   "traits": [
    {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Воздействие"
    },
    {
     "slug": "spellshape",
-    "name": "Spellshape"
+    "name": "Форма заклинаний"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5027",
@@ -544,11 +527,11 @@
   "traits": [
    {
     "slug": "oracle",
-    "name": "Oracle"
+    "name": "Оракул"
    },
    {
     "slug": "sorcerer",
-    "name": "Sorcerer"
+    "name": "Чародей"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5028",
@@ -564,11 +547,11 @@
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "teleportation",
-    "name": "Teleportation"
+    "name": "Телепортация"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5029",
@@ -583,11 +566,11 @@
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "spellshape",
-    "name": "Spellshape"
+    "name": "Форма заклинаний"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9389",
@@ -614,11 +597,11 @@
   "traits": [
    {
     "slug": "arcane",
-    "name": "Arcane"
+    "name": "Арканный"
    },
    {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Воздействие"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5031",
@@ -633,23 +616,23 @@
   "traits": [
    {
     "slug": "uncommon",
-    "name": "Uncommon"
+    "name": "Необычный"
    },
    {
     "slug": "aura",
-    "name": "Aura"
+    "name": "Аура"
    },
    {
     "slug": "cleric",
-    "name": "Cleric"
+    "name": "Жрец"
    },
    {
     "slug": "necromancy",
-    "name": "Necromancy"
+    "name": "Некромантия"
    },
    {
     "slug": "oracle",
-    "name": "Oracle"
+    "name": "Оракул"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3483",
@@ -677,31 +660,31 @@
   "traits": [
    {
     "slug": "uncommon",
-    "name": "Uncommon"
+    "name": "Необычный"
    },
    {
     "slug": "cleric",
-    "name": "Cleric"
+    "name": "Жрец"
    },
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "metamagic",
-    "name": "Metamagic"
+    "name": "Форма заклинаний"
    },
    {
     "slug": "oracle",
-    "name": "Oracle"
+    "name": "Оракул"
    },
    {
     "slug": "sorcerer",
-    "name": "Sorcerer"
+    "name": "Чародей"
    },
    {
     "slug": "witch",
-    "name": "Witch"
+    "name": "Ведьма"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3632",
@@ -716,15 +699,15 @@
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Воздействие"
    },
    {
     "slug": "spellshape",
-    "name": "Spellshape"
+    "name": "Форма заклинаний"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5033",
@@ -769,35 +752,35 @@
   "traits": [
    {
     "slug": "bard",
-    "name": "Bard"
+    "name": "Бард"
    },
    {
     "slug": "cleric",
-    "name": "Cleric"
+    "name": "Жрец"
    },
    {
     "slug": "druid",
-    "name": "Druid"
+    "name": "Друид"
    },
    {
     "slug": "necromancer",
-    "name": "Necromancer"
+    "name": "Некромант"
    },
    {
     "slug": "oracle",
-    "name": "Oracle"
+    "name": "Оракул"
    },
    {
     "slug": "psychic",
-    "name": "Psychic"
+    "name": "Экстрасенс"
    },
    {
     "slug": "sorcerer",
-    "name": "Sorcerer"
+    "name": "Чародей"
    },
    {
     "slug": "witch",
-    "name": "Witch"
+    "name": "Ведьма"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4602",
@@ -824,11 +807,11 @@
   "traits": [
    {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Воздействие"
    },
    {
     "slug": "spellshape",
-    "name": "Spellshape"
+    "name": "Форма заклинаний"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5037",
@@ -843,31 +826,31 @@
   "traits": [
    {
     "slug": "uncommon",
-    "name": "Uncommon"
+    "name": "Необычный"
    },
    {
     "slug": "bard",
-    "name": "Bard"
+    "name": "Бард"
    },
    {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Воздействие"
    },
    {
     "slug": "metamagic",
-    "name": "Metamagic"
+    "name": "Форма заклинаний"
    },
    {
     "slug": "oracle",
-    "name": "Oracle"
+    "name": "Оракул"
    },
    {
     "slug": "sorcerer",
-    "name": "Sorcerer"
+    "name": "Чародей"
    },
    {
     "slug": "witch",
-    "name": "Witch"
+    "name": "Ведьма"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4386",
@@ -892,19 +875,19 @@
   "traits": [
    {
     "slug": "uncommon",
-    "name": "Uncommon"
+    "name": "Необычный"
    },
    {
     "slug": "bard",
-    "name": "Bard"
+    "name": "Бард"
    },
    {
     "slug": "sorcerer",
-    "name": "Sorcerer"
+    "name": "Чародей"
    },
    {
     "slug": "witch",
-    "name": "Witch"
+    "name": "Ведьма"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4130",
@@ -920,11 +903,11 @@
   "traits": [
    {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Воздействие"
    },
    {
     "slug": "spellshape",
-    "name": "Spellshape"
+    "name": "Форма заклинаний"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9390",
@@ -949,19 +932,19 @@
   "traits": [
    {
     "slug": "auditory",
-    "name": "Auditory"
+    "name": "Слуховой"
    },
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "linguistic",
-    "name": "Linguistic"
+    "name": "Языковой"
    },
    {
     "slug": "mental",
-    "name": "Mental"
+    "name": "Ментальный"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9395",
@@ -976,19 +959,19 @@
   "traits": [
    {
     "slug": "druid",
-    "name": "Druid"
+    "name": "Друид"
    },
    {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Воздействие"
    },
    {
     "slug": "sorcerer",
-    "name": "Sorcerer"
+    "name": "Чародей"
    },
    {
     "slug": "spellshape",
-    "name": "Spellshape"
+    "name": "Форма заклинаний"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4743",
@@ -1005,31 +988,31 @@
   "traits": [
    {
     "slug": "bard",
-    "name": "Bard"
+    "name": "Бард"
    },
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "necromancer",
-    "name": "Necromancer"
+    "name": "Некромант"
    },
    {
     "slug": "oracle",
-    "name": "Oracle"
+    "name": "Оракул"
    },
    {
     "slug": "sorcerer",
-    "name": "Sorcerer"
+    "name": "Чародей"
    },
    {
     "slug": "spellshape",
-    "name": "Spellshape"
+    "name": "Форма заклинаний"
    },
    {
     "slug": "witch",
-    "name": "Witch"
+    "name": "Ведьма"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4614",
@@ -1054,7 +1037,7 @@
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9392",
@@ -1089,11 +1072,11 @@
   "traits": [
    {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Воздействие"
    },
    {
     "slug": "spellshape",
-    "name": "Spellshape"
+    "name": "Форма заклинаний"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5042",
@@ -1108,7 +1091,7 @@
   "traits": [
    {
     "slug": "fortune",
-    "name": "Fortune"
+    "name": "Удача"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5043",
@@ -1123,23 +1106,23 @@
   "traits": [
    {
     "slug": "arcane",
-    "name": "Arcane"
+    "name": "Арканный"
    },
    {
     "slug": "detection",
-    "name": "Detection"
+    "name": "Обнаружение"
    },
    {
     "slug": "magus",
-    "name": "Magus"
+    "name": "Магус"
    },
    {
     "slug": "oracle",
-    "name": "Oracle"
+    "name": "Оракул"
    },
    {
     "slug": "sorcerer",
-    "name": "Sorcerer"
+    "name": "Чародей"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5044",
@@ -1154,19 +1137,19 @@
   "traits": [
    {
     "slug": "uncommon",
-    "name": "Uncommon"
+    "name": "Необычный"
    },
    {
     "slug": "cleric",
-    "name": "Cleric"
+    "name": "Жрец"
    },
    {
     "slug": "necromancy",
-    "name": "Necromancy"
+    "name": "Некромантия"
    },
    {
     "slug": "oracle",
-    "name": "Oracle"
+    "name": "Оракул"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3484",
@@ -1183,7 +1166,7 @@
   "traits": [
    {
     "slug": "teleportation",
-    "name": "Teleportation"
+    "name": "Телепортация"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9391",
@@ -1208,11 +1191,11 @@
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "spellshape",
-    "name": "Spellshape"
+    "name": "Форма заклинаний"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9387",
@@ -1227,7 +1210,7 @@
   "traits": [
    {
     "slug": "witch",
-    "name": "Witch"
+    "name": "Ведьма"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5016",
@@ -1242,11 +1225,11 @@
   "traits": [
    {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Воздействие"
    },
    {
     "slug": "spellshape",
-    "name": "Spellshape"
+    "name": "Форма заклинаний"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5046",
@@ -1263,27 +1246,27 @@
   "traits": [
    {
     "slug": "uncommon",
-    "name": "Uncommon"
+    "name": "Необычный"
    },
    {
     "slug": "cleric",
-    "name": "Cleric"
+    "name": "Жрец"
    },
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "metamagic",
-    "name": "Metamagic"
+    "name": "Форма заклинаний"
    },
    {
     "slug": "necromancy",
-    "name": "Necromancy"
+    "name": "Некромантия"
    },
    {
     "slug": "oracle",
-    "name": "Oracle"
+    "name": "Оракул"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3485",
@@ -1301,7 +1284,7 @@
   "traits": [
    {
     "slug": "uncommon",
-    "name": "Uncommon"
+    "name": "Необычный"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=2731",
@@ -1328,27 +1311,27 @@
   "traits": [
    {
     "slug": "bard",
-    "name": "Bard"
+    "name": "Бард"
    },
    {
     "slug": "druid",
-    "name": "Druid"
+    "name": "Друид"
    },
    {
     "slug": "necromancer",
-    "name": "Necromancer"
+    "name": "Некромант"
    },
    {
     "slug": "sorcerer",
-    "name": "Sorcerer"
+    "name": "Чародей"
    },
    {
     "slug": "summoner",
-    "name": "Summoner"
+    "name": "Призыватель"
    },
    {
     "slug": "witch",
-    "name": "Witch"
+    "name": "Ведьма"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4629",
@@ -1363,19 +1346,19 @@
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "light",
-    "name": "Light"
+    "name": "Свет"
    },
    {
     "slug": "sorcerer",
-    "name": "Sorcerer"
+    "name": "Чародей"
    },
    {
     "slug": "spellshape",
-    "name": "Spellshape"
+    "name": "Форма заклинаний"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5048",
@@ -1390,7 +1373,7 @@
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5049",
@@ -1427,11 +1410,11 @@
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "mental",
-    "name": "Mental"
+    "name": "Ментальный"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5052",
@@ -1456,7 +1439,7 @@
   "traits": [
    {
     "slug": "uncommon",
-    "name": "Uncommon"
+    "name": "Необычный"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=1246",
@@ -1491,7 +1474,7 @@
   "traits": [
    {
     "slug": "sorcerer",
-    "name": "Sorcerer"
+    "name": "Чародей"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5056",
@@ -1508,11 +1491,11 @@
   "traits": [
    {
     "slug": "uncommon",
-    "name": "Uncommon"
+    "name": "Необычный"
    },
    {
     "slug": "metamagic",
-    "name": "Metamagic"
+    "name": "Форма заклинаний"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=2759",

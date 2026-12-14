@@ -1,0 +1,131 @@
+{
+  "$schema": "../../schema/labels.schema.json",
+  "langs": [
+    {
+      "id": "aon",
+      "label": "оригинал",
+      "title": "Оригинал (Archives of Nethys)",
+      "source": "Archives of Nethys",
+      "terms": {
+        "feat": "черта",
+        "feats": "черты",
+        "Feat": "Черта",
+        "Feats": "Черты",
+        "prereq": "Требования",
+        "fCommon": "только обычные (Common)",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить формы заклинаний (Spellshape)",
+        "fLegacy": "доремастерные черты (Legacy)",
+        "fUnholy": "нечестивые (Unholy)"
+      }
+    },
+    {
+      "id": "pf2ru",
+      "label": "pf2.ru",
+      "title": "Офф. перевод Hobby Games (pf2.ru)",
+      "source": "pf2.ru",
+      "terms": {
+        "feat": "черта",
+        "feats": "черты",
+        "Feat": "Черта",
+        "Feats": "Черты",
+        "prereq": "Критерии",
+        "fCommon": "только обычные",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить метамагию",
+        "fLegacy": "доремастерные черты",
+        "fUnholy": "нечестивые"
+      }
+    },
+    {
+      "id": "doc",
+      "label": "pf2e.ru",
+      "title": "Фан. перевод Юры и Дока (pf2e.ru)",
+      "source": "перевод Дока и Юры (Foundry)",
+      "terms": {
+        "feat": "способность",
+        "feats": "способности",
+        "Feat": "Способность",
+        "Feats": "Способности",
+        "prereq": "Предварительные условия",
+        "fCommon": "только обычные",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить формы заклинаний",
+        "fLegacy": "доремастерные способности",
+        "fUnholy": "нечестивые"
+      }
+    }
+  ],
+  "texts": {
+    "aon": {
+      "root": {
+        "name": "Gunslinger",
+        "html": "A master of firearms and crossbows who relies on daring deeds and quick reloads. The way is chosen at 1st level (cards above the tree); some feats need a specific way."
+      },
+      "group-way": {
+        "name": "Way"
+      },
+      "theme-shot": {
+        "name": "Shots",
+        "html": "Aimed, ricocheting and devastating shots."
+      },
+      "theme-reload": {
+        "name": "Reloads & Munitions",
+        "html": "Fast draws, reloads and crafted ammunition."
+      },
+      "theme-melee": {
+        "name": "Gun & Blade",
+        "html": "Firearms up close: blade and pistol, bayonets, blasts and challenges."
+      },
+      "theme-grit": {
+        "name": "Grit & Movement",
+        "html": "Diving for cover, juking and enduring; the Greenwatch feats."
+      }
+    },
+    "pf2ru": {
+      "root": {
+        "name": "Ганслингер"
+      },
+      "group-way": {
+        "name": "Путь"
+      },
+      "theme-shot": {
+        "name": "Выстрелы"
+      },
+      "theme-reload": {
+        "name": "Перезарядка и боеприпасы"
+      },
+      "theme-melee": {
+        "name": "Ствол и клинок"
+      },
+      "theme-grit": {
+        "name": "Стойкость и движение"
+      }
+    },
+    "doc": {
+      "root": {
+        "name": "Ганслингер"
+      },
+      "group-way": {
+        "name": "Путь"
+      },
+      "theme-shot": {
+        "name": "Выстрелы"
+      },
+      "theme-reload": {
+        "name": "Перезарядка и боеприпасы"
+      },
+      "theme-melee": {
+        "name": "Ствол и клинок"
+      },
+      "theme-grit": {
+        "name": "Стойкость и движение"
+      }
+    }
+  },
+  "notes": {
+    "noRu": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys.",
+    "noDoc": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys.",
+    "ownEn": "Описание есть только в оригинале Archives of Nethys."
+  }
+}

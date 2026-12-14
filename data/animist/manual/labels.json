@@ -1,0 +1,130 @@
+{
+  "$schema": "../../schema/labels.schema.json",
+  "langs": [
+    {
+      "id": "aon",
+      "label": "оригинал",
+      "title": "Оригинал (Archives of Nethys)",
+      "source": "Archives of Nethys",
+      "terms": {
+        "feat": "черта",
+        "feats": "черты",
+        "Feat": "Черта",
+        "Feats": "Черты",
+        "prereq": "Требования",
+        "fCommon": "только обычные (Common)",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить формы заклинаний (Spellshape)",
+        "fLegacy": "доремастерные черты (Legacy)",
+        "fUnholy": "нечестивые (Unholy)"
+      }
+    },
+    {
+      "id": "pf2ru",
+      "label": "pf2.ru",
+      "title": "Офф. перевод Hobby Games (pf2.ru)",
+      "source": "pf2.ru",
+      "terms": {
+        "feat": "черта",
+        "feats": "черты",
+        "Feat": "Черта",
+        "Feats": "Черты",
+        "prereq": "Критерии",
+        "fCommon": "только обычные",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить метамагию",
+        "fLegacy": "доремастерные черты",
+        "fUnholy": "нечестивые"
+      }
+    },
+    {
+      "id": "doc",
+      "label": "pf2e.ru",
+      "title": "Фан. перевод Юры и Дока (pf2e.ru)",
+      "source": "перевод Дока и Юры (Foundry)",
+      "terms": {
+        "feat": "способность",
+        "feats": "способности",
+        "Feat": "Способность",
+        "Feats": "Способности",
+        "prereq": "Предварительные условия",
+        "fCommon": "только обычные",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить формы заклинаний",
+        "fLegacy": "доремастерные способности",
+        "fUnholy": "нечестивые"
+      }
+    }
+  ],
+  "texts": {
+    "aon": {
+      "root": {
+        "name": "Animist",
+        "html": "A divine spellcaster who bonds with apparitions — spirits of places, ideas and memories — and channels their magic. The practice is chosen at 1st level, apparitions above the tree: two at 1st level, three at 7th and four at 15th."
+      },
+      "group-practice": {
+        "name": "Practice"
+      },
+      "group-apparition": {
+        "name": "Apparitions"
+      },
+      "theme-apparition": {
+        "name": "Apparitions",
+        "html": "Bonding with apparitions: sensing, channeling and walking with spirits."
+      },
+      "theme-wandering": {
+        "name": "Wandering & Stances",
+        "html": "Wandering feats that shift with the attuned apparitions, and the channeler's stances."
+      },
+      "theme-spells": {
+        "name": "Spells & Familiar",
+        "html": "Spirit-shaped spells, the spirit familiar and the walk through the wilds."
+      }
+    },
+    "pf2ru": {
+      "root": {
+        "name": "Анимист"
+      },
+      "group-practice": {
+        "name": "Практика"
+      },
+      "group-apparition": {
+        "name": "Видения"
+      },
+      "theme-apparition": {
+        "name": "Видения"
+      },
+      "theme-wandering": {
+        "name": "Странствия и стойки"
+      },
+      "theme-spells": {
+        "name": "Заклинания и фамильяр"
+      }
+    },
+    "doc": {
+      "root": {
+        "name": "Анимист"
+      },
+      "group-practice": {
+        "name": "Практика"
+      },
+      "group-apparition": {
+        "name": "Видения"
+      },
+      "theme-apparition": {
+        "name": "Видения"
+      },
+      "theme-wandering": {
+        "name": "Странствия и стойки"
+      },
+      "theme-spells": {
+        "name": "Заклинания и фамильяр"
+      }
+    }
+  },
+  "notes": {
+    "noRu": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys.",
+    "noDoc": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys.",
+    "ownEn": "Описание есть только в оригинале Archives of Nethys."
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "$schema": "../../schema/labels.schema.json",
+  "langs": [
+    {
+      "id": "aon",
+      "label": "оригинал",
+      "title": "Оригинал (Archives of Nethys)",
+      "source": "Archives of Nethys",
+      "terms": {
+        "feat": "черта",
+        "feats": "черты",
+        "Feat": "Черта",
+        "Feats": "Черты",
+        "prereq": "Требования",
+        "fCommon": "только обычные (Common)",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить формы заклинаний (Spellshape)",
+        "fLegacy": "доремастерные черты (Legacy)",
+        "fUnholy": "нечестивые (Unholy)"
+      }
+    },
+    {
+      "id": "pf2ru",
+      "label": "pf2.ru",
+      "title": "Офф. перевод Hobby Games (pf2.ru)",
+      "source": "pf2.ru",
+      "terms": {
+        "feat": "черта",
+        "feats": "черты",
+        "Feat": "Черта",
+        "Feats": "Черты",
+        "prereq": "Критерии",
+        "fCommon": "только обычные",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить метамагию",
+        "fLegacy": "доремастерные черты",
+        "fUnholy": "нечестивые"
+      }
+    },
+    {
+      "id": "doc",
+      "label": "pf2e.ru",
+      "title": "Фан. перевод Юры и Дока (pf2e.ru)",
+      "source": "перевод Дока и Юры (Foundry)",
+      "terms": {
+        "feat": "способность",
+        "feats": "способности",
+        "Feat": "Способность",
+        "Feats": "Способности",
+        "prereq": "Предварительные условия",
+        "fCommon": "только обычные",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить формы заклинаний",
+        "fLegacy": "доремастерные способности",
+        "fUnholy": "нечестивые"
+      }
+    }
+  ],
+  "texts": {
+    "aon": {
+      "root": {
+        "name": "Fighter",
+        "html": "A master of weapons and armor who wins fights through skill, tactics and relentless attacks. Fighters have no subclass: pick fighter feats along the branches below."
+      },
+      "theme-power": {
+        "name": "Heavy Weapons",
+        "html": "Big swings with two-handed and reach weapons: Vicious Swing, Furious Focus, sweeping and finishing blows."
+      },
+      "theme-charge": {
+        "name": "Charge & Mobility",
+        "html": "Close the distance: charges, leaps and strikes on the move."
+      },
+      "theme-control": {
+        "name": "Maneuvers",
+        "html": "Grapple, shove, trip and disarm: Athletics maneuvers that control where enemies stand."
+      },
+      "theme-dual": {
+        "name": "Two Weapons",
+        "html": "Fighting with a weapon in each hand: paired strikes, parries and ripostes."
+      },
+      "theme-duel": {
+        "name": "Dueling",
+        "html": "One weapon and a free hand: parries, ripostes, lunges and precise finishers."
+      },
+      "theme-shield": {
+        "name": "Shield",
+        "html": "Blocking, shield bashes and protecting allies with your shield."
+      },
+      "theme-ranged": {
+        "name": "Ranged",
+        "html": "Bows, crossbows and thrown weapons: multiple shots, ricochets and aimed attacks."
+      },
+      "theme-tactics": {
+        "name": "Tactics",
+        "html": "Reading the battlefield: openings, reactions and exploiting weakened foes."
+      },
+      "theme-mastery": {
+        "name": "Mastery",
+        "html": "Weapon mastery and a warrior’s resolve: new weapon groups, critical hits, flexibility, fighting blind."
+      }
+    },
+    "pf2ru": {
+      "root": {
+        "name": "Воин"
+      },
+      "theme-power": {
+        "name": "Тяжёлое оружие"
+      },
+      "theme-charge": {
+        "name": "Натиск и подвижность"
+      },
+      "theme-control": {
+        "name": "Приёмы"
+      },
+      "theme-dual": {
+        "name": "Два оружия"
+      },
+      "theme-duel": {
+        "name": "Дуэль"
+      },
+      "theme-shield": {
+        "name": "Щит"
+      },
+      "theme-ranged": {
+        "name": "Дальний бой"
+      },
+      "theme-tactics": {
+        "name": "Тактика"
+      },
+      "theme-mastery": {
+        "name": "Мастерство"
+      }
+    },
+    "doc": {
+      "root": {
+        "name": "Воин"
+      },
+      "theme-power": {
+        "name": "Тяжёлое оружие"
+      },
+      "theme-charge": {
+        "name": "Натиск и подвижность"
+      },
+      "theme-control": {
+        "name": "Приёмы"
+      },
+      "theme-dual": {
+        "name": "Два оружия"
+      },
+      "theme-duel": {
+        "name": "Дуэль"
+      },
+      "theme-shield": {
+        "name": "Щит"
+      },
+      "theme-ranged": {
+        "name": "Дальний бой"
+      },
+      "theme-tactics": {
+        "name": "Тактика"
+      },
+      "theme-mastery": {
+        "name": "Мастерство"
+      }
+    }
+  },
+  "notes": {
+    "noRu": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys.",
+    "noDoc": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys.",
+    "ownEn": "Описание есть только в оригинале Archives of Nethys."
+  }
+}

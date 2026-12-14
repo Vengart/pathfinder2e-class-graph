@@ -1,0 +1,129 @@
+{
+  "$schema": "../../schema/rules.schema.json",
+  "class": {
+    "id": "witch",
+    "gen": "ведьмы",
+    "featLevels": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20
+    ],
+    "maxLevel": 20
+  },
+  "aon": {
+    "classId": 38,
+    "className": "Witch",
+    "trait": "Witch",
+    "features": [
+      "Witch Spellcasting",
+      "Familiar",
+      "Hex Spells",
+      "Magical Fortitude",
+      "Defensive Robes",
+      "Will of the Pupil",
+      "Patron's Gift"
+    ],
+    "subclass": {
+      "category": "patron",
+      "feature": "Patron",
+      "group": "group-patron",
+      "prefix": "patron",
+      "prereqSuffix": " patron",
+      "traditionLabel": "Spell List"
+    }
+  },
+  "themes": [
+    "theme-familiar",
+    "theme-hex",
+    "theme-lesson",
+    "theme-craft",
+    "theme-armaments",
+    "theme-spellshape"
+  ],
+  "themeByName": {
+    "Familiar's Language": "theme-familiar",
+    "Enhanced Familiar": "theme-familiar",
+    "Incredible Familiar": "theme-familiar",
+    "Improved Familiar (Witch)": "theme-familiar",
+    "Spirit Familiar (Witch)": "theme-familiar",
+    "Stitched Familiar": "theme-familiar",
+    "Scatter Swarm": "theme-familiar",
+    "Familiar's Eyes": "theme-familiar",
+    "Witch's Charge": "theme-familiar",
+    "Witch's Communion": "theme-familiar",
+    "Divine Emissary": "theme-familiar",
+    "Cackle": "theme-hex",
+    "Hex Focus": "theme-hex",
+    "Split Hex": "theme-hex",
+    "Hex Master": "theme-hex",
+    "Siphon Power": "theme-hex",
+    "Effortless Concentration": "theme-hex",
+    "Coven Spell": "theme-hex",
+    "Patron’s Presence": "theme-hex",
+    "Patron’s Claim": "theme-hex",
+    "Patron's Truth": "theme-hex",
+    "Basic Lesson": "theme-lesson",
+    "Greater Lesson": "theme-lesson",
+    "Major Lesson": "theme-lesson",
+    "Wortwitch": "theme-lesson",
+    "Rites of Convocation": "theme-lesson",
+    "Rites of Transfiguration": "theme-lesson",
+    "Portents of the Haruspex": "theme-lesson",
+    "Cauldron": "theme-craft",
+    "Witch’s Bottle": "theme-craft",
+    "Double, Double": "theme-craft",
+    "Ceremonial Knife": "theme-craft",
+    "Witch’s Broom": "theme-craft",
+    "Witch's Hut": "theme-craft",
+    "Murksight": "theme-craft",
+    "Witch's Armaments": "theme-armaments",
+    "Sympathetic Strike": "theme-armaments",
+    "Wild Witch's Armaments": "theme-armaments",
+    "Syu Tak-Nwa's Skillful Tresses": "theme-armaments",
+    "Syu Tak-Nwa's Deadly Hair": "theme-armaments",
+    "Syu Tak-Nwa's Hexed Locks": "theme-armaments",
+    "Demon's Hair": "theme-armaments",
+    "Counterspell": "theme-spellshape",
+    "Reflect Spell": "theme-spellshape",
+    "Widen Spell": "theme-spellshape",
+    "Reach Spell": "theme-spellshape",
+    "Conceal Spell": "theme-spellshape",
+    "Cantrip Expansion": "theme-spellshape",
+    "Detonating Spell": "theme-spellshape",
+    "Steady Spellcasting": "theme-spellshape",
+    "Chaotic Spell": "theme-spellshape",
+    "Quickened Casting": "theme-spellshape",
+    "Helt's Spelldance": "theme-spellshape"
+  },
+  "overrides": {},
+  "prereqAlias": {},
+  "passivePrereq": [
+    "^(trained|expert|master|legendary) in ",
+    "^a familiar",
+    "^you follow a",
+    "^patron's gift$"
+  ],
+  "outsideFeats": [
+    "Living Hair"
+  ],
+  "excludeFeats": [
+    "Irezoko Tattoo"
+  ],
+  "cardGroups": [
+    {
+      "id": "group-patron",
+      "compact": true
+    }
+  ],
+  "filters": [
+    "uncommon"
+  ],
+  "legend": []
+}

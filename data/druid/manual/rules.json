@@ -1,0 +1,191 @@
+{
+  "$schema": "../../schema/rules.schema.json",
+  "class": {
+    "id": "druid",
+    "gen": "друида",
+    "featLevels": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20
+    ],
+    "maxLevel": 20
+  },
+  "aon": {
+    "classId": 34,
+    "className": "Druid",
+    "trait": "Druid",
+    "features": [
+      "Druid Spellcasting",
+      "Wildsong",
+      "Voice of Nature",
+      "Shield Block",
+      "Wild Willpower"
+    ],
+    "subclass": {
+      "category": "druidic-order",
+      "feature": "Druidic Order",
+      "group": "group-order",
+      "prefix": "order",
+      "prereqSuffix": " order",
+      "grantLabel": "Druid Feat",
+      "grants": {
+        "Animal": "Animal Companion",
+        "Leaf": "Leshy Familiar",
+        "Cultivation": "Leshy Familiar",
+        "Spore": "Leshy Familiar",
+        "Storm": "Storm Born",
+        "Untamed": "Untamed Form",
+        "Flame": "Fire Lung",
+        "Stone": "Steadying Stone",
+        "Wave": "Shore Step"
+      },
+      "countsAs": {
+        "Leaf": [
+          "Cultivation",
+          "Spore"
+        ]
+      }
+    },
+    "choices": [
+      {
+        "feature": "Voice of Nature",
+        "group": "group-voice",
+        "prefix": "voice",
+        "feats": [
+          "Animal Empathy (Druid)",
+          "Plant Empathy"
+        ]
+      }
+    ]
+  },
+  "themes": [
+    "theme-shapes",
+    "theme-transform",
+    "theme-companion",
+    "theme-leaf",
+    "theme-storm",
+    "theme-elements",
+    "theme-spellshape",
+    "theme-primal",
+    "theme-wild"
+  ],
+  "themeByName": {
+    "Untamed Form": "theme-shapes",
+    "Toppling Transformation": "theme-transform",
+    "Misty Transformation": "theme-transform",
+    "Healing Transformation": "theme-transform",
+    "Explosive Metamorphosis": "theme-transform",
+    "Towering Transformation": "theme-transform",
+    "Rip and Tear": "theme-transform",
+    "Brutal Crush": "theme-transform",
+    "Creature Comforts": "theme-transform",
+    "Pesh Skin": "theme-transform",
+    "Animal Companion": "theme-companion",
+    "Animal Empathy (Druid)": "theme-companion",
+    "Leshy Familiar": "theme-companion",
+    "Enhanced Familiar": "theme-companion",
+    "Chiardmar Steed": "theme-companion",
+    "Nidarrmar Steed": "theme-companion",
+    "Plant Empathy": "theme-leaf",
+    "Verdant Weapon": "theme-leaf",
+    "Forest Passage": "theme-leaf",
+    "Grown of Oak": "theme-leaf",
+    "Floral Restoration": "theme-leaf",
+    "Garland Spell": "theme-leaf",
+    "Verdant Metamorphosis": "theme-leaf",
+    "Impaling Briars": "theme-leaf",
+    "Verdant Presence": "theme-leaf",
+    "Hedge Prison": "theme-leaf",
+    "Fungal Exhalation": "theme-leaf",
+    "Storm Born": "theme-storm",
+    "Snowdrift Spell": "theme-storm",
+    "Storm Retribution": "theme-storm",
+    "Wind Caller": "theme-storm",
+    "Thunderclap Spell": "theme-storm",
+    "Uplifting Winds": "theme-storm",
+    "Fire Lung": "theme-elements",
+    "Shore Step": "theme-elements",
+    "Steadying Stone": "theme-elements",
+    "Fire Resistance": "theme-elements",
+    "Natural Swimmer": "theme-elements",
+    "Sheltering Cave": "theme-elements",
+    "Advanced Elemental Spell": "theme-elements",
+    "Intensified Element Stance": "theme-elements",
+    "Fiery Retort": "theme-elements",
+    "Harden Flesh": "theme-elements",
+    "Purifying Spell": "theme-elements",
+    "Raise Menhir": "theme-elements",
+    "Widen Spell": "theme-spellshape",
+    "Reach Spell": "theme-spellshape",
+    "Cryptic Spell": "theme-spellshape",
+    "Current Spell": "theme-spellshape",
+    "Steady Spellcasting": "theme-spellshape",
+    "Overwhelming Energy": "theme-spellshape",
+    "Sow Spell": "theme-spellshape",
+    "Effortless Concentration": "theme-spellshape",
+    "Ley Line Conduit": "theme-spellshape",
+    "Order Explorer": "theme-primal",
+    "Call of the Wild": "theme-primal",
+    "Elemental Summons": "theme-primal",
+    "Fey Caller": "theme-primal",
+    "Primal Focus": "theme-primal",
+    "Defensive Dismissal": "theme-primal",
+    "Necromantic Deflection": "theme-primal",
+    "Timeless Nature": "theme-primal",
+    "Primal Aegis": "theme-primal",
+    "Hierophant's Power": "theme-primal",
+    "Poison Resistance": "theme-wild",
+    "Deimatic Display": "theme-wild",
+    "Can't You See?": "theme-wild",
+    "Eerie Environs": "theme-wild",
+    "Eerie Traces": "theme-wild",
+    "Forgotten Presence": "theme-wild",
+    "Eerie Proclamation": "theme-wild",
+    "Wandering Oasis": "theme-wild",
+    "Leshy Familiar Secrets": "theme-companion"
+  },
+  "overrides": {
+    "Plant Shape": {
+      "requires": [
+        [
+          "order-leaf",
+          "@Untamed Form"
+        ]
+      ]
+    }
+  },
+  "prereqAlias": {
+    "horse animal companion": "Animal Companion"
+  },
+  "passivePrereq": [
+    "^(trained|expert|master|legendary) in ",
+    "^a familiar$",
+    "order spell$",
+    "^strength \\+4$"
+  ],
+  "outsideFeats": [],
+  "excludeFeats": [
+    "Irezoko Tattoo"
+  ],
+  "cardGroups": [
+    {
+      "id": "group-order",
+      "compact": true
+    },
+    {
+      "id": "group-voice",
+      "compact": true
+    }
+  ],
+  "filters": [
+    "uncommon"
+  ],
+  "legend": []
+}

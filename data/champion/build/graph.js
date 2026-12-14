@@ -92,10 +92,9 @@ window.CLASS_DATA = {
    "CHAR_W": 0.7,
    "STEP": 200,
    "ROW": 130,
-   "RAIL": 40,
    "HUB_Y": 300,
    "BUS_GAP": 110,
-   "COL_GAP": 90
+   "COL_GAP": 70
   },
   "layout": {
    "overlaps": 0,
@@ -103,10 +102,10 @@ window.CLASS_DATA = {
    "crossings": 0
   },
   "bounds": {
-   "minX": -3160,
-   "maxX": 3160,
+   "minX": -1644,
+   "maxX": 1644,
    "minY": -1820,
-   "maxY": 1840
+   "maxY": 1710
   },
   "grid": {
    "halves": [
@@ -114,8 +113,8 @@ window.CLASS_DATA = {
      "v": -1,
      "after": -44,
      "start": -365,
-     "minX": -2900,
-     "maxX": 2900,
+     "minX": -1600,
+     "maxX": 1600,
      "rows": [
       {
        "level": 1,
@@ -167,52 +166,48 @@ window.CLASS_DATA = {
      "v": 1,
      "after": 86,
      "start": 365,
-     "minX": -3140,
-     "maxX": 3140,
+     "minX": -1624,
+     "maxX": 1624,
      "rows": [
       {
        "level": 1,
        "y": 430
       },
       {
-       "level": 2,
+       "level": 4,
        "y": 560
       },
       {
-       "level": 4,
+       "level": 6,
        "y": 690
       },
       {
-       "level": 6,
+       "level": 8,
        "y": 820
       },
       {
-       "level": 8,
+       "level": 10,
        "y": 950
       },
       {
-       "level": 10,
+       "level": 12,
        "y": 1080
       },
       {
-       "level": 12,
+       "level": 14,
        "y": 1210
       },
       {
-       "level": 14,
+       "level": 16,
        "y": 1340
       },
       {
-       "level": 16,
+       "level": 18,
        "y": 1470
       },
       {
-       "level": 18,
-       "y": 1600
-      },
-      {
        "level": 20,
-       "y": 1730
+       "y": 1600
       }
      ]
     }
@@ -230,7 +225,12 @@ window.CLASS_DATA = {
      "feats": "черты",
      "Feat": "Черта",
      "Feats": "Черты",
-     "prereq": "Требования"
+     "prereq": "Требования",
+     "fCommon": "только обычные",
+     "fAvail": "только доступные",
+     "fSpellshape": "выделить метамагию",
+     "fLegacy": "доремастерные черты",
+     "fUnholy": "нечестивые"
     }
    },
    {
@@ -243,7 +243,12 @@ window.CLASS_DATA = {
      "feats": "черты",
      "Feat": "Черта",
      "Feats": "Черты",
-     "prereq": "Требования"
+     "prereq": "Требования",
+     "fCommon": "только обычные (Common)",
+     "fAvail": "только доступные",
+     "fSpellshape": "выделить формы заклинаний (Spellshape)",
+     "fLegacy": "доремастерные черты (Legacy)",
+     "fUnholy": "нечестивые (Unholy)"
     }
    },
    {
@@ -256,14 +261,19 @@ window.CLASS_DATA = {
      "feats": "способности",
      "Feat": "Способность",
      "Feats": "Способности",
-     "prereq": "Предварительные условия"
+     "prereq": "Предварительные условия",
+     "fCommon": "только обычные",
+     "fAvail": "только доступные",
+     "fSpellshape": "выделить формы заклинаний",
+     "fLegacy": "доремастерные способности",
+     "fUnholy": "нечестивые"
     }
    }
   ]
  },
  "nodes": [
   {
-   "image": "startChampIcon.webp",
+   "image": "wizard/Class_Paladin_Badge_Icon.png",
    "id": "root",
    "kind": "root",
    "nameEn": "Champion",
@@ -483,8 +493,8 @@ window.CLASS_DATA = {
    "kind": "hub",
    "level": 0,
    "requires": [],
-   "x": -2100,
-   "y": -300,
+   "x": 328,
+   "y": 300,
    "captionSide": "right",
    "captionW": 120
   },
@@ -494,7 +504,7 @@ window.CLASS_DATA = {
    "kind": "hub",
    "level": 0,
    "requires": [],
-   "x": -2340,
+   "x": -348,
    "y": 300,
    "captionSide": "right",
    "captionW": 147
@@ -505,8 +515,8 @@ window.CLASS_DATA = {
    "kind": "hub",
    "level": 0,
    "requires": [],
-   "x": 2100,
-   "y": -300,
+   "x": -1424,
+   "y": 300,
    "captionSide": "right",
    "captionW": 170
   },
@@ -516,8 +526,8 @@ window.CLASS_DATA = {
    "kind": "hub",
    "level": 0,
    "requires": [],
-   "x": -620,
-   "y": -300,
+   "x": 1176,
+   "y": 300,
    "captionSide": "right",
    "captionW": 54
   },
@@ -527,7 +537,7 @@ window.CLASS_DATA = {
    "kind": "hub",
    "level": 0,
    "requires": [],
-   "x": 1260,
+   "x": -952,
    "y": -300,
    "captionSide": "right",
    "captionW": 40
@@ -538,8 +548,8 @@ window.CLASS_DATA = {
    "kind": "hub",
    "level": 0,
    "requires": [],
-   "x": 1740,
-   "y": 300,
+   "x": -676,
+   "y": -300,
    "captionSide": "right",
    "captionW": 80
   },
@@ -549,8 +559,8 @@ window.CLASS_DATA = {
    "kind": "hub",
    "level": 0,
    "requires": [],
-   "x": -100,
-   "y": 300,
+   "x": 600,
+   "y": -300,
    "captionSide": "right",
    "captionW": 170
   },
@@ -560,8 +570,8 @@ window.CLASS_DATA = {
    "kind": "hub",
    "level": 0,
    "requires": [],
-   "x": -1060,
-   "y": -300,
+   "x": 1424,
+   "y": 300,
    "captionSide": "right",
    "captionW": 120
   },
@@ -571,13 +581,13 @@ window.CLASS_DATA = {
    "kind": "hub",
    "level": 0,
    "requires": [],
-   "x": 420,
+   "x": -1400,
    "y": -300,
    "captionSide": "right",
    "captionW": 40
   },
   {
-   "image": "Horse.webp",
+   "image": "wizard/Find_Familiar_Cat_Icon.webp",
    "id": "feat-5885",
    "kind": "feat",
    "nameEn": "Faithful Steed",
@@ -589,8 +599,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-steed",
    "theme": "theme-steed",
-   "x": 2040,
-   "y": 430,
+   "x": -576,
+   "y": -430,
    "captionSide": "below",
    "captionW": 137
   },
@@ -611,8 +621,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-cause",
    "theme": "theme-cause",
-   "x": -2200,
-   "y": -430,
+   "x": -172,
+   "y": 430,
    "captionSide": "below",
    "captionW": 116
   },
@@ -633,13 +643,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-cause",
    "theme": "theme-cause",
-   "x": -2000,
-   "y": -430,
+   "x": 828,
+   "y": 430,
    "captionSide": "below",
    "captionW": 95
   },
   {
-   "image": "prayer.webp",
+   "image": "wizard/Portent_Icon.webp",
    "id": "feat-5883",
    "kind": "feat",
    "nameEn": "Deity's Domain",
@@ -651,8 +661,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-faith",
    "theme": "theme-faith",
-   "x": -1000,
-   "y": 430,
+   "x": 1100,
+   "y": -430,
    "captionSide": "below",
    "captionW": 147
   },
@@ -673,8 +683,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-cause",
    "theme": "theme-cause",
-   "x": -2400,
-   "y": -430,
+   "x": 628,
+   "y": 430,
    "captionSide": "below",
    "captionW": 150
   },
@@ -695,13 +705,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-cause",
    "theme": "theme-cause",
-   "x": -1800,
-   "y": -430,
+   "x": 28,
+   "y": 430,
    "captionSide": "below",
    "captionW": 147
   },
   {
-   "image": "shieldfeatsprotection.webp",
+   "image": "wizard/Shield_spell_Icon.webp",
    "id": "feat-5882",
    "kind": "feat",
    "nameEn": "Defensive Advance",
@@ -713,7 +723,7 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-shield",
    "theme": "theme-shield",
-   "x": 1160,
+   "x": -1252,
    "y": -430,
    "captionSide": "below",
    "captionW": 150
@@ -735,13 +745,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-cause",
    "theme": "theme-cause",
-   "x": -2600,
-   "y": -430,
+   "x": 228,
+   "y": 430,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "prayer.webp",
+   "image": "wizard/Dominate_Person_Icon.webp",
    "id": "feat-5884",
    "kind": "feat",
    "nameEn": "Desperate Prayer",
@@ -753,8 +763,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-faith",
    "theme": "theme-faith",
-   "x": 1200,
-   "y": 430,
+   "x": 1500,
+   "y": -430,
    "captionSide": "below",
    "captionW": 150
   },
@@ -775,8 +785,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-cause",
    "theme": "theme-cause",
-   "x": -1600,
-   "y": -430,
+   "x": 1028,
+   "y": 430,
    "captionSide": "below",
    "captionW": 150
   },
@@ -797,13 +807,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-cause",
    "theme": "theme-cause",
-   "x": -2800,
-   "y": -430,
+   "x": 428,
+   "y": 430,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "prayer.webp",
+   "image": "wizard/Split_Enchantment_Icon.webp",
    "id": "feat-7596",
    "kind": "feat",
    "nameEn": "Splinter Faith",
@@ -815,13 +825,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-faith",
    "theme": "theme-faith",
-   "x": -200,
-   "y": 430,
+   "x": 500,
+   "y": -430,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "prayer.webp",
+   "image": "wizard/Dancing_Lights_Icon.webp",
    "id": "feat-5892",
    "kind": "feat",
    "nameEn": "Divine Grace",
@@ -833,8 +843,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-faith",
    "theme": "theme-faith",
-   "x": 0,
-   "y": 560,
+   "x": 1100,
+   "y": -560,
    "captionSide": "below",
    "captionW": 150
   },
@@ -851,8 +861,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-faith",
    "theme": "theme-faith",
-   "x": -200,
-   "y": 560,
+   "x": 900,
+   "y": -560,
    "captionSide": "below",
    "captionW": 150
   },
@@ -869,8 +879,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-faith",
    "theme": "theme-faith",
-   "x": -600,
-   "y": 560,
+   "x": 500,
+   "y": -560,
    "captionSide": "below",
    "captionW": 150
   },
@@ -887,8 +897,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-faith",
    "theme": "theme-faith",
-   "x": 200,
-   "y": 560,
+   "x": 700,
+   "y": -560,
    "captionSide": "below",
    "captionW": 150
   },
@@ -905,8 +915,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-faith",
    "theme": "theme-faith",
-   "x": 800,
-   "y": 560,
+   "x": 100,
+   "y": -560,
    "captionSide": "below",
    "captionW": 137
   },
@@ -927,13 +937,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-aura",
    "theme": "theme-aura",
-   "x": -520,
-   "y": -690,
+   "x": 1076,
+   "y": 560,
    "captionSide": "below",
    "captionW": 116
   },
   {
-   "image": "Unholy.webp",
+   "image": "wizard/Fear_Icon.webp",
    "id": "feat-5895",
    "kind": "feat",
    "nameEn": "Aura of Despair",
@@ -949,8 +959,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-aura",
    "theme": "theme-aura",
-   "x": -720,
-   "y": -690,
+   "x": 1276,
+   "y": 560,
    "captionSide": "below",
    "captionW": 137
   },
@@ -971,8 +981,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-devotion",
    "theme": "theme-devotion",
-   "x": -2040,
-   "y": 690,
+   "x": -1048,
+   "y": 560,
    "captionSide": "below",
    "captionW": 126
   },
@@ -993,13 +1003,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-devotion",
    "theme": "theme-devotion",
-   "x": -2840,
-   "y": 690,
+   "x": 152,
+   "y": 560,
    "captionSide": "below",
    "captionW": 137
   },
   {
-   "image": "SpellLayOfHands.webp",
+   "image": "wizard/Sculpt_Spells_Icon.webp",
    "id": "feat-5897",
    "kind": "feat",
    "nameEn": "Mercy",
@@ -1015,13 +1025,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-devotion",
    "theme": "theme-devotion",
-   "x": -1640,
-   "y": 690,
+   "x": -648,
+   "y": 560,
    "captionSide": "below",
    "captionW": 105
   },
   {
-   "image": "Horse.webp",
+   "image": "300px-Plant_Growth.webp",
    "id": "feat-7991",
    "kind": "feat",
    "nameEn": "Acclimated Mount",
@@ -1037,13 +1047,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "feat-5885",
    "theme": "theme-steed",
-   "x": 2240,
-   "y": 690,
+   "x": -576,
+   "y": -690,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "Horse.webp",
+   "image": "wizard/Friends_Icon.webp",
    "id": "feat-5900",
    "kind": "feat",
    "nameEn": "Loyal Warhorse",
@@ -1059,13 +1069,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "feat-5885",
    "theme": "theme-steed",
-   "x": 2640,
-   "y": 820,
+   "x": -376,
+   "y": -820,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "fight.webp",
+   "image": "wizard/True_Strike_Icon.webp",
    "id": "feat-5832",
    "kind": "feat",
    "nameEn": "Reactive Strike",
@@ -1077,13 +1087,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-combat",
    "theme": "theme-combat",
-   "x": 120,
+   "x": -1500,
    "y": -820,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "300px-Hunger_of_Hadar.webp",
+   "image": "wizard/Chromatic_Orb_Icon.webp",
    "id": "feat-5899",
    "kind": "feat",
    "nameEn": "Expand Aura",
@@ -1095,8 +1105,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-aura",
    "theme": "theme-aura",
-   "x": -520,
-   "y": -820,
+   "x": 1076,
+   "y": 690,
    "captionSide": "below",
    "captionW": 150
   },
@@ -1113,13 +1123,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-combat",
    "theme": "theme-combat",
-   "x": 520,
+   "x": -1300,
    "y": -820,
    "captionSide": "below",
    "captionW": 105
   },
   {
-   "image": "shieldfeatsprotection.webp",
+   "image": "wizard/Protection_from_Energy_Icon.webp",
    "id": "feat-4807",
    "kind": "feat",
    "nameEn": "Shield Warden",
@@ -1135,13 +1145,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-blessing",
    "theme": "theme-blessing",
-   "x": 2600,
-   "y": -820,
+   "x": -1324,
+   "y": 690,
    "captionSide": "below",
    "captionW": 95
   },
   {
-   "image": "shieldfeatsprotection.webp",
+   "image": "wizard/Projected_Ward_Icon.webp",
    "id": "feat-4816",
    "kind": "feat",
    "nameEn": "Quick Shield Block",
@@ -1153,13 +1163,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-shield",
    "theme": "theme-shield",
-   "x": 1160,
+   "x": -1052,
    "y": -950,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "oath-of-defender.webp",
+   "image": "wizard/Empowered_Evocation_Icon.webp",
    "id": "feat-5907",
    "kind": "feat",
    "nameEn": "Second Blessing",
@@ -1175,13 +1185,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-blessing",
    "theme": "theme-blessing",
-   "x": 2000,
-   "y": -950,
+   "x": -1324,
+   "y": 820,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "SpellLayOfHands.webp",
+   "image": "wizard/False_Life_Icon.webp",
    "id": "feat-5906",
    "kind": "feat",
    "nameEn": "Heal Mount",
@@ -1200,13 +1210,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "feat-5885",
    "theme": "theme-steed",
-   "x": 2240,
-   "y": 950,
+   "x": -376,
+   "y": -950,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "prayer.webp",
+   "image": "wizard/Transmuters_Stone_passive_feature_Icon.webp",
    "id": "feat-5902",
    "kind": "feat",
    "nameEn": "Advanced Deity's Domain",
@@ -1222,13 +1232,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "feat-5883",
    "theme": "theme-faith",
-   "x": -1200,
-   "y": 950,
+   "x": 1100,
+   "y": -950,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "SpellShieldsOfTheSpirit.webp",
+   "image": "wizard/Otilukes_Resilient_Sphere_Icon.webp",
    "id": "feat-5905",
    "kind": "feat",
    "nameEn": "Greater Security",
@@ -1244,13 +1254,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "feat-5898",
    "theme": "theme-devotion",
-   "x": -1840,
-   "y": 950,
+   "x": -1048,
+   "y": 820,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "SpellTouchOfCorruption.webp",
+   "image": "wizard/Ray_of_Enfeeblement_Icon.webp",
    "id": "feat-5903",
    "kind": "feat",
    "nameEn": "Greater Cruelty",
@@ -1266,13 +1276,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "feat-5896",
    "theme": "theme-devotion",
-   "x": -3040,
-   "y": 950,
+   "x": 152,
+   "y": 820,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "SpellLayOfHands.webp",
+   "image": "wizard/Remove_Curse_Icon.webp",
    "id": "feat-5904",
    "kind": "feat",
    "nameEn": "Greater Mercy",
@@ -1288,8 +1298,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "feat-5897",
    "theme": "theme-devotion",
-   "x": -1440,
-   "y": 950,
+   "x": -648,
+   "y": 820,
    "captionSide": "below",
    "captionW": 150
   },
@@ -1306,13 +1316,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-sanct",
    "theme": "theme-sanct",
-   "x": -960,
-   "y": -950,
+   "x": 1324,
+   "y": 820,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "sight.webp",
+   "image": "wizard/Blindness_Icon.webp",
    "id": "feat-7520",
    "kind": "feat",
    "nameEn": "Sense Holiness",
@@ -1324,13 +1334,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-sanct",
    "theme": "theme-sanct",
-   "x": -1160,
-   "y": -950,
+   "x": 1524,
+   "y": 820,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "Horse.webp",
+   "image": "300px-Longstrider.webp",
    "id": "feat-7992",
    "kind": "feat",
    "nameEn": "Faithful Stride",
@@ -1346,13 +1356,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "feat-5885",
    "theme": "theme-steed",
-   "x": 2440,
-   "y": 950,
+   "x": -576,
+   "y": -950,
    "captionSide": "below",
    "captionW": 84
   },
   {
-   "image": "Horse.webp",
+   "image": "wizard/Enlarge_Reduce_Icon.webp",
    "id": "feat-5908",
    "kind": "feat",
    "nameEn": "Imposing Destrier",
@@ -1368,13 +1378,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "feat-5900",
    "theme": "theme-steed",
-   "x": 2840,
-   "y": 1080,
+   "x": -176,
+   "y": -1080,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "DevProvornost.webp",
+   "image": "wizard/Misty_Step_Icon.webp",
    "id": "feat-5911",
    "kind": "feat",
    "nameEn": "Spectral Advance",
@@ -1390,13 +1400,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-blessing",
    "theme": "theme-blessing",
-   "x": 2200,
-   "y": -1080,
+   "x": -1324,
+   "y": 950,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "DevWeapon.webp",
+   "image": "wizard/Magic_Weapon_Icon.webp",
    "id": "feat-5909",
    "kind": "feat",
    "nameEn": "Radiant Armament",
@@ -1412,13 +1422,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-blessing",
    "theme": "theme-blessing",
-   "x": 2000,
-   "y": -1080,
+   "x": -1524,
+   "y": 950,
    "captionSide": "below",
    "captionW": 147
   },
   {
-   "image": "DevShield.webp",
+   "image": "wizard/Fire_Shield_Icon.webp",
    "id": "feat-5910",
    "kind": "feat",
    "nameEn": "Shield of Reckoning",
@@ -1437,8 +1447,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "feat-4807",
    "theme": "theme-blessing",
-   "x": 2800,
-   "y": -1080,
+   "x": -1124,
+   "y": 950,
    "captionSide": "below",
    "captionW": 126
   },
@@ -1460,13 +1470,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-aura",
    "theme": "theme-aura",
-   "x": -720,
-   "y": -1210,
+   "x": 1276,
+   "y": 1080,
    "captionSide": "below",
    "captionW": 95
   },
   {
-   "image": "fight.webp",
+   "image": "wizard/Bladesong_Icon.webp",
    "id": "feat-5914",
    "kind": "feat",
    "nameEn": "Blessed Counterstrike",
@@ -1485,13 +1495,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-cause",
    "theme": "theme-cause",
-   "x": -1600,
-   "y": -1210,
+   "x": 628,
+   "y": 1080,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "Unholy.webp",
+   "image": "wizard/Create_Undead_Icon.webp",
    "id": "feat-7523",
    "kind": "feat",
    "nameEn": "Pale Horse",
@@ -1507,13 +1517,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "feat-5885",
    "theme": "theme-steed",
-   "x": 2240,
-   "y": 1210,
+   "x": -376,
+   "y": -1210,
    "captionSide": "below",
    "captionW": 147
   },
   {
-   "image": "shieldfeatsprotection.webp",
+   "image": "wizard/Wall_of_Ice_Icon.webp",
    "id": "feat-5917",
    "kind": "feat",
    "nameEn": "Divine Wall",
@@ -1525,13 +1535,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-shield",
    "theme": "theme-shield",
-   "x": 1360,
+   "x": -852,
    "y": -1210,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "SpellLayOfHands.webp",
+   "image": "wizard/Create_Water_Icon.webp",
    "id": "feat-5912",
    "kind": "feat",
    "nameEn": "Affliction Mercy",
@@ -1547,13 +1557,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "feat-5897",
    "theme": "theme-devotion",
-   "x": -1440,
-   "y": 1210,
+   "x": -648,
+   "y": 1080,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "Horse.webp",
+   "image": "wizard/Thunderwave_Icon.webp",
    "id": "feat-7993",
    "kind": "feat",
    "nameEn": "Steed's Toppling Strike",
@@ -1569,13 +1579,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "feat-5885",
    "theme": "theme-steed",
-   "x": 2440,
-   "y": 1210,
+   "x": -576,
+   "y": -1210,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "oath-of-avenger.webp",
+   "image": "wizard/Banishment_Icon.webp",
    "id": "feat-7522",
    "kind": "feat",
    "nameEn": "Enforce Oath",
@@ -1593,13 +1603,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "feat-7518",
    "theme": "theme-faith",
-   "x": -800,
-   "y": 1210,
+   "x": 500,
+   "y": -1210,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "smite.webp",
+   "image": "wizard/Benign_Transposition_Teleport_Icon.webp",
    "id": "feat-5915",
    "kind": "feat",
    "nameEn": "Champion's Sacrifice",
@@ -1613,13 +1623,13 @@ window.CLASS_DATA = {
    ],
    "parentId": "theme-combat",
    "theme": "theme-combat",
-   "x": 320,
+   "x": -1300,
    "y": -1210,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "prayer.webp",
+   "image": "wizard/Focused_Conjuration_Icon.webp",
    "id": "feat-5916",
    "kind": "feat",
    "nameEn": "Devoted Focus",
@@ -1635,13 +1645,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-devotion",
    "theme": "theme-devotion",
-   "x": -2440,
-   "y": 1210,
+   "x": -448,
+   "y": 1080,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "Unholy.webp",
+   "image": "wizard/Bursting_Sinew_Icon.webp",
    "id": "feat-5918",
    "kind": "feat",
    "nameEn": "Gruesome Strike",
@@ -1659,8 +1669,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-cause",
    "theme": "theme-cause",
-   "x": -2000,
-   "y": -1210,
+   "x": 428,
+   "y": 1080,
    "captionSide": "below",
    "captionW": 150
   },
@@ -1677,13 +1687,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-aura",
    "theme": "theme-aura",
-   "x": -520,
-   "y": -1340,
+   "x": 876,
+   "y": 1210,
    "captionSide": "below",
    "captionW": 105
   },
   {
-   "image": "Holy.webp",
+   "image": "wizard/Transmuters_Stone_Constitution_Icon.webp",
    "id": "feat-5921",
    "kind": "feat",
    "nameEn": "Aura of Righteousness",
@@ -1699,13 +1709,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-aura",
    "theme": "theme-aura",
-   "x": -720,
-   "y": -1340,
+   "x": 1076,
+   "y": 1210,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "brave.webp",
+   "image": "wizard/Globe_of_Invulnerability_Icon.webp",
    "id": "feat-5919",
    "kind": "feat",
    "nameEn": "Aura of Determination",
@@ -1717,13 +1727,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-aura",
    "theme": "theme-aura",
-   "x": -320,
-   "y": -1340,
+   "x": 1276,
+   "y": 1210,
    "captionSide": "below",
    "captionW": 147
   },
   {
-   "image": "300px-Longstrider.webp",
+   "image": "wizard/Blur_Icon.webp",
    "id": "feat-5922",
    "kind": "feat",
    "nameEn": "Divine Reflexes",
@@ -1735,7 +1745,7 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-combat",
    "theme": "theme-combat",
-   "x": 520,
+   "x": -1300,
    "y": -1340,
    "captionSide": "below",
    "captionW": 150
@@ -1753,13 +1763,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-combat",
    "theme": "theme-combat",
-   "x": 320,
+   "x": -1500,
    "y": -1340,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "fight.webp",
+   "image": "wizard/Fire_Bolt_Icon.webp",
    "id": "feat-5925",
    "kind": "feat",
    "nameEn": "Instrument of Zeal",
@@ -1775,13 +1785,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "feat-5914",
    "theme": "theme-cause",
-   "x": -1400,
-   "y": -1470,
+   "x": 828,
+   "y": 1340,
    "captionSide": "below",
    "captionW": 116
   },
   {
-   "image": "Unholy.webp",
+   "image": "wizard/Shadow_Blade_Icon.webp",
    "id": "feat-5924",
    "kind": "feat",
    "nameEn": "Instrument of Slaughter",
@@ -1799,13 +1809,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-cause",
    "theme": "theme-cause",
-   "x": -2200,
-   "y": -1470,
+   "x": 428,
+   "y": 1340,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "Horse.webp",
+   "image": "wizard/Expert_Divination_Icon.webp",
    "id": "feat-5923",
    "kind": "feat",
    "nameEn": "Auspicious Mount",
@@ -1821,13 +1831,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "feat-5908",
    "theme": "theme-steed",
-   "x": 3040,
-   "y": 1470,
+   "x": -176,
+   "y": -1470,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "shieldfeatsprotection.webp",
+   "image": "wizard/Illusory_Self_Icon.webp",
    "id": "feat-5926",
    "kind": "feat",
    "nameEn": "Shield of Grace",
@@ -1843,13 +1853,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "feat-4807",
    "theme": "theme-blessing",
-   "x": 2800,
-   "y": -1470,
+   "x": -1324,
+   "y": 1340,
    "captionSide": "below",
    "captionW": 147
   },
   {
-   "image": "SpellLayOfHands.webp",
+   "image": "wizard/Vampiric_Touch_Icon.webp",
    "id": "feat-5927",
    "kind": "feat",
    "nameEn": "Rejuvenating Touch",
@@ -1865,13 +1875,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-devotion",
    "theme": "theme-devotion",
-   "x": -2440,
-   "y": 1600,
+   "x": -448,
+   "y": 1470,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "fight.webp",
+   "image": "wizard/Haste_Icon.webp",
    "id": "feat-5928",
    "kind": "feat",
    "nameEn": "Swift Retribution",
@@ -1887,13 +1897,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-cause",
    "theme": "theme-cause",
-   "x": -2000,
-   "y": -1600,
+   "x": 228,
+   "y": 1470,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "SpellLayOfHands.webp",
+   "image": "wizard/Inured_to_Undeath_Icon.webp",
    "id": "feat-5929",
    "kind": "feat",
    "nameEn": "Ultimate Mercy",
@@ -1909,13 +1919,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "feat-5897",
    "theme": "theme-devotion",
-   "x": -1440,
-   "y": 1600,
+   "x": -648,
+   "y": 1470,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "prayer.webp",
+   "image": "wizard/Arcane_Recovery_Icon.webp",
    "id": "feat-7527",
    "kind": "feat",
    "nameEn": "Retributive Focus",
@@ -1931,8 +1941,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "feat-5884",
    "theme": "theme-faith",
-   "x": 1400,
-   "y": 1600,
+   "x": 1500,
+   "y": -1600,
    "captionSide": "below",
    "captionW": 150
   },
@@ -1949,13 +1959,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-sanct",
    "theme": "theme-sanct",
-   "x": -960,
-   "y": -1600,
+   "x": 1524,
+   "y": 1470,
    "captionSide": "below",
    "captionW": 126
   },
   {
-   "image": "Holy.webp",
+   "image": "wizard/Grant_Flight_Icon.webp",
    "id": "feat-7525",
    "kind": "feat",
    "nameEn": "Celestial Form",
@@ -1967,13 +1977,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-sanct",
    "theme": "theme-sanct",
-   "x": -1160,
-   "y": -1600,
+   "x": 1324,
+   "y": 1470,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "Holy.webp",
+   "image": "wizard/Stoneskin_Icon.webp",
    "id": "feat-5931",
    "kind": "feat",
    "nameEn": "Sacred Defender",
@@ -1985,8 +1995,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-sanct",
    "theme": "theme-sanct",
-   "x": -960,
-   "y": -1730,
+   "x": 1524,
+   "y": 1600,
    "captionSide": "below",
    "captionW": 150
   },
@@ -2007,8 +2017,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-blessing",
    "theme": "theme-blessing",
-   "x": 2200,
-   "y": -1730,
+   "x": -1124,
+   "y": 1600,
    "captionSide": "below",
    "captionW": 137
   },
@@ -2029,8 +2039,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-blessing",
    "theme": "theme-blessing",
-   "x": 2000,
-   "y": -1730,
+   "x": -1524,
+   "y": 1600,
    "captionSide": "below",
    "captionW": 150
   },
@@ -2051,13 +2061,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-blessing",
    "theme": "theme-blessing",
-   "x": 2400,
-   "y": -1730,
+   "x": -1324,
+   "y": 1600,
    "captionSide": "below",
    "captionW": 116
   },
   {
-   "image": "shieldfeatsprotection.webp",
+   "image": "wizard/Extra_Attack_Icon.webp",
    "id": "feat-3622",
    "kind": "feat",
    "nameEn": "Agile Shield Grip",
@@ -2069,13 +2079,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-shield",
    "theme": "theme-shield",
-   "x": 1360,
+   "x": -1052,
    "y": -430,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "shieldfeatsprotection.webp",
+   "image": "wizard/Mage_Armour_Icon.webp",
    "id": "feat-1087",
    "kind": "feat",
    "nameEn": "Everstand Stance",
@@ -2087,13 +2097,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-shield",
    "theme": "theme-shield",
-   "x": 1560,
+   "x": -852,
    "y": -430,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "fight.webp",
+   "image": "wizard/Training_in_War_and_Song_Icon.webp",
    "id": "feat-3624",
    "kind": "feat",
    "nameEn": "Reliable Squire",
@@ -2105,13 +2115,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-combat",
    "theme": "theme-combat",
-   "x": 520,
+   "x": -1300,
    "y": -560,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "shieldfeatsprotection.webp",
+   "image": "wizard/Protection_from_Evil_and_Good_Icon.webp",
    "id": "feat-3623",
    "kind": "feat",
    "nameEn": "Devoted Guardian",
@@ -2123,13 +2133,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-shield",
    "theme": "theme-shield",
-   "x": 1160,
+   "x": -1052,
    "y": -560,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "prayer.webp",
+   "image": "wizard/Instinctive_Charm_Icon.webp",
    "id": "feat-3625",
    "kind": "feat",
    "nameEn": "Resilient Mind",
@@ -2141,13 +2151,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-faith",
    "theme": "theme-faith",
-   "x": -400,
-   "y": 560,
+   "x": -300,
+   "y": -560,
    "captionSide": "below",
    "captionW": 147
   },
   {
-   "image": "prayer.webp",
+   "image": "wizard/Song_of_Defence_Icon.webp",
    "id": "feat-3629",
    "kind": "feat",
    "nameEn": "Inspiring Resilience",
@@ -2159,13 +2169,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-faith",
    "theme": "theme-faith",
-   "x": 0,
-   "y": 690,
+   "x": 500,
+   "y": -690,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "fight.webp",
+   "image": "wizard/Detect_Thoughts_Icon.webp",
    "id": "feat-3630",
    "kind": "feat",
    "nameEn": "Knock Sense",
@@ -2177,13 +2187,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-combat",
    "theme": "theme-combat",
-   "x": 320,
+   "x": -1300,
    "y": -690,
    "captionSide": "below",
    "captionW": 116
   },
   {
-   "image": "prayer.webp",
+   "image": "wizard/Conjure_Elemental_Icon.webp",
    "id": "feat-8478",
    "kind": "feat",
    "nameEn": "Sacral Lord",
@@ -2195,13 +2205,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-faith",
    "theme": "theme-faith",
-   "x": 400,
-   "y": 690,
+   "x": 700,
+   "y": -690,
    "captionSide": "below",
    "captionW": 116
   },
   {
-   "image": "SpellLayOfHands.webp",
+   "image": "wizard/Light_Icon.webp",
    "id": "feat-1089",
    "kind": "feat",
    "nameEn": "Light of Revelation",
@@ -2213,13 +2223,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-devotion",
    "theme": "theme-devotion",
-   "x": -2240,
-   "y": 690,
+   "x": -48,
+   "y": 560,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "SpellLayOfHands.webp",
+   "image": "wizard/Sunbeam_Icon.webp",
    "id": "feat-1090",
    "kind": "feat",
    "nameEn": "Sun Blade",
@@ -2231,13 +2241,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-devotion",
    "theme": "theme-devotion",
-   "x": -2640,
-   "y": 690,
+   "x": -448,
+   "y": 560,
    "captionSide": "below",
    "captionW": 95
   },
   {
-   "image": "SpellLayOfHands.webp",
+   "image": "wizard/Mage_Hand_Icon.webp",
    "id": "feat-1671",
    "kind": "feat",
    "nameEn": "Accelerating Touch",
@@ -2253,13 +2263,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-devotion",
    "theme": "theme-devotion",
-   "x": -2440,
-   "y": 690,
+   "x": -248,
+   "y": 560,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "shieldfeatsprotection.webp",
+   "image": "wizard/Booming_Blade_Icon.webp",
    "id": "feat-1088",
    "kind": "feat",
    "nameEn": "Everstand Strike",
@@ -2275,13 +2285,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "feat-1087",
    "theme": "theme-shield",
-   "x": 1760,
+   "x": -852,
    "y": -690,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "Horse.webp",
+   "image": "wizard/Gust_of_Wind_Icon.webp",
    "id": "feat-9512",
    "kind": "feat",
    "nameEn": "Chiardmar Steed",
@@ -2293,13 +2303,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-steed",
    "theme": "theme-steed",
-   "x": 1640,
-   "y": 820,
+   "x": -776,
+   "y": -820,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "Horse.webp",
+   "image": "wizard/Expeditious_Retreat_Icon.webp",
    "id": "feat-9513",
    "kind": "feat",
    "nameEn": "Nidarrmar Steed",
@@ -2311,13 +2321,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-steed",
    "theme": "theme-steed",
-   "x": 1840,
-   "y": 820,
+   "x": -576,
+   "y": -820,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "shieldfeatsprotection.webp",
+   "image": "wizard/Wall_of_Stone_Icon.webp",
    "id": "feat-3634",
    "kind": "feat",
    "nameEn": "Shield Wall",
@@ -2329,13 +2339,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-shield",
    "theme": "theme-shield",
-   "x": 1360,
+   "x": -1052,
    "y": -820,
    "captionSide": "below",
    "captionW": 116
   },
   {
-   "image": "fight.webp",
+   "image": "wizard/Shatter_Icon.webp",
    "id": "feat-1678",
    "kind": "feat",
    "nameEn": "Sacrifice Armor",
@@ -2347,13 +2357,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-combat",
    "theme": "theme-combat",
-   "x": 720,
+   "x": -1300,
    "y": -950,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "fight.webp",
+   "image": "wizard/Arcane_Lock_Icon.webp",
    "id": "feat-1091",
    "kind": "feat",
    "nameEn": "Impassable Wall Stance",
@@ -2369,13 +2379,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "feat-5832",
    "theme": "theme-combat",
-   "x": -80,
+   "x": -1500,
    "y": -950,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "SpellLayOfHands.webp",
+   "image": "wizard/Greater_Invisibility_Icon.webp",
    "id": "feat-1682",
    "kind": "feat",
    "nameEn": "Resilient Touch",
@@ -2391,13 +2401,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-devotion",
    "theme": "theme-devotion",
-   "x": -2240,
-   "y": 1080,
+   "x": -248,
+   "y": 950,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "prayer.webp",
+   "image": "wizard/Flaming_Sphere_Icon.webp",
    "id": "feat-3639",
    "kind": "feat",
    "nameEn": "Holy Light",
@@ -2413,13 +2423,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-faith",
    "theme": "theme-faith",
-   "x": -200,
-   "y": 1080,
+   "x": 700,
+   "y": -1080,
    "captionSide": "below",
    "captionW": 105
   },
   {
-   "image": "brave.webp",
+   "image": "wizard/Enhance_Leap_Icon.webp",
    "id": "feat-248",
    "kind": "feat",
    "nameEn": "Liberating Stride",
@@ -2435,13 +2445,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-cause",
    "theme": "theme-cause",
-   "x": -1800,
-   "y": -1210,
+   "x": 28,
+   "y": 1080,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "shieldfeatsprotection.webp",
+   "image": "wizard/Bone_Chill_Icon.webp",
    "id": "feat-3641",
    "kind": "feat",
    "nameEn": "Necromantic Deflection",
@@ -2453,13 +2463,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-shield",
    "theme": "theme-shield",
-   "x": 1160,
+   "x": -1052,
    "y": -1210,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "brave.webp",
+   "image": "wizard/Confusion_Icon.webp",
    "id": "feat-247",
    "kind": "feat",
    "nameEn": "Lasting Doubt",
@@ -2475,13 +2485,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-cause",
    "theme": "theme-cause",
-   "x": -2200,
-   "y": -1210,
+   "x": 228,
+   "y": 1080,
    "captionSide": "below",
    "captionW": 137
   },
   {
-   "image": "SpellLayOfHands.webp",
+   "image": "wizard/Burning_Hands_Icon.webp",
    "id": "feat-1683",
    "kind": "feat",
    "nameEn": "Amplifying Touch",
@@ -2497,13 +2507,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-devotion",
    "theme": "theme-devotion",
-   "x": -2240,
-   "y": 1210,
+   "x": -248,
+   "y": 1080,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "prayer.webp",
+   "image": "wizard/Counterspell_Icon.webp",
    "id": "feat-3640",
    "kind": "feat",
    "nameEn": "Miraculous Intervention",
@@ -2515,13 +2525,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-faith",
    "theme": "theme-faith",
-   "x": 0,
-   "y": 1210,
+   "x": 700,
+   "y": -1210,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "fight.webp",
+   "image": "wizard/Improved_Abjuration_Icon.webp",
    "id": "feat-1688",
    "kind": "feat",
    "nameEn": "Greater Interpose",
@@ -2537,13 +2547,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "feat-1678",
    "theme": "theme-combat",
-   "x": 920,
+   "x": -1100,
    "y": -1340,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "prayer.webp",
+   "image": "wizard/Crown_of_Madness_Icon.webp",
    "id": "feat-8479",
    "kind": "feat",
    "nameEn": "Sacral Monarch",
@@ -2559,13 +2569,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "feat-8478",
    "theme": "theme-faith",
-   "x": 600,
-   "y": 1340,
+   "x": 900,
+   "y": -1340,
    "captionSide": "below",
    "captionW": 147
   },
   {
-   "image": "300px-Hunger_of_Hadar.webp",
+   "image": "wizard/Dimension_Door_Icon.webp",
    "id": "feat-2747",
    "kind": "feat",
    "nameEn": "Everdistant Defense",
@@ -2577,13 +2587,13 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-aura",
    "theme": "theme-aura",
-   "x": -720,
-   "y": -1730,
+   "x": 1076,
+   "y": 1600,
    "captionSide": "below",
    "captionW": 150
   },
   {
-   "image": "prayer.webp",
+   "image": "300px-Banishing_Smite_Melee.webp",
    "id": "feat-1242",
    "kind": "feat",
    "nameEn": "Banishing Blow",
@@ -2599,8 +2609,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "feat-7519",
    "theme": "theme-faith",
-   "x": 1000,
-   "y": 1730,
+   "x": 100,
+   "y": -1730,
    "captionSide": "below",
    "captionW": 147
   }
@@ -2618,15 +2628,15 @@ window.CLASS_DATA = {
     ],
     [
      0,
-     -190
+     190
     ],
     [
-     -2100,
-     -190
+     328,
+     190
     ],
     [
-     -2100,
-     -300
+     328,
+     300
     ]
    ]
   },
@@ -2645,11 +2655,11 @@ window.CLASS_DATA = {
      190
     ],
     [
-     -2340,
+     -348,
      190
     ],
     [
-     -2340,
+     -348,
      300
     ]
    ]
@@ -2666,15 +2676,15 @@ window.CLASS_DATA = {
     ],
     [
      0,
-     -190
+     190
     ],
     [
-     2100,
-     -190
+     -1424,
+     190
     ],
     [
-     2100,
-     -300
+     -1424,
+     300
     ]
    ]
   },
@@ -2690,15 +2700,15 @@ window.CLASS_DATA = {
     ],
     [
      0,
-     -190
+     190
     ],
     [
-     -620,
-     -190
+     1176,
+     190
     ],
     [
-     -620,
-     -300
+     1176,
+     300
     ]
    ]
   },
@@ -2717,11 +2727,11 @@ window.CLASS_DATA = {
      -190
     ],
     [
-     1260,
+     -952,
      -190
     ],
     [
-     1260,
+     -952,
      -300
     ]
    ]
@@ -2738,15 +2748,15 @@ window.CLASS_DATA = {
     ],
     [
      0,
-     190
+     -190
     ],
     [
-     1740,
-     190
+     -676,
+     -190
     ],
     [
-     1740,
-     300
+     -676,
+     -300
     ]
    ]
   },
@@ -2762,15 +2772,15 @@ window.CLASS_DATA = {
     ],
     [
      0,
-     190
+     -190
     ],
     [
-     -100,
-     190
+     600,
+     -190
     ],
     [
-     -100,
-     300
+     600,
+     -300
     ]
    ]
   },
@@ -2786,15 +2796,15 @@ window.CLASS_DATA = {
     ],
     [
      0,
-     -190
+     190
     ],
     [
-     -1060,
-     -190
+     1424,
+     190
     ],
     [
-     -1060,
-     -300
+     1424,
+     300
     ]
    ]
   },
@@ -2813,11 +2823,11 @@ window.CLASS_DATA = {
      -190
     ],
     [
-     420,
+     -1400,
      -190
     ],
     [
-     420,
+     -1400,
      -300
     ]
    ]
@@ -2829,16 +2839,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     1740,
-     300
+     -676,
+     -300
     ],
     [
-     1740,
-     430
+     -676,
+     -430
     ],
     [
-     2040,
-     430
+     -576,
+     -430
     ]
    ]
   },
@@ -2849,16 +2859,24 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -2100,
-     -300
+     328,
+     300
     ],
     [
-     -2100,
-     -430
+     328,
+     390
     ],
     [
-     -2200,
-     -430
+     -72,
+     390
+    ],
+    [
+     -72,
+     430
+    ],
+    [
+     -172,
+     430
     ]
    ]
   },
@@ -2869,16 +2887,24 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -2100,
-     -300
+     328,
+     300
     ],
     [
-     -2100,
-     -430
+     328,
+     390
     ],
     [
-     -2000,
-     -430
+     728,
+     390
+    ],
+    [
+     728,
+     430
+    ],
+    [
+     828,
+     430
     ]
    ]
   },
@@ -2889,24 +2915,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -100,
-     300
+     600,
+     -300
     ],
     [
-     -100,
-     390
+     600,
+     -430
     ],
     [
-     -900,
-     390
-    ],
-    [
-     -900,
-     430
-    ],
-    [
-     -1000,
-     430
+     1100,
+     -430
     ]
    ]
   },
@@ -2917,24 +2935,24 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -2100,
-     -300
+     328,
+     300
     ],
     [
-     -2100,
-     -344
+     328,
+     390
     ],
     [
-     -2300,
-     -344
+     528,
+     390
     ],
     [
-     -2300,
-     -430
+     528,
+     430
     ],
     [
-     -2400,
-     -430
+     628,
+     430
     ]
    ]
   },
@@ -2945,24 +2963,24 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -2100,
-     -300
+     328,
+     300
     ],
     [
-     -2100,
-     -344
+     328,
+     390
     ],
     [
-     -1900,
-     -344
+     128,
+     390
     ],
     [
-     -1900,
-     -430
+     128,
+     430
     ],
     [
-     -1800,
-     -430
+     28,
+     430
     ]
    ]
   },
@@ -2973,15 +2991,23 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     1260,
+     -952,
      -300
     ],
     [
-     1260,
+     -952,
+     -340
+    ],
+    [
+     -1152,
+     -340
+    ],
+    [
+     -1152,
      -430
     ],
     [
-     1160,
+     -1252,
      -430
     ]
    ]
@@ -2993,24 +3019,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -2100,
-     -300
+     328,
+     300
     ],
     [
-     -2100,
-     -470
+     328,
+     430
     ],
     [
-     -2500,
-     -470
-    ],
-    [
-     -2500,
-     -430
-    ],
-    [
-     -2600,
-     -430
+     228,
+     430
     ]
    ]
   },
@@ -3021,16 +3039,24 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -100,
-     300
+     600,
+     -300
     ],
     [
-     -100,
-     430
+     600,
+     -340
     ],
     [
-     1200,
-     430
+     1400,
+     -340
+    ],
+    [
+     1400,
+     -430
+    ],
+    [
+     1500,
+     -430
     ]
    ]
   },
@@ -3041,24 +3067,24 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -2100,
-     -300
+     328,
+     300
     ],
     [
-     -2100,
-     -470
+     328,
+     390
     ],
     [
-     -1700,
-     -470
+     928,
+     390
     ],
     [
-     -1700,
-     -430
+     928,
+     430
     ],
     [
-     -1600,
-     -430
+     1028,
+     430
     ]
    ]
   },
@@ -3069,24 +3095,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -2100,
-     -300
+     328,
+     300
     ],
     [
-     -2100,
-     -470
+     328,
+     430
     ],
     [
-     -2700,
-     -470
-    ],
-    [
-     -2700,
-     -430
-    ],
-    [
-     -2800,
-     -430
+     428,
+     430
     ]
    ]
   },
@@ -3097,16 +3115,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -100,
-     300
+     600,
+     -300
     ],
     [
-     -100,
-     430
+     600,
+     -430
     ],
     [
-     -200,
-     430
+     500,
+     -430
     ]
    ]
   },
@@ -3117,16 +3135,24 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -100,
-     300
+     600,
+     -300
     ],
     [
-     -100,
-     560
+     600,
+     -470
     ],
     [
-     0,
-     560
+     1000,
+     -470
+    ],
+    [
+     1000,
+     -560
+    ],
+    [
+     1100,
+     -560
     ]
    ]
   },
@@ -3137,16 +3163,24 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -100,
-     300
+     600,
+     -300
     ],
     [
-     -100,
-     560
+     600,
+     -470
     ],
     [
-     -200,
-     560
+     800,
+     -470
+    ],
+    [
+     800,
+     -560
+    ],
+    [
+     900,
+     -560
     ]
    ]
   },
@@ -3157,24 +3191,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -100,
-     300
+     600,
+     -300
     ],
     [
-     -100,
-     520
+     600,
+     -560
     ],
     [
-     -500,
-     520
-    ],
-    [
-     -500,
-     560
-    ],
-    [
-     -600,
-     560
+     500,
+     -560
     ]
    ]
   },
@@ -3185,24 +3211,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -100,
-     300
+     600,
+     -300
     ],
     [
-     -100,
-     520
+     600,
+     -560
     ],
     [
-     100,
-     520
-    ],
-    [
-     100,
-     560
-    ],
-    [
-     200,
-     560
+     700,
+     -560
     ]
    ]
   },
@@ -3213,24 +3231,24 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -100,
-     300
+     600,
+     -300
     ],
     [
-     -100,
-     520
+     600,
+     -470
     ],
     [
-     700,
-     520
+     200,
+     -470
     ],
     [
-     700,
-     560
+     200,
+     -560
     ],
     [
-     800,
-     560
+     100,
+     -560
     ]
    ]
   },
@@ -3241,16 +3259,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -620,
-     -300
+     1176,
+     300
     ],
     [
-     -620,
-     -690
+     1176,
+     560
     ],
     [
-     -520,
-     -690
+     1076,
+     560
     ]
    ]
   },
@@ -3261,16 +3279,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -620,
-     -300
+     1176,
+     300
     ],
     [
-     -620,
-     -690
+     1176,
+     560
     ],
     [
-     -720,
-     -690
+     1276,
+     560
     ]
    ]
   },
@@ -3281,24 +3299,24 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -2340,
+     -348,
      300
     ],
     [
-     -2340,
-     650
+     -348,
+     520
     ],
     [
-     -2140,
-     650
+     -948,
+     520
     ],
     [
-     -2140,
-     690
+     -948,
+     560
     ],
     [
-     -2040,
-     690
+     -1048,
+     560
     ]
    ]
   },
@@ -3309,24 +3327,24 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -2340,
+     -348,
      300
     ],
     [
-     -2340,
-     650
+     -348,
+     520
     ],
     [
-     -2740,
-     650
+     52,
+     520
     ],
     [
-     -2740,
-     690
+     52,
+     560
     ],
     [
-     -2840,
-     690
+     152,
+     560
     ]
    ]
   },
@@ -3337,24 +3355,24 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -2340,
+     -348,
      300
     ],
     [
-     -2340,
+     -348,
      520
     ],
     [
-     -1740,
+     -548,
      520
     ],
     [
-     -1740,
-     690
+     -548,
+     560
     ],
     [
-     -1640,
-     690
+     -648,
+     560
     ]
    ]
   },
@@ -3365,20 +3383,20 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     2040,
-     430
+     -576,
+     -430
     ],
     [
-     2140,
-     430
+     -476,
+     -430
     ],
     [
-     2140,
-     690
+     -476,
+     -690
     ],
     [
-     2240,
-     690
+     -576,
+     -690
     ]
    ]
   },
@@ -3389,20 +3407,20 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     2040,
-     430
+     -576,
+     -430
     ],
     [
-     2140,
-     430
+     -476,
+     -430
     ],
     [
-     2140,
-     820
+     -476,
+     -820
     ],
     [
-     2640,
-     820
+     -376,
+     -820
     ]
    ]
   },
@@ -3413,15 +3431,15 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     420,
+     -1400,
      -300
     ],
     [
-     420,
+     -1400,
      -820
     ],
     [
-     120,
+     -1500,
      -820
     ]
    ]
@@ -3433,16 +3451,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -620,
-     -300
+     1176,
+     300
     ],
     [
-     -620,
-     -820
+     1176,
+     690
     ],
     [
-     -520,
-     -820
+     1076,
+     690
     ]
    ]
   },
@@ -3453,15 +3471,15 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     420,
+     -1400,
      -300
     ],
     [
-     420,
+     -1400,
      -820
     ],
     [
-     520,
+     -1300,
      -820
     ]
    ]
@@ -3473,16 +3491,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     2100,
-     -300
+     -1424,
+     300
     ],
     [
-     2100,
-     -820
+     -1424,
+     690
     ],
     [
-     2600,
-     -820
+     -1324,
+     690
     ]
    ]
   },
@@ -3493,15 +3511,15 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     1260,
+     -952,
      -300
     ],
     [
-     1260,
+     -952,
      -950
     ],
     [
-     1160,
+     -1052,
      -950
     ]
    ]
@@ -3513,16 +3531,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     2100,
-     -300
+     -1424,
+     300
     ],
     [
-     2100,
-     -950
+     -1424,
+     820
     ],
     [
-     2000,
-     -950
+     -1324,
+     820
     ]
    ]
   },
@@ -3533,20 +3551,20 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     2040,
-     430
+     -576,
+     -430
     ],
     [
-     2140,
-     430
+     -476,
+     -430
     ],
     [
-     2140,
-     950
+     -476,
+     -950
     ],
     [
-     2240,
-     950
+     -376,
+     -950
     ]
    ]
   },
@@ -3557,20 +3575,20 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -1000,
-     430
+     1100,
+     -430
     ],
     [
-     -1100,
-     430
+     1200,
+     -430
     ],
     [
-     -1100,
-     950
+     1200,
+     -950
     ],
     [
-     -1200,
-     950
+     1100,
+     -950
     ]
    ]
   },
@@ -3581,20 +3599,20 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -2040,
-     690
+     -1048,
+     560
     ],
     [
-     -1940,
-     690
+     -1148,
+     560
     ],
     [
-     -1940,
-     950
+     -1148,
+     820
     ],
     [
-     -1840,
-     950
+     -1048,
+     820
     ]
    ]
   },
@@ -3605,20 +3623,20 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -2840,
-     690
+     152,
+     560
     ],
     [
-     -2940,
-     690
+     252,
+     560
     ],
     [
-     -2940,
-     950
+     252,
+     820
     ],
     [
-     -3040,
-     950
+     152,
+     820
     ]
    ]
   },
@@ -3629,20 +3647,20 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -1640,
-     690
+     -648,
+     560
     ],
     [
-     -1540,
-     690
+     -748,
+     560
     ],
     [
-     -1540,
-     950
+     -748,
+     820
     ],
     [
-     -1440,
-     950
+     -648,
+     820
     ]
    ]
   },
@@ -3653,16 +3671,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -1060,
-     -300
+     1424,
+     300
     ],
     [
-     -1060,
-     -950
+     1424,
+     820
     ],
     [
-     -960,
-     -950
+     1324,
+     820
     ]
    ]
   },
@@ -3673,16 +3691,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -1060,
-     -300
+     1424,
+     300
     ],
     [
-     -1060,
-     -950
+     1424,
+     820
     ],
     [
-     -1160,
-     -950
+     1524,
+     820
     ]
    ]
   },
@@ -3693,28 +3711,20 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     2040,
-     430
+     -576,
+     -430
     ],
     [
-     2140,
-     430
+     -476,
+     -430
     ],
     [
-     2140,
-     910
+     -476,
+     -950
     ],
     [
-     2340,
-     910
-    ],
-    [
-     2340,
-     950
-    ],
-    [
-     2440,
-     950
+     -576,
+     -950
     ]
    ]
   },
@@ -3725,20 +3735,20 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     2640,
-     820
+     -376,
+     -820
     ],
     [
-     2740,
-     820
+     -276,
+     -820
     ],
     [
-     2740,
-     1080
+     -276,
+     -1080
     ],
     [
-     2840,
-     1080
+     -176,
+     -1080
     ]
    ]
   },
@@ -3749,16 +3759,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     2100,
-     -300
+     -1424,
+     300
     ],
     [
-     2100,
-     -1080
+     -1424,
+     950
     ],
     [
-     2200,
-     -1080
+     -1324,
+     950
     ]
    ]
   },
@@ -3769,16 +3779,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     2100,
-     -300
+     -1424,
+     300
     ],
     [
-     2100,
-     -1080
+     -1424,
+     950
     ],
     [
-     2000,
-     -1080
+     -1524,
+     950
     ]
    ]
   },
@@ -3789,20 +3799,20 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     2600,
-     -820
+     -1324,
+     690
     ],
     [
-     2700,
-     -820
+     -1224,
+     690
     ],
     [
-     2700,
-     -1080
+     -1224,
+     950
     ],
     [
-     2800,
-     -1080
+     -1124,
+     950
     ]
    ]
   },
@@ -3813,16 +3823,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -620,
-     -300
+     1176,
+     300
     ],
     [
-     -620,
-     -1210
+     1176,
+     1080
     ],
     [
-     -720,
-     -1210
+     1276,
+     1080
     ]
    ]
   },
@@ -3833,24 +3843,24 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -2100,
-     -300
+     328,
+     300
     ],
     [
-     -2100,
-     -1124
+     328,
+     1040
     ],
     [
-     -1700,
-     -1124
+     528,
+     1040
     ],
     [
-     -1700,
-     -1210
+     528,
+     1080
     ],
     [
-     -1600,
-     -1210
+     628,
+     1080
     ]
    ]
   },
@@ -3861,20 +3871,20 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     2040,
-     430
+     -576,
+     -430
     ],
     [
-     2140,
-     430
+     -476,
+     -430
     ],
     [
-     2140,
-     1210
+     -476,
+     -1210
     ],
     [
-     2240,
-     1210
+     -376,
+     -1210
     ]
    ]
   },
@@ -3885,15 +3895,15 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     1260,
+     -952,
      -300
     ],
     [
-     1260,
+     -952,
      -1210
     ],
     [
-     1360,
+     -852,
      -1210
     ]
    ]
@@ -3905,20 +3915,20 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -1640,
-     690
+     -648,
+     560
     ],
     [
-     -1540,
-     690
+     -748,
+     560
     ],
     [
-     -1540,
-     1210
+     -748,
+     1080
     ],
     [
-     -1440,
-     1210
+     -648,
+     1080
     ]
    ]
   },
@@ -3929,28 +3939,20 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     2040,
-     430
+     -576,
+     -430
     ],
     [
-     2140,
-     430
+     -476,
+     -430
     ],
     [
-     2140,
-     1170
+     -476,
+     -1210
     ],
     [
-     2340,
-     1170
-    ],
-    [
-     2340,
-     1210
-    ],
-    [
-     2440,
-     1210
+     -576,
+     -1210
     ]
    ]
   },
@@ -3961,20 +3963,20 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -600,
-     560
+     500,
+     -560
     ],
     [
-     -700,
-     560
+     400,
+     -560
     ],
     [
-     -700,
-     1210
+     400,
+     -1210
     ],
     [
-     -800,
-     1210
+     500,
+     -1210
     ]
    ]
   },
@@ -3985,15 +3987,15 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     420,
+     -1400,
      -300
     ],
     [
-     420,
+     -1400,
      -1210
     ],
     [
-     320,
+     -1300,
      -1210
     ]
    ]
@@ -4005,16 +4007,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -2340,
+     -348,
      300
     ],
     [
-     -2340,
-     1210
+     -348,
+     1080
     ],
     [
-     -2440,
-     1210
+     -448,
+     1080
     ]
    ]
   },
@@ -4025,16 +4027,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -2100,
-     -300
+     328,
+     300
     ],
     [
-     -2100,
-     -1210
+     328,
+     1080
     ],
     [
-     -2000,
-     -1210
+     428,
+     1080
     ]
    ]
   },
@@ -4045,16 +4047,24 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -620,
-     -300
+     1176,
+     300
     ],
     [
-     -620,
-     -1340
+     1176,
+     1170
     ],
     [
-     -520,
-     -1340
+     976,
+     1170
+    ],
+    [
+     976,
+     1210
+    ],
+    [
+     876,
+     1210
     ]
    ]
   },
@@ -4065,16 +4075,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -620,
-     -300
+     1176,
+     300
     ],
     [
-     -620,
-     -1340
+     1176,
+     1210
     ],
     [
-     -720,
-     -1340
+     1076,
+     1210
     ]
    ]
   },
@@ -4085,24 +4095,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -620,
-     -300
+     1176,
+     300
     ],
     [
-     -620,
-     -1254
+     1176,
+     1210
     ],
     [
-     -420,
-     -1254
-    ],
-    [
-     -420,
-     -1340
-    ],
-    [
-     -320,
-     -1340
+     1276,
+     1210
     ]
    ]
   },
@@ -4113,15 +4115,15 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     420,
+     -1400,
      -300
     ],
     [
-     420,
+     -1400,
      -1340
     ],
     [
-     520,
+     -1300,
      -1340
     ]
    ]
@@ -4133,15 +4135,15 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     420,
+     -1400,
      -300
     ],
     [
-     420,
+     -1400,
      -1340
     ],
     [
-     320,
+     -1500,
      -1340
     ]
    ]
@@ -4153,20 +4155,20 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -1600,
-     -1210
+     628,
+     1080
     ],
     [
-     -1500,
-     -1210
+     728,
+     1080
     ],
     [
-     -1500,
-     -1470
+     728,
+     1340
     ],
     [
-     -1400,
-     -1470
+     828,
+     1340
     ]
    ]
   },
@@ -4177,16 +4179,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -2100,
-     -300
+     328,
+     300
     ],
     [
-     -2100,
-     -1470
+     328,
+     1340
     ],
     [
-     -2200,
-     -1470
+     428,
+     1340
     ]
    ]
   },
@@ -4197,20 +4199,20 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     2840,
-     1080
+     -176,
+     -1080
     ],
     [
-     2940,
-     1080
+     -76,
+     -1080
     ],
     [
-     2940,
-     1470
+     -76,
+     -1470
     ],
     [
-     3040,
-     1470
+     -176,
+     -1470
     ]
    ]
   },
@@ -4221,20 +4223,20 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     2600,
-     -820
+     -1324,
+     690
     ],
     [
-     2700,
-     -820
+     -1224,
+     690
     ],
     [
-     2700,
-     -1470
+     -1224,
+     1340
     ],
     [
-     2800,
-     -1470
+     -1324,
+     1340
     ]
    ]
   },
@@ -4245,16 +4247,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -2340,
+     -348,
      300
     ],
     [
-     -2340,
-     1600
+     -348,
+     1470
     ],
     [
-     -2440,
-     1600
+     -448,
+     1470
     ]
    ]
   },
@@ -4265,16 +4267,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -2100,
-     -300
+     328,
+     300
     ],
     [
-     -2100,
-     -1600
+     328,
+     1470
     ],
     [
-     -2000,
-     -1600
+     228,
+     1470
     ]
    ]
   },
@@ -4285,20 +4287,20 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -1640,
-     690
+     -648,
+     560
     ],
     [
-     -1540,
-     690
+     -748,
+     560
     ],
     [
-     -1540,
-     1600
+     -748,
+     1470
     ],
     [
-     -1440,
-     1600
+     -648,
+     1470
     ]
    ]
   },
@@ -4309,20 +4311,20 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     1200,
-     430
+     1500,
+     -430
     ],
     [
-     1300,
-     430
+     1600,
+     -430
     ],
     [
-     1300,
-     1600
+     1600,
+     -1600
     ],
     [
-     1400,
-     1600
+     1500,
+     -1600
     ]
    ]
   },
@@ -4333,16 +4335,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -1060,
-     -300
+     1424,
+     300
     ],
     [
-     -1060,
-     -1600
+     1424,
+     1470
     ],
     [
-     -960,
-     -1600
+     1524,
+     1470
     ]
    ]
   },
@@ -4353,16 +4355,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -1060,
-     -300
+     1424,
+     300
     ],
     [
-     -1060,
-     -1600
+     1424,
+     1470
     ],
     [
-     -1160,
-     -1600
+     1324,
+     1470
     ]
    ]
   },
@@ -4373,16 +4375,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -1060,
-     -300
+     1424,
+     300
     ],
     [
-     -1060,
-     -1730
+     1424,
+     1600
     ],
     [
-     -960,
-     -1730
+     1524,
+     1600
     ]
    ]
   },
@@ -4393,16 +4395,24 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     2100,
-     -300
+     -1424,
+     300
     ],
     [
-     2100,
-     -1730
+     -1424,
+     1560
     ],
     [
-     2200,
-     -1730
+     -1224,
+     1560
+    ],
+    [
+     -1224,
+     1600
+    ],
+    [
+     -1124,
+     1600
     ]
    ]
   },
@@ -4413,16 +4423,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     2100,
-     -300
+     -1424,
+     300
     ],
     [
-     2100,
-     -1730
+     -1424,
+     1600
     ],
     [
-     2000,
-     -1730
+     -1524,
+     1600
     ]
    ]
   },
@@ -4433,24 +4443,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     2100,
-     -300
+     -1424,
+     300
     ],
     [
-     2100,
-     -1644
+     -1424,
+     1600
     ],
     [
-     2300,
-     -1644
-    ],
-    [
-     2300,
-     -1730
-    ],
-    [
-     2400,
-     -1730
+     -1324,
+     1600
     ]
    ]
   },
@@ -4461,15 +4463,15 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     1260,
+     -952,
      -300
     ],
     [
-     1260,
+     -952,
      -430
     ],
     [
-     1360,
+     -1052,
      -430
     ]
    ]
@@ -4481,23 +4483,15 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     1260,
+     -952,
      -300
     ],
     [
-     1260,
-     -344
-    ],
-    [
-     1460,
-     -344
-    ],
-    [
-     1460,
+     -952,
      -430
     ],
     [
-     1560,
+     -852,
      -430
     ]
    ]
@@ -4509,15 +4503,15 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     420,
+     -1400,
      -300
     ],
     [
-     420,
+     -1400,
      -560
     ],
     [
-     520,
+     -1300,
      -560
     ]
    ]
@@ -4529,15 +4523,15 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     1260,
+     -952,
      -300
     ],
     [
-     1260,
+     -952,
      -560
     ],
     [
-     1160,
+     -1052,
      -560
     ]
    ]
@@ -4549,24 +4543,24 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -100,
-     300
+     600,
+     -300
     ],
     [
-     -100,
-     520
+     600,
+     -470
+    ],
+    [
+     -200,
+     -470
+    ],
+    [
+     -200,
+     -560
     ],
     [
      -300,
-     520
-    ],
-    [
-     -300,
-     560
-    ],
-    [
-     -400,
-     560
+     -560
     ]
    ]
   },
@@ -4577,16 +4571,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -100,
-     300
+     600,
+     -300
     ],
     [
-     -100,
-     690
+     600,
+     -690
     ],
     [
-     0,
-     690
+     500,
+     -690
     ]
    ]
   },
@@ -4597,15 +4591,15 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     420,
+     -1400,
      -300
     ],
     [
-     420,
+     -1400,
      -690
     ],
     [
-     320,
+     -1300,
      -690
     ]
    ]
@@ -4617,24 +4611,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -100,
-     300
+     600,
+     -300
     ],
     [
-     -100,
-     650
+     600,
+     -690
     ],
     [
-     300,
-     650
-    ],
-    [
-     300,
-     690
-    ],
-    [
-     400,
-     690
+     700,
+     -690
     ]
    ]
   },
@@ -4645,16 +4631,24 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -2340,
+     -348,
      300
     ],
     [
-     -2340,
-     690
+     -348,
+     520
     ],
     [
-     -2240,
-     690
+     -148,
+     520
+    ],
+    [
+     -148,
+     560
+    ],
+    [
+     -48,
+     560
     ]
    ]
   },
@@ -4665,24 +4659,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -2340,
+     -348,
      300
     ],
     [
-     -2340,
-     650
+     -348,
+     560
     ],
     [
-     -2540,
-     650
-    ],
-    [
-     -2540,
-     690
-    ],
-    [
-     -2640,
-     690
+     -448,
+     560
     ]
    ]
   },
@@ -4693,16 +4679,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -2340,
+     -348,
      300
     ],
     [
-     -2340,
-     690
+     -348,
+     560
     ],
     [
-     -2440,
-     690
+     -248,
+     560
     ]
    ]
   },
@@ -4713,19 +4699,19 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     1560,
+     -852,
      -430
     ],
     [
-     1660,
+     -752,
      -430
     ],
     [
-     1660,
+     -752,
      -690
     ],
     [
-     1760,
+     -852,
      -690
     ]
    ]
@@ -4737,16 +4723,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     1740,
-     300
+     -676,
+     -300
     ],
     [
-     1740,
-     820
+     -676,
+     -820
     ],
     [
-     1640,
-     820
+     -776,
+     -820
     ]
    ]
   },
@@ -4757,16 +4743,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     1740,
-     300
+     -676,
+     -300
     ],
     [
-     1740,
-     820
+     -676,
+     -820
     ],
     [
-     1840,
-     820
+     -576,
+     -820
     ]
    ]
   },
@@ -4777,15 +4763,15 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     1260,
+     -952,
      -300
     ],
     [
-     1260,
+     -952,
      -820
     ],
     [
-     1360,
+     -1052,
      -820
     ]
    ]
@@ -4797,15 +4783,15 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     420,
+     -1400,
      -300
     ],
     [
-     420,
+     -1400,
      -950
     ],
     [
-     720,
+     -1300,
      -950
     ]
    ]
@@ -4817,19 +4803,19 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     120,
+     -1500,
      -820
     ],
     [
-     20,
+     -1600,
      -820
     ],
     [
-     20,
+     -1600,
      -950
     ],
     [
-     -80,
+     -1500,
      -950
     ]
    ]
@@ -4841,16 +4827,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -2340,
+     -348,
      300
     ],
     [
-     -2340,
-     1080
+     -348,
+     950
     ],
     [
-     -2240,
-     1080
+     -248,
+     950
     ]
    ]
   },
@@ -4861,16 +4847,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -100,
-     300
+     600,
+     -300
     ],
     [
-     -100,
-     1080
+     600,
+     -1080
     ],
     [
-     -200,
-     1080
+     700,
+     -1080
     ]
    ]
   },
@@ -4881,24 +4867,24 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -2100,
-     -300
+     328,
+     300
     ],
     [
-     -2100,
-     -1250
+     328,
+     1040
     ],
     [
-     -1900,
-     -1250
+     128,
+     1040
     ],
     [
-     -1900,
-     -1210
+     128,
+     1080
     ],
     [
-     -1800,
-     -1210
+     28,
+     1080
     ]
    ]
   },
@@ -4909,15 +4895,15 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     1260,
+     -952,
      -300
     ],
     [
-     1260,
+     -952,
      -1210
     ],
     [
-     1160,
+     -1052,
      -1210
     ]
    ]
@@ -4929,16 +4915,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -2100,
-     -300
+     328,
+     300
     ],
     [
-     -2100,
-     -1210
+     328,
+     1080
     ],
     [
-     -2200,
-     -1210
+     228,
+     1080
     ]
    ]
   },
@@ -4949,16 +4935,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -2340,
+     -348,
      300
     ],
     [
-     -2340,
-     1210
+     -348,
+     1080
     ],
     [
-     -2240,
-     1210
+     -248,
+     1080
     ]
    ]
   },
@@ -4969,16 +4955,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -100,
-     300
+     600,
+     -300
     ],
     [
-     -100,
-     1210
+     600,
+     -1210
     ],
     [
-     0,
-     1210
+     700,
+     -1210
     ]
    ]
   },
@@ -4989,19 +4975,19 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     720,
+     -1300,
      -950
     ],
     [
-     820,
+     -1200,
      -950
     ],
     [
-     820,
+     -1200,
      -1340
     ],
     [
-     920,
+     -1100,
      -1340
     ]
    ]
@@ -5013,20 +4999,20 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     400,
-     690
+     700,
+     -690
     ],
     [
-     500,
-     690
+     800,
+     -690
     ],
     [
-     500,
-     1340
+     800,
+     -1340
     ],
     [
-     600,
-     1340
+     900,
+     -1340
     ]
    ]
   },
@@ -5037,16 +5023,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -620,
-     -300
+     1176,
+     300
     ],
     [
-     -620,
-     -1730
+     1176,
+     1600
     ],
     [
-     -720,
-     -1730
+     1076,
+     1600
     ]
    ]
   },
@@ -5057,20 +5043,20 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     800,
-     560
+     100,
+     -560
     ],
     [
-     900,
-     560
+     0,
+     -560
     ],
     [
-     900,
-     1730
+     0,
+     -1730
     ],
     [
-     1000,
-     1730
+     100,
+     -1730
     ]
    ]
   }

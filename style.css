@@ -25,7 +25,7 @@
 
     /* смысловые цвета, которые нужны правилам поборника и редкости черт — приглушённые */
     --c-holy: #e8d9a0;
-    --c-unholy: #c2504a;
+    --c-unholy: #a062e0;
     --c-uncommon: #b4552f;
     --c-rare: #3e6fb0;
     --c-info: #7aa4e0;
@@ -105,7 +105,7 @@
     --rgb-info: 122 164 224;
     --rgb-glass: 255 255 255;
     --rgb-holy: 232 217 160;
-    --rgb-unholy: 194 80 74;
+    --rgb-unholy: 160 98 224;
     --rgb-bronze: 58 59 64;
     --rgb-bronze-dim: 58 59 64;
     --rgb-earth: 42 43 47;
@@ -656,14 +656,18 @@ code { font-size: 0.92em; color: var(--text-dim); }
     top: calc(100% + 6px);
     left: 0;
     z-index: 20;
-    min-width: 200px;
     padding: var(--sp-1);
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(160px, 1fr));
+    max-height: calc(100vh - 90px);
+    overflow-y: auto;
 }
 .class-menu[hidden] { display: none; }
 .class-item {
-    padding: 6px var(--sp-3);
+    display: flex;
+    align-items: center;
+    gap: var(--sp-2);
+    padding: 5px var(--sp-2);
     border-radius: var(--r-sm);
     color: var(--c-text);
     font: 600 var(--fs-md) / 1.4 var(--font-body);
@@ -671,6 +675,10 @@ code { font-size: 0.92em; color: var(--text-dim); }
 }
 .class-item:hover, .class-item:focus-visible { background: var(--c-surface-hi); outline: none; }
 .class-item.active { color: var(--c-accent); }
+.class-item-art { width: 24px; height: 24px; flex: none; border-radius: var(--r-round); background: var(--c-bg-deep) center / 84% no-repeat; }
+/* «Все классы» — на всю ширину меню, отделено от списка */
+.class-home { grid-column: 1 / -1; margin-bottom: var(--sp-1); border-bottom: 1px solid var(--c-border); border-radius: var(--r-sm) var(--r-sm) 0 0; color: var(--c-text-2); }
+@media (max-width: 720px) { .class-menu { grid-template-columns: repeat(2, minmax(140px, 1fr)); } }
 
 /* уровень: число со стрелками по бокам */
 /* уровень — сразу после названия класса */
@@ -1252,3 +1260,86 @@ input[type=search]:focus { outline: none; border-color: var(--bronze-hi); box-sh
 .dialog-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: var(--sp-2, 8px); margin-top: var(--sp-3, 12px); }
 .btn-primary { background: var(--c-accent); border-color: var(--c-accent); color: var(--c-on-accent); }
 .btn-primary:hover { background: var(--c-accent-hi); border-color: var(--c-accent-hi); }
+
+/* ---------- стартовая страница: выбор класса (home.js) ---------- */
+html.home-mode, html.home-mode body { overflow: auto; height: auto; min-height: 100%; }
+body.home-mode > :not(.home-page):not(script) { display: none !important; }
+/* размер карточки один для всех переводов: ширина задана, под название — две строки, под подпись и сборку — по строке */
+.home-page { --card-w: 132px; --card-gap: var(--sp-3); width: max-content; max-width: 100%; margin: 0 auto; padding: var(--sp-5) var(--sp-5) var(--sp-6); box-sizing: border-box; }
+.home-hdr { display: flex; flex-wrap: wrap; align-items: flex-end; gap: var(--sp-4); margin-bottom: var(--sp-5); }
+.home-hdr h1 { font-size: var(--fs-4xl); }
+.home-hdr .lang-switch { margin-left: auto; }
+.home-main { display: flex; align-items: flex-start; gap: var(--sp-6); }
+.home-col-side { display: flex; flex-direction: column; gap: var(--sp-5); }
+.home-group h2 {
+    margin: 0 0 var(--sp-3);
+    padding-bottom: var(--sp-2);
+    border-bottom: 1px solid var(--c-border);
+    font-size: var(--fs-lg);
+    color: var(--c-text-2);
+}
+.rarity-uncommon h2 { color: var(--c-uncommon); }
+.rarity-rare h2 { color: var(--c-rare); }
+.class-grid { display: grid; grid-template-columns: repeat(6, var(--card-w)); gap: var(--card-gap); }
+.home-col-side .class-grid { grid-template-columns: repeat(2, var(--card-w)); }
+.class-card {
+    --ring: var(--c-border-hi);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: var(--sp-4) var(--sp-2) var(--sp-3);
+    background: var(--c-surface);
+    border: 1px solid var(--c-border);
+    border-radius: var(--r-md);
+    color: var(--c-text);
+    text-align: center;
+    text-decoration: none;
+    transition: border-color 0.15s, background 0.15s;
+}
+.rarity-uncommon .class-card { --ring: var(--c-uncommon); }
+.rarity-rare .class-card { --ring: var(--c-rare); }
+.class-card:hover, .class-card:focus-visible { --ring: var(--c-accent); background: var(--c-surface-hi); border-color: var(--c-accent); outline: none; }
+.class-card-art {
+    width: 76px;
+    height: 76px;
+    flex: none;
+    margin-bottom: var(--sp-2);
+    border-radius: var(--r-round);
+    border: 2px solid var(--ring);
+    background: var(--c-bg-deep) center / 82% no-repeat;
+    transition: border-color 0.15s;
+}
+.class-card-name {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 2.6em;
+    overflow: hidden;
+    font: 600 var(--fs-lg) / 1.15 var(--font-head);
+    text-transform: uppercase;
+    letter-spacing: var(--ls-caps);
+    overflow-wrap: anywhere;
+}
+.class-card:hover .class-card-name { color: var(--c-accent); }
+.class-card-en, .class-card-build { height: 1.4em; font-size: var(--fs-xs); line-height: 1.4; white-space: nowrap; }
+.class-card-en { color: var(--c-text-2); }
+.class-card-build { color: var(--c-accent); }
+/* уже экрана: необычные и редкие — под обычными, в ряду сколько поместится */
+@media (max-width: 1260px) {
+    .home-page { width: auto; max-width: 960px; }
+    .home-main { flex-direction: column; gap: var(--sp-5); }
+    .home-col { width: 100%; }
+    .home-col-side { flex-direction: row; flex-wrap: wrap; gap: var(--sp-5); }
+    .class-grid { grid-template-columns: repeat(auto-fill, var(--card-w)); justify-content: start; }
+    /* у необычных — два места в ряд всегда: столбец без ширины иначе сжимается до одной карточки */
+    .home-col-side .class-grid { grid-template-columns: repeat(2, var(--card-w)); }
+}
+@media (max-width: 520px) {
+    .home-page { --card-w: 104px; --card-gap: var(--sp-2); padding: var(--sp-4) var(--sp-3); }
+    .home-col:not(.home-col-side) .class-grid { grid-template-columns: repeat(auto-fill, var(--card-w)); justify-content: center; }
+    .class-card-art { width: 60px; height: 60px; }
+    .class-card { padding-left: var(--sp-1); padding-right: var(--sp-1); }
+    .class-card-name { font-size: var(--fs-sm); letter-spacing: 0; }
+    .home-hdr .lang-switch { margin-left: 0; }
+}

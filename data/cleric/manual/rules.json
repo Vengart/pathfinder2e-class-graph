@@ -1,0 +1,221 @@
+{
+  "$schema": "../../schema/rules.schema.json",
+  "class": {
+    "id": "cleric",
+    "gen": "жреца",
+    "featLevels": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20
+    ],
+    "maxLevel": 20
+  },
+  "aon": {
+    "classId": 33,
+    "className": "Cleric",
+    "trait": "Cleric",
+    "features": [
+      "Deity",
+      "Cleric Spellcasting",
+      "Divine Font",
+      "Sanctification",
+      "Resolute Faith",
+      "Divine Defense",
+      "Miraculous Spell"
+    ],
+    "subclass": {
+      "category": "doctrine",
+      "feature": "Doctrine",
+      "group": "group-doctrine",
+      "prefix": "doctrine",
+      "prereqSuffix": " doctrine"
+    },
+    "cards": [
+      {
+        "feature": "Divine Font",
+        "group": "group-font",
+        "options": [
+          {
+            "id": "font-healing",
+            "name": "Healing Font",
+            "match": "\\bhealing font\\b"
+          },
+          {
+            "id": "font-harmful",
+            "name": "Harmful Font",
+            "match": "\\bharmful font\\b"
+          }
+        ]
+      },
+      {
+        "feature": "Sanctification",
+        "group": "group-sanct",
+        "options": [
+          {
+            "id": "sanct-holy",
+            "name": "Holy",
+            "match": "\\bholy\\b",
+            "sanct": "holy"
+          },
+          {
+            "id": "sanct-unholy",
+            "name": "Unholy",
+            "match": "\\bunholy\\b",
+            "sanct": "unholy"
+          }
+        ]
+      }
+    ]
+  },
+  "themes": [
+    "theme-font",
+    "theme-spellshape",
+    "theme-domain",
+    "theme-undead",
+    "theme-war",
+    "theme-symbol",
+    "theme-sanct",
+    "theme-fate",
+    "theme-faith"
+  ],
+  "themeByName": {
+    "Healing Hands": "theme-font",
+    "Harming Hands": "theme-font",
+    "Communal Healing": "theme-font",
+    "Sap Life": "theme-font",
+    "Rapid Response": "theme-font",
+    "Versatile Font": "theme-font",
+    "Directed Channel": "theme-font",
+    "Magic Hands": "theme-font",
+    "Selective Energy": "theme-font",
+    "Restorative Channel": "theme-font",
+    "Void Siphon (Cleric)": "theme-font",
+    "Martyr": "theme-font",
+    "Fast Channel": "theme-font",
+    "Ebb and Flow": "theme-font",
+    "Echoing Channel": "theme-font",
+    "Spellshape Channel": "theme-font",
+    "Denier of Destruction": "theme-font",
+    "Resurrectionist": "theme-font",
+    "Reach Spell": "theme-spellshape",
+    "Cantrip Expansion": "theme-spellshape",
+    "Divine Infusion": "theme-spellshape",
+    "Cast Down": "theme-spellshape",
+    "Detonating Spell": "theme-spellshape",
+    "Steady Spellcasting": "theme-spellshape",
+    "Through Spell": "theme-spellshape",
+    "Heroic Recovery": "theme-spellshape",
+    "Consecrate Spell": "theme-spellshape",
+    "Defensive Recovery": "theme-spellshape",
+    "Remediate": "theme-spellshape",
+    "Domain Initiate": "theme-domain",
+    "Expanded Domain Initiate": "theme-domain",
+    "Advanced Domain": "theme-domain",
+    "Domain Focus": "theme-domain",
+    "Deity's Protection": "theme-domain",
+    "Shield of Faith": "theme-domain",
+    "Surging Focus": "theme-domain",
+    "Panic the Dead": "theme-undead",
+    "Cremate Undead": "theme-undead",
+    "Swift Banishment": "theme-undead",
+    "Improved Swift Banishment": "theme-undead",
+    "Command Undead": "theme-undead",
+    "Improved Command Undead": "theme-undead",
+    "Undying Conviction": "theme-undead",
+    "Necromancer's Visage": "theme-undead",
+    "Sepulchral Sublimation": "theme-undead",
+    "Purifying Breeze": "theme-undead",
+    "Deadly Simplicity": "theme-war",
+    "Warpriest’s Armor": "theme-war",
+    "Divine Weapon": "theme-war",
+    "Replenishment of War": "theme-war",
+    "Shared Replenishment": "theme-war",
+    "Zealous Rush": "theme-war",
+    "Channeling Block": "theme-war",
+    "Restorative Strike": "theme-war",
+    "Channel Smite": "theme-war",
+    "Rebounding Smite": "theme-war",
+    "Raise Symbol": "theme-symbol",
+    "Sapping Symbol": "theme-symbol",
+    "Emblazon Armament": "theme-symbol",
+    "Emblazon Energy": "theme-symbol",
+    "Emblazon Antimagic": "theme-symbol",
+    "Emblazon Divinity": "theme-symbol",
+    "Prayer-Touched Weapon": "theme-symbol",
+    "Sanctify Armament": "theme-symbol",
+    "Lasting Armament": "theme-symbol",
+    "Divine Castigation": "theme-sanct",
+    "Castigating Weapon": "theme-sanct",
+    "Divine Rebuttal": "theme-sanct",
+    "Sacred Ground": "theme-sanct",
+    "Holy Light": "theme-sanct",
+    "Eternal Bane": "theme-sanct",
+    "Eternal Blessing": "theme-sanct",
+    "Premonition of Avoidance": "theme-fate",
+    "Shared Avoidance": "theme-fate",
+    "Premonition of Clarity": "theme-fate",
+    "Shared Clarity": "theme-fate",
+    "Fortunate Relief": "theme-fate",
+    "Inviolable": "theme-fate",
+    "Divine Apex": "theme-fate",
+    "False Faith": "theme-faith",
+    "Syncretism": "theme-faith",
+    "Splinter Faith": "theme-faith",
+    "Resilient Mind": "theme-faith",
+    "Miraculous Intervention": "theme-faith",
+    "Miraculous Possibility": "theme-faith",
+    "Maker of Miracles": "theme-faith",
+    "Avatar's Audience": "theme-faith",
+    "Avatar's Protection": "theme-faith",
+    "Dance of Intercession": "theme-faith"
+  },
+  "overrides": {},
+  "prereqAlias": {},
+  "passivePrereq": [
+    "^(trained|expert|master|legendary) in ",
+    "deity",
+    "alignment$",
+    "^divine spells$",
+    "^ability to",
+    "^able to",
+    "negative font",
+    "^worshipper of",
+    "^you follow a",
+    "^miraculous spell$",
+    "^shield block$",
+    "^\\[animist\\] "
+  ],
+  "outsideFeats": [
+    "Shield Block",
+    "Embodiment Of The Balance"
+  ],
+  "excludeFeats": [
+    "Irezoko Tattoo"
+  ],
+  "cardGroups": [
+    {
+      "id": "group-doctrine",
+      "compact": true
+    },
+    {
+      "id": "group-font",
+      "compact": true
+    },
+    {
+      "id": "group-sanct",
+      "optional": true,
+      "compact": true
+    }
+  ],
+  "filters": [
+    "uncommon"
+  ],
+  "legend": []
+}

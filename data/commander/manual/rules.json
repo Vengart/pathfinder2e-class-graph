@@ -1,0 +1,136 @@
+{
+  "$schema": "../../schema/rules.schema.json",
+  "class": {
+    "id": "commander",
+    "gen": "командира",
+    "featLevels": [
+      1,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20
+    ],
+    "maxLevel": 20
+  },
+  "aon": {
+    "classId": 66,
+    "className": "Commander",
+    "trait": "Commander",
+    "features": [
+      "Commander's Banner",
+      "Tactics",
+      "Drilled Reactions",
+      "Warfare Expertise",
+      "Expert Tactician",
+      "Commanding Will",
+      "Battlefield Intuition",
+      "Master Tactician",
+      "Legendary Tactician"
+    ],
+    "cards": [
+      {
+        "category": "tactic",
+        "prefix": "tactic",
+        "group": "group-tactic",
+        "feature": "Tactics",
+        "levelByType": {
+          "Expert": 7,
+          "Master": 15,
+          "Legendary": 19
+        }
+      }
+    ]
+  },
+  "themes": [
+    "theme-banner",
+    "theme-analysis",
+    "theme-field",
+    "theme-companion"
+  ],
+  "themeByName": {
+    "Plant Banner": "theme-banner",
+    "Claim the Field": "theme-banner",
+    "Banner Twirl": "theme-banner",
+    "Banner's Inspiration": "theme-banner",
+    "Defiant Banner": "theme-banner",
+    "Rallying Banner": "theme-banner",
+    "Standard-Bearer's Sacrifice": "theme-banner",
+    "Quickening Banner": "theme-banner",
+    "Glorious Banner": "theme-banner",
+    "Pennant of Victory": "theme-banner",
+    "Combat Assessment": "theme-analysis",
+    "Observational Analysis": "theme-analysis",
+    "Rapid Assessment": "theme-analysis",
+    "Unrivaled Analysis": "theme-analysis",
+    "Perfected Evaluations": "theme-analysis",
+    "Deceptive Tactics": "theme-analysis",
+    "Confusing Commands": "theme-analysis",
+    "Adaptive Stratagem": "theme-analysis",
+    "Contact with the Enemy": "theme-analysis",
+    "Tactical Expansion": "theme-analysis",
+    "Efficient Preparation": "theme-analysis",
+    "Officer's Education": "theme-analysis",
+    "Drilled Reflexes": "theme-analysis",
+    "Practiced Reflexes": "theme-analysis",
+    "Demand Surrender": "theme-analysis",
+    "Mercenary Reversal": "theme-analysis",
+    "Armor Regiment Training": "theme-field",
+    "Guiding Shot": "theme-field",
+    "Set-up Strike": "theme-field",
+    "Unsteadying Strike": "theme-field",
+    "Targeting Strike": "theme-field",
+    "Fortunate Blow": "theme-field",
+    "Defensive Swap": "theme-field",
+    "Shield Warden": "theme-field",
+    "Reactive Strike": "theme-field",
+    "Reactive Interference": "theme-field",
+    "Officer's Medical Training": "theme-field",
+    "Shielded Recovery": "theme-field",
+    "Desperate Resuscitation": "theme-field",
+    "Commander's Companion": "theme-companion",
+    "Battle-Tested Companion": "theme-companion",
+    "Battle-Hardened Companion": "theme-companion",
+    "Peerless Mascot Companion": "theme-companion",
+    "Chiardmar Steed": "theme-companion",
+    "Nidarrmar Steed": "theme-companion"
+  },
+  "overrides": {},
+  "prereqAlias": {
+    "horse animal companion": "Commander's Companion"
+  },
+  "passivePrereq": [
+    "^(trained|expert|master|legendary) in ",
+    "^shield block$"
+  ],
+  "outsideFeats": [
+    "Shield Block"
+  ],
+  "excludeFeats": [],
+  "cardGroups": [
+    {
+      "id": "group-tactic",
+      "multi": true,
+      "limit": 5,
+      "levelLimits": {
+        "7": 7,
+        "15": 9,
+        "19": 11
+      },
+      "bonus": {
+        "id": "feat-7802",
+        "add": 2
+      },
+      "compact": true
+    }
+  ],
+  "filters": [
+    "uncommon"
+  ],
+  "legend": []
+}

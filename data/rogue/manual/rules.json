@@ -1,0 +1,271 @@
+{
+  "$schema": "../../schema/rules.schema.json",
+  "class": {
+    "id": "rogue",
+    "gen": "плута",
+    "featLevels": [
+      1,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20
+    ],
+    "maxLevel": 20
+  },
+  "aon": {
+    "classId": 37,
+    "className": "Rogue",
+    "trait": "Rogue",
+    "features": [
+      "Sneak Attack",
+      "Surprise Attack",
+      "Deny Advantage",
+      "Weapon Tricks",
+      "Evasive Reflexes",
+      "Debilitating Strike",
+      "Master Tricks",
+      "Double Debilitation",
+      "Master Strike"
+    ],
+    "subclass": {
+      "category": "racket",
+      "feature": "Rogue's Racket",
+      "group": "group-racket",
+      "prefix": "racket",
+      "prereqSuffix": " racket"
+    },
+    "cards": [
+      {
+        "featureFrom": "racket-eldritch-trickster",
+        "group": "group-trickster",
+        "options": [
+          {
+            "id": "tradition-arcane",
+            "name": "Arcane",
+            "requires": [
+              "racket-eldritch-trickster"
+            ],
+            "feats": [
+              "Wizard Dedication",
+              "Magus Dedication",
+              "Sorcerer Dedication",
+              "Witch Dedication",
+              "Summoner Dedication"
+            ]
+          },
+          {
+            "id": "tradition-divine",
+            "name": "Divine",
+            "requires": [
+              "racket-eldritch-trickster"
+            ],
+            "feats": [
+              "Cleric Dedication",
+              "Oracle Dedication",
+              "Animist Dedication",
+              "Sorcerer Dedication",
+              "Witch Dedication",
+              "Summoner Dedication"
+            ]
+          },
+          {
+            "id": "tradition-occult",
+            "name": "Occult",
+            "requires": [
+              "racket-eldritch-trickster"
+            ],
+            "feats": [
+              "Bard Dedication",
+              "Psychic Dedication",
+              "Necromancer Dedication",
+              "Sorcerer Dedication",
+              "Witch Dedication",
+              "Summoner Dedication"
+            ]
+          },
+          {
+            "id": "tradition-primal",
+            "name": "Primal",
+            "requires": [
+              "racket-eldritch-trickster"
+            ],
+            "feats": [
+              "Druid Dedication",
+              "Sorcerer Dedication",
+              "Witch Dedication",
+              "Summoner Dedication"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "themes": [
+    "theme-mobility",
+    "theme-stealth",
+    "theme-sneak",
+    "theme-debil",
+    "theme-feint",
+    "theme-brute",
+    "theme-thief",
+    "theme-tools",
+    "theme-ranged",
+    "theme-magic"
+  ],
+  "themeByName": {
+    "Nimble Dodge": "theme-mobility",
+    "Nimble Roll": "theme-mobility",
+    "Nimble Strike": "theme-mobility",
+    "Tumble Behind (Rogue)": "theme-mobility",
+    "Mobility": "theme-mobility",
+    "Light Step": "theme-mobility",
+    "Sidestep": "theme-mobility",
+    "Fantastic Leap": "theme-mobility",
+    "Defensive Roll": "theme-mobility",
+    "Cloud Step": "theme-mobility",
+    "Swift Elusion": "theme-mobility",
+    "Implausible Infiltration": "theme-mobility",
+    "Sanguine Evasion": "theme-mobility",
+    "Reactive Pursuit": "theme-mobility",
+    "Underhanded Assault": "theme-stealth",
+    "Dread Striker": "theme-stealth",
+    "Anticipate Ambush": "theme-stealth",
+    "Fog Cloak": "theme-stealth",
+    "Opportune Backstab": "theme-stealth",
+    "Tactical Entry": "theme-stealth",
+    "Sneak Adept": "theme-stealth",
+    "Spring from the Shadows": "theme-stealth",
+    "Sense the Unseen": "theme-stealth",
+    "Blind-Fight": "theme-stealth",
+    "Hidden Paragon": "theme-stealth",
+    "Scout's Warning": "theme-stealth",
+    "Gang Up": "theme-sneak",
+    "Twist The Knife": "theme-sneak",
+    "Analyze Weakness": "theme-sneak",
+    "Sly Striker": "theme-sneak",
+    "Impossible Striker": "theme-sneak",
+    "Powerful Sneak": "theme-sneak",
+    "Preparation": "theme-sneak",
+    "Deny Support": "theme-sneak",
+    "Reactive Interference": "theme-sneak",
+    "Battle Assessment": "theme-sneak",
+    "Methodical Debilitations": "theme-debil",
+    "Precise Debilitations": "theme-debil",
+    "Tactical Debilitations": "theme-debil",
+    "Vicious Debilitations": "theme-debil",
+    "Eldritch Debilitations": "theme-debil",
+    "Heartless Debilitations": "theme-debil",
+    "Bloody Debilitation": "theme-debil",
+    "Critical Debilitation": "theme-debil",
+    "Enduring Debilitation": "theme-debil",
+    "Overextending Feint": "theme-feint",
+    "Twin Feint": "theme-feint",
+    "Twin Distraction": "theme-feint",
+    "Distracting Feint": "theme-feint",
+    "Predictable!": "theme-feint",
+    "Clever Gambit": "theme-feint",
+    "Inspired Stratagem": "theme-feint",
+    "Devrin's Dazzling Diversion": "theme-feint",
+    "Leave An Opening": "theme-feint",
+    "Instant Opening": "theme-feint",
+    "Perfect Distraction": "theme-feint",
+    "Reactive Distraction": "theme-feint",
+    "Coordinated Distraction": "theme-feint",
+    "Cognitive Loophole": "theme-feint",
+    "Blank Slate": "theme-feint",
+    "Fane's Fourberie": "theme-feint",
+    "Masquerade of Seasons Stance": "theme-feint",
+    "Pirouette": "theme-feint",
+    "Grand Dance": "theme-feint",
+    "Brutal Beating": "theme-brute",
+    "Strong Arm": "theme-brute",
+    "Head Stomp": "theme-brute",
+    "The Harder They Fall (Rogue)": "theme-brute",
+    "Shove Down": "theme-brute",
+    "Ambushing Knockdown": "theme-brute",
+    "Stay Down!": "theme-brute",
+    "You're Next": "theme-brute",
+    "Watch Your Back": "theme-brute",
+    "Dazzling Display": "theme-brute",
+    "Haft Striker Stance": "theme-brute",
+    "Haft Beatdown": "theme-brute",
+    "Sawtooth Grapple": "theme-brute",
+    "Cutthroat Grapple": "theme-brute",
+    "Plant Evidence": "theme-thief",
+    "Unbalancing Blow": "theme-thief",
+    "Mug": "theme-thief",
+    "Sly Disarm": "theme-thief",
+    "Swipe Souvenir": "theme-thief",
+    "Predictive Purchase (Rogue)": "theme-thief",
+    "Implausible Purchase (Rogue)": "theme-thief",
+    "Quick Draw": "theme-thief",
+    "Subtle Shank": "theme-thief",
+    "Slice and Swipe": "theme-thief",
+    "Stella's Stab and Snag": "theme-thief",
+    "Extradimensional Stash": "theme-thief",
+    "Steal Essence": "theme-thief",
+    "Reconstruct The Scene": "theme-thief",
+    "Trap Finder": "theme-tools",
+    "Poison Weapon": "theme-tools",
+    "Improved Poison Weapon": "theme-tools",
+    "Deadly Poison Weapon": "theme-tools",
+    "Delay Trap": "theme-tools",
+    "Sabotage": "theme-tools",
+    "Scoundrel's Surprise": "theme-tools",
+    "Far Throw": "theme-ranged",
+    "Bullseye": "theme-ranged",
+    "Skirmish Strike": "theme-ranged",
+    "Ricochet Stance (Rogue)": "theme-ranged",
+    "Ricochet Feint": "theme-ranged",
+    "Felling Shot": "theme-ranged",
+    "Minor Magic": "theme-magic",
+    "Magical Trickster": "theme-magic",
+    "Loaner Spell": "theme-magic",
+    "Steal Spell": "theme-magic",
+    "Dispelling Slice": "theme-magic"
+  },
+  "overrides": {
+    "Magical Trickster": {
+      "levelWith": {
+        "id": "racket-eldritch-trickster",
+        "level": 2
+      }
+    }
+  },
+  "prereqAlias": {},
+  "passivePrereq": [
+    "^(trained|expert|master|legendary) in ",
+    "^debilitating strike$",
+    "^sneak attack",
+    "^pickpocket$",
+    "^legendary thief$",
+    "^quick squeeze$"
+  ],
+  "outsideFeats": [
+    "Pickpocket",
+    "Legendary Thief",
+    "Quick Squeeze"
+  ],
+  "excludeFeats": [],
+  "cardGroups": [
+    {
+      "id": "group-racket",
+      "compact": true
+    },
+    {
+      "id": "group-trickster",
+      "showWith": "racket-eldritch-trickster",
+      "compact": true
+    }
+  ],
+  "filters": [
+    "uncommon"
+  ],
+  "legend": []
+}

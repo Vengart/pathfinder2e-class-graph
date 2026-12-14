@@ -1,0 +1,142 @@
+{
+  "$schema": "../../schema/rules.schema.json",
+  "class": {
+    "id": "magus",
+    "gen": "магуса",
+    "featLevels": [
+      1,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20
+    ],
+    "maxLevel": 20
+  },
+  "aon": {
+    "classId": 74,
+    "className": "Magus",
+    "trait": "Magus",
+    "features": [
+      "Spellstrike",
+      "Arcane Cascade",
+      "Conflux Spells",
+      "Double Spellstrike"
+    ],
+    "subclass": {
+      "category": "hybrid-study",
+      "feature": "Hybrid Study",
+      "group": "group-study",
+      "prefix": "study",
+      "prereqSuffix": " hybrid study"
+    }
+  },
+  "themes": [
+    "theme-spellstrike",
+    "theme-cascade",
+    "theme-defense",
+    "theme-arcana",
+    "theme-blade",
+    "theme-ranged",
+    "theme-maelstrom"
+  ],
+  "themeByName": {
+    "Magus's Analysis": "theme-spellstrike",
+    "Expansive Spellstrike": "theme-spellstrike",
+    "Striker's Scroll": "theme-spellstrike",
+    "Running Recharge": "theme-spellstrike",
+    "Steady Spellcasting (Magus)": "theme-spellstrike",
+    "Spell Crash": "theme-spellstrike",
+    "Spell Swipe": "theme-spellstrike",
+    "Standby Spell": "theme-spellstrike",
+    "Rapid Recharge": "theme-spellstrike",
+    "Cascading Ray": "theme-spellstrike",
+    "Overwhelming Spellstrike": "theme-spellstrike",
+    "Sprinting Spellstrike": "theme-spellstrike",
+    "Hasted Assault": "theme-spellstrike",
+    "Dispelling Spellstrike": "theme-spellstrike",
+    "Versatile Spellstrike": "theme-spellstrike",
+    "Supreme Spellstrike": "theme-spellstrike",
+    "Whirlwind Spell": "theme-spellstrike",
+    "Burning Cascade": "theme-cascade",
+    "Capture Magic": "theme-cascade",
+    "Arcane Shroud": "theme-cascade",
+    "Resounding Cascade": "theme-cascade",
+    "Raise a Tome": "theme-defense",
+    "Spell Parry": "theme-defense",
+    "Shielded Tome": "theme-defense",
+    "Spell Retaliation": "theme-defense",
+    "Conjurer's Countermeasure": "theme-defense",
+    "Reactive Strike": "theme-defense",
+    "Preternatural Parry": "theme-defense",
+    "Emergency Targe": "theme-defense",
+    "Dazzling Block": "theme-defense",
+    "Heaven-Earth Encompassing Sleeves": "theme-defense",
+    "Vermilion Threads": "theme-defense",
+    "Arcane Fists": "theme-arcana",
+    "Force Fang": "theme-arcana",
+    "Spirit Sheath": "theme-arcana",
+    "Familiar": "theme-arcana",
+    "Enhanced Familiar": "theme-arcana",
+    "Cantrip Expansion": "theme-arcana",
+    "Knowledge is Power (Magus)": "theme-arcana",
+    "Runic Impression": "theme-arcana",
+    "Fused Staff": "theme-arcana",
+    "Conflux Focus": "theme-arcana",
+    "Magic Sense": "theme-arcana",
+    "Stolen Spell": "theme-arcana",
+    "Devastating Spellstrike": "theme-blade",
+    "Sustaining Steel": "theme-blade",
+    "Distracting Spellstrike": "theme-blade",
+    "Dimensional Disappearance": "theme-blade",
+    "Student of the Staff": "theme-blade",
+    "Lunging Spellstrike": "theme-blade",
+    "Recharging Flurry": "theme-blade",
+    "Split Spellstrike": "theme-blade",
+    "Distant Waterbird's Poise": "theme-blade",
+    "Unsheathing the Sword-Light": "theme-blade",
+    "Starlit Eyes": "theme-ranged",
+    "Meteoric Spellstrike": "theme-ranged",
+    "Exploding Bullet": "theme-ranged",
+    "Killshot's Report": "theme-ranged",
+    "Convergent Tides": "theme-maelstrom",
+    "Shattering Spellstrike": "theme-maelstrom",
+    "Surface Tension": "theme-maelstrom",
+    "Crosscurrent Counter": "theme-maelstrom",
+    "Whirlpool's Pull": "theme-maelstrom",
+    "Maelstrom Flow": "theme-maelstrom"
+  },
+  "overrides": {},
+  "prereqAlias": {
+    "a familiar": "Familiar"
+  },
+  "passivePrereq": [
+    "^(trained|expert|master|legendary) in ",
+    "^spellstrike$",
+    "^arcane cascade$",
+    "^focus pool$",
+    "^conflux spells$",
+    "hybrid study",
+    "focus spell",
+    "spellstrike is charged"
+  ],
+  "outsideFeats": [],
+  "excludeFeats": [
+    "Irezoko Tattoo"
+  ],
+  "cardGroups": [
+    {
+      "id": "group-study",
+      "compact": true
+    }
+  ],
+  "filters": [
+    "uncommon"
+  ],
+  "legend": []
+}

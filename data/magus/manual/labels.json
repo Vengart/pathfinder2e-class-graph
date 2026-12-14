@@ -1,0 +1,161 @@
+{
+  "$schema": "../../schema/labels.schema.json",
+  "langs": [
+    {
+      "id": "aon",
+      "label": "оригинал",
+      "title": "Оригинал (Archives of Nethys)",
+      "source": "Archives of Nethys",
+      "terms": {
+        "feat": "черта",
+        "feats": "черты",
+        "Feat": "Черта",
+        "Feats": "Черты",
+        "prereq": "Требования",
+        "fCommon": "только обычные (Common)",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить формы заклинаний (Spellshape)",
+        "fLegacy": "доремастерные черты (Legacy)",
+        "fUnholy": "нечестивые (Unholy)"
+      }
+    },
+    {
+      "id": "pf2ru",
+      "label": "pf2.ru",
+      "title": "Офф. перевод Hobby Games (pf2.ru)",
+      "source": "pf2.ru",
+      "terms": {
+        "feat": "черта",
+        "feats": "черты",
+        "Feat": "Черта",
+        "Feats": "Черты",
+        "prereq": "Критерии",
+        "fCommon": "только обычные",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить метамагию",
+        "fLegacy": "доремастерные черты",
+        "fUnholy": "нечестивые"
+      }
+    },
+    {
+      "id": "doc",
+      "label": "pf2e.ru",
+      "title": "Фан. перевод Юры и Дока (pf2e.ru)",
+      "source": "перевод Дока и Юры (Foundry)",
+      "terms": {
+        "feat": "способность",
+        "feats": "способности",
+        "Feat": "Способность",
+        "Feats": "Способности",
+        "prereq": "Предварительные условия",
+        "fCommon": "только обычные",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить формы заклинаний",
+        "fLegacy": "доремастерные способности",
+        "fUnholy": "нечестивые"
+      }
+    }
+  ],
+  "texts": {
+    "aon": {
+      "root": {
+        "name": "Magus",
+        "html": "A warrior-scholar who fuses spell and steel: Spellstrike delivers a spell through a weapon blow, Arcane Cascade channels leftover magic into further strikes. A hybrid study (chosen at 1st level, cards above the tree) sets the fighting style; some feats require a particular study."
+      },
+      "group-study": {
+        "name": "Hybrid Study"
+      },
+      "theme-spellstrike": {
+        "name": "Spellstrike",
+        "html": "Delivering spells through weapon strikes: recharging, extending and empowering Spellstrike."
+      },
+      "theme-cascade": {
+        "name": "Arcane Cascade",
+        "html": "The Arcane Cascade stance: elemental damage, captured magic and protective shrouds."
+      },
+      "theme-defense": {
+        "name": "Defense",
+        "html": "Parrying with weapon and tome, shield and sleeve techniques, answering spells with steel."
+      },
+      "theme-arcana": {
+        "name": "Arcane Arts",
+        "html": "Spellcasting beyond Spellstrike: conflux spells, cantrips, familiars and arcane weapons."
+      },
+      "theme-blade": {
+        "name": "Blade Studies",
+        "html": "Feats of the melee hybrid studies: inexorable iron, laughing shadow, twisting tree, twofold tine, aloof firmament."
+      },
+      "theme-ranged": {
+        "name": "Ranged Studies",
+        "html": "Feats of the ranged hybrid studies: starlit span and volatile spark."
+      },
+      "theme-maelstrom": {
+        "name": "Resurgent Maelstrom",
+        "html": "Water magic of the resurgent maelstrom hybrid study."
+      }
+    },
+    "pf2ru": {
+      "root": {
+        "name": "Магус"
+      },
+      "group-study": {
+        "name": "Гибридное учение"
+      },
+      "theme-spellstrike": {
+        "name": "Удар заклинанием"
+      },
+      "theme-cascade": {
+        "name": "Магический каскад"
+      },
+      "theme-defense": {
+        "name": "Защита"
+      },
+      "theme-arcana": {
+        "name": "Тайное искусство"
+      },
+      "theme-blade": {
+        "name": "Учения клинка"
+      },
+      "theme-ranged": {
+        "name": "Учения дальнего боя"
+      },
+      "theme-maelstrom": {
+        "name": "Возрождающийся водоворот"
+      }
+    },
+    "doc": {
+      "root": {
+        "name": "Магус"
+      },
+      "group-study": {
+        "name": "Гибридное учение"
+      },
+      "theme-spellstrike": {
+        "name": "Удар заклинанием"
+      },
+      "theme-cascade": {
+        "name": "Магический каскад"
+      },
+      "theme-defense": {
+        "name": "Защита"
+      },
+      "theme-arcana": {
+        "name": "Тайное искусство"
+      },
+      "theme-blade": {
+        "name": "Учения клинка"
+      },
+      "theme-ranged": {
+        "name": "Учения дальнего боя"
+      },
+      "theme-maelstrom": {
+        "name": "Возрождающийся водоворот"
+      }
+    }
+  },
+  "notes": {
+    "noRu": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys.",
+    "noDoc": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys.",
+    "ownEn": "Описание есть только в оригинале Archives of Nethys."
+  }
+}

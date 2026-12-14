@@ -1,15 +1,12 @@
 'use strict';
 // ============================================================
 // Деревья классовых черт PF2e в духе пассивного дерева PoE2.
-// Класс выбирается вкладкой (?class=…); данные — data/<класс>-data.js
-// (поборник — tools/fetch-pf2.mjs, волшебник — tools/fetch-wizard-aon.mjs).
+// Класс выбирается на стартовой странице (home.js) или в меню у названия (?class=…); данные — data/<класс>/build/
+// (поборник — tools/fetch-pf2.mjs, волшебник — tools/fetch-wizard-aon.mjs, воин, монах, магус, друид, жрец, плут, ведьма, следопыт, бард, варвар, сыщик, алхимик, призыватель, сорвиголова, тауматург, психик, оракул, чародей, анимист, страж, командир, кинетик, ганслингер, изобретатель, экземпляр, некромант и рунный кузнец — tools/fetch-class-aon.mjs).
 // ============================================================
 
-/** Классы для выпадающего списка; названия — как у корня класса в каждом переводе (data/<класс>/build/text-<язык>.js). */
-const CLASSES = [
-    { id: 'champion', names: { aon: 'Champion', pf2ru: 'Поборник', doc: 'Чемпион' } },
-    { id: 'wizard', names: { aon: 'Wizard', pf2ru: 'Волшебник', doc: 'Волшебник' } },
-];
+/** Классы для меню: порядок, редкость, названия в переводах и значки — data/classes.js (tools/build-class-index.mjs). */
+const CLASSES = window.CLASS_INDEX.classes;
 const DATA = window.CLASS_DATA;
 const META = DATA.meta;
 const CLASS_ID = META.classId;
@@ -32,7 +29,7 @@ const { SIZE } = GEO;
 /** Уровни, на которых класс получает классовую черту. */
 const FEAT_LEVELS = META.featLevels;
 const MAX_LEVEL = META.maxLevel || 20;
-/** Карточки выбора сверху: { id, optional, multi, fromLevel, limit, bonus }. */
+/** Карточки выбора сверху: { id, optional, multi, fromLevel, limit, bonus, showWith }. */
 const CARD_GROUPS = META.cardGroups;
 const CARD_GROUP = new Map(CARD_GROUPS.map((g) => [g.id, g]));
 /** Размер узла на холсте — из CSS-токенов (--node-feat и т.д.); координаты раскладки те же. */
@@ -73,9 +70,21 @@ function confirmLegacy(n) {
 }
 
 const isGranted = (n) => n.kind === 'root';
-/** Узел даётся другим выбором (например, «Фамильяр» — диссертацией). */
-const grantedBy = (n, chosen = state.chosen) => (n.grantedBy && chosen.has(n.grantedBy) ? NODES.get(n.grantedBy) : null);
+/** Узел даётся другим выбором («Фамильяр» — диссертацией, «Спутник-животное» — орденом зверя).
+ *  grantedBy — id или список id: даёт любой из них. */
+const grantedBy = (n, chosen = state.chosen) => {
+    const id = [].concat(n.grantedBy || []).find((g) => chosen.has(g));
+    return id ? NODES.get(id) : null;
+};
+/** Кто даёт узел — для подписей. Карточка-черта («Plant Empathy» в «Голосе природы») называется
+ *  как сама черта, поэтому вместо неё — название группы. */
+const giverName = (n, chosen = state.chosen) => {
+    const g = grantedBy(n, chosen);
+    return g.kind === 'option' && g.nameEn === n.nameEn ? NODES.get(g.group).name : g.name;
+};
 const isChoice = (n) => n.kind === 'option' || n.kind === 'feat';
+/** Уровень, с которого черту можно взять: levelWith — раньше при выборе (Magical Trickster у Eldritch Trickster — со 2-го). */
+const lvlOf = (n, chosen = state.chosen) => (n.levelWith && chosen.has(n.levelWith.id) ? n.levelWith.level : n.level);
 
 /** Ячейки черт класса: по таблице класса и дополнительные (школа единой теории и т.п.). */
 function slotLevels(level, chosen = state.chosen) {
@@ -94,7 +103,7 @@ function satisfied(id, chosen = state.chosen) {
 
 /** Проверяет, что взятые черты можно разложить по ячейкам черт класса. */
 function featsFit(featIds, level, chosen = state.chosen) {
-    const feats = featIds.map((id) => NODES.get(id).level).sort((a, b) => a - b);
+    const feats = featIds.map((id) => lvlOf(NODES.get(id), chosen)).sort((a, b) => a - b);
     const slots = slotLevels(level, chosen);
     let s = 0;
     for (const lvl of feats) {
@@ -116,11 +125,11 @@ const chosenFeats = (chosen = state.chosen) => [...chosen].filter((id) => NODES.
 function slotAssignment(level = state.level, chosen = state.chosen) {
     const slots = slotLevels(level, chosen).map((l) => ({ level: l, feat: null }));
     const feats = chosenFeats(chosen).map((id) => NODES.get(id))
-        .sort((a, b) => a.level - b.level || a.name.localeCompare(b.name, 'ru'));
+        .sort((a, b) => lvlOf(a, chosen) - lvlOf(b, chosen) || a.name.localeCompare(b.name, 'ru'));
     const overflow = [];
     let s = 0;
     for (const f of feats) {
-        while (s < slots.length && slots[s].level < f.level) s++;
+        while (s < slots.length && slots[s].level < lvlOf(f, chosen)) s++;
         if (s < slots.length) slots[s++].feat = f;
         else overflow.push(f);
     }
@@ -131,7 +140,9 @@ function slotAssignment(level = state.level, chosen = state.chosen) {
 function groupLimit(gid, chosen = state.chosen) {
     const g = CARD_GROUP.get(gid);
     if (!g) return 1;
-    return (g.limit || 1) + (g.bonus && chosen.has(g.bonus.id) ? g.bonus.add : 0);
+    // levelLimits: { "5": 2, "15": 3 } — с уровнем можно взять больше (инструменты тауматурга)
+    const byLevel = Object.entries(g.levelLimits || {}).filter(([l]) => state.level >= +l).reduce((m, [, v]) => Math.max(m, v), 0);
+    return Math.max(g.limit || 1, byLevel) + (g.bonus && chosen.has(g.bonus.id) ? g.bonus.add : 0);
 }
 const isMulti = (gid) => !!CARD_GROUP.get(gid)?.multi;
 
@@ -139,7 +150,7 @@ const isMulti = (gid) => !!CARD_GROUP.get(gid)?.multi;
 function blockers(n, chosen = state.chosen) {
     const out = [];
     if (!isChoice(n)) return out;
-    if (state.level < n.level) out.push(`Нужен ${n.level} уровень`);
+    if (state.level < lvlOf(n, chosen)) out.push(`Нужен ${lvlOf(n, chosen)} уровень`);
     for (const clause of n.requires || []) {
         if (!clause.some((id) => satisfied(id, chosen))) {
             out.push('Нужно: ' + clause.map((id) => NODES.get(id).name).join(' или '));
@@ -149,7 +160,7 @@ function blockers(n, chosen = state.chosen) {
         if (chosen.has(id)) out.push(`Несовместимо с «${NODES.get(id).name}»`);
     }
     const giver = grantedBy(n, chosen);
-    if (giver) { out.push(`Уже даётся: «${giver.name}»`); return out; }
+    if (giver) { out.push(`Уже даётся: «${giverName(n, chosen)}»`); return out; }
     if (n.kind === 'feat' && !chosen.has(n.id)) {
         if (!featsFit([...chosenFeats(chosen), n.id], state.level, chosen)) out.push('Нет свободной ячейки черты подходящего уровня');
     }
@@ -170,7 +181,7 @@ function prune() {
         for (const id of [...state.chosen]) {
             const n = NODES.get(id);
             const others = new Set(state.chosen); others.delete(id);
-            const bad = state.level < n.level
+            const bad = state.level < lvlOf(n, others)
                 || (n.requires || []).some((cl) => !cl.some((x) => satisfied(x, others)))
                 || (n.forbids || []).some((x) => others.has(x))
                 || !!grantedBy(n, others); // теперь даётся бесплатно — ячейка освобождается
@@ -230,7 +241,7 @@ function toggle(n) {
         return;
     }
     if (grantedBy(n)) {
-        toast(`«${n.name}» уже даёт «${grantedBy(n).name}» — ячейка черты не тратится`);
+        toast(`«${n.name}» уже даёт «${giverName(n)}» — ячейка черты не тратится`);
         return;
     }
     if (!state.chosen.has(n.id) && isGated(n)) {
@@ -357,7 +368,11 @@ const TEXT_FIELDS = ['name', 'short', 'html', 'prereqText', 'prereqHtml', 'field
 /** Перевод общий для всех классов. */
 const LANG_KEY = 'pf2e-lang';
 const OLD_LANG_KEY = `pf2e-${CLASS_ID}-lang`;
-const DEFAULT_TERMS = { feat: 'черта', feats: 'черты', Feat: 'Черта', Feats: 'Черты', prereq: 'Требования' };
+const DEFAULT_TERMS = {
+    feat: 'черта', feats: 'черты', Feat: 'Черта', Feats: 'Черты', prereq: 'Требования',
+    // подписи фильтров в сайдбаре (data-term в index.html)
+    fCommon: 'только обычные', fAvail: 'только доступные', fSpellshape: 'выделить формы заклинаний', fLegacy: 'доремастерные черты', fUnholy: 'нечестивые',
+};
 let lang = DEFAULT_LANG;
 /** Термины текущего перевода: «черта» (AoN, pf2.ru) или «способность» (Док и Юра). */
 let T = DEFAULT_TERMS;
@@ -365,7 +380,7 @@ const langInfo = (id = lang) => LANGS.find((l) => l.id === id);
 function applyLang(id) {
     if (!langInfo(id)) id = DEFAULT_LANG;
     lang = id;
-    T = langInfo()?.terms || DEFAULT_TERMS;
+    T = { ...DEFAULT_TERMS, ...langInfo()?.terms };
     const texts = TEXTS[id] || {};
     for (const n of DATA.nodes) {
         for (const k of TEXT_FIELDS) delete n[k];
@@ -394,7 +409,7 @@ function cardSubtitle(n) {
 /** Стоимость узла в ячейках черт. */
 function costText(n) {
     if (!isChoice(n)) return '';
-    if (grantedBy(n)) return `бесплатно — даёт «${esc(grantedBy(n).name)}»`;
+    if (grantedBy(n)) return `бесплатно — даёт «${esc(giverName(n))}»`;
     if (n.kind === 'feat') {
         const used = chosenFeats().length, total = slotsTotal(state.level);
         return `1 ячейка (${T.feat} класса) · свободно ${Math.max(0, total - used)} из ${total}`;
@@ -423,7 +438,7 @@ function cardHtml(n, full) {
 
     const prereq = n.prereqHtml ? sanitize(n.prereqHtml) : esc(n.prereqText || '');
     const meta = [];
-    if ((n.kind === 'feat' || n.kind === 'option') && n.level) meta.push(['Уровень', String(n.level)]);
+    if ((n.kind === 'feat' || n.kind === 'option') && n.level) meta.push(['Уровень', String(n.level) + (n.levelWith ? ` (с «${esc(NODES.get(n.levelWith.id)?.name || '')}» — ${n.levelWith.level})` : '')]);
     if (isChoice(n)) meta.push([esc(T.prereq), prereq || 'нет']);
     for (const [k, v] of Object.entries(n.fields || {})) {
         if (!['Источник', 'Критерии'].includes(k)) meta.push([esc(k), sanitize(v)]);
@@ -433,7 +448,7 @@ function cardHtml(n, full) {
     const why = blockers(n);
     let status = '';
     if (isGranted(n)) status = `<p class="status st-granted">Есть у каждого ${esc(META.classGen)}</p>`;
-    else if (grantedBy(n)) status = `<p class="status st-granted">Даётся: «${esc(grantedBy(n).name)}»</p>`;
+    else if (grantedBy(n)) status = `<p class="status st-granted">Даётся: «${esc(giverName(n))}»</p>`;
     else if (!state.chosen.has(n.id) && why.length) status = `<p class="status st-locked">${why.map(esc).join('<br>')}</p>`;
 
     return `
@@ -474,7 +489,7 @@ function tipHtml(n) {
     if (isChoice(n)) {
         const why = blockers(n);
         if (isGranted(n)) status = `<p class="tip-status st-granted">Есть у каждого ${esc(META.classGen)}</p>`;
-        else if (grantedBy(n)) status = `<p class="tip-status st-granted">Даётся: «${esc(grantedBy(n).name)}»</p>`;
+        else if (grantedBy(n)) status = `<p class="tip-status st-granted">Даётся: «${esc(giverName(n))}»</p>`;
         else if (state.chosen.has(n.id)) status = '<p class="tip-status st-on">Взято</p>';
         else if (why.length) status = `<p class="tip-status st-locked">${why.map(esc).join('<br>')}</p>`;
         else status = '<p class="tip-status st-avail">Можно взять</p>';
@@ -743,7 +758,7 @@ function render() {
         el.classList.toggle('on', on);
         el.classList.toggle('avail', avail);
         el.classList.toggle('locked', isChoice(n) && !on && !avail);
-        el.classList.toggle('over-level', isChoice(n) && n.level > state.level);
+        el.classList.toggle('over-level', isChoice(n) && lvlOf(n) > state.level);
         el.classList.toggle('filtered', hiddenByFilter);
         el.classList.toggle('dim', !!dim);
         el.classList.toggle('match', !!match || shapeMatch);
@@ -789,6 +804,8 @@ function render() {
         const picked = pickedIds.length;
         let hint = '';
         const names = pickedIds.map((id) => NODES.get(id).short || NODES.get(id).name).join(', ');
+        // группа только для одного выбора (традиция — только у Eldritch Trickster): без него раздела нет
+        if (g.showWith) document.querySelector(`[data-sec-block="${g.id}"]`).hidden = !state.chosen.has(g.showWith);
         if (g.fromLevel && state.level < g.fromLevel) hint = `с ${g.fromLevel} уровня`;
         else if (!picked) hint = g.optional ? 'не обязательно' : 'не выбрано';
         else hint = g.multi ? `${names} · ${picked} / ${groupLimit(g.id)}` : names;
@@ -857,7 +874,7 @@ function renderPanel() {
     const featRow = (f, lvl, note = '') =>
         `<li><button class="feat-item" data-focus="${f.id}"><span class="lvl">${lvl}</span>${esc(f.name)}${note}</button></li>`;
     $('#feat-list').innerHTML = [
-        ...granted.map((f) => featRow(f, f.level, ` <small class="muted">— даёт «${esc(grantedBy(f).name)}»</small>`)
+        ...granted.map((f) => featRow(f, f.level, ` <small class="muted">— даёт «${esc(giverName(f))}»</small>`)
             .replace('class="lvl"', 'class="lvl lvl-free"')),
         ...slots.map((sl) => (sl.feat
             ? featRow(sl.feat, sl.level, sl.feat.level < sl.level ? ` <small class="muted">ур. ${sl.feat.level}</small>` : '')
@@ -1604,6 +1621,12 @@ function setTermLabels() {
     if (pts) pts.firstChild.textContent = `${T.Feats} класса: `;
     const search = $('#search');
     if (search) search.placeholder = `Название (${T.feat === 'черта' ? 'черты' : 'способности'})…`;
+    // фильтры и окно подтверждения доремастерной ветки
+    for (const el of document.querySelectorAll('[data-term]')) el.textContent = T[el.dataset.term] ?? el.textContent;
+    const legacy = T.fLegacy.replace(/\s*\(.*\)$/, '');
+    $('#legacy-dialog-title').textContent = legacy.replace(/^./, (c) => c.toUpperCase());
+    $('#legacy-dialog-what').textContent = T.feats === 'черты' ? 'черт' : 'способностей';
+    $('#legacy-dialog-filter').textContent = T.fLegacy;
     const src = langInfo();
     // шапка: название класса и пометка о текстах — по выбранному переводу
     const root = NODES.get('root');
@@ -1614,8 +1637,8 @@ function setTermLabels() {
 
 /** Выпадающий список классов: названия в текущем переводе (нет перевода — как в оригинале). */
 function buildClassMenu() {
-    $('#class-menu').innerHTML = CLASSES.map((c) => `<a class="class-item${c.id === CLASS_ID ? ' active' : ''}" href="?class=${c.id}"` +
-        `${c.id === CLASS_ID ? ' aria-current="page"' : ''}>${esc(c.id === CLASS_ID ? NODES.get('root').name : c.names[lang] || c.names.aon)}</a>`).join('');
+    $('#class-menu').innerHTML = '<a class="class-item class-home" href="?">Все классы</a>' + CLASSES.map((c) => `<a class="class-item${c.id === CLASS_ID ? ' active' : ''}" href="?class=${c.id}"` +
+        `${c.id === CLASS_ID ? ' aria-current="page"' : ''}><span class="class-item-art"${c.image ? ` style="background-image:url('images/${esc(c.image)}')"` : ''}></span>${esc(c.id === CLASS_ID ? NODES.get('root').name : c.names[lang] || c.names.aon)}</a>`).join('');
 }
 function setupClass() {
     const root = NODES.get('root');

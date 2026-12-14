@@ -1,0 +1,122 @@
+{
+  "$schema": "../../schema/labels.schema.json",
+  "langs": [
+    {
+      "id": "aon",
+      "label": "оригинал",
+      "title": "Оригинал (Archives of Nethys)",
+      "source": "Archives of Nethys",
+      "terms": {
+        "feat": "черта",
+        "feats": "черты",
+        "Feat": "Черта",
+        "Feats": "Черты",
+        "prereq": "Требования",
+        "fCommon": "только обычные (Common)",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить формы заклинаний (Spellshape)",
+        "fLegacy": "доремастерные черты (Legacy)",
+        "fUnholy": "нечестивые (Unholy)"
+      }
+    },
+    {
+      "id": "pf2ru",
+      "label": "pf2.ru",
+      "title": "Офф. перевод Hobby Games (pf2.ru)",
+      "source": "pf2.ru",
+      "terms": {
+        "feat": "черта",
+        "feats": "черты",
+        "Feat": "Черта",
+        "Feats": "Черты",
+        "prereq": "Критерии",
+        "fCommon": "только обычные",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить метамагию",
+        "fLegacy": "доремастерные черты",
+        "fUnholy": "нечестивые"
+      }
+    },
+    {
+      "id": "doc",
+      "label": "pf2e.ru",
+      "title": "Фан. перевод Юры и Дока (pf2e.ru)",
+      "source": "перевод Дока и Юры (Foundry)",
+      "terms": {
+        "feat": "способность",
+        "feats": "способности",
+        "Feat": "Способность",
+        "Feats": "Способности",
+        "prereq": "Предварительные условия",
+        "fCommon": "только обычные",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить формы заклинаний",
+        "fLegacy": "доремастерные способности",
+        "fUnholy": "нечестивые"
+      }
+    }
+  ],
+  "texts": {
+    "aon": {
+      "root": {
+        "name": "Guardian",
+        "html": "An armored defender who draws enemies' attention with Taunt and takes hits meant for allies with Intercept Attack; heavy armor grants resistance to physical damage."
+      },
+      "theme-taunt": {
+        "name": "Taunts & Stances",
+        "html": "Drawing the enemy's attention and holding it in place."
+      },
+      "theme-intercept": {
+        "name": "Protecting Allies",
+        "html": "Intercepting attacks, covering allies and answering blows meant for them."
+      },
+      "theme-shield": {
+        "name": "Shields & Armor",
+        "html": "Shield blocks, wallops and the toughness of armor."
+      },
+      "theme-charge": {
+        "name": "Charges & Shoves",
+        "html": "Charging, shoving and battering foes off their feet."
+      }
+    },
+    "pf2ru": {
+      "root": {
+        "name": "Страж"
+      },
+      "theme-taunt": {
+        "name": "Насмешки и стойки"
+      },
+      "theme-intercept": {
+        "name": "Защита союзников"
+      },
+      "theme-shield": {
+        "name": "Щиты и доспехи"
+      },
+      "theme-charge": {
+        "name": "Натиск и толчки"
+      }
+    },
+    "doc": {
+      "root": {
+        "name": "Страж"
+      },
+      "theme-taunt": {
+        "name": "Насмешки и стойки"
+      },
+      "theme-intercept": {
+        "name": "Защита союзников"
+      },
+      "theme-shield": {
+        "name": "Щиты и доспехи"
+      },
+      "theme-charge": {
+        "name": "Натиск и толчки"
+      }
+    }
+  },
+  "notes": {
+    "noRu": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys.",
+    "noDoc": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys.",
+    "ownEn": "Описание есть только в оригинале Archives of Nethys."
+  }
+}

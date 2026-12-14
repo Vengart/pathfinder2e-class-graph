@@ -63,6 +63,7 @@ export async function writeBuild(cls, graph, langs, extra, by) {
         }
         return s;
     });
+    if (texts.doc) await docTraitNames(graph, texts);
     const meta = { ...graph.meta, defaultLang: base, langs };
     const dir = classDir(cls, 'build');
     await fs.mkdir(dir, { recursive: true });
@@ -76,6 +77,26 @@ export async function writeBuild(cls, graph, langs, extra, by) {
     console.log(`✓ data/${cls}/build/ — graph.js (узлов ${structure.length}, связей ${graph.edges.length}), ` +
         `тексты: ${langs.map((l) => l.id).join(', ')}`);
     for (const w of graph.warnings || []) console.warn('  ! ' + w);
+}
+
+/**
+ * Дескрипторы в переводе Дока и Юры — по словарю data/doc-yura-traits.json (по slug).
+ * Чего в словаре нет, остаётся названием из оригинала AoN (не pf2.ru).
+ */
+async function docTraitNames(graph, texts) {
+    const dict = JSON.parse(await fs.readFile(path.join(ROOT, 'data', 'doc-yura-traits.json'), 'utf8')).traits;
+    const missing = new Set();
+    for (const n of graph.nodes) {
+        const t = texts.doc[n.id];
+        if (!t?.traits) continue;
+        const aon = texts.aon?.[n.id]?.traits || [];
+        t.traits = t.traits.map((tr) => {
+            const name = dict[tr.slug] ?? aon.find((x) => x.slug === tr.slug)?.name ?? tr.name;
+            if (!(tr.slug in dict)) missing.add(tr.slug);
+            return { ...tr, name };
+        });
+    }
+    if (missing.size) console.log(`  дескрипторы Дока и Юры: нет в словаре — ${[...missing].join(', ')}`);
 }
 
 /** Запущен ли модуль как скрипт (node tools/xxx.mjs). */

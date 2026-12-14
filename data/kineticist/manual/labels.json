@@ -1,0 +1,171 @@
+{
+  "$schema": "../../schema/labels.schema.json",
+  "langs": [
+    {
+      "id": "aon",
+      "label": "оригинал",
+      "title": "Оригинал (Archives of Nethys)",
+      "source": "Archives of Nethys",
+      "terms": {
+        "feat": "черта",
+        "feats": "черты",
+        "Feat": "Черта",
+        "Feats": "Черты",
+        "prereq": "Требования",
+        "fCommon": "только обычные (Common)",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить формы заклинаний (Spellshape)",
+        "fLegacy": "доремастерные черты (Legacy)",
+        "fUnholy": "нечестивые (Unholy)"
+      }
+    },
+    {
+      "id": "pf2ru",
+      "label": "pf2.ru",
+      "title": "Офф. перевод Hobby Games (pf2.ru)",
+      "source": "pf2.ru",
+      "terms": {
+        "feat": "черта",
+        "feats": "черты",
+        "Feat": "Черта",
+        "Feats": "Черты",
+        "prereq": "Критерии",
+        "fCommon": "только обычные",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить метамагию",
+        "fLegacy": "доремастерные черты",
+        "fUnholy": "нечестивые"
+      }
+    },
+    {
+      "id": "doc",
+      "label": "pf2e.ru",
+      "title": "Фан. перевод Юры и Дока (pf2e.ru)",
+      "source": "перевод Дока и Юры (Foundry)",
+      "terms": {
+        "feat": "способность",
+        "feats": "способности",
+        "Feat": "Способность",
+        "Feats": "Способности",
+        "prereq": "Предварительные условия",
+        "fCommon": "только обычные",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить формы заклинаний",
+        "fLegacy": "доремастерные способности",
+        "fUnholy": "нечестивые"
+      }
+    }
+  ],
+  "texts": {
+    "aon": {
+      "root": {
+        "name": "Kineticist",
+        "html": "A wielder of elemental power through a kinetic gate. The elements are cards above the tree: one or two at 1st level (single or dual gate), and each gate's threshold (5th, 9th, 13th, 17th level) can fork the path to a new element. An impulse needs every element in its traits."
+      },
+      "group-element": {
+        "name": "Elements"
+      },
+      "theme-kinesis": {
+        "name": "Kinesis",
+        "html": "Feats for every element: blasts, infusions, the aura and the gate."
+      },
+      "theme-air": {
+        "name": "Air",
+        "html": "Air impulses."
+      },
+      "theme-earth": {
+        "name": "Earth",
+        "html": "Earth impulses."
+      },
+      "theme-fire": {
+        "name": "Fire",
+        "html": "Fire impulses."
+      },
+      "theme-metal": {
+        "name": "Metal",
+        "html": "Metal impulses."
+      },
+      "theme-water": {
+        "name": "Water",
+        "html": "Water impulses."
+      },
+      "theme-wood": {
+        "name": "Wood",
+        "html": "Wood impulses."
+      },
+      "theme-composite": {
+        "name": "Composite Impulses",
+        "html": "Impulses of two elements: each needs both."
+      }
+    },
+    "pf2ru": {
+      "root": {
+        "name": "Кинетик"
+      },
+      "group-element": {
+        "name": "Стихии"
+      },
+      "theme-kinesis": {
+        "name": "Кинезис"
+      },
+      "theme-air": {
+        "name": "Воздух"
+      },
+      "theme-earth": {
+        "name": "Земля"
+      },
+      "theme-fire": {
+        "name": "Огонь"
+      },
+      "theme-metal": {
+        "name": "Металл"
+      },
+      "theme-water": {
+        "name": "Вода"
+      },
+      "theme-wood": {
+        "name": "Дерево"
+      },
+      "theme-composite": {
+        "name": "Составные импульсы"
+      }
+    },
+    "doc": {
+      "root": {
+        "name": "Кинетик"
+      },
+      "group-element": {
+        "name": "Стихии"
+      },
+      "theme-kinesis": {
+        "name": "Кинезис"
+      },
+      "theme-air": {
+        "name": "Воздух"
+      },
+      "theme-earth": {
+        "name": "Земля"
+      },
+      "theme-fire": {
+        "name": "Огонь"
+      },
+      "theme-metal": {
+        "name": "Металл"
+      },
+      "theme-water": {
+        "name": "Вода"
+      },
+      "theme-wood": {
+        "name": "Дерево"
+      },
+      "theme-composite": {
+        "name": "Составные импульсы"
+      }
+    }
+  },
+  "notes": {
+    "noRu": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys.",
+    "noDoc": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys.",
+    "ownEn": "Описание есть только в оригинале Archives of Nethys."
+  }
+}

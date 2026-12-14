@@ -1,0 +1,125 @@
+{
+  "$schema": "../../schema/rules.schema.json",
+  "class": {
+    "id": "thaumaturge",
+    "gen": "тауматурга",
+    "featLevels": [
+      1,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20
+    ],
+    "maxLevel": 20
+  },
+  "aon": {
+    "classId": 69,
+    "className": "Thaumaturge",
+    "trait": "Thaumaturge",
+    "features": [
+      "First Implement and Esoterica",
+      "Esoteric Lore",
+      "Exploit Vulnerability",
+      "Implement's Empowerment",
+      "Second Implement",
+      "Implement Adept",
+      "Intensify Vulnerability",
+      "Second Adept",
+      "Third Implement",
+      "Implement Paragon",
+      "Unlimited Esoterica"
+    ],
+    "cards": [
+      {
+        "category": "implement",
+        "prefix": "implement",
+        "group": "group-implement",
+        "feature": "First Implement and Esoterica"
+      }
+    ]
+  },
+  "themes": [
+    "theme-esoterica",
+    "theme-talisman",
+    "theme-implement"
+  ],
+  "themeByName": {
+    "Esoteric Warden": "theme-esoterica",
+    "Breached Defenses": "theme-esoterica",
+    "Sympathetic Vulnerabilities": "theme-esoterica",
+    "Twin Weakness": "theme-esoterica",
+    "Share Weakness": "theme-esoterica",
+    "Ubiquitous Weakness": "theme-esoterica",
+    "Shared Warding": "theme-esoterica",
+    "Cursed Effigy": "theme-esoterica",
+    "Trespass Teleportation": "theme-esoterica",
+    "Instructive Strike": "theme-esoterica",
+    "Divine Disharmony": "theme-esoterica",
+    "Root to Life": "theme-esoterica",
+    "Turn Away Misfortune": "theme-esoterica",
+    "Haunt Ingenuity": "theme-esoterica",
+    "Diverse Lore": "theme-esoterica",
+    "Know-It-All": "theme-esoterica",
+    "Familiar": "theme-esoterica",
+    "Enhanced Familiar": "theme-esoterica",
+    "Incredible Familiar": "theme-esoterica",
+    "Ammunition Thaumaturgy": "theme-talisman",
+    "Scroll Thaumaturgy": "theme-talisman",
+    "Talisman Esoterica": "theme-talisman",
+    "Elaborate Talisman Esoterica": "theme-talisman",
+    "Grand Talisman Esoterica": "theme-talisman",
+    "Scroll Esoterica": "theme-talisman",
+    "Elaborate Scroll Esoterica": "theme-talisman",
+    "Grand Scroll Esoterica": "theme-talisman",
+    "One More Activation": "theme-talisman",
+    "Wonder Worker": "theme-talisman",
+    "Thaumaturgic Ritualist": "theme-talisman",
+    "Call Implement": "theme-implement",
+    "Paired Link": "theme-implement",
+    "Seven-Part Link": "theme-implement",
+    "Thaumaturge's Investiture": "theme-implement",
+    "Intensify Investiture": "theme-implement",
+    "Esoteric Reflexes": "theme-implement",
+    "Implement's Flight": "theme-implement",
+    "Sever Magic": "theme-implement",
+    "Intense Implement": "theme-implement",
+    "Implement's Assault": "theme-implement",
+    "Thaumaturge's Demesne": "theme-implement",
+    "Unlimited Demesne": "theme-implement"
+  },
+  "overrides": {},
+  "prereqAlias": {},
+  "passivePrereq": [
+    "^(trained|expert|master|legendary) in ",
+    "^exploit vulnerability",
+    "(mortal weakness|personal antithesis)$",
+    "^charisma \\+3$",
+    "^a familiar$",
+    "^an implement that grants",
+    "^\\[bard\\] "
+  ],
+  "outsideFeats": [],
+  "excludeFeats": [],
+  "cardGroups": [
+    {
+      "id": "group-implement",
+      "multi": true,
+      "limit": 1,
+      "levelLimits": {
+        "5": 2,
+        "15": 3
+      },
+      "compact": true
+    }
+  ],
+  "filters": [
+    "uncommon"
+  ],
+  "legend": []
+}

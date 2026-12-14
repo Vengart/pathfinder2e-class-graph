@@ -1,0 +1,190 @@
+{
+  "$schema": "../../schema/rules.schema.json",
+  "class": {
+    "id": "fighter",
+    "gen": "воина",
+    "featLevels": [
+      1,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20
+    ],
+    "maxLevel": 20
+  },
+  "aon": {
+    "classId": 35,
+    "className": "Fighter",
+    "trait": "Fighter",
+    "features": [
+      "Reactive Strike",
+      "Shield Block",
+      "Battlefield Surveyor",
+      "Fighter Weapon Mastery",
+      "Combat Flexibility",
+      "Improved Flexibility"
+    ]
+  },
+  "themes": [
+    "theme-power",
+    "theme-charge",
+    "theme-control",
+    "theme-dual",
+    "theme-duel",
+    "theme-shield",
+    "theme-ranged",
+    "theme-tactics",
+    "theme-mastery"
+  ],
+  "themeByName": {
+    "Vicious Swing": "theme-power",
+    "Swipe": "theme-power",
+    "Whirlwind Strike": "theme-power",
+    "Dazing Blow": "theme-power",
+    "Brutal Finish": "theme-power",
+    "Fearsome Brute": "theme-power",
+    "Overwhelming Blow": "theme-power",
+    "Intimidating Strike": "theme-power",
+    "Haft Striker Stance": "theme-power",
+    "Spear Dancer": "theme-power",
+    "Sudden Charge": "theme-charge",
+    "Barreling Charge": "theme-charge",
+    "Sudden Leap": "theme-charge",
+    "Flinging Charge": "theme-charge",
+    "Dashing Strike": "theme-charge",
+    "Felling Strike": "theme-charge",
+    "Cannonball Fall": "theme-charge",
+    "Rock the Boat": "theme-charge",
+    "Halyard Strike": "theme-charge",
+    "Combat Grab": "theme-control",
+    "Brutish Shove": "theme-control",
+    "Sleek Reposition": "theme-control",
+    "Slam Down": "theme-control",
+    "Snagging Strike": "theme-control",
+    "Disarming Stance": "theme-control",
+    "Disarming Twist": "theme-control",
+    "Positioning Assault": "theme-control",
+    "Cheaters Always Prosper": "theme-control",
+    "Double Slice": "theme-dual",
+    "Twin Parry": "theme-dual",
+    "Twin Riposte": "theme-dual",
+    "Dual-Handed Assault": "theme-dual",
+    "Lightning Swap": "theme-dual",
+    "Two-Weapon Flurry": "theme-dual",
+    "Quick Reversal": "theme-dual",
+    "Dueling Parry (Fighter)": "theme-duel",
+    "Lunge": "theme-duel",
+    "Agile Grace": "theme-duel",
+    "Exacting Strike": "theme-duel",
+    "Certain Strike": "theme-duel",
+    "Blade Brake": "theme-duel",
+    "Guiding Finish": "theme-duel",
+    "Desperate Finisher": "theme-duel",
+    "Reactive Shield": "theme-shield",
+    "Aggressive Block": "theme-shield",
+    "Shielded Stride": "theme-shield",
+    "Guardian's Deflection (Fighter)": "theme-shield",
+    "Reflexive Shield": "theme-shield",
+    "Shield Warden": "theme-shield",
+    "Quick Shield Block": "theme-shield",
+    "Mirror Shield": "theme-shield",
+    "Paragon's Guard": "theme-shield",
+    "Point Blank Stance": "theme-ranged",
+    "Assisting Shot": "theme-ranged",
+    "Rebounding Toss": "theme-ranged",
+    "Parting Shot": "theme-ranged",
+    "Double Shot": "theme-ranged",
+    "Ricochet Stance (Fighter)": "theme-ranged",
+    "Incredible Aim": "theme-ranged",
+    "Mobile Shot Stance": "theme-ranged",
+    "Debilitating Shot": "theme-ranged",
+    "Impossible Volley": "theme-ranged",
+    "Needle In The God's Eyes": "theme-ranged",
+    "Combat Assessment": "theme-tactics",
+    "Disorienting Opening": "theme-tactics",
+    "Tactical Reflexes": "theme-tactics",
+    "Disruptive Stance": "theme-tactics",
+    "Opening Stance (Fighter)": "theme-tactics",
+    "Advantageous Assault": "theme-tactics",
+    "Shatter Defenses": "theme-tactics",
+    "Revealing Stab": "theme-tactics",
+    "Think Twice": "theme-tactics",
+    "Boundless Reprisals": "theme-tactics",
+    "Advanced Weapon Training": "theme-mastery",
+    "Weapon Supremacy": "theme-mastery",
+    "Savage Critical": "theme-mastery",
+    "Ultimate Flexibility": "theme-mastery",
+    "Blind-Fight": "theme-mastery",
+    "Determination": "theme-mastery",
+    "Resounding Bravery": "theme-mastery",
+    "Cut from the Air": "theme-mastery",
+    "Agile Shield Grip": "theme-shield",
+    "Everstand Stance": "theme-shield",
+    "Dragging Strike": "theme-control",
+    "Devoted Guardian": "theme-shield",
+    "United Assault": "theme-tactics",
+    "Knock Sense": "theme-shield",
+    "Farabellus Flip": "theme-charge",
+    "Inured to Alchemy": "theme-mastery",
+    "Pain Tolerance": "theme-mastery",
+    "Shield Wall": "theme-shield",
+    "Knight's Retaliation": "theme-tactics",
+    "Impassable Wall Stance": "theme-tactics",
+    "Dazzling Display": "theme-power",
+    "Sever Space": "theme-charge"
+  },
+  "legacyThemes": [],
+  "overrides": {
+    "Powerful Shove": {
+      "requires": [
+        [
+          "@Brutish Shove",
+          "@Aggressive Block"
+        ]
+      ]
+    },
+    "Flinging Shove": {
+      "requires": [
+        [
+          "@Brutish Shove",
+          "@Aggressive Block"
+        ]
+      ]
+    },
+    "Reflecting Riposte": {
+      "requires": [
+        [
+          "@Twin Riposte",
+          "@Dueling Riposte",
+          "@Mirror Shield"
+        ]
+      ]
+    }
+  },
+  "passivePrereq": [
+    "^(trained|expert|master|legendary) in ",
+    "^reactive strike$",
+    "^bravery$",
+    "^improved flexibility$",
+    "^shield block$",
+    "^attack of opportunity$",
+    "^dirty trick$"
+  ],
+  "outsideFeats": [
+    "Dirty Trick",
+    "Shield Block",
+    "Reflexive Stance",
+    "Attack of Opportunity"
+  ],
+  "cardGroups": [],
+  "filters": [
+    "uncommon"
+  ],
+  "legend": []
+}

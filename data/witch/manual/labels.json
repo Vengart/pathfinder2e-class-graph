@@ -1,0 +1,151 @@
+{
+  "$schema": "../../schema/labels.schema.json",
+  "langs": [
+    {
+      "id": "aon",
+      "label": "оригинал",
+      "title": "Оригинал (Archives of Nethys)",
+      "source": "Archives of Nethys",
+      "terms": {
+        "feat": "черта",
+        "feats": "черты",
+        "Feat": "Черта",
+        "Feats": "Черты",
+        "prereq": "Требования",
+        "fCommon": "только обычные (Common)",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить формы заклинаний (Spellshape)",
+        "fLegacy": "доремастерные черты (Legacy)",
+        "fUnholy": "нечестивые (Unholy)"
+      }
+    },
+    {
+      "id": "pf2ru",
+      "label": "pf2.ru",
+      "title": "Офф. перевод Hobby Games (pf2.ru)",
+      "source": "pf2.ru",
+      "terms": {
+        "feat": "черта",
+        "feats": "черты",
+        "Feat": "Черта",
+        "Feats": "Черты",
+        "prereq": "Критерии",
+        "fCommon": "только обычные",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить метамагию",
+        "fLegacy": "доремастерные черты",
+        "fUnholy": "нечестивые"
+      }
+    },
+    {
+      "id": "doc",
+      "label": "pf2e.ru",
+      "title": "Фан. перевод Юры и Дока (pf2e.ru)",
+      "source": "перевод Дока и Юры (Foundry)",
+      "terms": {
+        "feat": "способность",
+        "feats": "способности",
+        "Feat": "Способность",
+        "Feats": "Способности",
+        "prereq": "Предварительные условия",
+        "fCommon": "только обычные",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить формы заклинаний",
+        "fLegacy": "доремастерные способности",
+        "fUnholy": "нечестивые"
+      }
+    }
+  ],
+  "texts": {
+    "aon": {
+      "root": {
+        "name": "Witch",
+        "html": "A spellcaster taught by a mysterious patron through a familiar: prepared spells of the patron's tradition, hexes and lessons. The patron is chosen at 1st level (cards above the tree); it sets the spell list and opens some familiar feats."
+      },
+      "group-patron": {
+        "name": "Patron"
+      },
+      "theme-familiar": {
+        "name": "Familiar",
+        "html": "The patron's familiar: its languages, forms and the witch's link to it."
+      },
+      "theme-hex": {
+        "name": "Hexes & Patron",
+        "html": "Cackling, focused and split hexes, and the growing presence of the patron."
+      },
+      "theme-lesson": {
+        "name": "Lessons & Rites",
+        "html": "Lessons taught by the patron and the rites of convocation and transfiguration."
+      },
+      "theme-craft": {
+        "name": "Witchcraft",
+        "html": "The cauldron, bottles, ceremonial knife, broom and the witch's hut."
+      },
+      "theme-armaments": {
+        "name": "Witch's Armaments",
+        "html": "Iron teeth, living hair and other armaments granted by the patron."
+      },
+      "theme-spellshape": {
+        "name": "Spellshapes",
+        "html": "Shaping and countering spells: widened, reached, concealed and quickened casting."
+      }
+    },
+    "pf2ru": {
+      "root": {
+        "name": "Ведьма"
+      },
+      "group-patron": {
+        "name": "Покровитель"
+      },
+      "theme-familiar": {
+        "name": "Фамильяр"
+      },
+      "theme-hex": {
+        "name": "Порчи и покровитель"
+      },
+      "theme-lesson": {
+        "name": "Уроки и обряды"
+      },
+      "theme-craft": {
+        "name": "Ведьмовство"
+      },
+      "theme-armaments": {
+        "name": "Ведьмино оружие"
+      },
+      "theme-spellshape": {
+        "name": "Модификации чар"
+      }
+    },
+    "doc": {
+      "root": {
+        "name": "Ведьма"
+      },
+      "group-patron": {
+        "name": "Покровитель"
+      },
+      "theme-familiar": {
+        "name": "Фамильяр"
+      },
+      "theme-hex": {
+        "name": "Порчи и покровитель"
+      },
+      "theme-lesson": {
+        "name": "Уроки и обряды"
+      },
+      "theme-craft": {
+        "name": "Ведьмовство"
+      },
+      "theme-armaments": {
+        "name": "Ведьмино оружие"
+      },
+      "theme-spellshape": {
+        "name": "Модификации чар"
+      }
+    }
+  },
+  "notes": {
+    "noRu": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys.",
+    "noDoc": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys.",
+    "ownEn": "Описание есть только в оригинале Archives of Nethys."
+  }
+}

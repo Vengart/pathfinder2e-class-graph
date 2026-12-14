@@ -1,0 +1,121 @@
+{
+  "$schema": "../../schema/labels.schema.json",
+  "langs": [
+    {
+      "id": "aon",
+      "label": "оригинал",
+      "title": "Оригинал (Archives of Nethys)",
+      "source": "Archives of Nethys",
+      "terms": {
+        "feat": "черта",
+        "feats": "черты",
+        "Feat": "Черта",
+        "Feats": "Черты",
+        "prereq": "Требования",
+        "fCommon": "только обычные (Common)",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить формы заклинаний (Spellshape)",
+        "fLegacy": "доремастерные черты (Legacy)",
+        "fUnholy": "нечестивые (Unholy)"
+      }
+    },
+    {
+      "id": "pf2ru",
+      "label": "pf2.ru",
+      "title": "Офф. перевод Hobby Games (pf2.ru)",
+      "source": "pf2.ru",
+      "terms": {
+        "feat": "черта",
+        "feats": "черты",
+        "Feat": "Черта",
+        "Feats": "Черты",
+        "prereq": "Критерии",
+        "fCommon": "только обычные",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить метамагию",
+        "fLegacy": "доремастерные черты",
+        "fUnholy": "нечестивые"
+      }
+    },
+    {
+      "id": "doc",
+      "label": "pf2e.ru",
+      "title": "Фан. перевод Юры и Дока (pf2e.ru)",
+      "source": "перевод Дока и Юры (Foundry)",
+      "terms": {
+        "feat": "способность",
+        "feats": "способности",
+        "Feat": "Способность",
+        "Feats": "Способности",
+        "prereq": "Предварительные условия",
+        "fCommon": "только обычные",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить формы заклинаний",
+        "fLegacy": "доремастерные способности",
+        "fUnholy": "нечестивые"
+      }
+    }
+  ],
+  "texts": {
+    "aon": {
+      "root": {
+        "name": "Thaumaturge",
+        "html": "A hunter of the supernatural who wields implements and esoterica, exploiting the weaknesses of any foe. Implements are chosen above the tree: the first at 1st level, a second at 5th and a third at 15th."
+      },
+      "group-implement": {
+        "name": "Implements"
+      },
+      "theme-esoterica": {
+        "name": "Esoterica & Weakness",
+        "html": "Exploiting vulnerabilities, esoteric lore and wards against the supernatural."
+      },
+      "theme-talisman": {
+        "name": "Talismans & Scrolls",
+        "html": "Esoteric use of magic items: talismans, scrolls, ammunition and wonders."
+      },
+      "theme-implement": {
+        "name": "Implements",
+        "html": "Calling, linking and empowering implements — up to the thaumaturge's demesne."
+      }
+    },
+    "pf2ru": {
+      "root": {
+        "name": "Тауматург"
+      },
+      "group-implement": {
+        "name": "Инструменты"
+      },
+      "theme-esoterica": {
+        "name": "Эзотерика и слабости"
+      },
+      "theme-talisman": {
+        "name": "Талисманы и свитки"
+      },
+      "theme-implement": {
+        "name": "Инструменты"
+      }
+    },
+    "doc": {
+      "root": {
+        "name": "Тауматург"
+      },
+      "group-implement": {
+        "name": "Инструменты"
+      },
+      "theme-esoterica": {
+        "name": "Эзотерика и слабости"
+      },
+      "theme-talisman": {
+        "name": "Талисманы и свитки"
+      },
+      "theme-implement": {
+        "name": "Инструменты"
+      }
+    }
+  },
+  "notes": {
+    "noRu": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys.",
+    "noDoc": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys.",
+    "ownEn": "Описание есть только в оригинале Archives of Nethys."
+  }
+}

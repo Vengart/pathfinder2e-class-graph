@@ -1,0 +1,130 @@
+{
+  "$schema": "../../schema/labels.schema.json",
+  "langs": [
+    {
+      "id": "aon",
+      "label": "оригинал",
+      "title": "Оригинал (Archives of Nethys)",
+      "source": "Archives of Nethys",
+      "terms": {
+        "feat": "черта",
+        "feats": "черты",
+        "Feat": "Черта",
+        "Feats": "Черты",
+        "prereq": "Требования",
+        "fCommon": "только обычные (Common)",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить формы заклинаний (Spellshape)",
+        "fLegacy": "доремастерные черты (Legacy)",
+        "fUnholy": "нечестивые (Unholy)"
+      }
+    },
+    {
+      "id": "pf2ru",
+      "label": "pf2.ru",
+      "title": "Офф. перевод Hobby Games (pf2.ru)",
+      "source": "pf2.ru",
+      "terms": {
+        "feat": "черта",
+        "feats": "черты",
+        "Feat": "Черта",
+        "Feats": "Черты",
+        "prereq": "Критерии",
+        "fCommon": "только обычные",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить метамагию",
+        "fLegacy": "доремастерные черты",
+        "fUnholy": "нечестивые"
+      }
+    },
+    {
+      "id": "doc",
+      "label": "pf2e.ru",
+      "title": "Фан. перевод Юры и Дока (pf2e.ru)",
+      "source": "перевод Дока и Юры (Foundry)",
+      "terms": {
+        "feat": "способность",
+        "feats": "способности",
+        "Feat": "Способность",
+        "Feats": "Способности",
+        "prereq": "Предварительные условия",
+        "fCommon": "только обычные",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить формы заклинаний",
+        "fLegacy": "доремастерные способности",
+        "fUnholy": "нечестивые"
+      }
+    }
+  ],
+  "texts": {
+    "aon": {
+      "root": {
+        "name": "Psychic",
+        "html": "An occult spellcaster whose magic comes from the mind itself: amped psi cantrips and an unleashed psyche. The conscious and subconscious minds are chosen at 1st level (cards above the tree)."
+      },
+      "group-conscious": {
+        "name": "Conscious Mind"
+      },
+      "group-subconscious": {
+        "name": "Subconscious Mind"
+      },
+      "theme-psyche": {
+        "name": "Amps & Psyche",
+        "html": "Amped psi cantrips and the unleashed psyche: bursts, strikes and catastrophes."
+      },
+      "theme-mind": {
+        "name": "Mind & Senses",
+        "html": "Mental defenses, psychic senses and the mind's power over matter."
+      },
+      "theme-spells": {
+        "name": "Spellcasting",
+        "html": "Spell repertoire, signature spells and limitless potential."
+      }
+    },
+    "pf2ru": {
+      "root": {
+        "name": "Психик"
+      },
+      "group-conscious": {
+        "name": "Сознание"
+      },
+      "group-subconscious": {
+        "name": "Подсознание"
+      },
+      "theme-psyche": {
+        "name": "Усиления и психея"
+      },
+      "theme-mind": {
+        "name": "Разум и чувства"
+      },
+      "theme-spells": {
+        "name": "Колдовство"
+      }
+    },
+    "doc": {
+      "root": {
+        "name": "Психик"
+      },
+      "group-conscious": {
+        "name": "Сознание"
+      },
+      "group-subconscious": {
+        "name": "Подсознание"
+      },
+      "theme-psyche": {
+        "name": "Усиления и психея"
+      },
+      "theme-mind": {
+        "name": "Разум и чувства"
+      },
+      "theme-spells": {
+        "name": "Колдовство"
+      }
+    }
+  },
+  "notes": {
+    "noRu": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys.",
+    "noDoc": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys.",
+    "ownEn": "Описание есть только в оригинале Archives of Nethys."
+  }
+}

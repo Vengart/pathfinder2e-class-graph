@@ -1,0 +1,176 @@
+{
+  "$schema": "../../schema/rules.schema.json",
+  "class": {
+    "id": "inventor",
+    "gen": "изобретателя",
+    "featLevels": [
+      1,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20
+    ],
+    "maxLevel": 20
+  },
+  "aon": {
+    "classId": 19,
+    "className": "Inventor",
+    "trait": "Inventor",
+    "features": [
+      "Overdrive",
+      "Explode",
+      "Peerless Inventor",
+      "Expert Overdrive",
+      "Reconfigure",
+      "Breakthrough Innovation",
+      "Master Overdrive",
+      "Offensive Boost",
+      "Complete Reconfiguration",
+      "Legendary Overdrive",
+      "Revolutionary Innovation",
+      "Juggernaut",
+      "Infinite Invention"
+    ],
+    "subclass": {
+      "category": "innovation",
+      "feature": "Innovation",
+      "group": "group-innovation",
+      "prefix": "innovation",
+      "prereqSuffix": " innovation"
+    }
+  },
+  "themes": [
+    "theme-innovation",
+    "theme-construct",
+    "theme-unstable",
+    "theme-gadget"
+  ],
+  "themeByName": {
+    "Built-In Tools": "theme-innovation",
+    "Variable Core": "theme-innovation",
+    "Collapse Armor": "theme-innovation",
+    "Collapse Construct": "theme-innovation",
+    "Wukong Extension": "theme-innovation",
+    "Diving Armor": "theme-innovation",
+    "Dual-Form Weapon": "theme-innovation",
+    "Xidao Sea Mine Drop": "theme-innovation",
+    "Manifold Modifications": "theme-innovation",
+    "Electrify Armor": "theme-innovation",
+    "Geobukseon Retaliation": "theme-innovation",
+    "Soaring Armor": "theme-innovation",
+    "Explosive Maneuver": "theme-innovation",
+    "Devastating Weaponry": "theme-innovation",
+    "Negate Damage": "theme-innovation",
+    "Megaton Strike": "theme-innovation",
+    "Gigaton Strike": "theme-innovation",
+    "Full Automation": "theme-innovation",
+    "Celestial Cacophony": "theme-innovation",
+    "Silk Bracelet": "theme-innovation",
+    "Guardian Lion Roar": "theme-innovation",
+    "Prototype Companion": "theme-construct",
+    "No! No! I Created You!": "theme-construct",
+    "Duo Dragon Kick": "theme-construct",
+    "Advanced Construct Companion": "theme-construct",
+    "Construct Shell": "theme-construct",
+    "Incredible Construct Companion": "theme-construct",
+    "Lock On": "theme-construct",
+    "Paragon Companion": "theme-construct",
+    "Engine of Destruction": "theme-construct",
+    "Haphazard Repair": "theme-unstable",
+    "Explosive Leap": "theme-unstable",
+    "Oil Fire": "theme-unstable",
+    "Searing Restoration": "theme-unstable",
+    "Clockwork Celerity": "theme-unstable",
+    "Megavolt": "theme-unstable",
+    "Gigavolt": "theme-unstable",
+    "Overdrive Ally": "theme-unstable",
+    "Shared Overdrive": "theme-unstable",
+    "Ubiquitous Overdrive": "theme-unstable",
+    "Distracting Explosion": "theme-unstable",
+    "Helpful Tinkering": "theme-unstable",
+    "Boost Modulation": "theme-unstable",
+    "Persistent Boost": "theme-unstable",
+    "Deep Freeze": "theme-unstable",
+    "Unstable Redundancies": "theme-unstable",
+    "Tamper": "theme-gadget",
+    "Reverse Engineer": "theme-gadget",
+    "Gadget Specialist": "theme-gadget",
+    "Ubiquitous Gadgets": "theme-gadget",
+    "Contingency Gadgets": "theme-gadget",
+    "Visual Fidelity": "theme-gadget",
+    "Just the Thing!": "theme-gadget",
+    "You Failed to Account for… This!": "theme-gadget"
+  },
+  "overrides": {
+    "Megaton Strike": {
+      "requires": [
+        [
+          "innovation-armor",
+          "innovation-construct",
+          "innovation-weapon"
+        ]
+      ]
+    },
+    "Clockwork Celerity": {
+      "requires": [
+        [
+          "innovation-armor",
+          "innovation-construct",
+          "innovation-weapon"
+        ]
+      ]
+    },
+    "Full Automation": {
+      "requires": [
+        [
+          "innovation-armor",
+          "innovation-construct",
+          "innovation-weapon"
+        ]
+      ]
+    },
+    "No! No! I Created You!": {
+      "requires": [
+        [
+          "innovation-construct",
+          "@Prototype Companion"
+        ]
+      ]
+    },
+    "Advanced Construct Companion": {
+      "requires": [
+        [
+          "innovation-construct",
+          "@Prototype Companion"
+        ]
+      ]
+    }
+  },
+  "prereqAlias": {},
+  "passivePrereq": [
+    "^(trained|expert|master|legendary) in ",
+    "^expert overdrive$",
+    "^initial modification$",
+    "^overdrive$",
+    "^offensive boost$",
+    "^construct companion$"
+  ],
+  "outsideFeats": [],
+  "excludeFeats": [],
+  "cardGroups": [
+    {
+      "id": "group-innovation",
+      "compact": true
+    }
+  ],
+  "filters": [
+    "uncommon"
+  ],
+  "legend": []
+}

@@ -11,6 +11,7 @@ import fsp from 'node:fs/promises';
 import path from 'node:path';
 import { execFile } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { buildClassIndex } from './build-class-index.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const PORT = Number(process.argv[2]) || 5173;
@@ -21,7 +22,10 @@ const TYPES = {
 };
 
 // ---------- dev: иконки узлов ----------
-const BUILDERS = { champion: 'tools/build-graph.mjs', wizard: 'tools/build-wizard.mjs' };
+// сборщик класса: поборник и волшебник — свои, остальные — build-class-aon.mjs (список классов — data/classes.json)
+const SPECIAL_BUILDERS = { champion: ['tools/build-graph.mjs'], wizard: ['tools/build-wizard.mjs'] };
+const BUILDERS = Object.fromEntries(JSON.parse(fs.readFileSync(path.join(ROOT, 'data/classes.json'), 'utf8')).classes
+    .map((c) => [c.id, SPECIAL_BUILDERS[c.id] || ['tools/build-class-aon.mjs', c.id]]));
 const IMAGES_DIR = path.join(ROOT, 'images');
 const IMAGE_RE = /\.(webp|png|jpg|jpeg|svg)$/i;
 // скриншоты переводов — не иконки
@@ -39,7 +43,7 @@ async function listImages(dir = IMAGES_DIR, rel = '') {
 const manualFile = (cls) => path.join(ROOT, 'data', cls, 'manual', 'images.json');
 const readJson = async (f) => JSON.parse(await fsp.readFile(f, 'utf8'));
 const runBuild = (cls) => new Promise((resolve, reject) => {
-    execFile(process.execPath, [BUILDERS[cls]], { cwd: ROOT }, (err, stdout, stderr) =>
+    execFile(process.execPath, BUILDERS[cls], { cwd: ROOT }, (err, stdout, stderr) =>
         err ? reject(new Error(stderr || err.message)) : resolve(stdout));
 });
 const readBody = (req) => new Promise((resolve, reject) => {
@@ -67,7 +71,8 @@ async function devApi(req, res, url) {
         if (image === null) delete j[section][key];
         else j[section][key] = image;
         await fsp.writeFile(f, JSON.stringify(j, null, 2) + '\n');
-        try { await runBuild(cls); } catch (e) { return sendJson(res, 500, { error: `сборка не удалась: ${e.message}` }); }
+        // значок корня виден и на стартовой странице — индекс классов пересобирается вместе с классом
+        try { await runBuild(cls); await buildClassIndex(); } catch (e) { return sendJson(res, 500, { error: `сборка не удалась: ${e.message}` }); }
         return sendJson(res, 200, { ok: true });
     }
     return sendJson(res, 404, { error: 'нет такого запроса' });

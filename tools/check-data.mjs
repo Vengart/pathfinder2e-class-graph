@@ -182,6 +182,26 @@ const all = (await fs.readdir(path.join(ROOT, 'data'), { withFileTypes: true }))
     .filter((d) => d.isDirectory() && !['schema', 'cache'].includes(d.name)).map((d) => d.name);
 const only = process.argv.slice(2);
 for (const cls of only.length ? only : all) await checkClass(cls);
+
+// список классов (data/classes.json → data/classes.js): все папки классов в нём, значки — как у корней графов
+if (!only.length) {
+    const { classes } = JSON.parse(await fs.readFile(path.join(ROOT, 'data/classes.json'), 'utf8'));
+    const listed = new Set(classes.map((c) => c.id));
+    for (const cls of all) if (!listed.has(cls)) err('data/classes.json', `нет класса «${cls}»`);
+    for (const c of classes) if (!all.includes(c.id)) err('data/classes.json', `класс «${c.id}» без папки data/${c.id}`);
+    const ctx = { window: {} };
+    vm.createContext(ctx);
+    try {
+        vm.runInContext(await fs.readFile(path.join(ROOT, 'data/classes.js'), 'utf8'), ctx);
+        const built = new Map(ctx.window.CLASS_INDEX.classes.map((c) => [c.id, c]));
+        for (const c of classes) {
+            const b = built.get(c.id);
+            const root = (await readBuild(c.id).catch(() => null))?.graph?.nodes.find((n) => n.id === 'root');
+            if (!b || b.image !== (root?.image || null) || JSON.stringify(b.names) !== JSON.stringify(c.names) || b.rarity !== c.rarity)
+                err('data/classes.js', `устарел для «${c.id}» — запустите node tools/build-class-index.mjs`);
+        }
+    } catch (e) { err('data/classes.js', `не читается: ${e.message}`); }
+}
 for (const w of warns) console.warn('  ? ' + w);
 for (const e of errors) console.error('  ✗ ' + e);
 console.log(errors.length ? `ошибок: ${errors.length}` : '✓ данные в порядке');

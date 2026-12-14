@@ -1,0 +1,178 @@
+{
+  "$schema": "../../schema/rules.schema.json",
+  "class": {
+    "id": "exemplar",
+    "gen": "экземпляра",
+    "featLevels": [
+      1,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20
+    ],
+    "maxLevel": 20
+  },
+  "aon": {
+    "classId": 65,
+    "className": "Exemplar",
+    "trait": "Exemplar",
+    "features": [
+      "Divine Spark and Ikons",
+      "Spark Transcendence",
+      "Humble Strikes",
+      "Root Epithet",
+      "Dominion Epithet",
+      "Sovereignty Epithet",
+      "Spirit Striking",
+      "Unassailable Soul",
+      "Divine Premonition",
+      "Mortality Reforged",
+      "Deific Mastery"
+    ],
+    "cards": [
+      {
+        "category": "ikon",
+        "prefix": "ikon",
+        "group": "group-ikon",
+        "feature": "Divine Spark and Ikons"
+      },
+      {
+        "category": "epithet",
+        "type": "Exemplar Root Epithet",
+        "prefix": "epithet",
+        "group": "group-root-epithet",
+        "feature": "Root Epithet",
+        "matchNames": true,
+        "levelByType": {
+          "Exemplar Root Epithet": 3,
+          "Exemplar Dominion Epithet": 7,
+          "Exemplar Sovereignty Epithet": 15
+        }
+      },
+      {
+        "category": "epithet",
+        "type": "Exemplar Dominion Epithet",
+        "prefix": "epithet",
+        "group": "group-dominion-epithet",
+        "feature": "Dominion Epithet",
+        "matchNames": true,
+        "levelByType": {
+          "Exemplar Root Epithet": 3,
+          "Exemplar Dominion Epithet": 7,
+          "Exemplar Sovereignty Epithet": 15
+        }
+      },
+      {
+        "category": "epithet",
+        "type": "Exemplar Sovereignty Epithet",
+        "prefix": "epithet",
+        "group": "group-sovereignty-epithet",
+        "feature": "Sovereignty Epithet",
+        "matchNames": true,
+        "levelByType": {
+          "Exemplar Root Epithet": 3,
+          "Exemplar Dominion Epithet": 7,
+          "Exemplar Sovereignty Epithet": 15
+        }
+      }
+    ]
+  },
+  "themes": [
+    "theme-spark",
+    "theme-ikon",
+    "theme-myth"
+  ],
+  "themeByName": {
+    "Energized Spark": "theme-spark",
+    "Sanctified Soul": "theme-spark",
+    "Vow of Mortal Defiance": "theme-spark",
+    "Lightning Swap": "theme-spark",
+    "Topple the Titans": "theme-spark",
+    "Flow of War": "theme-spark",
+    "Reactive Strike": "theme-spark",
+    "Battle Hymn to the Lost": "theme-spark",
+    "Raise Island": "theme-spark",
+    "Rejoice in Solstice Storm": "theme-spark",
+    "As a Thousand Soldiers": "theme-spark",
+    "Forward Gaze into Life": "theme-spark",
+    "Fish from the Falls' Edge": "theme-spark",
+    "Exult in Violence": "theme-spark",
+    "Rapid Spark": "theme-spark",
+    "Extract Vow of Nonviolence": "theme-spark",
+    "Complete the Hero's Journey": "theme-spark",
+    "Strike Rivers, Seize Winds": "theme-spark",
+    "Cutting Without Blade": "theme-spark",
+    "Reach for Immortality": "theme-spark",
+    "Remake the World": "theme-spark",
+    "Twin Stars": "theme-ikon",
+    "Hurl at the Horizon": "theme-ikon",
+    "Leap the Falls": "theme-ikon",
+    "Red-Gold Mortality": "theme-ikon",
+    "Only the Worthy": "theme-ikon",
+    "Steel on Steel": "theme-ikon",
+    "Through the Needle's Eye": "theme-ikon",
+    "Follow the Threads of Fate": "theme-ikon",
+    "Binding Serpents Celestial Arrow": "theme-ikon",
+    "Motionless Cutter": "theme-ikon",
+    "Riddle the Sphinx": "theme-ikon",
+    "Shield of Stone": "theme-ikon",
+    "Additional Ikon": "theme-ikon",
+    "Breath of Vital Ash": "theme-ikon",
+    "Journey Of the Sky Chariot": "theme-ikon",
+    "Mated Birds in Paired Flight": "theme-myth",
+    "Compliant Gold": "theme-myth",
+    "Warped by Rage": "theme-myth",
+    "Destined Victory": "theme-myth",
+    "Infinite Blades Celestial Arrow": "theme-myth",
+    "Crown of Rule": "theme-myth",
+    "Mark of The Sage": "theme-myth",
+    "Shroud of Ghosts": "theme-myth",
+    "Gift of the Immortal Herb": "theme-myth",
+    "Branched Tree Of Pain": "theme-myth",
+    "Seven-Colored Cosmic Bridge": "theme-myth",
+    "Sunwrecker": "theme-myth",
+    "Eternity-Incinerating Blaze": "theme-myth"
+  },
+  "overrides": {},
+  "prereqAlias": {},
+  "passivePrereq": [
+    "^(trained|expert|master|legendary) in ",
+    "^you are not sanctified"
+  ],
+  "outsideFeats": [],
+  "excludeFeats": [],
+  "cardGroups": [
+    {
+      "id": "group-ikon",
+      "multi": true,
+      "limit": 3,
+      "bonus": {
+        "id": "feat-7167",
+        "add": 1
+      },
+      "compact": true
+    },
+    {
+      "id": "group-root-epithet",
+      "compact": true
+    },
+    {
+      "id": "group-dominion-epithet",
+      "compact": true
+    },
+    {
+      "id": "group-sovereignty-epithet",
+      "compact": true
+    }
+  ],
+  "filters": [
+    "uncommon"
+  ],
+  "legend": []
+}

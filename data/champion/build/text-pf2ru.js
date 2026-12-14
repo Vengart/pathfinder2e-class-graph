@@ -1788,7 +1788,7 @@
  },
  "feat-8478": {
   "name": "Sacral Lord",
-  "html": "<p>By right of ritual or sheer stubbornness, you have claimed rulership of the land. Claim a defined territory, such as a small section of forest or river, or a district of a larger city. Within its borders, you can cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1485\">_detect magic_</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1549\">_guidance_</a>, and <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1673\">_sigil_</a> as innate divine cantrips, and you gain a +1 circumstance bonus to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2392\">Make an Impression</a> on creatures that have the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=551\">celestial</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=600\">fiend</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=599\">fey</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=655\">monitor</a>, or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=737\">spirit</a> traits.</p><p><b>Special</b> You and your land are linked. Changes to one mirror themselves on the other—if you're depressed, gray rain and clammy mist might set in. These effects have no immediate mechanical impact, but they might give clues about problems afflicting the land.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=8479\">Sacral Monarch</a></p>",
+  "html": "<p>By right of ritual or sheer stubbornness, you have claimed rulership of the land. Claim a defined territory, such as a small section of forest or river, or a district of a larger city. Within its borders, you can cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1485\"><i>detect magic</i></a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1549\"><i>guidance</i></a>, and <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1673\"><i>sigil</i></a> as innate divine cantrips, and you gain a +1 circumstance bonus to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2392\">Make an Impression</a> on creatures that have the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=551\">celestial</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=600\">fiend</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=599\">fey</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=655\">monitor</a>, or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=737\">spirit</a> traits.</p><p><b>Special</b> You and your land are linked. Changes to one mirror themselves on the other—if you're depressed, gray rain and clammy mist might set in. These effects have no immediate mechanical impact, but they might give clues about problems afflicting the land.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=8479\">Sacral Monarch</a></p>",
   "prereqText": "Trained in Occultism or Trained in Religion",
   "prereqHtml": "Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=44\">Occultism</a> or Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=46\">Religion</a>",
   "fields": {},
@@ -1812,7 +1812,7 @@
  },
  "feat-1089": {
   "name": "Light of Revelation",
-  "html": "<p>You’ve learned to call upon light to reveal what is hidden. You gain the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=557\">_light of revelation_</a> devotion spell. Increase the number of Focus Points in your focus pool by 1.</p><p><b>Source</b> <a href=\"https://2e.aonprd.com/Sources.aspx?ID=12\">Character Guide</a> pg. 90</p><p>The following class feats are available to Knights of Lastwall. Those with the champion trait are champion class feats. Those with both the champion and fighter traits are both champion class feats and fighter class feats; when you take one of these feats, it loses the trait that doesn’t apply to your class.</p><p><b>Related Feats</b>: <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1087\">Everstand Stance</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1088\">Everstand Strike</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1091\">Impassable Wall Stance</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1090\">Sun Blade</a></p>",
+  "html": "<p>You’ve learned to call upon light to reveal what is hidden. You gain the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=557\"><i>light of revelation</i></a> devotion spell. Increase the number of Focus Points in your focus pool by 1.</p><p><b>Source</b> <a href=\"https://2e.aonprd.com/Sources.aspx?ID=12\">Character Guide</a> pg. 90</p><p>The following class feats are available to Knights of Lastwall. Those with the champion trait are champion class feats. Those with both the champion and fighter traits are both champion class feats and fighter class feats; when you take one of these feats, it loses the trait that doesn’t apply to your class.</p><p><b>Related Feats</b>: <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1087\">Everstand Stance</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1088\">Everstand Strike</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1091\">Impassable Wall Stance</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1090\">Sun Blade</a></p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
@@ -1834,7 +1834,7 @@
  },
  "feat-1090": {
   "name": "Sun Blade",
-  "html": "<p>You can unleash burning sunlight from your sword or spear. You gain the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=558\">_sun blade_</a> devotion spell. Increase the number of Focus Points in your focus pool by 1.</p><p><b>Source</b> <a href=\"https://2e.aonprd.com/Sources.aspx?ID=12\">Character Guide</a> pg. 90</p><p>The following class feats are available to Knights of Lastwall. Those with the champion trait are champion class feats. Those with both the champion and fighter traits are both champion class feats and fighter class feats; when you take one of these feats, it loses the trait that doesn’t apply to your class.</p><p><b>Related Feats</b>: <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1087\">Everstand Stance</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1088\">Everstand Strike</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1091\">Impassable Wall Stance</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1089\">Light of Revelation</a></p>",
+  "html": "<p>You can unleash burning sunlight from your sword or spear. You gain the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=558\"><i>sun blade</i></a> devotion spell. Increase the number of Focus Points in your focus pool by 1.</p><p><b>Source</b> <a href=\"https://2e.aonprd.com/Sources.aspx?ID=12\">Character Guide</a> pg. 90</p><p>The following class feats are available to Knights of Lastwall. Those with the champion trait are champion class feats. Those with both the champion and fighter traits are both champion class feats and fighter class feats; when you take one of these feats, it loses the trait that doesn’t apply to your class.</p><p><b>Related Feats</b>: <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1087\">Everstand Stance</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1088\">Everstand Strike</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1091\">Impassable Wall Stance</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1089\">Light of Revelation</a></p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
@@ -1856,9 +1856,9 @@
  },
  "feat-1671": {
   "name": "Accelerating Touch",
-  "html": "<p>Your healing energies are infused with bounding energy. A creature that recovers Hit Points from your <a href=\"https://2e.aonprd.com/Spells.aspx?ID=395\">_lay on hands_</a> gains a +10-foot status bonus to its Speed until the end of its next turn.</p>",
+  "html": "<p>Your healing energies are infused with bounding energy. A creature that recovers Hit Points from your <a href=\"https://2e.aonprd.com/Spells.aspx?ID=395\"><i>lay on hands</i></a> gains a +10-foot status bonus to its Speed until the end of its next turn.</p>",
   "prereqText": "devotion spell (_lay on hands_)",
-  "prereqHtml": "devotion spell (<a href=\"https://2e.aonprd.com/Spells.aspx?ID=395\">_lay on hands_</a>)",
+  "prereqHtml": "devotion spell (<a href=\"https://2e.aonprd.com/Spells.aspx?ID=395\"><i>lay on hands</i></a>)",
   "fields": {},
   "traits": [
    {
@@ -2046,9 +2046,9 @@
  },
  "feat-1682": {
   "name": "Resilient Touch",
-  "html": "<p>Your healing energies create an aura of protection that defends your allies against more than just blades and arrows. An ally that recovers Hit Points from your <a href=\"https://2e.aonprd.com/Spells.aspx?ID=395\">_lay on hands_</a> gains a +1 status bonus to their saving throws until the end of their next turn.</p>",
+  "html": "<p>Your healing energies create an aura of protection that defends your allies against more than just blades and arrows. An ally that recovers Hit Points from your <a href=\"https://2e.aonprd.com/Spells.aspx?ID=395\"><i>lay on hands</i></a> gains a +1 status bonus to their saving throws until the end of their next turn.</p>",
   "prereqText": "devotion spell (_lay on hands_)",
-  "prereqHtml": "devotion spell (<a href=\"https://2e.aonprd.com/Spells.aspx?ID=395\">_lay on hands_</a>)",
+  "prereqHtml": "devotion spell (<a href=\"https://2e.aonprd.com/Spells.aspx?ID=395\"><i>lay on hands</i></a>)",
   "fields": {},
   "traits": [
    {
@@ -2162,9 +2162,9 @@
  },
  "feat-1683": {
   "name": "Amplifying Touch",
-  "html": "<p>Your healing energies empower attacks. An ally that recovers Hit Points from your <a href=\"https://2e.aonprd.com/Spells.aspx?ID=395\">_lay on hands_</a> gains a +1 status bonus to their attack rolls and deals 1 additional spirit damage on all their Strikes until the end of their next turn. In addition, all their Strikes are holy until the end of their next turn.</p>",
+  "html": "<p>Your healing energies empower attacks. An ally that recovers Hit Points from your <a href=\"https://2e.aonprd.com/Spells.aspx?ID=395\"><i>lay on hands</i></a> gains a +1 status bonus to their attack rolls and deals 1 additional spirit damage on all their Strikes until the end of their next turn. In addition, all their Strikes are holy until the end of their next turn.</p>",
   "prereqText": "devotion spell (_lay on hands_)",
-  "prereqHtml": "devotion spell (<a href=\"https://2e.aonprd.com/Spells.aspx?ID=395\">_lay on hands_</a>)",
+  "prereqHtml": "devotion spell (<a href=\"https://2e.aonprd.com/Spells.aspx?ID=395\"><i>lay on hands</i></a>)",
   "fields": {},
   "traits": [
    {
@@ -2221,7 +2221,7 @@
  },
  "feat-8479": {
   "name": "Sacral Monarch",
-  "html": "<p>You have come into your full powers and are truly a monarch of your realm, by your own definition at least. While in your territory, you can cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1448\">_banishment_</a> and <a href=\"https://2e.aonprd.com/Spells.aspx?ID=930\">_inevitable disaster_</a> as innate divine spells, each once per day.</p>",
+  "html": "<p>You have come into your full powers and are truly a monarch of your realm, by your own definition at least. While in your territory, you can cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1448\"><i>banishment</i></a> and <a href=\"https://2e.aonprd.com/Spells.aspx?ID=930\"><i>inevitable disaster</i></a> as innate divine spells, each once per day.</p>",
   "prereqText": "Sacral Lord; Master in Occultism or Master in Religion",
   "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=8478\">Sacral Lord</a>; Master in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=44\">Occultism</a> or Master in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=46\">Religion</a>",
   "fields": {},

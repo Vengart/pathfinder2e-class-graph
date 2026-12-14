@@ -1,0 +1,148 @@
+{
+  "$schema": "../../schema/rules.schema.json",
+  "class": {
+    "id": "sorcerer",
+    "gen": "чародея",
+    "featLevels": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20
+    ],
+    "maxLevel": 20
+  },
+  "aon": {
+    "classId": 62,
+    "className": "Sorcerer",
+    "trait": "Sorcerer",
+    "features": [
+      "Sorcerer Spellcasting",
+      "Spell Repertoire",
+      "Sorcerous Potency",
+      "Signature Spells",
+      "Magical Fortitude",
+      "Majestic Will",
+      "Bloodline Paragon"
+    ],
+    "subclass": {
+      "category": "bloodline",
+      "feature": "Bloodline",
+      "group": "group-bloodline",
+      "prefix": "bloodline",
+      "prereqSuffix": " bloodline",
+      "traditionLabel": "Tradition|Spell List",
+      "anyTradition": [
+        "Draconic"
+      ]
+    }
+  },
+  "themes": [
+    "theme-blood",
+    "theme-evolution",
+    "theme-energy",
+    "theme-spellshape"
+  ],
+  "themeByName": {
+    "Blessed Blood (Sorcerer)": "theme-blood",
+    "Ancestral Blood Magic": "theme-blood",
+    "Blood Rising": "theme-blood",
+    "Tap Into Blood": "theme-blood",
+    "Entreat with Forebears": "theme-blood",
+    "Advanced Bloodline": "theme-blood",
+    "Greater Bloodline": "theme-blood",
+    "Bloodline Focus": "theme-blood",
+    "Bloodline Resistance": "theme-blood",
+    "Ancestral Mage": "theme-blood",
+    "Blood Component Substitution": "theme-blood",
+    "Blood Sovereignty": "theme-blood",
+    "Blood Ascendancy": "theme-blood",
+    "Bloodline Mutation": "theme-blood",
+    "Bloodline Perfection": "theme-blood",
+    "Bloodline Metamorphosis": "theme-blood",
+    "Tenacious Blood Magic": "theme-blood",
+    "Bloodline Conduit": "theme-blood",
+    "Bleed Out": "theme-blood",
+    "Anoint Ally": "theme-blood",
+    "Ruby Resurrection": "theme-blood",
+    "Arcane Evolution": "theme-evolution",
+    "Divine Evolution": "theme-evolution",
+    "Occult Evolution": "theme-evolution",
+    "Primal Evolution": "theme-evolution",
+    "Crossblooded Evolution": "theme-evolution",
+    "Greater Crossblooded Evolution": "theme-evolution",
+    "Greater Physical Evolution": "theme-evolution",
+    "Greater Spiritual Evolution": "theme-evolution",
+    "Greater Mental Evolution": "theme-evolution",
+    "Greater Vital Evolution": "theme-evolution",
+    "Propelling Sorcery": "theme-energy",
+    "Diverting Vortex": "theme-energy",
+    "Energy Ward": "theme-energy",
+    "Energetic Resonance": "theme-energy",
+    "Spell Relay": "theme-energy",
+    "Explosion of Power": "theme-energy",
+    "Energy Fusion": "theme-energy",
+    "Overwhelming Energy": "theme-energy",
+    "Reflect Harm": "theme-energy",
+    "Terraforming Trickery": "theme-energy",
+    "Terraforming Spell": "theme-energy",
+    "Purifying Breeze": "theme-energy",
+    "Soulsight": "theme-energy",
+    "Shared Sight": "theme-energy",
+    "Magic Sense": "theme-energy",
+    "Familiar": "theme-energy",
+    "Enhanced Familiar": "theme-energy",
+    "Divine Emissary": "theme-energy",
+    "Widen Spell": "theme-spellshape",
+    "Reach Spell": "theme-spellshape",
+    "Cantrip Expansion": "theme-spellshape",
+    "Bespell Strikes": "theme-spellshape",
+    "Split Shot": "theme-spellshape",
+    "Elaborate Flourish": "theme-spellshape",
+    "Safeguard Spell": "theme-spellshape",
+    "Detonating Spell": "theme-spellshape",
+    "Steady Spellcasting": "theme-spellshape",
+    "Helt's Spelldance": "theme-spellshape",
+    "Chaotic Spell": "theme-spellshape",
+    "Signature Spell Expansion": "theme-spellshape",
+    "Consecrate Spell": "theme-spellshape",
+    "Quickened Casting": "theme-spellshape",
+    "Interweave Dispel": "theme-spellshape",
+    "Spell Shroud": "theme-spellshape",
+    "Scintillating Spell": "theme-spellshape",
+    "Effortless Concentration": "theme-spellshape",
+    "Echoing Spell": "theme-spellshape",
+    "Spellshape Mastery": "theme-spellshape"
+  },
+  "overrides": {},
+  "prereqAlias": {},
+  "passivePrereq": [
+    "^(trained|expert|master|legendary) in ",
+    "^you follow a",
+    "^a bloodline (that corresponds|based on)",
+    "^bloodline spell$",
+    "^a familiar",
+    "^divine spells",
+    "^ability to cast focus spells",
+    "in your spell repertoire$"
+  ],
+  "outsideFeats": [],
+  "excludeFeats": [
+    "Irezoko Tattoo"
+  ],
+  "cardGroups": [
+    {
+      "id": "group-bloodline",
+      "compact": true
+    }
+  ],
+  "filters": [
+    "uncommon"
+  ],
+  "legend": []
+}

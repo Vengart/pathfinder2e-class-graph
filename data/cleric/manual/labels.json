@@ -1,0 +1,199 @@
+{
+  "$schema": "../../schema/labels.schema.json",
+  "langs": [
+    {
+      "id": "aon",
+      "label": "оригинал",
+      "title": "Оригинал (Archives of Nethys)",
+      "source": "Archives of Nethys",
+      "terms": {
+        "feat": "черта",
+        "feats": "черты",
+        "Feat": "Черта",
+        "Feats": "Черты",
+        "prereq": "Требования",
+        "fCommon": "только обычные (Common)",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить формы заклинаний (Spellshape)",
+        "fLegacy": "доремастерные черты (Legacy)",
+        "fUnholy": "нечестивые (Unholy)"
+      }
+    },
+    {
+      "id": "pf2ru",
+      "label": "pf2.ru",
+      "title": "Офф. перевод Hobby Games (pf2.ru)",
+      "source": "pf2.ru",
+      "terms": {
+        "feat": "черта",
+        "feats": "черты",
+        "Feat": "Черта",
+        "Feats": "Черты",
+        "prereq": "Критерии",
+        "fCommon": "только обычные",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить метамагию",
+        "fLegacy": "доремастерные черты",
+        "fUnholy": "нечестивые"
+      }
+    },
+    {
+      "id": "doc",
+      "label": "pf2e.ru",
+      "title": "Фан. перевод Юры и Дока (pf2e.ru)",
+      "source": "перевод Дока и Юры (Foundry)",
+      "terms": {
+        "feat": "способность",
+        "feats": "способности",
+        "Feat": "Способность",
+        "Feats": "Способности",
+        "prereq": "Предварительные условия",
+        "fCommon": "только обычные",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить формы заклинаний",
+        "fLegacy": "доремастерные способности",
+        "fUnholy": "нечестивые"
+      }
+    }
+  ],
+  "texts": {
+    "aon": {
+      "root": {
+        "name": "Cleric",
+        "html": "A divine spellcaster devoted to a deity: prepared divine spells, a divine font of healing or harming, and a doctrine — cloistered cleric, warpriest or battle creed. The doctrine, font and sanctification are chosen at 1st level (cards above the tree)."
+      },
+      "group-doctrine": {
+        "name": "Doctrine"
+      },
+      "group-font": {
+        "name": "Divine Font"
+      },
+      "group-sanct": {
+        "name": "Sanctification"
+      },
+      "theme-font": {
+        "name": "Divine Font",
+        "html": "Healing and harming hands, channeled vitality and void, and the ways to shape them."
+      },
+      "theme-spellshape": {
+        "name": "Spellshapes",
+        "html": "Shaping divine spells: reach, infusion, cast-down, consecrated and recovering spells."
+      },
+      "theme-domain": {
+        "name": "Domains",
+        "html": "Domain spells of your deity and the protection they grant."
+      },
+      "theme-undead": {
+        "name": "Against Undeath",
+        "html": "Panicking, burning, banishing — or commanding the dead."
+      },
+      "theme-war": {
+        "name": "Warpriest",
+        "html": "Armor, the deity's favored weapon and smites channeled through strikes."
+      },
+      "theme-symbol": {
+        "name": "Holy Symbol & Armaments",
+        "html": "Raising the religious symbol and emblazoning armaments with divine power."
+      },
+      "theme-sanct": {
+        "name": "Holy & Unholy",
+        "html": "Castigation and blessings of a sanctified cleric."
+      },
+      "theme-fate": {
+        "name": "Premonitions",
+        "html": "Divine foresight: avoiding danger, clarity of mind and fortune."
+      },
+      "theme-faith": {
+        "name": "Faith & Miracles",
+        "html": "Faith itself: false and splintered faiths, the mind of the devout, miracles and the avatar of a god."
+      }
+    },
+    "pf2ru": {
+      "root": {
+        "name": "Жрец"
+      },
+      "group-doctrine": {
+        "name": "Доктрина"
+      },
+      "group-font": {
+        "name": "Божественный источник"
+      },
+      "group-sanct": {
+        "name": "Освящение"
+      },
+      "theme-font": {
+        "name": "Божественный источник"
+      },
+      "theme-spellshape": {
+        "name": "Модификации чар"
+      },
+      "theme-domain": {
+        "name": "Домены"
+      },
+      "theme-undead": {
+        "name": "Нежить"
+      },
+      "theme-war": {
+        "name": "Боевой жрец"
+      },
+      "theme-symbol": {
+        "name": "Символ и оружие веры"
+      },
+      "theme-sanct": {
+        "name": "Священное и нечестивое"
+      },
+      "theme-fate": {
+        "name": "Предзнаменования"
+      },
+      "theme-faith": {
+        "name": "Вера и чудеса"
+      }
+    },
+    "doc": {
+      "root": {
+        "name": "Жрец"
+      },
+      "group-doctrine": {
+        "name": "Доктрина"
+      },
+      "group-font": {
+        "name": "Божественный источник"
+      },
+      "group-sanct": {
+        "name": "Освящение"
+      },
+      "theme-font": {
+        "name": "Божественный источник"
+      },
+      "theme-spellshape": {
+        "name": "Модификации чар"
+      },
+      "theme-domain": {
+        "name": "Домены"
+      },
+      "theme-undead": {
+        "name": "Нежить"
+      },
+      "theme-war": {
+        "name": "Боевой жрец"
+      },
+      "theme-symbol": {
+        "name": "Символ и оружие веры"
+      },
+      "theme-sanct": {
+        "name": "Священное и нечестивое"
+      },
+      "theme-fate": {
+        "name": "Предзнаменования"
+      },
+      "theme-faith": {
+        "name": "Вера и чудеса"
+      }
+    }
+  },
+  "notes": {
+    "noRu": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys.",
+    "noDoc": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys.",
+    "ownEn": "Описание есть только в оригинале Archives of Nethys."
+  }
+}

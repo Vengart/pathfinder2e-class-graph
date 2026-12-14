@@ -1,0 +1,159 @@
+{
+  "$schema": "../../schema/rules.schema.json",
+  "class": {
+    "id": "runesmith",
+    "gen": "рунного кузнеца",
+    "featLevels": [
+      1,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20
+    ],
+    "maxLevel": 20
+  },
+  "aon": {
+    "classId": 76,
+    "className": "Runesmith",
+    "trait": "Runesmith",
+    "features": [
+      "Runes",
+      "Applying Runes",
+      "Invoking Runes",
+      "Runic Magic",
+      "Runic Repertoire",
+      "Runic Crafter",
+      "Expert Runes",
+      "Runic Optimization",
+      "Assured Runic Crafter",
+      "Forged Endurance",
+      "Greater Runic Optimization",
+      "Masterful Runes",
+      "Legendary Runes"
+    ],
+    "cards": [
+      {
+        "category": "runesmith-rune",
+        "prefix": "rune",
+        "group": "group-rune",
+        "feature": "Runic Repertoire"
+      }
+    ]
+  },
+  "themes": [
+    "theme-invoke",
+    "theme-trace",
+    "theme-lore",
+    "theme-stone"
+  ],
+  "themeByName": {
+    "Remote Detonation": "theme-invoke",
+    "Terrifying Invocation": "theme-invoke",
+    "Runic Reprisal": "theme-invoke",
+    "Vital Compound Invocation": "theme-invoke",
+    "Clashing Compound Invocation": "theme-invoke",
+    "Chain of Words": "theme-invoke",
+    "Distant Invocation": "theme-invoke",
+    "Astral Compound Invocation": "theme-invoke",
+    "Annihilating Compound Invocation": "theme-invoke",
+    "Unbounded Invocations": "theme-invoke",
+    "Song of Glorious Invocation": "theme-invoke",
+    "Rune-Singer": "theme-invoke",
+    "Prodigal Rune-Singer": "theme-invoke",
+    "Generational Rune-Singer": "theme-invoke",
+    "Engraving Strike": "theme-trace",
+    "Smithing Weapons": "theme-trace",
+    "Fortifying Knock": "theme-trace",
+    "Pattern Flight": "theme-trace",
+    "Artist's Attendance": "theme-trace",
+    "Transpose Etching": "theme-trace",
+    "Tracing Trance": "theme-trace",
+    "Engraving Maneuver": "theme-trace",
+    "Edifying Trace": "theme-trace",
+    "Swiping Trace": "theme-trace",
+    "Overloaded Ammunition": "theme-trace",
+    "Dance of Bloody Ink": "theme-trace",
+    "Unerring Runic Attraction": "theme-trace",
+    "Rune Ward": "theme-trace",
+    "Backup Runic Enhancement": "theme-lore",
+    "Seek the Hidden Glyphs": "theme-lore",
+    "Invisible Ink": "theme-lore",
+    "Runic Tattoo": "theme-lore",
+    "Words, Fly Free": "theme-lore",
+    "Ghostly Resonance": "theme-lore",
+    "Writing on the Wall": "theme-lore",
+    "Diacritic Fluency": "theme-lore",
+    "Drawn in Vital Ink": "theme-lore",
+    "Elemental Revision": "theme-lore",
+    "Runic Correspondence": "theme-lore",
+    "Expanded Glossary": "theme-lore",
+    "By Your Name": "theme-lore",
+    "Runesight": "theme-lore",
+    "Living Lexicon": "theme-lore",
+    "Forge New Word": "theme-lore",
+    "Shades of Meaning": "theme-lore",
+    "Glyph Familiar": "theme-lore",
+    "Enhanced Glyph Familiar": "theme-lore",
+    "Orbiting Runestone": "theme-stone",
+    "Henge Gate": "theme-stone",
+    "Define the Canvas": "theme-stone",
+    "Maze of Runes": "theme-stone",
+    "Return Unto Runes": "theme-stone",
+    "Stone Forge of the First": "theme-stone"
+  },
+  "overrides": {
+    "Diacritic Fluency": {
+      "requires": [
+        [
+          "rune-av-diacritic-rune-of-succession",
+          "rune-en-diacritic-rune-of-expansion",
+          "rune-fob-diacritic-rune-of-doubling",
+          "rune-kit-diacritic-rune-of-mercy",
+          "rune-per-diacritic-rune-of-continuum",
+          "rune-sun-diacritic-rune-of-preservation",
+          "rune-ti-diacritic-rune-of-fundaments",
+          "rune-ur-diacritic-rune-of-intensity",
+          "rune-eck-diacritic-rune-of-phantasma",
+          "rune-inth-diacritic-rune-of-corruption",
+          "rune-nesh-diacritic-rune-of-contingency",
+          "rune-sar-diacritic-rune-of-righteousness"
+        ]
+      ]
+    }
+  },
+  "prereqAlias": {},
+  "passivePrereq": [
+    "^(trained|expert|master|legendary) in ",
+    "^one or more diacritic runes$"
+  ],
+  "outsideFeats": [],
+  "excludeFeats": [],
+  "cardGroups": [
+    {
+      "id": "group-rune",
+      "multi": true,
+      "limit": 4,
+      "levelLimits": {
+        "5": 6,
+        "9": 8,
+        "13": 10,
+        "17": 12
+      },
+      "bonus": {
+        "id": "feat-9204",
+        "add": 2
+      },
+      "compact": true
+    }
+  ],
+  "filters": [
+    "uncommon"
+  ],
+  "legend": []
+}

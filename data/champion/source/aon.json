@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-28T08:11:07.670Z",
+ "fetchedAt": "2026-12-14T05:38:20.522Z",
  "source": "https://2e.aonprd.com/Classes.aspx?ID=58",
  "sourceName": "Archives of Nethys",
  "feats": [
@@ -489,7 +489,7 @@
    "prerequisitesText": "",
    "prereqLinks": [],
    "fields": {},
-   "html": "<p>You’ve sworn an oath to punish wicked acts you witness. You gain the edict “hunt down those who have harmed innocents or committed heinous atrocities.” When you see a creature harm an ally, an innocent, or a noncombatant, you can invoke your oath against that creature. Like speaking, this doesn’t require an action. Most champions choose to invoke these oaths out loud if they’re able. The invocation lasts indefinitely, though you can choose to end if you are satisfied that the target has reformed, atoned, or been forgiven.</p><p>You can use <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2047\">_lay on hands_</a> to damage a creature you have invoked your oath against as if it were <a href=\"https://2e.aonprd.com/Traits.aspx?ID=722\">undead</a>; in this case, lay on hands deals <a href=\"https://2e.aonprd.com/Traits.aspx?ID=737\">spirit</a> damage instead of <a href=\"https://2e.aonprd.com/Traits.aspx?ID=509\">vitality</a> damage, gains the spirit trait, and loses the vitality trait. This doesn’t prevent you from healing such a creature with <i>lay on hands</i> if you so choose.</p>"
+   "html": "<p>You’ve sworn an oath to punish wicked acts you witness. You gain the edict “hunt down those who have harmed innocents or committed heinous atrocities.” When you see a creature harm an ally, an innocent, or a noncombatant, you can invoke your oath against that creature. Like speaking, this doesn’t require an action. Most champions choose to invoke these oaths out loud if they’re able. The invocation lasts indefinitely, though you can choose to end if you are satisfied that the target has reformed, atoned, or been forgiven.</p><p>You can use <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2047\"><i>lay on hands</i></a> to damage a creature you have invoked your oath against as if it were <a href=\"https://2e.aonprd.com/Traits.aspx?ID=722\">undead</a>; in this case, lay on hands deals <a href=\"https://2e.aonprd.com/Traits.aspx?ID=737\">spirit</a> damage instead of <a href=\"https://2e.aonprd.com/Traits.aspx?ID=509\">vitality</a> damage, gains the spirit trait, and loses the vitality trait. This doesn’t prevent you from healing such a creature with <i>lay on hands</i> if you so choose.</p>"
   },
   {
    "id": 7518,
@@ -623,11 +623,11 @@
    "rarity": "common",
    "legacy": true,
    "source": "Advanced Player's Guide pg. 119",
-   "prerequisitesHtml": "devotion spell (<a href=\"https://2e.aonprd.com/Spells.aspx?ID=395\">_lay on hands_</a>)",
+   "prerequisitesHtml": "devotion spell (<a href=\"https://2e.aonprd.com/Spells.aspx?ID=395\"><i>lay on hands</i></a>)",
    "prerequisitesText": "devotion spell (_lay on hands_)",
    "prereqLinks": [],
    "fields": {},
-   "html": "<p>Your healing energies are infused with bounding energy. A creature that recovers Hit Points from your <a href=\"https://2e.aonprd.com/Spells.aspx?ID=395\">_lay on hands_</a> gains a +10-foot status bonus to its Speed until the end of its next turn.</p>"
+   "html": "<p>Your healing energies are infused with bounding energy. A creature that recovers Hit Points from your <a href=\"https://2e.aonprd.com/Spells.aspx?ID=395\"><i>lay on hands</i></a> gains a +10-foot status bonus to its Speed until the end of its next turn.</p>"
   },
   {
    "id": 7991,
@@ -721,11 +721,11 @@
    "rarity": "common",
    "legacy": false,
    "source": "Player Core 2 pg. 95",
-   "prerequisitesHtml": "<a href=\"https://2e.aonprd.com/Spells.aspx?ID=2048\">_touch of the void_</a>",
+   "prerequisitesHtml": "<a href=\"https://2e.aonprd.com/Spells.aspx?ID=2048\"><i>touch of the void</i></a>",
    "prerequisitesText": "_touch of the void_",
    "prereqLinks": [],
    "fields": {},
-   "html": "<p>The harm you deal with your corrupting touch saps the strength from your enemy's body. You can cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2048\">_touch of the void_</a> targeting a living creature using 2 actions instead of 1. If you do, the target is also <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=71\">enfeebled 1</a> for 1 minute if it fails its save (enfeebled 2 if it critically fails).</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=5903\">Greater Cruelty</a></p>"
+   "html": "<p>The harm you deal with your corrupting touch saps the strength from your enemy's body. You can cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2048\"><i>touch of the void</i></a> targeting a living creature using 2 actions instead of 1. If you do, the target is also <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=71\">enfeebled 1</a> for 1 minute if it fails its save (enfeebled 2 if it critically fails).</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=5903\">Greater Cruelty</a></p>"
   },
   {
    "id": 1088,
@@ -945,7 +945,7 @@
    "fields": {
     "Access": "A character who is a member of the Knights of Lastwall has access to this option."
    },
-   "html": "<p>You’ve learned to call upon light to reveal what is hidden. You gain the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=557\">_light of revelation_</a> devotion spell. Increase the number of Focus Points in your focus pool by 1.</p><p><b>Source</b> <a href=\"https://2e.aonprd.com/Sources.aspx?ID=12\">Character Guide</a> pg. 90</p><p>The following class feats are available to Knights of Lastwall. Those with the champion trait are champion class feats. Those with both the champion and fighter traits are both champion class feats and fighter class feats; when you take one of these feats, it loses the trait that doesn’t apply to your class.</p><p><b>Related Feats</b>: <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1087\">Everstand Stance</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1088\">Everstand Strike</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1091\">Impassable Wall Stance</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1090\">Sun Blade</a></p>"
+   "html": "<p>You’ve learned to call upon light to reveal what is hidden. You gain the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=557\"><i>light of revelation</i></a> devotion spell. Increase the number of Focus Points in your focus pool by 1.</p><p><b>Source</b> <a href=\"https://2e.aonprd.com/Sources.aspx?ID=12\">Character Guide</a> pg. 90</p><p>The following class feats are available to Knights of Lastwall. Those with the champion trait are champion class feats. Those with both the champion and fighter traits are both champion class feats and fighter class feats; when you take one of these feats, it loses the trait that doesn’t apply to your class.</p><p><b>Related Feats</b>: <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1087\">Everstand Stance</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1088\">Everstand Strike</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1091\">Impassable Wall Stance</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1090\">Sun Blade</a></p>"
   },
   {
    "id": 5897,
@@ -963,11 +963,11 @@
    "rarity": "common",
    "legacy": false,
    "source": "Player Core 2 pg. 95",
-   "prerequisitesHtml": "<a href=\"https://2e.aonprd.com/Spells.aspx?ID=2047\">_lay on hands_</a>",
+   "prerequisitesHtml": "<a href=\"https://2e.aonprd.com/Spells.aspx?ID=2047\"><i>lay on hands</i></a>",
    "prerequisitesText": "_lay on hands_",
    "prereqLinks": [],
    "fields": {},
-   "html": "<p>Your touch soothes the body or mind. You can cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2047\">_lay on hands_</a> targeting a living creature using 2 actions instead of 1. If you do, you can attempt to <a href=\"https://2e.aonprd.com/Rules.aspx?ID=371\">counteract</a> one condition of your choice affecting the target. When you select this feat, choose one of the following options, which determines the conditions you can choose: <b>Mercy of the Body</b> <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=59\">blinded</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=65\">dazzled</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=66\">deafened</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=71\">enfeebled</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=91\">sickened</a>; <b>Mercy of Grace</b> <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=61\">clumsy</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=77\">grabbed</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=85\">paralyzed</a>; <b>Mercy of the Mind</b> <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=74\">fleeing</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=76\">frightened</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=94\">stupefied</a>.</p><p><b>Special</b> You can select this feat up to three times. Each time, choose a different type of mercy and add its options to those you can choose when you cast a 2-action <i>lay on hands</i>.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=5912\">Affliction Mercy</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=6279\">Blessed Spell</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5904\">Greater Mercy</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5929\">Ultimate Mercy</a></p>"
+   "html": "<p>Your touch soothes the body or mind. You can cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2047\"><i>lay on hands</i></a> targeting a living creature using 2 actions instead of 1. If you do, you can attempt to <a href=\"https://2e.aonprd.com/Rules.aspx?ID=371\">counteract</a> one condition of your choice affecting the target. When you select this feat, choose one of the following options, which determines the conditions you can choose: <b>Mercy of the Body</b> <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=59\">blinded</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=65\">dazzled</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=66\">deafened</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=71\">enfeebled</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=91\">sickened</a>; <b>Mercy of Grace</b> <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=61\">clumsy</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=77\">grabbed</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=85\">paralyzed</a>; <b>Mercy of the Mind</b> <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=74\">fleeing</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=76\">frightened</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=94\">stupefied</a>.</p><p><b>Special</b> You can select this feat up to three times. Each time, choose a different type of mercy and add its options to those you can choose when you cast a 2-action <i>lay on hands</i>.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=5912\">Affliction Mercy</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=6279\">Blessed Spell</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5904\">Greater Mercy</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5929\">Ultimate Mercy</a></p>"
   },
   {
    "id": 8478,
@@ -997,7 +997,7 @@
    "prerequisitesText": "Trained in Occultism or Trained in Religion",
    "prereqLinks": [],
    "fields": {},
-   "html": "<p>By right of ritual or sheer stubbornness, you have claimed rulership of the land. Claim a defined territory, such as a small section of forest or river, or a district of a larger city. Within its borders, you can cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1485\">_detect magic_</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1549\">_guidance_</a>, and <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1673\">_sigil_</a> as innate divine cantrips, and you gain a +1 circumstance bonus to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2392\">Make an Impression</a> on creatures that have the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=551\">celestial</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=600\">fiend</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=599\">fey</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=655\">monitor</a>, or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=737\">spirit</a> traits.</p><p><b>Special</b> You and your land are linked. Changes to one mirror themselves on the other—if you're depressed, gray rain and clammy mist might set in. These effects have no immediate mechanical impact, but they might give clues about problems afflicting the land.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=8479\">Sacral Monarch</a></p>"
+   "html": "<p>By right of ritual or sheer stubbornness, you have claimed rulership of the land. Claim a defined territory, such as a small section of forest or river, or a district of a larger city. Within its borders, you can cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1485\"><i>detect magic</i></a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1549\"><i>guidance</i></a>, and <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1673\"><i>sigil</i></a> as innate divine cantrips, and you gain a +1 circumstance bonus to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2392\">Make an Impression</a> on creatures that have the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=551\">celestial</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=600\">fiend</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=599\">fey</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=655\">monitor</a>, or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=737\">spirit</a> traits.</p><p><b>Special</b> You and your land are linked. Changes to one mirror themselves on the other—if you're depressed, gray rain and clammy mist might set in. These effects have no immediate mechanical impact, but they might give clues about problems afflicting the land.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=8479\">Sacral Monarch</a></p>"
   },
   {
    "id": 5898,
@@ -1015,11 +1015,11 @@
    "rarity": "common",
    "legacy": false,
    "source": "Player Core 2 pg. 95",
-   "prerequisitesHtml": "<a href=\"https://2e.aonprd.com/Spells.aspx?ID=2049\">_shields of the spirit_</a>",
+   "prerequisitesHtml": "<a href=\"https://2e.aonprd.com/Spells.aspx?ID=2049\"><i>shields of the spirit</i></a>",
    "prerequisitesText": "_shields of the spirit_",
    "prereqLinks": [],
    "fields": {},
-   "html": "<p>Those you shield can benefit from your lasting protection. You can cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2049\">_shields of the spirit_</a> using 2 actions instead of 1. If you do, you can choose one ally in your champion's aura to gain a spirit shield that accompanies it. For 1 minute, that ally gains the benefits of <i>shields of the spirit</i>, even while the ally isn't in your champion's aura and even if your shield isn't raised. If you create another companion shield, any previous one ends.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=5905\">Greater Security</a></p>"
+   "html": "<p>Those you shield can benefit from your lasting protection. You can cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2049\"><i>shields of the spirit</i></a> using 2 actions instead of 1. If you do, you can choose one ally in your champion's aura to gain a spirit shield that accompanies it. For 1 minute, that ally gains the benefits of <i>shields of the spirit</i>, even while the ally isn't in your champion's aura and even if your shield isn't raised. If you create another companion shield, any previous one ends.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=5905\">Greater Security</a></p>"
   },
   {
    "id": 1090,
@@ -1047,7 +1047,7 @@
    "fields": {
     "Access": "A character who is a member of the Knights of Lastwall has access to this option."
    },
-   "html": "<p>You can unleash burning sunlight from your sword or spear. You gain the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=558\">_sun blade_</a> devotion spell. Increase the number of Focus Points in your focus pool by 1.</p><p><b>Source</b> <a href=\"https://2e.aonprd.com/Sources.aspx?ID=12\">Character Guide</a> pg. 90</p><p>The following class feats are available to Knights of Lastwall. Those with the champion trait are champion class feats. Those with both the champion and fighter traits are both champion class feats and fighter class feats; when you take one of these feats, it loses the trait that doesn’t apply to your class.</p><p><b>Related Feats</b>: <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1087\">Everstand Stance</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1088\">Everstand Strike</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1091\">Impassable Wall Stance</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1089\">Light of Revelation</a></p>"
+   "html": "<p>You can unleash burning sunlight from your sword or spear. You gain the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=558\"><i>sun blade</i></a> devotion spell. Increase the number of Focus Points in your focus pool by 1.</p><p><b>Source</b> <a href=\"https://2e.aonprd.com/Sources.aspx?ID=12\">Character Guide</a> pg. 90</p><p>The following class feats are available to Knights of Lastwall. Those with the champion trait are champion class feats. Those with both the champion and fighter traits are both champion class feats and fighter class feats; when you take one of these feats, it loses the trait that doesn’t apply to your class.</p><p><b>Related Feats</b>: <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1087\">Everstand Stance</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1088\">Everstand Strike</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1091\">Impassable Wall Stance</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1089\">Light of Revelation</a></p>"
   },
   {
    "id": 9512,
@@ -1173,7 +1173,7 @@
    "prerequisitesText": "devotion spells; tenets of good",
    "prereqLinks": [],
    "fields": {},
-   "html": "<p>You excoriate a foe for its wrath against goodly creatures. You can cast the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=397\">_litany against wrath_</a> devotion spell. Increase the number of Focus Points in your focus pool by 1.</p>"
+   "html": "<p>You excoriate a foe for its wrath against goodly creatures. You can cast the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=397\"><i>litany against wrath</i></a> devotion spell. Increase the number of Focus Points in your focus pool by 1.</p>"
   },
   {
    "id": 5900,
@@ -1548,7 +1548,7 @@
    "rarity": "common",
    "legacy": false,
    "source": "Player Core 2 pg. 97",
-   "prerequisitesHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=5885\">Faithful Steed</a>; <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2047\">_lay on hands_</a>",
+   "prerequisitesHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=5885\">Faithful Steed</a>; <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2047\"><i>lay on hands</i></a>",
    "prerequisitesText": "Faithful Steed; _lay on hands_",
    "prereqLinks": [
     {
@@ -1558,7 +1558,7 @@
     }
    ],
    "fields": {},
-   "html": "<p>Your devotion to your mount manifests as a surge of vital energy. When you cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2047\">_lay on hands_</a> on your mount, instead of the normal amount, the spell restores 10 Hit Points, plus 10 for each heightened rank.</p>"
+   "html": "<p>Your devotion to your mount manifests as a surge of vital energy. When you cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2047\"><i>lay on hands</i></a> on your mount, instead of the normal amount, the spell restores 10 Hit Points, plus 10 for each heightened rank.</p>"
   },
   {
    "id": 1091,
@@ -1824,7 +1824,7 @@
    "prerequisitesText": "devotion spells; tenets of good",
    "prereqLinks": [],
    "fields": {},
-   "html": "<p>You rail against the sin of sloth, turning a foe’s laziness against it. You can cast the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=396\">_litany against sloth_</a> devotion spell. Increase the number of Focus Points in your focus pool by 1.</p>"
+   "html": "<p>You rail against the sin of sloth, turning a foe’s laziness against it. You can cast the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=396\"><i>litany against sloth</i></a> devotion spell. Increase the number of Focus Points in your focus pool by 1.</p>"
   },
   {
    "id": 1681,
@@ -1850,7 +1850,7 @@
    "prerequisitesText": "devotion spells; tenets of evil",
    "prereqLinks": [],
    "fields": {},
-   "html": "<p>You compel a creature to act toward its own ends rather than consider others. You can cast the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=735\">_litany of self-interest_</a> devotion spell. Increase the number of Focus Points in your focus pool by 1.</p>"
+   "html": "<p>You compel a creature to act toward its own ends rather than consider others. You can cast the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=735\"><i>litany of self-interest</i></a> devotion spell. Increase the number of Focus Points in your focus pool by 1.</p>"
   },
   {
    "id": 5909,
@@ -1872,7 +1872,7 @@
    "prerequisitesText": "blessed armament",
    "prereqLinks": [],
    "fields": {},
-   "html": "<p>Your blessed armament radiates power, further enhancing your chosen weapon. When you choose the weapon for your blessed armament during your daily preparations, add the <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2832\">_astral_</a> and <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2833\">_brilliant_</a> property runes to the list of effects you can choose from. If you're <a href=\"https://2e.aonprd.com/Traits.aspx?ID=517\">holy</a>, also add the <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2842\">_holy_</a> rune, and if you're <a href=\"https://2e.aonprd.com/Traits.aspx?ID=521\">unholy</a>, also add the <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2851\">_unholy_</a> rune.</p><p>In addition, you can change the rune you've selected for the day to a different rune from your list as a 10-minute activity that has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=561\">concentrate</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=579\">divine</a>, and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=595\">exploration</a> traits. Changing the rune doesn't restore abilities that can be used only a limited number of times, such as Holy Healing for the <i>holy</i> rune.</p>"
+   "html": "<p>Your blessed armament radiates power, further enhancing your chosen weapon. When you choose the weapon for your blessed armament during your daily preparations, add the <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2832\"><i>astral</i></a> and <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2833\"><i>brilliant</i></a> property runes to the list of effects you can choose from. If you're <a href=\"https://2e.aonprd.com/Traits.aspx?ID=517\">holy</a>, also add the <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2842\"><i>holy</i></a> rune, and if you're <a href=\"https://2e.aonprd.com/Traits.aspx?ID=521\">unholy</a>, also add the <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2851\"><i>unholy</i></a> rune.</p><p>In addition, you can change the rune you've selected for the day to a different rune from your list as a 10-minute activity that has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=561\">concentrate</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=579\">divine</a>, and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=595\">exploration</a> traits. Changing the rune doesn't restore abilities that can be used only a limited number of times, such as Holy Healing for the <i>holy</i> rune.</p>"
   },
   {
    "id": 1682,
@@ -1890,11 +1890,11 @@
    "rarity": "common",
    "legacy": true,
    "source": "Advanced Player's Guide pg. 120",
-   "prerequisitesHtml": "devotion spell (<a href=\"https://2e.aonprd.com/Spells.aspx?ID=395\">_lay on hands_</a>)",
+   "prerequisitesHtml": "devotion spell (<a href=\"https://2e.aonprd.com/Spells.aspx?ID=395\"><i>lay on hands</i></a>)",
    "prerequisitesText": "devotion spell (_lay on hands_)",
    "prereqLinks": [],
    "fields": {},
-   "html": "<p>Your healing energies create an aura of protection that defends your allies against more than just blades and arrows. An ally that recovers Hit Points from your <a href=\"https://2e.aonprd.com/Spells.aspx?ID=395\">_lay on hands_</a> gains a +1 status bonus to their saving throws until the end of their next turn.</p>"
+   "html": "<p>Your healing energies create an aura of protection that defends your allies against more than just blades and arrows. An ally that recovers Hit Points from your <a href=\"https://2e.aonprd.com/Spells.aspx?ID=395\"><i>lay on hands</i></a> gains a +1 status bonus to their saving throws until the end of their next turn.</p>"
   },
   {
    "id": 5910,
@@ -1959,7 +1959,7 @@
    "prerequisitesText": "blessed swiftness",
    "prereqLinks": [],
    "fields": {},
-   "html": "<p>You gain the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2052\">_spectral advance_</a> devotion spell, which lets you move to an enemy, bypassing hindrances.</p>"
+   "html": "<p>You gain the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2052\"><i>spectral advance</i></a> devotion spell, which lets you move to an enemy, bypassing hindrances.</p>"
   },
   {
    "id": 5912,
@@ -2005,11 +2005,11 @@
    "rarity": "common",
    "legacy": true,
    "source": "Advanced Player's Guide pg. 120",
-   "prerequisitesHtml": "devotion spell (<a href=\"https://2e.aonprd.com/Spells.aspx?ID=395\">_lay on hands_</a>)",
+   "prerequisitesHtml": "devotion spell (<a href=\"https://2e.aonprd.com/Spells.aspx?ID=395\"><i>lay on hands</i></a>)",
    "prerequisitesText": "devotion spell (_lay on hands_)",
    "prereqLinks": [],
    "fields": {},
-   "html": "<p>Your healing energies empower attacks. An ally that recovers Hit Points from your <a href=\"https://2e.aonprd.com/Spells.aspx?ID=395\">_lay on hands_</a> gains a +1 status bonus to their attack rolls and deals 1 additional spirit damage on all their Strikes until the end of their next turn. In addition, all their Strikes are holy until the end of their next turn.</p>"
+   "html": "<p>Your healing energies empower attacks. An ally that recovers Hit Points from your <a href=\"https://2e.aonprd.com/Spells.aspx?ID=395\"><i>lay on hands</i></a> gains a +1 status bonus to their attack rolls and deals 1 additional spirit damage on all their Strikes until the end of their next turn. In addition, all their Strikes are holy until the end of their next turn.</p>"
   },
   {
    "id": 5913,
@@ -2103,7 +2103,7 @@
    "prerequisitesText": "you aren't unholy",
    "prereqLinks": [],
    "fields": {},
-   "html": "<p>You can suffer so that others might live. You can cast the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2050\">_champion's sacrifice_</a> devotion spell.</p>"
+   "html": "<p>You can suffer so that others might live. You can cast the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2050\"><i>champion's sacrifice</i></a> devotion spell.</p>"
   },
   {
    "id": 5916,
@@ -2515,7 +2515,7 @@
    "prerequisitesText": "",
    "prereqLinks": [],
    "fields": {},
-   "html": "<p>You improve your exalted reaction with the benefit listed for your cause.</p><p><b>Desecration</b> While you have the benefit, you also gain a +2 status bonus to saving throws against effects created by enemies in your champion’s aura.</p><p><b>Grandeur</b> Any <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1653\">_revealing light_</a> created by your Flash of Grandeur lasts for 1 minute.</p><p><b>Iniquity</b> The damage dealt to enemies other than the triggering creatures increases by an amount equal to the damage dice of Destructive Vengeance (apply this after you halve the damage).</p><p><b>Justice</b> The penalty is –2 instead of –5.</p><p><b>Liberation</b> You and all affected allies can attempt to break free, not just the triggering ally.</p><p><b>Obedience</b> The damage dealt to creatures other than the triggering creature who refuse to drop prone increases to half the damage the triggering creature would take (roll the damage only once for all affected creatures).</p><p><b>Redemption</b> The resistance isn’t reduced.</p>"
+   "html": "<p>You improve your exalted reaction with the benefit listed for your cause.</p><p><b>Desecration</b> While you have the benefit, you also gain a +2 status bonus to saving throws against effects created by enemies in your champion’s aura.</p><p><b>Grandeur</b> Any <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1653\"><i>revealing light</i></a> created by your Flash of Grandeur lasts for 1 minute.</p><p><b>Iniquity</b> The damage dealt to enemies other than the triggering creatures increases by an amount equal to the damage dice of Destructive Vengeance (apply this after you halve the damage).</p><p><b>Justice</b> The penalty is –2 instead of –5.</p><p><b>Liberation</b> You and all affected allies can attempt to break free, not just the triggering ally.</p><p><b>Obedience</b> The damage dealt to creatures other than the triggering creature who refuse to drop prone increases to half the damage the triggering creature would take (roll the damage only once for all affected creatures).</p><p><b>Redemption</b> The resistance isn’t reduced.</p>"
   },
   {
    "id": 1688,
@@ -2569,7 +2569,7 @@
    "prerequisitesText": "tenets of evil",
    "prereqLinks": [],
    "fields": {},
-   "html": "<p>You undercut your enemy's vain moralism, opening their heart to evil. You can cast the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=734\">_litany of depravity_</a> focus spell. Increase the number of Focus Points in your focus pool by 1.</p>"
+   "html": "<p>You undercut your enemy's vain moralism, opening their heart to evil. You can cast the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=734\"><i>litany of depravity</i></a> focus spell. Increase the number of Focus Points in your focus pool by 1.</p>"
   },
   {
    "id": 254,
@@ -2591,7 +2591,7 @@
    "prerequisitesText": "tenets of good",
    "prereqLinks": [],
    "fields": {},
-   "html": "<p>You call upon righteousness to expose an evil foe’s weakness. You can cast the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=398\">_litany of righteousness_</a> devotion spell. Increase the number of Focus Points in your focus pool by 1.</p>"
+   "html": "<p>You call upon righteousness to expose an evil foe’s weakness. You can cast the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=398\"><i>litany of righteousness</i></a> devotion spell. Increase the number of Focus Points in your focus pool by 1.</p>"
   },
   {
    "id": 8479,
@@ -2623,7 +2623,7 @@
     }
    ],
    "fields": {},
-   "html": "<p>You have come into your full powers and are truly a monarch of your realm, by your own definition at least. While in your territory, you can cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1448\">_banishment_</a> and <a href=\"https://2e.aonprd.com/Spells.aspx?ID=930\">_inevitable disaster_</a> as innate divine spells, each once per day.</p>"
+   "html": "<p>You have come into your full powers and are truly a monarch of your realm, by your own definition at least. While in your territory, you can cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1448\"><i>banishment</i></a> and <a href=\"https://2e.aonprd.com/Spells.aspx?ID=930\"><i>inevitable disaster</i></a> as innate divine spells, each once per day.</p>"
   },
   {
    "id": 255,
@@ -2823,7 +2823,7 @@
    "rarity": "common",
    "legacy": false,
    "source": "Player Core 2 pg. 99",
-   "prerequisitesHtml": "<a href=\"https://2e.aonprd.com/Spells.aspx?ID=2047\">_lay on hands_</a>",
+   "prerequisitesHtml": "<a href=\"https://2e.aonprd.com/Spells.aspx?ID=2047\"><i>lay on hands</i></a>",
    "prerequisitesText": "_lay on hands_",
    "prereqLinks": [],
    "fields": {},
@@ -2908,7 +2908,7 @@
     }
    ],
    "fields": {},
-   "html": "<p>Your mercy transcends the bounds of life and death. Add ultimate mercy to the types of mercy you can provide. When you use Mercy, you can target a creature that died since your last turn to return it to life. The target returns to life with 1 Hit Point and becomes <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=99\">wounded 1</a>. You can't return the target to life if it died from <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1492\">_disintegrate_</a> or a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=571\">death</a> effect. The creature gains the other benefits of <i>lay on hands</i> after it returns to life.</p>"
+   "html": "<p>Your mercy transcends the bounds of life and death. Add ultimate mercy to the types of mercy you can provide. When you use Mercy, you can target a creature that died since your last turn to return it to life. The target returns to life with 1 Hit Point and becomes <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=99\">wounded 1</a>. You can't return the target to life if it died from <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1492\"><i>disintegrate</i></a> or a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=571\">death</a> effect. The creature gains the other benefits of <i>lay on hands</i> after it returns to life.</p>"
   },
   {
    "id": 5930,
@@ -2930,7 +2930,7 @@
    "prerequisitesText": "blessed armament",
    "prereqLinks": [],
    "fields": {},
-   "html": "<p>Add the following property runes to the list you can choose for your blessed armament: animated, <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2837\">_greater fearsome_</a>, <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2841\">_grievous_</a>, <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2843\">_keen_</a>, and <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2852\">_greater vitalizing_</a>. If you have the Radiant Armament feat, add <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2832\">_greater astral_</a> and <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2833\">_greater brilliant_</a> to the list as well. In addition, you can change the rune you've selected for the day to a different rune from your list as a single action that has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=561\">concentrate</a> and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=579\">divine</a> traits. Changing the rune doesn't restore abilities that can be used only a limited number of times.</p>"
+   "html": "<p>Add the following property runes to the list you can choose for your blessed armament: animated, <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2837\"><i>greater fearsome</i></a>, <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2841\"><i>grievous</i></a>, <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2843\"><i>keen</i></a>, and <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2852\"><i>greater vitalizing</i></a>. If you have the Radiant Armament feat, add <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2832\"><i>greater astral</i></a> and <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2833\"><i>greater brilliant</i></a> to the list as well. In addition, you can change the rune you've selected for the day to a different rune from your list as a single action that has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=561\">concentrate</a> and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=579\">divine</a> traits. Changing the rune doesn't restore abilities that can be used only a limited number of times.</p>"
   },
   {
    "id": 1161,
@@ -3155,7 +3155,7 @@
    "id": 9,
    "name": "Grandeur",
    "url": "https://2e.aonprd.com/Causes.aspx?ID=9",
-   "html": "<p>The glowing grandeur of the immaculate celestial realms inspires you, and you exhort their virtues to bring humility to the denizens of other grim worlds.</p><p><b>Edicts</b> provide a shining example for others, enjoy and share the beauty around you, keep yourself tidy and well groomed</p><p><b>Anathema</b> despoil yourself by associating with fiends and unholy force</p><h4 class=\"sub-ability\">Champion's Reaction: Flash of Grandeur <span class=\"action-icon\">5</span></h4><b>Trigger:</b> An enemy damages your ally, and both are in your champion’s aura<hr><p>Imperious divine light flashes out from you to surround your foe. The ally gains resistance to all damage against the triggering damage equal to 2 + your level. Until the end of your next turn, the attacker is affected by <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1653\">_revealing light_</a>.</p><h4>Relentless Reaction (Level 9)</h4><p>The enemy also takes <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent spirit damage</a> equal to your Charisma modifier, and it can't recover from this persistent damage while affected by the revealing light from your Flash of Grandeur.</p><h4>Exalted Reaction (Level 11)</h4><p>In addition to the enemy affected by Flash of Grandeur, each other enemy in your champion's aura is affected by the <i>revealing light</i> spell for 1 round.</p>"
+   "html": "<p>The glowing grandeur of the immaculate celestial realms inspires you, and you exhort their virtues to bring humility to the denizens of other grim worlds.</p><p><b>Edicts</b> provide a shining example for others, enjoy and share the beauty around you, keep yourself tidy and well groomed</p><p><b>Anathema</b> despoil yourself by associating with fiends and unholy force</p><h4 class=\"sub-ability\">Champion's Reaction: Flash of Grandeur <span class=\"action-icon\">5</span></h4><b>Trigger:</b> An enemy damages your ally, and both are in your champion’s aura<hr><p>Imperious divine light flashes out from you to surround your foe. The ally gains resistance to all damage against the triggering damage equal to 2 + your level. Until the end of your next turn, the attacker is affected by <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1653\"><i>revealing light</i></a>.</p><h4>Relentless Reaction (Level 9)</h4><p>The enemy also takes <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent spirit damage</a> equal to your Charisma modifier, and it can't recover from this persistent damage while affected by the revealing light from your Flash of Grandeur.</p><h4>Exalted Reaction (Level 11)</h4><p>In addition to the enemy affected by Flash of Grandeur, each other enemy in your champion's aura is affected by the <i>revealing light</i> spell for 1 round.</p>"
   },
   {
    "id": 10,
@@ -3304,7 +3304,7 @@
  ],
  "features": {
   "cause": "<p>You devote yourself to a specific cause in your deity’s name. Some causes are limited to certain sanctifications. Your cause adds to your edicts and anathema and grants you a special protective reaction called your champion’s reaction.</p><p>Causes can be found <a href=\"https://2e.aonprd.com/Causes.aspx\">here</a>.</p>",
-  "devotion": "<p>Your deity's power grants you special divine spells called devotion spells, which are a type of focus spell. Choose either <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2049\">_shields of the spirit_</a> or a spell based on your deity's divine font (<a href=\"https://2e.aonprd.com/Spells.aspx?ID=2047\">_lay on hands_</a> if your deity allows heal, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2048\">_touch of the void_</a> if your deity allows harm).</p><p>It costs 1 Focus Point to cast a focus spell. When you gain your first devotion spell, you also gain a focus pool of 1 Focus Point. You refill your focus pool during your daily preparations, and you regain 1 Focus Point by spending 10 minutes using the <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2621\">Refocus</a> activity to pray to your deity or do service toward their causes.</p><p>Your devotion spells are divine spells. Your spellcasting attribute is Charisma.</p><p><a href=\"https://2e.aonprd.com/Rules.aspx?ID=2228\">Focus spells</a> are automatically heightened to half your level rounded up. Certain feats give you more focus spells. The maximum Focus Points your focus pool can hold is equal to the number of focus spells you have, but can never be more than 3 points.</p>",
+  "devotion": "<p>Your deity's power grants you special divine spells called devotion spells, which are a type of focus spell. Choose either <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2049\"><i>shields of the spirit</i></a> or a spell based on your deity's divine font (<a href=\"https://2e.aonprd.com/Spells.aspx?ID=2047\"><i>lay on hands</i></a> if your deity allows heal, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2048\"><i>touch of the void</i></a> if your deity allows harm).</p><p>It costs 1 Focus Point to cast a focus spell. When you gain your first devotion spell, you also gain a focus pool of 1 Focus Point. You refill your focus pool during your daily preparations, and you regain 1 Focus Point by spending 10 minutes using the <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2621\">Refocus</a> activity to pray to your deity or do service toward their causes.</p><p>Your devotion spells are divine spells. Your spellcasting attribute is Charisma.</p><p><a href=\"https://2e.aonprd.com/Rules.aspx?ID=2228\">Focus spells</a> are automatically heightened to half your level rounded up. Certain feats give you more focus spells. The maximum Focus Points your focus pool can hold is equal to the number of focus spells you have, but can never be more than 3 points.</p>",
   "sanctification": "<p>Depending on your deity, their sanctification can make you <a href=\"https://2e.aonprd.com/Traits.aspx?ID=517\">holy</a> or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=521\">unholy</a>. This commits you to one side of a struggle over souls. Whether you become holy, unholy, or neither will limit your choice of causes, devotion spells, and feats.</p><p>If you “can be” holy or unholy according to your deity's sanctification entry, you make that choice, and if you “must be” holy or unholy, you gain the trait automatically. If the deity lists “none,” you can choose only options that don't require the holy or unholy trait. If you are holy or unholy and gain the opposing trait in some way, you lose the previous trait until you <i>atone</i>.</p><p>Unholy sanctification for a champion can be extremely disruptive to a typical game and should be a player character option only in appropriate adventures or campaigns where the group collectively decides to embrace them. Unholy sanctification and causes are uncommon options.</p>",
   "sanctOptions": {
    "Holy": "<p>You gain the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=517\">holy</a> trait and add that trait to any Strikes you make. You gain the edict, “Do not knowingly harm innocents or fail to prevent harm to an innocent if your direct intervention could save them” and the anathema “Commit murder.” Even if your game includes behavior outside the Pathfinder <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2265\">baseline</a>, the acts listed there are anathema to you.</p>",
@@ -3313,7 +3313,7 @@
   "blessing": "<p>Your deity blesses your service with a boon. This might come in the form of a spirit that visits you and inhabits your items or body, a mysterious divine tattoo upon your body, or the like. Choose one of the following blessings, or any other to which you have access.</p>",
   "blessingOptions": {
    "Blessed Armament": "<p>Select one weapon or <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3086\">handwraps of mighty blows</a>. You gain that armament's critical specialization effect, and you grant the armament a property rune of your choice from the following list: <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2837\">fearsome</a>, <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2840\">ghost touch</a>, <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2845\">returning</a>, <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2846\">shifting</a>, or <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2852\">vitalizing</a>. During your daily preparations, you can change the spirit to inhabit a different armament, grant a different rune, or both.<details class=\"clarification\"><details-summary> Paizo Clarification</details-summary>The rune granted by a champion's blessed armament doesn't count toward the weapon's number of property runes. Unlike many similar abilities, it can be used even if the weapon already has its <a href=\"https://2e.aonprd.com/Rules.aspx?ID=3162\">maximum number of property runes.</a></details></p>",
-   "Blessed Shield": "<p>In your hands, a shield gains the minor <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2811\">_reinforcing_</a> rune. As you go up in level, the shield gains the <i>reinforcing</i> rune of your level (lesser at 7th level, moderate at 10th level, greater at 13th level, major at 16th level, and supreme at 19th level). If your shield already has the appropriate <i>reinforcing</i> rune for your level, or if it's a <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2828\">sturdy shield</a> of the same level as the appropriate <i>reinforcing</i> rune, the shield's Hardness instead increases by 1.</p>",
+   "Blessed Shield": "<p>In your hands, a shield gains the minor <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2811\"><i>reinforcing</i></a> rune. As you go up in level, the shield gains the <i>reinforcing</i> rune of your level (lesser at 7th level, moderate at 10th level, greater at 13th level, major at 16th level, and supreme at 19th level). If your shield already has the appropriate <i>reinforcing</i> rune for your level, or if it's a <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2828\">sturdy shield</a> of the same level as the appropriate <i>reinforcing</i> rune, the shield's Hardness instead increases by 1.</p>",
    "Blessed Swiftness": "<p>You gain a +5-foot status bonus to Speed. If you're mounted, your mount gains the bonus instead. In addition, when the movement of one of your allies triggers an enemy's reaction while the ally is in your champion's aura, the ally gains a +2 status bonus to all defenses against that reaction.</p>"
   }
  }

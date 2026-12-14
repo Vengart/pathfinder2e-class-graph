@@ -1,0 +1,148 @@
+{
+  "$schema": "../../schema/labels.schema.json",
+  "langs": [
+    {
+      "id": "aon",
+      "label": "оригинал",
+      "title": "Оригинал (Archives of Nethys)",
+      "source": "Archives of Nethys",
+      "terms": {
+        "feat": "черта",
+        "feats": "черты",
+        "Feat": "Черта",
+        "Feats": "Черты",
+        "prereq": "Требования",
+        "fCommon": "только обычные (Common)",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить формы заклинаний (Spellshape)",
+        "fLegacy": "доремастерные черты (Legacy)",
+        "fUnholy": "нечестивые (Unholy)"
+      }
+    },
+    {
+      "id": "pf2ru",
+      "label": "pf2.ru",
+      "title": "Офф. перевод Hobby Games (pf2.ru)",
+      "source": "pf2.ru",
+      "terms": {
+        "feat": "черта",
+        "feats": "черты",
+        "Feat": "Черта",
+        "Feats": "Черты",
+        "prereq": "Критерии",
+        "fCommon": "только обычные",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить метамагию",
+        "fLegacy": "доремастерные черты",
+        "fUnholy": "нечестивые"
+      }
+    },
+    {
+      "id": "doc",
+      "label": "pf2e.ru",
+      "title": "Фан. перевод Юры и Дока (pf2e.ru)",
+      "source": "перевод Дока и Юры (Foundry)",
+      "terms": {
+        "feat": "способность",
+        "feats": "способности",
+        "Feat": "Способность",
+        "Feats": "Способности",
+        "prereq": "Предварительные условия",
+        "fCommon": "только обычные",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить формы заклинаний",
+        "fLegacy": "доремастерные способности",
+        "fUnholy": "нечестивые"
+      }
+    }
+  ],
+  "texts": {
+    "aon": {
+      "root": {
+        "name": "Exemplar",
+        "html": "A mortal touched by a divine spark that moves between their ikons. Ikons are chosen at 1st level (three, a fourth with Additional Ikon); epithets come at 3rd (root), 7th (dominion) and 15th level (sovereignty)."
+      },
+      "group-ikon": {
+        "name": "Ikons"
+      },
+      "group-root-epithet": {
+        "name": "Root Epithet"
+      },
+      "group-dominion-epithet": {
+        "name": "Dominion Epithet"
+      },
+      "group-sovereignty-epithet": {
+        "name": "Sovereignty Epithet"
+      },
+      "theme-spark": {
+        "name": "Divine Spark",
+        "html": "The spark itself: vows, sanctification and the epithet feats."
+      },
+      "theme-ikon": {
+        "name": "Ikon Deeds",
+        "html": "Ikon feats of the first ten levels."
+      },
+      "theme-myth": {
+        "name": "Mythic Deeds",
+        "html": "Ikon feats from 10th level on: the deeds of a demigod."
+      }
+    },
+    "pf2ru": {
+      "root": {
+        "name": "Экземпляр"
+      },
+      "group-ikon": {
+        "name": "Иконы"
+      },
+      "group-root-epithet": {
+        "name": "Корневой эпитет"
+      },
+      "group-dominion-epithet": {
+        "name": "Эпитет владычества"
+      },
+      "group-sovereignty-epithet": {
+        "name": "Эпитет суверенитета"
+      },
+      "theme-spark": {
+        "name": "Божественная искра"
+      },
+      "theme-ikon": {
+        "name": "Деяния икон"
+      },
+      "theme-myth": {
+        "name": "Мифические деяния"
+      }
+    },
+    "doc": {
+      "root": {
+        "name": "Экземпляр"
+      },
+      "group-ikon": {
+        "name": "Иконы"
+      },
+      "group-root-epithet": {
+        "name": "Корневой эпитет"
+      },
+      "group-dominion-epithet": {
+        "name": "Эпитет владычества"
+      },
+      "group-sovereignty-epithet": {
+        "name": "Эпитет суверенитета"
+      },
+      "theme-spark": {
+        "name": "Божественная искра"
+      },
+      "theme-ikon": {
+        "name": "Деяния икон"
+      },
+      "theme-myth": {
+        "name": "Мифические деяния"
+      }
+    }
+  },
+  "notes": {
+    "noRu": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys.",
+    "noDoc": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys.",
+    "ownEn": "Описание есть только в оригинале Archives of Nethys."
+  }
+}

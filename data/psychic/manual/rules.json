@@ -1,0 +1,128 @@
+{
+  "$schema": "../../schema/rules.schema.json",
+  "class": {
+    "id": "psychic",
+    "gen": "психика",
+    "featLevels": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20
+    ],
+    "maxLevel": 20
+  },
+  "aon": {
+    "classId": 68,
+    "className": "Psychic",
+    "trait": "Psychic",
+    "features": [
+      "Subconscious Mind",
+      "Psychic Spellcasting",
+      "Psi Cantrips and Amps",
+      "Unleash Psyche",
+      "Clarity of Focus",
+      "Precognitive Reflexes",
+      "Walls of Will",
+      "Personal Barrier",
+      "Fortress of Will",
+      "Infinite Mind"
+    ],
+    "subclass": {
+      "category": "conscious-mind",
+      "feature": "Conscious Mind",
+      "group": "group-conscious",
+      "prefix": "mind",
+      "prereqSuffix": " conscious mind"
+    },
+    "cards": [
+      {
+        "category": "subconscious-mind",
+        "prefix": "subconscious",
+        "group": "group-subconscious",
+        "feature": "Subconscious Mind"
+      }
+    ]
+  },
+  "themes": [
+    "theme-psyche",
+    "theme-mind",
+    "theme-spells"
+  ],
+  "themeByName": {
+    "Warp Space": "theme-psyche",
+    "Mental Balm": "theme-psyche",
+    "Homing Beacon": "theme-psyche",
+    "Inertial Barrier": "theme-psyche",
+    "Remove Presence": "theme-psyche",
+    "Whispering Steps": "theme-psyche",
+    "Shatter Space": "theme-psyche",
+    "Target of Psychic Ire": "theme-psyche",
+    "Amp Focus": "theme-psyche",
+    "Psi Burst": "theme-psyche",
+    "Psi Strikes": "theme-psyche",
+    "Violent Unleash": "theme-psyche",
+    "Psi Catastrophe": "theme-psyche",
+    "Cranial Detonation": "theme-psyche",
+    "Scour the Library": "theme-psyche",
+    "Impose Order (Psychic)": "theme-psyche",
+    "Dream Guise": "theme-psyche",
+    "Emotional Surge": "theme-psyche",
+    "Wandering Thoughts": "theme-psyche",
+    "All in your Head": "theme-psyche",
+    "Twin Psyche": "theme-psyche",
+    "Ancestral Mind": "theme-mind",
+    "Mental Buffer": "theme-mind",
+    "Psychic Rapport": "theme-mind",
+    "Counter Thought": "theme-mind",
+    "Thoughtform Summoning": "theme-mind",
+    "Astral Tether": "theme-mind",
+    "Sixth Sense": "theme-mind",
+    "Thoughtsense": "theme-mind",
+    "Brain Drain": "theme-mind",
+    "Mental Static": "theme-mind",
+    "Dark Persona's Presence": "theme-mind",
+    "No!!!": "theme-mind",
+    "Foreseen Failure": "theme-mind",
+    "Deep Roots": "theme-mind",
+    "Constant Levitation": "theme-mind",
+    "Become Thought": "theme-mind",
+    "Mind over Matter": "theme-mind",
+    "Automatic Psychic Action": "theme-mind",
+    "Cantrip Expansion": "theme-spells",
+    "Steady Spellcasting": "theme-spells",
+    "Parallel Breakthrough": "theme-spells",
+    "Strain Mind": "theme-spells",
+    "Signature Spell Expansion": "theme-spells",
+    "Conscious Spell Specialization": "theme-spells",
+    "Unlimited Potential": "theme-spells"
+  },
+  "overrides": {},
+  "prereqAlias": {},
+  "passivePrereq": [
+    "^(trained|expert|master|legendary) in "
+  ],
+  "outsideFeats": [],
+  "excludeFeats": [
+    "Irezoko Tattoo"
+  ],
+  "cardGroups": [
+    {
+      "id": "group-conscious",
+      "compact": true
+    },
+    {
+      "id": "group-subconscious",
+      "compact": true
+    }
+  ],
+  "filters": [
+    "uncommon"
+  ],
+  "legend": []
+}

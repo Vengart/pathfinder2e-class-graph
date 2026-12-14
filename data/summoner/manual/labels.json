@@ -1,0 +1,131 @@
+{
+  "$schema": "../../schema/labels.schema.json",
+  "langs": [
+    {
+      "id": "aon",
+      "label": "оригинал",
+      "title": "Оригинал (Archives of Nethys)",
+      "source": "Archives of Nethys",
+      "terms": {
+        "feat": "черта",
+        "feats": "черты",
+        "Feat": "Черта",
+        "Feats": "Черты",
+        "prereq": "Требования",
+        "fCommon": "только обычные (Common)",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить формы заклинаний (Spellshape)",
+        "fLegacy": "доремастерные черты (Legacy)",
+        "fUnholy": "нечестивые (Unholy)"
+      }
+    },
+    {
+      "id": "pf2ru",
+      "label": "pf2.ru",
+      "title": "Офф. перевод Hobby Games (pf2.ru)",
+      "source": "pf2.ru",
+      "terms": {
+        "feat": "черта",
+        "feats": "черты",
+        "Feat": "Черта",
+        "Feats": "Черты",
+        "prereq": "Критерии",
+        "fCommon": "только обычные",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить метамагию",
+        "fLegacy": "доремастерные черты",
+        "fUnholy": "нечестивые"
+      }
+    },
+    {
+      "id": "doc",
+      "label": "pf2e.ru",
+      "title": "Фан. перевод Юры и Дока (pf2e.ru)",
+      "source": "перевод Дока и Юры (Foundry)",
+      "terms": {
+        "feat": "способность",
+        "feats": "способности",
+        "Feat": "Способность",
+        "Feats": "Способности",
+        "prereq": "Предварительные условия",
+        "fCommon": "только обычные",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить формы заклинаний",
+        "fLegacy": "доремастерные способности",
+        "fUnholy": "нечестивые"
+      }
+    }
+  ],
+  "texts": {
+    "aon": {
+      "root": {
+        "name": "Summoner",
+        "html": "A spellcaster bound to an eidolon — a being from beyond that shares your life and acts in tandem with you. The eidolon is chosen at 1st level (cards above the tree). At 1st level the summoner gains an evolution feat; class feats follow at 2nd level and every even level."
+      },
+      "group-eidolon": {
+        "name": "Eidolon"
+      },
+      "theme-form": {
+        "name": "Eidolon Forms",
+        "html": "Evolutions of the eidolon's body: energy hearts, senses, wings, size and shell."
+      },
+      "theme-attack": {
+        "name": "Eidolon Attacks",
+        "html": "The eidolon in battle: claws, retorts, holds, rends and trampling."
+      },
+      "theme-tandem": {
+        "name": "Tandem & Bond",
+        "html": "Acting together: boosts, tandem strikes, swapping places and the twin eidolon."
+      },
+      "theme-magic": {
+        "name": "Magic & Summoning",
+        "html": "Spells shared with the eidolon, summoning mastery and link focus."
+      }
+    },
+    "pf2ru": {
+      "root": {
+        "name": "Призыватель"
+      },
+      "group-eidolon": {
+        "name": "Эйдолон"
+      },
+      "theme-form": {
+        "name": "Облик эйдолона"
+      },
+      "theme-attack": {
+        "name": "Атаки эйдолона"
+      },
+      "theme-tandem": {
+        "name": "Тандем и связь"
+      },
+      "theme-magic": {
+        "name": "Магия и призыв"
+      }
+    },
+    "doc": {
+      "root": {
+        "name": "Призыватель"
+      },
+      "group-eidolon": {
+        "name": "Эйдолон"
+      },
+      "theme-form": {
+        "name": "Облик эйдолона"
+      },
+      "theme-attack": {
+        "name": "Атаки эйдолона"
+      },
+      "theme-tandem": {
+        "name": "Тандем и связь"
+      },
+      "theme-magic": {
+        "name": "Магия и призыв"
+      }
+    }
+  },
+  "notes": {
+    "noRu": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys.",
+    "noDoc": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys.",
+    "ownEn": "Описание есть только в оригинале Archives of Nethys."
+  }
+}

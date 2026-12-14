@@ -51,7 +51,7 @@
  },
  "cause-9": {
   "name": "Величие",
-  "html": "<p>Вы воплощаете собой славу и великолепие небесных царств.</p><hr><p>The glowing grandeur of the immaculate celestial realms inspires you, and you exhort their virtues to bring humility to the denizens of other grim worlds.</p><p><b>Edicts</b> provide a shining example for others, enjoy and share the beauty around you, keep yourself tidy and well groomed</p><p><b>Anathema</b> despoil yourself by associating with fiends and unholy force</p><h4 class=\"sub-ability\">Champion's Reaction: Flash of Grandeur <span class=\"action-icon\">5</span></h4><b>Trigger:</b> An enemy damages your ally, and both are in your champion’s aura<hr><p>Imperious divine light flashes out from you to surround your foe. The ally gains resistance to all damage against the triggering damage equal to 2 + your level. Until the end of your next turn, the attacker is affected by <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1653\">_revealing light_</a>.</p><h4>Relentless Reaction (Level 9)</h4><p>The enemy also takes <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent spirit damage</a> equal to your Charisma modifier, and it can't recover from this persistent damage while affected by the revealing light from your Flash of Grandeur.</p><h4>Exalted Reaction (Level 11)</h4><p>In addition to the enemy affected by Flash of Grandeur, each other enemy in your champion's aura is affected by the <i>revealing light</i> spell for 1 round.</p>",
+  "html": "<p>Вы воплощаете собой славу и великолепие небесных царств.</p><hr><p>The glowing grandeur of the immaculate celestial realms inspires you, and you exhort their virtues to bring humility to the denizens of other grim worlds.</p><p><b>Edicts</b> provide a shining example for others, enjoy and share the beauty around you, keep yourself tidy and well groomed</p><p><b>Anathema</b> despoil yourself by associating with fiends and unholy force</p><h4 class=\"sub-ability\">Champion's Reaction: Flash of Grandeur <span class=\"action-icon\">5</span></h4><b>Trigger:</b> An enemy damages your ally, and both are in your champion’s aura<hr><p>Imperious divine light flashes out from you to surround your foe. The ally gains resistance to all damage against the triggering damage equal to 2 + your level. Until the end of your next turn, the attacker is affected by <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1653\"><i>revealing light</i></a>.</p><h4>Relentless Reaction (Level 9)</h4><p>The enemy also takes <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent spirit damage</a> equal to your Charisma modifier, and it can't recover from this persistent damage while affected by the revealing light from your Flash of Grandeur.</p><h4>Exalted Reaction (Level 11)</h4><p>In addition to the enemy affected by Flash of Grandeur, each other enemy in your champion's aura is affected by the <i>revealing light</i> spell for 1 round.</p>",
   "prereqText": "освящение «святое»",
   "url": "https://2e.aonprd.com/Causes.aspx?ID=9",
   "note": "В переводе Дока и Юры есть только краткое описание — полный текст из оригинала Archives of Nethys."
@@ -84,27 +84,27 @@
   "traits": [
    {
     "slug": "uncommon",
-    "name": "Uncommon"
+    "name": "Необычный"
    },
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    },
    {
     "slug": "focus",
-    "name": "Focus"
+    "name": "Фокус"
    },
    {
     "slug": "healing",
-    "name": "Healing"
+    "name": "Исцеление"
    },
    {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Воздействие"
    },
    {
     "slug": "vitality",
-    "name": "Vitality"
+    "name": "Жизненность"
    }
   ],
   "url": "https://2e.aonprd.com/Spells.aspx?ID=2047",
@@ -120,27 +120,27 @@
   "traits": [
    {
     "slug": "uncommon",
-    "name": "Uncommon"
+    "name": "Необычный"
    },
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    },
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "focus",
-    "name": "Focus"
+    "name": "Фокус"
    },
    {
     "slug": "sanctified",
-    "name": "Sanctified"
+    "name": "Освящённый"
    },
    {
     "slug": "spirit",
-    "name": "Spirit"
+    "name": "Дух"
    }
   ],
   "url": "https://2e.aonprd.com/Spells.aspx?ID=2049",
@@ -157,23 +157,23 @@
   "traits": [
    {
     "slug": "uncommon",
-    "name": "Uncommon"
+    "name": "Необычный"
    },
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    },
    {
     "slug": "focus",
-    "name": "Focus"
+    "name": "Фокус"
    },
    {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Воздействие"
    },
    {
     "slug": "void",
-    "name": "Void"
+    "name": "Пустота"
    }
   ],
   "url": "https://2e.aonprd.com/Spells.aspx?ID=2048",
@@ -239,7 +239,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5885",
@@ -252,7 +252,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5889",
@@ -265,7 +265,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5891",
@@ -277,7 +277,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5883",
@@ -290,7 +290,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5886",
@@ -303,11 +303,11 @@
   "traits": [
    {
     "slug": "uncommon",
-    "name": "Uncommon"
+    "name": "Необычный"
    },
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5890",
@@ -319,15 +319,15 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    },
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Размах"
    },
    {
     "slug": "guardian",
-    "name": "Guardian"
+    "name": "Защитник"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5882",
@@ -340,7 +340,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5881",
@@ -356,7 +356,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5884",
@@ -369,11 +369,11 @@
   "traits": [
    {
     "slug": "uncommon",
-    "name": "Uncommon"
+    "name": "Необычный"
    },
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5888",
@@ -386,7 +386,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5887",
@@ -398,11 +398,11 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    },
    {
     "slug": "cleric",
-    "name": "Cleric"
+    "name": "Жрец"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=7596",
@@ -417,7 +417,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5892",
@@ -429,7 +429,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5893",
@@ -441,11 +441,11 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    },
    {
     "slug": "oath",
-    "name": "Oath"
+    "name": "Клятва"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=7518",
@@ -458,11 +458,11 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    },
    {
     "slug": "oath",
-    "name": "Oath"
+    "name": "Клятва"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=7517",
@@ -474,11 +474,11 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    },
    {
     "slug": "oath",
-    "name": "Oath"
+    "name": "Клятва"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=7519",
@@ -491,7 +491,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5894",
@@ -504,11 +504,11 @@
   "traits": [
    {
     "slug": "uncommon",
-    "name": "Uncommon"
+    "name": "Необычный"
    },
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5895",
@@ -521,7 +521,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5898",
@@ -534,7 +534,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5896",
@@ -547,7 +547,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5897",
@@ -560,7 +560,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=7991",
@@ -573,7 +573,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5900",
@@ -588,31 +588,31 @@
   "traits": [
    {
     "slug": "barbarian",
-    "name": "Barbarian"
+    "name": "Варвар"
    },
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    },
    {
     "slug": "commander",
-    "name": "Commander"
+    "name": "Командующий"
    },
    {
     "slug": "exemplar",
-    "name": "Exemplar"
+    "name": "Герой"
    },
    {
     "slug": "guardian",
-    "name": "Guardian"
+    "name": "Защитник"
    },
    {
     "slug": "magus",
-    "name": "Magus"
+    "name": "Магус"
    },
    {
     "slug": "swashbuckler",
-    "name": "Swashbuckler"
+    "name": "Сорвиголова"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5832",
@@ -625,11 +625,11 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    },
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5899",
@@ -641,11 +641,11 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    },
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5901",
@@ -658,15 +658,15 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    },
    {
     "slug": "commander",
-    "name": "Commander"
+    "name": "Командующий"
    },
    {
     "slug": "fighter",
-    "name": "Fighter"
+    "name": "Воин"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4807",
@@ -679,11 +679,11 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    },
    {
     "slug": "fighter",
-    "name": "Fighter"
+    "name": "Воин"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4816",
@@ -696,7 +696,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5907",
@@ -709,7 +709,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5906",
@@ -722,7 +722,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5902",
@@ -735,7 +735,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5905",
@@ -748,7 +748,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5903",
@@ -761,7 +761,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5904",
@@ -774,7 +774,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=7521",
@@ -787,11 +787,11 @@
   "traits": [
    {
     "slug": "uncommon",
-    "name": "Uncommon"
+    "name": "Необычный"
    },
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=7520",
@@ -807,11 +807,11 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    },
    {
     "slug": "magical",
-    "name": "Magical"
+    "name": "Магический"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=7992",
@@ -824,7 +824,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5908",
@@ -837,19 +837,19 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    },
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "divine",
-    "name": "Divine"
+    "name": "Сакральный"
    },
    {
     "slug": "teleportation",
-    "name": "Teleportation"
+    "name": "Телепортация"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5911",
@@ -862,7 +862,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5909",
@@ -879,7 +879,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5910",
@@ -892,7 +892,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5913",
@@ -908,11 +908,11 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    },
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Размах"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5914",
@@ -925,11 +925,11 @@
   "traits": [
    {
     "slug": "uncommon",
-    "name": "Uncommon"
+    "name": "Необычный"
    },
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=7523",
@@ -944,7 +944,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5917",
@@ -957,7 +957,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5912",
@@ -973,11 +973,11 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    },
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Размах"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=7993",
@@ -994,7 +994,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=7522",
@@ -1007,7 +1007,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5915",
@@ -1020,7 +1020,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5916",
@@ -1036,7 +1036,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5918",
@@ -1049,7 +1049,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5920",
@@ -1062,7 +1062,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5921",
@@ -1075,7 +1075,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5919",
@@ -1087,7 +1087,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5922",
@@ -1100,7 +1100,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=7524",
@@ -1113,7 +1113,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5925",
@@ -1126,7 +1126,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5924",
@@ -1139,7 +1139,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5923",
@@ -1152,7 +1152,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5926",
@@ -1165,7 +1165,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5927",
@@ -1178,7 +1178,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5928",
@@ -1191,7 +1191,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5929",
@@ -1208,7 +1208,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=7527",
@@ -1221,11 +1221,11 @@
   "traits": [
    {
     "slug": "uncommon",
-    "name": "Uncommon"
+    "name": "Необычный"
    },
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=7526",
@@ -1238,7 +1238,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=7525",
@@ -1250,7 +1250,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5931",
@@ -1263,7 +1263,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5930",
@@ -1276,7 +1276,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5933",
@@ -1289,7 +1289,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5932",
@@ -1304,15 +1304,15 @@
   "traits": [
    {
     "slug": "uncommon",
-    "name": "Uncommon"
+    "name": "Необычный"
    },
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    },
    {
     "slug": "fighter",
-    "name": "Fighter"
+    "name": "Воин"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3622",
@@ -1327,19 +1327,19 @@
   "traits": [
    {
     "slug": "uncommon",
-    "name": "Uncommon"
+    "name": "Необычный"
    },
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    },
    {
     "slug": "fighter",
-    "name": "Fighter"
+    "name": "Воин"
    },
    {
     "slug": "stance",
-    "name": "Stance"
+    "name": "Стойка"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=1087",
@@ -1351,15 +1351,15 @@
   "traits": [
    {
     "slug": "uncommon",
-    "name": "Uncommon"
+    "name": "Необычный"
    },
    {
     "slug": "bard",
-    "name": "Bard"
+    "name": "Бард"
    },
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3624",
@@ -1374,15 +1374,15 @@
   "traits": [
    {
     "slug": "uncommon",
-    "name": "Uncommon"
+    "name": "Необычный"
    },
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    },
    {
     "slug": "fighter",
-    "name": "Fighter"
+    "name": "Воин"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3623",
@@ -1394,15 +1394,15 @@
   "traits": [
    {
     "slug": "uncommon",
-    "name": "Uncommon"
+    "name": "Необычный"
    },
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    },
    {
     "slug": "cleric",
-    "name": "Cleric"
+    "name": "Жрец"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3625",
@@ -1417,23 +1417,23 @@
   "traits": [
    {
     "slug": "uncommon",
-    "name": "Uncommon"
+    "name": "Необычный"
    },
    {
     "slug": "bard",
-    "name": "Bard"
+    "name": "Бард"
    },
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    },
    {
     "slug": "emotion",
-    "name": "Emotion"
+    "name": "Эмоция"
    },
    {
     "slug": "mental",
-    "name": "Mental"
+    "name": "Ментальный"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3629",
@@ -1445,15 +1445,15 @@
   "traits": [
    {
     "slug": "uncommon",
-    "name": "Uncommon"
+    "name": "Необычный"
    },
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    },
    {
     "slug": "fighter",
-    "name": "Fighter"
+    "name": "Воин"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3630",
@@ -1466,15 +1466,15 @@
   "traits": [
    {
     "slug": "rare",
-    "name": "Rare"
+    "name": "Редкий"
    },
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    },
    {
     "slug": "oracle",
-    "name": "Oracle"
+    "name": "Оракул"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=8478",
@@ -1486,11 +1486,11 @@
   "traits": [
    {
     "slug": "uncommon",
-    "name": "Uncommon"
+    "name": "Необычный"
    },
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=1089",
@@ -1505,11 +1505,11 @@
   "traits": [
    {
     "slug": "uncommon",
-    "name": "Uncommon"
+    "name": "Необычный"
    },
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=1090",
@@ -1522,7 +1522,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=1671",
@@ -1538,19 +1538,19 @@
   "traits": [
    {
     "slug": "uncommon",
-    "name": "Uncommon"
+    "name": "Необычный"
    },
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    },
    {
     "slug": "fighter",
-    "name": "Fighter"
+    "name": "Воин"
    },
    {
     "slug": "press",
-    "name": "Press"
+    "name": "Натиск"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=1088",
@@ -1567,23 +1567,23 @@
   "traits": [
    {
     "slug": "uncommon",
-    "name": "Uncommon"
+    "name": "Необычный"
    },
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    },
    {
     "slug": "commander",
-    "name": "Commander"
+    "name": "Командующий"
    },
    {
     "slug": "druid",
-    "name": "Druid"
+    "name": "Друид"
    },
    {
     "slug": "ranger",
-    "name": "Ranger"
+    "name": "Рейнджер"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9512",
@@ -1601,23 +1601,23 @@
   "traits": [
    {
     "slug": "uncommon",
-    "name": "Uncommon"
+    "name": "Необычный"
    },
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    },
    {
     "slug": "commander",
-    "name": "Commander"
+    "name": "Командующий"
    },
    {
     "slug": "druid",
-    "name": "Druid"
+    "name": "Друид"
    },
    {
     "slug": "ranger",
-    "name": "Ranger"
+    "name": "Рейнджер"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9513",
@@ -1633,15 +1633,15 @@
   "traits": [
    {
     "slug": "uncommon",
-    "name": "Uncommon"
+    "name": "Необычный"
    },
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    },
    {
     "slug": "fighter",
-    "name": "Fighter"
+    "name": "Воин"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3634",
@@ -1656,7 +1656,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=1678",
@@ -1669,19 +1669,19 @@
   "traits": [
    {
     "slug": "uncommon",
-    "name": "Uncommon"
+    "name": "Необычный"
    },
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    },
    {
     "slug": "fighter",
-    "name": "Fighter"
+    "name": "Воин"
    },
    {
     "slug": "stance",
-    "name": "Stance"
+    "name": "Стойка"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=1091",
@@ -1694,7 +1694,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=1682",
@@ -1707,31 +1707,31 @@
   "traits": [
    {
     "slug": "uncommon",
-    "name": "Uncommon"
+    "name": "Необычный"
    },
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    },
    {
     "slug": "cleric",
-    "name": "Cleric"
+    "name": "Жрец"
    },
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "divine",
-    "name": "Divine"
+    "name": "Сакральный"
    },
    {
     "slug": "evocation",
-    "name": "Evocation"
+    "name": "Эвокация"
    },
    {
     "slug": "light",
-    "name": "Light"
+    "name": "Свет"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3639",
@@ -1744,7 +1744,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=248",
@@ -1756,15 +1756,15 @@
   "traits": [
    {
     "slug": "uncommon",
-    "name": "Uncommon"
+    "name": "Необычный"
    },
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    },
    {
     "slug": "druid",
-    "name": "Druid"
+    "name": "Друид"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3641",
@@ -1777,7 +1777,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=247",
@@ -1790,7 +1790,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=1683",
@@ -1805,15 +1805,15 @@
   "traits": [
    {
     "slug": "uncommon",
-    "name": "Uncommon"
+    "name": "Необычный"
    },
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    },
    {
     "slug": "cleric",
-    "name": "Cleric"
+    "name": "Жрец"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3640",
@@ -1826,7 +1826,7 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=1688",
@@ -1839,11 +1839,11 @@
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    },
    {
     "slug": "oracle",
-    "name": "Oracle"
+    "name": "Оракул"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=8479",
@@ -1859,19 +1859,19 @@
   "traits": [
    {
     "slug": "uncommon",
-    "name": "Uncommon"
+    "name": "Необычный"
    },
    {
     "slug": "abjuration",
-    "name": "Abjuration"
+    "name": "Преграждение"
    },
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    },
    {
     "slug": "divine",
-    "name": "Divine"
+    "name": "Сакральный"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=2747",
@@ -1887,11 +1887,11 @@
   "traits": [
    {
     "slug": "uncommon",
-    "name": "Uncommon"
+    "name": "Необычный"
    },
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Чемпион"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=1242",

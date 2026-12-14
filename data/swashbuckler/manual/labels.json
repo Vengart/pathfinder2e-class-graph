@@ -1,0 +1,131 @@
+{
+  "$schema": "../../schema/labels.schema.json",
+  "langs": [
+    {
+      "id": "aon",
+      "label": "оригинал",
+      "title": "Оригинал (Archives of Nethys)",
+      "source": "Archives of Nethys",
+      "terms": {
+        "feat": "черта",
+        "feats": "черты",
+        "Feat": "Черта",
+        "Feats": "Черты",
+        "prereq": "Требования",
+        "fCommon": "только обычные (Common)",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить формы заклинаний (Spellshape)",
+        "fLegacy": "доремастерные черты (Legacy)",
+        "fUnholy": "нечестивые (Unholy)"
+      }
+    },
+    {
+      "id": "pf2ru",
+      "label": "pf2.ru",
+      "title": "Офф. перевод Hobby Games (pf2.ru)",
+      "source": "pf2.ru",
+      "terms": {
+        "feat": "черта",
+        "feats": "черты",
+        "Feat": "Черта",
+        "Feats": "Черты",
+        "prereq": "Критерии",
+        "fCommon": "только обычные",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить метамагию",
+        "fLegacy": "доремастерные черты",
+        "fUnholy": "нечестивые"
+      }
+    },
+    {
+      "id": "doc",
+      "label": "pf2e.ru",
+      "title": "Фан. перевод Юры и Дока (pf2e.ru)",
+      "source": "перевод Дока и Юры (Foundry)",
+      "terms": {
+        "feat": "способность",
+        "feats": "способности",
+        "Feat": "Способность",
+        "Feats": "Способности",
+        "prereq": "Предварительные условия",
+        "fCommon": "только обычные",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить формы заклинаний",
+        "fLegacy": "доремастерные способности",
+        "fUnholy": "нечестивые"
+      }
+    }
+  ],
+  "texts": {
+    "aon": {
+      "root": {
+        "name": "Swashbuckler",
+        "html": "A daring duelist who gains panache through bold deeds and spends it on spectacular finishers. The style is chosen at 1st level (cards above the tree)."
+      },
+      "group-style": {
+        "name": "Style"
+      },
+      "theme-finisher": {
+        "name": "Finishers",
+        "html": "Spending panache on finishers: bleeding, stunning, dual and perfect — up to the lethal finisher."
+      },
+      "theme-parry": {
+        "name": "Parries & Luck",
+        "html": "Parries, ripostes, bucklers and the swashbuckler's charmed life."
+      },
+      "theme-bravado": {
+        "name": "Bravado & Tricks",
+        "html": "Taunts, feints, flair and dirty tricks — winning panache through style."
+      },
+      "theme-acrobat": {
+        "name": "Acrobatics & Dance",
+        "html": "Rolls, leaps, tumbles and dances across the battlefield."
+      }
+    },
+    "pf2ru": {
+      "root": {
+        "name": "Сорвиголова"
+      },
+      "group-style": {
+        "name": "Стиль"
+      },
+      "theme-finisher": {
+        "name": "Добивания"
+      },
+      "theme-parry": {
+        "name": "Парирования и удача"
+      },
+      "theme-bravado": {
+        "name": "Бравада и трюки"
+      },
+      "theme-acrobat": {
+        "name": "Акробатика и танец"
+      }
+    },
+    "doc": {
+      "root": {
+        "name": "Сорвиголова"
+      },
+      "group-style": {
+        "name": "Стиль"
+      },
+      "theme-finisher": {
+        "name": "Добивания"
+      },
+      "theme-parry": {
+        "name": "Парирования и удача"
+      },
+      "theme-bravado": {
+        "name": "Бравада и трюки"
+      },
+      "theme-acrobat": {
+        "name": "Акробатика и танец"
+      }
+    }
+  },
+  "notes": {
+    "noRu": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys.",
+    "noDoc": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys.",
+    "ownEn": "Описание есть только в оригинале Archives of Nethys."
+  }
+}

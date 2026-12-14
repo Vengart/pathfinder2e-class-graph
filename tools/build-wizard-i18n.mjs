@@ -47,10 +47,15 @@ export async function wizardTranslations(graph, labels) {
         } else if (n.kind === 'option') {
             const list = n.group === 'group-school' ? 'schools' : 'theses';
             const r = ru[list][n.name];
-            const dName = doc[list]?.[n.name];
+            // в переводе: строка — только название; { name, html } — название и описание
+            const dEntry = doc[list]?.[n.name];
+            const dName = typeof dEntry === 'string' ? dEntry : dEntry?.name;
             if (r) out.pf2ru[n.id] = { name: r.name, short: r.name.replace(/^Школа\s+(магии\s+)?/, '').replace(/^./, (c) => c.toUpperCase()), html: r.html, url: r.url };
             else out.pf2ru[n.id] = { note: NOTE.noRuText.replace('этой черты', 'этого варианта') };
-            if (dName) {
+            if (dEntry?.html) {
+                out.doc[n.id] = { name: dName, short: dName.replace(/^(Школа|Учение)s+/, '').replace(/^./, (c) => c.toUpperCase()), html: dEntry.html, note: null };
+                stats.doc.own++;
+            } else if (dName) {
                 // в переводе Дока и Юры есть только название — описание остаётся оригиналом AoN
                 out.doc[n.id] = {
                     name: dName,

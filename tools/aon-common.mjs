@@ -43,7 +43,7 @@ export function inline(s) {
         .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, t, u) => `<a href="${u.startsWith('/') ? SITE + u : u}">${t}</a>`)
         .replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>')
         .replace(/(^|[\s(])\*([^*\s][^*]*?)\*(?=[\s.,;:)]|$)/g, '$1<i>$2</i>')
-        .replace(/(^|[\s(])_([^_\s][^_]*?)_(?=[\s.,;:)]|$)/g, '$1<i>$2</i>');
+        .replace(/(^|[\s(>])_([^_\s][^_]*?)_(?=[\s.,;:)<]|$)/g, '$1<i>$2</i>');
 }
 
 export function aonToHtml(md) {

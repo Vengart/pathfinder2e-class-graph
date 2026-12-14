@@ -1,0 +1,141 @@
+{
+  "$schema": "../../schema/labels.schema.json",
+  "langs": [
+    {
+      "id": "aon",
+      "label": "оригинал",
+      "title": "Оригинал (Archives of Nethys)",
+      "source": "Archives of Nethys",
+      "terms": {
+        "feat": "черта",
+        "feats": "черты",
+        "Feat": "Черта",
+        "Feats": "Черты",
+        "prereq": "Требования",
+        "fCommon": "только обычные (Common)",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить формы заклинаний (Spellshape)",
+        "fLegacy": "доремастерные черты (Legacy)",
+        "fUnholy": "нечестивые (Unholy)"
+      }
+    },
+    {
+      "id": "pf2ru",
+      "label": "pf2.ru",
+      "title": "Офф. перевод Hobby Games (pf2.ru)",
+      "source": "pf2.ru",
+      "terms": {
+        "feat": "черта",
+        "feats": "черты",
+        "Feat": "Черта",
+        "Feats": "Черты",
+        "prereq": "Критерии",
+        "fCommon": "только обычные",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить метамагию",
+        "fLegacy": "доремастерные черты",
+        "fUnholy": "нечестивые"
+      }
+    },
+    {
+      "id": "doc",
+      "label": "pf2e.ru",
+      "title": "Фан. перевод Юры и Дока (pf2e.ru)",
+      "source": "перевод Дока и Юры (Foundry)",
+      "terms": {
+        "feat": "способность",
+        "feats": "способности",
+        "Feat": "Способность",
+        "Feats": "Способности",
+        "prereq": "Предварительные условия",
+        "fCommon": "только обычные",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить формы заклинаний",
+        "fLegacy": "доремастерные способности",
+        "fUnholy": "нечестивые"
+      }
+    }
+  ],
+  "texts": {
+    "aon": {
+      "root": {
+        "name": "Alchemist",
+        "html": "A master of alchemy who brews bombs, elixirs, mutagens and poisons each day and in the heat of battle. The research field is chosen at 1st level (cards above the tree); some feats require a particular field."
+      },
+      "group-field": {
+        "name": "Research Field"
+      },
+      "theme-bomb": {
+        "name": "Bombs",
+        "html": "Alchemical bombs: thrown far and fast, splashing, sticking, debilitating — up to the mega bomb."
+      },
+      "theme-elixir": {
+        "name": "Elixirs",
+        "html": "Healing and invigorating elixirs, combined, extended and made eternal."
+      },
+      "theme-mutagen": {
+        "name": "Mutagens",
+        "html": "Mutagens that warp the body: regurgitated, blazing, persistent and perfect."
+      },
+      "theme-poison": {
+        "name": "Poisons",
+        "html": "Blowguns and coated blades: sticky, pinpoint and doubled poisons."
+      },
+      "theme-craft": {
+        "name": "Alchemical Craft",
+        "html": "The craft itself: efficient alchemy, admixtures, the alchemical familiar and the philosopher's stone."
+      }
+    },
+    "pf2ru": {
+      "root": {
+        "name": "Алхимик"
+      },
+      "group-field": {
+        "name": "Область исследований"
+      },
+      "theme-bomb": {
+        "name": "Бомбы"
+      },
+      "theme-elixir": {
+        "name": "Эликсиры"
+      },
+      "theme-mutagen": {
+        "name": "Мутагены"
+      },
+      "theme-poison": {
+        "name": "Яды"
+      },
+      "theme-craft": {
+        "name": "Алхимическое ремесло"
+      }
+    },
+    "doc": {
+      "root": {
+        "name": "Алхимик"
+      },
+      "group-field": {
+        "name": "Область исследований"
+      },
+      "theme-bomb": {
+        "name": "Бомбы"
+      },
+      "theme-elixir": {
+        "name": "Эликсиры"
+      },
+      "theme-mutagen": {
+        "name": "Мутагены"
+      },
+      "theme-poison": {
+        "name": "Яды"
+      },
+      "theme-craft": {
+        "name": "Алхимическое ремесло"
+      }
+    }
+  },
+  "notes": {
+    "noRu": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys.",
+    "noDoc": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys.",
+    "ownEn": "Описание есть только в оригинале Archives of Nethys."
+  }
+}

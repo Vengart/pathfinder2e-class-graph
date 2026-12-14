@@ -1,0 +1,190 @@
+{
+  "$schema": "../../schema/labels.schema.json",
+  "langs": [
+    {
+      "id": "aon",
+      "label": "оригинал",
+      "title": "Оригинал (Archives of Nethys)",
+      "source": "Archives of Nethys",
+      "terms": {
+        "feat": "черта",
+        "feats": "черты",
+        "Feat": "Черта",
+        "Feats": "Черты",
+        "prereq": "Требования",
+        "fCommon": "только обычные (Common)",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить формы заклинаний (Spellshape)",
+        "fLegacy": "доремастерные черты (Legacy)",
+        "fUnholy": "нечестивые (Unholy)"
+      }
+    },
+    {
+      "id": "pf2ru",
+      "label": "pf2.ru",
+      "title": "Офф. перевод Hobby Games (pf2.ru)",
+      "source": "pf2.ru",
+      "terms": {
+        "feat": "черта",
+        "feats": "черты",
+        "Feat": "Черта",
+        "Feats": "Черты",
+        "prereq": "Критерии",
+        "fCommon": "только обычные",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить метамагию",
+        "fLegacy": "доремастерные черты",
+        "fUnholy": "нечестивые"
+      }
+    },
+    {
+      "id": "doc",
+      "label": "pf2e.ru",
+      "title": "Фан. перевод Юры и Дока (pf2e.ru)",
+      "source": "перевод Дока и Юры (Foundry)",
+      "terms": {
+        "feat": "способность",
+        "feats": "способности",
+        "Feat": "Способность",
+        "Feats": "Способности",
+        "prereq": "Предварительные условия",
+        "fCommon": "только обычные",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить формы заклинаний",
+        "fLegacy": "доремастерные способности",
+        "fUnholy": "нечестивые"
+      }
+    }
+  ],
+  "texts": {
+    "aon": {
+      "root": {
+        "name": "Druid",
+        "html": "A primal spellcaster bound to nature: prepared primal spells, wild shape forms, companions and the power of a druidic order. The order (chosen at 1st level, cards above the tree) grants an order spell and opens order feats."
+      },
+      "group-order": {
+        "name": "Druidic Order"
+      },
+      "theme-shapes": {
+        "name": "Untamed Forms",
+        "html": "Untamed Form and the battle forms it unlocks: animals, insects, elementals, plants, dragons and monsters."
+      },
+      "theme-transform": {
+        "name": "Transformations",
+        "html": "Spellshapes and instincts for transformed druids: toppling, misty, healing, explosive and towering transformations."
+      },
+      "theme-companion": {
+        "name": "Companions",
+        "html": "Animal companions, steeds and leshy familiars."
+      },
+      "theme-leaf": {
+        "name": "Leaf & Growth",
+        "html": "Plants answer the druid: verdant weapons, briars, garlands, oak skin and fungal growth."
+      },
+      "theme-storm": {
+        "name": "Storm",
+        "html": "Wind, thunder and snow of the storm order."
+      },
+      "theme-elements": {
+        "name": "Flame, Stone & Wave",
+        "html": "Elemental orders: fiery lungs, steadying stone, shore steps and elemental spells."
+      },
+      "theme-spellshape": {
+        "name": "Spellshapes",
+        "html": "Shaping primal spells: widened, extended, cryptic, current and sown spells."
+      },
+      "theme-primal": {
+        "name": "Primal Magic",
+        "html": "Order magic, summoning and the great primal powers of the hierophant."
+      },
+      "theme-wild": {
+        "name": "Wilderness",
+        "html": "Survival and the eerie side of nature: hidden presence, uncanny traces and the wandering oasis."
+      },
+      "group-voice": {
+        "name": "Voice of Nature"
+      }
+    },
+    "pf2ru": {
+      "root": {
+        "name": "Друид"
+      },
+      "group-order": {
+        "name": "Друидский орден"
+      },
+      "theme-shapes": {
+        "name": "Дикие облики"
+      },
+      "theme-transform": {
+        "name": "Превращения"
+      },
+      "theme-companion": {
+        "name": "Спутники"
+      },
+      "theme-leaf": {
+        "name": "Лист и рост"
+      },
+      "theme-storm": {
+        "name": "Буря"
+      },
+      "theme-elements": {
+        "name": "Пламя, камень и волна"
+      },
+      "theme-spellshape": {
+        "name": "Модификации чар"
+      },
+      "theme-primal": {
+        "name": "Первобытная магия"
+      },
+      "theme-wild": {
+        "name": "Дикая глушь"
+      },
+      "group-voice": {
+        "name": "Голос природы"
+      }
+    },
+    "doc": {
+      "root": {
+        "name": "Друид"
+      },
+      "group-order": {
+        "name": "Друидский орден"
+      },
+      "theme-shapes": {
+        "name": "Дикие облики"
+      },
+      "theme-transform": {
+        "name": "Превращения"
+      },
+      "theme-companion": {
+        "name": "Спутники"
+      },
+      "theme-leaf": {
+        "name": "Лист и рост"
+      },
+      "theme-storm": {
+        "name": "Буря"
+      },
+      "theme-elements": {
+        "name": "Пламя, камень и волна"
+      },
+      "theme-spellshape": {
+        "name": "Модификации чар"
+      },
+      "theme-primal": {
+        "name": "Первобытная магия"
+      },
+      "theme-wild": {
+        "name": "Дикая глушь"
+      },
+      "group-voice": {
+        "name": "Голос природы"
+      }
+    }
+  },
+  "notes": {
+    "noRu": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys.",
+    "noDoc": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys.",
+    "ownEn": "Описание есть только в оригинале Archives of Nethys."
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "$schema": "../../schema/labels.schema.json",
+  "langs": [
+    {
+      "id": "aon",
+      "label": "оригинал",
+      "title": "Оригинал (Archives of Nethys)",
+      "source": "Archives of Nethys",
+      "terms": {
+        "feat": "черта",
+        "feats": "черты",
+        "Feat": "Черта",
+        "Feats": "Черты",
+        "prereq": "Требования",
+        "fCommon": "только обычные (Common)",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить формы заклинаний (Spellshape)",
+        "fLegacy": "доремастерные черты (Legacy)",
+        "fUnholy": "нечестивые (Unholy)"
+      }
+    },
+    {
+      "id": "pf2ru",
+      "label": "pf2.ru",
+      "title": "Офф. перевод Hobby Games (pf2.ru)",
+      "source": "pf2.ru",
+      "terms": {
+        "feat": "черта",
+        "feats": "черты",
+        "Feat": "Черта",
+        "Feats": "Черты",
+        "prereq": "Критерии",
+        "fCommon": "только обычные",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить метамагию",
+        "fLegacy": "доремастерные черты",
+        "fUnholy": "нечестивые"
+      }
+    },
+    {
+      "id": "doc",
+      "label": "pf2e.ru",
+      "title": "Фан. перевод Юры и Дока (pf2e.ru)",
+      "source": "перевод Дока и Юры (Foundry)",
+      "terms": {
+        "feat": "способность",
+        "feats": "способности",
+        "Feat": "Способность",
+        "Feats": "Способности",
+        "prereq": "Предварительные условия",
+        "fCommon": "только обычные",
+        "fAvail": "только доступные",
+        "fSpellshape": "выделить формы заклинаний",
+        "fLegacy": "доремастерные способности",
+        "fUnholy": "нечестивые"
+      }
+    }
+  ],
+  "texts": {
+    "aon": {
+      "root": {
+        "name": "Rogue",
+        "html": "A cunning specialist: sneak attacks against off-guard foes, more skill feats than anyone, and a racket — mastermind, ruffian, scoundrel, thief and others. The racket is chosen at 1st level (cards above the tree) and opens racket feats."
+      },
+      "group-racket": {
+        "name": "Rogue's Racket"
+      },
+      "group-trickster": {
+        "name": "Eldritch Trickster: Tradition"
+      },
+      "theme-mobility": {
+        "name": "Evasion & Mobility",
+        "html": "Dodging, rolling, tumbling and impossible leaps."
+      },
+      "theme-stealth": {
+        "name": "Shadows & Ambush",
+        "html": "Striking unseen: ambushes, backstabs, tactical entries and the hidden paragon."
+      },
+      "theme-sneak": {
+        "name": "Sneak Attack",
+        "html": "Precision damage against off-guard foes: ganging up, twisting the knife, sly and impossible strikes."
+      },
+      "theme-debil": {
+        "name": "Debilitations",
+        "html": "Debilitating Strike and the racket-specific debilitations it unlocks."
+      },
+      "theme-feint": {
+        "name": "Feints & Distractions",
+        "html": "Misdirection: feints, gambits, openings and perfect distractions."
+      },
+      "theme-brute": {
+        "name": "Brute Force",
+        "html": "The ruffian way: beatings, stomps, knockdowns, threats and grapples."
+      },
+      "theme-thief": {
+        "name": "Thievery",
+        "html": "Light fingers: mugging, disarming, swiping, quick draws and impossible purchases."
+      },
+      "theme-tools": {
+        "name": "Traps & Poisons",
+        "html": "Finding and delaying traps, sabotage and poisoned weapons."
+      },
+      "theme-ranged": {
+        "name": "Throws & Ricochets",
+        "html": "Thrown and ranged attacks: far throws, bullseyes and ricochets."
+      },
+      "theme-magic": {
+        "name": "Rogue Magic",
+        "html": "A little stolen magic: minor and loaned spells, stolen spells and dispelling slices."
+      }
+    },
+    "pf2ru": {
+      "root": {
+        "name": "Плут"
+      },
+      "group-racket": {
+        "name": "Рэкет"
+      },
+      "group-trickster": {
+        "name": "Традиция трикстера"
+      },
+      "theme-mobility": {
+        "name": "Уклонение и ловкость"
+      },
+      "theme-stealth": {
+        "name": "Тени и засада"
+      },
+      "theme-sneak": {
+        "name": "Скрытая атака"
+      },
+      "theme-debil": {
+        "name": "Ослабляющие удары"
+      },
+      "theme-feint": {
+        "name": "Финты и отвлечение"
+      },
+      "theme-brute": {
+        "name": "Грубая сила"
+      },
+      "theme-thief": {
+        "name": "Воровство"
+      },
+      "theme-tools": {
+        "name": "Ловушки и яды"
+      },
+      "theme-ranged": {
+        "name": "Метание и рикошет"
+      },
+      "theme-magic": {
+        "name": "Магия плута"
+      }
+    },
+    "doc": {
+      "root": {
+        "name": "Плут"
+      },
+      "group-racket": {
+        "name": "Рэкет"
+      },
+      "group-trickster": {
+        "name": "Традиция трикстера"
+      },
+      "theme-mobility": {
+        "name": "Уклонение и ловкость"
+      },
+      "theme-stealth": {
+        "name": "Тени и засада"
+      },
+      "theme-sneak": {
+        "name": "Скрытая атака"
+      },
+      "theme-debil": {
+        "name": "Ослабляющие удары"
+      },
+      "theme-feint": {
+        "name": "Финты и отвлечение"
+      },
+      "theme-brute": {
+        "name": "Грубая сила"
+      },
+      "theme-thief": {
+        "name": "Воровство"
+      },
+      "theme-tools": {
+        "name": "Ловушки и яды"
+      },
+      "theme-ranged": {
+        "name": "Метание и рикошет"
+      },
+      "theme-magic": {
+        "name": "Магия плута"
+      }
+    }
+  },
+  "notes": {
+    "noRu": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys.",
+    "noDoc": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys.",
+    "ownEn": "Описание есть только в оригинале Archives of Nethys."
+  }
+}

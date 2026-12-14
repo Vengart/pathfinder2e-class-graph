@@ -66,11 +66,11 @@
                 <h2 class="sec-head"><button type="button" class="sec-toggle" data-sec="search" aria-expanded="true"><span>Поиск и фильтры</span><span class="nav-sign" aria-hidden="true"></span></button></h2>
                 <input id="search" type="search" placeholder="Название черты…" autocomplete="off">
                 <div class="filters">
-                    <label data-filter="uncommon"><input type="checkbox" id="f-common"> только обычные</label>
-                    <label data-filter="unholy"><input type="checkbox" id="f-unholy" checked> нечестивые</label>
-                    <label><input type="checkbox" id="f-avail"> только доступные</label>
-                    <label data-filter="spellshape"><input type="checkbox" id="f-spellshape"> выделить формы заклинаний</label>
-                    <label data-filter="legacy"><input type="checkbox" id="f-legacy"> доремастерные черты</label>
+                    <label data-filter="uncommon"><input type="checkbox" id="f-common"> <span data-term="fCommon">только обычные</span></label>
+                    <label data-filter="unholy"><input type="checkbox" id="f-unholy" checked> <span data-term="fUnholy">нечестивые</span></label>
+                    <label><input type="checkbox" id="f-avail"> <span data-term="fAvail">только доступные</span></label>
+                    <label data-filter="spellshape"><input type="checkbox" id="f-spellshape"> <span data-term="fSpellshape">выделить формы заклинаний</span></label>
+                    <label data-filter="legacy"><input type="checkbox" id="f-legacy"> <span data-term="fLegacy">доремастерные черты</span></label>
                 </div>
             </section>
         </div>
@@ -88,9 +88,9 @@
     <!-- Подтверждение: доремастерная ветка (meta.legacyThemes) -->
     <dialog id="legacy-dialog" class="frame">
         <form method="dialog">
-            <h3>Доремастерные черты</h3>
-            <p>Ветка «<span id="legacy-dialog-branch"></span>» собрана из черт, изданных до ремастера (Legacy). В текущих правилах их не убрали, но они могут не сочетаться с правилами ремастера — согласуйте их с мастером.</p>
-            <p class="muted small">Разрешение запоминается; отключить его можно галочкой «доремастерные черты» в фильтрах.</p>
+            <h3 id="legacy-dialog-title">Доремастерные черты</h3>
+            <p>Ветка «<span id="legacy-dialog-branch"></span>» собрана из <span id="legacy-dialog-what">черт</span>, изданных до ремастера (Legacy). В текущих правилах их не убрали, но они могут не сочетаться с правилами ремастера — согласуйте их с мастером.</p>
+            <p class="muted small">Разрешение запоминается; отключить его можно галочкой «<span id="legacy-dialog-filter">доремастерные черты</span>» в фильтрах.</p>
             <div class="dialog-actions">
                 <button value="cancel" class="btn">Отмена</button>
                 <button value="ok" class="btn btn-primary">Понимаю, разблокировать</button>
@@ -113,14 +113,15 @@
         <button class="icon-btn" data-zoom="1.25" aria-label="Приблизить">+</button>
         <button class="icon-btn" data-zoom="0.8" aria-label="Отдалить">−</button>
     </div>
+    <!-- список классов: порядок, редкость, названия, значки (tools/build-class-index.mjs) -->
+    <script src="data/classes.js"></script>
     <script>
         // класс из адреса (?class=wizard): сначала граф класса (data/<класс>/build/graph.js),
-        // затем тексты всех его переводов (список — в meta.langs графа) и приложение
+        // затем тексты всех его переводов (список — в meta.langs графа) и приложение.
+        // Без класса (или с неизвестным) — стартовая страница с карточками классов (home.js).
         (function () {
-            var known = ['champion', 'wizard'];
+            var known = window.CLASS_INDEX.classes.map(function (c) { return c.id; });
             var cls = new URLSearchParams(location.search).get('class');
-            if (known.indexOf(cls) < 0) cls = 'champion';
-            var dir = 'data/' + cls + '/build/';
             function load(src, onload) {
                 var s = document.createElement('script');
                 s.src = src;
@@ -128,6 +129,8 @@
                 if (onload) s.onload = onload;
                 document.body.appendChild(s);
             }
+            if (known.indexOf(cls) < 0) { load('home.js'); return; }
+            var dir = 'data/' + cls + '/build/';
             load(dir + 'graph.js', function () {
                 var langs = (window.CLASS_DATA && window.CLASS_DATA.meta.langs) || [];
                 langs.forEach(function (l) { load(dir + 'text-' + l.id + '.js'); });

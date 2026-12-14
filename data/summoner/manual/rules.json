@@ -1,0 +1,147 @@
+{
+  "$schema": "../../schema/rules.schema.json",
+  "class": {
+    "id": "summoner",
+    "gen": "призывателя",
+    "featLevels": [
+      1,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20
+    ],
+    "maxLevel": 20
+  },
+  "aon": {
+    "classId": 77,
+    "className": "Summoner",
+    "trait": "Summoner",
+    "features": [
+      "Summoner Spellcasting",
+      "Link Spells",
+      "Evolution Feat",
+      "Shared Vigilance",
+      "Eidolon Symbiosis",
+      "Twin Juggernauts",
+      "Eidolon Transcendence",
+      "Instant Manifestation"
+    ],
+    "subclass": {
+      "category": "eidolon",
+      "feature": "Eidolon",
+      "group": "group-eidolon",
+      "prefix": "eidolon",
+      "prereqSuffix": " eidolon"
+    }
+  },
+  "themes": [
+    "theme-form",
+    "theme-attack",
+    "theme-tandem",
+    "theme-magic"
+  ],
+  "themeByName": {
+    "Advanced Weaponry": "theme-form",
+    "Energy Heart": "theme-form",
+    "Dual Energy Heart": "theme-form",
+    "Energy Resistance": "theme-form",
+    "Expanded Senses": "theme-form",
+    "Vibration Sense": "theme-form",
+    "Ever-Vigilant Senses": "theme-form",
+    "Glider Form": "theme-form",
+    "Airborne Form": "theme-form",
+    "Amphibious Form": "theme-form",
+    "Steed Form": "theme-form",
+    "Burrowing Form": "theme-form",
+    "Nimble Form": "theme-form",
+    "Hulking Size": "theme-form",
+    "Towering Size": "theme-form",
+    "Shrink Down": "theme-form",
+    "Miniaturize": "theme-form",
+    "Resilient Shell": "theme-form",
+    "Spell-Repelling Form": "theme-form",
+    "Grasping Limbs": "theme-form",
+    "Protective Bond": "theme-form",
+    "Bloodletting Claws": "theme-attack",
+    "Blood Frenzy": "theme-attack",
+    "Eidolon's Wrath": "theme-attack",
+    "Eidolon's Retort": "theme-attack",
+    "Guiding Retort": "theme-attack",
+    "Ranged Combatant": "theme-attack",
+    "Constricting Hold": "theme-attack",
+    "Surprising Leap": "theme-attack",
+    "Weighty Impact": "theme-attack",
+    "Merciless Rend": "theme-attack",
+    "Piercing Jab": "theme-attack",
+    "Eidolon's Trample": "theme-attack",
+    "Hobbling Criticals": "theme-attack",
+    "Defend Summoner": "theme-attack",
+    "Alacritous Action": "theme-attack",
+    "Extend Boost": "theme-tandem",
+    "Meld Into Eidolon": "theme-tandem",
+    "Unfetter Eidolon": "theme-tandem",
+    "Reinforce Eidolon": "theme-tandem",
+    "Lifelink Surge": "theme-tandem",
+    "Reactive Dismissal": "theme-tandem",
+    "Skilled Partner": "theme-tandem",
+    "Tandem Movement": "theme-tandem",
+    "Tandem Strike": "theme-tandem",
+    "Magical Onslaught": "theme-tandem",
+    "Transpose": "theme-tandem",
+    "Summoner's Call": "theme-tandem",
+    "Phase Out": "theme-tandem",
+    "Eternal Boost": "theme-tandem",
+    "Twin Eidolon": "theme-tandem",
+    "Protective Pose": "theme-tandem",
+    "Ostentatious Arrival": "theme-tandem",
+    "Dual Studies": "theme-magic",
+    "Magical Understudy": "theme-magic",
+    "Magical Adept": "theme-magic",
+    "Magical Master": "theme-magic",
+    "Share Eidolon Magic": "theme-magic",
+    "Master Summoner": "theme-magic",
+    "Legendary Summoner": "theme-magic",
+    "Boost Summons": "theme-magic",
+    "Link Focus": "theme-magic",
+    "Link Wellspring": "theme-magic",
+    "Flexible Transmogrification": "theme-magic",
+    "True Transmogrification": "theme-magic",
+    "Effortless Concentration": "theme-magic"
+  },
+  "overrides": {
+    "Phase Out": {
+      "requires": [
+        [
+          "eidolon-anger-phantom",
+          "eidolon-devotion-phantom"
+        ]
+      ]
+    }
+  },
+  "prereqAlias": {},
+  "passivePrereq": [
+    "^(trained|expert|master|legendary) in ",
+    "^link spells$",
+    "^your eidolon (is a phantom|has an unarmed attack)"
+  ],
+  "outsideFeats": [],
+  "excludeFeats": [
+    "Irezoko Tattoo"
+  ],
+  "cardGroups": [
+    {
+      "id": "group-eidolon",
+      "compact": true
+    }
+  ],
+  "filters": [
+    "uncommon"
+  ],
+  "legend": []
+}
