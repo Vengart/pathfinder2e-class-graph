@@ -678,6 +678,17 @@ code { font-size: 0.92em; color: var(--text-dim); }
 .class-item-art { width: 24px; height: 24px; flex: none; border-radius: var(--r-round); background: var(--c-bg-deep) center / 84% no-repeat; }
 /* «Все классы» — на всю ширину меню, отделено от списка */
 .class-home { grid-column: 1 / -1; margin-bottom: var(--sp-1); border-bottom: 1px solid var(--c-border); border-radius: var(--r-sm) var(--r-sm) 0 0; color: var(--c-text-2); }
+/* заголовки редкости — как на стартовой странице */
+.class-menu-group {
+    grid-column: 1 / -1;
+    padding: var(--sp-2) var(--sp-2) 2px;
+    font: 600 var(--fs-sm) / 1.2 var(--font-head);
+    text-transform: uppercase;
+    letter-spacing: var(--ls-caps);
+    color: var(--c-text-2);
+}
+.class-menu-group.rarity-uncommon { color: var(--c-uncommon); }
+.class-menu-group.rarity-rare { color: var(--c-rare); }
 @media (max-width: 720px) { .class-menu { grid-template-columns: repeat(2, minmax(140px, 1fr)); } }
 
 /* уровень: число со стрелками по бокам */
@@ -1319,7 +1330,7 @@ body.home-mode > :not(.home-page):not(script) { display: none !important; }
     font: 600 var(--fs-lg) / 1.15 var(--font-head);
     text-transform: uppercase;
     letter-spacing: var(--ls-caps);
-    overflow-wrap: anywhere;
+    white-space: nowrap; /* в одну строку: длинные названия уменьшает home.js (fitNames) */
 }
 .class-card:hover .class-card-name { color: var(--c-accent); }
 .class-card-en, .class-card-build { height: 1.4em; font-size: var(--fs-xs); line-height: 1.4; white-space: nowrap; }

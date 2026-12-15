@@ -63,7 +63,7 @@ window.CLASS_INDEX = {
    "rarity": "common",
    "names": {
     "aon": "Magus",
-    "pf2ru": "Магус",
+    "pf2ru": "Колдун",
     "doc": "Магус"
    },
    "image": "magus/Class_Wizard_Bladesinging_Badge_Icon.png"
@@ -114,7 +114,7 @@ window.CLASS_INDEX = {
    "names": {
     "aon": "Ranger",
     "pf2ru": "Следопыт",
-    "doc": "Следопыт"
+    "doc": "Рейнджер"
    },
    "image": "wizard/Class_Ranger_Badge_Icon.png"
   },
@@ -143,7 +143,7 @@ window.CLASS_INDEX = {
    "rarity": "common",
    "names": {
     "aon": "Investigator",
-    "pf2ru": "Сыщик",
+    "pf2ru": "Следователь",
     "doc": "Сыщик"
    },
    "image": "wizard/Class_Wizard_Divination_Badge_Icon.png"
@@ -193,8 +193,8 @@ window.CLASS_INDEX = {
    "rarity": "common",
    "names": {
     "aon": "Psychic",
-    "pf2ru": "Психик",
-    "doc": "Психик"
+    "pf2ru": "Экстрасенс",
+    "doc": "Экстрасенс"
    },
    "image": "wizard/Class_Warlock_Great_Old_One_Badge_Icon.png"
   },
@@ -233,8 +233,8 @@ window.CLASS_INDEX = {
    "rarity": "common",
    "names": {
     "aon": "Guardian",
-    "pf2ru": "Страж",
-    "doc": "Страж"
+    "pf2ru": "Защитник",
+    "doc": "Защитник"
    },
    "image": "wizard/Class_Paladin_Crown_Badge_Icon.png"
   },
@@ -243,8 +243,8 @@ window.CLASS_INDEX = {
    "rarity": "common",
    "names": {
     "aon": "Commander",
-    "pf2ru": "Командир",
-    "doc": "Командир"
+    "pf2ru": "Командор",
+    "doc": "Командующий"
    },
    "image": "wizard/Class_Fighter_Battle_Master_Badge_Icon.png"
   },
@@ -263,8 +263,8 @@ window.CLASS_INDEX = {
    "rarity": "uncommon",
    "names": {
     "aon": "Gunslinger",
-    "pf2ru": "Ганслингер",
-    "doc": "Ганслингер"
+    "pf2ru": "Стрелок",
+    "doc": "Стрелок"
    },
    "image": "Class_Gunslinger_Badge.webp"
   },
@@ -283,8 +283,8 @@ window.CLASS_INDEX = {
    "rarity": "rare",
    "names": {
     "aon": "Exemplar",
-    "pf2ru": "Экземпляр",
-    "doc": "Экземпляр"
+    "pf2ru": "Экземплар",
+    "doc": "Герой"
    },
    "image": "wizard/Class_Fighter_Champion_Badge_Icon.png"
   },
@@ -303,8 +303,8 @@ window.CLASS_INDEX = {
    "rarity": "common",
    "names": {
     "aon": "Runesmith",
-    "pf2ru": "Рунный кузнец",
-    "doc": "Рунный кузнец"
+    "pf2ru": "Рунотворец",
+    "doc": "Рунотворец"
    },
    "image": "wizard/Class_Fighter_Eldritch_Knight_Badge_Icon.png"
   }

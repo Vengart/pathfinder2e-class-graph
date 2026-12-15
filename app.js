@@ -1635,10 +1635,18 @@ function setTermLabels() {
     $('#class-note').textContent = src && src.id !== DEFAULT_LANG ? `Тексты: ${src.label}` : (META.note || '');
 }
 
-/** Выпадающий список классов: названия в текущем переводе (нет перевода — как в оригинале). */
+/**
+ * Выпадающий список классов — как на стартовой странице (home.js): по редкости, внутри — по английскому
+ * названию, чтобы при смене перевода классы оставались на местах. Названия — в текущем переводе.
+ */
 function buildClassMenu() {
-    $('#class-menu').innerHTML = '<a class="class-item class-home" href="?">Все классы</a>' + CLASSES.map((c) => `<a class="class-item${c.id === CLASS_ID ? ' active' : ''}" href="?class=${c.id}"` +
-        `${c.id === CLASS_ID ? ' aria-current="page"' : ''}><span class="class-item-art"${c.image ? ` style="background-image:url('images/${esc(c.image)}')"` : ''}></span>${esc(c.id === CLASS_ID ? NODES.get('root').name : c.names[lang] || c.names.aon)}</a>`).join('');
+    const RARITIES = [['common', 'Обычные'], ['uncommon', 'Необычные'], ['rare', 'Редкие']];
+    const item = (c) => `<a class="class-item${c.id === CLASS_ID ? ' active' : ''}" href="?class=${c.id}"` +
+        `${c.id === CLASS_ID ? ' aria-current="page"' : ''}><span class="class-item-art"${c.image ? ` style="background-image:url('images/${esc(c.image)}')"` : ''}></span>${esc(c.id === CLASS_ID ? NODES.get('root').name : c.names[lang] || c.names.aon)}</a>`;
+    $('#class-menu').innerHTML = '<a class="class-item class-home" href="?">Все классы</a>' + RARITIES.map(([rarity, title]) => {
+        const list = CLASSES.filter((c) => c.rarity === rarity).sort((a, b) => a.names.aon.localeCompare(b.names.aon, 'en'));
+        return list.length ? `<div class="class-menu-group rarity-${rarity}">${title}</div>${list.map(item).join('')}` : '';
+    }).join('');
 }
 function setupClass() {
     const root = NODES.get('root');

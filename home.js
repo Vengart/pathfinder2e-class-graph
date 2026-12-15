@@ -57,12 +57,24 @@
         });
         // обычные — слева, необычные и редкие — колонкой справа
         main.innerHTML = `<div class="home-col">${groups[0]}</div><div class="home-col home-col-side">${groups.slice(1).join('')}</div>`;
+        fitNames();
         for (const b of page.querySelectorAll('.lang-btn')) {
             const on = b.dataset.lang === lang;
             b.classList.toggle('active', on);
             b.setAttribute('aria-checked', String(on));
         }
     }
+    /** Название класса — в одну строку: не помещается в карточку — шрифт меньше ровно настолько, насколько нужно. */
+    function fitNames() {
+        for (const el of main.querySelectorAll('.class-card-name')) {
+            el.style.fontSize = '';
+            const room = el.clientWidth, need = el.scrollWidth;
+            if (need > room) el.style.fontSize = `${(parseFloat(getComputedStyle(el).fontSize) * room / need).toFixed(2)}px`;
+        }
+    }
+    // шрифт заголовков может догрузиться позже — тогда ширина названий другая
+    document.fonts?.ready.then(fitNames);
+    window.addEventListener('resize', fitNames);
     page.querySelector('.lang-switch').addEventListener('click', (ev) => {
         const b = ev.target.closest('[data-lang]');
         if (!b || b.dataset.lang === lang) return;
