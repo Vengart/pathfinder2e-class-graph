@@ -299,10 +299,6 @@
     "name": "Концентрация"
    },
    {
-    "slug": "necromancer",
-    "name": "Некромант"
-   },
-   {
     "slug": "spellshape",
     "name": "Форма заклинаний"
    }
@@ -739,10 +735,6 @@
    {
     "slug": "concentrate",
     "name": "Концентрация"
-   },
-   {
-    "slug": "necromancer",
-    "name": "Некромант"
    },
    {
     "slug": "sorcerer",

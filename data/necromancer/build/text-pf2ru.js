@@ -1,4 +1,4 @@
-// Сгенерировано tools/fetch-class-aon.mjs necromancer — не редактируйте вручную (правьте data/necromancer/manual или source и пересоберите).
+// Сгенерировано tools/build-class-aon.mjs necromancer — не редактируйте вручную (правьте data/necromancer/manual или source и пересоберите).
 (window.CLASS_TEXT = window.CLASS_TEXT || {})["pf2ru"] = {
  "root": {
   "name": "Некромант",
@@ -606,6 +606,18 @@
     "name": "Ведьма"
    },
    {
+    "slug": "wizard",
+    "name": "Волшебник"
+   },
+   {
+    "slug": "druid",
+    "name": "Друид"
+   },
+   {
+    "slug": "cleric",
+    "name": "Жрец"
+   },
+   {
     "slug": "oracle",
     "name": "Оракул"
    },
@@ -849,12 +861,24 @@
   },
   "traits": [
    {
+    "slug": "witch",
+    "name": "Ведьма"
+   },
+   {
+    "slug": "wizard",
+    "name": "Волшебник"
+   },
+   {
     "slug": "concentrate",
     "name": "Концентрация"
    },
    {
     "slug": "spellshape",
     "name": "Метамагия"
+   },
+   {
+    "slug": "oracle",
+    "name": "Оракул"
    },
    {
     "slug": "sorcerer",
@@ -1173,6 +1197,18 @@
    "Условие": "начинается ваш ход"
   },
   "traits": [
+   {
+    "slug": "witch",
+    "name": "Ведьма"
+   },
+   {
+    "slug": "wizard",
+    "name": "Волшебник"
+   },
+   {
+    "slug": "druid",
+    "name": "Друид"
+   },
    {
     "slug": "sorcerer",
     "name": "Чародей"

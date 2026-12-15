@@ -1,4 +1,4 @@
-// Сгенерировано tools/fetch-class-aon.mjs necromancer — не редактируйте вручную (правьте data/necromancer/manual или source и пересоберите).
+// Сгенерировано tools/build-class-aon.mjs necromancer — не редактируйте вручную (правьте data/necromancer/manual или source и пересоберите).
 (window.CLASS_TEXT = window.CLASS_TEXT || {})["aon"] = {
  "root": {
   "name": "Necromancer",

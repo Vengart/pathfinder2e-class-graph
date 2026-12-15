@@ -162,6 +162,14 @@
     "name": "Ведьма"
    },
    {
+    "slug": "wizard",
+    "name": "Волшебник"
+   },
+   {
+    "slug": "cleric",
+    "name": "Жрец"
+   },
+   {
     "slug": "oracle",
     "name": "Оракул"
    },
@@ -384,6 +392,18 @@
    {
     "slug": "witch",
     "name": "Ведьма"
+   },
+   {
+    "slug": "wizard",
+    "name": "Волшебник"
+   },
+   {
+    "slug": "druid",
+    "name": "Друид"
+   },
+   {
+    "slug": "cleric",
+    "name": "Жрец"
    },
    {
     "slug": "necromancer",
@@ -657,20 +677,14 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-6109": {
-  "name": "Signature Spell Expansion",
-  "html": "<p>Your innate connection to magic lets you cast more spells with greater freedom. You gain two additional signature spells, each of which must have a base rank of 3rd or lower.</p>",
+  "name": "Дополнительные фирменные заклинания",
+  "html": "Ваша врождённая связь с магией позволяет вам творить заклинания ещё более свободно. Вы получаете два дополнительных фирменных заклинания, минимальный круг каждого из которых должен быть равен 3 или ниже.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
-  "traits": [
-   {
-    "slug": "sorcerer",
-    "name": "Sorcerer"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6109",
-  "source": "Player Core 2 pg. 154",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "traits": [],
+  "url": "https://pf2.ru/feats/signature%20spell%20expansion",
+  "source": "Основная книга игрока 2"
  },
  "feat-8336": {
   "name": "Amp Focus",

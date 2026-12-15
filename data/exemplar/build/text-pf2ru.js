@@ -410,24 +410,19 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-4783": {
-  "name": "Lightning Swap",
-  "html": "<p>You have practiced quickly switching between combat styles and the equipment needed for them. You Interact to stow any number of items from your hands, then draw up to two weapons or a shield and a weapon.</p>",
+  "name": "Молниеносная смена",
+  "html": "Вы научились быстро менять боевые стили и нужное для них снаряжение. Вы совершаете Взаимодействие, чтобы убрать любое количество предметов из рук, а затем выхватить 1 или 2 оружия либо щит и оружие.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "fighter",
-    "name": "Fighter"
-   },
-   {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4783",
-  "source": "Player Core pg. 141",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/lightning%20swap",
+  "source": "Основная книга игрока"
  },
  "feat-7160": {
   "name": "Red-Gold Mortality",
@@ -592,7 +587,6 @@
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Источник": "<a class=\"item-link quicklink item-link--source\" data-key=\"source/227\" href=\"https://pf2.ru/sources/player core 2\">Основная книга игрока 2</a>, <a class=\"item-link quicklink item-link--source\" data-key=\"source/355\" href=\"https://pf2.ru/sources/impossible magic\">Impossible Magic</a>",
    "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/254\" href=\"https://pf2.ru/archetypes/marshal\">Командир</a>",
    "Условие": "существо в вашей зоне досягаемости использует действие с дескриптором <span class=\"rhombus-wrap\">"
   },

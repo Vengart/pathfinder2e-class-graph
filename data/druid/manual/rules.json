@@ -65,6 +65,17 @@
       }
     ]
   },
+  "pf2ru": {
+    "cards": "druidicorder",
+    "features": {
+      "Druidic Order": "Друидический орден",
+      "Druid Spellcasting": "Заклинания друида",
+      "Wildsong": "Дикая песнь",
+      "Voice of Nature": "Зов природы",
+      "Shield Block": "Блок щитом",
+      "Wild Willpower": "Непоколебимость"
+    }
+  },
   "themes": [
     "theme-shapes",
     "theme-transform",

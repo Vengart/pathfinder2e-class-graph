@@ -5,25 +5,60 @@
 
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import dns from 'node:dns';
+import https from 'node:https';
 import { fileURLToPath } from 'node:url';
 
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 export const DATA_DIR = path.join(ROOT, 'data');
 export const BASE = 'https://pf2.ru';
-const DELAY_MS = 350;
+const DELAY_MS = 3000; // pf2.ru ограничивает частоту запросов (429 с Retry-After)
 export const FORCE = process.argv.includes('--force');
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+// Только IPv4: через некоторые VPN системный DNS отдаёт для pf2.ru лишь IPv6-адрес, а IPv6 не работает.
+// Если IPv4-адреса у системного DNS нет — спрашиваем публичные DNS.
+const publicDns = new dns.promises.Resolver();
+publicDns.setServers(['1.1.1.1', '8.8.8.8']);
+function lookupV4(host, opts, cb) {
+    dns.lookup(host, { family: 4 }, async (err, address) => {
+        if (!err) return opts.all ? cb(null, [{ address, family: 4 }]) : cb(null, address, 4);
+        try {
+            const [ip] = await publicDns.resolve4(host);
+            opts.all ? cb(null, [{ address: ip, family: 4 }]) : cb(null, ip, 4);
+        } catch { cb(err); }
+    });
+}
+
+/** GET по IPv4 (с переходом по редиректам): { status, text }. */
+function request(url, redirects = 5) {
+    return new Promise((resolve, reject) => {
+        const req = https.get(url, { lookup: lookupV4, timeout: 30000, headers: { 'User-Agent': 'Mozilla/5.0 (feat-tree fetcher)' } }, (res) => {
+            if (res.statusCode >= 300 && res.statusCode < 400 && res.headers.location && redirects > 0) {
+                res.resume();
+                resolve(request(new URL(res.headers.location, url).href, redirects - 1));
+                return;
+            }
+            const chunks = [];
+            res.on('data', (c) => chunks.push(c));
+            res.on('end', () => resolve({ status: res.statusCode, ok: res.statusCode < 300, retryAfter: Number(res.headers['retry-after']) || 0, text: Buffer.concat(chunks).toString('utf8') }));
+            res.on('error', reject);
+        });
+        req.on('timeout', () => req.destroy(new Error(`таймаут ${url}`)));
+        req.on('error', reject);
+    });
+}
 
 /** GET с кешем на диске (cacheFile — полный путь или null) и повтором при 429/5xx. */
 export async function get(url, cacheFile) {
     if (cacheFile && !FORCE) {
         try { return await fs.readFile(cacheFile, 'utf8'); } catch { /* нет в кеше */ }
     }
-    for (let attempt = 0; attempt < 4; attempt++) {
-        const res = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 (feat-tree fetcher)' } });
+    for (let attempt = 0; attempt < 20; attempt++) {
+        const res = await request(url);
         if (res.ok) {
-            const text = await res.text();
+            const text = res.text;
             if (cacheFile) {
                 await fs.mkdir(path.dirname(cacheFile), { recursive: true });
                 await fs.writeFile(cacheFile, text, 'utf8');
@@ -32,7 +67,10 @@ export async function get(url, cacheFile) {
             return text;
         }
         if (![425, 429, 502, 503].includes(res.status)) throw new Error(`${res.status} ${url}`);
-        await sleep(1500 * (attempt + 1));
+        // 429: сайт просит подождать (Retry-After, обычно 30 с)
+        const wait = (res.retryAfter || 30) * 1000 + 1000;
+        if (res.status === 429) process.stdout.write(` [лимит запросов, жду ${Math.round(wait / 1000)} с] `);
+        await sleep(wait);
     }
     throw new Error(`Не удалось скачать ${url}`);
 }
@@ -152,6 +190,18 @@ export function classFeatLevels(detailsHtml, anchor) {
     return [...new Set(rows.filter((m) => m[2].includes(`#${anchor}`)).map((m) => Number(m[1])))].sort((a, b) => a - b);
 }
 
+/** Позиция после </div>, закрывающего div, внутри которого стоит позиция from (сразу после открывающего тега). */
+export function closingDiv(html, from) {
+    const re = /<div\b|<\/div>/g;
+    re.lastIndex = from;
+    let depth = 1, m;
+    while ((m = re.exec(html))) {
+        depth += m[0] === '<div' ? 1 : -1;
+        if (depth === 0) return m.index + m[0].length;
+    }
+    return html.length;
+}
+
 /** Карточки-подклассы со вкладок класса (школы магии, диссертации…): id-якоря → название, ссылка, тело. */
 export function parseItemCards(html, anchorPrefix) {
     const out = [];
@@ -159,8 +209,8 @@ export function parseItemCards(html, anchorPrefix) {
     let m;
     while ((m = re.exec(html))) {
         const start = m.index + m[0].length;
-        const next = html.indexOf('<a id="', start);
-        const block = html.slice(start, next > 0 ? next : undefined);
+        // карточка — до парного </div> (внутри бывают свои заголовки; за последней на странице идёт подвал)
+        const block = html.slice(start, closingDiv(html, start));
         const head = block.match(/class="header-link[^"]*"\s+href="([^"]+)">\s*([^<]+?)\s*<\/a>/);
         const body = (block.match(/<div class="item-output--body[^"]*">([\s\S]*)<\/div>\s*<\/div>/) || [])[1] || '';
         out.push({

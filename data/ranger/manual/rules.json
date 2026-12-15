@@ -40,6 +40,23 @@
       "prereqSuffix": " edge"
     }
   },
+  "pf2ru": {
+    "cards": "rangerhuntersedge",
+    "cardAlias": {
+      "Vindication": "vindicator"
+    },
+    "features": {
+      "Hunter's Edge": "Преимущество охотника",
+      "Hunt Prey": "Охота на добычу",
+      "Trackless Journey": "Тайные тропы",
+      "Natural Reflexes": "Уклонение",
+      "Nature's Edge": "Природное преимущество",
+      "Warden's Endurance": "Джаггернаут",
+      "Unimpeded Journey": "На природе как дома",
+      "Masterful Hunter": "Охотничье мастерство",
+      "Swift Prey": "Быстрая охота"
+    }
+  },
   "themes": [
     "theme-prey",
     "theme-twin",

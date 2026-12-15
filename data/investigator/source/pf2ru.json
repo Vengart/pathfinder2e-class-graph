@@ -1,0 +1,871 @@
+{
+ "source": "https://pf2.ru/classes/investigator",
+ "fetchedAt": "2026-12-15T02:28:58.713Z",
+ "feats": {
+  "Eliminate Red Herrings": {
+   "name": "Обрубание ложных следов",
+   "traits": [
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    }
+   ],
+   "html": "Вы обладаете острым чутьём, благодаря которому отсеиваете сомнительные улики. Когда вы пытаетесь <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2367\" href=\"https://pf2.ru/actions/recall knowledge\">Вспомнить информацию</a>, связанную с одним из ваших активных расследований, и получаете критический провал в проверке навыка, он считается для вас обычным провалом.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/eliminate%20red%20herrings",
+   "source": "Основная книга игрока 2"
+  },
+  "Flexible Studies": {
+   "name": "Разносторонние знания",
+   "traits": [
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    }
+   ],
+   "html": "Вы собрали срез информации по всевозможным дисциплинам, к которому можно обратиться при подготовке к различным заданиям. Во время вашей следующей ежедневной подготовки вы можете быстро вспомнить определённую тему, чтобы временно изучить один навык по своему выбору. Вы сохраните это умение до вашей следующей ежедневной подготовки. Так как оно временное, его нельзя использовать как критерий для повышения навыка или постоянной особенности вроде черты.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/flexible%20studies",
+   "source": "Основная книга игрока 2"
+  },
+  "Known Weaknesses": {
+   "name": "Известные слабости",
+   "traits": [
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    }
+   ],
+   "html": "При <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2813\" href=\"https://pf2.ru/actions/devise a stratagem\">Выработке стратагемы</a> вы также можете попытаться <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2367\" href=\"https://pf2.ru/actions/recall knowledge\">Вспомнить информацию</a> в качестве части того же действия. При критическом успехе проверки, чтобы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2367\" href=\"https://pf2.ru/actions/recall knowledge\">Вспомнить информацию</a>, вы также заметите слабость врага; если вы немедленно передадите эти сведения вашим союзникам, каждый из них получит ситуативный бонус +1 к следующей проверке атаки по этой цели, но эти атаки должны быть совершены до начала вашего следующего хода. Если вы выберете стратагему атаки, то сами также получите этот бонус к Удару, совершённому с использованием Выработанной стратагемы.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/known%20weaknesses",
+   "source": "Основная книга игрока 2"
+  },
+  "Takedown Expert": {
+   "name": "Эксперт по задержанию",
+   "traits": [
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    }
+   ],
+   "html": "Вы отточили боевые приёмы, которые позволяют вам стремительно сокращать дистанцию и брать врага живьём. Применяя стратагему атаки, вы также можете использовать модификатор Интеллекта для проверок атаки оружием из группы <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/5\" href=\"https://pf2.ru/weapongroups/club\">«дубины»</a>, которое используете одной рукой (например, <a class=\"item-link quicklink link--popup item-link--weapon\" data-key=\"weapon/357\" href=\"https://pf2.ru/weapons/club\">дубинкой</a> или <a class=\"item-link quicklink link--popup item-link--weapon\" data-key=\"weapon/367\" href=\"https://pf2.ru/weapons/staff\">посохом</a>). Эти Удары также получают преимущества стратегического удара. Кроме того, вы можете сделать любой ваш Удар <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/661\" href=\"https://pf2.ru/traits/nonlethal\">несмертельным</a> без обычного штрафа −2.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/takedown%20expert",
+   "source": "Основная книга игрока 2"
+  },
+  "That's Odd": {
+   "name": "Что-то не так",
+   "traits": [
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    }
+   ],
+   "html": "Входя в новое место (например, в комнату или коридор), вы немедленно замечаете одну выделяющуюся деталь. Ведущий сам должен решить, что это за деталь и есть ли она вообще, не учитывая очевидные улики, которые можно обнаружить без проверки или целенаправленного поиска. Вы узнаёте лишь то, что место или объект чем-то выделяются, но не причину, по которой они вызывают подозрения. Например, если вы зашли в кабинет, на полу которого растеклось большое кровавое пятно, оно очевидно для всех. <br>\nПоэтому ведущий может дополнительно отметить, что ящик стола выглядит подозрительно. Затем вам нужно будет осмотреть этот ящик, чтобы понять, чем именно он выделяется. Вы можете использовать <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2811\" href=\"https://pf2.ru/actions/pursue a lead\">Рассмотрение зацепки</a> на эту деталь, даже если уже совершали это действие в течение последних 10 минут. <br>\nЭта черта не выявляет подозрительных существ. <br>\nОбычно вы не получаете никаких дополнительных подсказок, когда уходите из места и возвращаетесь позже, но если за это время там что-то существенно изменилось, ведущий может сообщить вам о новой детали.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/that's%20odd",
+   "source": "Основная книга игрока 2"
+  },
+  "Trap Finder": {
+   "name": "Поиск ловушек",
+   "traits": [
+    {
+     "slug": "rogue",
+     "name": "Плут"
+    },
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    }
+   ],
+   "html": "Вы интуитивно чувствуете опасность и присутствие ловушек. Вы получаете ситуативный бонус +1 к проверкам Внимания для обнаружения ловушек, а также ситуативный бонус +1 к КБ против их атак и к испытаниям против ловушек. Даже не совершая Обыск, вы получаете возможность провести проверку для обнаружения ловушек, обычно требующую Обыск, но при этом должны соответствовать остальным требованиям для обнаружения ловушки.<br>\nВы можете обезвреживать ловушки, требующие мастерского Воровства. Если вы умелы в Воровстве на мастерском уровне, вы можете обезвреживать ловушки, требующие легендарного Воровства, а описанные выше ситуативные бонусы против ловушек увеличиваются до +2.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/237\" href=\"https://pf2.ru/archetypes/archaeologist\">Археолог</a>"
+   },
+   "url": "https://pf2.ru/feats/trap%20finder",
+   "source": "Основная книга игрока"
+  },
+  "Underworld Investigator": {
+   "name": "Следователь из преступного мира",
+   "traits": [
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    }
+   ],
+   "html": "Ваш опыт работы следователем вынудил вас сблизиться с преступниками. Возможно, вы и сами преступили закон или же иным образом узнали, как работает преступный мир. Вы изучаете Знание (преступный мир) и можете прибавлять бонус расследования от Рассмотрения зацепки к проверкам Воровства, связанным с вашим расследованием. Например, это могут быть проверки для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2410\" href=\"https://pf2.ru/actions/steal\">Кражи</a> улики у подозреваемого или  <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2412\" href=\"https://pf2.ru/actions/pick a lock\">Взлома замка</a> сейфа, чтобы добраться до обличающих документов.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/underworld%20investigator",
+   "source": "Основная книга игрока 2"
+  },
+  "Athletic Strategist": {
+   "name": "Стратег-атлет",
+   "traits": [
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    }
+   ],
+   "html": "Вы тщательно контролируете свои движения и распределяете вес тела. Применяя стратагему атаки, вы можете заменить бросок d20 на число, выпавшее при <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2813\" href=\"https://pf2.ru/actions/devise a stratagem\">Выработке стратагемы</a>, не только при Ударе, но и при проверке Атлетики для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2376\" href=\"https://pf2.ru/actions/grapple\">Захвата</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2379\" href=\"https://pf2.ru/actions/reposition\">Перестановки</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2383\" href=\"https://pf2.ru/actions/disarm\">Разоружения</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2382\" href=\"https://pf2.ru/actions/trip\">Сбивания с ног</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2380\" href=\"https://pf2.ru/actions/shove\">Толчка</a>. Вы должны заменить первый подходящий результат броска, будь то Удар или проверка Атлетики. <br>\nПри этом вы также можете добавить к вашему результату проверки Атлетики модификатор Интеллекта, а не Силы, кроме тех случаев, когда вы используете неподходящее для стратагемы атаки оружие для этого манёвра.",
+   "prereqHtml": "Изученная Атлетика",
+   "prereqText": "Изученная Атлетика",
+   "fields": {},
+   "url": "https://pf2.ru/feats/athletic%20strategist",
+   "source": "Основная книга игрока 2"
+  },
+  "Certain Strategem": {
+   "name": "Надёжная стратагема",
+   "traits": [
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    }
+   ],
+   "html": "Вы точно знаете, когда нужно ударить врага, чтобы задеть его уязвимые места. Если вы совершили Удар, к которому вы добавили модификатор Интеллекта благодаря <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2813\" href=\"https://pf2.ru/actions/devise a stratagem\">Выработке стратагемы</a>, но при этом промахнулись, вы всё равно наносите цели половину урона от вашего стратегического удара. Тип урона соответствует типу урона оружия или безоружной атаки, которой вы нанесли Удар.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/certain%20strategem",
+   "source": "Основная книга игрока 2"
+  },
+  "Exploit Blunder": {
+   "name": "Использование просчёта",
+   "traits": [
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    }
+   ],
+   "html": "Вы внимательно следите за своими врагами, обращая их ошибки себе на пользу. Вы совершаете Шаг.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Условие": "существо, на которое вы использовали Выработку стратагемы в ваш последний ход, провалило или критически провалило <span class=\"rhombus-wrap\">"
+   },
+   "url": "https://pf2.ru/feats/exploit%20blunder",
+   "source": "Основная книга игрока 2"
+  },
+  "Person of Interest": {
+   "name": "Подозрительная личность",
+   "traits": [
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    }
+   ],
+   "html": "Порой вам приходится следовать новым зацепкам, появившимся прямо посреди текущего расследования. Выберите существо, которое видите и которое, насколько вам известно, не связано с вашими текущими расследованиями. На протяжении следующей минуты вы можете использовать <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2813\" href=\"https://pf2.ru/actions/devise a stratagem\">Выработку стратагемы</a> против этого существа в качестве свободного действия.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Частота": "1 в 10 минут"
+   },
+   "url": "https://pf2.ru/feats/person%20of%20interest",
+   "source": "Основная книга игрока 2"
+  },
+  "Shared Stratagem": {
+   "name": "Общая стратагема",
+   "traits": [
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    }
+   ],
+   "html": "Ваши планы учитывают не только вас, но и ваших соратников. Выберите одного союзника, когда успешно атаковали существо, заменив бросок <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2813\" href=\"https://pf2.ru/actions/devise a stratagem\">Выработкой стратагемы</a>. Атакованное существо считается <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнутым врасплох</a> для следующей атаки выбранного союзника до начала вашего следующего хода.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/shared%20stratagem",
+   "source": "Основная книга игрока 2"
+  },
+  "Solid Lead": {
+   "name": "Точная зацепка",
+   "traits": [
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    }
+   ],
+   "html": "Порою дела, за которые вы берётесь, содержат множество мелких загадок, но вы всегда видите, как они складываются в общую картину. Один раз в день, когда вы отказываетесь от расследования при <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2811\" href=\"https://pf2.ru/actions/pursue a lead\">Рассмотрении зацепки</a>, вы можете на день объявить оставленное расследование точной зацепкой. Хотя вы отказались от этого расследования, вы можете вернуться к нему в это время, потратив одиночное действие с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/561\" href=\"https://pf2.ru/traits/concentrate\">«концентрация»</a>. При этом вы должны отказаться от одного из активных расследований, как обычно. Во время следующей вашей ежедневной подготовки вы можете сохранить точную зацепку или отказаться от неё. Во втором случае в этот же день вы можете выбрать другую точную зацепку.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/solid%20lead",
+   "source": "Основная книга игрока 2"
+  },
+  "Alchemical Discoveries": {
+   "name": "Алхимические открытия",
+   "traits": [
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    }
+   ],
+   "html": "Чтобы углубить свои алхимические познания, вы посвятили много времени работе в лаборатории. При каждом повышении уровня вы изучаете формулы двух <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/528\" href=\"https://pf2.ru/traits/alchemical\">алхимических</a> предметов вместо одного; они по-прежнему должны быть инструментами или эликсирами. <br>\nЧисло универсальных пробирок, которые вы можете создать в день, повышается на 1, если вы эксперт в Ремесле, на 2, если вы мастер, и на 3 при легендарном уровне умения.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--investigatormethodology\" data-key=\"investigatormethodology/5\" href=\"https://pf2.ru/investigatormethodologies/alchemical sciences\">алхимические науки</a>",
+   "prereqText": "алхимические науки",
+   "fields": {},
+   "url": "https://pf2.ru/feats/alchemical%20discoveries",
+   "source": "Основная книга игрока 2"
+  },
+  "Detective's Readiness": {
+   "name": "Готовность детектива",
+   "traits": [
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    }
+   ],
+   "html": "Расследуя дело, вы остаётесь бдительны и всегда готовы пресечь попытки подозреваемого улизнуть. Вы добавляете ваш бонус расследования от <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2811\" href=\"https://pf2.ru/actions/pursue a lead\">Рассмотрения зацепки</a> к испытаниям (и к их СЛ, как обычно) против существ и эффектов, которые как-либо связаны с вопросом, лежащим в основе вашего текущего расследования. Кроме того, вы можете использовать <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2812\" href=\"https://pf2.ru/actions/clue in\">Обсуждение улики</a>, чтобы дать союзнику бонус к испытанию против аналогичного существа или эффекта.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/detective's%20readiness",
+   "source": "Основная книга игрока 2"
+  },
+  "Lie Detector": {
+   "name": "Детектор лжи",
+   "traits": [
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    }
+   ],
+   "html": "Вы умело подмечаете знаки того, что вам врут: проступающий пот, неестественный румянец, дрожащий голос, ускорившийся пульс. Вы получаете ситуативный бонус +1 к проверкам Внимания для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2302\" href=\"https://pf2.ru/actions/sense motive\">Проницательности</a> и к СЛ Внимания против попыток <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2389\" href=\"https://pf2.ru/actions/lie\">Лжи</a> вам. <br>\nКогда вы определяете, что вам лгут, вы можете использовать их ложь себе во благо, получая ситуативный бонус +1 к следующей своей проверке Дипломатии, Запугивания, Исполнения или Обмана против этого существа в течение следующей минуты. <br>\nЕсли к какой-либо из этих проверок применим ваш бонус расследования, полученный за счёт <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2811\" href=\"https://pf2.ru/actions/pursue a lead\">Рассмотрения зацепки</a>, то вместо указанного ситуативного бонуса +1 вы применяете ваш бонус расследования + 1.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--investigatormethodology\" data-key=\"investigatormethodology/6\" href=\"https://pf2.ru/investigatormethodologies/empiricism\">эмпиризм</a> или <a class=\"item-link quicklink item-link--investigatormethodology\" data-key=\"investigatormethodology/8\" href=\"https://pf2.ru/investigatormethodologies/interrogation\">дознание</a>",
+   "prereqText": "эмпиризм или дознание",
+   "fields": {},
+   "url": "https://pf2.ru/feats/lie%20detector",
+   "source": "Основная книга игрока 2"
+  },
+  "Ongoing Investigation": {
+   "name": "Продолжительное расследование",
+   "traits": [
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    }
+   ],
+   "html": "Даже занимаясь другими делами, вы всегда исследуете ваше окружение. Используя занятие исследования Осмотр, вы можете перемещаться с полной скоростью. Кроме того, при <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2627\" href=\"https://pf2.ru/actions/investigate\">Осмотре</a> вы можете использовать другое занятие исследования.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Архетипы": "<!--  <i>Lion Blade</i>, -->"
+   },
+   "url": "https://pf2.ru/feats/ongoing%20investigation",
+   "source": "Основная книга игрока 2"
+  },
+  "Scalpel's Point": {
+   "name": "Остриё скальпеля",
+   "traits": [
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    }
+   ],
+   "html": "Ваши стратагемы становятся лишь лучше благодаря точному знанию анатомии. Когда вы наносите критический удар атакой, заменив бросок <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2813\" href=\"https://pf2.ru/actions/devise a stratagem\">Выработкой стратагемы</a>, и ваша атака наносит колющий или режущий урон, вы также наносите цели 1d6 <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительного урона</a> от кровотечения.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--investigatormethodology\" data-key=\"investigatormethodology/7\" href=\"https://pf2.ru/investigatormethodologies/forensic medicine\">судебная медицина</a>",
+   "prereqText": "судебная медицина",
+   "fields": {},
+   "url": "https://pf2.ru/feats/scalpel's%20point",
+   "source": "Основная книга игрока 2"
+  },
+  "Strategic Assessment": {
+   "name": "Стратегическая оценка",
+   "traits": [
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    }
+   ],
+   "html": "Наблюдая за действиями ваших врагов, вы узнаёте их сильные и слабые стороны. Когда вы наносите по существу критический Удар, заменив бросок Выработкой стратагемы, ведущий должен сообщить один из фактов о противнике.\n<ul>\n<li> наиболее серьёзную уязвимость, </li>\n<li> самый низкий модификатор испытаний, </li>\n<li> одну из невосприимчивостей, </li>\n<li> наибольшую из устойчивостей. </li>\n</ul>\nВедущий выбирает самостоятельно или случайным образом, но ему нельзя выбрать факт, который неприменим к конкретному случаю (например, рассказать о невосприимчивости, если у врага их нет). Этот эффект срабатывает лишь при первом критическом ударе по каждому существу.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/strategic%20assessment",
+   "source": "Основная книга игрока 2"
+  },
+  "Connect the Dots": {
+   "name": "Сопоставление фактов",
+   "traits": [
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    },
+    {
+     "slug": "auditory",
+     "name": "Слух"
+    },
+    {
+     "slug": "linguistic",
+     "name": "Язык"
+    }
+   ],
+   "html": "Эфемерные связи между людьми, местами и идеями для большинства невидимы, но умение подмечать их — ваша задача. Выберите одного союзника и одно несоюзное вам существо, которых вы видите. Бегло сопоставив их манеру движения, вы проходите проверку Внимания против СЛ Обмана или Воли несоюзного существа — смотря что выше. Обе цели после этого становятся невосприимчивы к Сопоставлению фактов на 10 минут.\n<br>\n<b>Критический успех:</b> вы замечаете, как ваш союзник может воспользоваться слабостями другой цели, и сообщаете ему о своих наблюдениях. Союзник получает ситуативный бонус ко всем Ударам и проверкам навыков против этого существа, равный вашему бонусу расследования от <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2811\" href=\"https://pf2.ru/actions/pursue a lead\">Рассмотрения зацепки</a>, до начала вашего следующего хода.\n<br>\n<b>Успех:</b> аналогичен критическому успеху, но союзник получает бонус только к следующему Удару или к следующей проверке навыка.\n<br>\n<b>Провал:</b> вам не удаётся сопоставить факты.\n<br>\n<b>Критический провал:</b> вы настолько серьёзно ошибаетесь в трактовке полученной информации, что это сбивает вас с толку. Вы получаете <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/94\" href=\"https://pf2.ru/conditions/stupefied\">ошеломление 1</a> до конца вашего следующего хода.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/connect%20the%20dots",
+   "source": "Основная книга игрока 2"
+  },
+  "Predictive Purchase": {
+   "name": "Запланированная покупка",
+   "traits": [
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    }
+   ],
+   "html": "Вы припасли то, что нужно для случившейся ситуации. Вы получаете черты <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5191\" href=\"https://pf2.ru/feats/prescient planner\">Прозорливое планирование</a> и <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5190\" href=\"https://pf2.ru/feats/prescient consumable\">Запасённый предмет</a>. Используя Прозорливое планирование, вы можете вытащить предмет из рюкзака (или похожего контейнера) в качестве занятия на два действия, а не за 1 минуту.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/predictive%20purchase",
+   "source": "Основная книга игрока 2"
+  },
+  "Thorough Research": {
+   "name": "Тщательное исследование",
+   "traits": [
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    }
+   ],
+   "html": "Вы обладаете исключительно обширными познаниями в интересующих вас сферах. При успехе попытки <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2367\" href=\"https://pf2.ru/actions/recall knowledge\">Вспомнить информацию</a> вы узнаёте дополнительный факт о цели этой проверки. При критическом успехе вы можете получить ещё больше полезной информации или контекста, чем обычно (по усмотрению ведущего).",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/285\" href=\"https://pf2.ru/archetypes/vindicator\">Воздаятель</a>"
+   },
+   "url": "https://pf2.ru/feats/thorough%20research",
+   "source": "Основная книга игрока 2"
+  },
+  "Blind-Fight": {
+   "name": "Бой вслепую",
+   "traits": [
+    {
+     "slug": "fighter",
+     "name": "Воин"
+    },
+    {
+     "slug": "rogue",
+     "name": "Плут"
+    },
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    },
+    {
+     "slug": "ranger",
+     "name": "Следопыт"
+    }
+   ],
+   "html": "Ваши инстинкты позволяют лучше чувствовать плохо видимых и невидимых противников. Вам не нужно совершать чистой проверки, чтобы выбрать целью плохо видимое существо. Вы не считаетесь застигнутым врасплох спрятанными от вас существами (если не застигнуты ими врасплох по иной причине, помимо спрятанности), и чтобы выбрать спрятанное существо целью, вам достаточно успешной чистой проверки со СЛ 5.<br>\nКогда вы рядом с необнаруженным существом, уровень которого равен или меньше вашего, оно вместо необнаруженного считается для вас спрятанным.",
+   "prereqHtml": "мастерское Внимание",
+   "prereqText": "мастерское Внимание",
+   "fields": {
+    "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/171\" href=\"https://pf2.ru/archetypes/exorcist\">Exorcist</a>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/63\" href=\"https://pf2.ru/archetypes/horizon walker\">Идущий за горизонт</a>"
+   },
+   "url": "https://pf2.ru/feats/blind-fight",
+   "source": "Основная книга игрока"
+  },
+  "Clue Them All In": {
+   "name": "Массовое обсуждение улики",
+   "traits": [
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    }
+   ],
+   "html": "Вы можете поделиться сведениями сразу со всеми своими союзниками. Когда вы используете ответное действие <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2812\" href=\"https://pf2.ru/actions/clue in\">Обсуждение улики</a>, все ваши союзники, совершающие ту же связанную с вашим текущим расследованием проверку, получают ситуативный бонус бонус  от Обсуждения улики. Если вы используете эту способность в ходе сцены, союзник должен совершить проверку в течение 1 раунда после того, как вы применили эту способность.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/clue%20them%20all%20in",
+   "source": "Основная книга игрока 2"
+  },
+  "Defensive Stratagem": {
+   "name": "Стратагема защиты",
+   "traits": [
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    }
+   ],
+   "html": "Тщательно изучив врага, вы можете сделать вывод о том, как лучше избегать его атак. При использовании <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2813\" href=\"https://pf2.ru/actions/devise a stratagem\">Выработки стратагемы</a> после броска d20 вы можете выбрать стратагему защиты вместо стратагемы атаки или стратагемы навыка.\n<br>\n<b>Стратагема защиты:</b> вы не можете совершать Удары по цели до начала вашего следующего хода. Вы получаете ситуативный бонус +1 ко всем защитам против исходящих от цели эффектов до начала вашего следующего хода.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/defensive%20stratagem",
+   "source": "Основная книга игрока 2"
+  },
+  "Whodunnit?": {
+   "name": "Кто виноват?",
+   "traits": [
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    }
+   ],
+   "html": "Вы вдумчиво размышляете о деле и уточняете некоторые детали.\nЕсли вы используете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2811\" href=\"https://pf2.ru/actions/pursue a lead\">Рассмотрение зацепки</a> и узнаёте, что за изучаемой вами деталью стоит какая-то загадка, то при начале расследования вы можете задать два связанных с изучаемой уликой вопроса. <br>\nВедущий должен ответить «да» или «нет» правдиво, однако, если ответ введёт вас в заблуждение или не поможет вашему расследованию, ведущий может сказать «несущественно». Вы не можете использовать эту способность больше одного раза для одного расследования, даже в разные дни. <br>\nВы выбираете вопросы из следующего списка. Они должны относиться к детали, благодаря которой вы начинаете расследование.\n<ul>\n<li>Была ли улика оставлена [дескриптор существа]? (Выберите дескриптор существа, например <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/628\" href=\"https://pf2.ru/traits/humanoid\">«гуманоид»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/584\" href=\"https://pf2.ru/traits/dwarf\">«дварф»</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/722\" href=\"https://pf2.ru/traits/undead\">«нежить»</a>; дескриптор должен был присутствовать в момент, когда была оставлена улика). </li>\n<li>\nУлика была оставлена в течение прошедшего часа? </li>\n<li>\nУлика была оставлена в течение прошедшего дня? </li>\n<li>\nКогда существо оставило улику, испытывало ли оно всплеск эмоций? </li>\n<li>\nПыталось ли существо спрятать эту улику? </li>\n</ul>",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Частота": "1 в день"
+   },
+   "url": "https://pf2.ru/feats/whodunnit%253F",
+   "source": "Основная книга игрока 2"
+  },
+  "Just One More Thing": {
+   "name": "Ещё кое-что",
+   "traits": [
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    },
+    {
+     "slug": "fortune",
+     "name": "Удача"
+    }
+   ],
+   "html": "После того как ваша попытка повлиять на кого-либо заканчивается дурно, вы сообщаете ещё немного сведений или задаёте конкретный вопрос, чем, возможно, спасёте своё положение. Перебросьте проваленную проверку и используйте новый результат. <br>\nЕсли цель проваленной проверки связана с одним из ваших активных расследований, удвойте бонус расследования от <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2811\" href=\"https://pf2.ru/actions/pursue a lead\">Рассмотрения зацепки</a> к вашей новой проверке. После этого цель становится временно невосприимчива к этой способности на 1 день. <br>\nВы также можете использовать это действие при провале (но не критическом провале) <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2389\" href=\"https://pf2.ru/actions/lie\">Лжи</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2391\" href=\"https://pf2.ru/actions/gather information\">Сбора информации</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2392\" href=\"https://pf2.ru/actions/make an impression\">Улучшения впечатления</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2394\" href=\"https://pf2.ru/actions/coerce\">Угрозы</a>. Это требует не 1 действие, а половину того времени, которое вы потратили на исходную проверку, но не менее 1 раунда.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Требования": "вашим последним действием была <span class=\"rhombus-wrap\">"
+   },
+   "url": "https://pf2.ru/feats/just%20one%20more%20thing",
+   "source": "Основная книга игрока 2"
+  },
+  "Ongoing Strategy": {
+   "name": "Продолжительная стратегия",
+   "traits": [
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    }
+   ],
+   "html": "Вы постоянно изучаете мельчайшие детали того, как передвигаются существа вокруг вас, даже если не заготовили стратагему заранее. При любом Ударе, для которого вы не использовали Выработку стратагемы, вы всё ещё наносите урон за точность, равный количеству костей урона стратегического удара, но только если используемое оружие или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">безоружная</a> атака позволяют применять модификатор Интеллекта при <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2813\" href=\"https://pf2.ru/actions/devise a stratagem\">Выработке стратагемы</a>.",
+   "prereqHtml": "стратегический удар",
+   "prereqText": "стратегический удар",
+   "fields": {},
+   "url": "https://pf2.ru/feats/ongoing%20strategy",
+   "source": "Основная книга игрока 2"
+  },
+  "Suspect of Opportunity": {
+   "name": "Случайный подозреваемый",
+   "traits": [
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    }
+   ],
+   "html": "Иногда вашему расследованию что-то неожиданно мешает, например засада, цель которой — вас прикончить. Вы используете Подозрительную личность на спровоцировавшего врага; это действие не позволяет вам использовать черту Подозрительная личность чаще обычного.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5943\" href=\"https://pf2.ru/feats/person of interest\">Подозрительная личность</a>",
+   "prereqText": "Подозрительная личность",
+   "fields": {
+    "Условие": "существо, которое, насколько вам известно, не связано с вашими активными расследованиями, совершает против вас враждебное действие в бою"
+   },
+   "url": "https://pf2.ru/feats/suspect%20of%20opportunity",
+   "source": "Основная книга игрока 2"
+  },
+  "Empiricist's Eye": {
+   "name": "Взгляд эмпирика",
+   "traits": [
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    }
+   ],
+   "html": "Пронзительный взор позволяет вам не только подмечать всё самое важное, но и указывать на это другим. Ваши <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2315\" href=\"https://pf2.ru/actions/point out\">Указания</a> теряют дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/541\" href=\"https://pf2.ru/traits/auditory\">«слух»</a>, и союзникам не обязательно вас слышать, чтобы получить от вас информацию. Кроме того, существо, на которое вы совершили Указание, становится <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнуто врасплох</a> для ваших союзников до начала вашего следующего хода.\n<br>\n<b>Примечание:</b> если у вас есть черта <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4809\" href=\"https://pf2.ru/feats/blind-fight\">Бой вслепую</a>, то ваши союзники также получают её преимущества против существ, застигнутых врасплох при помощи Взгляда эмпирика.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--investigatormethodology\" data-key=\"investigatormethodology/6\" href=\"https://pf2.ru/investigatormethodologies/empiricism\">эмпиризм</a>",
+   "prereqText": "эмпиризм",
+   "fields": {},
+   "url": "https://pf2.ru/feats/empiricist's%20eye",
+   "source": "Основная книга игрока 2"
+  },
+  "Foresee Danger": {
+   "name": "Предвидение опасности",
+   "traits": [
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    }
+   ],
+   "html": "Вы предвидите множество вариантов атак и пытаетесь избежать их. Спровоцировавшая атака совершается не против вашего КБ, а против вашей СЛ Внимания. Хотя таким образом вы избегаете штрафов к КБ, при этом вы не избавляетесь от состояний и эффектов, дающих эти штрафы. Например, если враг применяет атаку исподтишка, он всё ещё нанесёт дополнительный урон, если вы <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнуты врасплох</a>, хотя у вас и не будет ситуативного штрафа от этого состояния.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Условие": "существо выбирает вас целью атаки и вы можете видеть атакующего"
+   },
+   "url": "https://pf2.ru/feats/foresee%20danger",
+   "source": "Основная книга игрока 2"
+  },
+  "Just As Planned": {
+   "name": "Всё идёт по плану",
+   "traits": [
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    },
+    {
+     "slug": "fortune",
+     "name": "Удача"
+    }
+   ],
+   "html": "Буквально в мгновение ока вы вычисляете дальнейшие движения противника, за счёт чего точно понимаете, куда следует целиться.\nЕсли вашим следующим действием будет <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2813\" href=\"https://pf2.ru/actions/devise a stratagem\">Выработка стратагемы</a>, то вы можете бросить d20 дважды и выбрать лучший результат.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Частота": "1 в час"
+   },
+   "url": "https://pf2.ru/feats/just%20as%20planned",
+   "source": "Основная книга игрока 2"
+  },
+  "Make 'em Sweat": {
+   "name": "В холодном поту",
+   "traits": [
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    }
+   ],
+   "html": "Ваш излюбленный метод допроса — дать подозреваемому понять, что вы видите его насквозь, пытаясь тем самым запугать до дрожи в поджилках. Если вы успешно задали Каверзный вопрос, цель также получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/76\" href=\"https://pf2.ru/conditions/frightened\">испуг 1</a> (при критическом успехе — испуг 2). Этот дополнительный эффект обладает дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/598\" href=\"https://pf2.ru/traits/fear\">«ужас»</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/590\" href=\"https://pf2.ru/traits/emotion\">«эмоции»</a>, однако все прочие эффекты Каверзного вопроса применяются даже в том случае, если цель невосприимчива к эффектам с этими дескрипторами.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--investigatormethodology\" data-key=\"investigatormethodology/8\" href=\"https://pf2.ru/investigatormethodologies/interrogation\">дознание</a>",
+   "prereqText": "дознание",
+   "fields": {},
+   "url": "https://pf2.ru/feats/make%20'em%20sweat",
+   "source": "Основная книга игрока 2"
+  },
+  "Reason Rapidly": {
+   "name": "Быстрое рассуждение",
+   "traits": [
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    }
+   ],
+   "html": "Ваш разум невероятно быстро оценивает улики. Вы немедленно используете пять или менее действий, чтобы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2367\" href=\"https://pf2.ru/actions/recall knowledge\">Вспомнить информацию</a>. Если у вас есть какие-либо способности или свободные действия, срабатывающие при попытках Вспомнить информацию, вы не можете их применить.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/reason%20rapidly",
+   "source": "Основная книга игрока 2"
+  },
+  "Share Tincture": {
+   "name": "Общая настойка",
+   "traits": [
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    }
+   ],
+   "html": "Вы используете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2814\" href=\"https://pf2.ru/actions/quick tincture\">Быструю настойку</a>; созданный вами предмет сохраняет свои свойства до начала вашего следующего хода. Затем вы можете Взаимодействием передать этот предмет другому существу. Если вы его кидаете, ваша дистанционная атака автоматически успешна. Для использования Быстрой настойки вам по-прежнему требуется универсальная пробирка.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--investigatormethodology\" data-key=\"investigatormethodology/5\" href=\"https://pf2.ru/investigatormethodologies/alchemical sciences\">алхимические науки</a>",
+   "prereqText": "алхимические науки",
+   "fields": {},
+   "url": "https://pf2.ru/feats/share%20tincture",
+   "source": "Основная книга игрока 2"
+  },
+  "Surgical Shock": {
+   "name": "Хирургический шок",
+   "traits": [
+    {
+     "slug": "attack",
+     "name": "Атака"
+    },
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    }
+   ],
+   "html": "Точно выверенным ударом вы дезориентируете врага или выбиваете его из равновесия. Пройдите проверку Медицины против СЛ Стойкости находящейся в вашей зоне досягаемости цели. От результата проверки зависит тяжесть нанесённого состояния.\n<br>\n<b>Критический успех:</b> цель получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/61\" href=\"https://pf2.ru/conditions/clumsy\">неуклюжесть 3</a> или <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/94\" href=\"https://pf2.ru/conditions/stupefied\">ошеломление 3</a> до конца вашего следующего хода. После этого цель становится временно невосприимчива к Хирургическому шоку на 1 час.\n<br>\n<b>Успех:</b> аналогичен критическому успеху, но цель получает неуклюжесть 2 или ошеломление 2.\n<br>\n<b>Провал:</b> цель едва пошатнулась. Вы получаете ситуативный бонус +1 к следующей проверке атаки против этой цели до конца вашего хода.\n<br>\n<b>Критический провал:</b> цель избегает эффекта, а вы подставляетесь, провоцируя ответные действия, как если бы совершили действие с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/645\" href=\"https://pf2.ru/traits/manipulate\">«манипуляция»</a>.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--investigatormethodology\" data-key=\"investigatormethodology/7\" href=\"https://pf2.ru/investigatormethodologies/forensic medicine\">судебная медицина</a>",
+   "prereqText": "судебная медицина",
+   "fields": {},
+   "url": "https://pf2.ru/feats/surgical%20shock",
+   "source": "Основная книга игрока 2"
+  },
+  "Plot the Future": {
+   "name": "Планирование будущего",
+   "traits": [
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "prediction",
+     "name": "Предсказание"
+    },
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    }
+   ],
+   "html": "Вы тратите 10 минут на размышление о том, как разыграются дальнейшие события. Выберите конкретную цель или занятие, которому собираетесь посвятить время в течение следующей недели, либо событие, которого вы ожидаете в тот же период. Вы узнаёте вероятность его успешности: весьма вероятно, вероятно, маловероятно или почти невероятно. Вы также получаете совет о том, как вам или вашим союзникам действовать, чтобы сделать выбранное событие более или менее вероятным (по вашему усмотрению). Вероятность события и совет придумывает ведущий.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/348\" href=\"https://pf2.ru/archetypes/time mage\">Хрономант</a>"
+   },
+   "url": "https://pf2.ru/feats/plot%20the%20future",
+   "source": "Основная книга игрока 2"
+  },
+  "Sense the Unseen": {
+   "name": "Чутьё на незримое",
+   "traits": [
+    {
+     "slug": "rogue",
+     "name": "Плут"
+    },
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    },
+    {
+     "slug": "ranger",
+     "name": "Следопыт"
+    }
+   ],
+   "html": "Высматривая врагов, вы обращаете внимание на мельчайшие детали. Хотя вы провалили проверку, вы автоматически чувствуете всех необнаруженных существ в области вашего Поиска и они становятся для вас спрятанными.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/171\" href=\"https://pf2.ru/archetypes/exorcist\">Exorcist</a>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/77\" href=\"https://pf2.ru/archetypes/shadowdancer\">Танцор теней</a>",
+    "Условие": "вы провалили проверку для Поиска"
+   },
+   "url": "https://pf2.ru/feats/sense%20the%20unseen",
+   "source": "Основная книга игрока"
+  },
+  "Strategic Bypass": {
+   "name": "Стратегическое преодоление",
+   "traits": [
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    }
+   ],
+   "html": "Планируя удар, вы принимаете во внимание устойчивости врага.\nКогда вы наносите успешный Удар, заменив бросок <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2813\" href=\"https://pf2.ru/actions/devise a stratagem\">Выработкой стратагемы</a>, вы игнорируете величину устойчивости, равную вашему модификатору Интеллекта. Эффект применяется для каждой устойчивости к вашей атаке.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/strategic%20bypass",
+   "source": "Основная книга игрока 2"
+  },
+  "Didactic Strike": {
+   "name": "Дидактический удар",
+   "traits": [
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    }
+   ],
+   "html": "Заметив зияющую дыру в обороне врага, вы можете направить ваших союзников, чтобы те уничтожили его на месте. Когда вы используете Общую стратагему, вы можете выбрать не одного союзника, а 10 или менее. Враг считается <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнутым врасплох</a> для первой атаки каждого выбранного союзника до начала вашего следующего хода. Кроме того, каждая успешная первая атака вашего союзника дополнительно наносит цели 2d6 урона за точность.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5944\" href=\"https://pf2.ru/feats/shared stratagem\">Общая стратагема</a>",
+   "prereqText": "Общая стратагема",
+   "fields": {},
+   "url": "https://pf2.ru/feats/didactic%20strike",
+   "source": "Основная книга игрока 2"
+  },
+  "Implausible Purchase": {
+   "name": "Невероятная покупка (следователь)",
+   "traits": [
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    }
+   ],
+   "html": "Просто не верится, как вам удаётся проанализировать ситуацию и подготовиться так, чтобы вовремя доставать необходимые предметы даже в отдалённых местах. Вы можете использовать <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5191\" href=\"https://pf2.ru/feats/prescient planner\">Прозорливое планирование</a>, даже если уже применяли его после последней возможности совершать покупки. Также вы можете применять его для вытаскивания предмета в качестве одиночного действия вместо занятия на два действия. Кроме того, 5 раз в день вы можете использовать Прозорливое планирование, чтобы достать обычный <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/564\" href=\"https://pf2.ru/traits/consumable\">одноразовый</a> предмет с уровнем как минимум на 6 ниже вашего.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5953\" href=\"https://pf2.ru/feats/predictive purchase\">Запланированная покупка</a>",
+   "prereqText": "Запланированная покупка",
+   "fields": {},
+   "url": "https://pf2.ru/feats/implausible%20purchase",
+   "source": "Основная книга игрока 2"
+  },
+  "Reconstruct The Scene": {
+   "name": "Реконструкция сцены",
+   "traits": [
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "rogue",
+     "name": "Плут"
+    },
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    }
+   ],
+   "html": "Вы тратите 1 минуту на осмотр небольшого места (например, одной комнаты), чтобы примерно понять, какие события произошли там за последний день. Вам нужно будет перемещаться по области, изучать следы ног, расположение объектов, пятна крови или пролитых напитков и так далее. У вас складывается смутное мысленное впечатление о произошедших там значимых событиях. Таким образом, вы узнаёте улики и детали из прошлого, включая понимание того, что и когда здесь произошло, но это понимание не идеально. Кроме того, этого недостаточно, чтобы понять, кто именно участвовал в этих событиях, если вы не знаете заранее, что этот персонаж был здесь. По решению ведущего вы также можете заметить мелкие на первый взгляд детали, которые в итоге могут оказаться важными уликами: например, запоминающееся оружие, которым было совершено убийство, или особенный плащ, который был на том, кто здесь побывал.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/reconstruct%20the%20scene",
+   "source": "Основная книга игрока"
+  },
+  "Lead Investigator": {
+   "name": "Ведущий следователь",
+   "traits": [
+    {
+     "slug": "exploration",
+     "name": "Исследование"
+    },
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    }
+   ],
+   "html": "Вы тратите 1 минуту на рассказ четырём или менее союзникам об одном из ваших текущих расследований. Эти персонажи получают тот же бонус расследования от <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2811\" href=\"https://pf2.ru/actions/pursue a lead\">Рассмотрения зацепки</a> к связанным с расследованием проверкам, что и вы. Этот бонус длится 1 день или пока вы не откажетесь от расследования (смотря что произойдёт раньше). Эта черта не передаёт другие преимущества вроде бонуса к испытаниям от <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5947\" href=\"https://pf2.ru/feats/detective's readiness\">Готовности детектива</a>.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5955\" href=\"https://pf2.ru/feats/clue them all in\">Массовое обсуждение улики</a>",
+   "prereqText": "Массовое обсуждение улики",
+   "fields": {},
+   "url": "https://pf2.ru/feats/lead%20investigator",
+   "source": "Основная книга игрока 2"
+  },
+  "Trickster's Ace": {
+   "name": "Туз в рукаве",
+   "traits": [
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    }
+   ],
+   "html": "Вы готовы даже к самым непредвиденным ситуациям, создав заготовку заклинания при помощи самопальных магических предметов, изучения магических эффектов или чего-то другого. При возникновении заданных условий заготовленное вами заклинание срабатывает, причём только на вас, даже если в обычной ситуации подействовало бы на несколько целей. Если вы переусложните условия (по усмотрению ведущего), заклинание в нужный момент может не сработать. После срабатывания заготовки заклинание расходуется, оно восстанавливается во время следующей вашей ежедневной подготовки.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Условие": "выберите во время ежедневной подготовки (см. далее)",
+    "Требования": "когда вы совершаете ежедневную подготовку, вы должны установить условие для этого ответного действия, руководствуясь теми же ограничениями, что и для условий <span class=\"rhombus-wrap\">"
+   },
+   "url": "https://pf2.ru/feats/trickster's%20ace",
+   "source": "Основная книга игрока 2"
+  },
+  "Everyone's a Suspect": {
+   "name": "Подозреваются все",
+   "traits": [
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    }
+   ],
+   "html": "Вы настолько подозрительно относитесь ко всем встречным, что привыкли держать в уме способы победить их — даже собственных союзников. После взаимодействия с существом в течение хотя бы 1 минуты вы автоматически применяете Рассмотрение зацепки с этим существом в качестве цели расследования. У вас может быть любое количество таких расследований в любое время, и вы не должны отказываться от них, когда используете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2811\" href=\"https://pf2.ru/actions/pursue a lead\">Рассмотрение зацепки</a>.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/everyone's%20a%20suspect",
+   "source": "Основная книга игрока 2"
+  },
+  "Just the Facts": {
+   "name": "Ничто кроме фактов",
+   "traits": [
+    {
+     "slug": "investigator",
+     "name": "Следователь"
+    }
+   ],
+   "html": "Ваше понимание всего на свете настолько фундаментально, что результаты ваших исследований попросту не могут быть ложными. Вы получаете постоянное <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/89\" href=\"https://pf2.ru/conditions/quickened\">ускорение</a>, дополнительное действие от которого можете использовать только для попыток <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2367\" href=\"https://pf2.ru/actions/recall knowledge\">Вспомнить информацию</a>. Вы также получаете следующие преимущества при попытке <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2367\" href=\"https://pf2.ru/actions/recall knowledge\">Вспомнить информацию</a>.\n<ul>\n<li>Проверки, чтобы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2367\" href=\"https://pf2.ru/actions/recall knowledge\">Вспомнить информацию</a>, больше не будут для вас <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/690\" href=\"https://pf2.ru/traits/secret\">тайными</a>. </li>\n<li>\nРезультат этих проверок всегда считается на одну ступень лучше. </li>\n<li>\nЕсли какой-то эффект (например, <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5142\" href=\"https://pf2.ru/feats/dubious knowledge\">Сомнительные знания</a>) заставляет вас получить неверную информацию при такой проверке, вы знаете, какая её часть ложная. </li>\n<li>\nКогда один из ваших союзников пытается <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2367\" href=\"https://pf2.ru/actions/recall knowledge\">Вспомнить информацию</a> и получает неверные сведения, вы понимаете это, если с вами поделятся этими сведениями. </li>\n</ul>",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5954\" href=\"https://pf2.ru/feats/thorough research\">Тщательное исследование</a>",
+   "prereqText": "Тщательное исследование",
+   "fields": {},
+   "url": "https://pf2.ru/feats/just%20the%20facts",
+   "source": "Основная книга игрока 2"
+  }
+ },
+ "options": {
+  "Alchemical Sciences": {
+   "name": "Алхимические науки",
+   "html": "Ваша методология опирается на химический и алхимический анализ: вы получаете информацию благодаря жидкостям и частицам, оставленным на месте преступления. Вы достаточно сведущи в алхимии, чтобы быстро создавать настойки, которые могут помочь вам в расследованиях.<br>\nНавык Ремесло становится для вас изученным и вы получаете черту навыка <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5117\" href=\"https://pf2.ru/feats/alchemical crafting\">Алхимическое ремесло</a>. Вы бесплатно получаете обычную <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2724\" href=\"https://pf2.ru/equipment/formula book (blank)\">книгу формул</a>, в которой содержатся формулы двух дополнительных обычных алхимических предметов 1 уровня по вашему выбору, которые должны быть инструментами или эликсирами. Каждый раз, когда вы получаете новый уровень, вы узнаёте <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2214\" href=\"https://pf2.ru/rules/formulas?rule=2214\">формулу</a> одного обычного алхимического инструмента или эликсира (его уровень не должен превышать максимальный уровень предметов, которые вы можете создать).<br>\nВо время вашей ежедневной подготовки вы можете создать универсальные пробирки в количестве, равном вашему модификатору Интеллекта. Вы можете использовать действие Быстрая настойка, чтобы превратить одну из этих пробирок в алхимический инструмент или эликсир, формула которого вам известна. Если у вас есть несколько способностей, позволяющих создавать универсальные пробирки (например, если вы взяли мультиклассовый архетип <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/228\" href=\"https://pf2.ru/archetypes/alchemist\">алхимика</a>), то вы можете использовать любые созданные вами универсальные пробирки для любых требующих их применения способностей.\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-2814-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-2814-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-2814-level-ru\"></span>\n    </div>\n    <div id=\"action-2814-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-2814-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-2814-text-ru\"> loading...</div>\n</div>\n</div>",
+   "url": "https://pf2.ruhttps://pf2.ru/investigatormethodologies/alchemical%20sciences"
+  },
+  "Empiricism": {
+   "name": "Эмпиризм",
+   "html": "Всё, что вас окружает, — это сведения. Сбор статистики, тщательные подсчёты и индуктивное мышление позволяют вам вычислить самый вероятный результат любого развития событий, и ваше внимание моментально цепляется за всё, что находится не на своём месте.<br>\nОдин из связанных с Интеллектом навыков по вашему выбору становится для вас изученным. Вы получаете черту следователя <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5938\" href=\"https://pf2.ru/feats/that's odd\">Что-то не так</a>  и свободное действие Стремительный осмотр.\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-2815-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-2815-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-2815-level-ru\"></span>\n    </div>\n    <div id=\"action-2815-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-2815-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-2815-text-ru\"> loading...</div>\n</div>\n</div>",
+   "url": "https://pf2.ruhttps://pf2.ru/investigatormethodologies/empiricism"
+  },
+  "Esoterica": {
+   "name": "Эзотерика",
+   "html": "Эту методологию может взять <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/306\" href=\"https://pf2.ru/archetypes/palatine detective\">сыщик княжьего ока</a>.<br>\nВы изучаете Оккультизм или Религию и получаете черту навыка <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5195\" href=\"https://pf2.ru/feats/quick identification\">Быстрое опознание магии</a>. Кроме того, выберите один обычный фокус из списка сакральных заклинаний и один обычный фокус из списка оккультных заклинаний. Вы можете неограниченно сотворять эти заклинания как врождённые. Атака заклинанием и СЛ заклинаний считаются для вас изученными. Ваша заклинательная характеристика - Интеллект.",
+   "url": "https://pf2.ruhttps://pf2.ru/investigatormethodologies/esoterica"
+  },
+  "Forensic Medicine": {
+   "name": "Судебная медицина",
+   "html": "Вы знаете, что в большинстве случаев, особенно когда дело касается убийств, преступники оставляют на телах больше улик, чем им хотелось. Ушибы, сломанные кости, кровавые пятна и даже жизненный цикл насекомых-падальщиков могут предоставить вам ценные зацепки, способные помочь восстановить картину.<br>\nНавык Медицина становится для вас изученным, вы получаете черты навыка <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5125\" href=\"https://pf2.ru/feats/battle medicine\">Медицина в бою</a>  и <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6483\" href=\"https://pf2.ru/feats/forensic acumen\">Проницательная экспертиза</a> . При использовании вами Медицины в бою её цель при успехе восстанавливает дополнительные ПЗ, равные вашему уровню. Кроме того, цель становится временно невосприимчива к Медицине в бою на 1 час, а не на 1 день.",
+   "url": "https://pf2.ruhttps://pf2.ru/investigatormethodologies/forensic%20medicine"
+  },
+  "Interrogation": {
+   "name": "Дознание",
+   "html": "Дознание Все инстинктивно доверяют вам либо из-за вашего врождённого обаяния, либо из-за вашего стремления всегда и во всём держаться правды. Вы способны легко разговорить любого и даже выработали техники допроса, которые помогают вам докапываться до истины во время расследования. <br>\nНавык Дипломатия становится для вас изученным, вы получаете черту навыка <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5184\" href=\"https://pf2.ru/feats/no cause for alarm\">Не надо пугаться</a>. Вы можете использовать Рассмотрение зацепки в ходе попытки <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2392\" href=\"https://pf2.ru/actions/make an impression\">Улучшить впечатление</a>, задавая вопросы, связанные с существом, с которым вы разговариваете, или с темой, которую вы обсуждаете. Вы также получаете действие Каверзный вопрос.\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-2816-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-2816-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-2816-level-ru\"></span>\n    </div>\n    <div id=\"action-2816-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-2816-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-2816-text-ru\"> loading...</div>\n</div>\n</div>",
+   "url": "https://pf2.ruhttps://pf2.ru/investigatormethodologies/interrogation"
+  }
+ },
+ "features": {
+  "Methodology": {
+   "name": "Методология",
+   "html": "Ваши изыскания наделили вас смекалкой во многих областях, но лишь один из методов ведения расследования привлёк ваш всеобъемлющий интерес — и не исключено, что он стал вашей навязчивой идеей. Выберите одну из методологий, перечисленных ниже."
+  },
+  "On the Case": {
+   "name": "Расследование дела",
+   "html": "Будучи следователем, вы воспринимаете приключения как отдельные дела, ждущие раскрытия. Вы получаете одно занятие и одно ответное действие, которые помогут вам в расследовании."
+  },
+  "Devise a Stratagem": {
+   "name": "Выработка стратагемы",
+   "html": "Вы способны разыграть битву в чертогах своего разума и поэтому в бою полагаетесь на интеллект, а не на физическую силу."
+  },
+  "Strategic Strike": {
+   "name": "Стратегический удар",
+   "html": "Когда вы наносите тщательно спланированный и обдуманный  удар, вы бьёте точно в цель. Если при совершении Удара вы добавляете модификатор Интеллекта к проверке атаки из-за Выработки стратагемы, вы дополнительно наносите 1d6 урона  за точность.<br>\nПо мере повышения уровня следователя растёт и смертоносная мощь вашего стратегического удара: добавьте по одной кости на 5, 9, 13 и 17 уровнях."
+  },
+  "Keen Recollection": {
+   "name": "Острая память",
+   "html": "Вы способны вспоминать относящиеся к делу факты из чуждых  вам областей. Ваш бонус умения при проверках неизученных  навыков, чтобы Вспомнить информацию, равен вашему уровню, а не +0."
+  },
+  "Skillful Lessons": {
+   "name": "Достойный урок",
+   "html": "На 3 уровне и каждом последующем нечётном уровне вы получаете черту навыка. Это должна быть черта навыка, связанного  с Интеллектом, Мудростью или Харизмой, или черта навыка, полученного от методологии."
+  },
+  "Vigilant Senses": {
+   "name": "Неусыпное внимание",
+   "html": "Во время странствий вы привыкли подмечать малейшие детали. Ваш уровень умения во Внимании повышается до мастерского."
+  },
+  "Deductive Improvisation": {
+   "name": "Дедуктивная импровизация",
+   "html": "Вы обращаетесь к дедукции, чтобы выполнить любую задачу, если это необходимо для раскрытия дела. Вы можете совершать любые проверки неизученных навыков, даже если они требуют изучения. Вы можете совершать проверки навыков, которые требуют экспертного уровня умения, если эти навыки вами изучены. И наконец, вы можете совершать проверки навыков, которые требуют мастерского уровня умения, если умелы в них на экспертном уровне."
+  },
+  "Incredible Senses": {
+   "name": "Невероятное внимание",
+   "html": "Вы замечаете недоступные обычным наблюдающим вещи. Ваш\nуровень умения во Внимании повышается до легендарного."
+  },
+  "Master Detective": {
+   "name": "Мастер-детектив",
+   "html": "Став мастером-детективом, вы способны раскрыть любое дело и найти все улики. Ваша репутация бежит впереди вас, и вы внушаете ужас в сердца даже самых отпетых негодяев. Ваш уровень  умения в классовой СЛ следователя повышается до мастерского.  <br>\n Если вы входите в новое место, где имеется улика, которая способна помочь вам найти ответ на вопрос, лежащий в основе вашего активного расследования, ведущий должен сообщить вам   о её существовании и типе: это может быть объект, личность, эффект заклинания и так далее. Когда вы находите улику, ведущий должен сказать вам об этом. Если в определённом месте больше одной улики, ведущий сам выбирает, о какой из них рассказать. <br>\nОднако, когда вы найдёте там одну из улик, даже если ведущий  выбрал не её или вы нашли не все улики, ведущий всё равно должён сказать вам, что вы обнаружили улику.\n        </div>\n      </div>\n      <div class=\"non-print\">\n      </div>\n    </div>\n    <div class=\"tab-content\""
+  }
+ }
+}

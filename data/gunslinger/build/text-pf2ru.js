@@ -218,24 +218,21 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-4869": {
-  "name": "Quick Draw",
-  "html": "<p>You draw your weapon and attack with the same motion. You Interact to draw a weapon, then Strike with that weapon.</p>",
+  "name": "Быстрое выхватывание",
+  "html": "Вы одним движением выхватываете оружие и сразу же атакуете им. Вы совершаете Взаимодействие, чтобы выхватить оружие, после чего наносите им Удар.",
   "prereqText": "",
   "prereqHtml": "",
-  "fields": {},
+  "fields": {
+   "Архетипы": "<i>Alkenstar Agent</i>,  <i>Butterfly Blade</i>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/267\" href=\"https://pf2.ru/archetypes/vigilante\">Вигилант</a>"
+  },
   "traits": [
    {
-    "slug": "ranger",
-    "name": "Ranger"
-   },
-   {
     "slug": "rogue",
-    "name": "Rogue"
+    "name": "Плут"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4869",
-  "source": "Player Core pg. 159",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/quick%20draw",
+  "source": "Основная книга игрока"
  },
  "feat-3163": {
   "name": "Risky Reload",
@@ -364,20 +361,16 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-4875": {
-  "name": "Running Reload",
-  "html": "<p>You can reload your weapon on the move. You <a href=\"https://2e.aonprd.com/Actions.aspx?ID=88\">Stride</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=87\">Step</a>, or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=63\">Sneak</a>, then <a href=\"https://2e.aonprd.com/Actions.aspx?ID=80\">Interact</a> to reload.</p>",
+  "name": "Перезарядка на ходу",
+  "html": "Вы можете перезаряжать оружие в движении. Вы совершаете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2305\" href=\"https://pf2.ru/actions/stride\">Перемещение</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2304\" href=\"https://pf2.ru/actions/step\">Шаг</a>, или пытаетесь <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2405\" href=\"https://pf2.ru/actions/sneak\">Красться</a>, а затем используете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2297\" href=\"https://pf2.ru/actions/interact\">Взаимодействие</a>, чтобы перезарядить оружие.",
   "prereqText": "",
   "prereqHtml": "",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "ranger",
-    "name": "Ranger"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4875",
-  "source": "Player Core pg. 159",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "fields": {
+   "Архетипы": "<i>Alkenstar Agent</i>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/238\" href=\"https://pf2.ru/archetypes/archer\">Лучник</a>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/325\" href=\"https://pf2.ru/archetypes/crossbow infiltrator\">дроу-стрелок</a>,  <i>Game Hunter</i>"
+  },
+  "traits": [],
+  "url": "https://pf2.ru/feats/running%20reload",
+  "source": "Основная книга игрока"
  },
  "feat-3169": {
   "name": "Advanced Shooter",

@@ -106,6 +106,21 @@
       }
     ]
   },
+  "pf2ru": {
+    "cards": "rogueracket",
+    "features": {
+      "Rogue's Racket": "Плутовской стиль",
+      "Sneak Attack": "Атака исподтишка",
+      "Surprise Attack": "Внезапная атака",
+      "Deny Advantage": "Манёвренность",
+      "Weapon Tricks": "Оружейные приёмы",
+      "Evasive Reflexes": "Уклонение",
+      "Debilitating Strike": "Контузящий удар",
+      "Master Tricks": "Мастерские приёмы",
+      "Double Debilitation": "Двойной контузящий удар",
+      "Master Strike": "Мастерский удар"
+    }
+  },
   "themes": [
     "theme-mobility",
     "theme-stealth",

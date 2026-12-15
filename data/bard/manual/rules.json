@@ -47,6 +47,19 @@
       }
     }
   },
+  "pf2ru": {
+    "cards": "bardmuse",
+    "features": {
+      "Muses": "Музы",
+      "Bard Spellcasting": "Заклинания барда",
+      "Spell Repertoire": "Репертуар заклинаний",
+      "Composition Spells": "Заклинания-композиции",
+      "Signature Spells": "Фирменные заклинания",
+      "Performer's Heart": "Непоколебимость",
+      "Greater Performer's Heart": "Улучшенная непоколебимость",
+      "Magnum Opus": "Шедевр"
+    }
+  },
   "themes": [
     "theme-composition",
     "theme-enigma",

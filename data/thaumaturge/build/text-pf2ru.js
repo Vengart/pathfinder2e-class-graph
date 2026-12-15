@@ -154,7 +154,12 @@
   "fields": {
    "Архетипы": "Elementalist*, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/207\" href=\"https://pf2.ru/archetypes/elementalist\">Элементалист</a>,  <i>Shadowcaster</i>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/173\" href=\"https://pf2.ru/archetypes/soul warden\">Soul Warden</a>"
   },
-  "traits": [],
+  "traits": [
+   {
+    "slug": "wizard",
+    "name": "Волшебник"
+   }
+  ],
   "url": "https://pf2.ru/feats/familiar",
   "source": "Основная книга игрока"
  },
@@ -251,6 +256,10 @@
    {
     "slug": "witch",
     "name": "Ведьма"
+   },
+   {
+    "slug": "wizard",
+    "name": "Волшебник"
    },
    {
     "slug": "sorcerer",
@@ -451,36 +460,31 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-5004": {
-  "name": "Incredible Familiar",
-  "html": "<p>Your familiar is imbued with even more magic than other familiars. You can select a base of six familiar or master abilities each day, instead of four.</p><p><b>Special</b> Add the bonus familiar abilities you gain for being a witch to this amount.</p>",
-  "prereqText": "Enhanced Familiar",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4717\">Enhanced Familiar</a>",
+  "name": "Невероятный фамильяр",
+  "html": "Ваш фамильяр пропитан магией куда больше, чем другие фамильяры. Вы можете выбрать шесть способностей фамильяра или хозяина каждый день (а не четыре).<br>\n<b>Примечание:</b> прибавьте дополнительные способности фамильяра, которые вы получаете благодаря классу ведьмы.",
+  "prereqText": "Улучшенный фамильяр",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4717\" href=\"https://pf2.ru/feats/enhanced familiar\">Улучшенный фамильяр</a>",
   "fields": {},
   "traits": [
    {
-    "slug": "witch",
-    "name": "Witch"
+    "slug": "animist",
+    "name": "Анимист"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5004",
-  "source": "Player Core pg. 188",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/incredible%20familiar",
+  "source": "Основная книга игрока"
  },
  "feat-4607": {
-  "name": "Know-It-All",
-  "html": "<p>When you succeed at a check to Recall Knowledge, you gain additional information or context. When you critically succeed at a check to Recall Knowledge, you get additional information or context or can ask an additional follow-up question (the GM chooses which).</p>",
-  "prereqText": "[Bard] enigma muse",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=3\">[Bard</a>] <a href=\"https://2e.aonprd.com/Muses.aspx?ID=1\">enigma muse</a>",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "bard",
-    "name": "Bard"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4607",
-  "source": "Player Core pg. 104",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Всезнайка",
+  "html": "Когда вы успешно проходите проверку, чтобы Вспомнить информацию, вы получаете дополнительную информацию или сведения. Когда вы критически успешно проходите такую проверку, то по решению ведущего сможете получить ещё больше дополнительной информации или полезных сведений, чем обычно, либо сможете задать дополнительный вопрос.",
+  "prereqText": "[ Бард ] энигма",
+  "prereqHtml": "[ <a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/32\" href=\"https://pf2.ru/classes/bard?tab=details\">Бард</a> ] <a class=\"item-link quicklink item-link--bardmuse\" data-key=\"bardmuse/5\" href=\"https://pf2.ru/bardmuses/enigma\">энигма</a>",
+  "fields": {
+   "Архетип": "<i>Oatia Skysage</i>"
+  },
+  "traits": [],
+  "url": "https://pf2.ru/feats/know-it-all",
+  "source": "Основная книга игрока"
  },
  "feat-8372": {
   "name": "Share Weakness",

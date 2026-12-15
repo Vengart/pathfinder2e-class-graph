@@ -2,42 +2,37 @@
 (window.CLASS_TEXT = window.CLASS_TEXT || {})["pf2ru"] = {
  "root": {
   "name": "Алхимик",
-  "html": "A master of alchemy who brews bombs, elixirs, mutagens and poisons each day and in the heat of battle. The research field is chosen at 1st level (cards above the tree); some feats require a particular field.<hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=56\">Alchemy</a></h4><p>You understand the reactions between all manner of reagents and can concoct alchemical items to meet your needs. You can do this using normal reagents and the Craft activity, or you can use specially prepared chemicals that allow you to craft temporary items quickly and at no cost. Over time, you can create more and more alchemical items for free, and since each of them becomes more and more powerful, you advance in power dramatically, leaving behind those who don't understand your strange science.</p><p>You gain the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5117\">Alchemical Crafting</a> feat, and you can automatically identify alchemical items that you have the formula for.</p><p>An alchemist keeps meticulous formulas for every item they can create. You start with a standard <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2724\">formula book</a> for free. The formula book contains the formulas for two common 1st-level <a href=\"https://2e.aonprd.com/Equipment.aspx?Category=6\">alchemical items</a> of your choice, in addition to any formulas you gained from Alchemical Crafting and your research field.</p><p>Each time you gain a level, you can add the formulas for two common alchemical items to your formula book. These new formulas can be for any level of item you can create. You learn these formulas automatically, but it's also possible to find or buy additional formulas in settlements or from other alchemists, or to select the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5164\">Inventor</a> skill feat so you can invent them.</p><p>As normal, having the base formula is sufficient when Crafting upgraded types of the item—you don't need to learn higher-level formulas. For instance, if you have the 1st-level formula for a minor elixir of life, you can create a minor, lesser, moderate, greater, major, or true elixir of life as long as you meet the level and other prerequisites. Items with type entries that have widely varied functions require separate formulas, but most alchemical items have a structure similar to elixir of life.</p><p>During your daily preparations, you spend some time to create alchemical items that can be used over the course of the day. You don't need to attempt a Crafting check to do this, you can use an alchemist's toolkit instead of an alchemist's lab, and you ignore both the number of days typically required to create the items and any alchemical raw materials requirements. You can Craft a number of alchemical items up to 4 + your Intelligence modifier. Each item must be in your formula book, have an item level equal to or lower than your level, and have the consumable trait. These items have the infused trait and remain potent for 24 hours or until your next daily preparations, whichever comes first.</p><p>You know how to prepare fast-acting chemicals into versatile vials, special items that can be used as bombs and be turned into other alchemical items by introducing special reagents. During your daily preparations, you can create a number of versatile vials up to 2 + your Intelligence modifier, which is also your maximum number of vials. If you're below your maximum number, you can gather reagents from the environment around you. For every 10 minutes you spend in exploration mode, you regain 2 vials; this doesn't prevent you from participating in other exploration activities.</p><p>Versatile vials are infused items, and are destroyed if not used by the next time you make your daily preparations. A vial you create is always the highest type you could Craft. See the sidebar for statistics on using a versatile vial as a bomb. You can also use vials for Quick Alchemy (see below) and your research field can add to the ways you can use a vial.</p><p>You can store all your versatile vials within your alchemist's toolkit, with no increase to its Bulk. Though versatile vials are physical objects, they can't be duplicated or preserved in any way.</p><p>You gain the Quick Alchemy action to make the items you need on the fly.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=56\">Formula Book</a></h4><p>An alchemist keeps meticulous formulas for every item they can create. You start with a standard <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2724\">formula book</a> for free. The formula book contains the formulas for two common 1st-level <a href=\"https://2e.aonprd.com/Equipment.aspx?Category=6\">alchemical items</a> of your choice, in addition to any formulas you gained from Alchemical Crafting and your research field.</p><p>Each time you gain a level, you can add the formulas for two common alchemical items to your formula book. These new formulas can be for any level of item you can create. You learn these formulas automatically, but it's also possible to find or buy additional formulas in settlements or from other alchemists, or to select the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5164\">Inventor</a> skill feat so you can invent them.</p><p>As normal, having the base formula is sufficient when Crafting upgraded types of the item—you don't need to learn higher-level formulas. For instance, if you have the 1st-level formula for a minor elixir of life, you can create a minor, lesser, moderate, greater, major, or true elixir of life as long as you meet the level and other prerequisites. Items with type entries that have widely varied functions require separate formulas, but most alchemical items have a structure similar to elixir of life.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Feats.aspx?ID=6185\">Advanced Alchemy</a></h4><p>You gain the <a href=\"https://2e.aonprd.com/Rules.aspx?ID=3282\">advanced alchemy benefits</a>, and you can create 4 alchemical consumables during your daily preparations.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=56\">Versatile Vials</a></h4><p>You know how to prepare fast-acting chemicals into versatile vials, special items that can be used as bombs and be turned into other alchemical items by introducing special reagents. During your daily preparations, you can create a number of versatile vials up to 2 + your Intelligence modifier, which is also your maximum number of vials. If you're below your maximum number, you can gather reagents from the environment around you. For every 10 minutes you spend in exploration mode, you regain 2 vials; this doesn't prevent you from participating in other exploration activities.</p><p>Versatile vials are infused items, and are destroyed if not used by the next time you make your daily preparations. A vial you create is always the highest type you could Craft. See the sidebar for statistics on using a versatile vial as a bomb. You can also use vials for Quick Alchemy (see below) and your research field can add to the ways you can use a vial.</p><p>You can store all your versatile vials within your alchemist's toolkit, with no increase to its Bulk. Though versatile vials are physical objects, they can't be duplicated or preserved in any way.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Actions.aspx?ID=2801\">Quick Alchemy</a></h4><p>You can either use up a versatile vial to make another alchemical consumable at a moment's notice or create an especially short-lived versatile vial. Any effect created by an item made with Quick Alchemy that would have a duration longer than 10 minutes lasts for 10 minutes instead. <ul><li><b>Create Consumable</b> You expend one of your versatile vials to create a single alchemical consumable item of your level or lower that's in your formula book. You don't have to spend the normal monetary cost in alchemical raw materials or need to attempt a Crafting check. This item has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=797\">infused</a> trait, but it remains potent only until the start of your next turn. (As normal, you need only one formula for an item to create any level of that item.)</li><li><b>Quick Vial</b> You create a versatile vial that can be used only as a bomb or for the versatile vial option from your research field (it can't be used to create a consumable, for example). This item has the infused trait, but it remains potent only until the end of your current turn.</li></ul><details class=\"clarification\"><details-summary> Paizo Clarification</details-summary>Quick Alchemy creates an item that remains potent only until the start of your next turn (or end of your current turn for a versatile vial), and says that an effect created by such an item that would have a duration longer than 10 minutes lasts for 10 minutes instead. The part saying the item “remains potent” means the item can be Activated only in that time frame. The effect is any ongoing effect after the item's activated.</p><p>For example, if you used Quick Alchemy to create a greater <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3321\">silvertongue mutagen</a>, you would need to drink it by the start of your next turn or it would go inert. If you did drink it in that time, you would gain its effects, but only for 10 minutes instead of for its normal 1-hour duration.</p><p>Similarly, if you created <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3340\">lethargy poison</a>, you would need to Activate it by applying it before the start of your next turn, then the weapon would remained poisoned for up to 10 minutes. If someone waited 9 minutes, then hit with a Strike with the poisoned weapon, the affliction could last beyond the 10-minute limit due to the exception for <a href=\"https://2e.aonprd.com/Classes.aspx?ID=56\">slow-acting afflictions</a> in the Key Terms sidebar</details></p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=56\">Field Discovery</a></h4><p>You learn a discovery listed in your research field</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=56\">Powerful Alchemy</a></h4><p>Alchemical items you infuse are particularly potent. When you create an infused alchemical item that allows a saving throw, you can change its DC to your class DC.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=56\">Double Brew</a></h4><p>You know your formulas so well that you can concoct two items at once. When using the Quick Alchemy action, you can create two items. These items don’t have to be the same. If you create two consumables, you have to expend a versatile vial for each one.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=56\">Advanced Vials</a></h4><p>Your experience helps you improve your field vials with a benefit particular to your research field.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=56\">Chemical Hardiness</a></h4><p>Imbibing alchemical compounds has strengthened your organs. Your proficiency rank for Fortitude saves increases to master. When you roll a success on a Fortitude save, you get a critical success instead.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=56\">Greater Field Discovery</a></h4><p>You learn an incredible discovery that advances your understanding of your field, as described in your research field.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=56\">Explosion Dodger</a></h4><p>Your experiments taught you to fling yourself out of the way of sudden explosions. Your proficiency rank for Reflex saves increases to master. When you roll a success on a Reflex save, you get a critical success instead.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=56\">Abundant Vials</a></h4><p>You’re permanently quickened, and can use the extra action only to use Quick Alchemy to create a quick vial. You can create only one vial with this action, even if you have double brew or a similar ability.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=56\">Alchemical Mastery</a></h4><p>Your concoctions are incredibly effective. Your proficiency rank for your alchemist class DC increases to master.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=56",
-  "note": "Описание есть только в оригинале Archives of Nethys."
+  "html": "<h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/alchemist\">Алхимия</a></h4>Вы понимаете, как взаимодействуют всевозможные реагенты, и можете создавать полезные алхимические предметы. В своих опытах вы способны использовать как обычные реагенты и занятие Создание предмета, так и специальным образом подготовленные химикаты, при помощи которых умеете быстро и бесплатно создавать недолговечные предметы. Чем опытнее вы становитесь, тем больше бесплатных алхимических предметов вы можете создавать, и поскольку каждый такой предмет становится мощнее, ваше могущество существенно возрастает, возвышая вас над теми, кто не в силах постичь вашу необычную науку.<br/>\nВы получаете черту <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5117\" href=\"https://pf2.ru/feats/alchemical crafting\">Алхимическое ремесло</a> и способны автоматически опознать алхимические предметы, формулы которых у вас есть.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/alchemist\">Книга формул</a></h4>Алхимик тщательно записывает формулы каждого предмета, который может создать. В начале игры вы бесплатно получаете <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2724\" href=\"https://pf2.ru/equipment/formula book (blank)\">обычную книгу формул</a>.\nВ ней уже есть формулы двух обычных алхимических предметов 1 уровня по вашему выбору, а также формулы, полученные благодаря черте Алхимическое ремесло и выбранной вами области исследований. <br/>\nКаждый раз, когда вы получаете новый уровень, вы добавляете в книгу формулы двух обычных алхимических предметов. Уровень предметов не должен превышать максимальный уровень предметов, которые вы можете создать. Эти формулы вы изучаете автоматически, но помимо этого можете самостоятельно найти или купить новые формулы в поселениях и у других алхимиков или даже изобрести их самостоятельно при помощи черты навыка <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5164\" href=\"https://pf2.ru/feats/inventor\">Изобретатель</a>.<br/>\nКак правило, базовой формулы достаточно для Создания предмета улучшенного типа — формулы более высокого уровня изучать не нужно. Например, если у вас есть формула низшего эликсира жизни (1 уровень), вы сможете создавать низший, малый, средний, улучшенный, высший и истинный эликсир жизни, как только достигнете соответствующего уровня и выполните прочие критерии. Предметы, у которых есть несколько типов с различными функциями, требуют отдельных формул, однако большинство алхимических предметов устроены аналогично эликсиру жизни.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/alchemist\">Продвинутая алхимия</a></h4>Во время ежедневной подготовки вы тратите время на создание алхимических предметов, которые могут пригодиться в этот день. Для этого вам не требуется совершать проверку Ремесла, вы можете использовать инструменты алхимика вместо лаборатории и при создании игнорируете и требуемое для создания число дней, и требуемое для создания алхимическое сырьё. Вы Создаёте алхимические предметы в количестве, не превышающем 4 + ваш модификатор Интеллекта. У вас должна быть формула каждого из создаваемых предметов; предметы должны иметь уровень не выше вашего и обладать дескриптором «одноразовый». Созданные таким образом предметы обладают дескриптором «заряженный» и сохраняют свойства либо в течение 24 часов, либо до следующей вашей ежедневной подготовки — в зависимости от того, что случится раньше.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/alchemist\">Универсальные пробирки</a></h4>Вы умеете подготавливать быстродействующие составы, разливая их в так называемые универсальные пробирки — особые предметы, которые можно использовать как бомбы, а можно превращать в другие алхимические предметы, добавляя правильные реагенты. Во время ежедневной подготовки вы можете создать универсальные пробирки в количестве, не превышающем 2 + ваш модификатор Интеллекта; это ваше максимальное количество пробирок. Если у вас осталось меньше максимума пробирок, вы можете создать новые, собирая реагенты буквально из-под ног. За каждые 10 минут, которые вы проводите в режиме исследования, вы получаете по 2 пробирки; это не мешает вам использовать другие занятия исследования.<br/>\nУниверсальные пробирки обладают дескриптором «заряженный»; они уничтожаются, если не использовать их до вашей следующей ежедневной подготовки. Вы всегда создаёте пробирки наивысшего доступного вам типа. Эффекты использования универсальной пробирки в качестве бомбы указаны во врезке. Вы также можете использовать пробирки для Быстрой алхимии (см. ниже); кроме того, ваша область исследований может открыть для вас новые способы их применения.<br/>\nУниверсальные пробирки вы можете хранить в инструментах алхимика; это не увеличивает Вес инструментов. Хотя универсальные пробирки — физические объекты, их нельзя скопировать или каким-либо образом запасти.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/alchemist\">Быстрая алхимия</a></h4>Вы получаете действие Быстрая алхимия, позволяющее на ходу создавать нужные предметы.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/alchemist\">Научное открытие</a></h4>Вы совершаете открытие в своей области исследований.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/alchemist\">Действенная алхимия</a></h4>Созданные вами алхимические предметы с дескриптором «заряженный» особенно эффективны. Когда вы создаёте алхимический предмет с дескриптором «заряженный», эффект которого требует пройти испытание, вы можете использовать свою классовую СЛ вместо обычной СЛ испытания.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/alchemist\">Двойной результат</a></h4>Вы настолько хорошо знаете формулы, что можете создавать два предмета разом. При использовании действия Быстрая алхимия вы можете создать до двух предметов (можно разных). Когда вы создаёте два одноразовых предмета, вам необходимо потратить по универсальной пробирке на каждый.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/alchemist\">Продвинутые пробирки</a></h4>Благодаря накопившемуся опыту вы научились более умело обращаться с особыми пробирками. Вы получаете особое преимущество, связанное с вашей областью исследований.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/alchemist\">Сопротивление химии</a></h4>Вы закалили свой организм постоянным употреблением алхимических зелий. Ваш уровень умения в испытаниях Стойкости повышается до мастерского. Если вы получаете успех в испытании Стойкости, он считается для вас критическим успехом.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/alchemist\">Улучшенное научное открытие</a></h4>Вы совершаете невероятное открытие, которое углубляет ваши познания в области исследований. Оно описано в разделе областей исследований.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/alchemist\">Уклонение от взрывов</a></h4>Вы научились быстро уклоняться от внезапных взрывов. Ваш уровень умения в испытаниях Реакции повышается до мастерского. Если вы получаете успех в испытании Реакции, он считается для вас критическим успехом.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/alchemist\">Изобилие пробирок</a></h4>Вы получаете постоянно действующее ускорение; дополнительное действие от этого ускорения вы можете тратить только для создания скоротечной пробирки при помощи Быстрой алхимии. Этим действием вы можете создать только одну пробирку, даже если у вас есть Двойной результат или иная подобная способность.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/alchemist\">Мастер алхимии</a></h4>Ваши алхимические творения невероятно эффективны. Ваш уровень умения в классовой СЛ алхимика повышается до мастерского.",
+  "url": "https://2e.aonprd.com/Classes.aspx?ID=56"
  },
  "group-field": {
   "name": "Область исследований",
-  "html": "<p>Your inquiries into the alchemical nature of the universe have led you to focus on a particular field of research. At 1st level, you choose your research field. This choice gives you more formulas, a special benefit, other abilities for your versatile vials, and other benefits as you level up.</p><p>Research fields can be found <a href=\"https://2e.aonprd.com/ResearchFields.aspx\">here</a>.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=56"
+  "html": "В ходе попыток познать алхимические тайны вы сконцентрировали внимание на определённой области исследований. <br/>\nНа 1 уровне вы выбираете область исследований. Выбранная область исследований даёт вам дополнительные формулы, связанное с областью преимущество, новые возможности для универсальных пробирок, а также дополнительные преимущества по мере повышения уровня.",
+  "url": "https://pf2.ru/classes/alchemist"
  },
  "field-bomber": {
-  "name": "Bomber",
-  "html": "<p>You specialize in explosions and other violent reactions.</p><p>Two common 1st-level <a href=\"https://2e.aonprd.com/Equipment.aspx?Category=6&amp;Subcategory=7\">alchemical bombs</a>.</p><p>When throwing an alchemical bomb with the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=699\">splash</a> trait, you can choose to deal splash damage to only your primary target instead of the usual splash area.</p><p>When you Strike with a versatile vial, you can choose to have it deal cold, electricity, or fire damage instead of acid damage.</p><p>You have calculated all the angles to maximize a bomb’s splash. When you throw an alchemical bomb with the splash trait, you can cause the bomb to deal splash damage equal to your Intelligence modifier (minimum 1) instead of the normal amount.</p><p>You can mix special ingredients into your vials, such as magical dust or flakes of precious minerals. When you create a versatile vial, you can choose to have it treated as one special material of your choice, chosen from <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2915\">adamantine</a>, <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2916\">cold iron</a>, and <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2917\">dawnsilver</a>. If you’re wearing or wielding an item of a different precious material when you make the vial, you can choose that material instead.</p><p>You can increase the splash on your bombs to damage creatures within 10 feet, or 15 feet if you have <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5788\">Expanded Splash</a>.</p>",
-  "url": "https://2e.aonprd.com/ResearchFields.aspx?ID=5",
-  "source": "Player Core 2",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Подрывник",
+  "html": "Вы специализируетесь на взрывах и других бурно протекающих алхимических реакциях.\n<h2 class=\"h2-header\">Формулы</h2>\n<p class=\"subclass-feature-description\">\n    Две обычных алхимических бомбы 1 уровня.</p>\n<h2 class=\"h2-header\">Преимущества области</h2>\n<p class=\"subclass-feature-description\">\n    Когда вы метаете алхимическую бомбу с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/699\" href=\"https://pf2.ru/traits/splash\">«брызги»</a>, вы можете нанести урон брызгами не по обычной области, а только основной цели.\n    </p>\n<h2 class=\"h2-header\">Особые пробирки</h2>\n<p class=\"subclass-feature-description\">\n    Совершая Удар универсальной пробиркой, вы можете выбрать урон огнём, холодом или электричеством вместо урона кислотой.</p>\n<h2 class=\"h2-header\">Научное открытие<span class=\"item-type\">5 уровень</span></h2>\n<p class=\"subclass-feature-description\">\n    Вы вычислили, под каким углом нужно метать бомбы, чтобы достичь максимальной эффективности их брызг. Атакуя алхимической бомбой с дескриптором «брызги», вы можете сделать так, чтобы бомба нанесла урон брызгами, равный вашему модификатору Интеллекта (минимум 1) вместо обычного.</p>\n<h2 class=\"h2-header\">Продвинутые пробирки<span class=\"item-type\">11 уровень</span></h2>\n<p class=\"subclass-feature-description\">\n    Вы научились добавлять  в пробирки особые ингредиенты, например волшебную пыльцу или осколки дорогих минералов. Создавая универсальную пробирку, вы можете придать ей эффекты одного особого материала по вашему выбору: <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2915\" href=\"https://pf2.ru/equipment/adamantine\">адамантина</a>, <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2917\" href=\"https://pf2.ru/equipment/dawnsilver\">рассветного серебра</a> или <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2916\" href=\"https://pf2.ru/equipment/cold iron\">холодного железа</a>. Если, создавая пробирку, вы носите или держите предмет из другого ценного материала, то можете выбрать   и этот материал.\n    </p>\n<h2 class=\"h2-header\">Улучшенное Научное открытие<span class=\"item-type\">13 уровень</span></h2>\n<p class=\"subclass-feature-description\">\n    Вы можете увеличить разлёт брызг от ваших бомб, заставляя их поразить существ в пределах 10 футов от цели (или 15 футов, если у вас есть <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5788\" href=\"https://pf2.ru/feats/expanded splash\">Обширный взрыв</a>).\n</p>",
+  "url": "https://pf2.ruhttps://pf2.ru/alchemistresearchfields/bomber",
+  "source": "Player Core 2"
  },
  "field-chirurgeon": {
-  "name": "Chirurgeon",
-  "html": "<p>You concentrate on healing others with alchemy.</p><p>Two common 1st-level <a href=\"https://2e.aonprd.com/Equipment.aspx?Category=6&amp;Subcategory=8\">alchemical elixirs</a> with the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=623\">healing</a> trait (like <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2879\">lesser antidote</a>, <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2880\">lesser antiplague</a>, or <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2887\">minor elixir of life</a>).</p><p>You can use your proficiency rank in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=37\">Crafting</a> for anything that requires a proficiency rank in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=42\">Medicine</a> (such as prerequisites) and use your Crafting modifier in place of your Medicine modifier for all Medicine checks.<details class=\"clarification\"><details-summary> Paizo Clarification</details-summary>With the chirurgeon's field benefit, it might not always be clear how to apply bonuses and penalties when you're attempting a Medicine check that uses your Crafting modifier. You can apply any bonus that would affect either your Crafting modifier or Medicine modifier to the check as long as it's relevant to the action. For example:</p><p>The +1 item bonus to Crafting checks from a <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3072\">crafter's eyepiece</a> applies to all your Medicine checks, as does the +1 bonus to Medicine checks from <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3087\">healer's gloves</a>. If you were wearing both items, you'd still apply only one item bonus, as normal.</p><p>If a bonus or ability applies only to specific actions or categories of actions, that restriction still applies as normal. So healer's gloves wouldn't apply to an attempt to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2384\">Repair</a>, since you're not substituting your Crafting modifier for a Medicine check—you're just using it for a normal Crafting activity. An expanded alchemist's lab wouldn't grant you a bonus to when you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2399\">Treat Wounds</a> using your Crafting modifier, since it applies only when crafting alchemical items, not to all Crafting checks.</p><p>The same broad application applies to penalties. For example, if a curse gives you a status penalty to all Crafting checks, it would also apply to your Crafting check to Treat Wounds. If stage 2 of the curse gives you a status penalty to all Medicine checks, the penalty would apply if you were to Treat Wounds, even if you were using Crafting instead of Medicine. The stage 2 penalty wouldn't apply if you tried to Repair something.</p><p>The field benefit is meant to let you use Crafting in place of Medicine broadly, and not face a lot of restrictions because of the replacement. As always, the GM might make exceptions in certain cases.  </details></p><p>Your versatile vials can be used to heal a living creature a number of Hit Points equal to the vial’s initial damage. A creature can drink the vial for this benefit, or you can throw the vial at a willing creature within 20 feet as an <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2297\">Interact</a> action to heal that creature. In either case, a vial used this way loses the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=524\">acid</a> and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=699\">splash</a> traits and gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=796\">coagulant</a> and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=623\">healing</a> traits, plus the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=589\">elixir</a> trait if a creature drinks it.</p><p>Your medicinal elixirs are quite fortifying. When a creature drinks an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=797\">infused</a> elixir with the healing trait that you have created, that creature gains a number of <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2321\">temporary Hit Points</a> equal to your Intelligence modifier (minimum 0); these temporary Hit Points last for 1 minute.</p><p>When you use a field vial to heal a creature that has half its maximum Hit Points or fewer, the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=796\">coagulant</a> trait doesn’t apply to that healing.</p><p>When you use <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2801\">Quick Alchemy</a> to create any type of elixir of life, the creature healed by the item regains the maximum Hit Points possible, instead of rolling to determine the number of Hit Points regained.</p>",
-  "url": "https://2e.aonprd.com/ResearchFields.aspx?ID=6",
-  "source": "Player Core 2",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Лекарь",
+  "html": "Вы используете алхимию для лечения других.\n<h2 class=\"h2-header\">Формулы</h2>\n<p class=\"subclass-feature-description\">\n    Два обычных алхимических эликсира 1 уровня с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/623\" href=\"https://pf2.ru/traits/healing\">«исцеление»</a> (например,  <i>малая микстура</i>,  <i>малое противоядие</i> или  <i>низший эликсир жизни</i>).</p>\n<h2 class=\"h2-header\">Преимущества области</h2>\n<p class=\"subclass-feature-description\">\n    Вы можете использовать свой уровень умения в Ремесле вместо Медицины для всего, требующего уровень умения (например, критериев). Вы можете использовать модификатор Ремесла вместо Медицины для всех проверок Медицины.</p>\n<h2 class=\"h2-header\">Особые пробирки</h2>\n<p class=\"subclass-feature-description\">\n    С помощью своих универсальных пробирок вы можете восстановить живому существу ПЗ в количестве, равном изначальному урону пробирки. Чтобы получить этот эффект, существо может просто выпить пробирку или же вы можете бросить её в согласное существо в пределах 20 футов при помощи <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2297\" href=\"https://pf2.ru/actions/interact\">Взаимодействия</a>. В обоих случаях использованная пробирка теряет дескрипторы <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/699\" href=\"https://pf2.ru/traits/splash\">«брызги»</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/524\" href=\"https://pf2.ru/traits/acid\">«кислота»</a> и получает дескрипторы <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/796\" href=\"https://pf2.ru/traits/coagulant\">«загуститель»</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/623\" href=\"https://pf2.ru/traits/healing\">«исцеление»</a>, а также <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/589\" href=\"https://pf2.ru/traits/elixir\">«эликсир»</a>, если существо его пьёт.\n    </p>\n<h2 class=\"h2-header\">Научное открытие<span class=\"item-type\">5 уровень</span></h2>\n<p class=\"subclass-feature-description\">\n    Ваши целебные эликсиры отменно укрепляют здоровье. Когда существо пьёт созданный вами эликсир с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/797\" href=\"https://pf2.ru/traits/infused\">«заряженный»</a>, у которого также есть дескриптор «исцеление», оно получает временные ПЗ в количестве, равном вашему модификатору Интеллекта (минимум 0), которые сохраняются в течение 1 минуты.</p>\n<h2 class=\"h2-header\">Продвинутые пробирки<span class=\"item-type\">11 уровень</span></h2>\n<p class=\"subclass-feature-description\">\n    Когда вы с помощью особой пробирки исцеляете существо, текущие ПЗ которого не превышают половины от максимального значения, к этому исцелению не применяется дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/796\" href=\"https://pf2.ru/traits/coagulant\">«загуститель»</a>.</p>\n<h2 class=\"h2-header\">Улучшенное Научное открытие<span class=\"item-type\">13 уровень</span></h2>\n<p class=\"subclass-feature-description\">\n    Когда существо исцеляется при помощи эликсира жизни любого типа, который вы создали с помощью <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2801\" href=\"https://pf2.ru/actions/quick alchemy\">Быстрой алхимии</a>, оно восстанавливает максимальное возможное количество ПЗ, а не совершает бросок для определения того, сколько ПЗ восстановлено.</p>",
+  "url": "https://pf2.ruhttps://pf2.ru/alchemistresearchfields/chirurgeon",
+  "source": "Player Core 2"
  },
  "field-mutagenist": {
-  "name": "Mutagenist",
-  "html": "<p>You focus on bizarre mutagenic transformations that sacrifice one aspect of a creature’s physical or psychological being in order to strengthen another.</p><p>Two common 1st-level <a href=\"https://2e.aonprd.com/Equipment.aspx?Category=6&amp;Subcategory=8\">alchemical mutagens</a>.</p><p>When you use a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=808\">mutagen</a>, you gain a number of <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2321\">temporary Hit Points</a> equal to your Intelligence modifier (minimum 0) plus half your level. These temporary Hit Points last for 1 minute or until the mutagen’s duration expires, whichever comes first. You can’t gain temporary HP from drinking a mutagen again for 1 minute.</p><p>You can drink the contents of one your versatile vials to suppress the drawback you take from one mutagen currently affecting you for 1 minute. A vial used this way loses the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=524\">acid</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=548\">bomb</a>, and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=699\">splash</a> traits and gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=589\">elixir</a> trait. If you have more than one drawback due to <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5777\">Combine Elixirs</a> or a similar ability, drinking the vial suppresses one drawback of your choice.</p><p>The mutagens flowing through your blood have altered your body chemistry. When you roll a Fortitude save while affected by a mutagen and dislike the result, you can end the effect of the mutagen to reroll the save. This is a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=612\">fortune</a> effect.</p><p>When you drink one of your field vials, you also gain <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2318\">resistance</a> to physical damage for the same duration. The resistance is equal to half your level.</p><p>If you imbibe another mutagen while you are under the effects of a mutagen, you can gain the benefits and the drawbacks of both mutagens at once, despite the fact that they both have the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=670\">polymorph</a> trait and would not normally function together. If you come under the effects of any further mutagens while benefiting from two mutagens, you lose the benefit of one of the former mutagens of your choice, while retaining the drawbacks of all the mutagens. If you are under the effects of two mutagens and you come under the effect of a non-mutagen polymorph effect, you lose the benefits of the mutagens while retaining the drawbacks of both. Your field vial benefit applies to one mutagen of your choice.</p>",
-  "url": "https://2e.aonprd.com/ResearchFields.aspx?ID=7",
-  "source": "Player Core 2",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Мутагенолог",
+  "html": "Вы специализируетесь на изучении необычных мутагенных трансформаций, улучшающих физические или ментальные возможности существа за счёт ослабления других.\n<h2 class=\"h2-header\">Формулы</h2>\n<p class=\"subclass-feature-description\">\n    Два обычных алхимических мутагена 1 уровня.</p>\n<h2 class=\"h2-header\">Преимущества области</h2>\n<p class=\"subclass-feature-description\">\n    Применяя <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/808\" href=\"https://pf2.ru/traits/mutagen\">мутаген</a>, вы получаете времённые ПЗ в количестве, равном вашему модификатору Интеллекта (минимум 0) + половина вашего уровня. Эти временные ПЗ сохраняются 1 минуту или пока не кончится действие мутагена (в зависимости от того, что случится раньше). Вы не можете повторно получить временные ПЗ за счёт этой способности в течение  1 минуты.\n    </p>\n<h2 class=\"h2-header\">Особые пробирки</h2>\n<p class=\"subclass-feature-description\">\n    Вы можете выпить универсальную пробирку, чтобы подавить недостаток одного действующего на вас мутагена на 1 минуту. Использованная таким образом пробирка теряет дескрипторы <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/699\" href=\"https://pf2.ru/traits/splash\">«брызги»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/548\" href=\"https://pf2.ru/traits/bomb\">«бомба»</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/524\" href=\"https://pf2.ru/traits/acid\">«кислота»</a> и получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/589\" href=\"https://pf2.ru/traits/elixir\">«эликсир»</a>. Если вы подвержены действию более чем одного недостатка мутагена (например, за счёт способности <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5777\" href=\"https://pf2.ru/feats/combine elixirs\">Комбинирование эликсиров</a>), выпитая пробирка подавляет только один недостаток на ваш выбор.</p>\n<h2 class=\"h2-header\">Научное открытие<span class=\"item-type\">5 уровень</span></h2>\n<p class=\"subclass-feature-description\">\n    Мутагены текут в вашей крови, меняя химию вашего тела. Если вам не нравится результат испытания Стойкости, совершённого вами под действием мутагена, вы можете прекратить эффект мутагена, чтобы перебросить испытание. Этот эффект обладает дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/612\" href=\"https://pf2.ru/traits/fortune\">«удача»</a>.</p>\n<h2 class=\"h2-header\">Продвинутые пробирки<span class=\"item-type\">11 уровень</span></h2>\n<p class=\"subclass-feature-description\">\n    Выпив из своей особой пробирки для того, чтобы подавить недостаток мутагена, вы также получаете устойчивость к физическому урону на ту же длительность. Эта устойчивость равна половине вашего уровня.</p>\n<h2 class=\"h2-header\">Улучшенное Научное открытие<span class=\"item-type\">13 уровень</span></h2>\n<p class=\"subclass-feature-description\">\n    Выпив один мутаген, пока на вас действует другой, вы можете получить преимущества и недостатки обоих, даже если оба обладают дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/670\" href=\"https://pf2.ru/traits/polymorph\">«полиморф»</a> и обычно не действуют вместе. Если вы окажетесь под эффектом третьего мутагена, пока получаете преимущества двух мутагенов, вы теряете преимущества одного из прежних мутагенов на ваш выбор, сохраняя его недостатки. Если, находясь под эффектами двух мутагенов, вы попадаете под эффект с дескриптором «полиморф», вызванный чем-то помимо мутагенов, вы теряете преимущества обоих мутагенов, сохраняя их недостатки. Вы сами выбираете, к какому из мутагенов относятся преимущества вашей особой пробирки.</p>",
+  "url": "https://pf2.ruhttps://pf2.ru/alchemistresearchfields/mutagenist",
+  "source": "Player Core 2"
  },
  "field-toxicologist": {
-  "name": "Toxicologist",
-  "html": "<p>You specialize in toxins and venoms of all types.</p><p>Two common 1st-level <a href=\"https://2e.aonprd.com/Equipment.aspx?Category=6&amp;Subcategory=9\">alchemical poisons</a>.</p><p>You can Activate an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=635\">injury</a> <a href=\"https://2e.aonprd.com/Traits.aspx?ID=669\">poison</a> as a single action, provided you apply it to a weapon you're holding or a piece of ammunition on your person or loaded in a weapon you're holding. This can be an item you're holding or you can Interact to draw an eligible item or make one using Quick Alchemy as part of the single action; if you can make more than one item with Quick Alchemy (such as with the double brew class feature), you can still Activate only one.</p><p>In addition, you flexibly mix acidic and poisonous alchemical compounds. Your <a href=\"https://2e.aonprd.com/Traits.aspx?ID=797\">infused</a> items with the poison trait can affect creatures <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2313\">immune</a> to poison. A creature takes acid damage instead of poison damage from such items if either the creature is immune to poison or that would be more detrimental to the creature (as determined by the GM).</p><p>Your versatile vials have the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=669\">poison</a> trait and deal poison damage instead of having the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=524\">acid</a> trait and dealing acid damage (though your field benefit still applies). You can apply the contents of a versatile vial to a weapon or piece of ammunition as an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=635\">injury</a> poison. Add the versatile vial’s initial damage to the first successful <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strike</a> with that weapon or ammunition. The substance becomes inert at the end of your current turn.</p><p>You have handled enough poisons to become inured to their effects. You gain poison <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2318\">resistance</a> equal to half your level.</p><p>When you damage a creature with a versatile vial you’ve used as an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=635\">injury</a> poison, that creature takes <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=86\">persistent poison damage</a> equal to the vial’s splash damage in addition to the initial damage.</p><p>When a creature fails its initial saving throw against an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=797\">infused</a> <a href=\"https://2e.aonprd.com/Traits.aspx?ID=635\">injury</a> poison you created, the wound sprays poison onto another creature adjacent to it. The attacker who caused the injury chooses which creature, if there’s more than one, and can choose to forgo this effect. That creature is exposed to the poison. The second creature doesn’t spread the poison further.</p>",
-  "url": "https://2e.aonprd.com/ResearchFields.aspx?ID=8",
-  "source": "Player Core 2",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Токсиколог",
+  "html": "Вы специализируетесь на ядах и токсинах всех видов.<h2 class=\"h2-header\">Формулы</h2>\n<p class=\"subclass-feature-description\">\n    Два обычных алхимических яда 1 уровня.</p>\n<h2 class=\"h2-header\">Преимущества области</h2>\n<p class=\"subclass-feature-description\">\n    Вы можете Активировать яд с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/635\" href=\"https://pf2.ru/traits/injury\">«рана»</a>, выбрав целью используемое вами оружие или имеющийся у вас при себе или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/797\" href=\"https://pf2.ru/traits/infused\">заряженный</a> в используемое вами оружие боеприпас, использовав одиночное действие. При этом вы можете либо воспользоваться ядом, который держите, либо совершить Взаимодействие, чтобы его достать, либо изготовить его при помощи Быстрой алхимии; если Быстрая алхимия   позволяет вам создавать более одного предмета за раз (например, если у вас есть классовая особенность двойной результат), вы можете Активировать только один из созданных ядов.<br>\nКроме того, вы хитроумно комбинируете кислотные и ядовитые алхимические соединения. Созданные вами яды с де скриптором «заряженный» действуют даже на существ, невосприимчивых   к ядам. Если существо должно получить урон от созданного вами яда с дескриптором «заряженный», оно получает урон кислотой вместо урона ядом, если невосприимчиво к яду или если это нанесёт ему больший вред (на усмотрение ведущего).</p>\n<h2 class=\"h2-header\">Особые пробирки</h2>\n<p class=\"subclass-feature-description\">\n    Ваши универсальные пробирки получают дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/669\" href=\"https://pf2.ru/traits/poison\">«яд»</a> вместо дескриптора <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/524\" href=\"https://pf2.ru/traits/acid\">«кислота»</a> и наносят урон ядом вместо урона кислотой (однако при этом работает преимущество вашей области исследований). Вы можете нанести содержимое универсальной пробирки на оружие или боеприпас, считая его ядом с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/635\" href=\"https://pf2.ru/traits/injury\">«рана»</a>. Добавьте начальный урон универсальной пробирки к урону от первого успешного <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удара</a> этим оружием или боеприпасом. Нанесённое вещество становится безвредным в конце вашего текущего хода.</p>\n<h2 class=\"h2-header\">Научное открытие<span class=\"item-type\">5 уровень</span></h2>\n<p class=\"subclass-feature-description\">\n    Вы столько возились с ядами, что привыкли к их действию. Вы получаете <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2318\" href=\"https://pf2.ru/rules/resistance?rule=2318\">устойчивость</a> к яду, равную половине вашего уровня.</p>\n<h2 class=\"h2-header\">Продвинутые пробирки<span class=\"item-type\">11 уровень</span></h2>\n<p class=\"subclass-feature-description\">\n    Когда вы наносите существу урон универсальной пробиркой, которую использовали в качестве яда с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/635\" href=\"https://pf2.ru/traits/injury\">«рана»</a>, в дополнение к начальному урону это существо получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительный урон ядом</a>, равный урону брызгами пробирки.</p>\n<h2 class=\"h2-header\">Улучшенное Научное открытие<span class=\"item-type\">13 уровень</span></h2>\n<p class=\"subclass-feature-description\">\n    Когда существо проваливает начальное испытание против созданного вами яда с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/797\" href=\"https://pf2.ru/traits/infused\">«заряженный»</a>, также обладающего дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/635\" href=\"https://pf2.ru/traits/injury\">«рана»</a>, яд из раны брызжет на ещё одно существо рядом с ним. То, на какое существо попадёт яд (в случае, если оно не одно), выбирает тот, кто совершил успешный Удар и нанёс урон; он может не применять этот эффект, если того не хочет. Вторичная цель подвергается действию яда, но не разбрызгивает его дальше.</p>",
+  "url": "https://pf2.ruhttps://pf2.ru/alchemistresearchfields/toxicologist",
+  "source": "Player Core 2"
  },
  "theme-bomb": {
   "name": "Бомбы",
@@ -60,81 +55,76 @@
   "html": "The craft itself: efficient alchemy, admixtures, the alchemical familiar and the philosopher's stone."
  },
  "feat-5761": {
-  "name": "Alchemical Assessment",
-  "html": "<p>You can identify alchemical items quickly. When using the Crafting skill to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2386\">Identify Alchemy</a> on an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=528\">alchemical</a> item you hold, you can do so as a single action, rather than spending 10 minutes.</p>",
-  "prereqText": "Trained in Crafting",
-  "prereqHtml": "Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=37\">Crafting</a>",
+  "name": "Алхимическая оценка",
+  "html": "Вы быстро опознаёте <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/528\" href=\"https://pf2.ru/traits/alchemical\">алхимические</a> предметы. Когда вы ис поль зуете Ремесло для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2386\" href=\"https://pf2.ru/actions/identify alchemy\">Опознания алхимического предмета</a>, который держите, вы можете потратить на это не 10 минут, как обычно, а одиночное действие.",
+  "prereqText": "Изученное Ремесло",
+  "prereqHtml": "Изученное Ремесло",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5761",
-  "source": "Player Core 2 pg. 63",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/alchemical%20assessment",
+  "source": "Основная книга игрока 2"
  },
  "feat-5760": {
-  "name": "Alchemical Familiar",
-  "html": "<p>You have used alchemy to create life, a simple creature formed from alchemical materials, reagents, and a bit of your own blood. You gain a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2121\">familiar</a>, which has the <a href=\"https://2e.aonprd.com/Familiars.aspx?ID=109\">construct</a> familiar ability; this is permanent, doesn't require the familiar to have the <a href=\"https://2e.aonprd.com/Familiars.aspx?ID=148\">tough</a> familiar ability, and doesn't count against your usual limit of familiar abilities (typically 2). The familiar uses your Intelligence modifier to determine its Perception, <a href=\"https://2e.aonprd.com/Skills.aspx?ID=34\">Acrobatics</a>, and <a href=\"https://2e.aonprd.com/Skills.aspx?ID=48\">Stealth</a> modifiers.</p>",
+  "name": "Алхимический фамильяр",
+  "html": "Вы сотворили жизнь при помощи алхимии, создав из алхимических материалов, реагентов и своей собственной крови настоящее существо. Вы получаете <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2121\" href=\"https://pf2.ru/rules/familiars?rule=2121\">фамильяра</a> со способностью <a class=\"item-link quicklink link--popup item-link--familiarability\" data-key=\"familiarability/109\" href=\"https://pf2.ru/familiarabilities/construct\">«конструкция»</a>. Вы не можете отказаться от этой способности фамильяра, однако для её взятия не требуется способность <a class=\"item-link quicklink link--popup item-link--familiarability\" data-key=\"familiarability/148\" href=\"https://pf2.ru/familiarabilities/tough\">«живучий»</a> и она не идёт в счёт числа выбранных способностей фамильяра. Для определения модификаторов Внимания, Акробатики и Скрытности фамильяра используется модификатор вашего Интеллекта.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5760",
-  "source": "Player Core 2 pg. 63",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/alchemical%20familiar",
+  "source": "Основная книга игрока 2"
  },
  "feat-5762": {
-  "name": "Blowgun Poisoner",
-  "html": "<p>You can capably deliver toxins with a <a href=\"https://2e.aonprd.com/Weapons.aspx?ID=424\">blowgun</a>. Your blowgun <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strikes</a> can apply <a href=\"https://2e.aonprd.com/Traits.aspx?ID=635\">injury</a> <a href=\"https://2e.aonprd.com/Traits.aspx?ID=669\">poisons</a> even if they deal no damage due to a creature's resistance. If you critically succeed at a blowgun Strike using a poisoned dart, the target's initial save against the poison is one degree of success worse than the creature rolls; this is a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=654\">misfortune</a> effect.</p><p>In addition, if you make a blowgun Strike while <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=79\">hidden</a> or <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=96\">undetected</a>, you don't automatically become <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=84\">observed</a>. Instead, immediately attempt a <a href=\"https://2e.aonprd.com/Skills.aspx?ID=48\">Stealth</a> check against the Perception DC of the target. If you succeed, you don't become observed, and are hidden (if you were undetected, you still become hidden rather than remaining undetected).</p>",
+  "name": "Духовой отравитель",
+  "html": "Вы мастерски овладели <a class=\"item-link quicklink link--popup item-link--weapon\" data-key=\"weapon/424\" href=\"https://pf2.ru/weapons/blowgun\">духовой трубкой</a>. <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удары</a> вашей духовой трубкой могут применять эффекты <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/669\" href=\"https://pf2.ru/traits/poison\">ядов</a> с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/635\" href=\"https://pf2.ru/traits/injury\">«рана»</a>, даже если не наносят урона из-за устойчивости цели. Когда вы наносите критический Удар духовой трубкой, заряженной покрытой ядом стрелкой, степень успешности начального испытания цели против яда считается на одну степень хуже; этот эффект обладает дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/654\" href=\"https://pf2.ru/traits/misfortune\">«неудача»</a>.<br>\nКроме того, когда вы совершаете Удар духовой трубкой, будучи <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/79\" href=\"https://pf2.ru/conditions/hidden\">спрятанным</a> или <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/96\" href=\"https://pf2.ru/conditions/undetected\">необнаруженным</a>, вы не становитесь автоматичёски <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/84\" href=\"https://pf2.ru/conditions/observed\">видимым</a>. Вместо этого вы проходите проверку Скрытности против СЛ Внимания цели. При успехе вы не становитесь видимым и остаётесь спрятанным (если вы были необнаруженным, то становитесь спрятанным, а не остаётесь необнаруженным).",
   "prereqText": "",
   "prereqHtml": "",
-  "fields": {},
+  "fields": {
+   "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/327\" href=\"https://pf2.ru/archetypes/guerrilla\">Партизан</a>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/259\" href=\"https://pf2.ru/archetypes/poisoner\">Отравитель</a>"
+  },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5762",
-  "source": "Player Core 2 pg. 63",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/blowgun%20poisoner",
+  "source": "Основная книга игрока 2"
  },
  "feat-5763": {
-  "name": "Far Lobber",
-  "html": "<p>You've learned how to throw a longer distance. When you throw an <a href=\"https://2e.aonprd.com/Weapons.aspx?ID=431\">alchemical bomb</a>, it has a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=248\">range increment</a> of 30 feet instead of the usual 20 feet.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=5793\">Uncanny Bombs</a></p>",
+  "name": "Дальний бросок",
+  "html": "Вы научились метать <a class=\"item-link quicklink link--popup item-link--weapon\" data-key=\"weapon/431\" href=\"https://pf2.ru/weapons/alchemical bomb\">бомбы</a> дальше, чем обычно. При метании алхимической бомбы её <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/248\" href=\"https://pf2.ru/traits/range\">шаг дистанции</a> равен 30 футам (вместо обычных 20 футов).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5763",
-  "source": "Player Core 2 pg. 63",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/far%20lobber",
+  "source": "Основная книга игрока 2"
  },
  "feat-5764": {
-  "name": "Quick Bomber",
-  "html": "<p>You keep your bombs and bomb-related reagents in easy-to-reach pouches from which you draw without thinking. You <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2297\">Interact</a> to draw a bomb, draw a versatile vial, or use <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2801\">Quick Alchemy</a> to create a bomb, then <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strike</a> with the bomb. If you have the ability to create more than one bomb at a time with Quick Alchemy (such as from the double brew class feature), you can Strike with only one of the bombs you create with this action.</p>",
+  "name": "Быстрый бросок",
+  "html": "Вы держите бомбы в удобном подсумке и достаёте их оттуда не задумываясь. Вы совершаете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2297\" href=\"https://pf2.ru/actions/interact\">Взаимодействие</a>, чтобы достать бомбу или универсальную пробирку, или создаёте бомбу с помощью Быстрой алхимии; затем вы совершаете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> этой бомбой. Если с помощью <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2801\" href=\"https://pf2.ru/actions/quick alchemy\">Быстрой алхимии</a> вы можете создать более одной бомбы за раз (например, благодаря классовой особенности Двойной результат), вы можете совершить Удар только одной из созданных бомб.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5764",
-  "source": "Player Core 2 pg. 63",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/quick%20bomber",
+  "source": "Основная книга игрока 2"
  },
  "feat-5765": {
-  "name": "Soothing Vials",
-  "html": "<p>The healing chemicals in your versatile vials also help calm a patient's mind. When a living creature affected by a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=647\">mental</a> effect regains Hit Points from one of your versatile vials, it can immediately attempt a new Will saving throw to end one mental effect of its choice. It gains a +1 item bonus to the saving throw.</p>",
-  "prereqText": "chirurgeon research field",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/ResearchFields.aspx?ID=6\">chirurgeon research field</a>",
+  "name": "Успокоительные пробирки",
+  "html": "Целебные реагенты, содержащиеся в ваших универсальных пробирках, способны даровать покой разуму пациента. Когда живое существо, находящееся под действием эффекта с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/647\" href=\"https://pf2.ru/traits/mental\">«ментальный»</a>, восстанавливает ПЗ от вашей универсальной пробирки, оно может немедленно пройти новое испытание Воли, чтобы прекратить один из ментальных эффектов на свой выбор. Оно получает бонус предмета +1 к этому испытанию.",
+  "prereqText": "лекарь",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--alchemistresearchfield\" data-key=\"alchemistresearchfield/6\" href=\"https://pf2.ru/alchemistresearchfields/chirurgeon\">лекарь</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5765",
-  "source": "Player Core 2 pg. 63",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/soothing%20vials",
+  "source": "Основная книга игрока 2"
  },
  "feat-5766": {
-  "name": "Clotting Elixirs",
-  "html": "<p>Your restorative concoctions have a clotting effect on the drinker's blood. When a living creature drinks an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=797\">infused</a> <a href=\"https://2e.aonprd.com/Traits.aspx?ID=589\">elixir</a> with the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=623\">healing</a> trait that you have created, it can immediately attempt a DC 10 flat check to remove any <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent bleed damage</a>.</p>",
+  "name": "Кровоостанавливающие эликсиры",
+  "html": "Ваши целебные зелья помогают останавливать кровотечение. Когда живое существо выпивает созданный вами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/589\" href=\"https://pf2.ru/traits/elixir\">эликсир</a> с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/797\" href=\"https://pf2.ru/traits/infused\">«заряженный»</a>, также обладающий дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/623\" href=\"https://pf2.ru/traits/healing\">«исцеление»</a>, оно может немедленно пройти чистую проверку со СЛ 10, чтобы попробовать избавиться от <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительного урона</a> от кровотечения.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5766",
-  "source": "Player Core 2 pg. 63",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/clotting%20elixirs",
+  "source": "Основная книга игрока 2"
  },
  "feat-1594": {
   "name": "Demolition Charge",
@@ -148,93 +138,90 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-5767": {
-  "name": "Improvise Admixture",
-  "html": "<p>You scrounge together enough ingredients from what's left in your alchemist's toolkit to produce a few more versatile vials on the fly. Attempt a <a href=\"https://2e.aonprd.com/Skills.aspx?ID=37\">Crafting</a> check. The DC is usually a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2629\">standard-difficulty DC for your level</a>, but the GM can assign a different DC based on the circumstances. The number of vials you regain depends on the result of your check (up to your maximum).</p><p><b>Critical Success</b> You regain 3 versatile vials.</p><p><b>Success</b> You regain 2 versatile vials.</p><p><b>Failure</b> You regain 1 versatile vial.</p><p><b>Critical Failure</b> You don't regain any versatile vials.</p>",
+  "name": "Импровизированная смесь",
+  "html": "Среди ваших инструментов алхимика завалялось достаточно лишних ингредиентов, чтобы можно было на ходу создать несколько универсальных пробирок. Пройдите проверку Ремесла; в качестве СЛ проверки, как правило, используется стандартная <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2629\" href=\"https://pf2.ru/rules/level-based dcs?rule=2629\">СЛ для вашего уровня</a>, однако ведущий может назначить другую СЛ в зависимости от обстоятельств. Число полученных вами пробирок зависит от результата проверки (при этом вы не можете превысить свой максимум универсальных пробирок).\n<br>\n<b>Критический успех:</b> вы получаете 3 универсальные пробирки.\n<br>\n<b>Успех:</b> вы получаете 2 универсальные пробирки.\n<br>\n<b>Провал:</b> вы получаете 1 универсальную пробирку.\n<br>\n<b>Критический провал:</b> вы не получаете универсальных пробирок.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You have fewer than your maximum number of versatile vials, and you’re either holding or wearing an <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2702\">alchemist's toolkit</a>.",
-   "Frequency": "once per day"
+   "Частота": "1 в день",
+   "Требования": "у вас меньше максимума универсальных пробирок и вы носите или держите <span class=\"rhombus-wrap\">"
   },
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Манипуляция"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5767",
-  "source": "Player Core 2 pg. 63",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/improvise%20admixture",
+  "source": "Основная книга игрока 2"
  },
  "feat-5768": {
-  "name": "Pernicious Poison",
-  "html": "<p>You can add a toxic additive to an alchemical poison to make it splash poison on its target. A poison with this additive deals an amount of poison damage equal to the poison's level if the target succeeds at its initial saving throw against it. A target that critically succeeds at its saving throw against this poison still takes no damage.</p>",
+  "name": "Пагубный яд",
+  "html": "Подсыпав в алхимический яд особо токсичную добавку, вы можете усилить его эффективность. Если цель успешно проходит начальное испытание против яда с такой добавкой, она получает урон ядом, равный уровню яда (если цель получает критический успех против яда, она не получает урона).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "additive",
-    "name": "Additive"
+    "name": "Добавка"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5768",
-  "source": "Player Core 2 pg. 63",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/pernicious%20poison",
+  "source": "Основная книга игрока 2"
  },
  "feat-4719": {
-  "name": "Poison Resistance",
-  "html": "<p>Your affinity for the natural world grants you protection against some of its dangers. You gain poison resistance equal to half your level, and you gain a +1 status bonus to saving throws against poisons.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "druid",
-    "name": "Druid"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4719",
-  "source": "Player Core pg. 129",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-5769": {
-  "name": "Revivifying Mutagen",
-  "html": "<p>You metabolize a mutagen to heal yourself. You regain 1d6 Hit Points for every 2 levels you have, but the mutagen's duration immediately ends.</p>",
+  "name": "Устойчивость к яду",
+  "html": "Ваша связь с миром природы защищает от некоторых его опасностей. Вы получаете устойчивость к яду, равную половине вашего уровня, а также бонус состояния +1 к испытаниям против ядов.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are under the effects of a mutagen."
+   "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/239\" href=\"https://pf2.ru/archetypes/assassin\">Ассасин</a>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/259\" href=\"https://pf2.ru/archetypes/poisoner\">Отравитель</a>"
+  },
+  "traits": [
+   {
+    "slug": "druid",
+    "name": "Друид"
+   }
+  ],
+  "url": "https://pf2.ru/feats/poison%20resistance",
+  "source": "Основная книга игрока"
+ },
+ "feat-5769": {
+  "name": "Исцеляющий мутаген",
+  "html": "Вы можете использовать силу мутагена, чтобы исцелиться. Вы восстанавливаете 1d6 ПЗ за каждые 2 ваших уровня, но действие мутагена немедленно завершается.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {
+   "Требования": "вы находитесь под действием мутагена"
   },
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5769",
-  "source": "Player Core 2 pg. 64",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/revivifying%20mutagen",
+  "source": "Основная книга игрока 2"
  },
  "feat-5770": {
-  "name": "Smoke Bomb",
-  "html": "<p>You can add a tarry additive to an alchemical bomb to make it emit smoke. When thrown, in addition to its normal effects, the bomb creates a cloud of smoke in a 10-foot burst. You choose which corner of the target's space (or the space in which the bomb lands) the cloud is centered on. Creatures within that area have the <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=62\">concealed</a> condition, and all other creatures are concealed to them. The smoke lasts for 1 minute or until dissipated by a strong wind.</p>",
+  "name": "Дымовая бомба",
+  "html": "Добавив в алхимическую бомбу некоторое количество смолы, вы можете заставить её испускать дым. Помимо своих обычных эффектов, бомба создаёт облако густого дыма в области взрыва радиусом 10 футов и с центром в выбранном вами углу занимаемого целью пространства (или клетки, на которую упала бомба). Все существа в этой области становятся <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/62\" href=\"https://pf2.ru/conditions/concealed\">плохо видимыми</a> и плохо видят всех остальных существ. Дым рассеивается либо через 1 минуту, либо от порыва сильного ветра.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "additive",
-    "name": "Additive"
+    "name": "Добавка"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5770",
-  "source": "Player Core 2 pg. 64",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/smoke%20bomb",
+  "source": "Основная книга игрока 2"
  },
  "feat-99": {
   "name": "Calculated Splash",
@@ -272,65 +259,61 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-5771": {
-  "name": "Efficient Alchemy",
-  "html": "<p>Thanks to the time you've spent studying and experimenting, you know how to scale your formulas into larger batches that don't require any additional attention. Increase the number of items you can create each day with advanced alchemy to 6 + your Intelligence modifier.</p><p>In addition, when you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2385\">Craft</a> alchemical consumables during downtime, you can produce twice as many alchemical items in a single batch without spending additional preparatory time. For instance, if you are creating <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3308\">elixirs of life</a>, you can craft up to eight elixirs in a single batch using downtime, rather than four. This doesn't change the amount of alchemical reagents or other ingredients required to craft each item, nor does it change your rate of progress for days past the base downtime spent.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=5787\">Advanced Efficient Alchemy</a></p>",
-  "prereqText": "advanced alchemy",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=56\">advanced alchemy</a>",
-  "fields": {},
-  "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5771",
-  "source": "Player Core 2 pg. 64",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-5772": {
-  "name": "Enduring Alchemy",
-  "html": "<p>You've learned how to make your personal energy last just a little bit longer when quickly brewing ad hoc concoctions. When using <a href=\"https://2e.aonprd.com/Feats.aspx?ID=667\">Quick Alchemy</a> to create an <a href=\"https://2e.aonprd.com/Equipment.aspx?Category=6&amp;Subcategory=10\">alchemical tool</a> or <a href=\"https://2e.aonprd.com/Equipment.aspx?Category=6&amp;Subcategory=8\">elixir</a>, that tool or elixir remains potent until the end of your next turn, instead of losing its potency at the start of your next turn.</p>",
+  "name": "Эффективная алхимия",
+  "html": "Благодаря потраченному на исследования и опыты времени вы научились производить предметы более крупными партиями без дополнительной подготовки. Число предметов, которые вы можете создать в день с помощью продвинутой алхимии, увеличивается до 6 + ваш модификатор Интеллекта.<br>\nКроме того, когда вы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2385\" href=\"https://pf2.ru/actions/craft\">Создаёте</a> одноразовые алхимические предметы в свободное время, вы можете в два раза увеличить количество алхимических предметов в партии, не тратя дополнительного времени для подготовки. Так, если вы создаёте <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/3308\" href=\"https://pf2.ru/equipment/elixir of life\">эликсиры жизни</a>, то в свободное время можете создать до 8 эликсиров единовременно (а не 4, как обычно). Черта не меняет количество необходимых для производства материалов и алхимических реагентов и не меняет скорость создания при трате дополнительных дней свободного времени сверх минимума.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5772",
-  "source": "Player Core 2 pg. 64",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/efficient%20alchemy",
+  "source": "Основная книга игрока 2"
+ },
+ "feat-5772": {
+  "name": "Стабильная алхимия",
+  "html": "Вы научились сохранять свою энергию чуть дольше при создании предметов на скорую руку. Алхимические инструменты и эликсиры, созданные вами при использовании <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/667\" href=\"https://pf2.ru/feats/quick alchemy\">Быстрой алхимии</a>, сохраняют свои свойства до конца вашего следующего хода (а не до начала вашего следующего хода, как обычно).",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {},
+  "traits": [],
+  "url": "https://pf2.ru/feats/enduring%20alchemy",
+  "source": "Основная книга игрока 2"
  },
  "feat-7062": {
-  "name": "Fermenting Liquors",
-  "html": "<p>You always have a special batch of preserved liquor ready for each day. You serve your liquor to a willing adjacent creature. The creature recovers Hit Points equal to twice your level. Additionally, for 1 hour, all <a href=\"https://2e.aonprd.com/Skills.aspx?ID=39\">Diplomacy</a> checks to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2725\">influence</a> the creature gain a +1 status bonus.</p>",
+  "name": "Забродившие напитки",
+  "html": "Вы всегда имеете специальную порцию сбережённого ликёра, готовую к употреблению каждый день. Вы подаёте свой ликёр находящемуся рядом согласному существу. Существо восстанавливает ПЗ, равные удвоенному значению вашего уровня. Кроме того, в течение 1 часа все проверки Дипломатии для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2725\" href=\"https://pf2.ru/actions/influence\">Влияния</a> на это существо получают бонус состояния +1.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You have a free hand",
-   "Frequency": "once per day"
+   "Частота": "1 в день",
+   "Требования": "у вас есть свободная рука"
   },
   "traits": [
    {
     "slug": "healing",
-    "name": "Healing"
+    "name": "Исцеление"
    },
    {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Манипуляция"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7062",
-  "source": "Tian Xia Character Guide pg. 104",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/fermenting%20liquors",
+  "source": "Тянь-Ша. Руководство по персонажам"
  },
  "feat-5773": {
-  "name": "Healing Bomb",
-  "html": "<p>You can add a foamy catalyst to an <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3308\">elixir of life</a> to turn it into a topical projectile. You can throw the elixir at a creature within 20 feet as an Interact action to heal that creature and those near it. The target is affected as though it drank the elixir, and each living creature adjacent to it regains HP from the bomb equal to the elixir's number of damage dice (3 HP for a lesser elixir of life, for example).</p>",
+  "name": "Целительная бомба",
+  "html": "Добавив в <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/3308\" href=\"https://pf2.ru/equipment/elixir of life\">эликсир жизни</a> пенообразующий катализатор, вы можете превратить его в <a class=\"item-link quicklink link--popup item-link--weapon\" data-key=\"weapon/431\" href=\"https://pf2.ru/weapons/alchemical bomb\">метательный снаряд</a>. При помощи Взаимодействия вы можете бросить такой эликсир в находящееся в пределах 20 футов от вас существо, чтобы исцелить и его, и находящихся рядом с ним существ. Целительная бомба действует на цель так, как если бы та выпила эликсир, а все живые существа рядом с целью восстанавливают ПЗ в количестве, равном числу костей урона эликсира (например, 3 ПЗ для малого эликсира жизни).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "additive",
-    "name": "Additive"
+    "name": "Добавка"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5773",
-  "source": "Player Core 2 pg. 64",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/healing%20bomb",
+  "source": "Основная книга игрока 2"
  },
  "feat-3573": {
   "name": "Inured to Alchemy",
@@ -359,20 +342,19 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-5774": {
-  "name": "Invigorating Elixir",
-  "html": "<p>You can mix an aromatic salve into an elixir with the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=623\">healing</a> trait to soothe physical maladies. In addition to its normal effects, the elixir can be imbibed by a creature prevented from doing so (such as a <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=91\">sickened</a> creature). In addition to its other effects, the elixir attempts to <a href=\"https://2e.aonprd.com/Rules.aspx?ID=3280\">counteract</a> an effect imposing one of the following conditions of the imbiber's choice: <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=61\">clumsy</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=71\">enfeebled</a>, sickened, or <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=94\">stupefied</a>. Use half your level rounded up for the counteract rank and your class DC – 10 for the counteract modifier. The imbiber is then temporarily immune to the effects of this additive for 10 minutes. The additive can't counteract <a href=\"https://2e.aonprd.com/Traits.aspx?ID=566\">curses</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=578\">diseases</a>, or conditions that are part of the creature's normal state.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=5783\">Improved Invigorating Elixir</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5792\">Supreme Invigorating Elixir</a></p>",
+  "name": "Бодрящий эликсир",
+  "html": "Вы подмешиваете ароматический бальзам в эликсир с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/623\" href=\"https://pf2.ru/traits/healing\">«исцеление»</a>, чтобы он мог ослабить физические недуги. Такой эликсир может употребить даже существо, временно неспособное пить эликсиры (например, находящееся под действием <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/91\" href=\"https://pf2.ru/conditions/sickened\">тошноты</a>). В придачу к обычным эффектам эликсир пытается <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/3280\" href=\"https://pf2.ru/rules/counteracting?rule=3280\">нейтрализовать</a> эффект, накладывающий одно из следующих состояний (на выбор употребившего): <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/61\" href=\"https://pf2.ru/conditions/clumsy\">неуклюжесть</a>, <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/94\" href=\"https://pf2.ru/conditions/stupefied\">ошеломление</a>, <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/71\" href=\"https://pf2.ru/conditions/enfeebled\">слабость</a> или тошнота. В качестве круга нейтрализации используется половина вашего уровня (с округлением вверх), а в качестве модификатора нейтрализации — ваша классовая СЛ – 10. Употребившее эликсир существо становится временно невосприимчиво к эффектам этой добавки на 10 минут. Добавка не может нейтрализовать <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/578\" href=\"https://pf2.ru/traits/disease\">болезни</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/566\" href=\"https://pf2.ru/traits/curse\">проклятия</a> и состояния, являющиеся для существа естественными.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "additive",
-    "name": "Additive"
+    "name": "Добавка"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5774",
-  "source": "Player Core 2 pg. 65",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/invigorating%20elixir",
+  "source": "Основная книга игрока 2"
  },
  "feat-9531": {
   "name": "Longshanks Slam",
@@ -393,49 +375,48 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-7061": {
-  "name": "Numbing Spice Exhalation",
-  "html": "<p>You can mix alchemically preserved peppers into an alchemical food consumable to spice it up with alchemical fire. When the modified alchemical food is consumed, the user’s mouth goes numb temporarily. Once within the next hour, they can spend a single action to breathe a gout of flame in a 15-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2386\">cone</a>. Each creature in the cone takes 1d6 fire damage for every two levels you have with a basic Reflex save against your class DC.</p>",
+  "name": "Ошеломляющий запах специй",
+  "html": "Вы можете добавить алхимически законсервированный перец в алхимический продукт питания, чтобы придать ему остроты алхимического огня. Когда модифицированный алхимический продукт питания употреблён, рот пользователя временно немеет. Один раз в течение следующего часа он может одиночным действием выдохнуть 15-футовый <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2386\" href=\"https://pf2.ru/rules/cone?rule=2386\">конус</a> пламени. Существа в области поражения получают 1d6 урона <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2308\" href=\"https://pf2.ru/rules/step 2: damage type?rule=2308\">огнём</a> за каждые два ваших уровня с обычным испытанием Реакции против вашей классовой СЛ.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "additive",
-    "name": "Additive"
+    "name": "Добавка"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7061",
-  "source": "Tian Xia Character Guide pg. 104",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/numbing%20spice%20exhalation",
+  "source": "Тянь-Ша. Руководство по персонажам"
  },
  "feat-5775": {
-  "name": "Regurgitate Mutagen",
-  "html": "<p>You redirect a mutagen within your body to spit a stream of stomach acid at a foe. A creature within 30 feet takes 1d6 acid damage for every 2 levels you have, with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. On a failure, the creature is also <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=91\">sickened 1</a> (or sickened 2 on a critical failure). The mutagen's duration immediately ends.</p>",
+  "name": "Извержение мутагена",
+  "html": "Скорректировав действие мутагена, вы можете плюнуть во врага струёй желудочного сока. Выбранное вами существо в пределах\n30 футов получает 1d6 урона кислотой за каждые 2 ваших уровня (обычное испытание Реакции против вашей классовой СЛ). При провале цель также получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/91\" href=\"https://pf2.ru/conditions/sickened\">тошноту 1</a> (при критическом провале — тошноту 2). Действие мутагена немедленно прекращается.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are under the effects of a mutagen."
+   "Требования": "вы находитесь под действием мутагена"
   },
   "traits": [
    {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Манипуляция"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5775",
-  "source": "Player Core 2 pg. 65",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/regurgitate%20mutagen",
+  "source": "Основная книга игрока 2"
  },
  "feat-5776": {
-  "name": "Tenacious Toxins",
-  "html": "<p>Your victims tend to expire long before your poisons, since the latter have been specifically formulated to last longer. The maximum duration of any poison you create increases by an amount equal to the poison's stage 1 interval, to a maximum of twice the poison's maximum duration.</p>",
+  "name": "Стойкие токсины",
+  "html": "Ваши яды действуют дольше обычного, так что жертвы вашего алхимического мастерства редко доживают до конца их действия. Максимальная длительность любого созданного вами яда повышается на значение, равное длительности его стадии 1 (но не более удвоенной исходной максимальной длительности).",
   "prereqText": "",
   "prereqHtml": "",
-  "fields": {},
+  "fields": {
+   "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/259\" href=\"https://pf2.ru/archetypes/poisoner\">Отравитель</a>"
+  },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5776",
-  "source": "Player Core 2 pg. 65",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/tenacious%20toxins",
+  "source": "Основная книга игрока 2"
  },
  "feat-2158": {
   "name": "Artokus's Fire",
@@ -461,20 +442,19 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-5777": {
-  "name": "Combine Elixirs",
-  "html": "<p>You can add the full ingredients of a second elixir to an elixir you make to create a hybrid concoction. You must expend an additional versatile vial to make this combined elixir, and the ingredients must be for an elixir of the same level or lower that you could create with Quick Alchemy. When this combination elixir is consumed, both the constituent elixirs take effect. For example, you can combine two <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3308\">lesser elixirs of life</a> to create a combined elixir that heals twice the normal amount, or you can combine a <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3305\">lesser darkvision elixir</a> with a <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3306\">lesser eagle-eye elixir</a> to both gain darkvision and find secret doors.</p>",
+  "name": "Комбинирование эликсиров",
+  "html": "Вы можете добавить к создаваемому вами эликсиру все ингредиенты ещё одного эликсира, сохранив при этом свойства обоих. Для создания комбинированного эликсира вы должны потратить дополнительную универсальную пробирку и можете сочетать лишь те эликсиры, которые способны создать при помощи <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/667\" href=\"https://pf2.ru/feats/quick alchemy\">Быстрой алхимии</a>. При употреблении комбинированного эликсира вы получае те преимущества обеих его составляющих. Например, вы можете смешать два <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/3308\" href=\"https://pf2.ru/equipment/elixir of life\">эликсира жизни</a>, чтобы получить комбинированный эликсир, восстанавливающий в два раза больше ПЗ, или смешать <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/3305\" href=\"https://pf2.ru/equipment/darkvision elixir\">малый эликсир ночного зрения</a> с <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/3306\" href=\"https://pf2.ru/equipment/eagle-eye elixir\">малым эликсиром орлиных глаз</a>, чтобы получить возможность не только видеть в темноте, но и обнаруживать потайные двери.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "additive",
-    "name": "Additive"
+    "name": "Добавка"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5777",
-  "source": "Player Core 2 pg. 65",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/combine%20elixirs",
+  "source": "Основная книга игрока 2"
  },
  "feat-9532": {
   "name": "Combustible Poison",
@@ -497,71 +477,70 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-5778": {
-  "name": "Debilitating Bomb",
-  "html": "<p>You can add a crystalline additive to an <a href=\"https://2e.aonprd.com/Equipment.aspx?Category=6&amp;Subcategory=7\">alchemical bomb</a> to have it undermine your enemy. Choose <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=65\">dazzled</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=66\">deafened</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a>, or a –5-foot status penalty to Speeds. If the attack with the bomb hits, in addition to the bomb's normal effects, the target must succeed at a Fortitude saving throw or take that effect until the start of your next turn. Use your class DC for this saving throw, even if someone else throws the bomb.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=5789\">Greater Debilitating Bomb</a></p>",
+  "name": "Калечащая бомба",
+  "html": "Вы примешиваете к бомбе кристаллическую добавку, призванную тем или иным способном обезвредить врага. Выберите один\nиз следующих эффектов: <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/66\" href=\"https://pf2.ru/conditions/deafened\">глухота</a>, <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнут врасплох</a>, <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/65\" href=\"https://pf2.ru/conditions/dazzled\">растерянность</a>, штраф состояния –5 футов ко всем скоростям. При попадании атаки этой бомбой, помимо обычных её эффектов, цель проходит испытание Стойкости и при провале подвергается эффекту\nдо начала вашего следующего хода. Используйте вашу классовую СЛ, даже если бомбу бросил кто-то другой.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "additive",
-    "name": "Additive"
+    "name": "Добавка"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5778",
-  "source": "Player Core 2 pg. 66",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/debilitating%20bomb",
+  "source": "Основная книга игрока 2"
  },
  "feat-5779": {
-  "name": "Directional Bombs",
-  "html": "<p>You can lob bombs with great force and a precise trajectory to angle the splash in a cone that sprays in a single direction, potentially allowing you to avoid allies and splash deeper into enemy lines. When throwing an <a href=\"https://2e.aonprd.com/Equipment.aspx?Category=6&amp;Subcategory=7\">alchemical bomb</a> with the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=699\">splash</a> trait, instead of splashing all squares adjacent to the target, you can create a splash in a 15-foot cone. You choose the cone's direction, but its first square must be a square in the target's space.</p><p><b>Special</b> If you have the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=109\">Expanded Splash</a> feat or another ability that increases the radius of splash damage, you can have the splash damage be a 20-foot cone.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5779",
-  "source": "Player Core 2 pg. 66",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-5780": {
-  "name": "Fortified Elixirs",
-  "html": "<p>Your treatments for <a href=\"https://2e.aonprd.com/Traits.aspx?ID=578\">diseases</a> and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=669\">poisons</a> can be very efficacious, though they tend not to last as long. A creature that is under the effect of an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=797\">infused</a> <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3296\">antidote</a> or <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3297\">antiplague</a> that you created can choose to reroll a failed Fortitude saving throw against an appropriate affliction (poison for antidote and disease for antiplague). The creature doesn't gain the elixir's usual item bonus to the reroll, and after the reroll, the elixir's duration immediately ends. This is a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=612\">fortune</a> effect.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5780",
-  "source": "Player Core 2 pg. 66",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-5781": {
-  "name": "Sticky Poison",
-  "html": "<p>A combination of additional viscosity and careful application keeps your weapons poisoned even when suffering significant wear and tear. If your Strike with a poisoned weapon would expend its poison without your target attempting an initial save (due to <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2318\">resistance</a> or your Strike being a critical failure, for example), attempt a DC 5 <a href=\"https://2e.aonprd.com/Rules.aspx?ID=333\">flat check</a>. On a success, your weapon remains poisoned. If your Strike with a poisoned weapon succeeds, attempt a DC 17 flat check. On a success, your weapon remains poisoned until the end of your next turn.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5781",
-  "source": "Player Core 2 pg. 66",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-5782": {
-  "name": "Alter Admixture",
-  "html": "<p>Sometimes, you need to adapt your alchemical mixtures to new situations. In a process that takes 10 minutes, you change an item you created with advanced alchemy into a similar item. You can change an <a href=\"https://2e.aonprd.com/Equipment.aspx?Category=6&amp;Subcategory=7\">alchemical bomb</a> into  another type of alchemical bomb, an <a href=\"https://2e.aonprd.com/Equipment.aspx?Category=6&amp;Subcategory=8\">elixir</a> into another type of elixir, or a <a href=\"https://2e.aonprd.com/Equipment.aspx?Category=6&amp;Subcategory=9\">poison</a> into another type of poison. If it's unclear whether two alchemical consumables are similar, the GM decides. You must know the formula for the new item, and the new item must be of the same or lower item level than the original item. The new item still keeps the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=797\">infused</a> trait, and it remains potent as long as the original item would have.</p>",
+  "name": "Направленные бомбы",
+  "html": "Вы тщательно рассчитываете траекторию броска таким образом, чтобы направить брызги конусом в определённую сторону. Это может уберечь от брызг союзников или позволить поразить тылы противника. При метании алхимической бомбы с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/699\" href=\"https://pf2.ru/traits/splash\">«брызги»</a> вы можете поразить брызгами не соседние с целью клетки, а направленный в противоположную от вас сторону 15-футовый конус. Вы выбираете направление конуса, но его первая клетка должна совпадать с клеткой, в которой находится цель.<br>\n<b>Примечание:</b> если у вас есть черта <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5788\" href=\"https://pf2.ru/feats/expanded splash\">Обширный взрыв</a> или другая способность, повышающая радиус урона брызгами, вы можете нанести урон брызгами в 20-футовом конусе.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are holding or wearing an <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2702\">alchemist's toolkit</a>."
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/118\" href=\"https://pf2.ru/archetypes/demolitionist\">Подрывник</a>"
+  },
+  "traits": [],
+  "url": "https://pf2.ru/feats/directional%20bombs",
+  "source": "Основная книга игрока 2"
+ },
+ "feat-5780": {
+  "name": "Укрепляющие эликсиры",
+  "html": "Вы знаете, как можно по-настоящему эффективно бороться с <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/578\" href=\"https://pf2.ru/traits/disease\">болезнями</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/669\" href=\"https://pf2.ru/traits/poison\">ядами</a> — правда, ценой долгосрочного действия эликсиров. Существо, на которое воздействует эффект созданного вами <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/3296\" href=\"https://pf2.ru/equipment/antidote\">противоядия</a> или <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/3297\" href=\"https://pf2.ru/equipment/antiplague\">микстуры</a> с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/797\" href=\"https://pf2.ru/traits/infused\">«заряженный»</a>, может при желании перебросить проваленное испытание Стойкости против соответствующего недуга (яд для противоядия и болезнь\nдля микстуры). При этом существо не получает стандартный бонус предмета к проверке, а после переброса действие эликсира немедленно прекращается. Этот эффект обладает дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/612\" href=\"https://pf2.ru/traits/fortune\">«удача»</a>.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {},
+  "traits": [],
+  "url": "https://pf2.ru/feats/fortified%20elixirs",
+  "source": "Основная книга игрока 2"
+ },
+ "feat-5781": {
+  "name": "Липкий яд",
+  "html": "Хотя ваше оружие может сильно износиться, яд на нём продолжает держаться благодаря тщательному нанесению и дополнительной вязкости. Когда вы наносите Удар отравленным оружием, яд с которого должен исчезнуть без начального испытания цели (например, из-за <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2318\" href=\"https://pf2.ru/rules/resistance?rule=2318\">устойчивости</a> цели или критического провала проверки атаки), совершите чистую проверку со СЛ 5. При успехе ваше оружие остаётся отравленным. При успехе Удара отравленным оружием совершите чистую проверку со СЛ 17. При успехе проверки ваше оружие остаётся отравленным до конца вашего следующего хода.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {
+   "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/259\" href=\"https://pf2.ru/archetypes/poisoner\">Отравитель</a>"
+  },
+  "traits": [],
+  "url": "https://pf2.ru/feats/sticky%20poison",
+  "source": "Основная книга игрока 2"
+ },
+ "feat-5782": {
+  "name": "Изменение состава",
+  "html": "Порой вам приходится приспосабливать алхимические смеси под новые ситуации. Этот процесс занимает 10 минут. Вы заменяете предмет, созданный вами с помощью продвинутой алхимии, на ему подобный; таким образом можно превратить алхимическую бомбу  в алхимическую бомбу другого типа, эликсир в эликсир другого типа или яд в яд другого типа. Если подобие двух алхимических предметов под вопросом, последнее слово остаётся за ведущим. Вы должны знать формулу нового предмета, и его уровень не может превышать уровень изначального предмета. Новый предмет сохраняет дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/797\" href=\"https://pf2.ru/traits/infused\">«заряженный»</a> и сохраняет свои свойства столько же времени, сколько это делал изначальный.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {
+   "Требования": "вы носите или держите <span class=\"rhombus-wrap\">"
   },
   "traits": [
    {
     "slug": "exploration",
-    "name": "Exploration"
+    "name": "Исследование"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5782",
-  "source": "Player Core 2 pg. 66",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/alter%20admixture",
+  "source": "Основная книга игрока 2"
  },
  "feat-9533": {
   "name": "Blazing Mutagen",
@@ -584,46 +563,43 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-7063": {
-  "name": "Glitter Crystals",
-  "html": "<p>You can mix a blend of crushed flowers and alchemical salt into an alchemical elixir with the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=623\">healing</a> trait or <a href=\"https://2e.aonprd.com/Rules.aspx?ID=1905\">alchemical food</a>. Choose one of the following effects: reduce the <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=68\">drained</a> condition by 1, reduce the <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=94\">stupefied</a> condition by 1, remove the <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=65\">dazzled</a> condition, or remove the <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=66\">deafened</a> condition. The creature who consumes the modified healing elixir or alchemical food gains this benefit in addition to the food or elixir’s normal effects. This has no effect against permanent conditions.</p>",
+  "name": "Блестящие кристаллы",
+  "html": "Вы можете добавить смесь измельчённых цветов и алхимической соли в алхимический эликсир с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/623\" href=\"https://pf2.ru/traits/healing\">«исцеление»</a> или алхимический продукт питания. Выберите один из следующих эффектов: уменьшите состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/68\" href=\"https://pf2.ru/conditions/drained\">истощение</a> на 1, уменьшите состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/94\" href=\"https://pf2.ru/conditions/stupefied\">ошеломление</a> на 1, устраните состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/65\" href=\"https://pf2.ru/conditions/dazzled\">растерянность</a> или устраните состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/66\" href=\"https://pf2.ru/conditions/deafened\">глухота</a>. Существо, употребившее модифицированный исцеляющий эликсир или алхимический продукт питания, получает это преимущество в дополнение к обычным эффектам пищи или эликсира. Это не оказывает эффекта против постоянных состояний.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "additive",
-    "name": "Additive"
+    "name": "Добавка"
    },
    {
     "slug": "healing",
-    "name": "Healing"
+    "name": "Исцеление"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7063",
-  "source": "Tian Xia Character Guide pg. 104",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/glitter%20crystals",
+  "source": "Тянь-Ша. Руководство по персонажам"
  },
  "feat-5783": {
-  "name": "Improved Invigorating Elixir",
-  "html": "<p>Choose physical invigoration or mental invigoration, and add the listed conditions to those you can choose for an invigorating elixir you create to counteract: <b>Physical Invigoration</b> <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=59\">blinded</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=66\">deafened</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=68\">drained</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=85\">paralyzed</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=92\">slowed</a>; <b>Mental Invigoration</b> <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=63\">confused</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=64\">controlled</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=74\">fleeing</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=76\">frightened</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=85\">paralyzed</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=92\">slowed</a>.</p><p><b>Special</b> You can select this feat a second time to choose a different type of invigoration and add its options to those you can choose.</p>",
-  "prereqText": "Invigorating Elixir",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=5774\">Invigorating Elixir</a>",
+  "name": "Улучшенный бодрящий эликсир",
+  "html": "Взяв эту черту, выберите, какие недуги будут исцелять ваши бодрящие эликсиры — физические или ментальные. Добавьте указанные состояния к числу тех, которые могут нейтрализовать созданные вами Бодрящие эликсиры <b>Физическое оздоровление</b> <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/59\" href=\"https://pf2.ru/conditions/blinded\">слепота</a>, <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/66\" href=\"https://pf2.ru/conditions/deafened\">глухота</a>, <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/68\" href=\"https://pf2.ru/conditions/drained\">истощение</a>, <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/85\" href=\"https://pf2.ru/conditions/paralyzed\">паралич</a>, <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/92\" href=\"https://pf2.ru/conditions/slowed\">замедление</a>; <b>Ментальное оздоровление</b> <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/63\" href=\"https://pf2.ru/conditions/confused\">замешательство</a>, <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/64\" href=\"https://pf2.ru/conditions/controlled\">контроль</a>, <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/74\" href=\"https://pf2.ru/conditions/fleeing\">паника</a>, <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/76\" href=\"https://pf2.ru/conditions/frightened\">испуг</a>, <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/85\" href=\"https://pf2.ru/conditions/paralyzed\">паралич</a>, <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/92\" href=\"https://pf2.ru/conditions/slowed\">замедление</a>.\n<br>\n<b>Примечание:</b> вы можете взять эту черту второй раз, выбрав другой тип оздоровления и добавив соответствующие состояния к уже\nимеющимся.",
+  "prereqText": "Бодрящий эликсир",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5774\" href=\"https://pf2.ru/feats/invigorating elixir\">Бодрящий эликсир</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5783",
-  "source": "Player Core 2 pg. 67",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/improved%20invigorating%20elixir",
+  "source": "Основная книга игрока 2"
  },
  "feat-5784": {
-  "name": "Mutant Physique",
-  "html": "<p>Basic mutagens that affect your physical form can bring out the beast within you, turn you nigh invincible, or make your body more elastic. While you're affected by one of the listed mutagens, you get an additional benefit. <ul><li><b><a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3315\">Bestial Mutagen</a></b> You gain the mutagen's item bonus to your <a href=\"https://2e.aonprd.com/Skills.aspx?ID=40\">Intimidation</a> checks. In addition, you <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2305\">increase the damage die size</a> of your claws and jaws by one step, and they gain the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=570\">deadly d10</a> trait.</li><li><b><a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3318\">Juggernaut Mutagen</a></b> You gain <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2318\">resistance</a> to all physical damage equal to half your level.</li><li><b><a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3319\">Quicksilver Mutagen</a></b> You can stretch your legs and Step up to 10 feet, and you can squish and compress your body, allowing you to make it through tight spaces as if you were one size smaller, in addition to any effect from <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2372\">Squeezing</a>.</li></ul></p><p><b>Special</b> If you can be under the effects of multiple mutagens (with the mutagenist greater field discovery, for example), you get all relevant benefits.</p>",
+  "name": "Мутация тела",
+  "html": "Простейшие мутагены из числа тех, что влияют на ваше тело, способны пробудить в вас зверя, сделать вас практически неуязвимым или придать вам пластичности. Находясь под воздействием одного из перечисленных ниже мутагенов, вы получаете дополнительное преимущество.\n<ul>\n<li><a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/3315\" href=\"https://pf2.ru/equipment/bestial mutagen\">Мутаген «Бестия»</a>: вы получаете предоставляемый мутагеном бонус предмета к проверкам Запугивания. Кроме того, кости урона ваших когтей и челюстей увеличиваются на одну категорию, и они получают дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/570\" href=\"https://pf2.ru/traits/deadly\">«смертоносное d10»</a>.</li>\n<li>\n<a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/3318\" href=\"https://pf2.ru/equipment/juggernaut mutagen\">Мутаген «Джаггернаут»</a>: вы получаете <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2318\" href=\"https://pf2.ru/rules/resistance?rule=2318\">устойчивость</a> к физическому урону, равную половине вашего уровня.</li>\n<li>\n<a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/3319\" href=\"https://pf2.ru/equipment/quicksilver mutagen\">Мутаген «Ртуть»</a>: вы можете удлинять ноги, чтобы делать Шаг на расстояние до 10 футов; кроме того, вы можете сжимать своё тело, чтобы проникать в различные узкие места так, как если бы ваш размер был на одну категорию меньше, в дополнение к обычным эффектам при <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2372\" href=\"https://pf2.ru/actions/squeeze\">Протискивании</a>.</li>\n</ul>\n<b>Примечание:</b> если вы находитесь под действием нескольких мутагенов (например, благодаря улучшенному научному открытию мутагенолога), вы получаете все соответствующие преимущества.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5784",
-  "source": "Player Core 2 pg. 67",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/mutant%20physique",
+  "source": "Основная книга игрока 2"
  },
  "feat-1598": {
   "name": "Perpetual Breadth",
@@ -637,15 +613,16 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-5785": {
-  "name": "Pinpoint Poisoner",
-  "html": "<p>Unsuspecting targets are especially vulnerable to your poisons. When you successfully Strike an <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> creature with a poisoned weapon or expose an off-guard creature to an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=634\">inhaled</a> poison, that creature takes a –2 circumstance penalty to its initial save against that poison.</p>",
+  "name": "Меткий отравитель",
+  "html": "Те, кто не подозревает о исходящей от вас опасности, особенно уязвимы для ваших ядов. Когда вы успешно наносите Удар по <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнутому врасплох</a> существу отравленным оружием или подвергаете застигнутое врасплох существо воздействию яда с дескриптором  <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/634\" href=\"https://pf2.ru/traits/inhaled\">«дыхание»</a>, оно получает ситуативный штраф .2 к начальному испытанию против этого яда.",
   "prereqText": "",
   "prereqHtml": "",
-  "fields": {},
+  "fields": {
+   "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/259\" href=\"https://pf2.ru/archetypes/poisoner\">Отравитель</a>"
+  },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5785",
-  "source": "Player Core 2 pg. 67",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/pinpoint%20poisoner",
+  "source": "Основная книга игрока 2"
  },
  "feat-3636": {
   "name": "Retaliatory Cleansing",
@@ -668,53 +645,51 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-5786": {
-  "name": "Sticky Bomb",
-  "html": "<p>You can mix in a sticky additive to an <a href=\"https://2e.aonprd.com/Weapons.aspx?ID=431\">alchemical bomb</a> to make its contents adhere and continue to deal damage. A creature hit by a sticky bomb also takes <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent damage</a> equal to and of the same type as the bomb's splash damage. If the bomb already deals persistent damage, combine the two amounts. Use the splash damage amount listed in the bomb's stat block, even if you used an ability to change the splash damage dealt.</p>",
+  "name": "Липкая бомба",
+  "html": "Вы примешиваете к <a class=\"item-link quicklink link--popup item-link--weapon\" data-key=\"weapon/431\" href=\"https://pf2.ru/weapons/alchemical bomb\">бомбе</a> добавку, позволяющую её содержимому налипать на цель и продолжать наносить урон. Существо, получившее прямое попадание липкой бомбой, дополнительно получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительный урон</a> того же типа и той же величины, что и урон брызгами; при этом используется значение урона, указанное в характеристиках бомбы, даже если какая-то ваша способность изменяет наносимый урон брызгами. Если бомба уже наносит продолжительный урон, значения продолжительного урона суммируются.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "additive",
-    "name": "Additive"
+    "name": "Добавка"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5786",
-  "source": "Player Core 2 pg. 67",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/sticky%20bomb",
+  "source": "Основная книга игрока 2"
  },
  "feat-5787": {
-  "name": "Advanced Efficient Alchemy",
-  "html": "<p>You make an even-larger batch of alchemical items each morning. Increase the maximum number of items you can create with advanced alchemy to 8 + your Intelligence modifier, or to 10 + your Intelligence modifier if you're 16th level or higher.</p>",
-  "prereqText": "Efficient Alchemy",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=5771\">Efficient Alchemy</a>",
+  "name": "Улучшенная эффективная алхимия",
+  "html": "Вы создаёте ещё больше алхимических предметов каждое утро. Число предметов, создаваемых вами с помощью продвинутой алхимии, увеличивается до 8 + ваш модификатор Интеллекта или до 10 + ваш модификатор Интеллекта, если вы 16 или большего  уровня.",
+  "prereqText": "Эффективная алхимия",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5771\" href=\"https://pf2.ru/feats/efficient alchemy\">Эффективная алхимия</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5787",
-  "source": "Player Core 2 pg. 67",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/advanced%20efficient%20alchemy",
+  "source": "Основная книга игрока 2"
  },
  "feat-5788": {
-  "name": "Expanded Splash",
-  "html": "<p>You can throw bombs at just the right trajectory to create especially large and powerful explosions. When you throw an <a href=\"https://2e.aonprd.com/Equipment.aspx?Category=6&amp;Subcategory=7\">alchemical bomb</a> and that bomb has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=699\">splash</a> trait, you can have the splash damage affect all creatures within 10 feet of the target instead of 5 feet. If you do, you gain a status bonus to the bomb's splash damage equal to your Intelligence modifier. If you have the <a href=\"https://2e.aonprd.com/ResearchFields.aspx?ID=5\">bomber</a> 5th-level field discovery, this additional damage applies even if you caused your bomb to deal splash damage equal to your Intelligence modifier instead of the normal amount, allowing your bombs to deal splash damage equal to double your Intelligence modifier.</p>",
+  "name": "Обширный взрыв",
+  "html": "Вы метаете бомбы по особой траектории, увеличивая силу и радиус взрыва. Когда вы метаете алхимическую бомбу с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/699\" href=\"https://pf2.ru/traits/splash\">«брызги»</a>, вы можете сделать так, чтобы бомба нанесла урон брызгами всем существам в пределах 10 футов от цели вместо 5 футов.<br>\nВ таком случае вы получаете бонус состояния к урону брызгами бомбы, равный вашему модификатору Интеллекта. Если у вас есть научное открытие <a class=\"item-link quicklink item-link--alchemistresearchfield\" data-key=\"alchemistresearchfield/5\" href=\"https://pf2.ru/alchemistresearchfields/bomber\">подрывника</a> 5 уровня, этот дополнительный урон наносится даже в том случае, если вы заменили обычный урон брызгами на урон брызгами, равный модификатору вашего Интеллекта, — таким образом, бомба может нанести урон брызгами, равный вашему удвоенному модификатору Интеллекта.",
   "prereqText": "",
   "prereqHtml": "",
-  "fields": {},
+  "fields": {
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/118\" href=\"https://pf2.ru/archetypes/demolitionist\">Подрывник</a>"
+  },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5788",
-  "source": "Player Core 2 pg. 67",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/expanded%20splash",
+  "source": "Основная книга игрока 2"
  },
  "feat-5789": {
-  "name": "Greater Debilitating Bomb",
-  "html": "<p>You have learned enhanced techniques and alchemical secrets that allow you to expand the range of effects you can impose with your bombs. When you use Debilitating Bomb, add the following to the list you can choose from: <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=61\">clumsy 1</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=71\">enfeebled 1</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=94\">stupefied 1</a>, or –10-foot status penalty to Speeds.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=5796\">True Debilitating Bomb</a></p>",
-  "prereqText": "Debilitating Bomb",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=5778\">Debilitating Bomb</a>",
+  "name": "Улучшенная калечащая бомба",
+  "html": "Вы постигли тайны новых алхимических процессов, благодаря которым расширили возможности своих бомб. При использовании вами Калечащей бомбы в список эффектов для выбора добавляются <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/61\" href=\"https://pf2.ru/conditions/clumsy\">неуклюжесть 1</a>, <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/71\" href=\"https://pf2.ru/conditions/enfeebled\">слабость 1</a>, <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/94\" href=\"https://pf2.ru/conditions/stupefied\">ошеломление 1</a> и штраф состояния –10 футов ко всем скоростям.",
+  "prereqText": "Калечащая бомба",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5778\" href=\"https://pf2.ru/feats/debilitating bomb\">Калечащая бомба</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5789",
-  "source": "Player Core 2 pg. 67",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/greater%20debilitating%20bomb",
+  "source": "Основная книга игрока 2"
  },
  "feat-9534": {
   "name": "Lingering Bomb",
@@ -737,70 +712,66 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-111": {
-  "name": "Merciful Elixir",
-  "html": "<p>You mix a special additive into your elixir that calms the drinker's body and mind. The elixir of life attempts to <a href=\"https://2e.aonprd.com/Rules.aspx?ID=371\">counteract</a> one fear effect or one effect imposing the <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=28\">paralyzed</a> condition on the drinker, using the item's level and a counteract modifier equal to your class DC – 10.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=117\">Greater Merciful Elixir</a></p>",
+  "name": "Благостный эликсир",
+  "html": "Вы примешиваете в эликсир специальную добавку, расслабляющую разум и тело того, кто его выпьет. Эликсир жизни пытается нейтрализовать один эффект с дескриптором «ужас» или один эффект, налагающий на это существо состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/85\" href=\"https://pf2.ru/conditions/paralyzed\">паралича</a>, используя уровень предмета и модификатор нейтрализации, равный вашей классовой СЛ -10.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You craft an <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=91\">elixir of life</a> using Quick Alchemy, and that elixir is at least 2 levels lower than your advanced alchemy level.",
-   "Frequency": "once per round"
+   "Частота": "1 в раунд",
+   "Условие": "вы используете Быструю алхимию для создания <span class=\"rhombus-wrap\">"
   },
   "traits": [
    {
-    "slug": "additive-2",
-    "name": "Additive 2"
+    "slug": "additive",
+    "name": "Добавка"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=111",
-  "source": "Core Rulebook pg. 79",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/merciful%20elixir",
+  "source": "Основная книга правил"
  },
  "feat-112": {
-  "name": "Potent Poisoner",
-  "html": "<p>By concentrating your poisons’ toxic components, you make them harder for victims to resist. When you craft an alchemical item with the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=126\">poison</a> trait by any means, the DC is increased by up to 4, to a maximum of your class DC.</p>",
-  "prereqText": "powerful alchemy",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=1\">powerful alchemy</a>",
+  "name": "Искусный отравитель",
+  "html": "При изготовлении ядов вы используете концентрированные токсины, которым непросто противостоять. Когда вы любым способом создаёте алхимический предмет с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/669\" href=\"https://pf2.ru/traits/poison\">«яд»</a>, его СЛ возрастает на 4, но не может превысить значение вашей классовой СЛ.",
+  "prereqText": "действенная алхимия",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/56\" href=\"https://pf2.ru/classes/alchemist?tab=details\">действенная алхимия</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=112",
-  "source": "Core Rulebook pg. 79",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/potent%20poisoner",
+  "source": "Основная книга правил"
  },
  "feat-7064": {
-  "name": "Sour Bomb",
-  "html": "<p>You can mix ingredients with a powerful sour smell into an alchemical bomb to make its explosion an overpowering stench. Any creature hit by the bomb must attempt a Fortitude save against your class DC in addition to the bomb’s normal effects.</p><p><b>Success</b> The creature is unaffected beyond a strong craving for pickles.</p><p><b>Failure</b> The creature is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=91\">sickened</a> 1.</p><p><b>Critical Failure</b> The creature is sickened 2, and <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=74\">fleeing</a> for 1 round from the smell.</p>",
+  "name": "Кислая бомба",
+  "html": "Вы можете добавить ингредиенты с мощным кислым запахом в алхимическую бомбу, чтобы сделать её взрыв невыносимо зловонным. Любое существо, поражённое бомбой, должно пройти испытание Стойкости против вашей классовой СЛ в дополнение к обычным эффектам бомбы.<br>\n<b>Успех:</b> существо избегает эффекта, за исключением возникновения у него сильной тяги к солёным огурцам.<br>\n<b>Провал:</b> существо получает состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/91\" href=\"https://pf2.ru/conditions/sickened\">тошнота</a> 1.<br>\n<b>Критический провал:</b> существо получает состояние тошнота 2 и состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/74\" href=\"https://pf2.ru/conditions/fleeing\">паника</a> на 1 раунд от кислого запаха.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "additive",
-    "name": "Additive"
+    "name": "Добавка"
    },
    {
     "slug": "olfactory",
-    "name": "Olfactory"
+    "name": "Обоняние"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7064",
-  "source": "Tian Xia Character Guide pg. 104",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/sour%20bomb",
+  "source": "Тянь-Ша. Руководство по персонажам"
  },
  "feat-5790": {
-  "name": "Unstable Concoction",
-  "html": "<p>You can mix a wondrous yet volatile liquid into an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=528\">alchemical</a> <a href=\"https://2e.aonprd.com/Traits.aspx?ID=564\">consumable</a> if it has an initial effect that uses dice. You <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2305\">increase the size of any dice</a> for the item's initial effect by one step. For instance, you could increase damage from a <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3287\">moderate alchemist's fire</a> to 2d10 or healing from a <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3308\">moderate elixir of life</a> to 5d8+12. Because this affects only initial dice, it wouldn't increase unarmed attack damage from a <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3315\">bestial mutagen</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent damage</a> from an <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3286\">acid flask</a>, and the like. When this item is activated, the creature activating it must succeed at a DC 10 <a href=\"https://2e.aonprd.com/Rules.aspx?ID=333\">flat check</a> or take acid damage equal to the item's level.</p>",
+  "name": "Нестабильная смесь",
+  "html": "Взяв <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/564\" href=\"https://pf2.ru/traits/consumable\">одноразовый</a> <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/528\" href=\"https://pf2.ru/traits/alchemical\">алхимический</a> предмет, начальный эффект которого требует броска костей, вы можете подмешать в него крайне эффективную, но весьма нестабильную жидкую примесь. Размер всех костей начального эффекта предмета увеличивается на одну категорию (например, урон <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/3287\" href=\"https://pf2.ru/equipment/alchemist's fire\">среднего алхимического огня</a> увеличивается до 2d10, а исцеление от <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/3308\" href=\"https://pf2.ru/equipment/elixir of life\">среднего эликсира жизни</a> увеличивается до 5d8 + 12). Эта способность влияет только на начальный эффект; как следствие, она не увеличивает урон безоружной атаки, предоставляемой <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/3315\" href=\"https://pf2.ru/equipment/bestial mutagen\">мутагеном «Бестия»</a>, не меняет <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительный урон</a> от <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/3286\" href=\"https://pf2.ru/equipment/acid flask\">склянки кислоты</a> и никак не работает на прочие подобные эффекты. Существо, активировавшее предмет, в который добавлена нестабильная смесь, должно пройти чистую проверку со СЛ 10; при провале оно получает урон кислотой, равный уровню предмета.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "additive",
-    "name": "Additive"
+    "name": "Добавка"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5790",
-  "source": "Player Core 2 pg. 67",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/unstable%20concoction",
+  "source": "Основная книга игрока 2"
  },
  "feat-9535": {
   "name": "Balm Bomb",
@@ -823,15 +794,14 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-5791": {
-  "name": "Extend Elixir",
-  "html": "<p>Integrating your own personal energy into the elixirs you create causes them to affect you for longer. When you consume one of your alchemical items that has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=589\">elixir</a> and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=797\">infused</a> traits and a duration of 1 minute or longer, that elixir's duration is doubled. If you created the item with <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2801\">Quick Alchemy</a>, this can't cause it to exceed the 10-minute duration limit.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=5797\">Eternal Elixir</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5799\">Persistent Mutagen</a></p>",
+  "name": "Длительный эликсир",
+  "html": "Заряженный вашей энергией эликсир действует на вас существенно дольше. Когда вы употребляете один из своих алхимических предметов с дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/797\" href=\"https://pf2.ru/traits/infused\">«заряженный»</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/589\" href=\"https://pf2.ru/traits/elixir\">«эликсир»</a> и длительностью 1 минута и более, его длительность удваивается. Если вы создали этот предмет при помощи <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2801\" href=\"https://pf2.ru/actions/quick alchemy\">Быстрой алхимии</a>, его длительность по-прежнему ограничивается 10 минутами.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5791",
-  "source": "Player Core 2 pg. 67",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/extend%20elixir",
+  "source": "Основная книга игрока 2"
  },
  "feat-1153": {
   "name": "Shaped Contaminant",
@@ -850,154 +820,141 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-5792": {
-  "name": "Supreme Invigorating Elixir",
-  "html": "<p>For the purposes of <a href=\"https://2e.aonprd.com/Rules.aspx?ID=371\">counteracting</a> effects with invigorating elixirs, treat your level as though it were 2 higher. Add the listed conditions to those you can choose for an invigorating elixir you create to counteract: <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=87\">petrified</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=93\">stunned</a>. You can also choose a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=578\">disease</a> regardless of what, if any, conditions it imposes.</p>",
-  "prereqText": "Invigorating Elixir",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=5774\">Invigorating Elixir</a>",
+  "name": "Высший бодрящий эликсир",
+  "html": "Когда вы пытаетесь нейтрализовать состояние при помощи Бодрящего эликсира, ваш уровень считается на 2 выше обычного. Добавьте следующие состояния к числу тех, которые могут нейтрализовать созданные вами Бодрящие эликсиры: <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/87\" href=\"https://pf2.ru/conditions/petrified\">окаменение</a>, <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/93\" href=\"https://pf2.ru/conditions/stunned\">шок</a>. Вместо того, чтобы пытаться нейтрализовать состояние, вы можете попробовать нейтрализовать <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/578\" href=\"https://pf2.ru/traits/disease\">болезнь</a> (независимо от того, вызывает ли она какие-то состояния).",
+  "prereqText": "Бодрящий эликсир",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5774\" href=\"https://pf2.ru/feats/invigorating elixir\">Бодрящий эликсир</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5792",
-  "source": "Player Core 2 pg. 68",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/supreme%20invigorating%20elixir",
+  "source": "Основная книга игрока 2"
  },
  "feat-5793": {
-  "name": "Uncanny Bombs",
-  "html": "<p>You lob bombs unerringly, despite obstructions or distance. When you throw an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=528\">alchemical</a> item with the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=548\">bomb</a> trait, its <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2195\">range increment</a> increases to 60 feet, you reduce any circumstance bonus to the target's AC from <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2372\">cover</a> by 1, and you automatically succeed at the <a href=\"https://2e.aonprd.com/Rules.aspx?ID=333\">flat check</a> when targeting a <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=62\">concealed</a> creature.</p>",
-  "prereqText": "Far Lobber",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=5763\">Far Lobber</a>",
+  "name": "Точные бомбы",
+  "html": "Вы невероятно метко метаете бомбы, не обращая внимания ни на препятствия, ни на расстояния. Когда вы метаете <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/528\" href=\"https://pf2.ru/traits/alchemical\">алхимический</a> предмет с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/548\" href=\"https://pf2.ru/traits/bomb\">«бомба»</a>, его <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2195\" href=\"https://pf2.ru/rules/range?rule=2195\">шаг дистанции</a> увеличивается до 60 футов. Вы уменьшаете получаемый целью ситуативный бонус к КБ от <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2372\" href=\"https://pf2.ru/rules/cover?rule=2372\">укрытия</a> на 1 и автоматически успешно проходите чистую проверку, если выбрали целью <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/62\" href=\"https://pf2.ru/conditions/concealed\">плохо видимое</a> существо.",
+  "prereqText": "Дальний бросок",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5763\" href=\"https://pf2.ru/feats/far lobber\">Дальний бросок</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5793",
-  "source": "Player Core 2 pg. 68",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/uncanny%20bombs",
+  "source": "Основная книга игрока 2"
  },
  "feat-5794": {
-  "name": "Double Poison",
-  "html": "<p>You can apply two different <a href=\"https://2e.aonprd.com/Traits.aspx?ID=797\">infused</a> <a href=\"https://2e.aonprd.com/Traits.aspx?ID=635\">injury</a> <a href=\"https://2e.aonprd.com/Traits.aspx?ID=669\">poisons</a> to the same weapon, though not to a piece of ammunition. Each poison's level must be 2 or more levels lower than your level. You have to apply the two poisons individually. Once you've applied both, the poisons merge into a double poison that uses the lower of the two poisons' DCs and number of stages. This double poison is <a href=\"https://2e.aonprd.com/Traits.aspx?ID=726\">virulent</a> only if both poisons were virulent. If the poisons require different types of saving throws (such as Fortitude and Will), choose which of them the double poison uses. Combine the effects of each stage of the poison on any creature affected by it. For each stage of the poison, use the effects of both poisons and the longer interval for that stage among the two poisons.</p>",
+  "name": "Двойной яд",
+  "html": "Вы можете нанести на одно оружие (но не на боеприпас) два различных <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/669\" href=\"https://pf2.ru/traits/poison\">яда</a>, обладающих дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/797\" href=\"https://pf2.ru/traits/infused\">«заряженный»</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/635\" href=\"https://pf2.ru/traits/injury\">«рана»</a>. Уровень каждого из этих ядов должен быть минимум на 2 ниже вашего уровня, и каждый из них нужно наносить по отдельности. После нанесения яды сливаются в двойной яд, использующий наименьшую из двух СЛ и наименьшее количество стадий. Двойной яд обладает дескриптором «вирулентный» только в том случае, если оба яда обладают дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/726\" href=\"https://pf2.ru/traits/virulent\">«вирулентный»</a>. Если яды требуют проходить разные типы испытаний (например, один — испытание Стойкости, второй — испытание Воли), вы выбираете, какой из типов испытаний будет использовать двойной яд. Существо, попавшее под воздействие двойного яда, подвергается эффектам соответствующих стадий обоих ядов; время действия каждой стадии равняется наибольшему из двух соответствующих интервалов.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5794",
-  "source": "Player Core 2 pg. 68",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/double%20poison",
+  "source": "Основная книга игрока 2"
  },
  "feat-117": {
-  "name": "Greater Merciful Elixir",
-  "html": "<p>Your additives contain panaceas that can remedy a plethora of maladies. When you use <a href=\"https://2e.aonprd.com/Feats.aspx?ID=111\">Merciful Elixir</a>, your elixir can instead attempt to counteract the blinded, deafened, sickened, or slowed condition.</p>",
-  "prereqText": "Merciful Elixir",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=111\">Merciful Elixir</a>",
+  "name": "Улучшенный благостный эликсир",
+  "html": "Вы добавляете в эликсир снадобья, позволяющие излечить множество разнообразных недугов. При использовании <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/655\" href=\"https://pf2.ru/feats/bonded focus\">Благостного эликсира</a> ваш эликсир жизни может попытаться нейтрализовать глухоту, замедление, слепоту или тошноту.",
+  "prereqText": "Благостный эликсир",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/655\" href=\"https://pf2.ru/feats/bonded focus\">Благостный эликсир</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=117",
-  "source": "Core Rulebook pg. 80",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/greater%20merciful%20elixir",
+  "source": "Основная книга правил"
  },
  "feat-5795": {
-  "name": "Mutant Innervation",
-  "html": "<p>Basic mutagens that affect your mind and thoughts can make you communicate telepathically, protect you from being detected, or let you communicate with anyone. While you're affected by one of the listed mutagens, you get an additional benefit. <ul><li><b><a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3316\">Cognitive Mutagen</a></b> You also gain the mutagen's item bonus to <a href=\"https://2e.aonprd.com/Skills.aspx?ID=38\">Deception</a>, <a href=\"https://2e.aonprd.com/Skills.aspx?ID=39\">Diplomacy</a>, <a href=\"https://2e.aonprd.com/Skills.aspx?ID=40\">Intimidation</a>, <a href=\"https://2e.aonprd.com/Skills.aspx?ID=42\">Medicine</a>, <a href=\"https://2e.aonprd.com/Skills.aspx?ID=43\">Nature</a>, <a href=\"https://2e.aonprd.com/Skills.aspx?ID=45\">Performance</a>, <a href=\"https://2e.aonprd.com/Skills.aspx?ID=46\">Religion</a>, and <a href=\"https://2e.aonprd.com/Skills.aspx?ID=49\">Survival</a> checks. In addition, you can communicate telepathically with creatures within 60 feet with whom you share a language. The communication is two-way once you establish it, so a creature you contact can also communicate with you.</li><li><b><a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3320\">Serene Mutagen</a></b> <a href=\"https://2e.aonprd.com/Traits.aspx?ID=574\">Detection</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=686\">revelation</a>, and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=689\">scrying</a> effects of 9th rank (or 17th level) or lower detect nothing from you or your possessions and auras. For instance, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1485\"><i>detect magic</i></a> would still detect other magic in the area, but not any magic on you.</li><li><b><a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3321\">Silvertongue Mutagen</a></b> Ignore circumstance penalties you would take to <a href=\"https://2e.aonprd.com/Skills.aspx?ID=38\">Deception</a>, <a href=\"https://2e.aonprd.com/Skills.aspx?ID=39\">Diplomacy</a>, <a href=\"https://2e.aonprd.com/Skills.aspx?ID=40\">Intimidation</a>, and <a href=\"https://2e.aonprd.com/Skills.aspx?ID=45\">Performance</a> checks. In addition, your words transcend linguistic barriers; everyone listening to you speak hears your words as if you were speaking in their own language  (though you don't actually speak that language, nor does this ability allow you to understand any additional languages).</li></ul></p><p><b>Special</b> If you can be under the effects of multiple mutagens (with the <a href=\"https://2e.aonprd.com/ResearchFields.aspx?ID=7\">mutagenist</a> greater field discovery, for example), you get all relevant benefits.</p>",
+  "name": "Мутация психики",
+  "html": "Простейшие мутагены из числа тех, что влияют на ваш разум\nи ваши мысли, могут позволить вам общаться телепатически, защищают вас от обнаружения или помогают вам объясниться с любым встречным. Находясь под воздействием одного из перечисленных ниже мутагенов, вы получаете дополнительное преимущество.\n<ul>\n<li><a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/3316\" href=\"https://pf2.ru/equipment/cognitive mutagen\">Мутаген «Познание»</a>: вы получаете предоставляемый мутагеном бонус предмета к проверкам Выживания, Дипломатии, Запугивания, Исполнения, Медицины, Обмана, Природы и Религии. Кроме того, вы получаете способность мысленно общаться с любыми существами в пределах 60 футов при условии, что знаете с ними хотя бы один общий язык. Телепатический контакт — двусторонний, поэтому собеседник может мысленно вам отвечать.</li>\n<li>\n<a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/3320\" href=\"https://pf2.ru/equipment/serene mutagen\">Мутаген «Спокойствие»</a>: эффекты с дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/574\" href=\"https://pf2.ru/traits/detection\">«обнаружение»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/686\" href=\"https://pf2.ru/traits/revelation\">«разоблачение»</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/689\" href=\"https://pf2.ru/traits/scrying\">«тайновидение»</a> 9 или меньшего круга (или 17 и меньшего уровня) не получают информацию о вас, вашем имуществе и аурах. Например, <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1485\" href=\"https://pf2.ru/spells/detect magic\">обнаружение магии</a> обнаружит всю прочую магию в области, но в вас ничего магического не найдёт.</li>\n<li>\n<a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/3321\" href=\"https://pf2.ru/equipment/silvertongue mutagen\">Мутаген «Златоуст»</a>: вы игнорируете ситуативные штрафы к проверкам Дипломатии, Запугивания, Исполнения и Обмана. Кроме того, ваши слова понятны всем; любой, кто вас слышит, воспринимает вас на своём языке (хотя сами вы не получаете возможность ни говорить на этом языке, ни понимать какие-либо дополнительные языки).</li>\n</ul>\n<b>Примечание:</b> если вы находитесь под действием нескольких мутагенов (например, благодаря улучшенному научному открытию <a class=\"item-link quicklink item-link--alchemistresearchfield\" data-key=\"alchemistresearchfield/7\" href=\"https://pf2.ru/alchemistresearchfields/mutagenist\">мутагенолога</a>), вы получаете все соответствующие преимущества.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5795",
-  "source": "Player Core 2 pg. 68",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/mutant%20innervation",
+  "source": "Основная книга игрока 2"
  },
  "feat-5796": {
-  "name": "True Debilitating Bomb",
-  "html": "<p>You have discovered increasingly devastating ways for your bombs to impede your foes. When you use Debilitating Bomb, add the following to the list of effects you can choose from: <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=71\">enfeebled 2</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=94\">stupefied 2</a>, or a –15-foot status penalty to Speeds.</p>",
-  "prereqText": "Greater Debilitating Bomb",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=5789\">Greater Debilitating Bomb</a>",
+  "name": "Истинная калечащая бомба",
+  "html": "Вы усовершенствовали губительные эффекты своих бомб. При использовании вами Калечащей бомбы в список эффектов для выбора добавляются <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/94\" href=\"https://pf2.ru/conditions/stupefied\">ошеломление 2</a>, <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/71\" href=\"https://pf2.ru/conditions/enfeebled\">слабость 2</a> и штраф состояния –15 футов ко всем скоростям.",
+  "prereqText": "Greater улучшенная калечащая бомба",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5789\" href=\"https://pf2.ru/feats/greater debilitating bomb\">Greater улучшенная калечащая бомба</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5796",
-  "source": "Player Core 2 pg. 69",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/true%20debilitating%20bomb",
+  "source": "Основная книга игрока 2"
  },
  "feat-5797": {
-  "name": "Eternal Elixir",
-  "html": "<p>Your body readily accepts and retains minor changes. When you drink one of your alchemical items that has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=589\">elixir</a> and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=797\">infused</a> traits and a duration of 1 minute or more, you can make the elixir's duration indefinite. This can exceed the 10-minute limit of an item made with Quick Alchemy. You can do so only if the elixir's level is half your level or lower. If you later consume a different elixir and make it indefinite, the effect of the previous indefinite elixir ends.</p>",
-  "prereqText": "Extend Elixir",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=5791\">Extend Elixir</a>",
+  "name": "Вечный эликсир",
+  "html": "Ваше тело с готовностью принимает и сохраняет незначительные изменения. Когда вы употребляете один из своих алхимических предметов с дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/797\" href=\"https://pf2.ru/traits/infused\">«заряженный»</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/589\" href=\"https://pf2.ru/traits/elixir\">«эликсир»</a> и длительностью 1 минута и более, вы можете сделать его длительность постоянной, но лишь в том случае, если уровень эликсира не превышает половины вашего собственного уровня. Если впоследствии вы решите сделать постоянным другой выпитый эликсир, эффект предыдущего постоянного эликсира немедленно завершается. В отличие от обычного длительного эликсира, длительность эффекта подобного предмета, созданного при помощи Быстрой алхимии, может превышать 10 минут.",
+  "prereqText": "Длительный эликсир",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5791\" href=\"https://pf2.ru/feats/extend elixir\">Длительный эликсир</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5797",
-  "source": "Player Core 2 pg. 69",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/eternal%20elixir",
+  "source": "Основная книга игрока 2"
  },
  "feat-5798": {
-  "name": "Exploitive Bomb",
-  "html": "<p>You can mix a refractile substance into an alchemical bomb to foil <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2318\">resistances</a>. Choose one damage type the bomb can deal. Any damage dealt by the bomb—including initial, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=699\">splash</a>, and <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=86\">persistent damage</a>—ignores an amount of that resistance equal to your level.</p>",
+  "name": "Пробивающая бомба",
+  "html": "Алхимические добавки в ваших бомбах позволяют преодолевать <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2318\" href=\"https://pf2.ru/rules/resistance?rule=2318\">устойчивость</a> цели. Выберите один из наносимых бомбой типов урона. Нанесённый бомбой урон (как начальный, так и урон <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/699\" href=\"https://pf2.ru/traits/splash\">брызгами</a> и <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительный урон</a>) частично игнорирует устойчивость к этому типу урона. Величина игнорируемой устойчивости равна вашему уровню.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "additive",
-    "name": "Additive"
+    "name": "Добавка"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5798",
-  "source": "Player Core 2 pg. 69",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/exploitive%20bomb",
+  "source": "Основная книга игрока 2"
  },
  "feat-5799": {
-  "name": "Persistent Mutagen",
-  "html": "<p>You've trained your physical form to remain stable. Once per day, when you consume an alchemical item with the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=797\">infused</a> and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=808\">mutagen</a> traits, you can extend its duration to last until the next time you make your daily preparations instead of its normal duration. Unlike with the normal extension from Extend Elixir, this can exceed the duration of an item created with <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2801\">Quick Alchemy</a> beyond its normal 10-minute limit.</p>",
-  "prereqText": "Extend Elixir",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=5791\">Extend Elixir</a>",
+  "name": "Стойкий мутаген",
+  "html": "Благодаря долгим тренировкам вы научились поддерживать стабильность изменённого облика. Один раз в день при употреблении алхимического предмета с дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/797\" href=\"https://pf2.ru/traits/infused\">«заряженный»</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/808\" href=\"https://pf2.ru/traits/mutagen\">«мутаген»</a> вы можете сохранить его эффекты до следующей вашей ежедневной подготовки вместо обычной длительности. В отличие от обычного длительного эликсира, длительность эффекта подобного предмета, созданного при помощи <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2801\" href=\"https://pf2.ru/actions/quick alchemy\">Быстрой алхимии</a>, может превышать 10 минут.",
+  "prereqText": "Длительный эликсир",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5791\" href=\"https://pf2.ru/feats/extend elixir\">Длительный эликсир</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5799",
-  "source": "Player Core 2 pg. 69",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/persistent%20mutagen",
+  "source": "Основная книга игрока 2"
  },
  "feat-5800": {
-  "name": "Improbable Elixirs",
-  "html": "<p>Your mastery of alchemical secrets enables you to replicate effects most believe can be achieved only via magic. Select a number of <a href=\"https://2e.aonprd.com/Traits.aspx?ID=672\">potions</a> equal to your Intelligence modifier (minimum 1); these potions must be of 9th level or lower. You gain formulas to create these potions as alchemical consumables with the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=589\">elixir</a> trait. When making these alchemical elixirs, you can substitute alchemical reagents for an equal value of magical components, and you can use an <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2702\">alchemist's toolkit</a> (for <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2801\">Quick Alchemy</a>) or an <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2701\">alchemist's lab</a> (for the <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2385\">Craft</a> activity) instead of any other required toolkits. Other than that, the formula doesn't change. Once you've chosen the potion formulas, they can't be changed.</p>",
+  "name": "Чудодейственные эликсиры",
+  "html": "Ваше алхимическое мастерство позволяет воспроизводить эффекты, которые многие полагают достижимыми лишь при помощи магии. Выберите <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/672\" href=\"https://pf2.ru/traits/potion\">зелья</a> в количестве, равном вашему модификатору Интеллекта (минимум 1), с уровнем предмета не выше 9. Вы получаете формулы для создания этих зелий как алхимических предметов с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/589\" href=\"https://pf2.ru/traits/elixir\">«эликсир»</a>. При их создании вы можете заменить магические компоненты на алхимические реагенты той же стоимости и использовать <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2702\" href=\"https://pf2.ru/equipment/alchemist's toolkit\">инструменты алхимика</a> (для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2801\" href=\"https://pf2.ru/actions/quick alchemy\">Быстрой алхимии</a>) или <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2701\" href=\"https://pf2.ru/equipment/alchemist's lab\">алхимическую лабораторию</a> (для занятия <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2385\" href=\"https://pf2.ru/actions/craft\">Создание предмета</a>) вместо любых других требуемых наборов инструментов. В остальном формула не меняется. Выбрав формулы зелий, выбор нельзя впоследствии изменить.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5800",
-  "source": "Player Core 2 pg. 69",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/improbable%20elixirs",
+  "source": "Основная книга игрока 2"
  },
  "feat-5801": {
-  "name": "Miracle Worker",
-  "html": "<p>Your alchemical mastery can resuscitate the recently slain. You can administer a <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3308\">major or true elixir of life</a> to a creature who has been dead for no more than 2 rounds. When you do, that creature is immediately returned to life with 1 Hit Point and becomes <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=99\">wounded 1</a>.</p>",
+  "name": "Чудотворец",
+  "html": "Ваше алхимическое мастерство способно возвращать к жизни недавно умерших. Вы можете применить высший или <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/3308\" href=\"https://pf2.ru/equipment/elixir of life\">истинный эликсир жизни</a> на существо, умершее не более 2 раундов назад. В этом случае существо немедленно возвращается к жизни с 1 ПЗ и получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/99\" href=\"https://pf2.ru/conditions/wounded\">ранение 1</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Frequency": "once every 10 minutes"
+   "Частота": "1 в 10 минут"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5801",
-  "source": "Player Core 2 pg. 69",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/miracle%20worker",
+  "source": "Основная книга игрока 2"
  },
  "feat-5802": {
-  "name": "Perfect Debilitation",
-  "html": "<p>You have perfected the formulas for bombs that impede your enemies. When you use <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5778\">Debilitating Bomb</a>, your target avoids the condition the bomb imposes only if it critically succeeds at its saving throw.</p>",
+  "name": "Идеальная калечащая бомба",
+  "html": "Вы довели мастерство изготовления калечащих бомб до совершенства. При использовании вами <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5778\" href=\"https://pf2.ru/feats/debilitating bomb\">Калечащей бомбы</a> цель сможет избежать накладываемого бомбой состояния лишь в случае критического успеха испытания.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5802",
-  "source": "Player Core 2 pg. 69",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/perfect%20debilitation",
+  "source": "Основная книга игрока 2"
  },
  "feat-5803": {
-  "name": "Alchemical Revivification",
-  "html": "<p>If you die while under the effect of at least one <a href=\"https://2e.aonprd.com/Traits.aspx?ID=589\">elixir</a>, the alchemical compounds in your bloodstream bring you back to life at the start of your next turn. You're affected by an <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3309\">elixir of rejuvenation</a>, then a <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3308\">true elixir of life</a>, then your choice of a <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3315\">major bestial mutagen</a>, <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3318\">major juggernaut mutagen</a>, or <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3319\">major quicksilver mutagen</a> as though you just imbibed it. These automatic reactions don't get any special benefits you add when creating or using these items. Because you died, all other alchemical compounds in your bloodstream are inert. After being revived, you're temporarily immune to Alchemical Rejuvenation for 1d4 hours.</p>",
+  "name": "Алхимическое оживление",
+  "html": "Если вы умерли, находясь под действием хотя бы одного <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/589\" href=\"https://pf2.ru/traits/elixir\">эликсира</a>, разлитые в вашей крови алхимические соединения возвращают вас к жизни в начале вашего следующего хода. Вы подвергаетесь эффекту <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/3309\" href=\"https://pf2.ru/equipment/elixir of rejuvenation\">эликсира возрождения</a>, затем эффекту <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/3308\" href=\"https://pf2.ru/equipment/elixir of life\">истинного эликсира жизни</a>, а затем эффекту одного из мутагенов на ваш выбор: <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/3315\" href=\"https://pf2.ru/equipment/bestial mutagen\">высшего мутагена «Бестия»</a>, <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/3318\" href=\"https://pf2.ru/equipment/juggernaut mutagen\">высшего мутагена «Джаггернаут»</a> или <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/3319\" href=\"https://pf2.ru/equipment/quicksilver mutagen\">высшего мутагена «Ртуть»</a>. Поскольку всё это происходит автоматически, вы не получаете никаких особых преимуществ, связанных с созданием или использованием этих предметов. Поскольку вы всё же успели умереть, действие всех воздействующих на вас ранее алхимических предметов немедленно оканчивается. Вернувшись к жизни, вы становитесь невосприимчивы к Алхимическому возрождению на 1d4 часа.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5803",
-  "source": "Player Core 2 pg. 69",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/alchemical%20revivification",
+  "source": "Основная книга игрока 2"
  },
  "feat-1241": {
   "name": "Astonishing Explosion",
@@ -1023,15 +980,14 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-5804": {
-  "name": "Craft Philosopher's Stone",
-  "html": "<p>Your research has paid off, culminating in the legendary philosopher's stone. You learn the formula for the <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3357\">philosopher's stone</a> and can add it to your <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2724\">formula book</a>.</p>",
+  "name": "Создание философского камня",
+  "html": "Ваши исследования окупились сторицей, ведь вам удалось создать легендарный философский камень. Вы узнаёте формулу <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/3357\" href=\"https://pf2.ru/equipment/philosopher's stone\">философского камня</a> и можете добавить её в свою <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2724\" href=\"https://pf2.ru/equipment/formula book (blank)\">книгу формул</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5804",
-  "source": "Player Core 2 pg. 69",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/craft%20philosopher's%20stone",
+  "source": "Основная книга игрока 2"
  },
  "feat-1163": {
   "name": "Efficient Alchemy (Paragon)",
@@ -1050,35 +1006,33 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-5805": {
-  "name": "Mega Bomb",
-  "html": "<p>You can add a highly explosive additive to an alchemical bomb to turn it into a mega bomb. Throwing this bomb takes a 2-action activity instead of a Strike. This isn't a Strike, and you don't make an attack roll. The mega bomb explodes in a 30-foot burst within 60 feet. It deals damage as if each creature were the primary target, with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save. On a failed save, a creature also takes any extra effects that affect a primary target (such as <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> from <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3290\">bottled lightning</a>). Though all targets in the area take <a href=\"https://2e.aonprd.com/Traits.aspx?ID=699\">splash</a> damage as primary targets, there is no further splash beyond that area.</p>",
+  "name": "Мегабомба",
+  "html": "Вы подсыпаете в бомбу невероятно мощную добавку, превращая её в мегабомбу. Метание мегабомбы — не Удар, а особое занятие  на 2 действия; проверку атаки вы при этом не совершаете.  Мегабомба производит 30-футовый взрыв на расстоянии вплоть до 60 футов и наносит урон, как если бы каждое существо в области было основной целью бомбы (обычное испытание Реакции). При провале испытания существо подвергается и всем дополнительным эффектам, действующим на основную цель (например, при взрыве <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/3290\" href=\"https://pf2.ru/equipment/bottled lightning\">молнии в бутылке</a> становится <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнуто врасплох</a>). Все существа в области получают урон <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/699\" href=\"https://pf2.ru/traits/splash\">брызгами</a> как основные цели, но за пределы области урон брызгами не распространяется.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "additive",
-    "name": "Additive"
+    "name": "Добавка"
    },
    {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Манипуляция"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5805",
-  "source": "Player Core 2 pg. 69",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/mega%20bomb",
+  "source": "Основная книга игрока 2"
  },
  "feat-129": {
-  "name": "Perfect Mutagen",
-  "html": "<p>You have enhanced the formulas for your <a href=\"https://2e.aonprd.com/Traits.aspx?ID=116\">mutagens</a>, aligning them perfectly to your physiology. When under the effect of a mutagen you crafted, you do not suffer its drawback.</p>",
+  "name": "Идеальный мутаген",
+  "html": "Вы усовершенствовали состав мутагенов, идеально адаптировав их под физиологические особенности своего организма. Когда вы находитесь под действием собственноручно созданного <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/808\" href=\"https://pf2.ru/traits/mutagen\">мутагена</a>, вы не получаете его недостатков.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=129",
-  "source": "Core Rulebook pg. 81",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/perfect%20mutagen",
+  "source": "Основная книга правил"
  },
  "feat-2751": {
   "name": "Plum Deluge",

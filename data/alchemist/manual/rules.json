@@ -46,6 +46,26 @@
       "prereqSuffix": " research field"
     }
   },
+  "pf2ru": {
+    "cards": "alchemistresearchfield",
+    "features": {
+      "Research Field": "Область исследований",
+      "Alchemy": "Алхимия",
+      "Formula Book": "Книга формул",
+      "Advanced Alchemy": "Продвинутая алхимия",
+      "Versatile Vials": "Универсальные пробирки",
+      "Quick Alchemy": "Быстрая алхимия",
+      "Field Discovery": "Научное открытие",
+      "Powerful Alchemy": "Действенная алхимия",
+      "Double Brew": "Двойной результат",
+      "Advanced Vials": "Продвинутые пробирки",
+      "Chemical Hardiness": "Сопротивление химии",
+      "Greater Field Discovery": "Улучшенное научное открытие",
+      "Explosion Dodger": "Уклонение от взрывов",
+      "Abundant Vials": "Изобилие пробирок",
+      "Alchemical Mastery": "Мастер алхимии"
+    }
+  },
   "themes": [
     "theme-bomb",
     "theme-elixir",

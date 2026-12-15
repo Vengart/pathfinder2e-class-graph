@@ -2,126 +2,109 @@
 (window.CLASS_TEXT = window.CLASS_TEXT || {})["pf2ru"] = {
  "root": {
   "name": "Ведьма",
-  "html": "A spellcaster taught by a mysterious patron through a familiar: prepared spells of the patron's tradition, hexes and lessons. The patron is chosen at 1st level (cards above the tree); it sets the spell list and opens some familiar feats.<hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=38\">Witch Spellcasting</a></h4><p>Using your familiar as a conduit, your patron provides you the power to cast spells. You are a spellcaster, and you can cast spells of your patron's tradition using the Cast a Spell activity. As a witch, when you cast spells, your incantations might rhyme, your gestures might be as simple as an ominous pointing finger or a complex folk sign, and your familiar might even echo your words or movements slightly as your patron's magic surges.</p><p>At 1st level, you can prepare up to two 1st-rank spells and five cantrips each morning from the spells your familiar knows. Prepared spells remain available to you until you cast them or until you prepare your spells again. The number of spells you can prepare each day is called your spell slots.</p><p>As you increase in level as a witch, the number of spells you can prepare each day increases, as does the highest rank of spell you can cast, as shown in the Witch Spells per Day table.</p><p>Some of your spells require you to attempt a spell attack to see how effective they are, or have your enemies roll against your spell DC (typically by attempting a saving throw). Since your key attribute is Intelligence, your spell attack modifier and spell DC use your Intelligence modifier.</p><p>When you get spell slots of 2nd-rank and higher, you can fill those slots with stronger versions of lower-rank spells. This increases the spell's rank, heightening it to match the spell slot. Many spells have specific improvements when they are heightened to certain ranks.</p><p>Some of your spells are cantrips. A cantrip is a special type of spell that doesn't use spell slots. You can cast a cantrip at will, any number of times per day. A cantrip is always automatically heightened to half your level rounded up—this is usually equal to the highest rank of witch spell slot you have. For example, as a 1st-level witch, your cantrips are 1st-rank spells, and as a 5th-level witch, your cantrips are 3rd-rank spells.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=38\">Familiar</a></h4><p>Your patron has sent you a <a href=\"https://2e.aonprd.com/Familiars.aspx\">familiar</a>, a mystical creature that teaches you magic and facilitates your spells. This familiar follows the <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2121\">familiar rules</a>, though as it's a direct conduit between you and your patron, it's more powerful than typical familiars. Your familiar gains two additional familiar abilities: one of these is a unique ability based on your patron and is always selected, and the other is an additional familiar ability that can be selected daily as normal. Your familiar gains another extra ability at 6th, 12th, and 18th levels.</p><p><b>Spells</b>: Your familiar is the source and repository of the spells your patron has bestowed upon you, and you must commune with your familiar to prepare your spells each day using your witch spellcasting. Your familiar starts off knowing 10 cantrips, five 1st-rank spells, and one additional spell determined by your patron's initial lesson. You choose these spells from the common spells of the tradition determined by your patron or from other spells of that tradition you gain access to.</p><p>Each time you gain a level, your patron teaches your familiar two new spells of any rank for which you have spell slots, chosen from common spells of your tradition or others you gain access to. Feats can also grant your familiar additional spells.</p><p><b>Learning Spells</b>: Your familiar can learn new spells independently of your patron. It can learn any spell on your tradition's spell list by physically consuming a written version of that spell over the course of 1 hour. This can be a scroll of that spell, or you can prepare a written version using the <a href=\"https://2e.aonprd.com/Actions.aspx?ID=25\">Learn a Spell</a> exploration activity. You and your familiar can use the Learn a Spell activity to teach your familiar a spell from another witch's familiar. Both familiars must be present for the entirety of the activity, the spell must be on your spellcasting tradition's spell list, and you must pay the usual cost for that activity, typically in the form of an offering to the other familiar's patron. You can't prepare spells from another witch's familiar.</p><p><b>Undying</b>: If your familiar dies, your patron replaces it during your next daily preparations. The new familiar might be a duplicate or reincarnation of your former familiar or a new entity altogether, but it knows the same spells your former familiar knew regardless. Your familiar's death doesn't affect any spells you have already prepared.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=38\">Hex Spells</a></h4><p>As a favored agent of your patron, you can invoke their power for a more direct magical intervention. A hex is a spell shaped by your patron and sent to you through your familiar, rather than an ability you use directly. Your patron expects you to advance its interests and does not take kindly to repeated requests for aid; as such, you can use only one hex each turn, and any attempts to use a second hex on that turn fail and the actions are lost.</p><p>Hex spells are a type of focus spell. It costs 1 Focus Point to cast a focus spell, and you start with a focus pool of 1 Focus Point. You refill your focus pool during your daily preparations, and you can regain 1 Focus Point by spending 10 minutes using the <a href=\"https://2e.aonprd.com/Actions.aspx?ID=71\">Refocus</a> activity to commune with your familiar.</p><p>Focus spells are automatically heightened to half your level rounded up, much like cantrips. Focus spells don't require spell slots, and you can't cast them using spell slots. Certain feats give you more focus spells. The maximum Focus Points your focus pool can hold is equal to the number of focus spells you have, but it can never be more than 3 points. The full rules for focus spells appear <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2228\">here</a>. You learn your choice of the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1882\"><i>patron's puppet</i></a> hex or <a href=\"https://2e.aonprd.com/Spells.aspx?ID=804\"><i>phase familiar</i></a> hex, which let you command your familiar or defend it from harm, respectively. You learn most other hexes from witch lessons.<details class=\"clarification\"><details-summary> Paizo Clarification</details-summary>You don't need to have your familiar present to cast hex spells. However, some hex spells are useless if your familiar is dead or not present, and you do need your familiar to Refocus as a witch.</details></p><p>Hex cantrips are special hexes that don't cost Focus Points, so you can cast them as often as you like, though you can still use only one hex each turn. Hex cantrips are in addition to the cantrips you choose with witch spellcasting and aren't counted toward your prepared cantrips.</p><p>You gain a hex cantrip determined by your choice of <a href=\"https://2e.aonprd.com/Patrons.aspx\">patron</a>.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=38\">Magical Fortitude</a></h4><p>Your patron's power boosts your physical resiliency. Your proficiency rank for Fortitude saves increases to expert.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=38\">Defensive Robes</a></h4><p>The flow of magic through your spellcasting and your defensive training combine to help you get out of the way before an attack. Your proficiency rank in unarmored defense increases to expert.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=38\">Will of the Pupil</a></h4><p>Communion with your familiar has steeled your mental fortitude. Your proficiency rank for Will saves increases to master. When you roll a success on a Will save, you get a critical success instead.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=38\">Patron's Gift</a></h4><p>Your patron grants you the power to command incredible works of magic. You gain a single 10th-rank spell slot and can prepare a spell in that slot using witch spellcasting. Unlike with other spell slots, you can't use 10th-rank slots with abilities that give you more spell slots or that let you cast spells without expending spell slots. You don't gain more 10th-rank spells as you level up, but you can take the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1591\">Patron's Truth</a> feat to gain a second slot.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=38",
-  "note": "Описание есть только в оригинале Archives of Nethys."
+  "html": "<h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/witch\">Заклинания ведьмы</a></h4>С помощью вашего фамильяра покровитель наделяет вас силой, необходимой для сотворения заклинаний. Вы заклинатель и можете творить заклинания традиции вашего покровителя, используя занятие Сотворение заклинания (см. «Сотворение заклинаний»). При сотворении заклинаний как ведьма вы можете рифмовать слова силы, а в качестве жеста хватит зловещего указующего перста или более сложного знака. Фамильяр может повторять ваши слова или движения, проводя магию покровителя.\n <br>\n На 1 уровне вы каждое утро можете подготовить два или менее заклинания 1 круга и 5 фокусов из числа заклинаний, которые знает ваш фамильяр. Подготовленные заклинания остаются доступны, пока вы их не сотворите либо пока не будете снова подготавливать заклинания. Количество заклинаний, которые вы можете подготовить в день, называется вашими ячейками заклинаний.\n <br>\n По мере роста ведьмы в уровне количество ваших ячеек заклинаний будет увеличиваться, максимальный круг заклинаний, доступных для сотворения из ячеек, также будет расти (см. таблицу).\n <br>\n Для определения эффективности некоторых заклинаний может потребоваться проверка атаки заклинанием или бросок врага против вашей СЛ заклинаний (как правило, испытание). Вашей ключевой характеристикой служит Интеллект, поэтому именно его модификатор используется для проверок атаки заклинанием и СЛ заклинаний.\n<p><strong>Повышение заклинаний</strong></p>\n Когда вы получите ячейки заклинаний 2 круга и выше, вы можете занять их усиленными версиями заклинаний низких кругов. При этом круг заклинания повышается до круга ячейки. Эффект многих заклинаний усиливается при повышении до определённого круга.\n<p><strong>Фокусы</strong></p>\n Фокусы — заклинания особого типа, не использующие ячейки заклинаний. Фокусы можно применять неограниченно, любое количество раз в день. Фокус всегда автоматически повышается до значения круга, равного половине вашего уровня (с округлением вверх), — как правило, это максимально доступный вам круг ячейки заклинания ведьмы. Так, фокусы ведьмы 1 уровня будут заклинаниями 1 круга, а фокусы ведьмы 5 уровня — заклинаниями 3 круга.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/witch\">Фамильяр</a></h4>Покровитель ниспослал вам фамильяра — таинственное существо, которое обучает вас заклинаниям и помогает творить их. Такой фамильяр следует правилам фамильяров, однако он сильнее прочих, поскольку является связующим звеном между вами и покровителем. Он получает две дополнительные способности фамильяра. Одна из них обычная и может быть выбрана ежедневно, другая же — особая. Особая способность фамильяра всегда считается выбранной и зависит от вашего покровителя. Фамильяр также получает ещё по одной дополнительной способности по достижении вами 6,12 и 18 уровней.\n <br>\n<b>Заклинания</b> ваш фамильяр служит источником и хранилищем заклинаний, дарованных вам покровителем. Для ежедневной подготовки заклинаний ведьмы вы должны провести время в общении со своим фамильяром (см. далее). Поначалу ваш фамильяр знает 10 фокусов, 5 заклинаний 1 круга,\n а также одно дополнительное заклинание в зависимости от начального урока покровителя. Выбирайте их из списка обычных заклинаний соответствующей вашему покровителю традиции либо из числа иных заклинаний этой традиции, к которым у вас есть доступ.\n <br>\n Всякий раз при повышении в уровне покровитель обучает вашего фамильяра 2 новым заклинаниям любых кругов, для которых у вас есть ячейки заклинаний. Они должны быть выбраны из списка обычных заклинаний вашей традиции либо из числа иных заклинаний этой традиции, к которым у вас есть доступ. Черты также могут дать вашему фамильяру дополнительные заклинания.\n <br>\n<b>Изучение заклинаний:</b> ваш фамильяр также способен изучать новые заклинания без вмешательства покровителя. Он может узнать любое заклинание из списка вашей традиции, если съест записанное заклинание, — этот процесс займёт 1 час. Так можно потратить свиток с заклинанием, либо вы можете использовать занятие исследования <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2366\" href=\"https://pf2.ru/actions/learn a spell\">Изучение заклинания</a>, чтобы подготовить записанное заклинание. Вы с фамильяром можете использовать Изучение заклинания, чтобы он обучился заклинанию у другого фамильяра ведьмы. Оба фамильяра должны присутствовать до окончания занятия, заклинание должно быть в списке вашей традиции, и вы должны оплатить обычную стоимость этого занятия (обычно в виде подношения покровителю другого фамильяра). Вы не можете подготовить заклинания с помощью фамильяра другой ведьмы.\n <br>\n<b>Неумирающий:</b> если ваш фамильяр умирает, ваш покровитель ниспошлёт вам нового в ходе вашей следующей ежедневной подготовки. Новый фамильяр может быть копией старого, его реинкарнацией или совершенно новой сущностью, но будет знать те же заклинания, что и предыдущий. Смерть фамильяра не влияет на ваши подготовленные заклинания.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/witch\">Наговоры</a></h4>Будучи проводником силы покровителя, вы можете обратиться к ней для прямого магического вмешательства. Наговор — заклинание, рождённое магией вашего покровителя и ниспосланное через фамильяра, а не способность, которую вы можете применять напрямую. Покровитель ждёт, что вы будете защищать его интересы, и не любит частые просьбы о помощи. Поэтому вы можете сотворить только один наговор в ход; попытка сотворить второй наговор в тот же ход провалится, а действия будут потрачены впустую.\n <br>\n Наговоры — фокальные заклинания, для сотворения которых потребуется потратить 1 ФП. Вначале ваш запас ФП равен 1. Вы восстанавливаете все ФП во время ежедневной подготовки, а также можете восстановить 1 ФП, если потратите 10 минут на занятие <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2621\" href=\"https://pf2.ru/actions/refocus\">Фокусировка</a>, общаясь с фамильяром.\n <br>\n Фокальные заклинания автоматически повышаются до значения круга, равного половине вашего уровня (с округлением вверх). <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2228\" href=\"https://pf2.ru/rules/focus spells?rule=2228\">Фокальные заклинания</a> не требуют использования ячеек заклинаний, сотворить их с помощью ячеек нельзя. Определённые черты могут дать вам новые фокальные заклинания. Ваш максимум ФП равен числу известных вам фокальных заклинаний, но единовременно более 3 ФП у вас быть не может.\n <br>\n Вы изучаете наговор <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1882\" href=\"https://pf2.ru/spells/patron's puppet\">кукла покровителя</a> или <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1884\" href=\"https://pf2.ru/spells/phase familiar\">сокрытие фамильяра</a>, позволяющие <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1882\" href=\"https://pf2.ru/spells/patron's puppet\">управлять</a> фамильяром или <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1884\" href=\"https://pf2.ru/spells/phase familiar\">защитить</a> его. Большую часть других наговоров вы изучите благодаря урокам ведьмы.\n<p><strong>Фокусы-наговоры</strong></p>\n Фокусы-наговоры — особые наговоры, использовать которые можно без затрат ФП и неограниченно (но всё ещё не более одного наговора в ход). Фокусы-наговоры дополняют те фокусы, которые вы выбрали в качестве заклинаний ведьмы, и не учитываются в числе подготовленных фокусов.\n <br>\n Вы получаете фокус-наговор в зависимости от выбранного покровителя.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/witch\">Эксперт Стойкости</a></h4>Мощь вашего покровителя укрепляет и ваше тело. Ваш уровень умения в испытаниях Стойкости повышается до экспертного.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/witch\">Защитные одеяния</a></h4>Магические потоки вкупе с тренировкой позволяют вам лучше уклоняться от атак. Ваш уровень умения для защиты без брони повышается до экспертного.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/witch\">Непоколебимость</a></h4>Связь с вашим фамильяром закалила ваш разум. Ваш уровень умения в испытаниях Воли повышается до мастерского. Когда вы получаете успех в испытании Воли, он считается для вас критическим успехом.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/witch\">Дар покровителя</a></h4>Покровитель дарует вам власть над силой, способной потрясти мир. Вы получаете одну ячейку 10 круга, в которой можете подготовить заклинание как заклинание ведьмы. Вы не можете использовать ячейки 10 круга в сочетании со способностями, дающими дополнительные ячейки заклинаний или позволяющими творить заклинания без затрат ячеек. Повышая уровень, вы не получаете дополнительных ячеек 10 круга, но можете взять черту <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5022\" href=\"https://pf2.ru/feats/patron's truth\">Истина покровителя</a>, чтобы получить вторую такую ячейку.\n        </div>\n      </div>\n      <div class=\"non-print\">\n      </div>\n    </div>\n    <div class=\"tab-content\"",
+  "url": "https://2e.aonprd.com/Classes.aspx?ID=38"
  },
  "group-patron": {
   "name": "Покровитель",
-  "html": "<p>You weren't born with the power to cast spells, nor have you spent years dedicated to worship, study, or uncovering mystical secrets. Your magic instead has been gifted to you by a potent being, one who knows that by empowering you so, you'll further the being's agenda in the world, whatever it may be. This entity is typically mysterious and distant, revealing little of their identity and motivations. They make their will known to you in abstract signs such as omens, dreams, or similar subtleties rather than words.</p><p>Rather than interacting with you directly, your patron works through a familiar—a mystical creature that teaches you, serves as the conduit for your patron's magic, and maybe even keeps an eye on you to ensure you're furthering your patron's nebulous ends.</p><p>At 1st level, choose your patron, which determines your spellcasting tradition and grants you the skill for that tradition of magic, your first witch's lesson and a unique familiar ability. The patron themes can be found <a href=\"https://2e.aonprd.com/Patrons.aspx\">here</a>.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=38"
+  "html": "Вы не были рождены со способностью творить заклинания и не провели годы в изучении книг, поклонении богам или познании тайн. Ваша сила дарована вам могущественным существом, которое избрало вас в качестве проводника своей силы в мире. Обычно это существо скрывается под покровом тайны и практически не выдаёт своей личности и целей.\n <br>\n Оно доносит до вас свою волю не словами, а знаками в знамениях и снах или иным схожим образом.\n <br>\n Покровитель не общается с вами напрямую, а действует посредством фамильяра — таинственного существа, которое учит вас, служит связующим звеном между вами и мощью покровителя и, вероятно, даже следит, чтобы вы действовали в интересах покровителя.\n <br>\n На 1 уровне вы должны выбрать вашего покровителя, что определит вашу магическую традицию, навык, начальный урок ведьмы, а также особую способность фамильяра.",
+  "url": "https://pf2.ru/classes/witch"
  },
  "patron-baba-yaga": {
-  "name": "Baba Yaga",
-  "html": "<p><i><a href=\"https://2e.aonprd.com/pathfinder-society\"><b>PFS Note</b></a> For Baba Yaga’s Familiar of Obscuring Snowfall ability, choose a corner of the familiar’s square for the center of the burst.</i></p><p>Your patron is Baba Yaga, the Queen of Witches. You are most likely a young woman who has been thrown into events far above your head, though you might also be a young man or a brave knight who has sworn your loyalty to the old witch. You may have demanded Baba Yaga’s aid, and somehow escaped unscathed for your audacity. She may have reached out to you by sending a messenger in the form of an animated object, such as a mortar that had grown legs. She may have instead appeared before you herself, demanding you aid her with some nigh-impossible chore. While many fail these tasks and end up becoming a meal for Baba Yaga or meet even worse fates, you prevailed and earned her respect. Her gift to you is her patronage (and your life).</p><p><b>Spell List</b> <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=3\">Occult</a></p><p><b>Patron Skill</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=44\">Occultism</a></p><p><b>Lesson of Baba’s Understanding</b> Baba Yaga teaches you to be more like her, allowing you to transfer spirits into objects and freeze your foes. You gain the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=810\"><i>spirit object</i></a> hex cantrip and your familiar learns <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1975\"><i>chilling spray</i></a>.</p><p><b>Familiar of Obscuring Snowfall</b> Your familiar is always covered in a thin layer of snow, which it sheds as needed. When you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2734\">Cast</a> or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2317\">Sustain</a> a hex, you can cause clinging snow to fall in a 5-foot burst centered on a square of your familiar’s space. This snowfall remains until the start of your next turn, and enemies that enter these squares during that period are <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=65\">dazzled</a> until the start of your next turn.</p>",
-  "url": "https://2e.aonprd.com/Patrons.aspx?ID=27",
-  "source": "Divine Mysteries",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Баба яга",
+  "html": "Ваша покровительница - Баба-Яга, королева ведьм. Скорее всего, вы молодая женщина, которая оказалась втянута в события, которые не укладываются у вас в голове, хотя вы также можете быть молодым человеком или отважным рыцарем, поклявшимся в верности старой ведьме. Возможно, вы обратились за помощью к Бабе Яге и каким-то образом остались невредимы из-за своей дерзости. Возможно, она обратилась к вам, отправив вестника в виде ожившего предмета, например, ступы, у которой выросли ножки. Возможно, вместо этого она сама предстала перед вами, требуя, чтобы вы помогли ей с какой-нибудь почти невыполнимой работой. В то время как многие не справляются с этими заданиями и в конечном итоге становятся пищей для Бабы-Яги или сталкиваются с ещё худшей судьбой, вы одержали верх и заслужили её уважение. Её дар вам - это её покровительство (и ваша жизнь).<br>\n<b>Магическая традиция:</b> оккультная.<br>\n<b>Навык покровителя:</b> Оккультизм.<br>\n<b>Урок разумения Бабы Яги:</b> баба-Яга учит вас быть больше похожими на неё, позволяя вам помещать духов в неодушевленные предметы и замораживать своих врагов. Вы получаете фокус-наговор <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2437\" href=\"https://pf2.ru/spells/spirit object\">духовный объект</a>, а ваш фамильяр изучает <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1975\" href=\"https://pf2.ru/spells/chilling spray\">ледяной поток</a>.<br>\n<b>Фамильяр затемняющего снегопада:</b> ваш фамильяр всегда покрыт тонким слоем снега, который он сбрасывает по мере необходимости. Когда вы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">Сотворяете</a> наговор или применяете для него <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддержание</a>, вы може вызвать падение липкого снега в 5-футовом взрыве с центром в пространстве вашего фамильяра. Этот снегопад продолжается до начала вашего следующего хода, и враги, которые войдут в эти клетки в течение этого времени, получат <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/65\" href=\"https://pf2.ru/conditions/dazzled\">растерянность</a> до начала вашего следующего хода.",
+  "url": "https://pf2.ruhttps://pf2.ru/witchpatrons/baba%20yaga",
+  "source": "Divine Mysteries"
  },
  "patron-choir-politic": {
-  "name": "Choir Politic",
-  "html": "<p>When your patron speaks, it is a chorus of voices sounding as one. They first appeared to you in the faces of your neighbors in the middle of a town festival or council meeting, when the success of an endeavor hinged on everyone working together. With the strength of your patron behind you, you then rallied the community together for a common goal. Your patron might be a single entity gathering a coterie of subjects together for an unknown cause or a like-minded covenant of deities and spirits. Whatever the case, your patron— and by extension, you—understands that mortals are stronger together.</p><p><b>Spell List</b> <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=2\">Divine</a></p><p><b>Patron Skill</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=47\">Society</a></p><p><b>Lesson of Community Knowledge</b> Your patron taught you the importance of pooling information to help a group with a common cause. You gain the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2434\"><i>share vision</i></a> hex cantrip and your familiar learns <a href=\"https://2e.aonprd.com/Spells.aspx?ID=584\"><i>share lore</i></a>.</p><p><b>Familiar of Bolstering Aid</b> Your familiar knows all manner of tricks that can help! When you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2734\">Cast</a> or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2317\">Sustain</a> a hex, and your familiar is adjacent to an ally, that ally gains a +2 status bonus to the next non-<a href=\"https://2e.aonprd.com/Traits.aspx?ID=540\">attack</a> skill check that ally attempts before the start of your next turn.</p>",
-  "url": "https://2e.aonprd.com/Patrons.aspx?ID=24",
-  "source": "Divine Mysteries",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Хор единства",
+  "html": "Когда говорит ваш покровитель, это хор голосов, звучащих как один. Впервые вы увидели их в лицах ваших соседей во время городского фестиваля или заседания городского совета, когда успех какого-либо начинания зависел от того, насколько все будут работать сообща. Опираясь на поддержку своего покровителя, вы объединяете сообщество для достижения общей цели. Ваш покровитель может быть единым целым, объединяющим группу подданных по неизвестной причине, или объединяющим божеств и духов-единомышленников. Как бы то ни было, ваш покровитель — и, следовательно, вы сами — понимаете, что вместе смертные сильнее.<br>\n<b>Магическая традиция:</b> сакральная.<br>\n<b>Навык покровителя:</b> Общество.<br>\n<b>Урок Знаний сообществ:</b> ваш покровитель научил вас тому, как важно объединять информацию, чтобы помочь группе в достижении общего дела. Вы получаете фокус-наговор <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2434\" href=\"https://pf2.ru/spells/share vision\">разделить зрение</a>, а ваш фамильяр изучает <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2363\" href=\"https://pf2.ru/spells/share lore\">поделиться знанием</a>.\n<br>\n<b>Фамильяр укрепляющей помощи:</b> ваш фамильяр знает всевозможные уловки, которые могут помочь! Когда вы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">Сотворяете</a> наговор или выполняете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддержание</a> для него, и ваш фамильяр находится рядом с союзником, этот союзник получает +2 бонус состояния к следующей проверке навыка без дескриптора <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/540\" href=\"https://pf2.ru/traits/attack\">атака</a>, которую союзник пытается совершить до начала вашего следующего хода.",
+  "url": "https://pf2.ruhttps://pf2.ru/witchpatrons/choir%20politic",
+  "source": "Divine Mysteries"
  },
  "patron-cobyslarni": {
-  "name": "Cobyslarni",
-  "html": "<p>Though Cobyslarni doesn’t often interact directly with mortals these days, your quest for wisdom has drawn his attention. You studied at his academy, encountered him on his travels throughout the planes, or responded to his strange psychic call. However your meeting occurred, Cobyslarni empowered your studies. Though Cobyslarni rarely demands anything directly from his witches, you may receive visions of danger to the academy or its students in times of dire need.</p><p>Most witches chosen by Cobyslarni, if they’re not already students at the academy, make their way there at some point. Some who follow these nudges remain at the academy indefinitely, but most eventually move on to experience their own journeys or even establish their own schools.</p><p><b>Spell List</b> <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=3\">Occult</a></p><p><b>Patron Skill</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=44\">Occultism</a></p><p><b>Lesson of Wandering Mind</b> Cobyslarni has taught you to keep an open mind and seek knowledge in all things, sifting through an array of facts that others would find bewildering. You gain the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2300\"><i>information overload</i></a> hex cantrip and your familiar learns <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1986\"><i>déjà vu</i></a>.</p><p><b>Familiar of Insightful Observation</b> Your familiar boasts a third eye upon their head or body, resembling the one set in Cobyslarni’s forehead. When you Cast or Sustain a hex, your familiar can attempt a check to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2367\">Recall Knowledge</a> as a free action with any skill in which you are trained or better, using your bonus, and psychically transmit the information to you.</p>",
-  "url": "https://2e.aonprd.com/Patrons.aspx?ID=23",
-  "source": "Rival Academies",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Кобисларни",
+  "html": "Хотя в наши дни Кобисларни редко напрямую общается со смертными, ваши поиски мудрости привлекли его внимание. Вы учились в его академии, повстречали его во время его путешествий по планам или откликнулись на его странный психический зов. Как бы ни произошла ваша встреча, Кобисларни наделил силой ваши занятия. Хотя Кобисларни редко требует чего-либо напрямую от своих ведьм, вы можете получать видения об опасности для академии или её студентов во времена крайней нужды.<br>\nБольшинство ведьм, избранных Кобисларни, если они ещё не студенты академии, в какой-то момент направляются туда. Некоторые, следующие этим побуждениям, остаются в академии на неопределённый срок, но большинство в итоге уходят, чтобы пережить собственные путешествия или даже основать собственные школы.<br>\n<b>Магическая традиция:</b> оккультная.<br>\n<b>Навык покровителя:</b> Оккультизм.<br>\n<b>Урок блуждающего ума:</b> кобисларни научил вас сохранять открытый ум и искать знания во всём, отсеивая из потока фактов те, что другие нашли бы ошеломляющими. Вы получаете наговор <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2300\" href=\"https://pf2.ru/spells/information overload\">информационная перегрузка</a>, а ваш фамильяр выучивает <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1986\" href=\"https://pf2.ru/spells/déjà vu\">дежавю</a>.<br>\n<b>Фамильяр проницательного наблюдения:</b> ваш фамильяр может похвастаться третьим глазом на голове или теле, напоминающим тот, что находится на лбу Кобисларни. Когда вы Сотворяете или Поддерживаете наговор, ваш фамильяр может попытаться совершить проверку <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2367\" href=\"https://pf2.ru/actions/recall knowledge\">Вспомнить информацию</a> свободным действием с любым навыком, в котором ваш уровень умения — изученный или выше, используя ваш бонус, и телепатически передать эту информацию вам.",
+  "url": "https://pf2.ruhttps://pf2.ru/witchpatrons/cobyslarni",
+  "source": "Rival Academies"
  },
  "patron-devourer-of-decay": {
-  "name": "Devourer of Decay",
-  "html": "<p>Your patron appeared at the end or near the end of a life, flickering in feverish visions or glinting mysteriously in the eyes of waiting scavengers. Although horrifying to many, decay creates the resources needed for new life. This fate awaits you and possibly even your patron, whether they’re a towering arboreal, a subterranean fungus creature, or one of the psychopomps that shepherds the entire process along.</p><p><b>Spell List</b> <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=4\">Primal</a></p><p><b>Patron Skill</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=43\">Nature</a></p><p><b>Lesson of the Hungry Scavenger</b> Your patron teaches ways to convert death into new life. You gain the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1938\"><i>scrounger's glee</i></a> hex cantrip, and your familiar learns <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1513\"><i>enfeeble</i></a>.</p><p><b>Familiar of Parasitic Might</b> Your familiar appears gaunt and malnourished or otherwise on the brink of death, even though it's quite healthy. When you Cast or Sustain a hex, your familiar can draw on the waning strength of another to sustain itself. One creature within 15 feet of your familiar with less than half of its maximum Hit Points becomes <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=91\">sickened</a> 1 unless it succeeds at a Fortitude saving throw against your spell DC.</p>",
-  "url": "https://2e.aonprd.com/Patrons.aspx?ID=19",
-  "source": "Howl of the Wild",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Пожиратель разложения",
+  "html": "Ваш покровитель появился, когда чья-то жизнь закончилась или находилась на грани, мерцая в лихорадочных видениях или таинственно сверкая в глазах ожидающих падальщиков. Хотя это и ужасает многих, разложение порождает ресурсы, необходимые для новой жизни. Эта судьба ждёт вас и, возможно, даже вашего покровителя, будь то возвышающееся древесное существо, подземный разумный гриб или один из психопомпов, который руководит всем процессом перерождения.<br>\n<b>Магическая традиция:</b> первобытная.<br>\n<b>Навык покровителя:</b> Природа.<br>\n<b>Урок голодного падальщика:</b> ваш покровитель учит способам превращения смерти в новую жизнь. Вы получаете фокус-наговор <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1938\" href=\"https://pf2.ru/spells/scrounger's glee\">радость падальщика</a>, а ваш фамильяр изучает <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1513\" href=\"https://pf2.ru/spells/enfeeble\">слабость</a>.<br>\n<b>Фамильяр с паразитической силой:</b> ваш фамильяр выглядит измождённым и истощённым или имеет иные внешние черты, явно говорящие о том, что он находится на грани смерти, хотя на самом деле он вполне здоров. Когда вы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">сотворяете</a> наговор или применяете для него <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддержание</a>, фамильяр может черпать убывающую силу другого существа, чтобы поддерживать себя. Одно существо в пределах 15 футов от вашего фамильяра, чей запас ПЗ снижен более чем наполовину от максимального значения, получает состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/91\" href=\"https://pf2.ru/conditions/sickened\">тошнота</a> 1, если не преуспеет в испытании Стойкости против вашей СЛ заклинаний.",
+  "url": "https://pf2.ruhttps://pf2.ru/witchpatrons/devourer%20of%20decay",
+  "source": "Howl of the Wild"
  },
  "patron-faiths-flamekeeper": {
-  "name": "Faith's Flamekeeper",
-  "html": "<p>Your patron contacted you in a moment your willpower was close to sputtering out. Their reassuring presence was like breath and kindling bringing an ember back aflame, their magic giving you the strength to carry on and bring others to your cause. Your patron is likely a divine being like an angel or aeon acting covertly, though the possibility exists they might be a more sinister entity, using you to unknown ends.</p><p><b>Spell List</b> <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=2\">Divine</a></p><p><b>Patron Skill</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=13\">Religion</a></p><p><b>Lesson of Fervor's Grasp</b> Your patron has taught you that nothing can seize the heart like faith, whether used to inspire or direct. You gain the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1892\"><i>stoke the heart</i></a> hex cantrip and your familiar learns <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1470\"><i>command</i></a>.</p><p><b>Familiar of Restored Spirit</b> Your familiar is pleasantly warm and soft, seeming to wash away worries with its mere presence. When you Cast or Sustain a hex, one willing creature within 15 feet of your familiar gains temporary Hit Points equal to 2 + half your level, which last until the start of your next turn.</p>",
-  "url": "https://2e.aonprd.com/Patrons.aspx?ID=12",
-  "source": "Player Core",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Хранитель пламени веры",
+  "html": "Ваш покровитель связался с вами в тот самый момент, когда ваша  сила воли начала иссякать. Его обнадёживающее присутствие,  подобное тёплому дыханию, вновь разожгло в вас пламень, а ниспосланная  вам магия даровала силу продолжить путь и даже  привлечь других к своему делу. Ваш покровитель — вероятно, сакральное существо вроде скрытно действующего ангела или  вечного, хотя не исключено, что он нечто зловещее (и использует  вас в неизвестных целях).\n<br>\n<b>Магическая традиция:</b> сакральная.\n<br>\n<b>Навык покровителя:</b> Религия.\n<br>\n<b>Урок о сердечном пламени:</b> ваш покровитель обучил вас тому, что  ничто не трогает сердце как вера — вдохновляющая или направляющая.  Вы получаете фокус-наговор <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1892\" href=\"https://pf2.ru/spells/stoke the heart\">сердечный пламень</a>,  а ваш фамильяр изучает <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1470\" href=\"https://pf2.ru/spells/command\">приказ</a>.\n<br>\n<b>Фамильяр воспрявшего духа:</b> ваш фамильяр мягкий и тёплый  на ощупь, а его присутствие будто развеивает все невзгоды.  Когда вы сотворяете наговор или применяете для него Поддержание,  одно согласное существо в пределах 15 футов от вашего  фамильяра до начала вашего следующего хода получает временные  ПЗ в количестве, равном половине вашего уровня + 2.",
+  "url": "https://pf2.ruhttps://pf2.ru/witchpatrons/faith&#39;s%20flamekeeper",
+  "source": "Player Core"
  },
  "patron-mosquito-witch": {
-  "name": "Mosquito Witch",
-  "html": "<p>Your patron is a mysterious being known as the Mosquito Witch. You do not know why you were chosen, and in many cases, you wish that you hadn’t been. She may have made herself known to you through terrifying prophetic visions and nightmares, or you might have instead received her patronage in the form of swarming insects, their buzzing opening your ears to magic and their bites filling your body with power. Frightening events plague your wake: strange accidents, dead animals, and glowing red eyes in the darkness. Whether or not you’re aware of the Mosquito Witch’s influence, you have an affinity with insects, and typically draw their attention wherever you go.</p><p><b>Spell List</b> <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=4\">Primal</a></p><p><b>Patron Skill</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=43\">Nature</a></p><p><b>Lesson of the Unbridled Hive</b> The Mosquito Witch grants you control over insects. You gain the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2438\"><i>buzzing bites</i></a> hex cantrip and your familiar learns <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1626\"><i>pest form</i></a>.</p><p><b>Familiar of Swarm’s Heart</b> Your familiar is surrounded by a cloud of harmless insects. When you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2734\">Cast</a> or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2317\">Sustain</a> a hex, the insects swarm to protect you and your allies. Until the start of your next turn, your familiar grants <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=62\">concealment</a> to you or any ally while sharing the same space.</p>",
-  "url": "https://2e.aonprd.com/Patrons.aspx?ID=28",
-  "source": "Divine Mysteries",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Комариная ведьма",
+  "html": "Вашим покровителем является таинственное существо, известное как Комариная ведьма. Вы не знаете, почему вас выбрали, и во многих случаях жалеете об этом. Возможно, она дала вам о себе знать через ужасающие пророческие видения и ночные кошмары, или же вы могли вместо этого получить её покровительство в виде роящихся насекомых, чьё жужжание открывает ваш слух для магии, а их укусы наполняют ваше тело силой. Пугающие события преследуют вас по пятам: странные несчастные случаи, мёртвые животные и светящиеся в темноте красные глаза. Независимо от того, осознаёте вы влияние Комариной ведьмы или нет, у вас есть родство с насекомыми, и вы, как правило, привлекаете их внимание, куда бы вы ни пошли.<br>\n<b>Магическая традиция:</b> первобытная.<br>\n<b>Навык покровителя:</b> Природа.<br>\n<b>Урок необузданного улья:</b> комариная ведьма дарует вам контроль над насекомыми. Вы получаете фокус-наговор <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2438\" href=\"https://pf2.ru/spells/buzzing bites\">жужжащие укусы</a>, а ваш фамильяр изучает <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1626\" href=\"https://pf2.ru/spells/pest form\">форма зверька</a>.<br>\n<b>Фамильяр сердца роя:</b> ваш фамильяр окружён облаком безобидных насекомых. Когда вы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">Сотворяете</a> наговор или применяете для него <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддержание</a>, этот рой насекомых защищает вас и вашего союзника. До начала вашего следующего хода, ваш фамильяр дарует <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/62\" href=\"https://pf2.ru/conditions/concealed\">плохая видимость</a> вам или вашему союзнику находясь в его пространстве.",
+  "url": "https://pf2.ruhttps://pf2.ru/witchpatrons/mosquito%20witch",
+  "source": "Divine Mysteries"
  },
  "patron-paradox-of-opposites": {
-  "name": "Paradox of Opposites",
-  "html": "<p>Life and death, good and evil, light and shadow, vitality and void energy—these diametrically opposed concepts exist everywhere, and your patron walks the line between them. You first encountered your patron in a place or situation of such duality, such as witnessing a baby being born in a cemetery or feeling the natural light of a sunbeam in an otherwise dark cavern. There is power to be derived from the interplay between seemingly antithetical ideas and striking a balance between the two. Your patron could be a <a href=\"https://2e.aonprd.com/DeityCategories.aspx?ID=12\">monitor demigod</a> interested in cultivating a cosmic balance or an entity that plays fast and loose with morality. They are the difference between the two sides of the same coin while also being the entirety of the coin.</p><p><b>Spell List</b> <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=2\">Divine</a></p><p><b>Patron Skill</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=46\">Religion</a></p><p><b>Lesson of the Twilit Soul</b> For your patron, life and death and sleeping and waking have the same meaning. You gain the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2435\"><i>trade death for life</i></a> hex cantrip and your familiar learns <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1675\"><i>sleep</i></a>.</p><p><b>Familiar of Paired Perplexity</b> Your familiar has twice as many of a small feature than a normal creature would have, such a second tail or an extra pair of whiskers. When you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2734\">Cast</a> or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2317\">Sustain</a> a hex, your familiar seems to double and be in two places at once. One creature you choose within 20 feet of it is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=94\">stupefied</a> 1 until the start of your next turn; this is a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=727\">visual</a> effect.</p>",
-  "url": "https://2e.aonprd.com/Patrons.aspx?ID=25",
-  "source": "Divine Mysteries",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Парадокс противоположностей",
+  "html": "Жизнь и смерть, добро и зло, свет и тень, жизненная сила и энергия пустоты — эти диаметрально противоположные понятия существуют повсюду, и ваш покровитель проходит грань между ними. Вы впервые встретились со своим покровителем в таком двойственном месте или ситуации, например, стали свидетелями рождения ребёнка на кладбище или почувствовали естественный солнечный свет в тёмной пещере. Сила заключается во взаимодействии, казалось бы, противоположных идей и достижении баланса между ними. Вашим покровителем может быть полубог-наблюдатель, заинтересованный в поддержании космического равновесия, или существо, играющее с моралью в открытую. Они представляют собой разницу между двумя сторонами одной медали и в то же время являются её частью целиком.<br>\n<b>Магическая традиция:</b> сакральная.<br>\n<b>Навык покровителя:</b> Религия.<br>\n<b>Урок сумеречной души:</b> для вашего покровителя жизнь и смерть, сон и бодрствование имеют одно и то же значение. Вы получаете фокус-наговор <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2435\" href=\"https://pf2.ru/spells/trade death for life\">обмен смерти на жизни</a>, а ваш фамильяр изучает <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1675\" href=\"https://pf2.ru/spells/sleep\">сон</a>.<br>\n<b>Фамильяр двойной расстерянности:</b> У вашего фамильяра в два раза больше мелких особенностей, чем было бы у обычного существа, таких как второй хвост или дополнительная пара усов. Когда вы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">Сотворяете</a> наговор или применяете для него <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддержание</a>, ваш фамильяр, кажется, раздваивается и находится в двух местах одновременно. Одно существо, которое вы выберете в радиусе 20 футов от него становится <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/94\" href=\"https://pf2.ru/conditions/stupefied\">ошеломлено</a> 1 до начала вашего следующего хода; это эффект с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/727\" href=\"https://pf2.ru/traits/visual\">зрение</a>.",
+  "url": "https://pf2.ruhttps://pf2.ru/witchpatrons/paradox%20of%20opposites",
+  "source": "Divine Mysteries"
  },
  "patron-ripple-in-the-deep": {
-  "name": "Ripple in the Deep",
-  "html": "<p>When your patron appeared, it was as an unfathomably large shadow beneath the waves, possibly as an ancient denizen of the vast waters like a kraken. Whether channeling the lethal terror of an oceanic predator or singing the ancestral wisdom of its gentle giants, your leviathan patron brings you lessons from the unplumbed depths of the world.</p><p><b>Spell List</b> <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=4\">Primal</a></p><p><b>Patron Skill</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=43\">Nature</a></p><p><b>Lesson of Surface and Seas</b> Your patron teaches of the dangers and wonders of its domain, even at the very edges of the water. You gain the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1939\"><i>sting of the sea</i></a> hex cantrip, and your familiar learns <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1500\"><i>dizzying colors</i></a> or <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1547\"><i>grease</i></a>.</p><p><b>Familiar of Overwhelming Tides</b> Your familiar constantly drips with ocean water. When you Cast or Sustain a hex, you can cause a small wave to surge forth from your familiar. One creature within 10 feet of your familiar is <a href=\"https://2e.aonprd.com/Rules.aspx?ID=451\">pushed</a> 5 feet away from your familiar.</p>",
-  "url": "https://2e.aonprd.com/Patrons.aspx?ID=20",
-  "source": "Howl of the Wild",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Рябь в глубине",
+  "html": "Когда появился ваш покровитель, он выглядел словно непостижимо большая тень под волнами, навевая мысль о древних обитателях бескрайних вод, таких как легендарный кракен. Независимо от того, воплощает ли он смертоносный ужас океанического хищника или воспевает мудрость своих добрых предков-гигантов, ваш покровитель-левиафан приносит вам уроки из неизведанных глубин мира.<br>\n<b>Магическая традиция:</b> первобытная.<br>\n<b>Навык покровителя:</b> Природа.<br>\n<b>Урок о просторах и морях:</b> ваш покровитель учит об опасностях и чудесах своего владения, встречающихся даже у самых краёв воды. Вы получаете фокус-наговор <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1939\" href=\"https://pf2.ru/spells/sting of the sea\">жало моря</a>, а ваш фамильяр изучает <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1500\" href=\"https://pf2.ru/spells/dizzying colors\">цветные брызги</a> или <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1547\" href=\"https://pf2.ru/spells/grease\">масло</a> по вашему выбору.<br>\n<b>Фамильяр подавляющих приливов:</b> ваш фамильяр постоянно покрыт каплями морской воды. Когда вы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">сотворяете</a> наговор или применяете для него <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддержание</a>, вы можете вызвать небольшую волну, исходящую от вашего фамильяра. Одно существо в пределах 10 футов от фамильяра отталкивается на 5 футов в сторону от него.",
+  "url": "https://pf2.ruhttps://pf2.ru/witchpatrons/ripple%20in%20the%20deep",
+  "source": "Howl of the Wild"
  },
  "patron-silence-in-snow": {
-  "name": "Silence in Snow",
-  "html": "<p>Bitter cold heralded your patron's appearance, in the depths of the winter solstice or on a frozen peak at the end of the world. Your patron might be a winter hag, ice yai, or other spirit of the cold, but one thing is clear as ice—their power is not to be underestimated.</p><p><b>Spell List</b> <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=4\">Primal</a></p><p><b>Patron Skill</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=10\">Nature</a></p><p><b>Lesson of Winter's Chill</b> Your patron taught you the power of winter firsthand by subjecting you to frost and snow. You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1887\"><i>clinging ice</i></a> hex cantrip and your familiar learns <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1550\"><i>gust of wind</i></a>.</p><p><b>Familiar of Freezing Rime</b> Your familiar is cold to the touch, its breath always visible. When you Cast or Sustain a hex, you can cause ice to form in a 5-foot burst centered on a square of your familiar's space. Those squares are <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2366\">difficult terrain</a> until the start of your next turn.</p>",
-  "url": "https://2e.aonprd.com/Patrons.aspx?ID=15",
-  "source": "Player Core",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Молчание снегов",
+  "html": "Колючий холод возвестил о появлении вашего покровителя  в момент зимнего солнцестояния или на замёрзшей вершине  на краю мира. Ваш покровитель может быть зимней каргой, ледяным  яи или другим духом холода. Ясно лишь одно — с его мощью  стоит считаться.\n<br>\n<b>Магическая традиция:</b> первобытная.\n<br>\n<b>Навык покровителя:</b> Природа.\n<br>\n<b>Урок о зимнем хладе:</b> ваш покровитель открыл вам силу снегов,  заставив ощутить их холод. Вы получаете фокус-наговор <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1887\" href=\"https://pf2.ru/spells/clinging ice\">липкий  лёд</a>, а ваш фамильяр изучает <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1550\" href=\"https://pf2.ru/spells/gust of wind\">порыв ветра</a>.<br>\n<b>Фамильяр ледяного инея:</b> ваш фамильяр холоден на ощупь, а его  дыхание всегда заметно в воздухе. Когда вы сотворяете наговор  или применяете для него Поддержание, вы можете создать  лёд в 5-футовом взрыве с центром в клетке пространства вашего  фамильяра. Эти клетки считаются <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2366\" href=\"https://pf2.ru/rules/difficult terrain?rule=2366\">пересечённой местностью</a>  до начала вашего следующего хода.",
+  "url": "https://pf2.ruhttps://pf2.ru/witchpatrons/silence%20in%20snow",
+  "source": "Player Core"
  },
  "patron-spinner-of-threads": {
-  "name": "Spinner of Threads",
-  "html": "<p>You met your patron in a memory of an encounter yet to come or a premonition of something long since passed, as they untangled and re-spun the tapestry of time and fate. Was your patron a norn? A herald of a deity like Pharasma, Alseta, or Grandmother Spider? Could it even be a single individual appearing at three or more points in its timeline—multiple versions of the same being, parallel threads converging on a single moment?</p><p><b>Spell List</b> <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=3\">Occult</a></p><p><b>Patron Skill</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=11\">Occultism</a></p><p><b>Lesson of Fate's Vicissitudes</b> Your patron's harsh lesson is that fate spares no one, rising and falling in turn for all. You gain the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1890\"><i>nudge fate</i></a> hex cantrip and your familiar learns <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1709\"><i>sure strike</i></a>.</p><p><b>Familiar of Balanced Luck</b> Your familiar has a spot on its body that looks like a good luck charm or a bad omen, depending on the angle. When you Cast or Sustain a hex, one creature within 15 feet of your familiar gets your choice of either a +1 status bonus to its AC or a –1 status penalty to its AC until the start of your next turn.</p>",
-  "url": "https://2e.aonprd.com/Patrons.aspx?ID=16",
-  "source": "Player Core",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Ткач судеб",
+  "html": "Вы встретили своего покровителя в воспоминании о том, что  ещё не произошло, или же предсказании о том, что случилось  давным-давно, — он распутал и заново свил полотно времени  и судьбы. Была ли это норна? Вестник божества вроде Фаразмы, Альсеты или Бабушки-паучихи? А может, и вовсе единая  личность, разделённая во временном отрезке — несколько вариантов  одного и того же существа, параллельные нити, сошедшиеся  в едином моменте?\n<br>\n<b>Магическая традиция:</b> оккультная.\n<br>\n<b>Навык покровителя:</b> Оккультизм.\n<br>\n<b>Урок о превратностях судьбы:</b> суровый урок вашего покровителя  состоит в том, что судьба не щадит никого — везение сменяется  неудачей. Вы получаете фокус-наговор <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1890\" href=\"https://pf2.ru/spells/nudge fate\">направление судьбы</a>,  а ваш фамильяр изучает <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1709\" href=\"https://pf2.ru/spells/sure strike\">верный удар</a>.<br>\n<b>Фамильяр сбалансированной удачи:</b> на теле вашего фамильяра  есть отметка, которая в зависимости от ракурса выглядит так,  будто приносит либо удачу, либо неудачу. Когда вы сотворяете  наговор или применяете для него Поддержание, одно существо  в пределах 15 футов от вашего фамильяра по вашему выбору  может получить либо бонус состояния +1 к КБ, либо штраф состояния  -1 к КБ до начала вашего следующего хода.",
+  "url": "https://pf2.ruhttps://pf2.ru/witchpatrons/spinner%20of%20threads",
+  "source": "Player Core"
  },
  "patron-starless-shadow": {
-  "name": "Starless Shadow",
-  "html": "<p>Your patron first contacted you at the witching hour, as your body lay paralyzed by sleep while your mind had yet to escape the waking world. Your patron might be a creature of the Netherworld or a long-forgotten spirit of twilight—all you remember of them are haunting eyes of moonlight, offering you power from the darkness.</p><p><b>Spell List</b> <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=3\">Occult</a></p><p><b>Patron Skill</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=11\">Occultism</a></p><p><b>Lesson of Night's Terrors</b> Your patron taught you that the darkness can hide all manner of things best left unseen. You gain the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1891\"><i>shroud of night</i></a> hex cantrip, and your familiar learns <a href=\"https://2e.aonprd.com/Spells.aspx?ID=110\"><i>fear</i></a>.</p><p><b>Familiar of Stalking Night</b> Your familiar is dark of fur or feather, and light seems to disappear into it. When you Cast or Sustain a hex, and your familiar is adjacent to an enemy to which it's concealed, hidden, or undetected, the enemy becomes <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=19\">frightened</a> 1.</p>",
-  "url": "https://2e.aonprd.com/Patrons.aspx?ID=17",
-  "source": "Player Core",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Беззвёздная тень",
+  "html": "Впервые ваш покровитель связался с вами в час ведьмовства, когда  ваше тело было парализовано сном, а разум ещё не покинул  реальный мир. Ваш покровитель может быть существом с Теневого  плана или давным-давно позабытым духом сумерек —  вам запомнились лишь его зловещие глаза, сулящие силу тьмы.\n<br>\n<b>Магическая традиция:</b> оккультная.\n<br>\n<b>Навык покровителя:</b> Оккультизм.\n<br>\n<b>Урок об ужасах ночи:</b> покровитель научил вас, что во тьме можно  спрятать то, что лучше бы никому не видеть. Вы получаете фокус - наговор <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1891\" href=\"https://pf2.ru/spells/shroud of night\">покров ночи</a>, а ваш фамильяр изучает <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1524\" href=\"https://pf2.ru/spells/fear\">ужас</a>.<br>\n<b>Фамильяр преследующей ночи:</b> шерсть или перья вашего фамильяра  настолько черны, что будто бы поглощают свет. Когда  вы сотворяете наговор или применяете для него Поддержание  и ваш фамильяр находится рядом с врагом, для которого он плохо  видим, спрятан или необнаружен, этот враг получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/76\" href=\"https://pf2.ru/conditions/frightened\">испуг</a> 1.",
+  "url": "https://pf2.ruhttps://pf2.ru/witchpatrons/starless%20shadow",
+  "source": "Player Core"
  },
  "patron-the-inscribed-one": {
-  "name": "The Inscribed One",
-  "html": "<p>No words passed your patron's lips in the moment you met; instead, words and glyphs danced across their skin while symbols and numbers swam in the depths of their eyes, spelling out their will in a torrent of words and wisdom. Your patron might be a powerful archmage, or even one of their abandoned artifacts, searching for a successor.</p><p><b>Spell List</b> <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=1\">Arcane</a></p><p><b>Patron Skill</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=2\">Arcana</a></p><p><b>Lesson of Glyph's Supremacy</b> Your patron teaches that the written word can accomplish so much more than it seems. You gain the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1888\"><i>discern secrets</i></a> hex and your familiar learns <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1658\"><i>runic weapon</i></a>.</p><p><b>Familiar of Flowing Script</b> Your familiar is covered in a pattern that looks similar to letters in an unknown language, one that seems to draw attention even as it eludes understanding. When you Cast or Sustain a hex, the letters begin to rapidly change, causing a distraction. Until the start of your next turn, your familiar can provide flanking for you and your allies as though it were able to attack and had a reach of 5 feet; this is a visual effect.</p>",
-  "url": "https://2e.aonprd.com/Patrons.aspx?ID=13",
-  "source": "Player Core",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Носитель писания",
+  "html": "В момент вашей встречи с покровителем ни одно слово ни слетело  с его губ; вместо этого слова и символы танцевали по его  коже, а в глазах кружился водоворот знаков и чисел — так была  выражена его воля, в стремительном потоке мудрых слов. Ваш  покровитель может быть могущественным архимагом или даже  одним из его позабытых артефактов в поисках нового хозяина.\n<br>\n<b>Магическая традиция:</b> мистическая.\n<br>\n<b>Навык покровителя:</b> Мистицизм.\n<br>\n<b>Урок о превосходстве символов:</b> ваш покровитель учит тому,  что начертанное слово может достичь большего, чем кажется.  Вы получаете фокус-наговор <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1888\" href=\"https://pf2.ru/spells/discern secrets\">выявление тайн</a>, а ваш фамильяр  изучает <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1658\" href=\"https://pf2.ru/spells/runic weapon\">рунное оружие</a>.<br>\n<b>Фамильяр извергающегося писания:</b> ваш фамильяр покрыт узором,  напоминающим буквы неведомого языка, который привлекает внимание, даже несмотря на непонятность. Когда вы сотворяете наговор или применяете для него Поддержание, эти  символы начинают стремительно меняться, отвлекая внимание.  До начала вашего следующего хода ваш фамильяр может помогать  вам и вашим союзникам брать врага в тиски, как если  бы мог атаковать и имел зону досягаемости 5 футов. Это эффект  с дескриптором «зрение».",
+  "url": "https://pf2.ruhttps://pf2.ru/witchpatrons/the%20inscribed%20one",
+  "source": "Player Core"
  },
  "patron-the-resentment": {
-  "name": "The Resentment",
-  "html": "<p>A single feeling radiated from your patron in the moment you met them, as palpable as heat from a fire: the desire to see every tall poppy felled and every proud nail hammered down, whether to righteously bring justice for small folk or the base urge to see the powerful defeated. Your patron is likely far from the upper echelons of its kind, such as a hag ousted from its coven or a quasi-divinity or a lower-rank demon. This leaves it only subtler and weaker tools to see its ends met: curses, hexes, and you.</p><p><b>Spell List</b> <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=3\">Occult</a></p><p><b>Patron Skill</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=11\">Occultism</a></p><p><b>Lesson of Strength's Impermanence</b> Your patron has taught you that power can be taken much more easily that it can be built. You gain the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1889\"><i>evil eye</i></a> hex cantrip and your familiar learns <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1513\"><i>enfeeble</i></a>.</p><p><b>Familiar of Ongoing Misery</b> Your familiar seems hostile to all creatures other than you, hissing at them if they get too near. When you Cast or Sustain a hex, your familiar can curse a creature within 15 feet of it, prolonging one negative condition of your choice affecting the creature by 1 round. This extension can be applied only once to a given case of a condition. This is a curse effect. This prolongs only conditions with a timed duration (such as \"1 round\" or \"until the end of your next turn\") and doesn't prevent conditions from being removed by other means.</p>",
-  "url": "https://2e.aonprd.com/Patrons.aspx?ID=14",
-  "source": "Player Core",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Горечь",
+  "html": "В момент, когда вы встретили своего покровителя, он источал  одно-единственное чувство, столь же явное, сколь жар  от огня, — желание сбить спесь с любого заносчивого гордеца,  неважно, из стремления к справедливости или простого порыва  сокрушить власти предержащих. Ваш покровитель наверняка  далеко не на вершине среди себе подобных: это может быть  изгнанная из ковена карга, квазибожество или демон низкого  ранга. Из-за этого всё, что им остаётся, — использовать более  искусные и слабые инструменты: проклятия, наговоры и вас.\n<br>\n<b>Магическая традиция:</b> оккультная.\n<br>\n<b>Навык покровителя:</b> Оккультизм.\n<br>\n<b>Урок о непостоянстве силы:</b> ваш покровитель научил вас, что силу  отобрать куда как легче, чем заполучить честным путём. Вы получаете  фокус-наговор <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1889\" href=\"https://pf2.ru/spells/evil eye\">сглаз</a>, а ваш фамильяр изучает <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1513\" href=\"https://pf2.ru/spells/enfeeble\">слабость</a>.<br>\n<b>Фамильяр продолжительных страданий:</b> ваш фамильяр ведёт себя  враждебно по отношению к прочим существам, кроме вас, и шипит  на тех, кто оказывается слишком близко. Когда вы сотворяете  наговор или применяете для него Поддержание, ваш фамильяр  может проклясть существо в пределах 15 футов от себя, продлевая  для него длительность всех негативных состояний на 1 раунд. Это эффект с дескриптором «проклятие». Таким образом можно  продлить лишь состояния с указанной длительностью (например,  «1 раунд» или «до конца вашего следующего хода»). Эффект  не мешает избавиться от состояний иными способами.",
+  "url": "https://pf2.ruhttps://pf2.ru/witchpatrons/the%20resentment",
+  "source": "Player Core"
  },
  "patron-the-unseen-broker": {
-  "name": "The Unseen Broker",
-  "html": "<p>You have agreed to act as a mediator between your patron and the rest of the world. Your patron might be a god, an enigmatic planar being, or even an alien entity.</p><p><b>Spell List</b> <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=3\">Occult</a></p><p><b>Patron Skill</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=44\">Occultism</a></p><p><b>Lesson of the Bound Words</b> Your patron teaches you about bargains and how they can hold power over others. You gain the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2597\"><i>pact broker</i></a> hex cantrip and your familiar learns <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1470\"><i>command</i></a>.</p><p><b>Familiar of Enticing Negotiation</b> Your familiar constantly whispers distracting offers of temptations to your enemies, even if your familiar normally doesn't have the means of speaking. When you Cast or Sustain a hex and your familiar is within 10 feet of an enemy, the enemy becomes <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> until the start of your next turn. Your familiar can only distract a single enemy per round in this way.</p>",
-  "url": "https://2e.aonprd.com/Patrons.aspx?ID=29",
-  "source": "Dark Archive (Remastered)",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Незримый посредник",
+  "html": "Вы согласились стать посредником между своим покровителем и остальным миром. Вашим покровителем может быть божество, загадочное существо с иного плана или даже чуждая сущность.<br>\n<b>Магическая традиция:</b> оккультная.<br>\n<b>Навык покровителя:</b> Оккультизм.<br>\n<b>Урок о связанных словах:</b> ваш покровитель учит вас договорам и власти, которую они могут давать над другими. Вы получаете фокус-наговор <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2597\" href=\"https://pf2.ru/spells/pact broker\">посредник договора</a>, и ваш фамильяр изучает <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1470\" href=\"https://pf2.ru/spells/command\">приказ</a>.<br>\n<b>Фамильяр заманчивых переговоров:</b> ваш фамильяр постоянно шепчет врагам отвлекающие предложения соблазнов, даже если обычно не имеет средств говорить. Когда вы Сотворяете или Поддерживаете наговор и ваш фамильяр находится в пределах 10 футов от врага, враг становится <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнутым врасплох</a> до начала вашего следующего хода. Ваш фамильяр может таким образом отвлекать только одного врага за раунд.",
+  "url": "https://pf2.ruhttps://pf2.ru/witchpatrons/the%20unseen%20broker",
+  "source": "Dark Archive (Remastered)"
  },
  "patron-whisper-of-wings": {
-  "name": "Whisper of Wings",
-  "html": "<p>Wings and swirling winds announced the approach of your patron. The wings might have been radiantly feathered, jeweled like a dragonfly’s, strangely mechanical, or leathery with the scent of sulfur, but the controlled chaos of their movements contained countless teachings.</p><p><b>Spell List</b> <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=4\">Primal</a></p><p><b>Patron Skill</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=43\">Nature</a></p><p><b>Lesson of the Observed Sky</b> Your patron teaches that the sky can guide you anywhere you let it. You gain the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1940\"><i>murmuration</i></a> hex cantrip, and your familiar learns <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1542\"><i>gentle landing</i></a>.</p><p><b>Familiar of Nimble Flight</b> Even if your familiar doesn't have wings, it can sometimes move as if carried aloft by the wind. When you Cast or Sustain a hex, your familiar can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2312\">Fly</a> up to 15 feet; this movement doesn't trigger reactions.</p>",
-  "url": "https://2e.aonprd.com/Patrons.aspx?ID=21",
-  "source": "Howl of the Wild",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Шёпот крыльев",
+  "html": "Крылья и кружащиеся ветры возвещали о приближении вашего покровителя. Эти крылья могли иметь разную форму. Оперённые, блестящие, как у стрекозы, странного вида механические или кожаные с запахом серы — это не имеет существенного значения, ведь сам контролируемый хаос их движений содержит бесчисленные учения.<br>\n<b>Магическая традиция:</b> первобытная.<br>\n<b>Навык покровителя:</b> Природа.<br>\n<b>Урок наблюдаемого неба:</b> ваш покровитель учит, что небо может вести вас куда угодно, если вы ему это позволите. Вы получаете фокус-наговор <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1940\" href=\"https://pf2.ru/spells/murmuration\">гомон</a>, а ваш фамильяр изучает <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1542\" href=\"https://pf2.ru/spells/gentle landing\">плавное падение</a>.<br>\n<b>Фамильяр с проворным полётом:</b> даже если у вашего фамильяра нет крыльев, он иногда может двигаться так, как будто его несёт ветер. Когда вы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">сотворяете</a> наговор или применяете для него <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддержание</a>, ваш фамильяр может совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2312\" href=\"https://pf2.ru/actions/fly\">Полёт</a> на расстояние до 15 футов. Это движение не провоцирует ответных действий.",
+  "url": "https://pf2.ruhttps://pf2.ru/witchpatrons/whisper%20of%20wings",
+  "source": "Howl of the Wild"
  },
  "patron-wilding-steward": {
-  "name": "Wilding Steward",
-  "html": "<p>When your patron appeared before you, they moved with the grace and ferocity of the wilderness, their voice the creaking of trees and the sound of hoof against unspoiled earth. They might have been a dryad queen or a primeval beast, but it seemed all of nature was theirs to defend.</p><p><b>Spell List</b> <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=4\">Primal</a></p><p><b>Patron Skill</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=10\">Nature</a></p><p><b>Lesson of Wild Speech</b> Your patron has taught you the complexities of nonverbal speech, letting you influence and call animals and plants to you. You gain the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1893\"><i>wilding word</i></a> hex cantrip and your familiar learns your choice of <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1694\"><i>summon animal</i></a> or <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1705\"><i>summon plant or fungus</i></a></p><p><b>Familiar of Keen Senses</b> Your familiar has glinting eyes, twitching ears, or some other sign of a beast's powerful senses. When you Cast or Sustain a hex, your familiar gains your choice of an imprecise scent, tremorsense, or wavesense, with a range of 60 feet until the start of your next turn, and it can immediately Point Out as a free action.</p>",
-  "url": "https://2e.aonprd.com/Patrons.aspx?ID=18",
-  "source": "Player Core",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Служитель природы",
+  "html": "Появившись перед вами, ваш покровитель двигался со свирепой  грацией дикого зверя, а его голос был наполнен скрипом деревьев  и ударами копыт о девственную землю. Это могла быть  королева дриад или первобытный зверь, но вашему покровителю  словно бы принадлежала вся природа.\n<br>\n<b>Магическая традиция:</b> первобытная.\n<br>\n<b>Навык покровителя:</b> Природа.\n<br>\n<b>Урок о дикой речи:</b> ваш покровитель обучил вас сложному языку  тела, позволяющему влиять на животных и растения. Вы получаете  фокус-наговор <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1893\" href=\"https://pf2.ru/spells/wilding word\">дикое слово</a>, а ваш фамильяр изучает <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1694\" href=\"https://pf2.ru/spells/summon animal\">призыв  животного</a> либо <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1705\" href=\"https://pf2.ru/spells/summon plant or fungus\">призыв растения или гриба</a> по вашему выбору.<br>\n<b>Фамильяр острого восприятия:</b> у вашего фамильяра ясные глаза,  вздрагивающие уши или любой другой признак чувствительного  звериного восприятия. Когда вы сотворяете наговор или  применяете для него Поддержание, фамильяр по вашему выбору  получает нюх (вспомогательный), виброчувствительность  или волночувствительность с дистанцией 60 футов до начала  вашего следующего хода, а также может немедленно применить  Указание в качестве свободного действия.",
+  "url": "https://pf2.ruhttps://pf2.ru/witchpatrons/wilding%20steward",
+  "source": "Player Core"
  },
  "theme-familiar": {
   "name": "Фамильяр",
@@ -148,26 +131,24 @@
   "html": "Shaping and countering spells: widened, reached, concealed and quickened casting."
  },
  "feat-4992": {
-  "name": "Cackle",
-  "html": "<p>Your patron’s power fills you with confidence, letting you sustain a magical working even as a quick burst of laughter leaves your lips. You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1875\"><i>cackle</i></a> hex.</p>",
+  "name": "Хохот",
+  "html": "Расхохотавшись, вы можете продлить одно из ваших заклинаний, так как сила покровителя наполняет вас уверенностью. Вы изучаете наговор <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1875\" href=\"https://pf2.ru/spells/cackle\">хохот</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4992",
-  "source": "Player Core pg. 186",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/cackle",
+  "source": "Основная книга игрока"
  },
  "feat-4993": {
-  "name": "Cauldron",
-  "html": "<p>You can brew magic in your cauldron, creating useful magical concoctions. You can use the Craft activity to create oils and potions. You immediately gain the formulas for four common 1st-level oils or potions. At 4th level and every 2 levels beyond that, you gain the formula for a common oil or potion of that level or lower (a 4th-level potion if you’re 4th level, a 6th-level potion if you’re 6th level, and so on). If you have a familiar, you can have your familiar learn these formulas rather than storing them in a formula book. Your familiar can learn new formulas in the same way it learns new spells, and these formulas are transferred from a slain familiar to a new familiar in the same way spells are.</p><p>During your daily preparations, you can create one temporary oil or potion using a formula you know. If you have master proficiency in spell DC, you can create a batch of two temporary oils or potions during your daily preparations, and if you have legendary proficiency, you can create a batch of three. Any items you create this way become inert bottles of liquid the next time you make your daily preparations, and any remaining effects of the temporary items end. A temporary oil or potion has no value.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=5009\">Double, Double</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5008\">Witch’s Bottle</a></p>",
+  "name": "Котёл",
+  "html": "Вы создаёте в котле полезные магические отвары. Вы можете изготавливать масла и зелья с помощью занятия Создание предмета. Вы немедленно получаете формулы 4 обычных зелий или масел 1 уровня. На 4 уровне и каждые 2 уровня после этого вы получаете формулу обычного зелья или масла этого же уровня или ниже (к примеру, зелья 4 уровня, если вы сами 4 уровня). Если у вас есть фамильяр, он может выучить эти формулы вместо внесения их в книгу формул. Ваш фамильяр может изучать новые формулы по тем же правилам, что и новые заклинания; они перейдут к новому фамильяру в случае смерти старого.<br>\nВо время вашей ежедневной подготовки вы можете создать одно недолговечное масло или зелье по известной вам формуле. Если вы умелы в СЛ заклинаний на мастерском уровне, вы можете создать набор из двух недолговечных масел или зелий во время вашей ежедневной подготовки, а если умелы на легендарном уровне — набор из трёх. Любые предметы, созданные таким образом, становятся бесполезной жидкостью при следующей вашей ежедневной подготовке, а любые длящиеся эффекты этих недолговечных предметов завершаются. Недолговечные масла и зелья не обладают какой-либо ценностью.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4993",
-  "source": "Player Core pg. 186",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/cauldron",
+  "source": "Основная книга игрока"
  },
  "feat-4994": {
   "name": "Контрзаклинание",
@@ -178,6 +159,10 @@
    "Условие": "существо использует Сотворение заклинания и это заклинание у вас подготовлено"
   },
   "traits": [
+   {
+    "slug": "wizard",
+    "name": "Волшебник"
+   },
    {
     "slug": "sorcerer",
     "name": "Чародей"
@@ -193,6 +178,22 @@
   "prereqHtml": "",
   "fields": {},
   "traits": [
+   {
+    "slug": "bard",
+    "name": "Бард"
+   },
+   {
+    "slug": "wizard",
+    "name": "Волшебник"
+   },
+   {
+    "slug": "druid",
+    "name": "Друид"
+   },
+   {
+    "slug": "cleric",
+    "name": "Жрец"
+   },
    {
     "slug": "concentrate",
     "name": "Концентрация"
@@ -221,12 +222,24 @@
   "fields": {},
   "traits": [
    {
+    "slug": "wizard",
+    "name": "Волшебник"
+   },
+   {
+    "slug": "druid",
+    "name": "Друид"
+   },
+   {
     "slug": "manipulate",
     "name": "Манипуляция"
    },
    {
     "slug": "spellshape",
     "name": "Метамагия"
+   },
+   {
+    "slug": "oracle",
+    "name": "Оракул"
    },
    {
     "slug": "sorcerer",
@@ -237,37 +250,34 @@
   "source": "Основная книга игрока"
  },
  "feat-4995": {
-  "name": "Witch's Armaments",
-  "html": "<p>Your patron’s power changes your body to ensure you are never defenseless. You gain one of the following unarmed attacks.</p><p><ul><li><b>Eldritch Nails</b> Your nails are supernaturally long and sharp. You gain a nails unarmed attack that deals 1d6 slashing damage, is in the brawling group, and has the agile and unarmed traits.</li><li><b>Iron Teeth</b> With a click of your jaw, your teeth transform into long metallic points. You gain a jaws unarmed attack that deals 1d8 piercing damage and is in the brawling group.</li><li><b>Living Hair</b> You can instantly grow or shrink your hair, eyebrows, beard, or mustache by up to several feet and manipulate your hair for use as a weapon, though your control isn’t fine enough for more dexterous tasks. You gain a hair unarmed attack that deals 1d4 bludgeoning damage; is in the brawling group; and has the agile, disarm, finesse, trip, and unarmed traits.</li></ul></p><p><b>Special</b> You can take this feat more than once, gaining a different unarmed attack each time.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=5000\">Sympathetic Strike</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5414\">Wild Witch's Armaments</a></p>",
+  "name": "Оружие ведьмы",
+  "html": "Благодаря силе вашего покровителя вы никогда не остаётесь беззащитны. Вы получаете одну из перечисленных ниже безоружных атак.\n<ul>\n<li><b>Железные зубы:</b> вы клацаете зубами, и они становятся заострёнными и металлическими. Вы получаете безоружную атаку челюстями, которая наносит 1d8 колющего урона и относится к кулачному оружию.\n<li><b>Жуткие ногти:</b> ваши ногти необыкновенно длинные и острые. Вы получаете безоружную атаку ногтями, которая наносит 1d6 режущего урона, относится к кулачному оружию и обладает дескрипторами «безоружное» и «быстрое».\n<li><b>Ожившие волосы:</b> вы способны немедленно отрастить или укоротить свои волосы, брови, бороду или усы на несколько футов и использовать их в качестве оружия (но не для более сложных задач, требующих ловкости, — ваш контроль над волосами не настолько отточен). Вы получаете безоружную атаку волосами, которая наносит 1d4 дробящего урона, относится к кулачному оружию и обладает дескрипторами «безоружное», «быстрое», «разоружающее», «сбивающее» и «фехтовальное».\n</li></li></li></ul>\n<b>Примечание:</b> эту черту можно брать несколько раз, каждый раз выбирая новую безоружную атаку.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4995",
-  "source": "Player Core pg. 186",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/witch's%20armaments",
+  "source": "Основная книга игрока"
  },
  "feat-1564": {
-  "name": "Wortwitch",
-  "html": "<p>You have a particular affinity for leafy plants. Your patron grants you a leshy familiar. If you already had a familiar, this leshy replaces your previous familiar, as if your previous familiar had been slain. In addition, you gain the ability to see through leaves, vines, and other foliage. You don't take circumstance penalties to ranged spell attacks or Perception checks caused by foliage, and your targeted attacks don't require a flat check to succeed against a target <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=4\">concealed</a> only by such vegetation.</p>",
+  "name": "Ведьма-Травница",
+  "html": "Вы испытываете особую любовь к лиственным растениям. Ваш покровитель дарует вам фамильяра-лешего. Если у вас уже был фамильяр, леший займёт его место, как если бы старый фамильяр погиб. Кроме того, вы получаете способность видеть сквозь листву, лианы и другую растительность. Вы не получаете ситуативные штрафы к дистанционным атакам заклинаниями или проверкам Внимания из-за растительности, а ваши атаки по цели не требуют чистых проверок, если <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/62\" href=\"https://pf2.ru/conditions/concealed\">плохая видимость</a> вызвана только растительностью.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=1564",
-  "source": "Advanced Player's Guide pg. 101",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/wortwitch",
+  "source": "Руководство продвинутого игрока"
  },
  "feat-4996": {
-  "name": "Basic Lesson",
-  "html": "<p>Your patron grants you a special lesson, revealing a hidden facet of its nature. Choose a basic lesson from the list <a href=\"https://2e.aonprd.com/Lessons.aspx\">here</a>. You gain its associated hex, and your familiar learns the associated spell.</p>",
+  "name": "Простой урок",
+  "html": "Ваш покровитель дарует вам особый урок, чем частично выдаёт свою суть. Выберите простой урок. Вы получаете связанный с ним наговор, а ваш фамильяр изучает указанное заклинание.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4996",
-  "source": "Player Core pg. 186",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/basic%20lesson",
+  "source": "Основная книга игрока"
  },
  "feat-4580": {
   "name": "Дополнительные фокусы",
@@ -276,6 +286,18 @@
   "prereqHtml": "",
   "fields": {},
   "traits": [
+   {
+    "slug": "bard",
+    "name": "Бард"
+   },
+   {
+    "slug": "wizard",
+    "name": "Волшебник"
+   },
+   {
+    "slug": "cleric",
+    "name": "Жрец"
+   },
    {
     "slug": "oracle",
     "name": "Оракул"
@@ -295,6 +317,14 @@
   "prereqHtml": "",
   "fields": {},
   "traits": [
+   {
+    "slug": "animist",
+    "name": "Анимист"
+   },
+   {
+    "slug": "wizard",
+    "name": "Волшебник"
+   },
    {
     "slug": "concentrate",
     "name": "Концентрация"
@@ -321,6 +351,18 @@
   },
   "traits": [
    {
+    "slug": "animist",
+    "name": "Анимист"
+   },
+   {
+    "slug": "wizard",
+    "name": "Волшебник"
+   },
+   {
+    "slug": "druid",
+    "name": "Друид"
+   },
+   {
     "slug": "sorcerer",
     "name": "Чародей"
    }
@@ -329,33 +371,31 @@
   "source": "Основная книга игрока"
  },
  "feat-4998": {
-  "name": "Familiar's Language",
-  "html": "<p>You’ve learned to speak with your familiar and other creatures like it. You can ask questions of, receive answers from, and use the Diplomacy skill with creatures of the same family of animals as your familiar. For example, if your familiar were a cat, you could gain the effects of speak with animals for any felines (including leopards, lions, and tigers, among others). This ability doesn’t make them more friendly than normal. If your familiar ever changes to a different creature, you can’t use this ability for 1 week while you absorb your new familiar’s language.</p><p><b>Special</b> This feat has the trait corresponding to the tradition of spells you cast (arcane, divine, occult, or primal).</p>",
-  "prereqText": "a familiar",
-  "prereqHtml": "a familiar",
+  "name": "Язык фамильяра",
+  "html": "Вы научились разговаривать со своим фамильяром и другими подобными ему существами. Вы можете общаться с существами того же семейства животных, что и ваш фамильяр: задавать им вопросы и получать ответы, а также применять Дипломатию при общении с ними. Например, если ваш фамильяр — кошка, вы получите эффекты разговора с животными для любых кошачьих (например, леопардов, львов и тигров). Эта способность не вынуждает их быть более дружелюбными по отношению к вам. Если вашим фамильяром станет другое существо, вы не сможете использовать эту способность 1 неделю — в это время вы будете познавать язык нового фамильяра.<br>\n<b>Примечание:</b> эта черта получает дескриптор вашей магической традиции (мистический, оккультный, первобытный или сакральный).",
+  "prereqText": "у вас есть фамильяр",
+  "prereqHtml": "у вас есть фамильяр",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4998",
-  "source": "Player Core pg. 187",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/familiar's%20language",
+  "source": "Основная книга игрока"
  },
  "feat-5412": {
-  "name": "Scatter Swarm",
-  "html": "<p>Your patron reaches through your familiar to magically disperse a group of smaller threats. A <a href=\"https://2e.aonprd.com/Traits.aspx?ID=707\">swarm</a> that shares a space with your familiar takes damage equal to the swarm's weakness to area damage. You choose whether this is acid, cold, electricity, or fire damage, and this action gains the trait of the damage type you choose.</p>",
+  "name": "Разогнать стаю",
+  "html": "Ваш покровитель помогает вам через фамильяра, магией разгоняя группу мелких вредителей. Существо с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/707\" href=\"https://pf2.ru/traits/swarm\">«стая»</a>, которая разделяет пространство с вашим фамильяром, получает урон, равный <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2893\" href=\"https://pf2.ru/rules/immunities, weaknesses, and resistances?rule=2893\">уязвимости</a> роя к урону по области. Вы выбираете, будет ли это урон <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/524\" href=\"https://pf2.ru/traits/acid\">кислотой</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/555\" href=\"https://pf2.ru/traits/cold\">холодом</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/586\" href=\"https://pf2.ru/traits/electricity\">электричеством</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/604\" href=\"https://pf2.ru/traits/fire\">огнём</a>, и это действие получает дескриптор выбранного вами типа урона.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Frequency": "once per round"
+   "Частота": "1 в раунд"
   },
   "traits": [
    {
     "slug": "magical",
-    "name": "Magical"
+    "name": "Магический"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5412",
-  "source": "Howl of the Wild pg. 63",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/scatter%20swarm",
+  "source": "Рёв дикой природы"
  },
  "feat-1572": {
   "name": "Improved Familiar (Witch)",
@@ -369,50 +409,47 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-5413": {
-  "name": "Portents of the Haruspex",
-  "html": "<p>Although the divinations of a haruspex traditionally require organs and lengthy interpretation, you've learned how to glimpse the future in a more simple fashion by reading creatures' wounds. The glimpse of the future gives guidance on what tools are best to use next.</p><p>Roll 1d12 to determine the damage type favored by your prediction. The next time before the end of your next turn that you or your allies deals that damage type to an enemy, that enemy has weakness equal to your level against that damage.</p><p>##</p><p><table> <tr><td><b>D12</b></td><td><b>Damage Type</b></td></tr> <tr><td>1</td><td> acid</td></tr> <tr><td>2–3</td><td> bludgeoning</td></tr> <tr><td>4 </td><td>cold</td></tr> <tr><td>5 </td><td>electricity</td></tr> <tr><td>6 </td><td>fire</td></tr> <tr><td>7 </td><td>mental</td></tr> <tr><td>8–9 </td><td>piercing</td></tr> <tr><td>10 </td><td>poison</td></tr> <tr><td>11–12 </td><td>slashing</td></tr></table></p>",
+  "name": "Предзнаменования гаруспика",
+  "html": "Хотя традиционные обряды гаруспиков требуют органов и длительного толкования, вы научились предвидеть будущее более простым способом — читая раны существ. Это мимолётное видение будущего подсказывает, какие инструменты лучше использовать дальше.<br>\nСделайте бросок 1d12, чтобы определить <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2308\" href=\"https://pf2.ru/rules/step 2: damage type?rule=2308\">тип урона</a>, предсказанный вашим предвидением. До конца вашего следующего хода, когда вы или ваши союзники в следующий раз  нанесёте этот тип урона врагу, этот враг получит уязвимость, равную вашему уровню, к данному типу урона.\n<table class=\"inner\">\n<tbody>\n<tr>\n<td><b>D12</b></td><td><b>Тип урона</b></td></tr>\n<tr>\n<td>1</td><td><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/524\" href=\"https://pf2.ru/traits/acid\">кислота</a></td></tr>\n<tr>\n<td>2–3</td><td>дробящий</td></tr>\n<tr>\n<td>4 </td><td><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/555\" href=\"https://pf2.ru/traits/cold\">холод</a></td></tr>\n<tr>\n<td>5 </td><td><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/586\" href=\"https://pf2.ru/traits/electricity\">электричество</a></td></tr>\n<tr>\n<td>6 </td><td><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/604\" href=\"https://pf2.ru/traits/fire\">огонь</a></td></tr>\n<tr>\n<td>7 </td><td><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/647\" href=\"https://pf2.ru/traits/mental\">ментальный</a></td></tr>\n<tr>\n<td>8–9 </td><td>колющий</td></tr>\n<tr>\n<td>10 </td><td><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/669\" href=\"https://pf2.ru/traits/poison\">яд</a></td></tr>\n<tr>\n<td>11–12 </td><td>режущий</td></tr>\n</tbody>\n</table>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "A creature within 30 feet is reduced to 0 Hit Points in a way that doesn't destroy their body."
+   "Условие": "ПЗ существа в пределах 30 футов снижаются до 0 от воздействия, которое не уничтожило тело существа"
   },
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "prediction",
-    "name": "Prediction"
+    "name": "Предсказание"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5413",
-  "source": "Howl of the Wild pg. 63",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/portents%20of%20the%20haruspex",
+  "source": "Рёв дикой природы"
  },
  "feat-4999": {
-  "name": "Rites of Convocation",
-  "html": "<p>Your patron grants you the power to summon other creatures to aid you. Choose one summon spell (such as summon animal, summon construct, and so forth) that appears on the spell list of your spellcasting tradition. You can spend 10 minutes in communion with your familiar to replace one spell you’ve prepared in one of your witch spell slots with the spell you chose, heightened to the same rank. The spell you replaced must be of at least the summon spell’s minimum spell rank.</p>",
+  "name": "Обряд сбора",
+  "html": "Ваш покровитель дарует вам силу призывать себе в помощь разнообразных существ. Выберите одно заклинание призыва (например, <i>призыв животного</i>, <i>призыв конструкции</i> и так далее) из списка заклинаний вашей магической традиции. Вы можете провести в общении с вашим фамильяром 10 минут, чтобы заменить одно подготовленное заклинание в ячейке заклинания ведьмы на выбранное заклинание призыва; оно будет повышенным до того же круга. Заменённое заклинание должно быть не ниже минимального круга заклинания призыва.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4999",
-  "source": "Player Core pg. 187",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/rites%20of%20convocation",
+  "source": "Основная книга игрока"
  },
  "feat-5000": {
-  "name": "Sympathetic Strike",
-  "html": "<p>You collect your patron’s magic into one of your witch armaments, causing them to shine with runes, light, or another signifier of your patron. Make an unarmed Strike with one with your witch’s armaments. If you hit, you establish a sympathetic link with the target, making it easier for your patron to affect them. Until the beginning of your next turn, the target takes a –1 circumstance penalty to its saves against your hexes, or a –2 penalty if the triggering Strike was a critical hit.</p>",
-  "prereqText": "Witch's Armaments",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4995\">Witch's Armaments</a>",
+  "name": "Симпатический удар",
+  "html": "Вы наполняете один из типов оружия ведьмы мощью своего покровителя, начиная мерцать рунами, светиться или иным способом проявлять связь с ним. Совершите безоружный Удар одним из типов оружия ведьмы. При успехе вы устанавливаете с целью симпатическую связь, из-за чего вашему покровителю проще повлиять на неё. До начала вашего следующего хода цель получает ситуативный штраф -1 к испытаниям против ваших наговоров (или штраф -2 при критическом успехе этого Удара).",
+  "prereqText": "Оружие ведьмы",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4995\" href=\"https://pf2.ru/feats/witch's armaments\">Оружие ведьмы</a>",
   "fields": {
-   "Frequency": "once per round"
+   "Частота": "1 в раунд"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5000",
-  "source": "Player Core pg. 187",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/sympathetic%20strike",
+  "source": "Основная книга игрока"
  },
  "feat-2689": {
   "name": "Syu Tak-Nwa's Skillful Tresses",
@@ -431,15 +468,14 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-5001": {
-  "name": "Ceremonial Knife",
-  "html": "<p>You have prepared a special knife to direct energies when spellcasting. During your daily preparations, you and your familiar can perform a short ritual over a weapon in the knife group—typically a dagger. This causes the knife to function as a magic wand, containing any one 1st-rank spell your familiar knows. You, and only you, can Activate the knife to Cast the Spell within it, as normal for a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=756\">wand</a>. You can attempt to overcharge the knife, and this can break or destroy the knife as normal. You can have only one ceremonial knife at a time.</p><p>At 8th level, and every 2 levels thereafter, the maximum rank of spell your ceremonial knife can hold increases by 1.</p>",
+  "name": "Церемониальный нож",
+  "html": "Вы подготовили специальный церемониальный нож, благодаря которому направляете энергию во время сотворения заклинаний. Во время вашей ежедневной подготовки вы вместе с фамильяром можете исполнить краткий ритуал над оружием из группы ножей — обычно над кинжалом. После этого нож действует как магический жезл, и в нём будет сохранено одно любое заклинание 1 круга, известное вашему фамильяру. Вы и только вы можете активировать кинжал для Сотворения заклинания из него по обычным правилам жезлов (см. «Основную книгу ведущего»). Вы можете попытаться перегрузить нож, из-за чего тот может стать <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/60\" href=\"https://pf2.ru/conditions/broken\">сломанным</a> (или будет уничтожен) по обычным правилам. Одновременно у вас может быть только один церемониальный нож.<br>\nНачиная с 8 уровня и каждые 2 уровня после этого максимальный круг заклинания, которое можно сохранить в церемониальном ноже, увеличивается на 1.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5001",
-  "source": "Player Core pg. 188",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/ceremonial%20knife",
+  "source": "Основная книга игрока"
  },
  "feat-3632": {
   "name": "Detonating Spell",
@@ -506,15 +542,14 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-5002": {
-  "name": "Greater Lesson",
-  "html": "<p>Your patron grants you greater knowledge. Choose a greater or basic lesson from the list <a href=\"https://2e.aonprd.com/Lessons.aspx\">here</a>. You gain its associated hex, and your familiar learns the associated spell.</p>",
+  "name": "Улучшенный урок",
+  "html": "Ваш покровитель дарует вам всё более и более ценные знания. Выберите улучшенный или простой урок. Вы получаете связанный с ним наговор, а ваш фамильяр изучает указанное заклинание.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5002",
-  "source": "Player Core pg. 188",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/greater%20lesson",
+  "source": "Основная книга игрока"
  },
  "feat-4602": {
   "name": "Невозмутимый заклинатель",
@@ -523,6 +558,22 @@
   "prereqHtml": "",
   "fields": {},
   "traits": [
+   {
+    "slug": "bard",
+    "name": "Бард"
+   },
+   {
+    "slug": "wizard",
+    "name": "Волшебник"
+   },
+   {
+    "slug": "druid",
+    "name": "Друид"
+   },
+   {
+    "slug": "cleric",
+    "name": "Жрец"
+   },
    {
     "slug": "necromancer",
     "name": "Некромант"
@@ -556,31 +607,29 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-5414": {
-  "name": "Wild Witch's Armaments",
-  "html": "<p>Your patron's power continues to enhance your natural offensive capabilities. You gain additional effects for any of the unarmed Strikes you chose from Witch's Armaments. If you took that feat multiple times to gain multiple attacks, you gain the appropriate additional effects. <ul><li><b>Eldritch Nails</b> Your nails can tear and rend with the force of a beast. If you hit the same enemy with two consecutive nails Strikes, that enemy takes additional slashing damage equal to half your level on the second Strike.</li><li><b>Iron Teeth</b> Like a true predator, your teeth can crunch bone. A creature that you critically hit with a jaws Strike must succeed at a Fortitude save against the higher of your class DC or spell DC or become <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=91\">sickened 1</a>.</li><li><b>Living Hair</b> Part of your hair hardens into sharp quills that you can eject with force. You gain a quills ranged <a href=\"https://2e.aonprd.com/Traits.aspx?ID=719\">unarmed</a> strike that deals 1d4 piercing damage with a range of 15 feet. Your quills are in the <a href=\"https://2e.aonprd.com/WeaponGroups.aspx?ID=6\">dart</a> group.</li></ul></p>",
-  "prereqText": "Witch's Armaments",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4995\">Witch's Armaments</a>",
+  "name": "Оружие дикой ведьмы",
+  "html": "Сила вашего покровителя продолжает усиливать ваши естественные атакующие способности. Вы получаете дополнительные эффекты для любого из <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">безоружных</a> <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Ударов</a>, которые вы выбрали для черты Оружие ведьмы. Если вы взяли эту черту несколько раз, чтобы получить несколько видов атак, вы получаете соответствующие дополнительные эффекты.\n<ul>\n<li>\n<b>Жуткие ногти:</b> ваши ногти могут рвать плоть с силой зверя. Если вы попадаете по одному и тому же врагу двумя последовательными Ударами ногтями, этот враг дополнительно получит режущий урон, равный половине вашего уровня, при втором Ударе.</li>\n<li>\n<b>Железные зубы:</b> как и у настоящего хищника, ваши зубы могут перекусить кость. Существо, которому вы нанесли критически успешный Удар челюстями, должно пройти испытание Стойкости против вашей классовой СЛ или СЛ заклинаний (что выше). При провале испытания оно получает состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/91\" href=\"https://pf2.ru/conditions/sickened\">тошнота 1</a>.</li>\n<li>\n<b>Ожившие волосы:</b> часть ваших волос затвердевает, превращаясь в острые иглы, которыми вы можете стрелять.\n  Вы получаете безоружную дистанционную атаку иглами с дистанцией 15 футов, наносящую 1d4 колющего урона. Иглы относятся к группе оружия <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/6\" href=\"https://pf2.ru/weapongroups/dart\">дротики</a>.</li>\n</ul>",
+  "prereqText": "Оружие ведьмы",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4995\" href=\"https://pf2.ru/feats/witch's armaments\">Оружие ведьмы</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5414",
-  "source": "Howl of the Wild pg. 63",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/wild%20witch's%20armaments",
+  "source": "Рёв дикой природы"
  },
  "feat-5003": {
-  "name": "Witch's Charge",
-  "html": "<p>You forge a magical link with another creature, granting you awareness of that creature’s condition and creating a conduit for spellcasting. During your daily preparations, you can designate one willing creature as your charge. You are always aware of your charge’s direction from you, its distance from you, and any conditions affecting it. In addition, you can cast spells with a range of touch on your charge from a range of 30 feet. These effects persist until your next daily preparations.</p><p><b>Special</b> This feat has the trait corresponding to the tradition of spells you cast (arcane, divine, occult, or primal).</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=5011\">Witch's Communion</a></p>",
+  "name": "Протеже ведьмы",
+  "html": "Вы устанавливаете особую магическую связь с другим существом, что позволяет вам использовать его в качестве проводника для магии. Кроме того, вы всегда будете знать, в каком оно состоянии. Во время вашей ежедневной подготовки вы можете выбрать одно согласное существо в качестве своего протеже. Вы всегда будете знать все действующие на него состояния, в каком направлении оно находится и на каком расстоянии. Кроме того, пока вы в пределах 30 футов от этого существа, вы можете творить на него заклинания с дистанцией «касание». Эти эффекты длятся до следующей вашей ежедневной подготовки.<br>\n<b>Примечание:</b> эта черта получает дескриптор вашей магической традиции (мистический, оккультный, первобытный или сакральный).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "detection",
-    "name": "Detection"
+    "name": "Обнаружение"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5003",
-  "source": "Player Core pg. 188",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/witch's%20charge",
+  "source": "Основная книга игрока"
  },
  "feat-4386": {
   "name": "Chaotic Spell",
@@ -653,53 +702,53 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-5004": {
-  "name": "Incredible Familiar",
-  "html": "<p>Your familiar is imbued with even more magic than other familiars. You can select a base of six familiar or master abilities each day, instead of four.</p><p><b>Special</b> Add the bonus familiar abilities you gain for being a witch to this amount.</p>",
-  "prereqText": "Enhanced Familiar",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4717\">Enhanced Familiar</a>",
+  "name": "Невероятный фамильяр",
+  "html": "Ваш фамильяр пропитан магией куда больше, чем другие фамильяры. Вы можете выбрать шесть способностей фамильяра или хозяина каждый день (а не четыре).<br>\n<b>Примечание:</b> прибавьте дополнительные способности фамильяра, которые вы получаете благодаря классу ведьмы.",
+  "prereqText": "Улучшенный фамильяр",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4717\" href=\"https://pf2.ru/feats/enhanced familiar\">Улучшенный фамильяр</a>",
   "fields": {},
   "traits": [
    {
+    "slug": "animist",
+    "name": "Анимист"
+   },
+   {
     "slug": "thaumaturge",
-    "name": "Thaumaturge"
+    "name": "Тауматург"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5004",
-  "source": "Player Core pg. 188",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/incredible%20familiar",
+  "source": "Основная книга игрока"
  },
  "feat-5005": {
-  "name": "Murksight",
-  "html": "<p>Your vision pierces through non-magical fog, mist, rain, and snow. You don’t take circumstance penalties to ranged attacks or Perception checks caused by non-magical precipitation, and your targeted attacks don’t require a flat check to succeed against a target concealed only by such effects.</p>",
+  "name": "Взгляд сквозь туман",
+  "html": "Ваш взгляд пронзает немагический лёгкий и густой туман, дождь и снег. Вы не получаете ситуативных штрафов к дистанционным атакам и проверкам Внимания от немагических осадков, а ваши атаки по цели не требуют чистых проверок, если плохая видимость вызвана только такими эффектами.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5005",
-  "source": "Player Core pg. 189",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/murksight",
+  "source": "Основная книга игрока"
  },
  "feat-5006": {
-  "name": "Spirit Familiar (Witch)",
-  "html": "<p>Your familiar can subsume its body to become pure spirit. Your familiar gains the Shed Spirit activity.</p><p><b>Shed Spirit</b> <span class=\"action-icon\">2</span> (spirit) <b>Frequency</b> once per 10 minutes; <b>Effect</b> Your familiar’s spirit exits its body, leaving its empty shell behind, before flying at an enemy within 20 feet and dealing 6d6 spirit damage, with a basic Will save against your spell DC. If the familiar dealt damage, it then flies to an ally within 30 feet of the enemy, restoring Hit Points equal to half the damage dealt. Your familiar then re-forms in its original square. At 9th level, and every 2 levels thereafter, the attack deals an additional 2d6 damage.</p>",
-  "prereqText": "divine or occult patron",
-  "prereqHtml": "divine or occult patron",
+  "name": "Фамильяр-дух",
+  "html": "Ваш фамильяр умеет покидать тело и становиться духом. Он получает следующее занятие.\n<span class=\"in-box-ability\"><b>Испускание духа</b> <span aria-label=\"Two Actions\" class=\"action-icon\" role=\"img\" title=\"Two Actions\">2</span> (дух) <b>Частота:</b> 1 в 10 минут; <b>Эффект:</b> дух вашего фамильяра покидает тело, оставляя позади пустую оболочку, а затем летит во врага в пределах 20 футов и наносит ему 6d6 урона духом (обычное испытание Воли против вашей СЛ заклинаний). Если фамильяр нанёс урон, затем он летит к вашему союзнику в пределах 30 футов от врага и восстанавливает ему ПЗ в количестве, равном половине нанесённого урона. Затем ваш фамильяр восстанавливается в исходной клетке. На 9 уровне, а также каждые 2 уровня после этого эффект дополнительно наносит 2d6 урона.</span>",
+  "prereqText": "оккультный или сакральный покровитель",
+  "prereqHtml": "оккультный или сакральный покровитель",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5006",
-  "source": "Player Core pg. 189",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/spirit%20familiar%20(witch)",
+  "source": "Основная книга игрока"
  },
  "feat-5007": {
-  "name": "Stitched Familiar",
-  "html": "<p>Your familiar can shed its material form, becoming a mass of animated magic. Your familiar gains the Stitching Strike activity.</p><p><b>Stitching Strike</b> <span class=\"action-icon\">2</span> <b>Frequency</b> once per 10 minutes; <b>Effect</b> Your familiar unravels into magical fibers that encompass an enemy within 30 feet and deal 6d6 slashing damage, with a basic Reflex save against your spell DC. On a failure, the target is also immobilized for 1 round or until it Escapes against your spell DC. Your familiar then re-forms in its original square. At 9th level, and every 2 levels thereafter, the attack deals an additional 2d6 damage.</p>",
-  "prereqText": "arcane or primal patron",
-  "prereqHtml": "arcane or primal patron",
+  "name": "Сшитый фамильяр",
+  "html": "Ваш фамильяр может покинуть физическую оболочку и стать клубком живой магии. Он получает следующее занятие.\n<span class=\"in-box-ability\"><b>Сшивающий удар</b> <span aria-label=\"Two Actions\" class=\"action-icon\" role=\"img\" title=\"Two Actions\">2</span> <b>Частота:</b> 1 в 10 минут; <b>Эффект:</b> ваш фамильяр распадается на магические волокна, которые обвивают врага в пределах 30 футов и наносят ему 6d6 режущего урона (обычное испытание Реакции против вашей СЛ заклинаний). При провале испытания цель также неподвижна на 1 раунд или до Освобождения (СЛ равна вашей СЛ заклинаний). Затем ваш фамильяр восстанавливается в исходной клетке. На 9 уровне, а также каждые 2 уровня после этого эффект дополнительно наносит 2d6 урона.</span>",
+  "prereqText": "мистический или первобытный покровитель",
+  "prereqHtml": "мистический или первобытный покровитель",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5007",
-  "source": "Player Core pg. 189",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/stitched%20familiar",
+  "source": "Основная книга игрока"
  },
  "feat-2691": {
   "name": "Syu Tak-Nwa's Hexed Locks",
@@ -718,37 +767,34 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-5008": {
-  "name": "Witch’s Bottle",
-  "html": "<p>You spend 10 minutes and 1 Focus Point brewing a special potion containing the power of one of your hexes that targets a creature. A creature that consumes this potion is targeted by the hex. If the hex has a sustained duration and you have <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1875\"><i>cackle</i></a>, you can cast cackle into the bottle just before you seal it. If you do, the hex's duration is extended as if you had cast cackle the round after the hex was cast (typically this extends the duration by 1 round). Your cackling laugh sounds out when the potion is unsealed.</p><p>Any potion you create this way loses its power the next time you make your daily preparations. While the potion is in your possession, you can render it inert using a single action that has the concentrate trait. You can't regain the Focus Point you spent to create the potion (or the Focus Point you spent to cast cackle) until the potion is consumed or loses its magic.</p>",
-  "prereqText": "Cauldron",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4993\">Cauldron</a>",
+  "name": "Бутыль ведьмы",
+  "html": "Вы тратите 1 ФП и 10 минут, чтобы создать особенное зелье, в котором бурлит сила одного из наговоров, целью которого является существо. Существо, выпившее зелье, становится целью этого наговора. Если этот наговор с длительностью «поддерживаемое» и у вас есть хохот, вы можете использовать хохот перед тем, как запечатаете бутыль. При этом длительность наговора увеличится, как если бы вы использовали хохот в следующий раунд после того, как сотворили наговор (обычно длительность повышается на 1 раунд). Как только бутыль вскроют, из неё послышится ваш хохот.<br>\nЛюбое зелье, созданное таким образом, теряет силу во время вашей следующей ежедневной подготовки. Пока зелье в вашем распоряжении, вы можете лишить его магической силы, потратив одно действие с дескриптором «концентрация». Пока зелье не выпьют и его магическая сила не исчезнет, потраченные на создание зелья (и на хохот) ФП нельзя восстановить.",
+  "prereqText": "Котёл",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4993\" href=\"https://pf2.ru/feats/cauldron\">Котёл</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5008",
-  "source": "Player Core pg. 189",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/witch%E2%80%99s%20bottle",
+  "source": "Основная книга игрока"
  },
  "feat-5009": {
-  "name": "Double, Double",
-  "html": "<p>For each temporary oil or potion you brew during your daily preparations, you brew two copies of it. This allows you to brew two temporary oils or potions each day, four if you have master proficiency in spell DC, or six if you have legendary proficiency.</p>",
-  "prereqText": "Cauldron",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4993\">Cauldron</a>",
+  "name": "С двойным упорством",
+  "html": "Вместо каждого недолговечного масла или зелья, которое вы создаёте во время вашей ежедневной подготовки, вы получаете две копии. Это позволяет вам варить два недолговечных масла или зелья каждый день (четыре, если вы умелы в СЛ заклинаний на мастерском уровне, либо шесть, если вы умелы на легендарном).",
+  "prereqText": "Котёл",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4993\" href=\"https://pf2.ru/feats/cauldron\">Котёл</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5009",
-  "source": "Player Core pg. 189",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/double,%20double",
+  "source": "Основная книга игрока"
  },
  "feat-5010": {
-  "name": "Major Lesson",
-  "html": "<p>Your patron grants you even greater secrets. Choose a major, greater, or basic lesson from the list <a href=\"https://2e.aonprd.com/Lessons.aspx\">here</a>. You gain its associated hex, and your familiar learns the associated spell.</p><p><b>Special</b> You can select this feat a second time if you’re 14th level or higher, and a third time if you’re 18th level or higher. Choose a different lesson each time.</p>",
+  "name": "Высший урок",
+  "html": "Ваш покровитель открывает вам суть самых важных тайн. Выберите высший, улучшенный или простой урок. Вы получаете связанный с ним наговор, а ваш фамильяр изучает указанное заклинание.<br>\n<b>Примечание:</b> вы можете взять эту черту второй раз на 14 уровне или выше и третий раз на 18 уровне или выше, каждый раз выбирая новые уроки.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5010",
-  "source": "Player Core pg. 189",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/major%20lesson",
+  "source": "Основная книга игрока"
  },
  "feat-4614": {
   "name": "Быстрое заклинание",
@@ -760,6 +806,14 @@
    "Частота": "1 в день"
   },
   "traits": [
+   {
+    "slug": "bard",
+    "name": "Бард"
+   },
+   {
+    "slug": "wizard",
+    "name": "Волшебник"
+   },
    {
     "slug": "concentrate",
     "name": "Концентрация"
@@ -773,6 +827,10 @@
     "name": "Некромант"
    },
    {
+    "slug": "oracle",
+    "name": "Оракул"
+   },
+   {
     "slug": "sorcerer",
     "name": "Чародей"
    }
@@ -781,33 +839,31 @@
   "source": "Основная книга игрока"
  },
  "feat-5011": {
-  "name": "Witch's Communion",
-  "html": "<p>You can keep watch over multiple charges. Each day during your preparations, you can designate a number of charges equal to your Intelligence modifier instead of just one.</p>",
-  "prereqText": "Witch's Charge",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=5003\">Witch's Charge</a>",
+  "name": "Опека ведьмы",
+  "html": "Вы можете приглядывать за несколькими протеже. Каждый день во время вашей ежедневной подготовки вы можете выбрать своими протеже существ в количестве, не превышающем ваш модификатор Интеллекта.",
+  "prereqText": "Протеже ведьмы",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5003\" href=\"https://pf2.ru/feats/witch's charge\">Протеже ведьмы</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5011",
-  "source": "Player Core pg. 189",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/witch's%20communion",
+  "source": "Основная книга игрока"
  },
  "feat-5012": {
-  "name": "Coven Spell",
-  "html": "<p>You rhyme with your ally’s incantations or echo their movements, linking your magic to empower their spell in one of two ways:</p><p><ul><li>If their spell deals damage and doesn’t have a duration, you grant that spell a status bonus to damage equal to its rank.</li><li>If their spell doesn’t have a spellshape effect applied to it, apply the effects of any one spellshape feat you know to the spell. The spellshape feat must be one that can be applied to the triggering spell, and you must be able to use it (for instance, if the spellshape feat is usable only a limited number of times per day).</li></ul></p>",
+  "name": "Заклинание ковена",
+  "html": "Вы повторяете слова силы союзника или повторяете его движения, усиливая его заклинание собственной магией одним из двух способов.\n<ul>\n<li>Если заклинание наносит урон и не имеет длительности, вы даёте этому заклинанию бонус состояния к урону, равный его кругу.</li>\n<li>Если заклинание не изменено эффектом метамагии, примените к нему эффекты любой черты с дескриптором «метамагия», которая у вас есть. Черта должна быть применима к данному заклинанию, и вы должны быть способны использовать её (например, не исчерпано число применений в день).</li>\n</ul>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "An ally within 30 feet Casts a Spell"
+   "Условие": "союзник в пределах 30 футов совершает Сотворение заклинания"
   },
   "traits": [
    {
     "slug": "spellshape",
-    "name": "Spellshape"
+    "name": "Метамагия"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5012",
-  "source": "Player Core pg. 189",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/coven%20spell",
+  "source": "Основная книга игрока"
  },
  "feat-1582": {
   "name": "Familiar's Eyes",
@@ -830,37 +886,34 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-5013": {
-  "name": "Hex Focus",
-  "html": "<p>Your patron’s teachings have allowed you to achieve a deeper focus. Whenever you Refocus, completely refill your focus pool.</p>",
+  "name": "Сила наговоров",
+  "html": "Учение вашего покровителя позволило вам достичь новых высот концентрации. При Фокусировке вы полностью восстанавливаете ФП.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5013",
-  "source": "Player Core pg. 190",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/hex%20focus",
+  "source": "Основная книга игрока"
  },
  "feat-5014": {
-  "name": "Witch’s Broom",
-  "html": "<p>A broom is the only steed you need to fly through the night sky. During your daily preparations, you can anoint a single broom, staff, polearm, or similarly shaped object with a flying ointment made of special herbs and oils. Until the next time you make your daily preparations, it gains the magical trait, and you can ride on it while you’re holding it with at least 1 hand. It moves at a fly Speed of 20 feet. The broom takes a –10-foot penalty to its Speed if laden with more than 20 Bulk, and crashes to the ground if it carries more than 30 Bulk. The broom can’t be controlled by anyone but you. If you anoint a weapon or other held item, you can’t ride the broom and wield it at the same time.</p><p>You can Craft your broomstick into a <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3023\"><i>flying broomstick</i></a> as though you had the formula for that item. If you anoint an item that’s already a flying broomstick, the broom gains a +10-foot status bonus to its Speed and you can choose whether it works for anyone or only you.</p>",
+  "name": "Метла ведьмы",
+  "html": "Метла — единственный скакун, который нужен вам, чтобы лететь по ночному небу. Во время вашей ежедневной подготовки вы можете покрыть одну метлу, посох, древковое оружие или предмет похожей формы особой мазью из трав и масел. До следующей вашей ежедневной подготовки этот предмет получает дескриптор «магический», и вы можете ездить на нём, если держите его хотя бы одной рукой. Скорость полёта метлы — 20 футов. Её грузоподъёмность ограничена, она получает штраф -10 футов к скорости, если несёт общий вес более 20, и падает на землю, если общий вес более 30. Контролировать метлу можете только вы. Если вы покроете мазью оружие или другой удерживаемый предмет, вы не сможете ездить на нём и использовать по назначению одновременно.<br>\nВы можете создать из метлы <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/3023\" href=\"https://pf2.ru/equipment/flying broomstick\">летающую метлу</a> («Основная книга ведущего») с помощью Создания предмета, как если бы у вас была формула данного предмета. Если вы покроете мазью летающую метлу, она получит бонус состояния +10 футов к своей скорости, и вы можете выбрать, будет ли она работать только для вас или для всех.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5014",
-  "source": "Player Core pg. 190",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/witch%E2%80%99s%20broom",
+  "source": "Основная книга игрока"
  },
  "feat-5015": {
-  "name": "Patron’s Presence",
-  "html": "<p>Your patron can direct its attention through your familiar, and its mere presence becomes an ominous weight on the minds of other beings to distract them and blot out their magic. Your familiar gains the following activity.</p><p><b>Patron’s Presence</b> <span class=\"action-icon\">2</span> (aura) <b>Frequency</b> once per hour; <b>Effect</b> A palpable weight extends from your familiar in a 15-foot emanation. Enemies who enter or start their turn within the aura must succeed at a Will save against your spell DC or become stupefied 2 as long as they remain within the aura, or stupefied 3 on a critical failure. The aura lasts until the end of your next turn, but the familiar can Sustain it up to 1 minute.</p>",
+  "name": "Присутствие покровителя",
+  "html": "Ваш покровитель способен надзирать за вами через вашего фамильяра, и одно только его присутствие невероятным грузом ложится на разумы других существ, подавляя их магию. Ваш фамильяр получает следующее занятие.\n<span class=\"in-box-ability\"><b>Присутствие покровителя</b> <span aria-label=\"Two Actions\" class=\"action-icon\" role=\"img\" title=\"Two Actions\">2</span> (аура) <b>Частота:</b> 1 в час; <b>Эффект:</b> осязаемая тяжесть ложится на плечи тех, кто находится в 15-футовой эманации вокруг вашего фамильяра. Враги, входящие в область или начинающие в ней свой ход, проходят испытание Воли против вашей СЛ заклинаний и при провале получают ошеломление 2 (ошеломление 3 при критическом провале), пока находятся в ауре. Аура существует до конца вашего следующего хода, но фамильяр может использовать Поддержание для неё до 1 минуты.</span>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5015",
-  "source": "Player Core pg. 190",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/patron%E2%80%99s%20presence",
+  "source": "Основная книга игрока"
  },
  "feat-5016": {
   "name": "Перенаправление заклинаний",
@@ -870,6 +923,10 @@
   "fields": {},
   "traits": [
    {
+    "slug": "wizard",
+    "name": "Волшебник"
+   },
+   {
     "slug": "sorcerer",
     "name": "Чародей"
    }
@@ -878,15 +935,14 @@
   "source": "Основная книга игрока"
  },
  "feat-5017": {
-  "name": "Rites of Transfiguration",
-  "html": "<p>You can adapt your patron’s power to transform other creatures into forms more befitting their behavior or your whims. Your familiar learns <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1479\"><i>cursed metamorphosis</i></a>, even if <i>cursed metamorphosis</i> isn’t on your tradition’s spell list. By spending 10 minutes in communion with your familiar, you can replace one spell of 6th-rank or higher you’ve prepared in one of your witch spell slots with a <i>cursed metamorphosis</i> spell of the same rank.</p>",
+  "name": "Обряд преображения",
+  "html": "Взывая к силе покровителя, вы можете преображать существ по своему желанию. Ваш фамильяр получает заклинание проклятие полиморфа, даже если его нет в списке заклинаний вашей магической традиции. Вы можете провести в общении с вашим фамильяром 10 минут, чтобы заменить одно подготовленное заклинание 6 круга или выше в ячейке заклинания ведьмы на проклятие полиморфа того же круга.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5017",
-  "source": "Player Core pg. 190",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/rites%20of%20transfiguration",
+  "source": "Основная книга игрока"
  },
  "feat-4629": {
   "name": "Непринуждённая концентрация",
@@ -897,6 +953,18 @@
    "Условие": "начинается ваш ход"
   },
   "traits": [
+   {
+    "slug": "bard",
+    "name": "Бард"
+   },
+   {
+    "slug": "wizard",
+    "name": "Волшебник"
+   },
+   {
+    "slug": "druid",
+    "name": "Друид"
+   },
    {
     "slug": "necromancer",
     "name": "Некромант"
@@ -910,49 +978,46 @@
   "source": "Основная книга игрока"
  },
  "feat-5018": {
-  "name": "Siphon Power",
-  "html": "<p>You draw upon the reservoir of your patron’s magic that resides within your familiar. During your turn, you can cast one spell your familiar knows that was granted by your patron or lessons without spending a spell slot to do so (or even having it prepared). The spell must be at least 1 rank lower than your highest-rank witch spell slot.</p><p><b>Special</b> This feat has the trait corresponding to the tradition of spells you cast (arcane, divine, occult, or primal).</p>",
+  "name": "Опустошение силы",
+  "html": "Вы извлекаете силу своего покровителя из вместилища магии, воплощённого в вашем фамильяре. Во время своего хода вы можете без затрат ячейки и подготовки сотворить одно известное вашему фамильяру заклинание, дарованное покровителем или уроками. Это заклинание должно быть хотя бы на один круг ниже наивысшего доступного вам круга ячейки заклинаний ведьмы.<br>\n<b>Примечание:</b> эта черта получает дескриптор вашей магической традиции (мистический, оккультный, первобытный или сакральный).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You haven’t acted yet on your turn",
-   "Trigger": "once per day"
+   "Условие": "1 в день",
+   "Требования": "вы ещё не действовали в свой ход"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5018",
-  "source": "Player Core pg. 191",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/siphon%20power",
+  "source": "Основная книга игрока"
  },
  "feat-5019": {
-  "name": "Patron’s Claim",
-  "html": "<p>Your patron partially manifests itself through your familiar to claim a foe’s power for its own. Your familiar gains the following activity.</p><p><b>Patron’s Claim</b> <span class=\"action-icon\">2</span> <b>Frequency</b> once per hour; <b>Effect</b> Your familiar’s mouth opens impossibly wide before your patron’s grasping limb stretches forth from it at a creature within 30 feet, dealing 10d10 spirit damage with a basic Fortitude save against your spell DC. If the creature fails its save and takes damage, it is also drained 2 (or drained 4 on a critical failure) and you regain 1 Focus Point, up to your usual maximum, as your patron grants you additional magic in exchange for your gift of your opponent’s spirit.</p>",
+  "name": "Притязания покровителя",
+  "html": "Ваш покровитель частично являет себя через вашего фамильяра и захватывает мощь вашего врага. Ваш фамильяр получает следующее занятие.\n<span class=\"in-box-ability\"><b>Притязания покровителя:</b> <span aria-label=\"Two Actions\" class=\"action-icon\" role=\"img\" title=\"Two Actions\">2</span> <b>Частота</b> 1 в час; <b>Эффект</b> пасть вашего фамильяра открывается неестественно широко, и алчная длань вашего покровителя протягивается оттуда к одному существу в пределах 30 футов, нанося 10d10 урона духом (обычное испытание Стойкости против вашей СЛ заклинаний). Если существо проваливает испытание и получает урон, оно также получает истощение 2 (истощение 4 при критическом провале), а вы восстанавливаете 1 ФП вплоть до обычного максимума — ваш покровитель ниспосылает вам силы взамен за дарованную частицу духа противника.</span>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5019",
-  "source": "Player Core pg. 191",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/patron%E2%80%99s%20claim",
+  "source": "Основная книга игрока"
  },
  "feat-5020": {
-  "name": "Split Hex",
-  "html": "<p>You siphon some of the power from an offensive hex you cast to direct it at a second target as well. If the next action you use is to Cast a Spell to cast a harmful hex with a single target, reduce its rank by 2 (making it 2 ranks lower than the maximum spell rank you can cast). If you do, you can select a second target for that hex to affect.</p>",
+  "name": "Двойной наговор",
+  "html": "Вы перенаправляете часть силы сотворённого вредоносного наговора на вторую цель. Если вашим следующим действием будет Сотворение заклинания, которым станет вредоносный наговор с одной целью, уменьшите его круг на 2 (наговор становится на 2 круга ниже, чем наивысший доступный вам круг заклинаний). В этом случае вы можете выбрать вторую цель для этого наговора.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "spellshape",
-    "name": "Spellshape"
+    "name": "Метамагия"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5020",
-  "source": "Player Core pg. 191",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/split%20hex",
+  "source": "Основная книга игрока"
  },
  "feat-2746": {
   "name": "Demon's Hair",
@@ -971,36 +1036,33 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-5021": {
-  "name": "Hex Master",
-  "html": "<p>You embody the link to your patron so completely that you can cast your hexes in rapid succession. You are no longer limited to casting only a single hex each turn. In addition, when you cast cackle to sustain a hex, you gain the effects of Sustain for all your active hexes that have a duration of sustained.</p>",
+  "name": "Мастер наговоров",
+  "html": "Ваша связь с покровителем настолько крепка, что вы можете накладывать наговоры один за другим. Вы можете творить более одного наговора в ход. Кроме того, когда вы используете хохот для поддержания наговора, вы получаете эффект Поддержания для всех ваших действующих наговоров с длительностью «поддерживаемое».",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5021",
-  "source": "Player Core pg. 191",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/hex%20master",
+  "source": "Основная книга игрока"
  },
  "feat-5022": {
-  "name": "Patron's Truth",
-  "html": "<p>You have mastered the greatest secrets of your patron’s magic and learned a fundamental truth about your patron, even if their identity still remains a mystery. You gain an additional 10th-rank spell slot.</p>",
-  "prereqText": "patron's gift",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=16\">patron's gift</a>",
+  "name": "Истина покровителя",
+  "html": "Вы овладели тайнами магии покровителя и узнали о нём основополагающую истину, пусть даже его личность остаётся для вас загадкой. Вы получаете дополнительную ячейку заклинания 10 круга.",
+  "prereqText": "дар покровителя",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/38\" href=\"https://pf2.ru/classes/witch?tab=details\">дар покровителя</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5022",
-  "source": "Player Core pg. 191",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/patron's%20truth",
+  "source": "Основная книга игрока"
  },
  "feat-5023": {
-  "name": "Witch's Hut",
-  "html": "<p>Your home is an animated structure that obeys your commands. By performing a rite that takes 1 day, you create an animated object from a hut, small house, covered wagon, tent, or similar construction of up to Huge size.</p><p>The hut uses your AC, saving throw modifiers, and Perception modifier and has 150 HP and Hardness 10. It has the construct armor ability, meaning once it’s reduced to less than half its Hit Points, or immediately upon being damaged by a critical hit, its AC is reduced by 4 until it is repaired.</p><p>The hut can’t attack or attempt skill checks. You can give the hut a command as a single action, which has the auditory and concentrate traits; after 1 round of reconfiguring itself, the hut then follows that command until you give it a different command.</p><p><ul><li><b>Guard</b> The hut watches for trespassers within 120 feet using your Perception modifier and screams if it spots any.</li><li><b>Hide</b> The hut appears to be a normal, mundane object of its type. This is a 10th-rank illusion effect.</li><li><b>Leap</b> The hut spins around or leaps into the air, then casts 10th rank teleport, transporting itself and all creatures within it.</li><li><b>Lock</b> With a slam, each entrance to the hut becomes sealed with a lock spell. You can give this command again to unlock its entrances.</li><li><b>Move</b> The hut gains a Speed of 60 feet, growing giant bird or bone legs, if necessary, and follows an extremely basic movement command you give it, such as “follow me” or “move that direction.” While perfectly suitable for overland travel, the hut’s broad movements and 1-round delay on response time are too imprecise to predictably direct in a combat encounter or other situation where seconds and precise locations count.</li></ul></p><p>You can have only one witch’s hut at a time. If you animate a new hut, your previous hut immediately reverts to its original, mundane form. If you die, the hut continues following the last order you gave it indefinitely.</p>",
+  "name": "Хижина ведьмы",
+  "html": "Ваш дом — живое строение, которое подчиняется вашим приказам. Потратив 1 день на сотворение обряда, вы можете создать живой предмет из хижины, небольшого дома, крытой повозки, палатки или схожего строения размером не более огромного.<br>\nУ хижины ведьмы ваш КБ, модификаторы испытаний и Внимания, а также 150 ПЗ и твёрдость 10. Она обладает способностью броня конструкций: когда у неё остаётся менее половины ПЗ (или сразу же после получения урона от критического удара), её КБ уменьшается на 4, пока она не будет починена.<br>\nХижина не может атаковать или совершать проверки навыков. Вы можете отдать ей приказ в качестве одиночного действия с дескрипторами «концентрация» и «слух»; после 1 раунда, во время которого хижина изменяет конфигурацию, она будет следовать вашему приказу, пока вы не отдадите другой.\n<ul>\n<li><b>Двигайся:</b> хижина получает скорость 60 футов (если понадобится, она отращивает гигантские птичьи или костяные ноги) и следует простейшему приказу, такому как «следуй за мной» или «иди туда». Хотя хижина прекрасно подходит для путешествий, неточные перемещения хижины и задержка в 1 раунд перед исполнением приказов мешают безошибочно управлять ей в бою или в другой ситуации, где важна каждая секунда и точное местоположение. </li>\n<li><b>Запрись:</b> входы в хижину захлопываются и запечатываются заклинанием замок. Можно повторить приказ, чтобы их отпереть. </li>\n<li><b>Охраняй:</b> хижина пытается заметить чужаков в пределах 120 футов, используя ваш модификатор Внимания, и кричит, если заметит кого-либо. </li>\n<li><b>Прыгни:</b> хижина вращается вокруг своей оси или прыгает ввысь, а затем творит телепортацию 10 круга, перенося себя и всех существ внутри. </li>\n<li><b>Спрячься:</b> хижина притворяется обычным немагическим объектом своего типа. Это эффект иллюзии 10 круга. </li>\n</ul>\nУ вас может быть только одна хижина одновременно. Если вы оживляете новую хижину, ваша прежняя хижина немедленно возвращается к своей обычной немагической форме. Если вы умираете, хижина бесконечно продолжает следовать последнему приказу.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5023",
-  "source": "Player Core pg. 191",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/witch's%20hut",
+  "source": "Основная книга игрока"
  }
 };

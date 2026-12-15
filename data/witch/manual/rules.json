@@ -39,6 +39,19 @@
       "traditionLabel": "Spell List"
     }
   },
+  "pf2ru": {
+    "cards": "witchpatron",
+    "features": {
+      "Patron": "Покровитель",
+      "Witch Spellcasting": "Заклинания ведьмы",
+      "Familiar": "Фамильяр",
+      "Hex Spells": "Наговоры",
+      "Magical Fortitude": "Эксперт Стойкости",
+      "Defensive Robes": "Защитные одеяния",
+      "Will of the Pupil": "Непоколебимость",
+      "Patron's Gift": "Дар покровителя"
+    }
+  },
   "themes": [
     "theme-familiar",
     "theme-hex",

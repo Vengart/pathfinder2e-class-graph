@@ -42,6 +42,25 @@
       "prereqSuffix": " instinct"
     }
   },
+  "pf2ru": {
+    "cards": "barbarianinstinct",
+    "cardAlias": {
+      "Elemental": "elemental-instinct"
+    },
+    "features": {
+      "Instinct": "Инстинкт",
+      "Rage": "Ярость",
+      "Quick-Tempered": "Вспыльчивость",
+      "Furious Footfalls": "Яростная поступь",
+      "Brutality": "Жестокость",
+      "Juggernaut": "Джаггернаут",
+      "Raging Resistance": "Яростная устойчивость",
+      "Mighty Rage": "Сокрушительная ярость",
+      "Indomitable Will": "Несокрушимая воля",
+      "Revitalizing Rage": "Бодрящая ярость",
+      "Devastator": "Разрушитель"
+    }
+  },
   "themes": [
     "theme-rage",
     "theme-strikes",

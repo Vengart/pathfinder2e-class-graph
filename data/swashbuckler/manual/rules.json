@@ -46,6 +46,26 @@
       "prereqSuffix": " style"
     }
   },
+  "pf2ru": {
+    "cards": "swashbucklerstyle",
+    "features": {
+      "Swashbuckler’s Style": "Стиль сорвиголовы",
+      "Panache": "Кураж",
+      "Precise Strike": "Точный удар",
+      "Stylish Combatant": "Стильный боец",
+      "Confident Finisher": "Уверенный решающий удар",
+      "Opportune Riposte": "Своевременная контратака",
+      "Stylish Tricks": "Стильный трюк",
+      "Vivacious Speed": "Бодрая походка",
+      "Confident Evasion": "Уклонение",
+      "Exemplary Finisher": "Образцовый решающий удар",
+      "Continuous Flair": "Нескончаемый талант",
+      "Assured Evasion": "Улучшенное уклонение",
+      "Keen Flair": "Отточенный талант",
+      "Reinforced Ego": "Непоколебимость",
+      "Eternal Confidence": "Бесконечная уверенность"
+    }
+  },
   "themes": [
     "theme-finisher",
     "theme-parry",

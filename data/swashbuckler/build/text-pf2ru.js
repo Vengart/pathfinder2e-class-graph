@@ -2,56 +2,49 @@
 (window.CLASS_TEXT = window.CLASS_TEXT || {})["pf2ru"] = {
  "root": {
   "name": "Сорвиголова",
-  "html": "A daring duelist who gains panache through bold deeds and spends it on spectacular finishers. The style is chosen at 1st level (cards above the tree).<hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=63\">Panache</a></h4><p>You care as much about the way you accomplish something as whether you actually accomplish it in the first place. When you perform an action with particular style, you can leverage this moment of verve to perform spectacular, deadly maneuvers. This heightened state of flair is called panache.</p><p>You gain panache by performing actions that have the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=801\">bravado</a> trait. <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2370\">Tumble Through</a> and additional actions determined by your swashbuckler's style (see below) gain the bravado trait when you use them. The GM might determine that a check to perform a particularly daring action, such as swinging on a chandelier or sliding down a drapery, can gain the bravado trait. These checks typically involve at least a single action and a non-trivial DC. Normally, you gain and use panache only in combat encounters; when an encounter ends, you lose panache.</p><p>Powerful finisher actions, including Confident Finisher, can be used only while you have panache and cause you to lose your panache.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=63\">Precise Strike</a></h4><p>When you make a Strike with an agile or finesse melee weapon or agile or finesse unarmed attack, you deal 2 additional precision damage. If the Strike is part of a finisher, the additional damage is 2d6 precision damage instead.</p><p>As your swashbuckler level increases, so does your additional damage for precise strike. At 5th, 9th, 13th, and 17th level, increase the amount of additional damage on a Strike by 1 and the additional damage on a finisher by 1d6.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=63\">Stylish Combatant</a></h4><p>You gain a +1 circumstance bonus to skill checks with the bravado trait while in a combat encounter. While you have panache, you gain a +5-foot status bonus to your Speeds.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=63\">Confident Finisher</a></h4><p>You gain an elegant finishing attack you can make when you have panache. You gain the Confident Finisher action.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=63\">Opportune Riposte</a></h4><p>You turn the tables on foes who fumble, capitalizing on their mistake. You gain the Opportune Riposte reaction.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=63\">Stylish Tricks</a></h4><p>At 3rd level, 7th level, and 15th level, you gain an additional skill increase you can apply only to Acrobatics or the skill from your swashbuckler’s style. You also gain an additional skill feat at these levels. This feat must be for Acrobatics or the trained skill from your swashbuckler’s style.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=63\">Vivacious Speed</a></h4><p>When you’ve made an impression, you move even faster than normal, darting about the battlefield with incredible speed. Increase the status bonus to your Speeds from stylish combatant to a +10-foot status bonus; this bonus increases by 5 feet at 7th, 11th, 15th, and 19th levels. When you don’t have panache, you still get half this status bonus to your Speed, rounded down to the nearest 5-foot increment.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=63\">Confident Evasion</a></h4><p>You’ve learned to move quickly to avoid explosions, a dragon’s breath, and worse. Your proficiency rank for Reflex saves increases to master. When you roll a success on a Reflex save, you get a critical success instead.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=63\">Exemplary Finisher</a></h4><p>You execute your finishing moves with spectacular flair, adding special effects to your finishers. If a Strike you make as part of a finisher hits a foe, you add one of the following effects to the Strike, depending on your swashbuckler's style</p><p><b>Battledancer:</b> You can Step as a free action immediately after the finisher. <b>Braggart:</b> If the foe was temporarily immune to your Demoralize, their temporary immunity ends. <b>Fencer:</b> The foe is off-guard until your next turn. <b>Gymnast:</b> If the foe is grabbed, restrained, or prone, you gain a circumstance bonus to the damage roll equal to double the number of weapon damage dice. <b>Rascal:</b> The foe takes a –10 circumstance penalty to its speed until the start of your next turn. <b>Wit:</b> The foe takes a –2 circumstance penalty to attack rolls against you until the start of your next turn.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=63\">Continuous Flair</a></h4><p>While not equal to your panache in combat, you have a dramatic flair about you in any situation. The circumstance bonus from Stylish Combatant applies in exploration mode.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=63\">Assured Evasion</a></h4><p>Your ability to elude danger is matchless. Your proficiency rank for Reflex saves increases to legendary. When you roll a critical failure on a Reflex save, you get a failure instead. When you roll a failure on a Reflex save against a damaging effect, you take half damage.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=63\">Keen Flair</a></h4><p>You inflict devastating attacks on even well-defended foes. When you Strike with a weapon or unarmed attack with which you have master proficiency, if you roll a 19 on the die and the roll is a success, you critically succeed instead.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=63\">Reinforced Ego</a></h4><p>You’ve steeled your mind with resolve. Your proficiency rank for Will saves increases to master. When you roll a success on a Will save, you get a critical success instead.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=63\">Eternal Confidence</a></h4><p>As a swashbuckler at the peak of your skill, you swell with confidence in every attack. Your proficiency rank for your swashbuckler class DC increases to master.</p><p>When you Strike as part of a finisher or Opportune Riposte, you can give the Strike the failure effect from the Confident Finisher action, including the increase from <a href=\"https://2e.aonprd.com/Feats.aspx?ID=6154\">Precise Finisher</a> if you have that feat. You can do so only if the Strike uses a weapon or unarmed attack that you could use for Confident Finisher.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=63",
-  "note": "Описание есть только в оригинале Archives of Nethys."
+  "html": "<h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/swashbuckler\">Кураж</a></h4>Процесс достижения цели для вас не менее важен, чем результат. <br>\nНа вершине своего вдохновения вы можете исполнять невероятные смертоносные манёвры. Это пиковое состояние называется куражом. Вы входите в кураж, когда совершаете действия с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/801\" href=\"https://pf2.ru/traits/bravado\">«бравада»</a>; этот дескриптор получают <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2370\" href=\"https://pf2.ru/actions/tumble through\">Перекат</a> и другие действия в зависимости от вашего стиля сорвиголовы (см. далее), когда их используете вы. Кроме того, ведущий может решить, что особенно смелое и яркое действие, например прыжок с использованием люстры или соскальзывание по портьерам, также обладает дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/801\" href=\"https://pf2.ru/traits/bravado\">«бравада»</a>; в большинстве случаев это одиночные действия со СЛ выше тривиальной. Обычно вы входите в кураж и получаете предоставляемые им преимущества только в боевой сцене. Вы теряете кураж, когда сцена заканчивается.\n<br>\nМощные решающие удары, в том числе и Уверенный решающий удар, можно нанести лишь в кураже, после чего вы выходите из этого состояния.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/swashbuckler\">Точный удар</a></h4>Когда вы совершаете Удар оружием ближнего боя с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/526\" href=\"https://pf2.ru/traits/agile\">«быстрое»</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/602\" href=\"https://pf2.ru/traits/finesse\">«фехтовальное»</a> или безоружный Удар с тем же дескриптором, вы наносите 2 дополнительных урона за точность. Если этот удар — часть решающего удара, то дополнительный урон за точность увеличивается до 2d6. <br>\nПо мере повышения уровня сорвиголовы растёт и ваш дополнительный урон точного удара. На 5, 9, 13 и 17 уровнях дополнительный урон Удара увеличивается на 1, а дополнительный урон решающего удара — на 1d6.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/swashbuckler\">Стильный боец</a></h4>Во время боевой сцены вы получаете ситуативный бонус +1 к проверкам навыков для действий с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/801\" href=\"https://pf2.ru/traits/bravado\">«бравада»</a>. Пока у вас есть кураж, вы получаете бонус состояния +5 футов к вашим скоростям.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/swashbuckler\">Уверенный решающий удар</a></h4>Находясь в состоянии куража, вы можете совершить изящную завершающую атаку c дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/802\" href=\"https://pf2.ru/traits/finisher\">«решающий удар»</a>. Вы получаете действие Уверенный решающий удар.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/swashbuckler\">Своевременная контратака</a></h4>Вы способны незамедлительно наказать врага за совершённую им ошибку. Вы получаете ответное действие Своевременная контратака.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/swashbuckler\">Стильный трюк</a></h4>На 3, 7 и 15 уровнях вы получаете дополнительное повышение навыка, которое можете потратить только на Акробатику или на изученный благодаря вашему стилю сорвиголовы навык. При этом вы также получаете дополнительную черту навыка. Эта  черта должна относиться к Акробатике или к изученному благодаря вашему стилю сорвиголовы навыку.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/swashbuckler\">Бодрая походка</a></h4>Произведя на окружающих впечатление, вы движетесь даже быстрее обычного и молниеносно пересекаете поле боя. Бонус состояния к вашим скоростям от классовой особенности стильный боец увеличивается до +10; на 7, 11, 15 и 19 уровнях он увеличивается ещё на 5 футов. Если вы не в состоянии куража, вы всё ещё получаете половину этого бонуса состояния к скоростям, округляя вниз до 5 футов.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/swashbuckler\">Уклонение</a></h4>Вы научились быстро двигаться, избегая взрывов, дыхания дракона и прочих неприятных вещей. Ваш уровень умения в испытаниях Реакции повышается до мастерского. Если вы получаете успех в испытании Реакции, он считается для вас критическим успехом.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/swashbuckler\">Образцовый решающий удар</a></h4>Вы особенно талантливо наносите решающие удары и наделяете их особыми эффектами. Если Удар по врагу, совершённый в качестве части решающего удара, успешен, вы дополняете его одним из перечисленных ниже эффектов, зависящих от вашего стиля сорвиголовы.\n<br>\n<b>Гимнаст:</b> если враг в захвате, обездвижен или распластан, вы получаете ситуативный бонус к броску урона, равный удвоенному количеству костей урона оружия.\n<br>\n<b>Задира:</b> если враг был временно невосприимчив к вашей Деморализации, эта временная невосприимчивость прекращается.\n<br>\n<b>Негодяй:</b> враг получает ситуационный штраф –10 к скорости до начала вашего следующего хода.\n<br>\n<b>Острослов:</b> враг получает ситуативный штраф −2 к проверкам атак по вам до начала вашего следующего хода.\n<br>\n<b>Танцор с клинками:</b> вы можете сделать Шаг в качестве свободного действия сразу же после решающего удара.\n<br>\n<b>Фехтовальщик:</b> враг <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнут врасплох</a> до вашего следующего хода.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/swashbuckler\">Нескончаемый талант</a></h4>Хотя вы и впадаете в кураж только в бою, ваш талант способен проявиться в любой ситуации. Ситуативный бонус от классовой особенности стильный боец применяется и во время исследования.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/swashbuckler\">Улучшенное уклонение</a></h4>Мало кто может потягаться с вами в умении уклоняться от различных опасностей. Ваш уровень умения в испытаниях Реакции повышается до легендарного. Когда вы получаете критический провал в испытании Реакции, он считается для вас обычным провалом. Когда вы получаете провал (но не критический провал) в испытании Реакции против наносящего урон эффекта, получаемый вами урон уменьшается вдвое.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/swashbuckler\">Отточенный талант</a></h4>Вы способны наносить губительные раны даже самым защищённым врагам. Когда вы совершаете Удар оружием или безоружной атакой, в которых умелы на мастерском уровне, вы получаете критический успех и в случае, если на d20 выпадает 19 (при условии, что этот результат был бы успехом).<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/swashbuckler\">Непоколебимость</a></h4>Твёрдая решимость закалила ваш разум. Ваш уровень умения в испытаниях Воли повышается до мастерского. Если вы получаете успех в испытании Воли, он считается для вас критическим успехом.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/swashbuckler\">Бесконечная уверенность</a></h4>Вы достигли пика своих талантов, и каждая атака — доказательство вашей уверенности в себе. Ваш уровень умения в классовой СЛ сорвиголовы повышается до мастерского. <br>\nКогда вы наносите Удар в качестве составной части решающего удара или Своевременной контратаки, вы можете дать ему эффект провала действия Уверенный решающий удар (включая увеличение от Точного решающего удара, если у вас есть эта черта). Это возможно, только если вы использовали для Удара оружие или безоружную атаку, применимые для Уверенного решающего удара.",
+  "url": "https://2e.aonprd.com/Classes.aspx?ID=63"
  },
  "group-style": {
   "name": "Стиль",
-  "html": "<p>Your own distinctive style lets you gracefully handle any situation. Choose a swashbuckler’s style. This style determines the additional actions you use to gain panache and makes you trained in the skill related to that action.</p><p>A list of all swashbuckler's styles can be found <a href=\"https://2e.aonprd.com/Styles.aspx\">here</a>.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=63"
+  "html": "Стиль сорвиголовы Ваш уникальный стиль позволяет вам изящно решать любые проблемы. Выберите стиль сорвиголовы. Он определяет дополнительные действия, благодаря которым вы можете войти в кураж, и позволяет изучить навык, связанный с этими действиями.",
+  "url": "https://pf2.ru/classes/swashbuckler"
  },
  "style-battledancer": {
-  "name": "Battledancer",
-  "html": "<p>To you, a fight is a kind of performance art, and you command your foes’ attention with mesmerizing motions. You are trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=45\">Performance</a> and gain the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5147\">Fascinating Performance</a> skill feat. When you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2401\">Perform</a>, the action gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=801\">bravado</a> trait.</p><p>You can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2304\">Step</a> as a free action immediately after the finisher.</p>",
-  "url": "https://2e.aonprd.com/Styles.aspx?ID=7",
-  "source": "Player Core 2",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Танцор с клинками",
+  "html": "Вы считаете бой представлением, и ваши завораживающие движения привлекают внимание врагов. Навык Исполнение становится для вас изученным. Вы получаете черту навыка <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5147\" href=\"https://pf2.ru/feats/fascinating performance\">Завораживающее выступление</a>. Когда вы совершаете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2401\" href=\"https://pf2.ru/actions/perform\">Исполнение</a>, оно получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/801\" href=\"https://pf2.ru/traits/bravado\">«бравада»</a>.\n<h2 class=\"h2-header\">Образцовый решающий удар<span class=\"item-type\">Уровень 9</span></h2>\n<p class=\"subclass-feature-description\">Вы можете сделать <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2304\" href=\"https://pf2.ru/actions/step\">Шаг</a> в качестве свободного действия сразу же после решающего удара.\n</p>",
+  "url": "https://pf2.ruhttps://pf2.ru/swashbucklerstyles/battledancer",
+  "source": "Player Core 2"
  },
  "style-braggart": {
-  "name": "Braggart",
-  "html": "<p>You boast, taunt, and psychologically needle your foes. You are trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=40\">Intimidation</a>. When you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2395\">Demoralize</a>, the action gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=801\">bravado</a> trait.</p><p>If the foe was temporarily immune to your Demoralize, their temporary immunity ends.</p>",
-  "url": "https://2e.aonprd.com/Styles.aspx?ID=8",
-  "source": "Player Core 2",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Задира",
+  "html": "Вы бахвалитесь перед своими врагами, задираете их и раните в самое сердце своими насмешками. Навык Запугивание становится для вас изученным. Когда вы совершаете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2395\" href=\"https://pf2.ru/actions/demoralize\">Деморализацию</a>, она получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/801\" href=\"https://pf2.ru/traits/bravado\">«бравада»</a>.\n<h2 class=\"h2-header\">Образцовый решающий удар<span class=\"item-type\">Уровень 9</span></h2>\n<p class=\"subclass-feature-description\">Если враг был временно невосприимчив к вашей Деморализации, эта временная невосприимчивость прекращается. </p>",
+  "url": "https://pf2.ruhttps://pf2.ru/swashbucklerstyles/braggart",
+  "source": "Player Core 2"
  },
  "style-fencer": {
-  "name": "Fencer",
-  "html": "<p>You move carefully, feinting and creating false openings to lead your foes into inopportune attacks. You are trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=38\">Deception</a>. When you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2387\">Create a Diversion</a> or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2390\">Feint</a>, the action gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=801\">bravado</a> trait.</p><p>The foe is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> until your next turn.</p>",
-  "url": "https://2e.aonprd.com/Styles.aspx?ID=9",
-  "source": "Player Core 2",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Фехтовальщик",
+  "html": "Вы двигаетесь осторожно, отвлекая чужое внимание обманными манёврами, чтобы спровоцировать врага на заведомо проигрышную атаку. Навык Обман становится для вас изученным.\nКогда вы совершаете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2387\" href=\"https://pf2.ru/actions/create a diversion\">Отвлекающий манёвр</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2390\" href=\"https://pf2.ru/actions/feint\">Финт</a>, они получают дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/801\" href=\"https://pf2.ru/traits/bravado\">«бравада»</a>.\n<h2 class=\"h2-header\">Образцовый решающий удар<span class=\"item-type\">Уровень 9</span></h2>\n<p class=\"subclass-feature-description\">Враг <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнут врасплох</a> до начала вашего следующего хода.</p>",
+  "url": "https://pf2.ruhttps://pf2.ru/swashbucklerstyles/fencer",
+  "source": "Player Core 2"
  },
  "style-gymnast": {
-  "name": "Gymnast",
-  "html": "<p>You reposition, maneuver, and bewilder your foes with daring feats of physical prowess. You are trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=36\">Athletics</a>. When you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2376\">Grapple</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2379\">Reposition</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2380\">Shove</a>, or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2382\">Trip</a>, the action gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=801\">bravado</a> trait.</p><p>If the foe is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=77\">grabbed</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=90\">restrained</a>, or <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=88\">prone</a>, you gain a circumstance bonus to the damage roll equal to double the number of weapon damage dice.</p>",
-  "url": "https://2e.aonprd.com/Styles.aspx?ID=10",
-  "source": "Player Core 2",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Гимнаст",
+  "html": "Раз за разом меняя свою позицию, вы маневрируете меж врагов и сбиваете их с толку смелой демонстрацией вашей силы. Навык Атлетика становится для вас изученным. Когда вы совершаете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2376\" href=\"https://pf2.ru/actions/grapple\">Захват</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2379\" href=\"https://pf2.ru/actions/reposition\">Перестановку</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2380\" href=\"https://pf2.ru/actions/shove\">Толчок</a> и <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2382\" href=\"https://pf2.ru/actions/trip\">Сбивание с ног</a>, они получают дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/801\" href=\"https://pf2.ru/traits/bravado\">«бравада»</a>.\n<h2 class=\"h2-header\">Образцовый решающий удар<span class=\"item-type\">Уровень 9</span></h2>\n<p class=\"subclass-feature-description\">Если враг в <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/77\" href=\"https://pf2.ru/conditions/grabbed\">захвате</a>, <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/90\" href=\"https://pf2.ru/conditions/restrained\">обездвижен</a> или <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/88\" href=\"https://pf2.ru/conditions/prone\">распластан</a>, вы получаете ситуативный бонус к броску урона, равный удвоенному количеству костей урона оружия. </p>",
+  "url": "https://pf2.ruhttps://pf2.ru/swashbucklerstyles/gymnast",
+  "source": "Player Core 2"
  },
  "style-rascal": {
-  "name": "Rascal",
-  "html": "<p>You aren’t afraid to use underhanded tactics to get the edge over your opponents. You are trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=50\">Thievery</a> and gain the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=6472\">Dirty Trick</a> general feat. When you use Dirty Trick, the action gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=801\">bravado</a> trait.</p><p>The foe takes a –10 circumstance penalty to its speed until the start of your next turn.</p>",
-  "url": "https://2e.aonprd.com/Styles.aspx?ID=11",
-  "source": "Player Core 2",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Негодяй",
+  "html": "Когда вам нужно получить преимущество над противником, вы не гнушаетесь нечестных приёмов. Навык Воровство становится для вас изученным, и вы получаете черту навыка  <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6472\" href=\"https://pf2.ru/feats/dirty trick\">Грязный приём</a>. Когда вы совершаете Грязный приём, он получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/801\" href=\"https://pf2.ru/traits/bravado\">«бравада»</a>.\n<h2 class=\"h2-header\">Образцовый решающий удар<span class=\"item-type\">Уровень 9</span></h2>\n<p class=\"subclass-feature-description\">Враг получает ситуационный штраф –10 к скорости до начала вашего следующего хода.</p>",
+  "url": "https://pf2.ruhttps://pf2.ru/swashbucklerstyles/rascal",
+  "source": "Player Core 2"
  },
  "style-wit": {
-  "name": "Wit",
-  "html": "<p>You are friendly, clever, and full of humor, always knowing just what to say. Your witticisms leave foes unprepared for the skill and speed of your attacks. You are trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=39\">Diplomacy</a> and gain the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=6466\">Bon Mot</a> skill feat. When you use Bon Mot, the action gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=801\">bravado</a> trait.</p><p>The foe takes a –2 circumstance penalty to attack rolls against you until the start of your next turn.</p>",
-  "url": "https://2e.aonprd.com/Styles.aspx?ID=12",
-  "source": "Player Core 2",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Острослов",
+  "html": "Вы дружелюбны, умны, с великолепным чувством юмора и никогда не лезете за словом в карман. Ваши остроты мешают врагам заметить умелую быструю атаку. Навык Дипломатия становится для вас изученным. Вы получаете черту навыка <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6466\" href=\"https://pf2.ru/feats/bon mot\">Подколка</a>. Когда вы совершаете Подколку, она получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/801\" href=\"https://pf2.ru/traits/bravado\">«бравада»</a>.\n<h2 class=\"h2-header\">Образцовый решающий удар<span class=\"item-type\">Уровень 9</span></h2>\n<p class=\"subclass-feature-description\">Враг получает ситуативный штраф −2 к проверкам атак по вам до начала вашего следующего хода. </p>",
+  "url": "https://pf2.ruhttps://pf2.ru/swashbucklerstyles/wit",
+  "source": "Player Core 2"
  },
  "theme-finisher": {
   "name": "Добивания",
@@ -70,222 +63,211 @@
   "html": "Rolls, leaps, tumbles and dances across the battlefield."
  },
  "feat-6126": {
-  "name": "Disarming Flair",
-  "html": "<p>You knock weapons from the hands of your foes with style. When you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2383\">Disarm</a>, the action gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=801\">bravado</a> trait.</p>",
+  "name": "Обезоруживающий талант",
+  "html": "Вы лихо выбиваете оружие из рук врагов. Когда вы совершаете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2383\" href=\"https://pf2.ru/actions/disarm\">Разоружение</a>, оно получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/801\" href=\"https://pf2.ru/traits/bravado\">«бравада»</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6126",
-  "source": "Player Core 2 pg. 157",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/disarming%20flair",
+  "source": "Основная книга игрока 2"
  },
  "feat-6127": {
-  "name": "Elegant Buckler",
-  "html": "<p>You've learned a flexible way to position your <a href=\"https://2e.aonprd.com/Shields.aspx?ID=17\">buckler</a> to provide more protection. When you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2316\">Raise a Shield</a> to gain a circumstance bonus to AC from a buckler, increase the bonus from +1 to +2.</p><p>While you have a buckler raised, if a creature critically misses you with a Strike, you gain panache until the end of your next turn.</p>",
+  "name": "Элегантный баклер",
+  "html": "Вы научились ловко отражать удары баклером. Когда вы совершили <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2316\" href=\"https://pf2.ru/actions/raise a shield\">Поднятие щита</a>, чтобы получить ситуативный бонус к КБ от <a class=\"item-link quicklink link--popup item-link--shield\" data-key=\"shield/17\" href=\"https://pf2.ru/shields/buckler\">баклера</a>, бонус увеличивается с +1 до +2. Если существо критически промахивается по вам Ударом, пока ваш баклер поднят, вы получаете кураж до конца вашего следующего хода.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6127",
-  "source": "Player Core 2 pg. 163",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/elegant%20buckler",
+  "source": "Основная книга игрока 2"
  },
  "feat-6128": {
-  "name": "Extravagant Parry",
-  "html": "<p>You use one-handed weapons to parry with style. You gain a +1 circumstance bonus to AC until the start of your next turn, or a +2 circumstance bonus if you have a free hand or are wielding a weapon with the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=667\">parry</a> trait. You lose this circumstance bonus if you no longer meet this feat's requirement. If a creature misses you with a Strike while you have this bonus, you gain panache until the end of your next turn.</p>",
+  "name": "Экстравагантное парирование",
+  "html": "Вы изящно парируете атаки при помощи одноручного оружия. Вы получаете ситуативный бонус +1 к КБ до начала вашего следующего хода; бонус увеличивается до +2, если у вас есть свободная рука или если вы используете оружие с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/667\" href=\"https://pf2.ru/traits/parry\">«парирующее»</a>. Вы теряете этот ситуативный бонус, если перестаёте отвечать требованиям черты. Если существо промахивается по вам Ударом, пока у вас этот бонус, вы получаете кураж до конца вашего следующего хода.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You’re wielding one or more one-handed weapons"
+   "Требования": "вы используете не менее одного одноручного оружия"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6128",
-  "source": "Player Core 2 pg. 163",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/extravagant%20parry",
+  "source": "Основная книга игрока 2"
  },
  "feat-6129": {
-  "name": "Flashy Dodge",
-  "html": "<p>You deftly dodge out of the way, gaining a +2 circumstance bonus to AC against the triggering attack. If the Strike misses, you gain panache until the end of your next turn.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=6159\">Flashy Roll</a></p>",
+  "name": "Эффектное уклонение",
+  "html": "Вы ловко уклоняетесь, получая ситуативный бонус +2 к КБ против спровоцировавшей это ответное действие атаки. Если Удар промахивается по вам, вы получаете кураж до конца вашего следующего хода.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You aren’t <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=70\">encumbered</a>.",
-   "Trigger": "A creature you can see targets you with an attack."
+   "Условие": "существо выбирает вас целью атаки и вы можете видеть атакующего. ",
+   "Требования": "у вас нет состояния <span class=\"rhombus-wrap\">"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6129",
-  "source": "Player Core 2 pg. 163",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/flashy%20dodge",
+  "source": "Основная книга игрока 2"
  },
  "feat-6130": {
-  "name": "Flying Blade",
-  "html": "<p>You apply your flashy techniques to thrown weapons as easily as melee attacks. You apply your precise strike damage on ranged Strikes you make with a thrown weapon within that weapon's first range increment. The thrown weapon must be an agile or finesse weapon. This also allows you to make a thrown weapon ranged Strike for <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2818\">Confident Finisher</a> and any other <a href=\"https://2e.aonprd.com/Traits.aspx?ID=802\">finisher</a> that includes a Strike that can benefit from your precise strike.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=6151\">Twirling Throw</a></p>",
-  "prereqText": "precise strike",
-  "prereqHtml": "precise strike",
+  "name": "Парящий клинок",
+  "html": "Вы научились метать оружие так же стильно и метко, как и сражаться им в ближнем бою. Вы добавляете урон точного удара к дистанционным Ударам, которые совершаете метательным оружием в пределах его первого шага дистанции. Метательное оружие должно обладать дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/526\" href=\"https://pf2.ru/traits/agile\">«быстрое»</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/602\" href=\"https://pf2.ru/traits/finesse\">«фехтовальное»</a>. <br>\nЭта черта также позволяет вам совершить дистанционный Удар метательным оружием в качестве части <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2818\" href=\"https://pf2.ru/actions/confident finisher\">Уверенного решающего удара</a> и любых других <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/802\" href=\"https://pf2.ru/traits/finisher\">решающих ударов</a>, частью которых является Удар, получающий преимущество точного удара.",
+  "prereqText": "точный удар",
+  "prereqHtml": "точный удар",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6130",
-  "source": "Player Core 2 pg. 163",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/flying%20blade",
+  "source": "Основная книга игрока 2"
  },
  "feat-6131": {
-  "name": "Focused Fascination",
-  "html": "<p>When you use Fascinating Performance in a combat encounter, you need only a success, rather than a critical success, to <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=72\">fascinate</a> your target. This works only if you're attempting to fascinate one target. For example, if you were an expert in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=45\">Performance</a>, you could choose to target multiple creatures normally or target one creature and fascinate it on a success.</p>",
-  "prereqText": "Fascinating Performance",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=5147\">Fascinating Performance</a>",
-  "fields": {},
+  "name": "Сосредоточенное завораживание",
+  "html": "Когда вы используете Завораживающее выступление в боевой сцене, вам требуется успех, а не критический успех, чтобы <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/72\" href=\"https://pf2.ru/conditions/fascinated\">заворожить</a> цель. Это работает только при попытке заворожить одну цель. Например, если вы эксперт в Исполнении, вы можете выбрать целями нескольких существ по обычным правилам или одно существо, чтобы заворожить его при успехе.",
+  "prereqText": "Завораживающее выступление",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5147\" href=\"https://pf2.ru/feats/fascinating performance\">Завораживающее выступление</a>",
+  "fields": {
+   "Архетип": "<i>Lion Blade</i>"
+  },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6131",
-  "source": "Player Core 2 pg. 163",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/focused%20fascination",
+  "source": "Основная книга игрока 2"
  },
  "feat-6132": {
-  "name": "Goading Feint",
-  "html": "<p>Your tricks make foes overextend their attacks. On a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2390\">Feint</a>, you can use the following success and critical success effects instead of any other effects you would gain when you Feint; if you do, other abilities that adjust the normal effects of your Feint no longer apply. You can choose whether to use the Goading Feint benefits or the normal benefits each time you Feint a given foe.</p><p><b>Critical Success</b> The target takes a –2 circumstance penalty to all attack rolls against you before the end of its next turn.</p><p><b>Success</b> The target takes a –2 circumstance penalty to its next attack roll against you before the end of its next turn.</p>",
-  "prereqText": "Trained in Deception",
-  "prereqHtml": "Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=38\">Deception</a>",
+  "name": "Провоцирующий финт",
+  "html": "Вы можете спровоцировать врага на рискованную атаку. При <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2390\" href=\"https://pf2.ru/actions/feint\">Финте</a> вы можете использовать следующие эффекты успеха и критического успеха вместо любых других. В этом случае другие способности, меняющие обычные эффекты вашего Финта, больше не применяются. <br>\nКаждый раз, когда вы используете Финт против врага, вы можете выбрать, использовать ли обычные эффекты или эффекты этой черты.\n<br>\n<b>Критический успех:</b> цель получает ситуативный штраф −2 ко всем проверкам атак по вам до конца своего следующего хода.\n<br>\n<b>Успех:</b> цель получает ситуативный штраф −2 к следующей проверке атаки по вам до конца своего следующего хода.",
+  "prereqText": "Изученный Обман",
+  "prereqHtml": "Изученный Обман",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6132",
-  "source": "Player Core 2 pg. 164",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/goading%20feint",
+  "source": "Основная книга игрока 2"
  },
  "feat-6133": {
-  "name": "One For All",
-  "html": "<p>With precisely the right words of encouragement, you bolster an ally's efforts. Designate an ally within 30 feet; this action counts as sufficient preparation to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2292\">Aid</a> that ally. When you use the Aid reaction to help that ally, you can roll <a href=\"https://2e.aonprd.com/Skills.aspx?ID=39\">Diplomacy</a> in place of the usual check and the action gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=801\">bravado</a> trait.</p>",
-  "prereqText": "Trained in Diplomacy",
-  "prereqHtml": "Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=39\">Diplomacy</a>",
+  "name": "Один за всех",
+  "html": "Вы подбираете лучшие слова, чтобы поддержать товарищей. Выберите союзника в пределах 30 футов; это действие считается достаточной подготовкой для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2292\" href=\"https://pf2.ru/actions/aid\">Помощи товарищу</a>. Когда вы используете ответное действие для Помощи этому товарищу, вы можете использовать Дипломатию вместо обычной проверки; кроме того, это ответное действие получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/801\" href=\"https://pf2.ru/traits/bravado\">«бравада»</a>.",
+  "prereqText": "Изученная Дипломатия",
+  "prereqHtml": "Изученная Дипломатия",
   "fields": {},
   "traits": [
    {
-    "slug": "auditory",
-    "name": "Auditory"
+    "slug": "concentrate",
+    "name": "Концентрация"
    },
    {
-    "slug": "concentrate",
-    "name": "Concentrate"
+    "slug": "mental",
+    "name": "Ментальный"
+   },
+   {
+    "slug": "auditory",
+    "name": "Слух"
    },
    {
     "slug": "emotion",
-    "name": "Emotion"
+    "name": "Эмоции"
    },
    {
     "slug": "linguistic",
-    "name": "Linguistic"
-   },
-   {
-    "slug": "mental",
-    "name": "Mental"
+    "name": "Язык"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6133",
-  "source": "Player Core 2 pg. 164",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/one%20for%20all",
+  "source": "Основная книга игрока 2"
  },
  "feat-6134": {
-  "name": "Plummeting Roll",
-  "html": "<p>Through nimble movements, a graceful landing, and a bit of luck, you can manage to fall from spectacular heights without a scratch. You gain the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5131\">Cat Fall</a> skill feat and the following reaction.</p><p><b>Plummeting Roll</b> <span class=\"action-icon\">5</span> <b>Trigger</b> You fall at least 10 feet and take no damage from the fall; <b>Effect</b> You tuck and roll with the motion. You land on your feet and Stride up to half your Speed.</p>",
-  "prereqText": "Trained in Acrobatics",
-  "prereqHtml": "Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=34\">Acrobatics</a>",
+  "name": "Падение с перекатом",
+  "html": "Проворные движения, умение грациозно приземляться и толика удачи позволяют вам падать с головокружительной высоты, не получив ни единой ссадины. Вы получаете черту навыка <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5131\" href=\"https://pf2.ru/feats/cat fall\">Кошачье приземление</a> и следующее ответное действие.\n<span class=\"in-box-ability\"><b>Падение с перекатом:</b> <span aria-label=\"Reaction\" class=\"action-icon\" role=\"img\" title=\"Reaction\">5</span>. <b>Условие:</b> вы упали с высоты не менее 10 футов и не получили урона от падения. <b>Эффект:</b> вы используете инерцию от падения, чтобы совершить ловкий перекат. Вы приземляетесь на ноги, после чего совершаете Перемещение на расстояние вплоть до половины вашей скорости.</span>",
+  "prereqText": "Изученная Акробатика",
+  "prereqHtml": "Изученная Акробатика",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6134",
-  "source": "Player Core 2 pg. 164",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/plummeting%20roll",
+  "source": "Основная книга игрока 2"
  },
  "feat-4922": {
-  "name": "You're Next",
-  "html": "<p>After downing a foe, you menace another. Attempt to Demoralize a creature within 60 feet, with a +2 circumstance bonus. If you have legendary proficiency in Intimidation, you can use this as a free action with the same trigger.</p>",
-  "prereqText": "Trained in Intimidation",
-  "prereqHtml": "Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=7\">Intimidation</a>",
+  "name": "Ты следующий",
+  "html": "Разобравшись с одним врагом, вы запугиваете другого. Совершите проверку Запугивания с ситуативным бонусом +2 для Деморализации одного существа в пределах 60 футов. Если вы умелы в Запугивании на легендарном уровне, вы можете использовать эту черту в качестве свободного действия с тем же условием.",
+  "prereqText": "Изученное Запугивание",
+  "prereqHtml": "Изученное Запугивание",
   "fields": {
-   "Trigger": "You reduce an enemy to 0 Hit Points"
+   "Условие": "вы снижаете ПЗ противника до 0"
   },
   "traits": [
    {
-    "slug": "emotion",
-    "name": "Emotion"
-   },
-   {
-    "slug": "fear",
-    "name": "Fear"
+    "slug": "visual",
+    "name": "Зрение"
    },
    {
     "slug": "mental",
-    "name": "Mental"
+    "name": "Ментальный"
    },
    {
     "slug": "rogue",
-    "name": "Rogue"
+    "name": "Плут"
    },
    {
-    "slug": "visual",
-    "name": "Visual"
+    "slug": "fear",
+    "name": "Ужас"
+   },
+   {
+    "slug": "emotion",
+    "name": "Эмоции"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4922",
-  "source": "Player Core pg. 171",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/you're%20next",
+  "source": "Основная книга игрока"
  },
  "feat-6135": {
-  "name": "After You",
-  "html": "<p>You allow your foes to make the first move in a show of incredible confidence. You don't roll initiative; instead you voluntarily go last. You gain panache. If more than one character uses this ability or another ability to go last, use the normal rules for resolving a tie: NPCs and monsters act before PCs, and within those groups, the creatures can choose whichever order they want.</p>",
+  "name": "После вас",
+  "html": "Вы настолько уверены в себе, что позволяете врагам сделать первый шаг. Вы не совершаете проверку инициативы и выбираете действовать последним. Вы получаете кураж. Если эту способность используют несколько персонажей или кто-то применяет другую способность, позволяющую действовать последним, используйте обычные правила для равной инициативы: персонажи ведущего и чудовища действуют до персонажей игроков, а внутри каждой из этих групп участники сами выбирают порядок.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You’re about to roll initiative."
+   "Условие": "вы совершаете проверку инициативы"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6135",
-  "source": "Player Core 2 pg. 164",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/after%20you",
+  "source": "Основная книга игрока 2"
  },
  "feat-6136": {
-  "name": "Antagonize",
-  "html": "<p>Your taunts and threats earn your foes' ire. When you successfully <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2395\">Demoralize</a> a creature, its <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=76\">frightened</a> condition can't decrease to less than 1 at the end of its turn until it either uses a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=300\">hostile action</a> against you or can no longer observe or sense you for at least 1 round.</p>",
+  "name": "Противостояние",
+  "html": "Ваши насмешки и угрозы выводят врагов из себя. Когда вы успешно применили <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2395\" href=\"https://pf2.ru/actions/demoralize\">Деморализацию</a> против существа, его состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/76\" href=\"https://pf2.ru/conditions/frightened\">испуга</a> не уменьшается ниже 1 в конце его хода. Эффект прекращается, если это существо использует против вас враждебное действие либо если оно не видело и не воспринимало вас иным образом хотя бы 1 раунд.",
   "prereqText": "",
   "prereqHtml": "",
-  "fields": {},
-  "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6136",
-  "source": "Player Core 2 pg. 165",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-6137": {
-  "name": "Brandishing Draw",
-  "html": "<p>You draw and attack with the same motion. You Interact to draw a weapon, then either Strike or use a one-action <a href=\"https://2e.aonprd.com/Traits.aspx?ID=802\">finisher</a>. You must still meet any other requirements to use a finisher, and any Strike you make must be made with the weapon you drew.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6137",
-  "source": "Player Core 2 pg. 165",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-6138": {
-  "name": "Charmed Life",
-  "html": "<p>When danger calls, you have a strange knack for coming out on top. You gain a +2 circumstance bonus to the triggering save. If you succeed on the triggering saving throw, you gain panache until the end of your next turn.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=6178\">Incredible Luck</a></p>",
-  "prereqText": "Charisma +2",
-  "prereqHtml": "Charisma +2",
   "fields": {
-   "Trigger": "You attempt a saving throw, but you haven’t rolled yet."
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/258\" href=\"https://pf2.ru/archetypes/pirate\">Пират</a>"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6138",
-  "source": "Player Core 2 pg. 165",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/antagonize",
+  "source": "Основная книга игрока 2"
  },
- "feat-6139": {
-  "name": "Enjoy the Show",
-  "html": "<p>You address an ally or any onlookers to your combat, flaunting to your foes how little attention they require. When you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2401\">Perform</a>, you can choose single creature within 30 feet and use the following success, critical success, and critical failure effects instead of the normal results; if you do, Perform gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=801\">bravado</a> trait, as well as the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=541\">auditory</a> and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=642\">linguistic</a> trait as normal for oration.</p><p><b>Critical Success</b> The target takes a –2 circumstance penalty to attack rolls against creatures other than you until the end of its next turn.</p><p><b>Success</b> The target takes a –1 circumstance penalty to attack rolls against creatures other then you until the end of its next turn.</p><p><b>Critical Failure</b> The target gains a +1 circumstance bonus to attack rolls targeting you until the end of its next turn.</p>",
+ "feat-6137": {
+  "name": "Размашистое выхватывание",
+  "html": "Вы выхватываете оружие и тем же движением совершаете атаку. Вы используете Взаимодействие, чтобы достать оружие, после чего наносите либо Удар, либо <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/802\" href=\"https://pf2.ru/traits/finisher\">решающий удар</a> за одно действие. <br>\nВы должны отвечать требованиям для применения решающего удара, и нанесённый вами Удар должен быть совершён тем оружием, которое вы выхватили.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6139",
-  "source": "Player Core 2 pg. 165",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/brandishing%20draw",
+  "source": "Основная книга игрока 2"
+ },
+ "feat-6138": {
+  "name": "Любимчик жизни",
+  "html": "Даже под гнётом надвигающейся опасности вы как-то умудряетесь выйти из любой ситуации победителем. Вы получаете ситуативный бонус +2 к спровоцировавшему испытанию. Если вы успешно проходите спровоцировавшее испытание, то получаете кураж до конца вашего следующего хода.",
+  "prereqText": "Харизма +2",
+  "prereqHtml": "Харизма +2",
+  "fields": {
+   "Условие": "вы проходите испытание, но ещё не совершали бросок"
+  },
+  "traits": [],
+  "url": "https://pf2.ru/feats/charmed%20life",
+  "source": "Основная книга игрока 2"
+ },
+ "feat-6139": {
+  "name": "Наслаждайтесь представлением",
+  "html": "Вы обращаетесь к союзникам или просто зрителям боя, тем самым презрительно демонстрируя врагам, что они внимания не достойны. <br>\nСовершая <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2401\" href=\"https://pf2.ru/actions/perform\">Выступление</a>, вы можете выбрать существо в пределах 30 футов и использовать следующие результаты успеха, критического успеха и провала вместо обычных. В этом случае Выступление получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/801\" href=\"https://pf2.ru/traits/bravado\">«бравада»</a>, а также дескрипторы <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/541\" href=\"https://pf2.ru/traits/auditory\">«слух»</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/642\" href=\"https://pf2.ru/traits/linguistic\">«язык»</a>, как и любая речь.\n<br>\n<b>Критический успех:</b> цель получает ситуативный штраф –2 к проверкам атак против любых существ, кроме вас, до конца своего следующего хода.\n<br>\n<b>Успех:</b> цель получает ситуативный штраф –1 к проверкам атак против любых существ, кроме вас, до конца своего следующего хода.\n<br>\n<b>Критический провал:</b> цель получает ситуативный бонус +1 к проверкам атак по вам до конца своего следующего хода.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {},
+  "traits": [],
+  "url": "https://pf2.ru/feats/enjoy%20the%20show",
+  "source": "Основная книга игрока 2"
  },
  "feat-2266": {
   "name": "Fane's Fourberie",
@@ -314,31 +296,29 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-6140": {
-  "name": "Finishing Follow-through",
-  "html": "<p>Finishing a foe maintains your swagger. You gain panache whenever your <a href=\"https://2e.aonprd.com/Traits.aspx?ID=802\">finisher</a> brings a target to 0 HP.</p>",
+  "name": "Исход решающего удара",
+  "html": "Нанеся врагу решающий удар, вы сохраняете боевой настрой. Вы входите в кураж, если ваш <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/802\" href=\"https://pf2.ru/traits/finisher\">решающий удар</a> снижает ПЗ цели до 0.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6140",
-  "source": "Player Core 2 pg. 165",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/finishing%20follow-through",
+  "source": "Основная книга игрока 2"
  },
  "feat-6141": {
-  "name": "Retreating Finisher",
-  "html": "<p>You make a calculated attack without letting down your guard. Make a melee Strike with the following failure effect.</p><p><b>Failure</b> You Step as a free action.</p>",
+  "name": "Решающий удар с отступлением",
+  "html": "Вы совершаете расчётливую атаку, не теряя бдительности. Совершите Удар в ближнем бою со следующим эффектом провала.\n<br>\n<b>Провал:</b> вы совершаете Шаг в качестве свободного действия.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "finisher",
-    "name": "Finisher"
+    "name": "Решающий удар"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6141",
-  "source": "Player Core 2 pg. 165",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/retreating%20finisher",
+  "source": "Основная книга игрока 2"
  },
  "feat-9022": {
   "name": "Swan Dive",
@@ -359,47 +339,44 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-6142": {
-  "name": "Tumble Behind (Swashbuckler)",
-  "html": "<p>Your tumbling puts your foes on the back foot. When you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2370\">Tumble Through</a> successfully, the foe you Tumbled Through is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> against the next attack you make before the end of your turn.</p>",
+  "name": "Перекат за спину",
+  "html": "Ваш перекат сбивает врага с толку. Когда вы успешно совершаете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2370\" href=\"https://pf2.ru/actions/tumble through\">Перекат</a>, враг, через чьё пространство вы переместились, считается <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнутым врасплох</a> для вашей следующей атаки до конца вашего хода.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6142",
-  "source": "Player Core 2 pg. 165",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/tumble%20behind%20(swashbuckler)",
+  "source": "Основная книга игрока 2"
  },
  "feat-6143": {
-  "name": "Unbalancing Finisher",
-  "html": "<p>You attack with a flashy assault that leaves your target off balance. Make a melee Strike. If you hit and deal damage, the target is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> until the end of your next turn.</p>",
+  "name": "Сбивающий решающий удар",
+  "html": "Вы нападаете на врага порывисто и быстро, выбивая его из равновесия. Совершите Удар в ближнем бою. Если он попадёт в цель и нанесёт урон, цель считается <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнутой врасплох</a> до конца вашего следующего хода.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "finisher",
-    "name": "Finisher"
+    "name": "Решающий удар"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6143",
-  "source": "Player Core 2 pg. 165",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/unbalancing%20finisher",
+  "source": "Основная книга игрока 2"
  },
  "feat-6144": {
-  "name": "Dastardly Dash",
-  "html": "<p>You dash past an opponent, confounding them with underhanded tactics. Stride up to half your speed. You can attempt a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2382\">Trip</a> or a <a href=\"https://2e.aonprd.com/Feats.aspx?ID=6472\">Dirty Trick</a> (if you have that action) against one opponent you pass within range of at any point during your movement.</p>",
+  "name": "Коварный рывок",
+  "html": "Вы проноситесь мимо противника, сбивая его с толку своей непредсказуемой тактикой. Совершите Перемещение на расстояние вплоть до половины вашей скорости. В процессе перемещения вы можете использовать <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6472\" href=\"https://pf2.ru/feats/dirty trick\">Грязный приём</a> (если вам доступно это действие) или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2382\" href=\"https://pf2.ru/actions/trip\">Сбивание с ног</a> против одного противника, который оказался в вашей зоне досягаемости для этих действий.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6144",
-  "source": "Player Core 2 pg. 165",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/dastardly%20dash",
+  "source": "Основная книга игрока 2"
  },
  "feat-4126": {
   "name": "Devrin's Dazzling Diversion",
@@ -424,82 +401,78 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-6145": {
-  "name": "Even the Odds",
-  "html": "<p>You shine brightest in desperate moments. You flash a confident smile or pose, and you gain panache until the end of your turn.</p>",
+  "name": "Уравняем шансы",
+  "html": "В моменты отчаяния вы особенно неотразимы. Дерзко улыбнувшись или приняв самоуверенную позу, вы получаете кураж до конца вашего хода.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are being <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2375\">flanked.</a>",
-   "Trigger": "Your turn begins.",
-   "Frequency": "once per 10 minutes"
+   "Частота": "1 в 10 минут",
+   "Условие": "начинается ваш ход",
+   "Требования": "вас <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2375\" href=\"https://pf2.ru/rules/flanking?rule=2375\">взяли в тиски</a>"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6145",
-  "source": "Player Core 2 pg. 165",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/even%20the%20odds",
+  "source": "Основная книга игрока 2"
  },
  "feat-6146": {
-  "name": "Flamboyant Athlete",
-  "html": "<p>Your panache allows you to perform incredible feats: climbing, swimming, and leaping far beyond your normal capacity. While you have panache, you gain the following benefits. <ul><li>You gain climb and swim Speeds equal to half your land Speed.</li><li>The DCs of your <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2377\">High Jumps</a> and <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2378\">Long Jumps</a> decrease by 10. This doesn't combine with other abilities that reduce those DCs.</li><li>The distance you can move with a vertical <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2298\">Leap</a> increases to 5 feet. Your distance for a horizontal Leap increases to 15 feet if your Speed is at least 15 feet, or to 20 feet if your Speed is at least 30 feet.</li></ul></p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=6172\">Flamboyant Leap</a></p>",
-  "prereqText": "Expert in Athletics",
-  "prereqHtml": "Expert in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=36\">Athletics</a>",
+  "name": "Эпатажный атлет",
+  "html": "В кураже вы способны проявлять необыкновенную ловкость: карабкаться, плавать и прыгать на куда большие дистанции. Пока вы в состоянии куража, вы получаете следующие преимущества.\n<ul>\n<li>Вы получаете скорость лазания и скорость плавания, равные половине вашей наземной скорости. </li>\n<li>\nСЛ вашего <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2377\" href=\"https://pf2.ru/actions/high jump\">Прыжка в высоту</a> и <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2378\" href=\"https://pf2.ru/actions/long jump\">Прыжка в длину</a> сокращается на 10. Этот эффект не складывается с другими эффектами, снижающими данные СЛ. </li>\n<li>\nДистанция вашего вертикального <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2298\" href=\"https://pf2.ru/actions/leap\">Прыжка</a> увеличивается до 5 футов, а дистанция горизонтального Прыжка — до 15 футов, если ваша скорость не менее 15 футов, или до 20 футов, если ваша скорость не менее 30 футов.</li>\n</ul>",
+  "prereqText": "Экспертная Атлетика",
+  "prereqHtml": "Экспертная Атлетика",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6146",
-  "source": "Player Core 2 pg. 165",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/flamboyant%20athlete",
+  "source": "Основная книга игрока 2"
  },
  "feat-6147": {
-  "name": "Guardian's Deflection",
-  "html": "<p>You use your weapon to deflect the attack against your ally, granting a +2 circumstance bonus to their AC against the triggering attack. This turns the triggering critical hit into a hit, or the triggering hit into a miss. You gain panache until the end of your next turn.</p>",
+  "name": "Отведение удара",
+  "html": "Ловко взмахнув оружием, вы отводите удар от союзника, давая ему ситуативный бонус +2 к КБ против спровоцировавшей это ответное действие атаки и тем самым превращая критический удар в обычный или успешную атаку — в промах. Вы получаете кураж до конца вашего следующего хода.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding a single one-handed melee weapon and have your other hand or hands free.",
-   "Trigger": "An ally within your melee reach is hit by an attack, you can see the attacker, and a +2 circumstance bonus to AC would turn the critical hit into a hit or the hit into a miss."
+   "Архетип": "<i>Ulfen Guard</i>",
+   "Условие": "атака должна попасть по союзнику в вашей зоне досягаемости в ближнем бою; вы можете видеть атакующего; если бы союзник получил ситуативный бонус +2 к КБ, критический удар стал бы обычным или успешная атака стала бы промахом",
+   "Требования": "вы используете только одно одноручное оружие ближнего боя, оставляя остальные руки свободными"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6147",
-  "source": "Player Core 2 pg. 165",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/guardian's%20deflection",
+  "source": "Основная книга игрока 2"
  },
  "feat-6148": {
-  "name": "Impaling Finisher",
-  "html": "<p>You stab two foes with a single thrust or bash them together with one punch. Make a bludgeoning or piercing melee Strike and compare the attack roll result against the AC of up to two foes. One foe must be adjacent to you, and the other foe must be adjacent to and directly behind the first foe, in a straight line from your space. Roll damage once and apply it to each creature you hit. An Impaling Finisher counts as two attacks when calculating your multiple attack penalty.</p>",
+  "name": "Пронзающий решающий удар",
+  "html": "Вы нанизываете двух врагов на клинок одним уколом либо припечатываете их друг к другу одним ударом. Совершите Удар в ближнем бою, который наносит дробящий или колющий урон. Сравните результат проверки атаки с КБ двух или менее противников. Один враг должен быть рядом с вами, а другой — рядом с ним и позади него, по прямой от вашего пространства. Совершите один бросок урона и примените его результат к каждому существу, по которому попали. При определении штрафа за последовательные атаки Пронзающий решающий удар считается двумя атаками.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "finisher",
-    "name": "Finisher"
+    "name": "Решающий удар"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6148",
-  "source": "Player Core 2 pg. 166",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/impaling%20finisher",
+  "source": "Основная книга игрока 2"
  },
  "feat-6149": {
-  "name": "Leading Dance",
-  "html": "<p>You sweep your foe into your dance. Attempt a Performance check against an adjacent enemy's Will DC.</p><p><b>Critical Success</b> Your foe is swept up in your dance. You both move up to 10 feet in the same direction, remaining adjacent to one another. Your movement doesn't trigger reactions from the target (and the target's movement doesn't trigger reactions because it's <a href=\"https://2e.aonprd.com/Rules.aspx?ID=451\">forced movement</a>).</p><p><b>Success</b> As critical success, but you both move only 5 feet.</p><p><b>Failure</b> The foe doesn't follow your steps. You can move 5 feet if you choose, but this movement triggers reactions normally.</p><p><b>Critical Failure</b> You stumble, falling <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=88\">prone</a> in your space.</p>",
-  "prereqText": "Trained in Performance",
-  "prereqHtml": "Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=45\">Performance</a>",
+  "name": "Ведущий в танце",
+  "html": "Вы кружитесь в танце с вашим врагом. Совершите проверку Исполнения против СЛ Воли врага рядом с вами.\n<br>\n<b>Критический успех:</b> враг начинает кружить с вами в танце. Вы оба перемещаетесь на 10 или менее футов в одном направлении, оставаясь рядом друг с другом. Ваше перемещение не провоцирует ответных действий цели (а перемещение цели не провоцирует ответных действий, поскольку этот эффект считается принудительным перемещением).\n<br>\n<b>Успех:</b> аналогичен критическому успеху, но вы оба перемещаетесь только на 5 футов.\n<br>\n<b>Провал:</b> враг не следует за вами. Вы можете переместиться на 5 футов, но это перемещение провоцирует внеочередные атаки по обычным правилам.\n<br>\n<b>Критический провал:</b> вы запинаетесь и <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/88\" href=\"https://pf2.ru/conditions/prone\">распластываетесь</a> в вашем пространстве.",
+  "prereqText": "Изученное Исполнение",
+  "prereqHtml": "Изученное Исполнение",
   "fields": {
-   "Requirements": "You are adjacent to an enemy."
+   "Требования": "вы рядом с врагом"
   },
   "traits": [
    {
     "slug": "bravado",
-    "name": "Bravado"
+    "name": "Бравада"
    },
    {
     "slug": "move",
-    "name": "Move"
+    "name": "Движение"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6149",
-  "source": "Player Core 2 pg. 166",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/leading%20dance",
+  "source": "Основная книга игрока 2"
  },
  "feat-4044": {
   "name": "Masquerade of Seasons Stance",
@@ -530,55 +503,51 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-6150": {
-  "name": "Swaggering Initiative",
-  "html": "<p>You swagger readily into any fight. You gain a +2 circumstance bonus to your initiative roll and can Interact to draw a weapon. If you are the first to act in combat, you gain panache.</p>",
+  "name": "Хвастовская инициатива",
+  "html": "Вы всегда готовы к драке. Вы получаете ситуативный бонус +2 к вашей проверке инициативы и можете использовать Взаимодействие, чтобы выхватить оружие. Если вы действуете в бою первым, вы получаете кураж.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You are about to roll initiative."
+   "Условие": "вы совершаете проверку инициативы"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6150",
-  "source": "Player Core 2 pg. 166",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/swaggering%20initiative",
+  "source": "Основная книга игрока 2"
  },
  "feat-6151": {
-  "name": "Twirling Throw",
-  "html": "<p>Your thrown weapons seem to defy physics as they soar through the air and spin back to you after a strike. Make a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=711\">thrown</a> weapon Strike, ignoring the penalty for making ranged attacks within the second and third range increment. The weapon returns to your hand after the attack unless you critically failed on the attack roll.</p>",
-  "prereqText": "Flying Blade",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=6130\">Flying Blade</a>",
+  "name": "Кручёный бросок",
+  "html": "Вы метаете оружие так, что можно подумать, будто его полёт нарушает законы физики — совершив кульбит в воздухе, оно возвращается к вам после удара. Совершите атаку <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/711\" href=\"https://pf2.ru/traits/thrown\">метательным</a> оружием, игнорируя штраф за дистанционные атаки в пределах второго и третьего шага дистанции. Если результат атаки не был критическим провалом, после атаки оружие возвращается вам в руку.",
+  "prereqText": "Парящий клинок",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6130\" href=\"https://pf2.ru/feats/flying blade\">Парящий клинок</a>",
   "fields": {},
   "traits": [
    {
     "slug": "finisher",
-    "name": "Finisher"
+    "name": "Решающий удар"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6151",
-  "source": "Player Core 2 pg. 166",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/twirling%20throw",
+  "source": "Основная книга игрока 2"
  },
  "feat-6152": {
-  "name": "Agile Maneuvers",
-  "html": "<p>Your easily maneuver against your foes. Your <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2383\">Disarm</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2376\">Grapple</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2379\">Reposition</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2380\">Shove</a>, and <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2382\">Trip</a> actions have a lower multiple attack penalty. Even if your weapon or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=719\">unarmed</a> attack doesn't have the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=526\">agile</a> trait, the penalty is –4 if the action is your second attack on your turn, or –8 if it's your third or subsequent attack. If your weapon or unarmed attack is agile and you have panache, the penalty is reduced further, to –3 if it's the second attack on your turn or –6 if it's the third or subsequent.</p>",
-  "prereqText": "Expert in Athletics",
-  "prereqHtml": "Expert in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=36\">Athletics</a>",
+  "name": "Быстрые манёвры",
+  "html": "Вы легко маневрируете среди врагов. Ваш штраф за последовательные атаки при <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2376\" href=\"https://pf2.ru/actions/grapple\">Захвате</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2379\" href=\"https://pf2.ru/actions/reposition\">Перестановке</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2383\" href=\"https://pf2.ru/actions/disarm\">Разоружении</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2382\" href=\"https://pf2.ru/actions/trip\">Сбивании с ног</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2380\" href=\"https://pf2.ru/actions/shove\">Толчке</a> снижается. Даже если у вашего оружия или безоружной атаки нет дескриптора <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/526\" href=\"https://pf2.ru/traits/agile\">«быстрое»</a>, штраф снижается до –4 для второй атаки за ход и до –8 для третьей и последующих атак за ход. Если у вас оружие или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">безоружная</a> атака с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/526\" href=\"https://pf2.ru/traits/agile\">«быстрое»</a> и есть кураж, штраф снижается до –3 для второй атаки за ход и до –6 для третьей и последующих атак за ход.",
+  "prereqText": "Экспертная Атлетика",
+  "prereqHtml": "Экспертная Атлетика",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6152",
-  "source": "Player Core 2 pg. 166",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/agile%20maneuvers",
+  "source": "Основная книга игрока 2"
  },
  "feat-6153": {
-  "name": "Combination Finisher",
-  "html": "<p>You combine a series of attacks with a powerful finishing blow. Your finishers' Strikes have a lower multiple attack penalty: –4 (or –3 with an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=526\">agile</a> weapon) if it's the second attack on your turn, or –8 (or –6 with an agile weapon) if it's the third or subsequent attack on your turn, instead of –5 and –10, respectively.</p>",
+  "name": "Объединённый решающий удар",
+  "html": "Вы завершаете серию атак мощным решающим ударом. Ваш штраф за последовательные атаки при Ударах в качестве части решающего удара снижается до –4 для второй атаки за ход (или до –3 для оружия с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/526\" href=\"https://pf2.ru/traits/agile\">«быстрое»</a>) и до –8 для третьей и последующих атак за ход (или до –6 для оружия с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/526\" href=\"https://pf2.ru/traits/agile\">«быстрое»</a>) вместо –5 и –10 соответственно.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6153",
-  "source": "Player Core 2 pg. 166",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/combination%20finisher",
+  "source": "Основная книга игрока 2"
  },
  "feat-9024": {
   "name": "Fight or Flight",
@@ -627,15 +596,14 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-6154": {
-  "name": "Precise Finisher",
-  "html": "<p>Even when your foe avoids your <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2818\">Confident Finisher</a>, you can still hit a vital spot. On a failure with Confident Finisher, you apply your full precise strike damage instead of half.</p>",
-  "prereqText": "Confident Finisher",
-  "prereqHtml": "Confident Finisher",
+  "name": "Точный решающий удар",
+  "html": "Даже если врага миновал ваш <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2818\" href=\"https://pf2.ru/actions/confident finisher\">Уверенный решающий удар</a>, вы можете поразить его в уязвимое место. При провале Уверенного решающего удара вы наносите полный урон точного удара, а не половину.",
+  "prereqText": "уверенный решающий удар",
+  "prereqHtml": "уверенный решающий удар",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6154",
-  "source": "Player Core 2 pg. 166",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/precise%20finisher",
+  "source": "Основная книга игрока 2"
  },
  "feat-5832": {
   "name": "Внеочередная атака",
@@ -643,11 +611,14 @@
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Источник": "<a class=\"item-link quicklink item-link--source\" data-key=\"source/227\" href=\"https://pf2.ru/sources/player core 2\">Основная книга игрока 2</a>, <a class=\"item-link quicklink item-link--source\" data-key=\"source/355\" href=\"https://pf2.ru/sources/impossible magic\">Impossible Magic</a>",
    "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/254\" href=\"https://pf2.ru/archetypes/marshal\">Командир</a>",
    "Условие": "существо в вашей зоне досягаемости использует действие с дескриптором <span class=\"rhombus-wrap\">"
   },
   "traits": [
+   {
+    "slug": "barbarian",
+    "name": "Варвар"
+   },
    {
     "slug": "guardian",
     "name": "Защитник"
@@ -696,36 +667,34 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-6155": {
-  "name": "Vexing Tumble",
-  "html": "<p>You tumble around your foes, expertly avoiding their reactions. Stride up to half your Speed and roll an <a href=\"https://2e.aonprd.com/Skills.aspx?ID=34\">Acrobatics</a> check. Compare the result to the Reflex DC of each enemy whose reach you began in or enter during the movement, in sequence.</p><p><b>Critical Success</b> This movement doesn't trigger reactions from the enemy, and the enemy is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> to you until the end of your turn</p><p><b>Success</b> This movement doesn't trigger reactions from the enemy.</p><p><b>Critical Failure</b> Your movement immediately stops when you enter the creature's reach; if you began in the creature's reach, you don't move.</p>",
+  "name": "Раздражающий перекат",
+  "html": "Вы перекатываетесь вокруг врагов, избегая их атак. Переместитесь на расстояние вплоть до половины вашей скорости и совершите проверку Акробатики. Сравните результат со СЛ Реакции каждого врага, начиная с тех, в чьей зоне досягаемости находились в начале движения, а затем тех, в чьи зоны досягаемости входите по очереди.\n<br>\n<b>Критический успех:</b> это перемещение не провоцирует ответных действий врага. Он считается <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнутым врасплох</a> для вас до конца вашего хода.\n<br>\n<b>Успех:</b> это перемещение не провоцирует ответных действий врага.\n<br>\n<b>Критический провал:</b> ваше перемещение немедленно заканчивается, как только вы входите в зону досягаемости этого существа.\nЕсли вы изначально были в ней, вы не перемещаетесь.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "bravado",
-    "name": "Bravado"
+    "name": "Бравада"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6155",
-  "source": "Player Core 2 pg. 166",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/vexing%20tumble",
+  "source": "Основная книга игрока 2"
  },
  "feat-6156": {
-  "name": "Bleeding Finisher",
-  "html": "<p>Your blow inflicts profuse bleeding. Make a slashing or piercing Strike. If you hit, the target also takes <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent bleed damage</a> equal to your precise strike finisher damage.</p>",
+  "name": "Кровавый решающий удар",
+  "html": "Ваши удары заставляют врага истекать кровью. Совершите режущий или колющий Удар оружием или безоружной атакой. При попадании цель также получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительный урон</a> от кровотечения, равный урону точного удара от решающего удара.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "finisher",
-    "name": "Finisher"
+    "name": "Решающий удар"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6156",
-  "source": "Player Core 2 pg. 166",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/bleeding%20finisher",
+  "source": "Основная книга игрока 2"
  },
  "feat-9026": {
   "name": "Cannonball Fall",
@@ -751,42 +720,40 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-6157": {
-  "name": "Distracting Toss",
-  "html": "<p>You toss one weapon into the air as a distraction as you throw another. Choose a creature within 30 feet and <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2390\">Feint</a> against it; you can attempt this Feint even if the target is not within melee range, and if the target becomes <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> as a result of the Feint, this applies to your <a href=\"https://2e.aonprd.com/Traits.aspx?ID=711\">thrown</a> weapon attacks for the duration. Regardless of the result, you can then Interact to draw a thrown weapon and make a thrown weapon Strike against the target. If you have an open hand, you then catch the weapon you originally tossed into the air unless you critically failed at your attempt to Feint, in which case it lands on the ground at your feet.</p>",
+  "name": "Отвлекающий бросок",
+  "html": "Вы подбрасываете одно оружие в воздух, чтобы отвлечь внимание врага, и тем временем швыряете в него другое. Выберите существо в пределах 30 футов и совершите <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2390\" href=\"https://pf2.ru/actions/feint\">Финт</a> против него. Вы можете совершить Финт, даже если цель находится вне вашей зоны досягаемости. <br>\nЕсли цель становится <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнутой врасплох</a> из-за Финта, этот эффект касается не только ваших атак в ближнем бою, но и ваших атак <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/711\" href=\"https://pf2.ru/traits/thrown\">метательным</a> оружием. Вне зависимости от результата Финта вы можете использовать Взаимодействие, чтобы достать метательное оружие и совершить им Удар по той же цели. Если у вас есть свободная рука, вы можете после этого поймать оружие, которое первоначально подбросили в воздух (если только вы не критически провалили Финт — в таком случае оружие падает на землю у ваших ног).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "bravado",
-    "name": "Bravado"
+    "name": "Бравада"
    },
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6157",
-  "source": "Player Core 2 pg. 167",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/distracting%20toss",
+  "source": "Основная книга игрока 2"
  },
  "feat-6158": {
-  "name": "Dual Finisher",
-  "html": "<p>You split your attacks. Make two melee Strikes, one with each required weapon, each against a different foe. If the second Strike is made with a non-<a href=\"https://2e.aonprd.com/Traits.aspx?ID=526\">agile</a> weapon, it takes a –2 penalty. Increase your multiple attack penalty only after attempting both Strikes.</p>",
+  "name": "Двойной решающий удар",
+  "html": "Вы наносите удары поочерёдно. Совершите два Удара в ближнем бою, по одному каждым требуемым оружием, каждый по отдельному врагу. Если второй Удар совершён оружием без дескриптора <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/526\" href=\"https://pf2.ru/traits/agile\">«быстрое»</a>, он получает штраф −2 к проверке атаки. Штраф за последовательные атаки увеличивается только после совершения обоих Ударов.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You wield two melee weapons, one in each hand."
+   "Требования": "вы используете два оружия ближнего боя, каждое в отдельной руке"
   },
   "traits": [
    {
     "slug": "finisher",
-    "name": "Finisher"
+    "name": "Решающий удар"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6158",
-  "source": "Player Core 2 pg. 167",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/dual%20finisher",
+  "source": "Основная книга игрока 2"
  },
  "feat-2161": {
   "name": "Flamboyant Cruelty",
@@ -805,15 +772,14 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-6159": {
-  "name": "Flashy Roll",
-  "html": "<p>You can use Flashy Dodge before attempting a Reflex save, in addition to its original trigger. If you do, the circumstance bonus applies to your Reflex save against the triggering effect.</p><p>When you use Flashy Dodge and the triggering attack fails or critically fails, or when you succeed or critically succeed at the saving throw, you can also Stride up to 10 feet as part of the reaction. If you do, the reaction gains the move trait. You can use Flashy Roll while <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2312\">Flying</a> or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2381\">Swimming</a> instead of Striding if you have the corresponding movement type.</p>",
-  "prereqText": "Flashy Dodge",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=6129\">Flashy Dodge</a>",
+  "name": "Эффектный перекат",
+  "html": "Помимо обычного условия Эффектного уклонения, вы можете совершать его перед тем, как пройти проверку Реакции. В таком случае ситуативный бонус применяется к проверке Реакции против спровоцировавшего эффекта. <br>\nЕсли результатом атаки, спровоцировавшей ваше Эффектное уклонение, оказывается провал или критический провал или если вы успешно или критически успешно проходите спровоцировавшее испытание Реакции, в качестве части того же ответного действия вы также можете совершить Перемещение на расстояние вплоть до 10 футов; в таком случае ответное действие получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/658\" href=\"https://pf2.ru/traits/move\">«движение»</a>. Если у вас есть соответствующий тип перемещения, то вместо Перемещения вы можете совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2381\" href=\"https://pf2.ru/actions/swim\">Плавание</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2312\" href=\"https://pf2.ru/actions/fly\">Полёт</a>.",
+  "prereqText": "Эффектное уклонение",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6129\" href=\"https://pf2.ru/feats/flashy dodge\">Эффектное уклонение</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6159",
-  "source": "Player Core 2 pg. 167",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/flashy%20roll",
+  "source": "Основная книга игрока 2"
  },
  "feat-4046": {
   "name": "Grand Dance",
@@ -865,51 +831,48 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-6160": {
-  "name": "Stunning Finisher",
-  "html": "<p>You attempt a dizzying blow. Make a melee Strike. If you hit, your foe must attempt a Fortitude save against your class DC with the following results; the save has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=631\">incapacitation</a> trait.</p><p><b>Critical Success</b> The target is unaffected.</p><p><b>Success</b> The target can't use reactions until its next turn.</p><p><b>Failure</b> The target is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=93\">stunned 1</a>.</p><p><b>Critical Failure</b> The target is stunned 3.</p>",
+  "name": "Шокирующий решающий удар",
+  "html": "Вы пытаетесь сбить врага с толку своим ударом. Совершите Удар в ближнем бою. При попадании враг проходит испытание Стойкости против вашей классовой СЛ. Это испытание с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/631\" href=\"https://pf2.ru/traits/incapacitation\">«устранение»</a>.\n<br>\n<b>Критический успех:</b> цель избегает эффекта.\n<br>\n<b>Успех:</b> цель не может использовать ответные действия до своего следующего хода.\n<br>\n<b>Провал:</b> цель получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/93\" href=\"https://pf2.ru/conditions/stunned\">шок 1</a>.\n<br>\n<b>Критический провал:</b> цель получает шок 3.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "finisher",
-    "name": "Finisher"
+    "name": "Решающий удар"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6160",
-  "source": "Player Core 2 pg. 167",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/stunning%20finisher",
+  "source": "Основная книга игрока 2"
  },
  "feat-6161": {
-  "name": "Vivacious Bravado",
-  "html": "<p>Your ego swells, granting you a temporary reprieve from your pain. You gain temporary Hit Points equal to your level plus your Charisma modifier that last until the start of your next turn.</p>",
+  "name": "Оживлённый кураж",
+  "html": "Чувство собственной исключительности ослепляет вас, временно успокаивая боль. Вы получаете временные ПЗ в количестве, равном вашему уровню + ваш модификатор Харизмы. Они исчезают в начале вашего следующего хода.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You gained panache this turn."
+   "Требования": "в этот ход вы вошли в кураж"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6161",
-  "source": "Player Core 2 pg. 167",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/vivacious%20bravado",
+  "source": "Основная книга игрока 2"
  },
  "feat-6162": {
-  "name": "Buckler Dance",
-  "html": "<p>You spin your buckler defensively toward every attack. You constantly have your buckler raised as if you'd used <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2316\">Raise a Shield</a>, as long as you meet that action's requirements.</p>",
+  "name": "Танец с баклером",
+  "html": "Вы постоянно держите баклер наготове, чтобы защититься от любой атаки. Пока вы в этой стойке и соответствуете критериям черты, вы постоянно держите баклер поднятым, как после <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2316\" href=\"https://pf2.ru/actions/raise a shield\">Поднятия щита</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding a <a href=\"https://2e.aonprd.com/Shields.aspx?ID=17\">buckler</a>."
+   "Требования": "вы используете <span class=\"rhombus-wrap\">"
   },
   "traits": [
    {
     "slug": "stance",
-    "name": "Stance"
+    "name": "Стойка"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6162",
-  "source": "Player Core 2 pg. 167",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/buckler%20dance",
+  "source": "Основная книга игрока 2"
  },
  "feat-3638": {
   "name": "Corpse-Killer's Defiance",
@@ -959,20 +922,19 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-6163": {
-  "name": "Derring-do",
-  "html": "<p>When you compound panache with even more derring-do, it somehow tends to work out. When you already have panache, you can roll twice and use the higher result on checks to which the circumstance bonus from stylish combatant applies (<a href=\"https://2e.aonprd.com/Actions.aspx?ID=2370\">Tumble Through</a> and any skill actions with the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=801\">bravado</a> trait).</p>",
+  "name": "Бравое безрассудство",
+  "html": "Вы часто пускаетесь в безрассудные авантюры — но это, как ни странно, срабатывает. Пока вы в состоянии куража, вы можете совершить бросок дважды и использовать лучший результат для всех проверок, к которым применим ситуативный бонус от классовой особенности стильный боец (то есть для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2370\" href=\"https://pf2.ru/actions/tumble through\">Переката</a> и других действий навыков с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/801\" href=\"https://pf2.ru/traits/bravado\">«бравада»</a>).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "fortune",
-    "name": "Fortune"
+    "name": "Удача"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6163",
-  "source": "Player Core 2 pg. 167",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/derring-do",
+  "source": "Основная книга игрока 2"
  },
  "feat-9028": {
   "name": "Halyard Strike",
@@ -1002,300 +964,280 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-6164": {
-  "name": "Reflexive Riposte",
-  "html": "<p>You can riposte almost without a thought. At the start of each of your turns when you regain your actions, you gain an additional reaction that can be used only to perform an <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2819\">Opportune Riposte</a>.</p>",
-  "prereqText": "Opportune Riposte",
-  "prereqHtml": "Opportune Riposte",
+  "name": "Инстинктивная контратака",
+  "html": "Вы умеете контратаковать без лишних раздумий. Когда вы восстанавливаете действия в начале каждого своего хода, вы получаете дополнительное ответное действие, которое можете использовать только для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2819\" href=\"https://pf2.ru/actions/opportune riposte\">Своевременной контратаки</a>.",
+  "prereqText": "своевременная контратака",
+  "prereqHtml": "своевременная контратака",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6164",
-  "source": "Player Core 2 pg. 167",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/reflexive%20riposte",
+  "source": "Основная книга игрока 2"
  },
  "feat-6165": {
-  "name": "Stumbling Finisher",
-  "html": "<p>Your excellent display of fighting prowess leaves your opponent stumbling back. Make a Strike. If you hit, the target is <a href=\"https://2e.aonprd.com/Rules.aspx?ID=451\">pushed</a> 5 feet back (or 10 feet on a critical hit).</p>",
+  "name": "Отталкивающий решающий удар",
+  "html": "Демонстрация вашего несравненного боевого мастерства приводит к тому, что противник инстинктивно отшатывается назад. Совершите Удар. При попадании цель отталкивается назад на 5 футов (при критическом ударе — на 10 футов).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "finisher",
-    "name": "Finisher"
+    "name": "Решающий удар"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6165",
-  "source": "Player Core 2 pg. 167",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/stumbling%20finisher",
+  "source": "Основная книга игрока 2"
  },
  "feat-6166": {
-  "name": "Switcheroo",
-  "html": "<p>You attempt to deftly swap places with an adjacent enemy to avoid the attack. Choose an adjacent enemy and attempt to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2379\">Reposition</a> it. Instead of the normal results of Reposition, use the following.</p><p><b>Critical Success</b> You swap places with the target enemy and the enemy becomes the target of the triggering attack.</p><p><b>Success</b> As critical success, except the target has <a href=\"https://2e.aonprd.com/Rules.aspx?ID=459\">lesser cover</a> against the triggering attack, and you lose your panache.</p><p><b>Failure</b> You lose your panache.</p><p><b>Critical Failure</b> You become <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> against the triggering attack, and you lose your panache.</p>",
+  "name": "Рокировка",
+  "html": "Желая избежать атаки, вы пытаетесь стремительно поменяться местами с находящимся рядом врагом. Совершите Перестановку против находящегося рядом врага; используйте следующие результаты вместо обычных результатов <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2379\" href=\"https://pf2.ru/actions/reposition\">Перестановки</a>.\n<br>\n<b>Критический успех:</b> вы меняетесь с целью местами, после чего она становится целью спровоцировавшей атаки.\n<br>\n<b>Успех:</b> аналогичен критическому успеху, но цель получает частичное укрытие против спровоцировавшей атаки, а вы теряете кураж.\n<br>\n<b>Провал:</b> вы теряете кураж.\n<br>\n<b>Критический провал:</b> вы становитесь <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнуты врасплох</a> против спровоцировавшей атаки и теряете кураж.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are adjacent to an enemy and have panache.",
-   "Trigger": "You are targeted by a ranged attack."
+   "Условие": "вы стали целью дистанционной атаки",
+   "Требования": "вы рядом с врагом, и у вас есть кураж"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6166",
-  "source": "Player Core 2 pg. 167",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/switcheroo",
+  "source": "Основная книга игрока 2"
  },
  "feat-6167": {
-  "name": "Targeting Finisher",
-  "html": "<p>Your attack harms and hinders your foe. Choose a particular part of your foe from the list below and Strike. If you hit and damage the target, apply the effect corresponding to the chosen part. This hindrance lasts until the end of your next turn. On a critical hit, you also apply a lesser effect lasting for 1 minute. <ul><li><b>Arm</b> (or another limb used for attacks, such as a tentacle) The target is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=71\">enfeebled 2</a>. On a critical hit, it is also enfeebled 1 for 1 minute.</li><li><b>Head</b> The target is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=94\">stupefied 2</a>. On a critical hit, it is also stupefied 1 for 1 minute.</li><li><b>Legs</b> The target takes a –10-foot status penalty to its Speeds. On a critical hit, it also takes a –5-foot status penalty to its Speeds for 1 minute.</li></ul></p>",
+  "name": "Прицельный решающий удар",
+  "html": "Нанесённая вами рана мешает врагу действовать. Выберите одну из перечисленных ниже частей тела врага и совершите Удар. Если вы попали и нанесли урон, цель получает соответствующий эффект, который длится до конца вашего следующего хода. При критическом ударе цель также получает меньший эффект, который длится 1 минуту.\n<ul>\n<li><b>Рука:</b> (или другая конечность, используемая для атак, например щупальце): цель получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/71\" href=\"https://pf2.ru/conditions/enfeebled\">слабость 2</a>. При критическом ударе она также получает слабость 1 на 1 минуту. </li>\n<li>\n<b>Голова:</b> цель получает ошеломление 2. При критическом ударе она также получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/94\" href=\"https://pf2.ru/conditions/stupefied\">ошеломление 1</a> на 1 минуту. </li>\n<li>\n<b>Ноги:</b> цель получает штраф состояния −10 футов к своим скоростям. При критическом ударе она также получает штраф состояния −5 футов к своим скоростям на 1 минуту. </li>\n</ul>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "finisher",
-    "name": "Finisher"
+    "name": "Решающий удар"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6167",
-  "source": "Player Core 2 pg. 167",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/targeting%20finisher",
+  "source": "Основная книга игрока 2"
  },
  "feat-6168": {
-  "name": "Cheat Death",
-  "html": "<p>Somehow you always escape the reaper by a hair's breadth. You avoid being knocked out or killed and remain at 1 Hit Point and gain panache, but you become <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=67\">doomed 1</a> (or increase your doomed value by 1 if you were already doomed). You can't reduce or ignore the doomed condition from Cheating Death. The doomed condition from Cheating Death lasts for 10 minutes, though this doesn't affect the duration of any other doomed condition you have.</p>",
+  "name": "Обман смерти",
+  "html": "Каким-то чудом вы избегаете гибели в последний момент. Вы не умираете и не теряете сознания, у вас остаётся 1 ПЗ, но вы получаете <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/67\" href=\"https://pf2.ru/conditions/doomed\">обречённость 1</a> (или повышаете значение обречённости на 1, если у вас уже было это состояние). Вы не можете снизить или игнорировать обречённость, полученную от этой черты. Эта обречённость длится 10 минут (эффект не влияет на длительность другой вашей обречённости).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You take damage that would reduce you to 0 Hit Points."
+   "Условие": "вы получаете урон, который должен снизить ваши ПЗ до 0"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6168",
-  "source": "Player Core 2 pg. 168",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/cheat%20death",
+  "source": "Основная книга игрока 2"
  },
  "feat-6169": {
-  "name": "Get Used to Disappointment",
-  "html": "<p>You capitalize on an opponent's failure with smug attitude and swagger, reminding them of the gap in skill between you and your opponent. You attempt to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2395\">Demoralize</a> the opponent. Regardless of the result, the target becomes temporarily immune for 1 minute.</p>",
-  "prereqText": "Expert in Intimidation",
-  "prereqHtml": "Expert in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=40\">Intimidation</a>",
+  "name": "Неудачник — это судьба",
+  "html": "Вы насмехаетесь над ошибкой противника и всячески даёте ему понять, как далеко ему до ваших умений. Совершите <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2395\" href=\"https://pf2.ru/actions/demoralize\">Деморализацию</a> против спровоцировавшей цели. Вне зависимости от результата проверки цель становится невосприимчива к этой черте на 1 минуту.",
+  "prereqText": "Экспертное Запугивание",
+  "prereqHtml": "Экспертное Запугивание",
   "fields": {
-   "Requirements": "Your turn begins, and one target within 30 feet failed an attack roll or skill check against you on its last turn."
+   "Требования": "начинается ваш ход; существо в пределах 30 футов в свой ход провалило направленную против вас проверку атаки или навыка"
   },
   "traits": [
    {
     "slug": "bravado",
-    "name": "Bravado"
+    "name": "Бравада"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6169",
-  "source": "Player Core 2 pg. 168",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/get%20used%20to%20disappointment",
+  "source": "Основная книга игрока 2"
  },
  "feat-6170": {
-  "name": "Mobile Finisher",
-  "html": "<p>You attack in motion. Stride and then Strike. You can use Mobile Finisher while <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2310\">Burrowing</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2374\">Climbing</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2312\">Flying</a>, or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2381\">Swimming</a> instead of Striding if you have the corresponding movement type.</p>",
+  "name": "Решающий удар в движении",
+  "html": "Вы атакуете в движении. Совершите Перемещение, а затем Удар. <br>\nВы можете использовать эту черту во время <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2374\" href=\"https://pf2.ru/actions/climb\">Лазания</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2381\" href=\"https://pf2.ru/actions/swim\">Плавания</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2312\" href=\"https://pf2.ru/actions/fly\">Полёта</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2310\" href=\"https://pf2.ru/actions/burrow\">Рытья</a>, если у вас есть соответствующий тип перемещения.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "finisher",
-    "name": "Finisher"
+    "name": "Решающий удар"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6170",
-  "source": "Player Core 2 pg. 168",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/mobile%20finisher",
+  "source": "Основная книга игрока 2"
  },
  "feat-6171": {
-  "name": "The Bigger They Are",
-  "html": "<p>With reckless speed, you dash, jump and swing around a creature to find a more vulnerable spot. Attempt to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2370\">Tumble Through</a> a creature at least one size category larger than you, using the following effects.</p><p><b>Critical Success</b> You move through the enemy's space, treating the squares in its space as <a href=\"https://2e.aonprd.com/Rules.aspx?ID=453\">difficult terrain</a> (every 5 feet costs 10 feet of movement). If you don't have enough Speed to move all the way through its space, you get the same effect as a failure. If you successfully pass through the target's square, the target gains weakness to your precision damage equal to half your level, which lasts until the end of your turn.</p><p><b>Success</b> As success, but the weakness applies only against the next attack you make against the target.</p><p><b>Failure</b> Your movement ends, and you trigger reactions as if you had moved out of the square you started in.</p><p><b>Critical Failure</b> As failure, and you fall <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=88\">prone</a>.</p>",
+  "name": "Чем больше враг...",
+  "html": "Вы с невероятной скоростью вертитесь под ногами противника, пытаясь найти его уязвимое место. Совершите <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2370\" href=\"https://pf2.ru/actions/tumble through\">Перекат</a> против существа, чей размер минимум на одну категорию превышает ваш; используйте следующие результаты Переката вместо обычных.\n<br>\n<b>Критический успех:</b> вы перемещаетесь через занимаемое противником пространство, но оно считается для вас пересечённой местностью (каждые 5 футов стоят 10 футов перемещения). Если вашей скорости недостаточно, чтобы полностью преодолеть пространство противника, результат аналогичен провалу. Если вы успешно преодолели пространство цели, она до конца вашего хода получает уязвимость к вашему урону за точность, равную половине вашего уровня.\n<br>\n<b>Успех:</b> аналогичен критическому успеху, но уязвимость применяется только к вашей следующей атаке по этой цели.\n<br>\n<b>Провал:</b> ваше перемещение завершается, и вы провоцируете ответные действия, как если бы покинули клетку, где начали.\n<br>\n<b>Критический провал:</b> аналогичен провалу, и вы <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/88\" href=\"https://pf2.ru/conditions/prone\">распластываетесь</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "bravado",
-    "name": "Bravado"
+    "name": "Бравада"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6171",
-  "source": "Player Core 2 pg. 168",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/the%20bigger%20they%20are",
+  "source": "Основная книга игрока 2"
  },
  "feat-6172": {
-  "name": "Flamboyant Leap",
-  "html": "<p>You stylishly leap and deliver a powerful finisher. Make a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2298\">Leap</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2377\">High Jump</a>, or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2378\">Long Jump</a> and attempt one single-action finisher at any point during your jump; the finisher can't be one that includes other movement, such as Mobile Finisher. Immediately after the finisher, you fall to the ground if you're in the air, even if you haven't reached the maximum distance of your jump. If the distance you fall is no more than the height of your jump, you take no damage and land upright. When attempting a High Jump or Long Jump during a Flamboyant Leap, determine the DC using the Long Jump DCs, and increase the maximum distance to double your Speed, rather than just your Speed.</p>",
-  "prereqText": "Flamboyant Athlete",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=6146\">Flamboyant Athlete</a>",
+  "name": "Лихой прыжок",
+  "html": "Вы грациозно отталкиваетесь от земли и наносите мощный решающий удар. Совершите <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2298\" href=\"https://pf2.ru/actions/leap\">Прыжок</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2377\" href=\"https://pf2.ru/actions/high jump\">Прыжок в высоту</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2378\" href=\"https://pf2.ru/actions/long jump\">Прыжок в длину</a> и один решающий удар за одно действие в любой момент прыжка. Решающий удар не может включать в себя другое перемещение (например, нельзя применить так Решающий удар в движении). Немедленно после решающего удара вы падаете на землю, если находились в воздухе, даже если не достигли максимальной дистанции прыжка. Если высота падения не превышает высоты прыжка, вы не получаете урона и приземляетесь на ноги. Совершая <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2377\" href=\"https://pf2.ru/actions/high jump\">Прыжок в высоту</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2378\" href=\"https://pf2.ru/actions/long jump\">Прыжок в длину</a> во время Лихого прыжка, определите его СЛ, пользуясь СЛ <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2378\" href=\"https://pf2.ru/actions/long jump\">Прыжка в длину</a>, и увеличьте максимальное расстояние до удвоенного значения вашей скорости.",
+  "prereqText": "Эпатажный атлет",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6146\" href=\"https://pf2.ru/feats/flamboyant athlete\">Эпатажный атлет</a>",
   "fields": {
-   "Requirements": "You are capable of using a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=322\">finisher</a>."
+   "Требования": "вы можете применить <span class=\"rhombus-wrap\">"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6172",
-  "source": "Player Core 2 pg. 168",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/flamboyant%20leap",
+  "source": "Основная книга игрока 2"
  },
  "feat-6173": {
-  "name": "Impossible Riposte",
-  "html": "<p>Your ripostes can deflect attacks back at their source. You can use Opportune Riposte with a trigger of “A foe outside of your reach critically fails an attack roll against you” in addition to its usual trigger. When you use Opportune Riposte with this new trigger against a ranged attack, your Strike deflects some of the triggering effect back toward its source. Compare the result of your attack roll to the AC of the triggering foe. On a hit, you deal the normal amount of damage for your Strike, but the damage type changes to that of the triggering attack. For instance, if you used Opportune Riposte to deflect a <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1450\"><i>blazing bolt</i></a>, your Strike would deal fire damage instead of its normal damage type.</p>",
-  "prereqText": "Opportune Riposte",
-  "prereqHtml": "Opportune Riposte",
+  "name": "Невероятная контратака",
+  "html": "Вы способны отражать атаки противников прямо в них самих. Теперь вы можете использовать Своевременную контратаку, если враг вне вашей зоны досягаемости критически проваливает проверку атаки по вам (в дополнение к обычному условию). Когда вы используете Своевременную контратаку в соответствии с новым условием против дистанционной атаки, ваш Удар частично отражает её обратно во врага. Сравните результат проверки атаки с КБ спровоцировавшего врага. При попадании вы наносите обычный урон вашего Удара, однако его тип урона меняется на тип урона спровоцировавшей атаки. Например, если вы использовали Своевременную контратаку, чтобы отразить <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1450\" href=\"https://pf2.ru/spells/blazing bolt\">всполох пламени</a>, ваш Удар нанесёт не обычный урон, а урон огнём.",
+  "prereqText": "своевременная контратака",
+  "prereqHtml": "своевременная контратака",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6173",
-  "source": "Player Core 2 pg. 169",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/impossible%20riposte",
+  "source": "Основная книга игрока 2"
  },
  "feat-6174": {
-  "name": "Perfect Finisher",
-  "html": "<p>You focus your panache into an impeccable assault. Make a Strike, rolling the attack roll twice and using the better result.</p>",
+  "name": "Идеальный решающий удар",
+  "html": "Вы наносите безупречный удар в кураже. Нанесите Удар, при этом совершите проверку атаки дважды и выберите лучший результат.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "finisher",
-    "name": "Finisher"
+    "name": "Решающий удар"
    },
    {
     "slug": "fortune",
-    "name": "Fortune"
+    "name": "Удача"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6174",
-  "source": "Player Core 2 pg. 169",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/perfect%20finisher",
+  "source": "Основная книга игрока 2"
  },
  "feat-6175": {
-  "name": "Deadly Grace",
-  "html": "<p>Your graceful attacks are especially powerful. When you score a critical hit with an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=526\">agile</a> or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=602\">finesse</a> melee weapon that has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=570\">deadly</a> trait, you double the number of dice from that trait. When you wield an agile or finesse melee weapon that doesn't have the deadly trait, it gains the deadly d8 trait instead.</p>",
+  "name": "Смертоносная грация",
+  "html": "Ваши грациозные атаки невероятно сильны. Когда вы наносите критический удар <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/526\" href=\"https://pf2.ru/traits/agile\">быстрым</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/602\" href=\"https://pf2.ru/traits/finesse\">фехтовальным</a> оружием ближнего боя с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/570\" href=\"https://pf2.ru/traits/deadly\">«смертоносное»</a>, вы удваиваете количество костей урона от этого дескриптора. Когда вы используете быстрое или фехтовальное оружие ближнего боя без дескриптора <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/570\" href=\"https://pf2.ru/traits/deadly\">«смертоносное»</a>, оно получает дескриптор «смертоносное d8».",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6175",
-  "source": "Player Core 2 pg. 169",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/deadly%20grace",
+  "source": "Основная книга игрока 2"
  },
  "feat-6176": {
-  "name": "Felicitous Riposte",
-  "html": "<p>You take advantage of your foe's openings with uncanny odds. When you make an Opportune Riposte, roll twice on the attack roll and take the better result.</p>",
+  "name": "Блестящая контратака",
+  "html": "Вы используете любую уязвимость в обороне врага с невероятной точностью. Когда вы применяете Своевременную контратаку, совершите проверку атаки дважды и выберите лучший результат.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "fortune",
-    "name": "Fortune"
+    "name": "Удача"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6176",
-  "source": "Player Core 2 pg. 169",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/felicitous%20riposte",
+  "source": "Основная книга игрока 2"
  },
  "feat-6177": {
-  "name": "Revitalizing Finisher",
-  "html": "<p>Your swagger instills confidence in you and your allies. Make a Strike. On a hit, you and all allies within 30 feet gain temporary Hit Points equal to half your level.</p><p><b>Failure</b> You gain temporary Hit Points equal to half your level.</p>",
+  "name": "Бодрящий решающий удар",
+  "html": "СОРВИГОЛОВА Ваша похвальба вселяет уверенность как в вас самих, так и в ваших товарищей. Совершите Удар. При попадании вы и ваши союзники в пределах 30 футов получаете временные ПЗ в количестве, равном половине вашего уровня.\n<br>\n<b>Провал:</b> вы получаете временные ПЗ в количестве, равном половине вашего уровня.\n<i>Прим. ред.: в оригинальных правилах не указана длительность ПЗ.\nМы предлагаем использовать стандартную в таких случаях длительность «до начала вашего следующего хода». </i>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "finisher",
-    "name": "Finisher"
+    "name": "Решающий удар"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6177",
-  "source": "Player Core 2 pg. 169",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/revitalizing%20finisher",
+  "source": "Основная книга игрока 2"
  },
  "feat-6178": {
-  "name": "Incredible Luck",
-  "html": "<p>You always seem to bounce back from the worst. When you use Charmed Life, roll the save twice (including the +2 circumstance bonus from Charmed Life) and use the better result.</p>",
-  "prereqText": "Charmed Life",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=6138\">Charmed Life</a>",
+  "name": "Невероятная удача",
+  "html": "Вы всегда выходите сухим из воды. Когда вы используете черту Любимчик жизни, пройдите испытание дважды и выберите лучший результат (учитывая ситуативный бонус +2 от Любимчика жизни).",
+  "prereqText": "Любимчик жизни",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6138\" href=\"https://pf2.ru/feats/charmed life\">Любимчик жизни</a>",
   "fields": {},
   "traits": [
    {
     "slug": "fortune",
-    "name": "Fortune"
+    "name": "Удача"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6178",
-  "source": "Player Core 2 pg. 169",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/incredible%20luck",
+  "source": "Основная книга игрока 2"
  },
  "feat-6179": {
-  "name": "Lethal Finisher",
-  "html": "<p>You stab your foe in a vital organ, possibly killing them outright. Make a Strike. On a success, you forego your precise strike damage from the finisher. Instead, your target takes additional precision damage based on a Fortitude save against your class DC. If your Strike was a critical hit, the target's saving throw outcome is one degree worse.</p><p><b>Critical Success</b> You deal 6 precision damage.</p><p><b>Success</b> You deal 6d6 precision damage.</p><p><b>Failure</b> You deal 12d6 precision damage.</p><p><b>Critical Failure</b> You deal 18d6 precision damage.</p>",
-  "prereqText": "precise strike 6d6",
-  "prereqHtml": "precise strike 6d6",
+  "name": "Смертоносный решающий удар",
+  "html": "Вы разите врага в жизненно важный орган, отчего тот может немедленно умереть. Совершите Удар. При успехе вы не наносите урон точного удара от решающего удара. Вместо этого цель получает дополнительный урон за точность, зависящий от испытания Стойкости против вашей классовой СЛ. Если ваш Удар был критическим, степень успешности испытания цели считается на одну ступень хуже.\n<br>\n<b>Критический успех:</b> вы наносите 6 урона за точность.\n<br>\n<b>Успех:</b> вы наносите 6d6 урона за точность.\n<br>\n<b>Провал:</b> вы наносите 12d6 урона за точность.\n<br>\n<b>Критический провал:</b> вы наносите 18d6 урона за точность.",
+  "prereqText": "точный удар 6d6",
+  "prereqHtml": "точный удар 6d6",
   "fields": {},
   "traits": [
    {
-    "slug": "death",
-    "name": "Death"
+    "slug": "finisher",
+    "name": "Решающий удар"
    },
    {
-    "slug": "finisher",
-    "name": "Finisher"
+    "slug": "death",
+    "name": "Смерть"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6179",
-  "source": "Player Core 2 pg. 169",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/lethal%20finisher",
+  "source": "Основная книга игрока 2"
  },
  "feat-6180": {
-  "name": "Parry and Riposte",
-  "html": "<p>Your parries and finishers allow you to riposte with the slightest provocation. You can use Opportune Riposte against an enemy who fails at a Strike against you (not just critically fails), provided you have both damaged that creature with a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=802\">finisher</a> on your last turn and currently have a circumstance bonus to AC from the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=667\">parry</a> weapon trait, or <a href=\"https://2e.aonprd.com/Feats.aspx?ID=6128\">Extravagant Parry</a>.</p>",
-  "prereqText": "Opportune Riposte",
-  "prereqHtml": "Opportune Riposte",
+  "name": "Парирование и контратака",
+  "html": "Вы способны парировать и тут же наносить решающие удары. Вы можете использовать Своевременную контратаку при провале Удара врага по вам (а не только при критическом провале), но только если вы нанесли ему урон <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/802\" href=\"https://pf2.ru/traits/finisher\">решающим ударом</a> в прошлый ход, а в этом ходу обладаете ситуативным бонусом к КБ от <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/667\" href=\"https://pf2.ru/traits/parry\">парирующего</a> оружия или черты <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6128\" href=\"https://pf2.ru/feats/extravagant parry\">Экстравагантное парирование</a>.",
+  "prereqText": "своевременная контратака",
+  "prereqHtml": "своевременная контратака",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6180",
-  "source": "Player Core 2 pg. 169",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/parry%20and%20riposte",
+  "source": "Основная книга игрока 2"
  },
  "feat-6181": {
-  "name": "Illimitable Finisher",
-  "html": "<p>Your strikes flow endlessly. Step and attempt a single one-action <a href=\"https://2e.aonprd.com/Traits.aspx?ID=802\">finisher</a>. This Strike gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=801\">bravado</a> trait, possibly replenishing your panache; if you regain panache, you can immediately attempt another finisher as part of this action, ignoring the restriction of using actions with the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=540\">attack</a> trait after a finisher.</p>",
+  "name": "Безграничный решающий удар",
+  "html": "Граду ваших ударов поистине нет конца. Совершите Шаг, а затем — <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/802\" href=\"https://pf2.ru/traits/finisher\">решающий удар</a> за одно действие. Этот Удар получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/801\" href=\"https://pf2.ru/traits/bravado\">«бравада»</a> и может вернуть потраченный на совершение решающего удара кураж; если вы восполнили кураж, то можете сразу нанести ещё один решающий удар в качестве части того же действия; при этом вы игнорируете ограничение на совершение действий с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/540\" href=\"https://pf2.ru/traits/attack\">«атака»</a> после решающего удара.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "finisher",
-    "name": "Finisher"
+    "name": "Решающий удар"
    },
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6181",
-  "source": "Player Core 2 pg. 169",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/illimitable%20finisher",
+  "source": "Основная книга игрока 2"
  },
  "feat-6182": {
-  "name": "Inexhaustible Countermoves",
-  "html": "<p>At the start of each enemy's turn, you gain an extra reaction you can use only during that turn to perform an <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2819\">Opportune Riposte</a>, or a <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5832\">Reactive Strike</a> if you have that reaction.</p>",
+  "name": "Неисчерпаемые контрманёвры",
+  "html": "В начале каждого хода врага вы получаете дополнительное ответное действие, которое можете использовать только в этот ход и только для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2819\" href=\"https://pf2.ru/actions/opportune riposte\">Своевременной контратаки</a> или <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5832\" href=\"https://pf2.ru/feats/reactive strike\">Внеочередной атаки</a> (если у вас есть это ответное действие).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6182",
-  "source": "Player Core 2 pg. 169",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/inexhaustible%20countermoves",
+  "source": "Основная книга игрока 2"
  },
  "feat-6183": {
-  "name": "Panache Paragon",
-  "html": "<p>You find opportunities to perform stylish feats in the moments between others' heartbeats and eye blinks. You are permanently <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=89\">quickened</a>. You can use the extra action only to perform a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=801\">bravado</a> action.</p>",
+  "name": "Эталон куража",
+  "html": "Другие не успевают и глазом моргнуть, как вы совершаете стильный акробатический трюк. Вы постоянно получаете <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/89\" href=\"https://pf2.ru/conditions/quickened\">ускорение</a>, но дополнительное действие можете использовать только для действий с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/801\" href=\"https://pf2.ru/traits/bravado\">«бравада»</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6183",
-  "source": "Player Core 2 pg. 169",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/panache%20paragon",
+  "source": "Основная книга игрока 2"
  },
  "feat-2757": {
   "name": "Vivacious Afterimage",

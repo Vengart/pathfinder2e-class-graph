@@ -1,0 +1,1584 @@
+{
+ "source": "https://pf2.ru/classes/bard",
+ "fetchedAt": "2026-12-15T02:28:15.969Z",
+ "feats": {
+  "Bardic Lore": {
+   "name": "Знание барда",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Вы стараетесь быть в курсе всего на свете. Вы изучаете Знание барда — особый навык Знания, который можно применять, только чтобы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2367\" href=\"https://pf2.ru/actions/recall knowledge\">Вспомнить информацию</a>, зато по абсолютно любой теме. Если вы умелы в Оккультизме на легендарном уровне, ваш уровень умения для Знания барда повышается до экспертного, но его нельзя увеличить никаким иным образом.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--bardmuse\" data-key=\"bardmuse/5\" href=\"https://pf2.ru/bardmuses/enigma\">энигма</a>",
+   "prereqText": "энигма",
+   "fields": {},
+   "url": "https://pf2.ru/feats/bardic%20lore",
+   "source": "Основная книга игрока"
+  },
+  "Hymn of Healing": {
+   "name": "Гимн исцеления",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Вы изучаете заклинание-композицию <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1768\" href=\"https://pf2.ru/spells/hymn of healing\">гимн исцеления</a>, которое наделяет вашу музыку глубокими мотивами, помогающими вашим союзникам исцелить раны.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/hymn%20of%20healing",
+   "source": "Основная книга игрока"
+  },
+  "Lingering Composition": {
+   "name": "Продолжительная композиция",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Вы добавляете в композицию пару эффектных элементов, чтобы продлить её действие. Вы изучаете фокальное заклинание <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1769\" href=\"https://pf2.ru/spells/lingering composition\">продолжительная композиция</a>.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--bardmuse\" data-key=\"bardmuse/6\" href=\"https://pf2.ru/bardmuses/maestro\">маэстро</a>",
+   "prereqText": "маэстро",
+   "fields": {},
+   "url": "https://pf2.ru/feats/lingering%20composition",
+   "source": "Основная книга игрока"
+  },
+  "Martial Performance": {
+   "name": "Боевое исполнение",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Муза научила вас обращаться с более широким набором оружия в сравнении с прочими бардами. Благодаря этому вы можете с лёгкостью выступать в бою, даже если в руках у вас громоздкие инструменты. Когда у вас активен фокус-композиция <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1763\" href=\"https://pf2.ru/spells/courageous anthem\">песнь отваги</a> и вы наносите врагу урон <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Ударом</a>, длительность этого заклинания увеличивается на 1 раунд (не более одного раза для каждого сотворения этого фокуса).<br>\nЕсли у вас есть фокусы-композиции <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1773\" href=\"https://pf2.ru/spells/rallying anthem\">песнь защиты</a> или <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1775\" href=\"https://pf2.ru/spells/song of strength\">песнь силы</a>, вы также можете применить данный эффект к этим фокусам.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--bardmuse\" data-key=\"bardmuse/8\" href=\"https://pf2.ru/bardmuses/warrior\">воитель</a>",
+   "prereqText": "воитель",
+   "fields": {},
+   "url": "https://pf2.ru/feats/martial%20performance",
+   "source": "Основная книга игрока"
+  },
+  "Reach Spell": {
+   "name": "Дальнее заклинание",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    },
+    {
+     "slug": "witch",
+     "name": "Ведьма"
+    },
+    {
+     "slug": "wizard",
+     "name": "Волшебник"
+    },
+    {
+     "slug": "druid",
+     "name": "Друид"
+    },
+    {
+     "slug": "cleric",
+     "name": "Жрец"
+    },
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "spellshape",
+     "name": "Метамагия"
+    },
+    {
+     "slug": "oracle",
+     "name": "Оракул"
+    },
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Вы можете увеличить дистанцию своих заклинаний. Если вашим следующим действием будет <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">Сотворение заклинания</a>, у которого есть дистанция, его дистанция увеличится на 30 футов. Увеличение дистанции заклинания происходит согласно обычным правилам: для заклинания с дистанцией «касание» она увеличится до 30 футов.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/reach%20spell",
+   "source": "Основная книга игрока"
+  },
+  "Versatile Performance": {
+   "name": "Разносторонний исполнитель",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Вы можете положиться не на навыки общения, а на производимое вашими выступлениями впечатление. Вы можете использовать Исполнение для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2392\" href=\"https://pf2.ru/actions/make an impression\">Улучшения впечатления</a> вместо Дипломатии, а также для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2395\" href=\"https://pf2.ru/actions/demoralize\">Деморализации</a> вместо Запугивания. Вы также можете применять Исполнение (лицедейство) для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2388\" href=\"https://pf2.ru/actions/impersonate\">Маскировки</a> вместо Обмана.<br>\nБолее того, вы можете использовать свой уровень умения в Исполнении, чтобы брать черты навыков, в критериях которых указан соответствующий уровень умения в Дипломатии, Запугивании или Обмане.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--bardmuse\" data-key=\"bardmuse/7\" href=\"https://pf2.ru/bardmuses/polymath\">эрудит</a>",
+   "prereqText": "эрудит",
+   "fields": {},
+   "url": "https://pf2.ru/feats/versatile%20performance",
+   "source": "Основная книга игрока"
+  },
+  "Well-Versed": {
+   "name": "Осведомлённость барда",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Вы устойчивы к чужому влиянию. Вы получаете ситуативный бонус+1 к испытаниям против эффектов с дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/541\" href=\"https://pf2.ru/traits/auditory\">слух</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/629\" href=\"https://pf2.ru/traits/illusion\">иллюзия</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/642\" href=\"https://pf2.ru/traits/linguistic\">язык</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/697\" href=\"https://pf2.ru/traits/sonic\">звук</a>, и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/727\" href=\"https://pf2.ru/traits/visual\">зрение</a>.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/well-versed",
+   "source": "Основная книга игрока"
+  },
+  "Zoophonic Communication": {
+   "name": "Зоофоническая коммуникация",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Проводимые вами исследования расширили ваши возможности в общении и ведении переговоров с животным миром. Вы можете использовать Исполнение для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2393\" href=\"https://pf2.ru/actions/request\">Просьб</a> к животным вместо Дипломатии. При этом считается, что вы говорите на одном языке, хотя это не даёт вам возможности понимать ответы животных. Кроме того, вы можете использовать Исполнение для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2400\" href=\"https://pf2.ru/actions/command an animal\">Команды животному</a> вместо Природы .",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--bardmuse\" data-key=\"bardmuse/9\" href=\"https://pf2.ru/bardmuses/zoophonia\">зоофония</a>",
+   "prereqText": "зоофония",
+   "fields": {},
+   "url": "https://pf2.ru/feats/zoophonic%20communication",
+   "source": "Рёв дикой природы"
+  },
+  "Bestial Snarling": {
+   "name": "Звериное рычание",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    },
+    {
+     "slug": "mental",
+     "name": "Ментальный"
+    },
+    {
+     "slug": "auditory",
+     "name": "Слух"
+    },
+    {
+     "slug": "fear",
+     "name": "Ужас"
+    },
+    {
+     "slug": "emotion",
+     "name": "Эмоции"
+    }
+   ],
+   "html": "Вы можете передать едва уловимую угрозу низким рычанием или хищным гулом. Пройдите проверку Природы или Исполнения и сравните её со СЛ Воли каждого врага, находящегося рядом с вами. Если у вас есть <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/653\" href=\"https://pf2.ru/traits/minion\">подручное</a> животное, например, верный зверь или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/706\" href=\"https://pf2.ru/traits/summoned\">призванное</a> животное, вы также можете сравнить результат проверки навыка со СЛ Воли каждого врага, находящегося рядом с этим животным. Каждое существо, для которого проверка дала успех, получает состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/76\" href=\"https://pf2.ru/conditions/frightened\">испуг 1</a> (или испуг 2, если цель — <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/531\" href=\"https://pf2.ru/traits/animal\">животное</a>). Независимо от результата, каждая цель становится временно невосприимчивой к вашему Звериному рычанию на 10 минут.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--bardmuse\" data-key=\"bardmuse/9\" href=\"https://pf2.ru/bardmuses/zoophonia\">зоофония</a>",
+   "prereqText": "зоофония",
+   "fields": {},
+   "url": "https://pf2.ru/feats/bestial%20snarling",
+   "source": "Рёв дикой природы"
+  },
+  "Cantrip Expansion": {
+   "name": "Дополнительные фокусы",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    },
+    {
+     "slug": "witch",
+     "name": "Ведьма"
+    },
+    {
+     "slug": "wizard",
+     "name": "Волшебник"
+    },
+    {
+     "slug": "cleric",
+     "name": "Жрец"
+    },
+    {
+     "slug": "oracle",
+     "name": "Оракул"
+    },
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Ваши исследования позволили расширить арсенал простых заклинаний. <br>\n<b>Заклинатели, подготавливающие заклинания (Жрец, Волшебник, итд.):</b> каждый день вы можете подготавливать два дополнительных фокуса.<br>\n<b>Спонтанные заклинатели (Бард, Чародей, итд.):</b> добавьте два дополнительных фокуса из своего списка заклинаний в свой репертуар.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/cantrip%20expansion",
+   "source": "Основная книга игрока"
+  },
+  "Directed Audience": {
+   "name": "Охват публики",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Вы можете управлять областью ваших композиций. Когда вы творите заклинание-<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/559\" href=\"https://pf2.ru/traits/composition\">композицию</a> с областью в виде <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2387\" href=\"https://pf2.ru/rules/emanation?rule=2387\">эманации</a>, вы можете вместо этого выбрать областью конус размером на 10 футов больше (но не более удвоенной начальной области). Например, вы можете выбрать 40-футовый конус вместо 30-футовой эманации. Однако 5-футовая эманация может стать только 10-футовым конусом.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/directed%20audience",
+   "source": "Основная книга игрока"
+  },
+  "Emotional Push": {
+   "name": "Эмоциональная дестабилизация",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    },
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    }
+   ],
+   "html": "Вы готовы воспользоваться сменой эмоционального состояния врага. Цель <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнута врасплох</a> для вашей следующей атаки до конца вашего следующего хода.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Условие": "враг, о котором вы осведомлены, проваливает испытание против заклинания с дескриптором «эмоции»"
+   },
+   "url": "https://pf2.ru/feats/emotional%20push",
+   "source": "Основная книга игрока"
+  },
+  "Esoteric Polymath": {
+   "name": "Эзотерическая эрудиция",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Вы обзавелись книгой оккультных заклинаний, аналогичной книге заклинаний <a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/39\" href=\"https://pf2.ru/classes/wizard?tab=details\">волшебника</a>. Вы можете использовать содержащиеся в книге заклинания, чтобы дополнить ими свой репертуар заклинаний. Вы бесплатно добавляете в книгу все заклинания из своего репертуара. Вы можете использовать Оккультизм для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2366\" href=\"https://pf2.ru/actions/learn a spell\">Изучения заклинания</a> и добавлять их в свою книгу, заплатив соответствующую стоимость.<br>\nВо время ежедневной подготовки вы выбираете одно любое заклинание из своей книги оккультных заклинаний. Если оно уже есть в вашем репертуаре заклинаний, в этот день оно считается дополнительным фирменным заклинанием. Если его в вашем репертуаре нет, то до следующей вашей ежедневной подготовки считается, что оно в вашем репертуаре.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--bardmuse\" data-key=\"bardmuse/7\" href=\"https://pf2.ru/bardmuses/polymath\">эрудит</a>",
+   "prereqText": "эрудит",
+   "fields": {},
+   "url": "https://pf2.ru/feats/esoteric%20polymath",
+   "source": "Основная книга игрока"
+  },
+  "Loremaster's Etude": {
+   "name": "Этюд хранителя знаний",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    },
+    {
+     "slug": "fortune",
+     "name": "Удача"
+    }
+   ],
+   "html": "Вы магическим образом подпитываете воспоминания, делая их чётче. Вы изучаете заклинание-композицию <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1770\" href=\"https://pf2.ru/spells/loremaster's etude\">этюд хранителя знаний</a>.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--bardmuse\" data-key=\"bardmuse/5\" href=\"https://pf2.ru/bardmuses/enigma\">энигма</a>",
+   "prereqText": "энигма",
+   "fields": {
+    "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/65\" href=\"https://pf2.ru/archetypes/loremaster\">Хранитель знаний</a>"
+   },
+   "url": "https://pf2.ru/feats/loremaster's%20etude",
+   "source": "Основная книга игрока"
+  },
+  "Multifarious Muse": {
+   "name": "Многогранная муза",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Ваша муза не ограничивает себя каким-то конкретным занятием. Выберите тип музы, отличающийся от вашей. Вы получаете черту 1 уровня, в критериях которой эта муза, и ваша муза теперь дополнительно считается и музой выбранного типа, что позволяет брать черты, в критериях которых указан новый тип музы. Прочих эффектов выбранной музы вы не получаете.<br>\n<b>Примечание:</b> эту черту можно брать несколько раз, каждый раз выбирая новый тип музы, отличающийся от вашей.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/multifarious%20muse",
+   "source": "Основная книга игрока"
+  },
+  "Song of Strength": {
+   "name": "Песнь силы",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Ваши выступления пробуждают силу в ваших союзниках. Вы изучаете фокус-композицию <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1775\" href=\"https://pf2.ru/spells/song of strength\">песнь силы</a>.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--bardmuse\" data-key=\"bardmuse/8\" href=\"https://pf2.ru/bardmuses/warrior\">воитель</a>",
+   "prereqText": "воитель",
+   "fields": {},
+   "url": "https://pf2.ru/feats/song%20of%20strength",
+   "source": "Основная книга игрока"
+  },
+  "Uplifting Overture": {
+   "name": "Песнь мастерства",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Вы изучаете фокус-композицию <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1779\" href=\"https://pf2.ru/spells/uplifting overture\">песнь мастерства</a>, усиливающий способности союзников.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--bardmuse\" data-key=\"bardmuse/6\" href=\"https://pf2.ru/bardmuses/maestro\">маэстро</a>",
+   "prereqText": "маэстро",
+   "fields": {},
+   "url": "https://pf2.ru/feats/uplifting%20overture",
+   "source": "Основная книга игрока"
+  },
+  "Combat Reading": {
+   "name": "Предугадывание в бою",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    },
+    {
+     "slug": "secret",
+     "name": "Тайна"
+    }
+   ],
+   "html": "Вы используете психологические трюки и чтение ауры, чтобы раскрыть силы и слабости своего врага. Ведущий совершает за вас тайную проверку Оккультизма против СЛ Обмана или Скрытности (в зависимости от того, что выше) выбранного вами врага, который должен участвовать в бою и не считаться для вас <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/79\" href=\"https://pf2.ru/conditions/hidden\">спрятанным</a>, <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/62\" href=\"https://pf2.ru/conditions/concealed\">плохо видимым</a> или <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/96\" href=\"https://pf2.ru/conditions/undetected\">необнаруженным</a>. Ведущий также может наложить штраф на эту проверку в зависимости от расстояния до вашей цели. После этого противник временно невосприимчив к этой вашей способности на 1 день.\n<br>\n<b>Критический успех:</b> ведущий сообщает вам два факта о противнике на свой выбор: наиболее серьёзную уязвимость, самый низкий модификатор испытаний, одну из невосприимчивостей, наибольшую из устойчивостей. В случае равных значений параметров ведущий случайным образом выбирает один из них.\n<br>\n<b>Успех:</b> ведущий сообщает вам один факт о противнике на свой выбор из приведённого выше списка.\n<br>\n<b>Критический провал:</b> ведущий даёт вам ложную информацию (которую придумывает самостоятельно).",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/combat%20reading",
+   "source": "Основная книга игрока"
+  },
+  "Courageous Advance": {
+   "name": "Отважное продвижение",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    },
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "spellshape",
+     "name": "Метамагия"
+    },
+    {
+     "slug": "auditory",
+     "name": "Слух"
+    }
+   ],
+   "html": "Бодрым кличем вы побуждаете союзника продвигаться вперёд. Если вашим следующим действием будет сотворение фокуса-композиции <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1763\" href=\"https://pf2.ru/spells/courageous anthem\">песнь отваги</a>, то один союзник, который получит бонус\nсостояния от заклинания, может немедленно использовать ответное действие, чтобы совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2305\" href=\"https://pf2.ru/actions/stride\">Перемещение</a>.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--bardmuse\" data-key=\"bardmuse/8\" href=\"https://pf2.ru/bardmuses/warrior\">воитель</a>",
+   "prereqText": "воитель",
+   "fields": {},
+   "url": "https://pf2.ru/feats/courageous%20advance",
+   "source": "Основная книга игрока"
+  },
+  "In Tune": {
+   "name": "В лад",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    },
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "spellshape",
+     "name": "Метамагия"
+    }
+   ],
+   "html": "Используя своё великое мастерство, вы настраиваетесь на другого, наделяя его толикой своего навыка, как если бы кто угодно мог бы это сделать. Если вашим следующим действием будет сотворение заклинания-композиции с областью в виде <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2387\" href=\"https://pf2.ru/rules/emanation?rule=2387\">эманации</a>, область распространяется от выбранного вами согласного союзника в пределах 60 футов, а не от вас.<br>\nЕсли у вас есть черта <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4581\" href=\"https://pf2.ru/feats/directed audience\">Охват публики</a>, конус также может исходить от вашего союзника.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--bardmuse\" data-key=\"bardmuse/6\" href=\"https://pf2.ru/bardmuses/maestro\">маэстро</a>",
+   "prereqText": "маэстро",
+   "fields": {},
+   "url": "https://pf2.ru/feats/in%20tune",
+   "source": "Основная книга игрока"
+  },
+  "Melodious Spell": {
+   "name": "Мелодичное заклинание",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    },
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "spellshape",
+     "name": "Метамагия"
+    }
+   ],
+   "html": "Вы незаметно вплетаете заклинание в своё выступление. Если вашим следующим действием будет <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">Сотворение заклинания</a>, это заклинание получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/522\" href=\"https://pf2.ru/traits/subtle\">«незаметное»</a> (вы скрываете сияющие руны, волшебные искры и прочие явные признаки, указывающие на использование магии). Этот дескриптор маскирует только действия по сотворению заклинания и их проявления, а не сами эффекты заклинания, поэтому наблюдающие смогут увидеть, как вы выпускаете луч или растворяетесь в воздухе.<br>\nВ качестве части применения этой черты вы можете совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2387\" href=\"https://pf2.ru/actions/create a diversion\">отвлекающий манёвр</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2395\" href=\"https://pf2.ru/actions/demoralize\">Деморализацию</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2401\" href=\"https://pf2.ru/actions/perform\">Выступление</a>, или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2393\" href=\"https://pf2.ru/actions/request\">Просьбу</a>. В этом случае творимое заклинание должно обладать дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/541\" href=\"https://pf2.ru/traits/auditory\">слух</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/590\" href=\"https://pf2.ru/traits/emotion\">эмоции</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/697\" href=\"https://pf2.ru/traits/sonic\">звук</a>, или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/727\" href=\"https://pf2.ru/traits/visual\">зрение</a>, чтобы получить дескриптор «незаметное».",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/melodious%20spell",
+   "source": "Основная книга игрока"
+  },
+  "Rallying Anthem": {
+   "name": "Песнь защиты",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Вы изучаете фокус-композицию <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1773\" href=\"https://pf2.ru/spells/rallying anthem\">песнь защиты</a>, защищающий вас и ваших союзников.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/rallying%20anthem",
+   "source": "Основная книга игрока"
+  },
+  "Ritual Researcher": {
+   "name": "Исследователь ритуалов",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Тщательное изучение искусства ритуалов позволило вам лучше претворять их в жизнь. Вы получаете ситуативный бонус+2 ко всем вашим основным и вспомогательным проверкам в качестве части сотворения ритуала.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--bardmuse\" data-key=\"bardmuse/5\" href=\"https://pf2.ru/bardmuses/enigma\">энигма</a>; Экспертный Оккультизм",
+   "prereqText": "энигма; Экспертный Оккультизм",
+   "fields": {},
+   "url": "https://pf2.ru/feats/ritual%20researcher",
+   "source": "Основная книга игрока"
+  },
+  "Triple Time": {
+   "name": "Три четверти",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Вы изучаете фокус-композицию <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1778\" href=\"https://pf2.ru/spells/triple time\">три четверти</a>, ускоряющий вас и ваших союзников на 1 раунд.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/triple%20time",
+   "source": "Основная книга игрока"
+  },
+  "Versatile Signature": {
+   "name": "Фирменная вариация",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Большинство бардов славится фирменными выступлениями и заклинаниями, но ваш репертуар постоянно меняется. Во время ежедневной подготовки вы можете сменить одно из своих фирменных заклинаний на другое заклинание того же круга из вашего репертуара.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--bardmuse\" data-key=\"bardmuse/7\" href=\"https://pf2.ru/bardmuses/polymath\">эрудит</a>",
+   "prereqText": "эрудит",
+   "fields": {},
+   "url": "https://pf2.ru/feats/versatile%20signature",
+   "source": "Основная книга игрока"
+  },
+  "Zoophonic Composition": {
+   "name": "Зоофоническая композиция",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Когда приходит вдохновение, вы можете вплетать в свои композиции послания для животных. Вы используете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддержание</a> для заклинания <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1694\" href=\"https://pf2.ru/spells/summon animal\">призыв животного</a> или действия <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2400\" href=\"https://pf2.ru/actions/command an animal\">Команда животному</a>.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--bardmuse\" data-key=\"bardmuse/9\" href=\"https://pf2.ru/bardmuses/zoophonia\">зоофония</a>",
+   "prereqText": "зоофония",
+   "fields": {
+    "Частота": "1 в день",
+    "Требования": "вашим последним действием было <span class=\"rhombus-wrap\">"
+   },
+   "url": "https://pf2.ru/feats/zoophonic%20composition",
+   "source": "Рёв дикой природы"
+  },
+  "Assured Knowledge": {
+   "name": "Точное знание",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    },
+    {
+     "slug": "fortune",
+     "name": "Удача"
+    }
+   ],
+   "html": "Вы уверены, что легко можете добыть любые сведения. Когда вы совершаете попытку <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2367\" href=\"https://pf2.ru/actions/recall knowledge\">Вспомнить информацию</a> с помощью любого навыка (включая <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4573\" href=\"https://pf2.ru/feats/bardic lore\">Знание барда</a>), вы можете отказаться от проверки этого навыка, чтобы получить результат 10 + бонус умения в навыке (остальные бонусы, штрафы и модификаторы не применяются).<br>\nЕсли вы эксперт в навыке, то автоматически соответствуете критериям черты <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5122\" href=\"https://pf2.ru/feats/automatic knowledge\">Заученные знания</a> для этого навыка, даже если у вас нет черты <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5121\" href=\"https://pf2.ru/feats/assurance\">Уверенность</a> для этого навыка.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--bardmuse\" data-key=\"bardmuse/5\" href=\"https://pf2.ru/bardmuses/enigma\">энигма</a>",
+   "prereqText": "энигма",
+   "fields": {
+    "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/65\" href=\"https://pf2.ru/archetypes/loremaster\">Хранитель знаний</a>"
+   },
+   "url": "https://pf2.ru/feats/assured%20knowledge",
+   "source": "Основная книга игрока"
+  },
+  "Defensive Coordination": {
+   "name": "Координация в защите",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    },
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "spellshape",
+     "name": "Метамагия"
+    },
+    {
+     "slug": "auditory",
+     "name": "Слух"
+    }
+   ],
+   "html": "Подобно героям древности, вступившим в неравную битву, вы\nи ваши союзники готовы доблестно держать оборону. Если вашим\nследующим действием будет сотворение фокуса-композиции <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1773\" href=\"https://pf2.ru/spells/rallying anthem\">песнь защиты</a>, вы можете совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2316\" href=\"https://pf2.ru/actions/raise a shield\">Поднятие щита</a>, а один союзник, который получит бонус состояния от заклинания, может немедленно использовать ответное действие, чтобы совершить Поднятие щита.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--bardmuse\" data-key=\"bardmuse/8\" href=\"https://pf2.ru/bardmuses/warrior\">воитель</a>; <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4592\" href=\"https://pf2.ru/feats/rallying anthem\">Песнь защиты</a>",
+   "prereqText": "воитель; Песнь защиты",
+   "fields": {},
+   "url": "https://pf2.ru/feats/defensive%20coordination",
+   "source": "Основная книга игрока"
+  },
+  "Dirge of Doom": {
+   "name": "Погребальная песнь",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Вы изучаете фокус-композицию <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1764\" href=\"https://pf2.ru/spells/dirge of doom\">погребальная песнь</a>, вселяющий страх в сердца врагов.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/dirge%20of%20doom",
+   "source": "Основная книга игрока"
+  },
+  "Educate Allies": {
+   "name": "Просвещение союзников",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    },
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    }
+   ],
+   "html": "Вы слегка меняете свойства заклинания-<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/559\" href=\"https://pf2.ru/traits/composition\">композиции</a>, чтобы дать союзникам познания об обороне. Все союзники под действием вашего заклинания-композиции получают ваш ситуативный бонус +1 за <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4579\" href=\"https://pf2.ru/feats/well-versed\">Осведомлённость барда</a> до начала вашего следующего хода. Просвещая союзников, вы также улучшаете собственные навыки: ваш собственный ситуативный бонус за Осведомлённость барда увеличивается до +2 до начала вашего следующего хода.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4579\" href=\"https://pf2.ru/feats/well-versed\">Осведомлённость барда</a>",
+   "prereqText": "Осведомлённость барда",
+   "fields": {
+    "Условие": "союзник, получающий преимущество от одного из ваших заклинаний-композиций, подвергается эффекту с дескриптором «звук», «зрение», «иллюзия», «слух» или «язык»"
+   },
+   "url": "https://pf2.ru/feats/educate%20allies",
+   "source": "Основная книга игрока"
+  },
+  "Harmonize": {
+   "name": "Гармонизация",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    },
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "manipulate",
+     "name": "Манипуляция"
+    },
+    {
+     "slug": "spellshape",
+     "name": "Метамагия"
+    }
+   ],
+   "html": "Вы можете исполнять сразу несколько композиций одновременно, применяя особые вокальные техники или воспроизводя речь или песню оккультной магией. Если вашим следующим действием будет сотворение <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/559\" href=\"https://pf2.ru/traits/composition\">композиции</a>, она становится гармонизированной. Гармонизированная композиция не завершается при сотворении новой композиции, также после неё вы во время этого же хода можете сотворить другую композицию. Сотворение новой гармонизированной композиции завершает предыдущую.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--bardmuse\" data-key=\"bardmuse/6\" href=\"https://pf2.ru/bardmuses/maestro\">маэстро</a>",
+   "prereqText": "маэстро",
+   "fields": {},
+   "url": "https://pf2.ru/feats/harmonize",
+   "source": "Основная книга игрока"
+  },
+  "Song of Marching": {
+   "name": "Походная песня",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Вы изучаете фокус-композицию <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1774\" href=\"https://pf2.ru/spells/song of marching\">походная песня</a>, который позволяет вам и вашим союзникам с лёгкостью преодолевать большие расстояния.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/song%20of%20marching",
+   "source": "Основная книга игрока"
+  },
+  "Steady Spellcasting": {
+   "name": "Невозмутимый заклинатель",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    },
+    {
+     "slug": "witch",
+     "name": "Ведьма"
+    },
+    {
+     "slug": "wizard",
+     "name": "Волшебник"
+    },
+    {
+     "slug": "druid",
+     "name": "Друид"
+    },
+    {
+     "slug": "cleric",
+     "name": "Жрец"
+    },
+    {
+     "slug": "necromancer",
+     "name": "Некромант"
+    },
+    {
+     "slug": "oracle",
+     "name": "Оракул"
+    },
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Вы редко тратите заклинания впустую. Если ответное действие должно сорвать ваше действие сотворения заклинания, вы совершаете чистую проверку со СЛ 15 и при успехе ваше действие не срывается.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/steady%20spellcasting",
+   "source": "Основная книга игрока"
+  },
+  "Accompany": {
+   "name": "Аккомпанемент",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    },
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "manipulate",
+     "name": "Манипуляция"
+    }
+   ],
+   "html": "С помощью исполнения вы помогаете союзнику и наделяете его заклинание собственной магической энергией. Совершите проверку Исполнения против очень сложной СЛ для уровня союзника (см. «Основную книгу ведущего») и потратьте либо 1 ФП (если спровоцировавшее заклинание — фокальное), либо ячейку заклинания хотя бы на 1 круг выше спровоцировавшего заклинания. При успехе проверки Исполнения заклинание вашего союзника не тратит ФП или ячейку заклинания, которые должно было бы потратить.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Условие": "союзник в пределах 30 футов совершает Сотворение заклинания"
+   },
+   "url": "https://pf2.ru/feats/accompany",
+   "source": "Основная книга игрока"
+  },
+  "Call and Response": {
+   "name": "Респонсорное пение",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    },
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "spellshape",
+     "name": "Метамагия"
+    },
+    {
+     "slug": "auditory",
+     "name": "Слух"
+    }
+   ],
+   "html": "Ваша композиция принимает особую форму: союзники, допевая песнь, продлевают её эффект без вашего участия. Если вашим следующим действием будет сотворение фокуса-композиции длительностью в 1 раунд, он становится зовом. Пока заклинание активно, один союзник под его действием может отозваться на ваш зов в качестве одиночного действия с дескрипторами «концентрация» и «слух», чтобы таким образом увеличить длительность заклинания на 1 раунд. Только один союзник может отозваться на каждый зов, и у ответа на зов союзника нет дополнительных эффектов.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/call%20and%20response",
+   "source": "Основная книга игрока"
+  },
+  "Ears of the Forest": {
+   "name": "Уши леса",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Помимо собственных чувств, вы также внимательно прислушиваетесь к находящимся поблизости существам, чтобы с их помощью исследовать окружающую среду. Если в выбранной области <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2301\" href=\"https://pf2.ru/actions/seek\">Поиска</a>, есть согласные животные, то вы можете воспользоваться их чувствами. Это позволяет вам использовать Поиск с помощью <a class=\"item-link quicklink link--popup item-link--monsterability\" data-key=\"monsterability/74\" href=\"https://pf2.ru/monsterabilities/scent\">нюха</a> и <a class=\"item-link quicklink link--popup item-link--monsterability\" data-key=\"monsterability/82\" href=\"https://pf2.ru/monsterabilities/tremorsense\">виброчувствительности</a> как вспомогательных способов восприятия, как и других способов восприятия, подходящих для животных в этой области, по усмотрению ведущего.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--bardmuse\" data-key=\"bardmuse/9\" href=\"https://pf2.ru/bardmuses/zoophonia\">зоофония</a>",
+   "prereqText": "зоофония",
+   "fields": {},
+   "url": "https://pf2.ru/feats/ears%20of%20the%20forest",
+   "source": "Рёв дикой природы"
+  },
+  "Eclectic Skill": {
+   "name": "Разносторонние навыки",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Благодаря богатому опыту вы разбираетесь во многих навыках. Ваш бонус умения при проверках неизученных навыков равен вашему уровню. Вы можете совершать любые проверки неизученных навыков, даже если они требуют изучения. Если вы умелы в Оккультизме на легендарном уровне, вы можете совершать любые проверки навыков, требующие экспертного уровня умения, даже если навык изученный или неизученный.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--bardmuse\" data-key=\"bardmuse/7\" href=\"https://pf2.ru/bardmuses/polymath\">эрудит</a>; Мастерский Оккультизм",
+   "prereqText": "эрудит; Мастерский Оккультизм",
+   "fields": {},
+   "url": "https://pf2.ru/feats/eclectic%20skill",
+   "source": "Основная книга игрока"
+  },
+  "Fortissimo Composition": {
+   "name": "Воодушевляющая композиция",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Сила ваших песней растёт благодаря влиянию музы. Вы изучаете метамагическое фокальное заклинание <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1766\" href=\"https://pf2.ru/spells/fortissimo composition\">воодушевляющая композиция</a>.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--bardmuse\" data-key=\"bardmuse/6\" href=\"https://pf2.ru/bardmuses/maestro\">маэстро</a>",
+   "prereqText": "маэстро",
+   "fields": {},
+   "url": "https://pf2.ru/feats/fortissimo%20composition",
+   "source": "Основная книга игрока"
+  },
+  "Know-It-All": {
+   "name": "Всезнайка",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Когда вы успешно проходите проверку, чтобы Вспомнить информацию, вы получаете дополнительную информацию или сведения. Когда вы критически успешно проходите такую проверку, то по решению ведущего сможете получить ещё больше дополнительной информации или полезных сведений, чем обычно, либо сможете задать дополнительный вопрос.",
+   "prereqHtml": "[ <a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/32\" href=\"https://pf2.ru/classes/bard?tab=details\">Бард</a> ] <a class=\"item-link quicklink item-link--bardmuse\" data-key=\"bardmuse/5\" href=\"https://pf2.ru/bardmuses/enigma\">энигма</a>",
+   "prereqText": "[ Бард ] энигма",
+   "fields": {
+    "Архетип": "<i>Oatia Skysage</i>"
+   },
+   "url": "https://pf2.ru/feats/know-it-all",
+   "source": "Основная книга игрока"
+  },
+  "Reflexive Courage": {
+   "name": "Внеочередная отвага",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    },
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "auditory",
+     "name": "Слух"
+    }
+   ],
+   "html": "Вы издаёте грохочущий клич, вдохновляя себя на атаку по врагу. Совершите Удар в ближнем бою по спровоцировавшему существу. Если это критический удар, а спровоцировало его действие с дескриптором «манипуляция», вы срываете это действие.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--bardmuse\" data-key=\"bardmuse/8\" href=\"https://pf2.ru/bardmuses/warrior\">воитель</a>",
+   "prereqText": "воитель",
+   "fields": {
+    "Условие": "существо в вашей зоне досягаемости использует действие с дескриптором «движение» или «манипуляция» либо эффект с дескриптором «слух», совершает дистанционную атаку или покидает клетку в ходе совершаемого им действия с дескриптором «движение»",
+    "Требования": "вы под действием песни отваги"
+   },
+   "url": "https://pf2.ru/feats/reflexive%20courage",
+   "source": "Основная книга игрока"
+  },
+  "Songbird's Call": {
+   "name": "Зов певчих птиц",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Вы взываете к дикой природе голосом певчей птицы, тем самым призывая целую стаю её сородичей. Вы изучаете заклинание-<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/559\" href=\"https://pf2.ru/traits/composition\">композицию</a><a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1944\" href=\"https://pf2.ru/spells/songbird's call\">зов певчих птиц</a>.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--bardmuse\" data-key=\"bardmuse/9\" href=\"https://pf2.ru/bardmuses/zoophonia\">зоофония</a>",
+   "prereqText": "зоофония",
+   "fields": {},
+   "url": "https://pf2.ru/feats/songbird's%20call",
+   "source": "Рёв дикой природы"
+  },
+  "Soulsight": {
+   "name": "Духовный взор",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    },
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Ваша муза приоткрыла для вас завесу в мир извне. Вы получаете чутьё на духов (вспомогательный способ восприятия) на расстоянии до 60 футов. Чутьё на духов позволяет вам ощущать присутствие духов существ, в том числе живых существ, большинства разумной нежити и видений в пределах дистанции. Как и при использовании слуха или другого вспомогательного способа восприятия, вам необходимо совершить Поиск, чтобы обнаружить необнаруженное существо.<br>\nТак как чутьё на духов видит духовную сущность, а не физические тела, оно способно обнаружить духов, созданных заклинаниями вроде проекции образа или вселившихся в неодушевлённые объекты. Оно не помогает обнаружить неодушевлённые тела, конструкции и объекты и, как и большая часть способов восприятия, не проникает сквозь твёрдые объекты.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/soulsight",
+   "source": "Основная книга игрока"
+  },
+  "Annotate Composition": {
+   "name": "Аннотированная композиция",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    },
+    {
+     "slug": "exploration",
+     "name": "Исследование"
+    },
+    {
+     "slug": "linguistic",
+     "name": "Язык"
+    }
+   ],
+   "html": "Записав композицию, вы можете поделиться с чтецами берущими за душу словами или текстами песен. Вы тратите 10 минут и 1 ФП, чтобы перенести заклинание-композицию на специальный свиток, который вы или другое существо можете активировать позже. Сотворение этого заклинания-композиции должно занимать одно действие. Если выбранное заклинание-композиция требует проверки Исполнения в качестве части сотворения, ведущий должен совершить эту проверку как тайную при создании свитка.<br>\nЕсли у вас есть воодушевляющая композиция или продолжительная композиция, вы можете использовать одно из этих заклинаний, чтобы изменить заклинание-композицию, если оно это позволяет. Для этого ведущий должен совершить тайную проверку Исполнения. В этом случае вы потратите дополнительный ФП, даже если тайная проверка провалена.<br>\nЛюбое существо, способное прочесть использованный вами для свитка язык, может совершить Активацию предмета в качестве одиночного действия с дескриптором «концентрация». Это создаст эффект композиции, как если бы активировавшее существо использовало Сотворение заклинания.<br>\nСозданный таким образом свиток теряет силу во время вашей следующей ежедневной подготовки. Пока свиток в вашем распоряжении, вы можете в качестве одиночного действия с дескриптором «концентрация» лишить его силы. Вы не можете восстановить потраченные на создание свитка ФП, пока он не активирован и не потерял силу.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/annotate%20composition",
+   "source": "Основная книга игрока"
+  },
+  "Courageous Assault": {
+   "name": "Отважный удар",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    },
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "spellshape",
+     "name": "Метамагия"
+    },
+    {
+     "slug": "auditory",
+     "name": "Слух"
+    }
+   ],
+   "html": "Громким кличем вы побуждаете союзника атаковать. Если вашим следующим действием будет сотворение фокуса-композиции <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1763\" href=\"https://pf2.ru/spells/courageous anthem\">песнь отваги</a>, то один союзник по вашему выбору, который получит бонус состояния от заклинания, может немедленно использовать ответное действие, чтобы совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> в ближнем бою.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--bardmuse\" data-key=\"bardmuse/8\" href=\"https://pf2.ru/bardmuses/warrior\">воитель</a>",
+   "prereqText": "воитель",
+   "fields": {},
+   "url": "https://pf2.ru/feats/courageous%20assault",
+   "source": "Основная книга игрока"
+  },
+  "House of Imaginary Walls": {
+   "name": "Дом воображаемых стен",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Вы возводите воображаемую преграду, которую окружающие считают вполне реальной. Вы изучаете фокус-композицию <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1767\" href=\"https://pf2.ru/spells/house of imaginary walls\">дом воображаемых стен</a>.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/house%20of%20imaginary%20walls",
+   "source": "Основная книга игрока"
+  },
+  "Ode to Ouroboros": {
+   "name": "Ода уроборосу",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Вы изучаете заклинание-композицию <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1771\" href=\"https://pf2.ru/spells/ode to ouroboros\">ода уроборосу</a>, которое позволяет вам временно уберечь союзников от гибели.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/ode%20to%20ouroboros",
+   "source": "Основная книга игрока"
+  },
+  "Quickened Casting": {
+   "name": "Быстрое заклинание",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    },
+    {
+     "slug": "witch",
+     "name": "Ведьма"
+    },
+    {
+     "slug": "wizard",
+     "name": "Волшебник"
+    },
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "spellshape",
+     "name": "Метамагия"
+    },
+    {
+     "slug": "necromancer",
+     "name": "Некромант"
+    },
+    {
+     "slug": "oracle",
+     "name": "Оракул"
+    },
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Если вашим следующим действием будет сотворение <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/550\" href=\"https://pf2.ru/traits/cantrip\">фокуса</a> или заклинания, круг которого как минимум на 2 ниже наивысшего доступного вам круга ячейки заклинания, вы уменьшаете количество требуемых для его сотворения действий на 1 (вплоть до минимума в 1 действие).\n<br>\n<b>Примечание:</b> это может может быть использовано только для фокуса или заклинания того класса, для которого вы взяли эту черту.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/348\" href=\"https://pf2.ru/archetypes/time mage\">Хрономант</a>",
+    "Частота": "1 в день"
+   },
+   "url": "https://pf2.ru/feats/quickened%20casting",
+   "source": "Основная книга игрока"
+  },
+  "Symphony of the Unfettered Heart": {
+   "name": "Симфония безудержных сердец",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Вы изучаете заклинание-композицию <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1777\" href=\"https://pf2.ru/spells/symphony of the unfettered heart\">симфония безудержных сердец</a>, которое позволяет вам защитить союзника от опасных состояний.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/symphony%20of%20the%20unfettered%20heart",
+   "source": "Основная книга игрока"
+  },
+  "Unusual Composition": {
+   "name": "Необычная композиция",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    },
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "manipulate",
+     "name": "Манипуляция"
+    },
+    {
+     "slug": "spellshape",
+     "name": "Метамагия"
+    }
+   ],
+   "html": "Вы можете облекать настроение и экспрессию композиции в иные формы. Если вашим следующим действием будет сотворение заклинания-<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/559\" href=\"https://pf2.ru/traits/composition\">композиции</a> с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/541\" href=\"https://pf2.ru/traits/auditory\">слух</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/727\" href=\"https://pf2.ru/traits/visual\">зрение</a>, вы можете воздействовать ей на существ, которые воспринимают её любым способом, а не только теми, что соответствуют этим дескрипторам (даже <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2409\" href=\"https://pf2.ru/rules/special senses?rule=2409\">особыми способами восприятия</a> вроде виброчувствительности). Вы можете исключить любые способы восприятия на свой выбор.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--bardmuse\" data-key=\"bardmuse/7\" href=\"https://pf2.ru/bardmuses/polymath\">эрудит</a>",
+   "prereqText": "эрудит",
+   "fields": {},
+   "url": "https://pf2.ru/feats/unusual%20composition",
+   "source": "Основная книга игрока"
+  },
+  "Chorus Companion": {
+   "name": "Дуэт с верным зверем",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Животные могут аккомпанировать музыкантам так же, как инструменты или зрители. Для вашего верного зверя навык Исполнение становится изученным  (если он уже был изученным, то он становится экспертным). Когда вы творите заклинание-<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/559\" href=\"https://pf2.ru/traits/composition\">композицию</a>, оно может исходить из позиции верного зверя вместо вас, если он находится в пределах 30 футов от вас.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--bardmuse\" data-key=\"bardmuse/9\" href=\"https://pf2.ru/bardmuses/zoophonia\">зоофония</a>, взрослый верный зверь",
+   "prereqText": "зоофония, взрослый верный зверь",
+   "fields": {},
+   "url": "https://pf2.ru/feats/chorus%20companion",
+   "source": "Рёв дикой природы"
+  },
+  "Eclectic Polymath": {
+   "name": "Разносторонняя эрудиция",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Ваш живой ум способен быстро заменять заклинания. Если во время ежедневной подготовки вы воспользовались чертой <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4583\" href=\"https://pf2.ru/feats/esoteric polymath\">Эзотерическая эрудиция</a>, чтобы добавить в свой репертуар заклинание, вы можете оставить это заклинание в своём репертуаре при следующей ежедневной подготовке, но взамен убираете из него другое заклинание того же круга.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4583\" href=\"https://pf2.ru/feats/esoteric polymath\">Эзотерическая эрудиция</a>",
+   "prereqText": "Эзотерическая эрудиция",
+   "fields": {},
+   "url": "https://pf2.ru/feats/eclectic%20polymath",
+   "source": "Основная книга игрока"
+  },
+  "Enigma's Knowledge": {
+   "name": "Познания энигмы",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Муза нашёптывает вам подсказки, когда вы в них нуждаетесь. Вы получаете преимущества черты навыка <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5122\" href=\"https://pf2.ru/feats/automatic knowledge\">Заученные знания</a> для всех навыков, которые можно использовать, чтобы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2367\" href=\"https://pf2.ru/actions/recall knowledge\">Вспомнить информацию</a>. Вы всё ещё можете использовать эту черту навыка только 1 раз в раунд.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4596\" href=\"https://pf2.ru/feats/assured knowledge\">Точное знание</a>",
+   "prereqText": "Точное знание",
+   "fields": {
+    "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/65\" href=\"https://pf2.ru/archetypes/loremaster\">Хранитель знаний</a>"
+   },
+   "url": "https://pf2.ru/feats/enigma's%20knowledge",
+   "source": "Основная книга игрока"
+  },
+  "Inspirational Focus": {
+   "name": "Сила вдохновения",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/inspirational%20focus",
+   "source": "Основная книга игрока"
+  },
+  "Reverberate": {
+   "name": "Реверберация",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Вы управляете звуками вокруг, чтобы отразить урон обратно. Совершите проверку Исполнения против СЛ Воли существа или СЛ Стойкости опасности. Если урон нанесён заклинанием, используйте СЛ заклинаний существа, если она ниже.\n<br>\n<b>Критический успех:</b> вы уменьшаете спровоцировавший урон на величину вплоть до вашего уровня, умноженного на четыре. Существо получает урон звуком, равный величине уменьшения урона.\n<br>\n<b>Успех:</b> аналогичен критическому успеху, но вы уменьшаете этот урон звуком на величину вплоть до удвоенного вашего уровня.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Условие": "существо или опасность должно нанести вам урон звуком"
+   },
+   "url": "https://pf2.ru/feats/reverberate",
+   "source": "Основная книга игрока"
+  },
+  "Shared Assault": {
+   "name": "Совместный удар",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "На пике триумфа вы можете разделить славу ещё с одним союзником. Когда выбранный вами для <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4611\" href=\"https://pf2.ru/feats/courageous assault\">Отважного удара</a> союзник получает критический успех для этого <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удара</a>, другой союзник под действием вашей <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1763\" href=\"https://pf2.ru/spells/courageous anthem\">песни отваги</a> может немедленно использовать ответное действие, чтобы совершить Удар в ближнем бою. Этот эффект не продолжится для третьего союзника даже при критическом успехе второго.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4611\" href=\"https://pf2.ru/feats/courageous assault\">Отважный удар</a>",
+   "prereqText": "Отважный удар",
+   "fields": {},
+   "url": "https://pf2.ru/feats/shared%20assault",
+   "source": "Основная книга игрока"
+  },
+  "Allegro": {
+   "name": "Аллегро",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Вы ускоряете темп выступления, заставляя союзников двигаться быстрее. Вы изучаете фокус-композицию <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1761\" href=\"https://pf2.ru/spells/allegro\">аллегро</a>.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/allegro",
+   "source": "Основная книга игрока"
+  },
+  "Earworm": {
+   "name": "Навязчивый мотив",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    },
+    {
+     "slug": "exploration",
+     "name": "Исследование"
+    }
+   ],
+   "html": "Беспрестанно повторяя прилипчивый мотивчик, вы вынуждаете ваших союзников вечно повторять его в своих головах — в нужный момент он сыграет свою роль. Выберите фокус-<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/559\" href=\"https://pf2.ru/traits/composition\">композицию</a> и проведите 10 минут, повторяя мелодию, напев, речь, набор жестов или нечто подобное, что отражает суть данного фокуса-композиции. Это занятие получает дескрипторы, соответствующие типу исполнения. Вы внедряете навязчивый мотив всем союзникам, которые могут на протяжении всего занятия слышать или видеть вас (в зависимости от типа исполнения).<br>\nКогда навязчивый мотив создан, вы можете совершить проверку Исполнения в качестве свободного действия, чтобы активировать его. Эта проверка использует наивысшую СЛ Воли среди тех, кто присутствует при активации. При успехе вы творите фокус на всех союзников, выучивших навязчивый мотив и воспринимающих ваше исполнение; при провале навязчивый мотив исчезает. Так как его действие основано на непрерывном повторении, вы не можете использовать такие свободные действия, как <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1766\" href=\"https://pf2.ru/spells/fortissimo composition\">воодушевляющая композиция</a> или <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1769\" href=\"https://pf2.ru/spells/lingering composition\">продолжительная композиция</a>, чтобы модифицировать его после активации. Союзники забывают навязчивый мотив после активации, если вы потратите 10 минут на внедрение другого навязчивого мотива, или во время вашей следующей ежедневной подготовки (смотря что раньше).",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/earworm",
+   "source": "Основная книга игрока"
+  },
+  "Musical Summons": {
+   "name": "Музыкальный призыв",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Ваши исследования дали вам более глубокое понимание животных и зверей, что позволяет вам призывать их на свою сторону, когда вы творите заклинания. Вы Сотворяете <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1694\" href=\"https://pf2.ru/spells/summon animal\">призыв животного</a> и требующую одиночного действия заклинание-<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/559\" href=\"https://pf2.ru/traits/composition\">композицию</a> .",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--bardmuse\" data-key=\"bardmuse/9\" href=\"https://pf2.ru/bardmuses/zoophonia\">зоофония</a>",
+   "prereqText": "зоофония",
+   "fields": {},
+   "url": "https://pf2.ru/feats/musical%20summons",
+   "source": "Рёв дикой природы"
+  },
+  "Soothing Ballad": {
+   "name": "Целительная баллада",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Ваше выступление способно исцелять раны союзников. Вы изучаете заклинание-композицию <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1776\" href=\"https://pf2.ru/spells/soothing ballad\">целительная баллада</a>.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/soothing%20ballad",
+   "source": "Основная книга игрока"
+  },
+  "Triumphant Inspiration": {
+   "name": "Триумфальное вдохновление",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Ваш победоносный клич вдохновляет союзников. Вы творите известный вам фокус-<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/559\" href=\"https://pf2.ru/traits/composition\">композицию</a>, который обычно требует одно действие для сотворения.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--bardmuse\" data-key=\"bardmuse/8\" href=\"https://pf2.ru/bardmuses/warrior\">воитель</a>",
+   "prereqText": "воитель",
+   "fields": {
+    "Условие": "вы наносите врагу критически успешный Удар оружием в ближнем бою или безоружной атакой в ближнем бою"
+   },
+   "url": "https://pf2.ru/feats/triumphant%20inspiration",
+   "source": "Основная книга игрока"
+  },
+  "True Hypercognition": {
+   "name": "Истинное гиперпознание",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Ваш ум работаете немыслимой скоростью. Вы можете моментально совершить до 5 действий, чтобы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2367\" href=\"https://pf2.ru/actions/recall knowledge\">Вспомнить информацию</a>. При совершении этих действий вы не можете использовать никакие особые способности, а также свободные действия, условием для срабатывания которых служит ваша попытка Вспомнить информацию.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--bardmuse\" data-key=\"bardmuse/5\" href=\"https://pf2.ru/bardmuses/enigma\">энигма</a>",
+   "prereqText": "энигма",
+   "fields": {
+    "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/65\" href=\"https://pf2.ru/archetypes/loremaster\">Хранитель знаний</a>"
+   },
+   "url": "https://pf2.ru/feats/true%20hypercognition",
+   "source": "Основная книга игрока"
+  },
+  "Vigorous Anthem": {
+   "name": "Бойкое вдохновление",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    },
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "spellshape",
+     "name": "Метамагия"
+    },
+    {
+     "slug": "auditory",
+     "name": "Слух"
+    }
+   ],
+   "html": "Вдохновляя ваших союзников атаковать, вы также взращиваете в них бодрость своей магией. Если вашим следующим действием будет сотворение фокуса-<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/559\" href=\"https://pf2.ru/traits/composition\">композиции</a> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1763\" href=\"https://pf2.ru/spells/courageous anthem\">песнь отваги</a>, вы и ваши союзники под его действием получаете временные ПЗ в количестве, равном 3 + модификатор вашей Харизмы, которые существуют 1 минуту.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/vigorous%20anthem",
+   "source": "Основная книга игрока"
+  },
+  "Courageous Onslaught": {
+   "name": "Отважный натиск",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    },
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "spellshape",
+     "name": "Метамагия"
+    },
+    {
+     "slug": "auditory",
+     "name": "Слух"
+    }
+   ],
+   "html": "Исполняя композицию, вы буквально дирижируете наступлением на врагов. Если вашим следующим действием будет сотворение фокуса-<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/559\" href=\"https://pf2.ru/traits/composition\">композиции</a> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1763\" href=\"https://pf2.ru/spells/courageous anthem\">песнь отваги</a>, то один союзник по вашему выбору, который получит бонус состояния от заклинания, может немедленно использовать ответное действие, чтобы совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2305\" href=\"https://pf2.ru/actions/stride\">Перемещение</a>, а затем <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> в ближнем бою.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4589\" href=\"https://pf2.ru/feats/courageous advance\">Отважное продвижение</a>; <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4611\" href=\"https://pf2.ru/feats/courageous assault\">Отважный удар</a>",
+   "prereqText": "Отважное продвижение; Отважный удар",
+   "fields": {},
+   "url": "https://pf2.ru/feats/courageous%20onslaught",
+   "source": "Основная книга игрока"
+  },
+  "Effortless Concentration": {
+   "name": "Непринуждённая концентрация",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    },
+    {
+     "slug": "witch",
+     "name": "Ведьма"
+    },
+    {
+     "slug": "wizard",
+     "name": "Волшебник"
+    },
+    {
+     "slug": "druid",
+     "name": "Друид"
+    },
+    {
+     "slug": "necromancer",
+     "name": "Некромант"
+    },
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Вы поддерживаете свои активные заклинания почти не задумываясь. Вы немедленно получаете эффекты действия <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддержание</a> для одного из ваших активных заклинаний некроманта.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Условие": "начинается ваш ход"
+   },
+   "url": "https://pf2.ru/feats/effortless%20concentration",
+   "source": "Основная книга игрока"
+  },
+  "Resounding Finale": {
+   "name": "Звучный финал",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    },
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    }
+   ],
+   "html": "Вы драматично подводите исполнение к самому его пику и, позволив ему поглотить все звуки, неожиданно прерываете его. Ваше заклинание-композиция немедленно прекращается, и все союзники, получавшие преимущества его эффектов, получают устойчивость к звуку против спровоцировавшего урона. Устойчивость равна удвоенному кругу заклинания-композиции.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--bardmuse\" data-key=\"bardmuse/6\" href=\"https://pf2.ru/bardmuses/maestro\">маэстро</a>",
+   "prereqText": "маэстро",
+   "fields": {
+    "Условие": "вы или ваш союзник, получающий преимущества вашего заклинания-композиции, должны получить урон звуком"
+   },
+   "url": "https://pf2.ru/feats/resounding%20finale",
+   "source": "Основная книга игрока"
+  },
+  "Studious Capacity": {
+   "name": "Магический запас",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Длительные занятия оккультной магией усилили ваши магические способности, позволяя творить заклинания даже тогда, когда это, казалось бы, невозможно. Каждый день вы можете сотворить одно заклинание, даже когда исчерпали запас ячеек соответствующего круга. Таким образом нельзя сотворить заклинание наивысшего из доступных вам кругов.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--bardmuse\" data-key=\"bardmuse/5\" href=\"https://pf2.ru/bardmuses/enigma\">энигма</a>; Легендарный Оккультизм",
+   "prereqText": "энигма; Легендарный Оккультизм",
+   "fields": {},
+   "url": "https://pf2.ru/feats/studious%20capacity",
+   "source": "Основная книга игрока"
+  },
+  "All in my Head": {
+   "name": "Всё в моей голове",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    },
+    {
+     "slug": "illusion",
+     "name": "Иллюзия"
+    },
+    {
+     "slug": "mental",
+     "name": "Ментальный"
+    }
+   ],
+   "html": "Полагаясь на свои оккультные познания и невероятную способность к убеждению, вы вселяете в себя уверенность, что спровоцировавший этот эффект урон всего лишь продукт вашего воображения. Тип урона меняется на ментальный, а эффект получает дескриптор «несмертельное». Вы не можете использовать это ответное действие, если невосприимчивы к эффектам с дескриптором «ментальный» или ментальному урону.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Условие": "вы должны получить урон от Удара или заклинания без дескриптора «смерть» и неспособного вызвать мгновенную смерть другим образом (как дезинтеграция)"
+   },
+   "url": "https://pf2.ru/feats/all%20in%20my%20head",
+   "source": "Основная книга игрока"
+  },
+  "Deep Lore": {
+   "name": "Глубокие знания",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "В вашем обширном репертуаре найдутся заклинания на все случаи жизни. Вы добавляете в свой репертуар по одному заклинанию для каждого доступного вам круга.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--bardmuse\" data-key=\"bardmuse/5\" href=\"https://pf2.ru/bardmuses/enigma\">энигма</a>; Легендарный Оккультизм",
+   "prereqText": "энигма; Легендарный Оккультизм",
+   "fields": {},
+   "url": "https://pf2.ru/feats/deep%20lore",
+   "source": "Основная книга игрока"
+  },
+  "Discordant Voice": {
+   "name": "Неблагозвучный голос",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    },
+    {
+     "slug": "sonic",
+     "name": "Звук"
+    }
+   ],
+   "html": "Исполняя песнь отваги, вы испускаете нестройный крик, который усиливает атаки союзников мощными отзвуками. Пока ваши союзники под действием вашей песни отваги, их Удары оружием и безоружные атаки дополнительно наносят 1d6 урона звуком.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1763\" href=\"https://pf2.ru/spells/courageous anthem\">Песнь отваги</a>",
+   "prereqText": "Песнь отваги",
+   "fields": {},
+   "url": "https://pf2.ru/feats/discordant%20voice",
+   "source": "Основная книга игрока"
+  },
+  "Eternal Composition": {
+   "name": "Нескончаемая композиция",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Весь мир для вас — сцена для нескончаемого выступления. Вы постоянно получаете ускорение, но дополнительное действие можете использовать только для сотворения фокуса-композиции, требующего одиночного действия. Если вы в режиме исследования, то можете объявить, что используете подходящий фокус-композицию в ходе другого занятия исследования. Во время боевой сцены этот фокус считается активным даже до вашего первого хода, как если бы вы сотворили его во время предыдущего хода.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--bardmuse\" data-key=\"bardmuse/6\" href=\"https://pf2.ru/bardmuses/maestro\">маэстро</a>",
+   "prereqText": "маэстро",
+   "fields": {},
+   "url": "https://pf2.ru/feats/eternal%20composition",
+   "source": "Основная книга игрока"
+  },
+  "Impossible Polymath": {
+   "name": "Невероятная эрудиция",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Ваши эзотерические формулы столь необычны, что с их помощью вы можете использовать магию иных, обычно недоступных барду, традиций. Если вами изучен навык Мистицизм, вы можете использовать черту Эзотерическая эрудиция, чтобы добавлять в свою книгу мистические заклинания; если вами изучен навык Природа, вы можете добавлять в книгу первобытные заклинания; если вами изучен навык Религия, вы можете добавлять в книгу сакральные заклинания.<br>\nКак и с другими заклинаниями в книге, вы можете каждый день добавлять в свой репертуар одно из таких заклинаний другой традиции в качестве оккультного заклинания с помощью Эзотерической эрудиции, но после следующей ежедневной подготовки заклинания другой традиции сохранить в репертуаре нельзя, даже если у вас есть черта Разносторонняя эрудиция.",
+   "prereqHtml": "Изученный Мистицизм, Изученная Природа, или Изученная Религия; <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4583\" href=\"https://pf2.ru/feats/esoteric polymath\">Эзотерическая эрудиция</a>",
+   "prereqText": "Изученный Мистицизм, Изученная Природа, или Изученная Религия; Эзотерическая эрудиция",
+   "fields": {},
+   "url": "https://pf2.ru/feats/impossible%20polymath",
+   "source": "Основная книга игрока"
+  },
+  "Pack Performance": {
+   "name": "Групповое исполнение",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Когда вы и животные поёте вместе, ваши слова звучат ещё ярче и смелее, прорываясь сквозь преграды. Животное, помогающее вам, может совершить действие <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2305\" href=\"https://pf2.ru/actions/stride\">Перемещение</a> и нанести <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> по существу, спровоцировавшему это ответное действие. Если эта атака успешна, то ваше действие не нейтрализуется и не срывается.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--bardmuse\" data-key=\"bardmuse/9\" href=\"https://pf2.ru/bardmuses/zoophonia\">зоофония</a>",
+   "prereqText": "зоофония",
+   "fields": {
+    "Условие": "существо <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/3280\" href=\"https://pf2.ru/rules/counteracting?rule=3280\">нейтрализует</a> или иным образом <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2342\" href=\"https://pf2.ru/rules/disrupting actions?rule=2342\">срывает</a> <span class=\"rhombus-wrap\">",
+    "Требования": "в пределах 30 футов от вас находится <span class=\"rhombus-wrap\">"
+   },
+   "url": "https://pf2.ru/feats/pack%20performance",
+   "source": "Рёв дикой природы"
+  },
+  "Fatal Aria": {
+   "name": "Фатальная ария",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "От ваших песен цель настолько переполняется эмоциями, что может даже умереть. Вы изучаете заклинание-композицию <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1765\" href=\"https://pf2.ru/spells/fatal aria\">фатальная ария</a>.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/fatal%20aria",
+   "source": "Основная книга игрока"
+  },
+  "Perfect Encore": {
+   "name": "Идеальный финал",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Вы создаёте очередной невероятный шедевр. Вы получаете дополнительную ячейку заклинания 10 круга.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/32\" href=\"https://pf2.ru/classes/bard?tab=details\">шедевр</a>",
+   "prereqText": "шедевр",
+   "fields": {},
+   "url": "https://pf2.ru/feats/perfect%20encore",
+   "source": "Основная книга игрока"
+  },
+  "Pied Piping": {
+   "name": "Мелодия крысолова",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Вы изучаете заклинание-композицию <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1772\" href=\"https://pf2.ru/spells/pied piping\">мелодия крысолова</a>, которое позволяет вам контролировать слабовольных существ.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/pied%20piping",
+   "source": "Основная книга игрока"
+  },
+  "Symphony of the Muse": {
+   "name": "Симфония музы",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Вы способны сплетать несколько мелодий в единую симфонию. На вас более не распространяются ограничения, запрещающие применять более одной композиции за ход и одной композиции одновременно. При сотворении новой композиции эффекты всех предыдущих сохраняются до окончания их длительности.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4600\" href=\"https://pf2.ru/feats/harmonize\">Гармонизация</a>",
+   "prereqText": "Гармонизация",
+   "fields": {},
+   "url": "https://pf2.ru/feats/symphony%20of%20the%20muse",
+   "source": "Основная книга игрока"
+  },
+  "Ultimate Polymath": {
+   "name": "Высочайшая эрудиция",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    }
+   ],
+   "html": "Ваша способность к творению заклинаний невероятно гибка. Все заклинания в вашем репертуаре для вас считаются фирменными заклинаниями.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--bardmuse\" data-key=\"bardmuse/7\" href=\"https://pf2.ru/bardmuses/polymath\">эрудит</a>",
+   "prereqText": "эрудит",
+   "fields": {},
+   "url": "https://pf2.ru/feats/ultimate%20polymath",
+   "source": "Основная книга игрока"
+  }
+ },
+ "options": {
+  "Enigma": {
+   "name": "Энигма",
+   "html": "Ваша муза — тайна, благодаря которой вы стремитесь познать  все секреты мультивселенной. Подобная муза может быть непостижимой  личностью, пронизанным символизмом произведением  или эмоциональным парадоксом, проходящим сквозь всю  вашу жизнь. Если ваша муза — иномировое существо, это может  быть загадочный вечный или оккультный дракон. Если это  божество, то, вероятно, <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/286\" href=\"https://pf2.ru/deities/irori\">Ирори</a> или <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/288\" href=\"https://pf2.ru/deities/nethys\">Нефис</a>. Искусство, вдохновлённое  такой музой, может быть загадочным, мистическим или  наполненным предположениями и теориями.<br>\nБудучи бардом, выбравшим музу-энигму, вы поддерживаете  союзников, делясь с ними знаниями, даруя вдохновение и помогая  оккультной магией.\n <br>\n<b>Черта Музы:</b> <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4573\" href=\"https://pf2.ru/feats/bardic lore\">Знание барда</a>.<br>\n<b>Заклинание Музы:</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1709\" href=\"https://pf2.ru/spells/sure strike\">верный удар</a>.",
+   "url": "https://pf2.ruhttps://pf2.ru/bardmuses/enigma"
+  },
+  "Maestro": {
+   "name": "Маэстро",
+   "html": "Ваша муза — виртуоз, ведущий вас к новым высотам. Эту роль  часто занимает преподаватель или соперник, хотя некоторые барды стремятся даже выше и пытаются превзойти великих композиторов  прошлого или же пробиться к величию самостоятельно.  Если это сверхъестественное существо, то, скорее всего, любитель  различного рода выступлений, например ангел-хорал или  азата-лиракин, а если это божество, то, вероятно, <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/293\" href=\"https://pf2.ru/deities/shelyn\">Шелин</a>. Искусство,  вдохновлённое такой музой, обычно изобретательно  и бьёт в самое сердце, но склонно к формализму.<br>\nБудучи бардом, выбравшим музу-маэстро, вы воодушевляете  союзников и полностью уверены в своих музыкальных и ораторских  способностях.<br>\n<b>Черта Музы:</b> <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4575\" href=\"https://pf2.ru/feats/lingering composition\">Продолжительная композиция</a>.<br>\n<b>Заклинание Музы:</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1678\" href=\"https://pf2.ru/spells/soothe\">умиротворение</a>.",
+   "url": "https://pf2.ruhttps://pf2.ru/bardmuses/maestro"
+  },
+  "Polymath": {
+   "name": "Эрудит",
+   "html": "Ваша муза — мастер на все руки; она легко пробует себя в любых  начинаниях. Некоторые барды постоянно меняют муз или вдохновляются  идеализированными существами вне зависимости  от того, реальны ли они или полностью выдуманы. Если ваша  муза — существо, это может быть крайне взбалмошное создание,  например фея, или тот, кто за длинную жизнь стал поистине  многогранен. Если это божество, то, вероятно, <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/281\" href=\"https://pf2.ru/deities/desna\">Дезна</a>  или <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/279\" href=\"https://pf2.ru/deities/calistria\">Калистрия</a>. Искусство, вдохновлённое такой музой, кажется  беспорядочным: каждая новая композиция исполнена в новой  технике и изменчивом стиле.<br>\nБудучи бардом, выбравшим музу-эрудита, вы интересуетесь  самыми различными темами, но редко посвящаете себя  глубокому изучению чего-то одного, стремясь попробовать  всё и сразу.\n<br>\n<b>Черта Музы:</b> <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4578\" href=\"https://pf2.ru/feats/versatile performance\">Разносторонний исполнитель</a>.<br>\n<b>Заклинание Музы:</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1631\" href=\"https://pf2.ru/spells/phantasmal minion\">фантомный слуга</a>.",
+   "url": "https://pf2.ruhttps://pf2.ru/bardmuses/polymath"
+  },
+  "Warrior": {
+   "name": "Воитель",
+   "html": "Поле битвы — вот ваша сцена, звон мечей - вот ваша песнь.  Ваша муза безоглядно врывается в битвы (неважно, по необходимости  или из чистой любви к сражениям). Вас могут вдохновлять  солдат или полководец, а также поля битвы или оружие  с особенно глубокой историей. Если ваша муза - существо, это  может быть некий иномирный боец, например архон или воитель-дьявол. Если это божество, то, вероятно, <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/283\" href=\"https://pf2.ru/deities/gorum\">Горум</a>. Искусство,  вдохновлённое музой-воителем, звучит триумфально и пронзительно,  а также часто описывает эпические битвы.<br>\nБудучи бардом, выбравшим музу-воителя, вы готовитесь к битвам  так же усердно, как к выступлениям. Союзников вы также  готовите к опасностям грядущей битвы, возможно, даже сражаясь  с ними плечом к плечу.\n<br>\n<b>Черта Музы:</b> <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4576\" href=\"https://pf2.ru/feats/martial performance\">Боевое исполнение</a>.<br>\n<b>Заклинание Музы:</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1524\" href=\"https://pf2.ru/spells/fear\">ужас</a>.",
+   "url": "https://pf2.ruhttps://pf2.ru/bardmuses/warrior"
+  },
+  "Zoophonia": {
+   "name": "Зоофония",
+   "html": "Ваша муза — мастерство пения птиц, воя волков, трубления слонов и других видов общения животных, наблюдение за которыми подталкивает вас к новым высотам и поощряет ваши связи с природой. Если ваша муза — существо, это может быть просветлённое животное или <a class=\"item-link quicklink item-link--monsterfamily\" data-key=\"monsterfamily/502\" href=\"https://pf2.ru/monsterfamilies/spirit guide\">духовный наставник</a>. Если это божество, это может быть один из Хранителей Дикой природы, <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/284\" href=\"https://pf2.ru/deities/gozreh\">Гозрей</a> или другое обожествлённое проявление сил природы.<br>\n<b>Черта музы:</b> <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5415\" href=\"https://pf2.ru/feats/zoophonic communication\">Зоофоническая коммуникация</a>.<br>\n<b>Заклинание музы:</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1694\" href=\"https://pf2.ru/spells/summon animal\">призыв животного</a>.",
+   "url": "https://pf2.ruhttps://pf2.ru/bardmuses/zoophonia"
+  }
+ },
+ "features": {
+  "Muses": {
+   "name": "Музы",
+   "html": "На 1 уровне бард выбирает одну музу. Муза ведёт вас к великим деяниям. Это может быть как существо из плоти и крови, так и божество, философская идея, сверхъестественное создание, захватывающая тайна или даже некое место. В зависимости от типа вдохновения, на 1 уровне ваша муза дарует вам определённую черту барда 1 круга, а также добавляет вам в репертуар одно заклинание.\n <br>\n Кроме того, каждая муза в дальнейшем позволит брать некоторые особые черты барда. Если один тип вдохновения недостаточно полно описывает вашу музу, вы можете взять черту <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4585\" href=\"https://pf2.ru/feats/multifarious muse\">Многогранная муза</a>."
+  },
+  "Bard Spellcasting": {
+   "name": "Заклинания барда",
+   "html": "Вы обладаете эзотерическими знаниями и способны использовать магию. Вы заклинатель и можете творить заклинания оккультной традиции, используя занятие Сотворение заклинания (см. «Сотворение заклинаний»). При сотворении заклинаний как бард ваши слова силы могут быть музыкальными мотивами или остроумными лимериками, ваши жесты могут включать танец и драматическую пантомиму, и вы можете сопровождать сотворение заклинаний игрой на музыкальном инструменте.\n <br>\n Каждый день вы можете сотворить до двух известных вам заклинаний 1 круга. Заклинания изучаются при помощи классовой особенности репертуар заклинаний. Количество ежедневно доступных вам для сотворения заклинаний называется вашими ячейками заклинаний.\n <br>\n По мере роста барда в уровне ваше количество заклинаний в день будет увеличиваться, максимальный круг доступных для сотворения заклинаний также будет расти.\n <br>\n Для определения эффективности некоторых заклинаний может потребоваться проверка атаки заклинанием или бросок врага против вашей СЛ заклинаний (как правило, испытание). Вашей ключевой характеристикой служит Харизма, поэтому именно её модификатор используется для проверок атаки заклинанием и СЛ заклинаний.\n<p><strong>Повышение заклинаний</strong></p>\n Когда вы получите ячейки заклинаний 2 круга и выше, вы можете занять их усиленными версиями заклинаний низких кругов. При этом круг заклинания повышается до круга ячейки. Для повышения заклинания в вашем репертуаре должен быть его вариант нужного вам круга. Эффект многих заклинаний усиливается при повышении до определённого круга.\n <br>\n Классовая особенность фирменные заклинания позволяет вам свободно повышать определённые заклинания.\n<p><strong>Фокусы</strong></p>\n Фокусы — заклинания особого типа, не использующие ячейки заклинаний. Фокусы можно применять неограниченно, любое количество раз в день. Фокус всегда автоматически повышается до значения круга, равного половине вашего уровня (с округлением вверх), — как правило, это максимально доступный вам круг ячейки заклинания барда. Так, фокусы барда 1 уровня будут заклинаниями 1 круга, а фокусы барда 5 уровня — заклинаниями 3 круга."
+  },
+  "Spell Repertoire": {
+   "name": "Репертуар заклинаний",
+   "html": "Набор доступных вам для сотворения заклинаний называется репертуаром заклинаний. На 1 уровне вы изучаете два выбранных вами оккультных заклинания 1 круга и 5 выбранных вами оккультных фокусов. Выбирайте их из обычных заклинаний из списка оккультных заклинаний либо из числа иных оккультных заклинаний, к которым у вас есть доступ. Вы можете сотворить любое заклинание из своего репертуара заклинаний, потратив на это ячейку соответствующего круга.\n <br>\n По мере вашего роста в уровне растёт и ваш репертуар заклинаний. Всякий раз, когда вы получаете новую ячейку заклинания (см. таблицу), вы добавляете в репертуар заклинаний заклинание того же круга. На 2 уровне вы выбираете новое заклинание 1 круга, на 3 уровне — два заклинания 2 круга и так далее. При этом вы можете добавить и вариант уже известного заклинания, но более высокого круга, чтобы получить возможность творить его повышенную версию.\n <br>\n Вы получаете заклинания для репертуара и ячейки заклинаний с одинаковой скоростью, но это отдельные параметры. Если черта или иная способность добавляет в ваш репертуар заклинаний новое заклинание, вы не получаете дополнительной ячейки — и наоборот.\n<p><strong>Замена заклинаний в репертуаре</strong></p>\n По мере расширения репертуара вы можете заменить некоторые из уже изученных заклинаний новыми. Каждый раз, когда вы получаете уровень и изучаете новые заклинания, вы можете заменить одно из старых заклинаний (в том числе фокус) другим заклинанием того же круга. Кроме этого, вы можете заменять заклинания в свободное время, занимаясь <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2447\" href=\"https://pf2.ru/rules/retraining?rule=2447\">Переподготовкой</a>."
+  },
+  "Composition Spells": {
+   "name": "Заклинания-композиции",
+   "html": "Вы можете наполнить свои выступления магией для создания уникальных эффектов, называемых композициями. Композиции — особый тип заклинаний, для сотворения которых часто требуется использование навыка Исполнение. Композиции — фокальные заклинания, для сотворения которых требуется потратить 1 ФП. Вначале ваш запас ФП равен 1. Вы восстанавливаете все ФП во время ежедневной подготовки, а также можете восстановить 1 ФП, если потратите 10 минут на занятие Фокусировка, чтобы выступить, написать новую композицию или иным способом установить контакт с музой.\n <br>\n Фокальные заклинания автоматически повышаются до значения круга, равного половине вашего уровня (с округлением вверх), совсем как фокусы. Фокальные заклинания не требуют использования ячеек заклинаний, сотворить их с помощью ячеек нельзя. Определённые черты могут дать вам новые фокальные заклинания. Ваш максимум ФП равен числу известных вам фокальных заклинаний, но единовременно более 3 ФП у вас быть не может.\n <br>\n Вы изучаете заклинание-композицию <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1762\" href=\"https://pf2.ru/spells/counter performance\">контрисполнение</a>, защищающее от эффектов с дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/727\" href=\"https://pf2.ru/traits/visual\">«зрение»</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/541\" href=\"https://pf2.ru/traits/auditory\">«слух»</a>.\n<p><strong>Фокусы-композиции</strong></p>\n Фокусы-композиции — особые заклинания-композиции, использовать которые можно неограниченно и без затрат ФП. Фокусы-композиции учитываются отдельно от фокусов, выбранных вами в качестве заклинаний барда. В отличие от обычных фокусов, фокусы-композиции, полученные благодаря чертам барда, нельзя заменить на другие на более высоком уровне, не заменив конкретную черту в ходе <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2447\" href=\"https://pf2.ru/rules/retraining?rule=2447\">Переподготовки</a>.\n <br>\n Вы изучаете фокус-композицию <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1763\" href=\"https://pf2.ru/spells/courageous anthem\">песнь отваги</a> и с его помощью можете усиливать атаки ваших союзников, увеличивая урон и защищая от <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/598\" href=\"https://pf2.ru/traits/fear\">ужаса</a>."
+  },
+  "Signature Spells": {
+   "name": "Фирменные заклинания",
+   "html": "С опытом вы научились более гибко применять некоторые из своих заклинаний. Вы выбираете по одному заклинанию на каждом доступном вам круге. Эти заклинания становятся вашими фирменными заклинаниями, и вам больше не требуется изучать их варианты более высокого круга — вместо этого вы можете повышать их совершенно свободно. Если вы изучили фирменное заклинание на круге выше минимального, вы можете применять и все его варианты более низких кругов без необходимости отдельно их изучать. Если вы заменяете фирменное заклинание, то фирменным станет другое; круг нового фирменного заклинания должен быть равен кругу, для которого вы выбрали предыдущее фирменное заклинание. Кроме того, вы можете пройти переподготовку, чтобы фирменным стало другое известное вам заклинание того же круга без замены заклинаний; она занимает столько же времени, сколько и обычная переподготовка для замены заклинания."
+  },
+  "Performer's Heart": {
+   "name": "Непоколебимость",
+   "html": "Для величайших выступлений требуется понимание собственного разума и несравненная концентрация. Ваш уровень умения в испытаниях Воли повышается до мастерского. Когда вы получаете успех в испытании Воли, он считается для вас критическим успехом."
+  },
+  "Greater Performer's Heart": {
+   "name": "Улучшенная непоколебимость",
+   "html": "Ваши выступления влияют на разум и пробуждают эмоции. Вы достигли непревзойдённого понимания собственного разума. Ваш уровень умения в испытаниях Воли повышается до легендарного. Когда вы получаете критический провал в испытании Воли, он считается для вас обычным провалом. Когда вы получаете провал (но не критический провал) в испытании Воли против наносящего урон эффекта, получаемый вами урон уменьшается вдвое."
+  },
+  "Magnum Opus": {
+   "name": "Шедевр",
+   "html": "Вы стали заклинателем высшего разряда. Добавьте в свой репертуар два обычных оккультных заклинания 10 круга. Вы получаете одну ячейку 10 круга, которую можете потратить на сотворение одного из этих заклинаний в качестве заклинания барда. Вы не можете использовать ячейки 10 круга в сочетании со способностями, дающими дополнительные ячейки заклинаний или позволяющими творить заклинания без затрат ячеек. Повышая уровень, вы не получаете дополнительных ячеек 10 круга, но можете взять черту <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4638\" href=\"https://pf2.ru/feats/perfect encore\">Идеальный финал</a>, чтобы получить вторую такую ячейку."
+  }
+ }
+}

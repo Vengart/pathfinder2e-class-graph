@@ -189,6 +189,17 @@
         }
       }
     },
+    "pf2ru": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "перевод pf2.ru для класса с AoN (tools/fetch-class-pf2ru.mjs)",
+      "properties": {
+        "slug": { "type": "string", "description": "класс на pf2.ru: pf2.ru/classes/<slug> (по умолчанию — id класса)" },
+        "cards": { "type": "string", "description": "префикс якорей карточек подкласса на странице класса (rogueracket)" },
+        "cardAlias": { "type": "object", "additionalProperties": { "type": "string" }, "description": "английское название карточки на AoN → slug карточки на pf2.ru, если они не совпадают" },
+        "features": { "type": "object", "additionalProperties": { "type": "string" }, "description": "особенность класса: английское название на AoN → заголовок раздела на pf2.ru" }
+      }
+    },
     "prereqAlias": { "type": "object", "additionalProperties": { "type": "string" }, "description": "критерий-текст без ссылки (без учёта регистра) → английское название черты дерева" }
   },
   "definitions": {

@@ -41,6 +41,22 @@
       "prereqSuffix": " mystery"
     }
   },
+  "pf2ru": {
+    "cards": "oraclemystery",
+    "features": {
+      "Mystery": "Тайна оракула",
+      "Oracle Spellcasting": "Заклинания оракула",
+      "Revelation Spells": "Заклинания откровения",
+      "Oracular Curse": "Проклятие оракула",
+      "Mysterious Resolve": "Непоколебимость",
+      "Divine Access": "Доступ к божественности",
+      "Major Curse": "Значительное проклятие",
+      "Oracular Senses": "Эксперт Внимания",
+      "Extreme Curse": "Невыносимое проклятие",
+      "Greater Mysterious Resolve": "Улучшенная непоколебимость",
+      "Oracular Clarity": "Ясность оракула"
+    }
+  },
   "themes": [
     "theme-curse",
     "theme-revelation",

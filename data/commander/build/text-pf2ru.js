@@ -298,20 +298,16 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-4768": {
-  "name": "Combat Assessment",
-  "html": "<p>You make a telegraphed attack to learn about your foe. Make a melee Strike. On a hit, you can immediately attempt a check to Recall Knowledge about the target. On a critical hit, you gain a +2 circumstance bonus to the check to Recall Knowledge. The target is temporarily immune to Combat Assessment for 1 day.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=7805\">Observational Analysis</a></p>",
+  "name": "Проверка боем",
+  "html": "Вы нарочито предсказуемо атакуете врага, чтобы лучше узнать его стиль ведения боя. Совершите Удар в ближнем бою. При попадании вы немедленно можете пройти проверку, чтобы Вспомнить информацию о цели. При критическом ударе вы также получите ситуативный бонус +2 к попытке Вспомнить информацию. После этого цель временно невосприимчива к этой способности на 1 день.",
   "prereqText": "",
   "prereqHtml": "",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "fighter",
-    "name": "Fighter"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4768",
-  "source": "Player Core pg. 140",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "fields": {
+   "Архетип": "<i>Butterfly Blade</i>"
+  },
+  "traits": [],
+  "url": "https://pf2.ru/feats/combat%20assessment",
+  "source": "Основная книга игрока"
  },
  "feat-7793": {
   "name": "Commander's Companion",
@@ -641,7 +637,6 @@
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Источник": "<a class=\"item-link quicklink item-link--source\" data-key=\"source/227\" href=\"https://pf2.ru/sources/player core 2\">Основная книга игрока 2</a>, <a class=\"item-link quicklink item-link--source\" data-key=\"source/355\" href=\"https://pf2.ru/sources/impossible magic\">Impossible Magic</a>",
    "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/254\" href=\"https://pf2.ru/archetypes/marshal\">Командир</a>",
    "Условие": "существо в вашей зоне досягаемости использует действие с дескриптором <span class=\"rhombus-wrap\">"
   },
@@ -865,22 +860,16 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-4972": {
-  "name": "Reactive Interference",
-  "html": "<p>Grabbing a sleeve, swiping with your weapon, or creating another obstruction, you reflexively foil an enemy’s response. If the triggering creature’s level is equal to or lower than yours, you disrupt the triggering reaction. If the triggering creature’s level is higher than yours, you must make an attack roll against its AC. On a success, you disrupt the reaction.</p>",
+  "name": "Рефлекторное вмешательство",
+  "html": "Вы рефлекторно хватаете противника за рукав, отмахиваетесь оружием или создаёте другую помеху, мешая его ответному действию. Если уровень спровоцировавшего это ответное действие существа не выше вашего, вы срываете его ответное действие. Если же его уровень выше вашего, вы должны совершить проверку атаки против его КБ и при успехе срываете его ответное действие.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "An adjacent enemy begins to use a reaction"
+   "Условие": "противник рядом с вами начинает ответное действие"
   },
-  "traits": [
-   {
-    "slug": "rogue",
-    "name": "Rogue"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4972",
-  "source": "Player Core pg. 176",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "traits": [],
+  "url": "https://pf2.ru/feats/reactive%20interference",
+  "source": "Основная книга игрока"
  },
  "feat-7821": {
   "name": "Contact with the Enemy",

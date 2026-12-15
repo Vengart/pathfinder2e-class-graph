@@ -288,18 +288,60 @@ async function otherClassTexts(cls) {
  * класса в переводе, берёт его текст; если и там она показана оригиналом (есть note) — оригинал с
  * пометкой. Корень и темы — подписи из labels.json.
  */
-async function translations(cls, graph, labels, slug) {
+async function translations(cls, graph, labels, slug, rules, raw) {
     const others = await otherClassTexts(cls);
     const NOTE = { pf2ru: labels.notes.noRu, doc: labels.notes.noDoc };
+    // свой перевод pf2.ru (tools/fetch-class-pf2ru.mjs): черты, карточки подкласса, особенности класса
+    let ru = null;
+    try { ru = await readSource(cls, 'pf2ru'); } catch { /* нет */ }
     const out = {}, own = {};
+    const ownRu = { feats: 0, options: 0, features: 0 };
+    /** Особенность класса: перевод pf2.ru или оригинал AoN (en: true). */
+    const feature = (f) => (ru?.features?.[f.name] ? { ...ru.features[f.name], url: f.url } : { ...f, en: true });
+    /** Группа выбора → особенность класса, которая её описывает. */
+    const groupFeature = new Map();
+    if (rules.aon.subclass && raw.subclass?.feature) groupFeature.set(rules.aon.subclass.group, raw.subclass.feature);
+    for (const c of [...(rules.aon.choices || []), ...(rules.aon.cards || [])]) {
+        const f = c.feature && raw.features.find((x) => x.name === c.feature);
+        if (f) groupFeature.set(c.group, f);
+    }
     for (const lang of ['pf2ru', 'doc']) {
         out[lang] = {};
         own[lang] = [];
         for (const n of graph.nodes) {
             if (n.kind !== 'feat' && n.kind !== 'option') {
                 const t = labels.texts[lang]?.[n.id];
+                if (lang === 'pf2ru' && ru?.features && (n.kind === 'root' || groupFeature.has(n.id))) {
+                    if (n.kind === 'root') {
+                        // описание корня — особенности класса, как у оригинала (без выборов: они в своих группах)
+                        const choice = new Set([...(rules.aon.choices || []), ...(rules.aon.cards || [])].map((c) => c.feature));
+                        const list = raw.features.filter((f) => !choice.has(f.name)).map(feature);
+                        out[lang][n.id] = {
+                            ...t,
+                            html: list.map((f, i) => `${i ? '<hr>' : ''}<h4 class="sub-ability"><a href="${f.en ? f.url : ru.source}">${f.name}</a></h4>${f.html}`).join(''),
+                            note: list.some((f) => f.en) ? 'Части особенностей нет на pf2.ru — они показаны оригиналом Archives of Nethys.' : null,
+                        };
+                        ownRu.features += list.filter((f) => !f.en).length;
+                    } else {
+                        const f = feature(groupFeature.get(n.id));
+                        out[lang][n.id] = { ...t, html: f.html, url: f.en ? f.url : ru.source, ...(f.en ? { note: labels.notes.ownEn } : {}) };
+                        if (!f.en) ownRu.features++;
+                    }
+                    continue;
+                }
                 if (t) out[lang][n.id] = { ...t, ...(n.kind === 'root' ? { note: labels.notes.ownEn } : {}) };
                 continue;
+            }
+            if (lang === 'pf2ru' && ru) {
+                const f = ru.feats?.[n.nameEn];
+                if (f) {
+                    out[lang][n.id] = { name: f.name, html: f.html, prereqText: f.prereqText, prereqHtml: f.prereqHtml,
+                        fields: f.fields, traits: (f.traits || []).filter((tr) => tr.slug !== slug), url: f.url, source: f.source };
+                    if (n.kind === 'feat') ownRu.feats++; else ownRu.options++;
+                    continue;
+                }
+                const o = n.kind === 'option' && n.group === rules.aon.subclass?.group && ru.options?.[n.nameEn];
+                if (o) { out[lang][n.id] = { name: o.name, html: o.html, url: o.url }; ownRu.options++; continue; }
             }
             const hit = others.map((o) => ({ cls: o.cls, c: o.texts[lang]?.[n.id] })).find((x) => x.c && !x.c.note);
             if (!hit) { out[lang][n.id] = { note: NOTE[lang] }; continue; }
@@ -311,6 +353,7 @@ async function translations(cls, graph, labels, slug) {
         }
     }
     const from = (list) => (list.length ? `${list.length} (из: ${[...new Set(list)].join(', ')})` : '0');
+    if (ru) console.log(`  перевод pf2.ru: черт ${ownRu.feats}, карточек ${ownRu.options}, особенностей ${ownRu.features}`);
     console.log(`  переводы из других классов — pf2.ru: ${from(own.pf2ru)}, Док и Юра: ${from(own.doc)}; остальное — оригинал AoN`);
     return out;
 }
@@ -319,7 +362,7 @@ async function translations(cls, graph, labels, slug) {
 export async function writeAonClass(cls, raw, by) {
     const { labels, ...graph } = await buildAonClassGraph(cls, raw);
     const rules = await readManual(cls, 'rules');
-    await writeBuild(cls, graph, labels.langs, await translations(cls, graph, labels, rules.aon.trait.toLowerCase()), by);
+    await writeBuild(cls, graph, labels.langs, await translations(cls, graph, labels, rules.aon.trait.toLowerCase(), rules, raw), by);
 }
 
 // запуск как скрипта: node tools/build-class-aon.mjs <класс> — пересобрать из data/<класс>/source/aon.json

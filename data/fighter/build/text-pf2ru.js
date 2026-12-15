@@ -2,9 +2,8 @@
 (window.CLASS_TEXT = window.CLASS_TEXT || {})["pf2ru"] = {
  "root": {
   "name": "Воин",
-  "html": "A master of weapons and armor who wins fights through skill, tactics and relentless attacks. Fighters have no subclass: pick fighter feats along the branches below.<hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=35\">Reactive Strike</a></h4><p>Ever watchful for weaknesses, you can quickly attack foes that leave an opening in their defenses. You gain the Reactive Strike reaction.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=35\">Shield Block</a></h4><p>You gain the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=839\">Shield Block</a> general feat, a reaction that lets you reduce damage with your shield.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=35\">Battlefield Surveyor</a></h4><p>Whether taking stock of an enemy army or simply standing guard, you excel at observing your foes. Your proficiency rank for Perception increases to master. In addition, you gain a +2 circumstance bonus to Perception checks for initiative, making you faster to react during combat.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=35\">Fighter Weapon Mastery</a></h4><p>Hours spent training with your preferred weapons, learning and developing new combat techniques, have made you particularly effective with your weapons of choice. Choose one weapon group. Your proficiency rank increases to master with the simple weapons, martial weapons, and unarmed attacks in that group, and to expert with the advanced weapons in that group. You gain access to the <a href=\"https://2e.aonprd.com/Rules.aspx?ID=235\">critical specialization effects</a> of all weapons and unarmed attacks for which you have master proficiency.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=35\">Combat Flexibility</a></h4><p>You can prepare your tactics to suit different situations. When you make your daily preparations, you gain one fighter feat of 8th level or lower that you meet the prerequisites for and don't already have. You can use that feat until your next daily preparations.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=35\">Improved Flexibility</a></h4><p>Your extensive experience gives you even greater ability to adapt to each day's challenges. When you use combat flexibility, you can gain two fighter feats instead of one. While the first feat must still be 8th level or lower, the second feat can be up to 14th level, and you can use the first feat to meet the prerequisites of the second feat. You must meet all of the feats' prerequisites.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=35",
-  "note": "Описание есть только в оригинале Archives of Nethys."
+  "html": "<h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/fighter\">Внеочередная атака</a></h4>Вы всегда бдительно наблюдаете за противником, чтобы быстро атаковать, когда он окажется уязвим. Вы получаете ответное действие Внеочередная атака.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/fighter\">Блок щитом</a></h4>Вы получаете общую черту <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5212\" href=\"https://pf2.ru/feats/shield block\">Блок щитом</a>, дающую вам ответное действие, которое позволяет принять часть урона на щит.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/fighter\">Боевая наблюдательность</a></h4>Следя за вражескими армиями или просто стоя на посту, вы много узнаёте о противнике, просто наблюдая за ним. Ваш уровень умения во Внимании повышается до мастерского. Кроме того, вы получаете ситуативный бонус +2 к проверкам Внимания при определении инициативы, что позволяет быстрее действовать в бою.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/fighter\">Воинское оружейное мастерство</a></h4>Вы посвятили многие часы упражнениям с излюбленным оружием, изучая и отрабатывая новые приёмы, и в конце концов научились крайне эффективно с ним обращаться. Выберите одну группу оружия. Ваш уровень умения для простого и особого оружия и безоружных атак этой группы повышается до мастерского, а уровень умения для экзотического оружия этой группы — до экспертного. Вы получаете доступ к критическим эффектам всего оружия и безоружных атак, в которых умелы на мастерском уровне.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/fighter\">Боевая гибкость</a></h4>Благодаря опыту вы можете заранее подготовиться на случай непредвиденных ситуаций. Во время вашей ежедневной подготовки вы можете получить одну черту воина 8 или меньшего уровня, которой у вас ещё нет и прочим критериям которой вы соответствуете. Вы можете использовать эту черту вплоть до следующей вашей ежедневной подготовки.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/fighter\">Улучшенная боевая гибкость</a></h4>Богатый боевой опыт позволяет вам быть готовым к любой ситуации. При использовании боевой гибкости вы можете получить две черты воина вместо одной. Первая черта должна быть 8 или меньшего уровня, а вторая — 14 или меньшего уровня, причём первую черту можно использовать для выполнения критериев второй. Вы по-прежнему должны соответствовать критериям обеих черт.",
+  "url": "https://2e.aonprd.com/Classes.aspx?ID=35"
  },
  "theme-power": {
   "name": "Тяжёлое оружие",
@@ -66,33 +65,33 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-4768": {
-  "name": "Combat Assessment",
-  "html": "<p>You make a telegraphed attack to learn about your foe. Make a melee Strike. On a hit, you can immediately attempt a check to Recall Knowledge about the target. On a critical hit, you gain a +2 circumstance bonus to the check to Recall Knowledge. The target is temporarily immune to Combat Assessment for 1 day.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=7805\">Observational Analysis</a></p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "commander",
-    "name": "Commander"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4768",
-  "source": "Player Core pg. 140",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-4769": {
-  "name": "Double Slice",
-  "html": "<p>You lash out at your foe with both weapons. Make two Strikes, one with each of your two melee weapons, each using your current multiple attack penalty. Both Strikes must have the same target. If the second Strike is made with a weapon that doesn’t have the agile trait, it takes a –2 penalty.</p><p>If both attacks hit, combine their damage, and then add any other applicable effects from both weapons. You add any precision damage only once, to the attack of your choice. Combine the damage from both Strikes and apply resistances and weaknesses only once. This counts as two attacks when calculating your multiple attack penalty.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4848\">Graceful Poise</a></p>",
+  "name": "Проверка боем",
+  "html": "Вы нарочито предсказуемо атакуете врага, чтобы лучше узнать его стиль ведения боя. Совершите Удар в ближнем бою. При попадании вы немедленно можете пройти проверку, чтобы Вспомнить информацию о цели. При критическом ударе вы также получите ситуативный бонус +2 к попытке Вспомнить информацию. После этого цель временно невосприимчива к этой способности на 1 день.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding two melee weapons, each in a different hand"
+   "Архетип": "<i>Butterfly Blade</i>"
+  },
+  "traits": [
+   {
+    "slug": "commander",
+    "name": "Командор"
+   }
+  ],
+  "url": "https://pf2.ru/feats/combat%20assessment",
+  "source": "Основная книга игрока"
+ },
+ "feat-4769": {
+  "name": "Двойной взмах",
+  "html": "Вы атакуете врага каждым оружием. Совершите два Удара, по одному каждым из двух оружий ближнего боя, используя текущий штраф за последовательные атаки для каждого. У обоих Ударов должна быть одна и та же цель. Если второй Удар совершается оружием без дескриптора «быстрое», он получает штраф -2.<br>\nЕсли обе атаки успешны, суммируйте их урон, а затем добавьте все прочие эффекты каждого оружия. Урон за точность добавляется только один раз, к любой атаке по вашему выбору. Урон обоих Ударов суммируется, после чего к нему применяются устойчивости и уязвимости цели, но только один раз. При определении штрафа за последовательные атаки это считается двумя атаками.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {
+   "Требования": "вы используете два оружия ближнего боя, каждое в отдельной руке"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4769",
-  "source": "Player Core pg. 140",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/double%20slice",
+  "source": "Основная книга игрока"
  },
  "feat-1087": {
   "name": "Everstand Stance",
@@ -122,197 +121,193 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-4770": {
-  "name": "Exacting Strike",
-  "html": "<p>You make a controlled follow-up attack, fully accounting for your momentum. Make a Strike. The Strike gains the following failure effect.</p><p><b>Failure</b> This attack does not count toward your multiple attack penalty.</p>",
+  "name": "Контролируемый удар",
+  "html": "Вы совершаете атаку, контролируя размах и инерцию. Совершите Удар; он получает следующий эффект при провале.\n<br>\n<b>Провал:</b> эта атака не учитывается при определении штрафа за последовательные атаки.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "press",
-    "name": "Press"
+    "name": "Напор"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4770",
-  "source": "Player Core pg. 140",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/exacting%20strike",
+  "source": "Основная книга игрока"
  },
  "feat-4771": {
-  "name": "Point Blank Stance",
-  "html": "<p>You take aim to pick off nearby enemies quickly. When using a ranged volley weapon while you are in this stance, you don’t take the penalty to your attack rolls from the volley trait. When using a ranged weapon that doesn’t have the volley trait, you gain a +2 circumstance bonus to damage rolls on attacks against targets within the weapon’s first range increment.</p>",
+  "name": "Стрельба вблизи",
+  "html": "Вы быстро прицеливаетесь во врага неподалёку. При использовании дистанционного оружия с дескриптором «залповое» в этой стойке вы не получаете штрафа к атакам от этого дескриптора. Если вы используете дистанционное оружие без дескриптора «залповое», вы получаете ситуативный бонус +2 к броскам урона для атак по целям в пределах первого шага дистанции оружия.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding a ranged weapon"
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/238\" href=\"https://pf2.ru/archetypes/archer\">Лучник</a>",
+   "Требования": "вы используете дистанционное оружие"
   },
   "traits": [
    {
     "slug": "stance",
-    "name": "Stance"
+    "name": "Стойка"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4771",
-  "source": "Player Core pg. 140",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/point%20blank%20stance",
+  "source": "Основная книга игрока"
  },
  "feat-4772": {
-  "name": "Reactive Shield",
-  "html": "<p>You can snap your shield into place just as you would take a blow, avoiding the hit at the last second. You immediately use the Raise a Shield action and gain your shield’s bonus to AC. The circumstance bonus from the shield applies to your AC when you’re determining the outcome of the triggering attack.</p>",
+  "name": "Рефлекторная защита",
+  "html": "Вы поднимаете щит за секунду до того, как получаете удар, и отводите атаку в сторону. Вы немедленно совершаете действие Поднятие щита и получаете бонус щита к КБ. Ситуативный бонус щита к вашему КБ учитывается при определении успешности спровоцировавшей это ответное действие атаки.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding a shield",
-   "Trigger": "An enemy hits you with a melee Strike"
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/268\" href=\"https://pf2.ru/archetypes/viking\">Викинг</a>",
+   "Условие": "противник должен попасть по вам Ударом в ближнем бою",
+   "Требования": "вы используете щит"
   },
   "traits": [
    {
     "slug": "guardian",
-    "name": "Guardian"
+    "name": "Защитник"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4772",
-  "source": "Player Core pg. 140",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/reactive%20shield",
+  "source": "Основная книга игрока"
  },
  "feat-4773": {
-  "name": "Snagging Strike",
-  "html": "<p>You combine an attack with quick grappling moves to throw an enemy off balance as long as it stays in your reach. Make a Strike while keeping one hand free. If this Strike hits, the target is off-guard until the start of your next turn or until it’s no longer within the reach of your hand, whichever comes first.</p>",
+  "name": "Удар с зацепом",
+  "html": "Вы комбинируете атаки с борцовскими приёмами, чтобы свободной рукой цеплять врагов и выводить их из равновесия. Совершите Удар, оставляя одну руку свободной. Если Удар попадает, цель становится застигнутой врасплох либо до начала вашего следующего хода, либо пока не покинет зону досягаемости вашей руки (в зависимости оттого, что случится раньше).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You have one hand free, and your target is within reach of that hand"
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/270\" href=\"https://pf2.ru/archetypes/wrestler\">Борец</a>",
+   "Требования": "одна свободная рука; цель находится в зоне досягаемости этой руки"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4773",
-  "source": "Player Core pg. 141",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/snagging%20strike",
+  "source": "Основная книга игрока"
  },
  "feat-4774": {
-  "name": "Sudden Charge",
-  "html": "<p>With a quick sprint, you dash up to your foe and swing. Stride twice. If you end your movement within melee reach of at least one enemy, you can make a melee Strike against that enemy. You can use Sudden Charge while Burrowing, Climbing, Flying, or Swimming instead of Striding if you have the corresponding movement type.</p>",
+  "name": "Внезапный натиск",
+  "html": "Вы быстро подбегаете к врагу и атакуете его. Совершите Перемещение дважды. Если по завершении движения в пределах вашей зоны досягаемости в ближнем бою будет хотя бы один противник, вы можете совершить по нему Удар в ближнем бою. Вы можете использовать эту черту для Лазания, Плавания, Полёта или Рытья вместо Перемещения, если у вас есть соответствующий тип перемещения.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "barbarian",
-    "name": "Barbarian"
+    "name": "Варвар"
    },
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4774",
-  "source": "Player Core pg. 141",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/sudden%20charge",
+  "source": "Основная книга игрока"
  },
  "feat-4775": {
-  "name": "Vicious Swing",
-  "html": "<p>You unleash a particularly powerful attack that clobbers your foe but leaves you a bit unsteady. Make a melee Strike. This counts as two attacks when calculating your multiple attack penalty. If this Strike hits, you deal an extra die of weapon damage. If you’re at least 10th level, increase this to two extra dice, and if you’re at least 18th level, increase it to three extra dice.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4801\">Furious Focus</a></p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "flourish",
-    "name": "Flourish"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4775",
-  "source": "Player Core pg. 141",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-4776": {
-  "name": "Aggressive Block",
-  "html": "<p>You push back as you block, knocking your foe away or off balance. You use your shield to push the triggering creature, either automatically Shoving it 5 feet or causing it to become off-guard until the start of your next turn. The triggering creature chooses whether to be moved or become off-guard. If it chooses to be moved, you choose the direction. If the Shove would cause it to hit a solid object, enter a square of difficult terrain, or enter another creature’s space, it must become off-guard instead of being moved.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4835\">Flinging Shove</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4791\">Powerful Shove</a></p>",
+  "name": "Сокрушительный удар",
+  "html": "Вы вкладываете в удар дополнительную силу, нанося больший урон, но несколько теряя равновесие. Совершите Удар в ближнем бою; при определении штрафа за последовательные атаки он считается двумя атаками. При попадании вы наносите дополнительную кость урона оружием. На 10 уровне дополнительный урон увеличивается до двух костей урона оружия, а на 18 уровне — до трёх.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You use the Shield Block reaction, and the opponent that triggered Shield Block is adjacent to you and is your size or smaller"
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/256\" href=\"https://pf2.ru/archetypes/mauler\">Громила</a>"
+  },
+  "traits": [
+   {
+    "slug": "flourish",
+    "name": "Усилие"
+   }
+  ],
+  "url": "https://pf2.ru/feats/vicious%20swing",
+  "source": "Основная книга игрока"
+ },
+ "feat-4776": {
+  "name": "Агрессивный блок",
+  "html": "Вы блокируете атаку и сразу же отталкиваете противника или заставляете его покачнуться. Вы используете щит, чтобы толкнуть спровоцировавшее существо. Противник либо автоматически отталкивается на 5 футов (аналогично действию Толчок), либо становится застигнут врасплох до начала вашего следующего хода (по выбору противника). Если противник выберет Толчок, то вы выбираете направление перемещения. Если при этом противник должен натолкнуться на твёрдый объект, переместиться на клетку пересечённой местности или в пространство другого существа, он становится застигнутым врасплох вместо перемещения.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {
+   "Условие": "вы используете ответное действие Блок щитом; спровоцировавший его противник рядом с вами, и его размер не превышает ваш"
   },
   "traits": [
    {
     "slug": "guardian",
-    "name": "Guardian"
+    "name": "Защитник"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4776",
-  "source": "Player Core pg. 141",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/aggressive%20block",
+  "source": "Основная книга игрока"
  },
  "feat-4777": {
-  "name": "Assisting Shot",
-  "html": "<p>Using your last shot to gauge your accuracy, you can fire off a quick shot to interfere with a foe in combat. Make a Strike with a ranged weapon. If the Strike hits, the next creature other than you to attack the same target before the start of your next turn gains a +1 circumstance bonus to their roll, or a +2 circumstance bonus if your Strike was a critical hit.</p>",
+  "name": "Содействующий выстрел",
+  "html": "Вы быстро стреляете в противника, чтобы ему помешать. Совершите Удар дистанционным оружием. Если он попадает, то следующее существо, кроме вас, которое атакует ту же цель до начала вашего следующего хода, получает ситуативный бонус +1 к проверке атаки (или ситуативный бонус +2, если ваш Удар был критическим).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding a ranged weapon"
+   "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/238\" href=\"https://pf2.ru/archetypes/archer\">Лучник</a>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/121\" href=\"https://pf2.ru/archetypes/sniping duo\">Снайперская пара</a>",
+   "Требования": "вы используете дистанционное оружие"
   },
   "traits": [
    {
     "slug": "press",
-    "name": "Press"
+    "name": "Напор"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4777",
-  "source": "Player Core pg. 141",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/assisting%20shot",
+  "source": "Основная книга игрока"
  },
  "feat-4778": {
-  "name": "Blade Brake",
-  "html": "<p>You plow your weapon into a floor, wall, or another sturdy surface, anchoring yourself in place. If you would be moved 20 feet or more, you are moved only 5 feet. Otherwise, you don’t move at all.</p>",
+  "name": "Торможение клинком",
+  "html": "Вы вонзаете своё оружие в пол, стену или иную твёрдую поверхность, тем самым закрепляясь на месте. Если вы должны были переместиться на 20 футов или больше, то перемещаетесь только на 5 футов. В противном случае вы не перемещаетесь вовсе.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding a melee weapon and are within reach of a hard surface",
-   "Trigger": "You would be moved by a forced movement effect"
+   "Условие": "вы должны переместиться из-за эффекта вынужденного перемещения",
+   "Требования": "вы используете оружие ближнего боя и в вашей зоне досягаемости есть твёрдая поверхность"
   },
   "traits": [
    {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Манипуляция"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4778",
-  "source": "Player Core pg. 141",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/blade%20brake",
+  "source": "Основная книга игрока"
  },
  "feat-4779": {
-  "name": "Brutish Shove",
-  "html": "<p>Using the momentum of your last attack to throw your weight into another, you make your opponent stumble back. Make a Strike with a two-handed melee weapon. If you hit a target that is your size or smaller, that creature is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> until the end of your current turn, and you can automatically <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2380\">Shove </a>it, with the same benefits as the Shove action (including the critical success effect, if your Strike was a critical hit). If you move to follow the target, your movement doesn't trigger reactions. This Strike has the following failure effect.</p><p><b>Failure</b> The target becomes off-guard until the end of your current turn.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4835\">Flinging Shove</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4791\">Powerful Shove</a></p>",
+  "name": "Жестокий толчок",
+  "html": "Вы вкладываете в атаку свой вес и бьёте так сильно, что враг отшатывается назад. Совершите Удар двуручным оружием ближнего боя. Если вы попадаете по цели и её размер не превышает ваш, она становится <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнутой врасплох</a> до конца вашего текущего хода и вы можете автоматически совершить по ней <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2380\" href=\"https://pf2.ru/actions/shove\">Толчок</a> с обычными преимуществами (включая эффект критического успеха, если ваш Удар был критическим). Если вы решите переместиться вслед за целью, ваше движение не провоцирует ответных действий.<br>\nУдар получает следующий эффект провала.\n<br>\n<b>Провал:</b> цель застигнута врасплох до конца вашего текущего хода.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding a two-handed melee weapon"
+   "Требования": "вы используете двуручное оружие ближнего боя"
   },
   "traits": [
    {
     "slug": "press",
-    "name": "Press"
+    "name": "Напор"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4779",
-  "source": "Player Core pg. 141",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/brutish%20shove",
+  "source": "Основная книга игрока"
  },
  "feat-4780": {
-  "name": "Combat Grab",
-  "html": "<p>Using your prior attack to shift your opponent’s guard, you take another swing and grab them. Make a melee Strike while keeping one hand free. If the Strike hits, you grab the target using your free hand. The creature remains grabbed until the end of your next turn or until it Escapes, whichever comes first.</p>",
+  "name": "Боевой захват",
+  "html": "Вы бьёте противника, а затем хватаете его. Совершите Удар в ближнем бою, оставляя одну руку свободной. Если Удар попадает, вы берёте цель в захват свободной рукой. Цель остаётся в захвате до конца вашего следующего хода или до Освобождения (в зависимости оттого, что случится раньше).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You have one hand free, and your target is within reach of that hand"
+   "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/270\" href=\"https://pf2.ru/archetypes/wrestler\">Борец</a>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/182\" href=\"https://pf2.ru/archetypes/zombie\">Zombie</a>",
+   "Требования": "одна свободная рука; цель находится в зоне досягаемости этой руки"
   },
   "traits": [
    {
     "slug": "press",
-    "name": "Press"
+    "name": "Напор"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4780",
-  "source": "Player Core pg. 141",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/combat%20grab",
+  "source": "Основная книга игрока"
  },
  "feat-3623": {
   "name": "Devoted Guardian",
@@ -354,114 +349,110 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-4781": {
-  "name": "Dueling Parry (Fighter)",
-  "html": "<p>You can parry attacks against you with your one-handed weapon. You gain a +2 circumstance bonus to AC until the start of your next turn as long as you continue to meet the requirements.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4834\">Dueling Dance (Fighter)</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4811\">Dueling Riposte</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=6315\">Selfless Parry</a></p>",
+  "name": "Дуэльное парирование (воин)",
+  "html": "Вы можете парировать атаки по вам своим одноручным оружием. Вы получаете ситуативный бонус +2 к КБ до начала своего следующего хода, пока соответствуете требованиям этой черты.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding a single one-handed melee weapon and hold nothing else in your hands"
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/248\" href=\"https://pf2.ru/archetypes/duelist\">Дуэлянт</a>",
+   "Требования": "вы используете только одно одноручное оружие ближнего боя и больше ничего не держите в руках"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4781",
-  "source": "Player Core pg. 141",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/dueling%20parry%20(fighter)",
+  "source": "Основная книга игрока"
  },
  "feat-4782": {
-  "name": "Intimidating Strike",
-  "html": "<p>Your blow not only wounds creatures but also shatters their confidence. Make a melee Strike. If you hit and deal damage, the target is frightened 1, or frightened 2 on a critical hit.</p>",
+  "name": "Устрашающий удар",
+  "html": "Ваши удары не только наносят раны, но и подрывают решимость цели. Совершите Удар в ближнем бою. Если он попадает и наносит урон, цель получает испуг 1 (или испуг 2 при критическом ударе).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "barbarian",
-    "name": "Barbarian"
-   },
-   {
-    "slug": "emotion",
-    "name": "Emotion"
-   },
-   {
-    "slug": "fear",
-    "name": "Fear"
+    "name": "Варвар"
    },
    {
     "slug": "mental",
-    "name": "Mental"
+    "name": "Ментальный"
+   },
+   {
+    "slug": "fear",
+    "name": "Ужас"
+   },
+   {
+    "slug": "emotion",
+    "name": "Эмоции"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4782",
-  "source": "Player Core pg. 141",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/intimidating%20strike",
+  "source": "Основная книга игрока"
  },
  "feat-4783": {
-  "name": "Lightning Swap",
-  "html": "<p>You have practiced quickly switching between combat styles and the equipment needed for them. You Interact to stow any number of items from your hands, then draw up to two weapons or a shield and a weapon.</p>",
+  "name": "Молниеносная смена",
+  "html": "Вы научились быстро менять боевые стили и нужное для них снаряжение. Вы совершаете Взаимодействие, чтобы убрать любое количество предметов из рук, а затем выхватить 1 или 2 оружия либо щит и оружие.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "exemplar",
-    "name": "Exemplar"
+    "slug": "flourish",
+    "name": "Усилие"
    },
    {
-    "slug": "flourish",
-    "name": "Flourish"
+    "slug": "exemplar",
+    "name": "Экземплар"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4783",
-  "source": "Player Core pg. 141",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/lightning%20swap",
+  "source": "Основная книга игрока"
  },
  "feat-4784": {
-  "name": "Lunge",
-  "html": "<p>You attack an enemy at the edge of your reach. Make a Strike with a melee weapon, increasing your reach by 5 feet for that Strike. If the weapon has the disarm, shove, or trip trait, you can use the corresponding action instead of a Strike.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4838\">Lunging Stance</a></p>",
+  "name": "Выпад",
+  "html": "Вы вытягиваетесь до предела, чтобы атаковать врага вне обычной зоны досягаемости. Совершите Удар оружием ближнего боя; зона досягаемости для этого Удара увеличивается на 5 футов. Если у оружия есть дескрипторы «разоружающее», «сбивающее» или «толкающее», то вы можете вместо Удара использовать соответствующее дескриптору действие.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding a melee weapon"
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/224\" href=\"https://pf2.ru/archetypes/thlipit contestant\">Игрок в тлипит</a>",
+   "Требования": "вы используете оружие ближнего боя"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4784",
-  "source": "Player Core pg. 142",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/lunge",
+  "source": "Основная книга игрока"
  },
  "feat-4785": {
-  "name": "Rebounding Toss",
-  "html": "<p>You bounce your weapon off one foe to strike another. Make a ranged Strike with a thrown weapon. If this Strike hits, the weapon rebounds toward an enemy within 10 feet of the original target. Make an additional Strike against this second target. Both attacks count toward your multiple attack penalty, but the penalty doesn’t increase until after you’ve made both attacks.</p>",
+  "name": "Отскакивающий бросок",
+  "html": "Вы метаете ваше оружие так, чтобы оно отскочило от одного врага и попало в другого. Совершите дистанционный Удар метательным оружием. Если Удар успешен, то оружие отскочит во врага в пределах 10 футов от изначальной цели. Совершите дополнительный Удар по второй цели. Обе атаки учитываются при определении штрафа за последовательные атаки, но его значение не увеличивается, пока вы не совершите обе атаки.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding a thrown weapon"
+   "Требования": "вы используете метательное оружие"
   },
   "traits": [
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4785",
-  "source": "Player Core pg. 142",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/rebounding%20toss",
+  "source": "Основная книга игрока"
  },
  "feat-4786": {
-  "name": "Sleek Reposition",
-  "html": "<p>While your opponent is still recovering from your prior attack, you snag its armor, clothing, or flesh to move it as you please. Make a melee Strike with a finesse weapon or polearm. If you hit a target that is your size or smaller, you can automatically Reposition it, with the same benefits as the Reposition action (including the critical success effect, if your Strike was a critical hit). If you used a weapon with reach, use the weapon’s reach for this Reposition.</p><p>This Strike has the following failure effect.</p><p><b>Failure</b> The target becomes <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> until the end of your current turn.</p>",
+  "name": "Ловкая перестановка",
+  "html": "Пока ваш противник всё ещё приходит в себя после вашей последней атаки, вы цепляетесь за его броню, одежду или плоть, чтобы передвинуть его так, как вам вздумается. Совершите Удар в ближнем бою оружием с дескриптором «фехтовальное» или древковым оружием. Если вы попадаете по цели и её размер не превышает ваш, вы можете автоматически совершить Перестановку с обычными преимуществами (включая эффект критического успеха, если ваш Удар был критическим). Если вы применяли оружие с дескриптором «длинное», используйте его зону досягаемости для этой Перестановки.<br>\nУдар получает следующий эффект провала.\n<br>\n<b>Провал:</b> цель <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнута врасплох</a> до конца вашего текущего хода.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding a finesse weapon or polearm"
+   "Требования": "вы используете оружие с дескриптором «фехтовальное» или древковое оружие"
   },
   "traits": [
    {
     "slug": "press",
-    "name": "Press"
+    "name": "Напор"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4786",
-  "source": "Player Core pg. 143",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/sleek%20reposition",
+  "source": "Основная книга игрока"
  },
  "feat-3626": {
   "name": "United Assault",
@@ -490,24 +481,23 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-4787": {
-  "name": "Barreling Charge",
-  "html": "<p>You rush forward, moving enemies aside to reach your foe. You <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2305\">Stride</a>, attempting to move through your enemies’ spaces. Roll an <a href=\"https://2e.aonprd.com/Skills.aspx?ID=36\">Athletics</a> check and compare the result to the Fortitude DC of each creature whose space you attempt to move through during your Stride, moving through its space on a success but ending your movement before entering its space on a failure. You can then <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strike</a>, regardless of how your Stride ended. You can use Barreling Charge to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2310\">Burrow</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2374\">Climb</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2312\">Fly</a>, or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2381\">Swim</a> instead of Stride if you have the corresponding movement type.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4829\">Overpowering Charge</a></p>",
-  "prereqText": "Trained in Athletics",
-  "prereqHtml": "Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=3\">Athletics</a>",
+  "name": "Разбрасывающий натиск",
+  "html": "Вы несётесь к врагу, раскидывая всех на своём пути. Вы совершаете Перемещение, пытаясь двигаться через пространства врагов. Пройдите проверку Атлетики и сравните её результат со СЛ Стойкости каждого существа, через чьё пространство пытаетесь пройти во время Перемещения. При успехе вы проходите, а при провале ваше Перемещение прекращается перед пространством существа. После этого вы можете совершить Удар, вне зависимости от результата Перемещения. Вы можете использовать эту черту для Лазания, Плавания, Полёта или Рытья вместо Перемещения, если у вас есть соответствующий тип перемещения.",
+  "prereqText": "Изученная Атлетика",
+  "prereqHtml": "Изученная Атлетика",
   "fields": {},
   "traits": [
    {
     "slug": "barbarian",
-    "name": "Barbarian"
+    "name": "Варвар"
    },
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4787",
-  "source": "Player Core pg. 143",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/barreling%20charge",
+  "source": "Основная книга игрока"
  },
  "feat-9023": {
   "name": "Cheaters Always Prosper",
@@ -523,40 +513,39 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-4788": {
-  "name": "Double Shot",
-  "html": "<p>You shoot twice in blindingly fast succession. Make two Strikes, each against a separate target and with a –2 penalty. Both attacks count toward your multiple attack penalty, but the penalty doesn’t increase until after you’ve made both of them.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4808\">Triple Shot</a></p>",
+  "name": "Двойной выстрел",
+  "html": "Вы дважды стреляете навскидку. Совершите два Удара со штрафом -2, каждый по отдельной цели. Каждый Удар учитывается при определении штрафа за последовательные атаки, но его значение не увеличивается, пока вы не совершите обе атаки.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding a ranged weapon with reload 0"
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/238\" href=\"https://pf2.ru/archetypes/archer\">Лучник</a>",
+   "Требования": "вы используете дистанционное оружие с перезарядкой 0"
   },
   "traits": [
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4788",
-  "source": "Player Core pg. 143",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/double%20shot",
+  "source": "Основная книга игрока"
  },
  "feat-4789": {
-  "name": "Dual-Handed Assault",
-  "html": "<p>You snap your free hand over to grip your weapon just long enough to add momentum and deliver a more powerful blow to your opponent. Make a Strike with the required weapon. You quickly switch your grip during the Strike in order to make the attack with two hands. If the weapon doesn’t normally have the two-hand trait, increase its weapon damage die by one step for this attack. (Rules on increasing die size appear on page 276.) If the weapon has the two-hand trait, you gain the benefit of that trait and a circumstance bonus to damage equal to the weapon’s number of damage dice. When the Strike is complete, you resume gripping the weapon with only one hand. This action doesn’t end any stance or fighter feat effect that requires you to have one hand free.</p>",
+  "name": "Двуручный удар",
+  "html": "Вы ненадолго перехватываете оружие двумя руками, чтобы сильнее размахнуться и ударить. Совершите Удар требуемым оружием. Вы быстро меняете способ удержания, чтобы атаковать двумя руками. Если у оружия нет дескриптора «полуторное», для этой атаки его кость урона увеличивается на одну категорию. Если у оружия есть дескриптор «полуторное», вы получаете его преимущество и ситуативный бонус к урону, равный количеству костей урона оружия. По завершении Удара вы вновь перехватываете оружие одной рукой. Это действие не прекращает стойки или эффекты черт воина, требующие одной свободной руки.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding a one-handed melee weapon and have a free hand"
+   "Требования": "вы используете одноручное оружие ближнего боя, и у вас есть одна свободная рука"
   },
   "traits": [
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4789",
-  "source": "Player Core pg. 143",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/dual-handed%20assault",
+  "source": "Основная книга игрока"
  },
  "feat-1088": {
   "name": "Everstand Strike",
@@ -613,30 +602,29 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-7237": {
-  "name": "Haft Striker Stance",
-  "html": "<p>You enter a stance that allows you to leverage the haft of your weapon to brutal effect as an effective and frighteningly efficient weapon in its own right. You treat the haft of your wielded weapon as a simple weapon dealing 1d4 bludgeoning damage. The haft is in the <a href=\"https://2e.aonprd.com/WeaponGroups.aspx?ID=5\">club</a> group and has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=526\">agile</a> and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=602\">finesse</a> traits. The haft shares any <a href=\"https://2e.aonprd.com/Rules.aspx?ID=3167\">fundamental runes</a> attached to the main weapon, so long as it would normally qualify for them.</p><p>While in Haft Striker Stance, you can use feats and abilities that normally require you to be wielding two melee weapons each in a different hand, treating the haft as the second weapon, but you can’t use abilities that require you to be wielding a two-handed weapon.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=7238\">Haft Beatdown</a></p>",
+  "name": "Стойка бьющего древком",
+  "html": "Вы принимаете стойку, которая позволяет вам использовать рукоять оружие для неожиданно грубых приёмов, эффективных и пугающе действенных. Вы считаете рукоять вашего оружия простым оружием с 1d4 дробящего урона. Рукоять относится к группе <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/5\" href=\"https://pf2.ru/weapongroups/club\">Дубины</a> и имеет дескрипторы <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/526\" href=\"https://pf2.ru/traits/agile\">«быстрое»</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/602\" href=\"https://pf2.ru/traits/finesse\">«фехтовальное»</a>. Рукоять разделяет эффекты любых фундаментальных рун, прикреплённых к основному оружию, до тех пор, пока она соответствует их критериям.<br>\nНаходясь в Стойке бьющего древком, вы можете использовать черты и способности, которые обычно требуют от вас владения двумя оружиями ближнего боя в разных руках, рассматривая рукоять как второе оружие, но вы не можете использовать способности, которые требуют от вас использования двуручного оружия.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding a two-handed <a href=\"https://2e.aonprd.com/WeaponGroups.aspx?ID=8\">hammer</a>, <a href=\"https://2e.aonprd.com/WeaponGroups.aspx?ID=14\">spear</a>, or <a href=\"https://2e.aonprd.com/WeaponGroups.aspx?ID=11\">polearm</a>."
+   "Требования": "вы используете двуручное оружие из групп <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/8\" href=\"https://pf2.ru/weapongroups/hammer\">Молоты</a>, <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/14\" href=\"https://pf2.ru/weapongroups/spear\">Копья</a> или <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/11\" href=\"https://pf2.ru/weapongroups/polearm\">Древковое</a>"
   },
   "traits": [
    {
-    "slug": "ranger",
-    "name": "Ranger"
+    "slug": "rogue",
+    "name": "Плут"
    },
    {
-    "slug": "rogue",
-    "name": "Rogue"
+    "slug": "ranger",
+    "name": "Следопыт"
    },
    {
     "slug": "stance",
-    "name": "Stance"
+    "name": "Стойка"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7237",
-  "source": "War of Immortals pg. 59",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/haft%20striker%20stance",
+  "source": "Война Бессмертных"
  },
  "feat-3573": {
   "name": "Inured to Alchemy",
@@ -687,203 +675,201 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-4790": {
-  "name": "Parting Shot",
-  "html": "<p>You jump back and make a quick shot that catches your opponent by surprise. You Step and then make a ranged Strike with the required weapon. Your target is off-guard against the attack.</p>",
+  "name": "Прощальный выстрел",
+  "html": "Отступая, вы совершаете быстрый выстрел, сбивающий врага с толку. Вы совершаете Шаг, а затем дистанционный Удар требуемым оружием. Ваша цель считается застигнутой врасплох для этой атаки.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding a loaded ranged weapon or a ranged weapon with reload 0"
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/238\" href=\"https://pf2.ru/archetypes/archer\">Лучник</a>",
+   "Требования": "вы используете дистанционное оружие, которое уже заряжено или у которого перезарядка 0"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4790",
-  "source": "Player Core pg. 143",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/parting%20shot",
+  "source": "Основная книга игрока"
  },
  "feat-4791": {
-  "name": "Powerful Shove",
-  "html": "<p>You can push larger foes around with your attack. You can use Aggressive Block or Brutish Shove against a creature up to two sizes larger than you.</p><p>When a creature you Shove or knock back with a shield, polearm, or club’s critical specialization effect has to stop moving because it would hit an object, it takes damage equal to your Strength modifier (minimum 1).</p>",
-  "prereqText": "Aggressive Block or Brutish Shove",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4776\">Aggressive Block</a> or <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4779\">Brutish Shove</a>",
+  "name": "Мощный толчок",
+  "html": "Вы можете отталкивать более крупных противников. Вы можете использовать Агрессивный блок или Жестокий толчок против существа, размер которого больше вашего на две категории или менее.<br>\nКогда существо после вашего Толчка или принудительного перемещения критическим эффектом древкового оружия, дубин или щитов прекращает движение, натолкнувшись на объект, оно получает урон, равный вашему модификатору Силы (минимум 1).",
+  "prereqText": "Агрессивный блок или Жестокий толчок",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4776\" href=\"https://pf2.ru/feats/aggressive block\">Агрессивный блок</a> или <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4779\" href=\"https://pf2.ru/feats/brutish shove\">Жестокий толчок</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4791",
-  "source": "Player Core pg. 143",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/powerful%20shove",
+  "source": "Основная книга игрока"
  },
  "feat-4792": {
-  "name": "Quick Reversal",
-  "html": "<p>You turn your foes’ flanking against them with a quick reverse. Make a melee Strike against one of the flanking enemies and make a second Strike with the same weapon or unarmed attack against a different enemy that is flanking you. This second Strike has the same multiple attack penalty of the initial attack and doesn’t count toward your multiple attack penalty.</p>",
+  "name": "Быстрый обратный удар",
+  "html": "Вы обращаете позицию противников себе на пользу, нанося обратный удар. Совершите Удар в ближнем бою по одному из взявших вас в тиски противников, затем совершите второй Удар тем же оружием или безоружной атакой по другому взявшему вас в тиски противнику. Для второго Удара используется тот же штраф за последовательные атаки, что и для первого, и он не учитывается при определении этого штрафа.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are flanked by at least two enemies"
+   "Требования": "вас взяли в тиски хотя бы два противника"
+  },
+  "traits": [
+   {
+    "slug": "press",
+    "name": "Напор"
+   },
+   {
+    "slug": "flourish",
+    "name": "Усилие"
+   }
+  ],
+  "url": "https://pf2.ru/feats/quick%20reversal",
+  "source": "Основная книга игрока"
+ },
+ "feat-4793": {
+  "name": "Перемещение за щитом",
+  "html": "Поднятый щит прикрывает вас от ударов противников. Когда ваш щит поднят, вы можете совершить Перемещение на расстояние вплоть до половины своей скорости, не провоцируя при этом ответных действий, вызываемых движением (например, Внеочередных атак). Вы можете использовать Перемещение за щитом при Плавании или Полёте, если у вас есть соответствующий тип перемещения.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {
+   "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/240\" href=\"https://pf2.ru/archetypes/bastion\">Бастион</a>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/268\" href=\"https://pf2.ru/archetypes/viking\">Викинг</a>"
+  },
+  "traits": [],
+  "url": "https://pf2.ru/feats/shielded%20stride",
+  "source": "Основная книга игрока"
+ },
+ "feat-4794": {
+  "name": "Нокдаун",
+  "html": "Вы совершаете атаку, чтобы вывести противника из равновесия, а затем немедленно пытаетесь повалить его на землю. Совершите Удар в ближнем бою. Если он попадает и наносит урон, вы можете совершить проверку Атлетики для Сбивания с ног существа, по которому попали. Если вы используете двуручное оружие ближнего боя, вы можете игнорировать требование действия Сбивание с ног к наличию свободной руки. Обе атаки учитываются при определении штрафа за последовательные атаки, но его значение не увеличивается, пока вы не совершите обе атаки.",
+  "prereqText": "Изученная Атлетика",
+  "prereqHtml": "Изученная Атлетика",
+  "fields": {
+   "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/256\" href=\"https://pf2.ru/archetypes/mauler\">Громила</a>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/224\" href=\"https://pf2.ru/archetypes/thlipit contestant\">Игрок в тлипит</a>"
   },
   "traits": [
    {
     "slug": "flourish",
-    "name": "Flourish"
-   },
-   {
-    "slug": "press",
-    "name": "Press"
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4792",
-  "source": "Player Core pg. 143",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-4793": {
-  "name": "Shielded Stride",
-  "html": "<p>When your shield is up, your enemies’ blows can’t touch you. When you have your shield raised, you can Stride to move half your Speed without triggering reactions that are triggered by your movement (such as Reactive Strikes). You can use Shielded Stride while Flying or Swimming instead of Striding if you have the corresponding movement type.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4793",
-  "source": "Player Core pg. 143",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-4794": {
-  "name": "Slam Down",
-  "html": "<p>You make an attack to knock a foe off balance, then follow up immediately with a sweep to topple them. Make a melee Strike. If it hits and deals damage, you can attempt an Athletics check to Trip the creature you hit. If you’re wielding a two-handed melee weapon, you can ignore Trip’s requirement that you have a hand free. Both attacks count toward your multiple attack penalty, but the penalty doesn’t increase until after you’ve made both of them.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4821\">Crashing Slam</a></p>",
-  "prereqText": "Trained in Athletics",
-  "prereqHtml": "Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=3\">Athletics</a>",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "flourish",
-    "name": "Flourish"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4794",
-  "source": "Player Core pg. 143",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/slam%20down",
+  "source": "Основная книга игрока"
  },
  "feat-4795": {
-  "name": "Swipe",
-  "html": "<p>You make a wide, arcing swing. Make a melee Strike and compare the attack roll result to the AC of up to two foes, each of whom must be within your melee reach and adjacent to each other. Roll damage only once and apply it to each creature you hit. A Swipe counts as two attacks for your multiple attack penalty.</p><p>If you’re using a weapon with the sweep trait, its modifier applies to all your Swipe attacks.</p>",
+  "name": "Размах",
+  "html": "Вы широко размахиваетесь, нанося удар по дуге. Совершите один Удар в ближнем бою и сравните результат проверки атаки с КБ двух или менее противников, стоящих рядом друг с другом в вашей зоне досягаемости в ближнем бою. Совершите один бросок урона и примените его результат к каждому существу, по которому попали. При определении штрафа за последовательные атаки Размах считается двумя атаками.<br>\nЕсли вы используете оружие с дескриптором «размашистое», его модификатор применяется для всех атак при Размахе.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "barbarian",
-    "name": "Barbarian"
+    "name": "Варвар"
    },
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4795",
-  "source": "Player Core pg. 144",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/swipe",
+  "source": "Основная книга игрока"
  },
  "feat-4796": {
-  "name": "Twin Parry",
-  "html": "<p>You use your two weapons to parry attacks. You gain a +1 circumstance bonus to AC until the start of your next turn, or a +2 circumstance bonus if either weapon has the parry trait. You lose this circumstance bonus if you no longer meet this feat’s requirement.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4853\">Twinned Defense (Fighter)</a></p>",
+  "name": "Парное парирование",
+  "html": "Вы можете использовать оба оружия для отражения атак. Вы получаете ситуативный бонус +1 к КБ до начала своего следующего хода (или ситуативный бонус +2, если хотя бы у одного оружия есть дескриптор «парирующее»). Вы лишаетесь ситуативного бонуса, если перестаёте соответствовать требованиям этой черты.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding two melee weapons, one in each hand"
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/247\" href=\"https://pf2.ru/archetypes/dual-weapon warrior\">Боец парным оружием</a>",
+   "Требования": "вы используете два оружия ближнего боя, каждое в отдельной руке"
   },
   "traits": [
    {
     "slug": "ranger",
-    "name": "Ranger"
+    "name": "Следопыт"
+   },
+   {
+    "slug": "swashbuckler",
+    "name": "Сорвиголова"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4796",
-  "source": "Player Core pg. 144",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/twin%20parry",
+  "source": "Основная книга игрока"
  },
  "feat-4797": {
-  "name": "Advanced Weapon Training",
-  "html": "<p>You’ve studied the art of wielding an advanced weapon. Choose a weapon group. You gain proficiency with all advanced weapons in that group as if they were martial weapons of their weapon group.</p>",
+  "name": "Обращение с экзотическим оружием",
+  "html": "Вы научились приёмам обращения с экзотическим оружием. Выберите группу оружия. Ваш уровень умения для всего экзотического оружия этой группы равен уровню умения для особого оружия этой группы.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4797",
-  "source": "Player Core pg. 144",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/advanced%20weapon%20training",
+  "source": "Основная книга игрока"
  },
  "feat-4798": {
-  "name": "Advantageous Assault",
-  "html": "<p>After compromising your enemy’s movement, you deliver a more deadly blow. Make a Strike against a creature that is grabbed, prone, or restrained. You gain a circumstance bonus to damage on this Strike equal to the number of weapon damage dice, or that number + 2 if you’re wielding the weapon in two hands. The Strike gains the following failure effect.</p><p><b>Failure</b> You deal damage to the target equal to the number of weapon damage dice, or that number + 2 if you're wielding the weapon in two hands. This damage has the same damage type as the weapon.</p>",
+  "name": "Атака с преимуществом",
+  "html": "Вы способны нанести больший урон, если цель не может перемещаться. Совершите Удар по существу в состоянии захвата, обездвиженности или распластанности. Вы получаете ситуативный бонус к урону этого Удара, равный количеству костей урона оружия (если вы используете оружие двумя руками, бонус увеличивается ещё на 2).<br>\nУдар получает следующий эффект провала.\n<br>\n<b>Провал:</b> вы наносите цели урон, равный количеству костей урона оружия (если вы используете оружие двумя руками, бонус увеличивается ещё на 2). Тип урона тот же, что у вашего оружия.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "press",
-    "name": "Press"
+    "name": "Напор"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4798",
-  "source": "Player Core pg. 144",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/advantageous%20assault",
+  "source": "Основная книга игрока"
  },
  "feat-4799": {
-  "name": "Dazing Blow",
-  "html": "<p>You pummel a held foe, hoping to stagger them. Make a melee Strike against a creature you have grabbed. The weapon damage from this Strike is bludgeoning damage. If the Strike hits, the creature must attempt a Fortitude save against your class DC; this is an incapacitation effect.</p><p><b>Critical Success</b> The creature is unaffected.</p><p><b>Success</b> The creature is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=36\">stunned 1</a>.</p><p><b>Failure</b> The creature is stunned 2.</p><p><b>Critical Failure</b> The creature is stunned 3.</p>",
+  "name": "Шокирующее избиение",
+  "html": "Вы бьёте взятое в захват существо так, чтобы ненадолго вывести из строя. Совершите Удар в ближнем бою по существу у вас в захвате. Урон оружия при этом Ударе считается дробящим. Если удар попадает, существо должно пройти испытание Стойкости против вашей классовой СЛ; это эффект с дескриптором «устранение».\n<br>\n<b>Критический успех:</b> существо избегает эффекта.\n<br>\n<b>Успех:</b> существо получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/93\" href=\"https://pf2.ru/conditions/stunned\">шок 1</a>.\n<br>\n<b>Провал:</b> существо получает шок 2.\n<br>\n<b>Критический провал:</b> существо получает шок 3.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You have a creature grabbed"
+   "Требования": "существо у вас в захвате"
   },
   "traits": [
    {
     "slug": "press",
-    "name": "Press"
+    "name": "Напор"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4799",
-  "source": "Player Core pg. 144",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/dazing%20blow",
+  "source": "Основная книга игрока"
  },
  "feat-4800": {
-  "name": "Disarming Stance",
-  "html": "<p>You adopt a fencing stance that improves your control over your weapon. While you are in this stance, you gain a +1 circumstance bonus to Athletics checks to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2383\">Disarm</a> and a +2 circumstance bonus to your Reflex DC when defending against checks to Disarm you. In addition, you can attempt to Disarm creatures up to two sizes larger than you.</p>",
-  "prereqText": "Trained in Athletics",
-  "prereqHtml": "Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=3\">Athletics</a>",
+  "name": "Разоружающая стойка",
+  "html": "Вы принимаете фехтовальную стойку, позволяющую лучше контролировать оружие. Пока вы в этой стойке, вы получаете ситуативный бонус +1 к проверкам Атлетики для Разоружения и ситуативный бонус +2 к СЛ Реакции против попыток Разоружения вас противником. Кроме этого, вы можете использовать Разоружение против существ, размер которых больше вашего на две категории или менее.",
+  "prereqText": "Изученная Атлетика",
+  "prereqHtml": "Изученная Атлетика",
   "fields": {
-   "Requirements": "You are wielding a single one-handed melee weapon and hold nothing else in your hands"
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/248\" href=\"https://pf2.ru/archetypes/duelist\">Дуэлянт</a>",
+   "Требования": "вы используете только одно одноручное оружие ближнего боя и больше ничего не держите в руках"
   },
   "traits": [
    {
     "slug": "stance",
-    "name": "Stance"
+    "name": "Стойка"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4800",
-  "source": "Player Core pg. 145",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/disarming%20stance",
+  "source": "Основная книга игрока"
  },
  "feat-4801": {
-  "name": "Furious Focus",
-  "html": "<p>You’ve learned to maintain your balance even when swinging furiously. When you make a Vicious Swing with a melee weapon you’re wielding in two hands, it counts as one attack toward your multiple attack penalty instead of two.</p>",
-  "prereqText": "Vicious Swing",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4775\">Vicious Swing</a>",
+  "name": "Яростная концентрация",
+  "html": "Вы научились сохранять равновесие, даже размахивая оружием со всей силы. Когда вы совершаете Сокрушительный удар оружием ближнего боя, используемым двумя руками, он считается за одну атаку при определении штрафа за последовательные атаки (а не за две, как обычно).",
+  "prereqText": "Сокрушительный удар",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4775\" href=\"https://pf2.ru/feats/vicious swing\">Сокрушительный удар</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4801",
-  "source": "Player Core pg. 145",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/furious%20focus",
+  "source": "Основная книга игрока"
  },
  "feat-4802": {
-  "name": "Guardian's Deflection (Fighter)",
-  "html": "<p>You use your weapon to deflect the attack against your ally, granting a +2 circumstance bonus to their Armor Class against the triggering attack. This turns the triggering critical hit into a hit, or the triggering hit into a miss.</p>",
+  "name": "Отведение удара (воин)",
+  "html": "Вы отводите оружием удар от союзника, давая ему ситуативный бонус +2 к КБ против спровоцировавшей это ответное действие атаки. Он превращает критический удар в обычный или успешную атаку — в промах.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding a single one-handed melee weapon and hold nothing else in your hands.",
-   "Trigger": "An ally within your melee reach is hit by an attack, you can see the attacker, and the ally gaining a +2 circumstance bonus to AC would turn the critical hit into a hit or the hit into a miss"
+   "Условие": "атака должна попасть по союзнику в вашей зоне досягаемости в ближнем бою; вы можете видеть атакующего; если бы союзник получил ситуативный бонус +2 к КБ, критический удар стал бы обычным или успешная атака стала бы промахом",
+   "Требования": "вы используете только одно одноручное оружие ближнего боя и больше ничего не держите в руках"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4802",
-  "source": "Player Core pg. 145",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/guardian's%20deflection%20(fighter)",
+  "source": "Основная книга игрока"
  },
  "feat-3574": {
   "name": "Pain Tolerance",
@@ -908,67 +894,65 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-4803": {
-  "name": "Reflexive Shield",
-  "html": "<p>You can use your shield to fend off explosions and the like. When you Raise your Shield, you gain your shield’s circumstance bonus to Reflex saves.</p><p><b>Special</b> If you have the Shield Block reaction, damage you take as a result of a Reflex save can trigger that reaction, even if the damage isn’t physical damage.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4849\">Improved Reflexive Shield</a></p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "guardian",
-    "name": "Guardian"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4803",
-  "source": "Player Core pg. 145",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-4804": {
-  "name": "Revealing Stab",
-  "html": "<p>You drive your piercing weapon into an imperceptible foe, revealing its location to your allies. Make a Strike with a piercing melee weapon. If the target is concealed, you don’t need to attempt a flat check to target it, and if it’s hidden, the DC of the flat check to target it is 5. If you hit and deal damage, you can drive the weapon you attacked with into the target (if it’s corporeal), revealing its current position. You Release the weapon, and it becomes lodged in the target. If the target is concealed, no flat check is needed to target it, and if it’s hidden, the DC of the flat check to target it is 5, and the creature can’t become undetected. These benefits apply only for observers who can see your weapon stuck in the target. If the target is invisible, the weapon remains visible while lodged in it.</p><p>This benefit lasts until the weapon is removed from the creature. An adjacent creature or the target can remove the weapon with two Interact actions.</p>",
+  "name": "Реакция щитоносца",
+  "html": "Вы прикрываетесь щитом от эффектов с областью и иного урона. Когда вы используете Поднятие щита, вы добавляете ситуативный бонус щита к испытаниям Реакции.<br>\n<b>Примечание:</b> если у вас есть ответное действие Блок щитом, его можно использовать, если вы получаете урон (даже не физический) в результате испытания Реакции.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding a melee weapon that can deal piercing damage"
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/240\" href=\"https://pf2.ru/archetypes/bastion\">Бастион</a>"
+  },
+  "traits": [
+   {
+    "slug": "guardian",
+    "name": "Защитник"
+   }
+  ],
+  "url": "https://pf2.ru/feats/reflexive%20shield",
+  "source": "Основная книга игрока"
+ },
+ "feat-4804": {
+  "name": "Разоблачающий укол",
+  "html": "Вы втыкаете колющее оружие в невидимку, выдавая его местоположение. Совершите Удар колющим оружием ближнего боя. Вам не нужно совершать чистую проверку для попадания по плохо видимому существу, а чтобы выбрать целью спрятанное существо, достаточно успешной чистой проверки со СЛ 5. Если Удар попадает и наносит урон, вы можете воткнуть это оружие в небестелесную цель, выдавая тем самым её текущее местоположение. Вы совершаете Отпускание оружия, и оно застревает в цели. Если цель плохо видима, остальным существам не требуется чистая проверка, чтобы попасть по ней. Если цель спрятанная, чтобы выбрать её целью, достаточно успешной чистой проверки со СЛ 5. Для получения описанных преимуществ существа должны быть способны видеть ваше оружие, а сама цель не может стать необнаруженной для того, кто видит оружие. Если цель невидима, застрявшее в ней оружие остаётся видимым.<br>\nЭти преимущества сохраняются, пока оружие остаётся в существе. Цель или стоящее рядом существо может вытащить оружие, потратив 2 действия Взаимодействия.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {
+   "Требования": "вы используете оружие ближнего боя, наносящее колющий урон"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4804",
-  "source": "Player Core pg. 145",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/revealing%20stab",
+  "source": "Основная книга игрока"
  },
  "feat-4805": {
-  "name": "Ricochet Stance (Fighter)",
-  "html": "<p>You adopt a stance to rebound your thrown weapons toward you. While you are in this stance, any thrown weapons you use as part of a ranged Strike to deal bludgeoning or slashing damage immediately return to your hand, enabling you to use them for additional Strikes. You must be within the weapon’s listed range increment and have a hand free to catch the weapon. If you make a ranged Strike with a thrown weapon outside of its listed range increment, it instead flies back toward you a number of feet equal to its listed range increment and then falls to the ground.</p>",
+  "name": "Стойка рикошета (воин)",
+  "html": "Вы становитесь в стойку, готовясь метать оружие так, чтобы оно возвращалось к вам. Пока вы в этой стойке, всё метательное оружие, используемое вами при дистанционных Ударах для нанесения дробящего или режущего урона, немедленно возвращается вам в руки, позволяя применять его для дополнительных Ударов.<br>\nВы должны быть в пределах первого шага дистанции этого оружия, и у вас должна быть свободная рука, чтобы поймать его. Если вы совершаете дистанционный Удар метательным оружием за пределами первого шага дистанции, оно вернётся на количество футов, равное первому шагу дистанции, и упадёт на землю.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "stance",
-    "name": "Stance"
+    "name": "Стойка"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4805",
-  "source": "Player Core pg. 145",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/ricochet%20stance%20(fighter)",
+  "source": "Основная книга игрока"
  },
  "feat-4806": {
-  "name": "Shatter Defenses",
-  "html": "<p>Your offense exploits your enemy’s fear. Make a melee Strike against a frightened creature. If you hit and deal damage, the target becomes off-guard until its frightened condition ends. If the target was already off-guard to you when you damaged it with this Strike, it can’t reduce its frightened value below 1 until the start of your next turn.</p>",
+  "name": "Брешь в защите",
+  "html": "При атаке вы пользуетесь страхами противника. Совершите Удар в ближнем бою по испуганному существу. Если он попадает и наносит урон, цель застигнута врасплох, пока не прекратится испуг. Если при получении урона от Удара цель уже считалась для вас застигнутой врасплох, она не может снизить значение своего испуга ниже 1 до начала вашего следующего хода.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "A frightened creature is in your melee reach"
+   "Требования": "в вашей зоне досягаемости в ближнем бою есть испуганное существо"
   },
   "traits": [
    {
     "slug": "press",
-    "name": "Press"
+    "name": "Напор"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4806",
-  "source": "Player Core pg. 145",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/shatter%20defenses",
+  "source": "Основная книга игрока"
  },
  "feat-3634": {
   "name": "Shield Wall",
@@ -999,9 +983,7 @@
   "prereqText": "[ Поборник ] божественный союзник (щит); [ Поборник ] добро; [ Воин ] Блок щитом",
   "prereqHtml": "[ <a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/58\" href=\"https://pf2.ru/classes/champion?tab=details\">Поборник</a> ] <a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/58\" href=\"https://pf2.ru/classes/champion?tab=details\">божественный союзник (щит)</a>; [ <a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/58\" href=\"https://pf2.ru/classes/champion?tab=details\">Поборник</a> ] <a class=\"item-link quicklink item-link--championtenet\" data-key=\"championtenet/1\" href=\"https://pf2.ru/championtenets/good\">добро</a>; [ <a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/35\" href=\"https://pf2.ru/classes/fighter?tab=details\">Воин</a> ] <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5212\" href=\"https://pf2.ru/feats/shield block\">Блок щитом</a>",
   "fields": {
-   "Источник": "<a class=\"item-link quicklink item-link--source\" data-key=\"source/216\" href=\"https://pf2.ru/sources/player core\">Основная книга игрока</a>",
-   "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/240\" href=\"https://pf2.ru/archetypes/bastion\">Бастион</a>,  <i>Knight Vigilant</i>",
-   "Критерии": "[Поборник] божественный союзник (щит); [Поборник] <a class=\"item-link quicklink item-link--championtenet\" data-key=\"championtenet/1\" href=\"https://pf2.ru/championtenets/good\">добро</a>; [Воин] <span class=\"rhombus-wrap\">"
+   "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/240\" href=\"https://pf2.ru/archetypes/bastion\">Бастион</a>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/27\" href=\"https://pf2.ru/archetypes/knight vigilant\">Knight Vigilant</a>"
   },
   "traits": [
    {
@@ -1017,52 +999,53 @@
   "source": "Основная книга игрока"
  },
  "feat-7268": {
-  "name": "Spear Dancer",
-  "html": "<p>You favor weapons that allow you to lash out viciously while keeping enemies at bay, giving you an opportunity to strike without fear of reprisal. You <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2304\">Step</a> and then <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strike</a> with a <a href=\"https://2e.aonprd.com/WeaponGroups.aspx?ID=14\">spear</a> or <a href=\"https://2e.aonprd.com/WeaponGroups.aspx?ID=11\">polearm</a> you are wielding, or Strike with the spear or polearm and then Step.</p>",
+  "name": "Танцующий с копьем",
+  "html": "Вы предпочитаете оружие, которое позволяет вам поддерживать яростный натиск, удерживая врагов на расстоянии, давая вам возможность наносить удары, не опасаясь попасть под удар в ответ. Вы делаете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2304\" href=\"https://pf2.ru/actions/step\">Шаг</a>, а затем наносите <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> копьём или древковым оружием, которое используете, либо наоборот, сначала наносите Удар копьём или древковым оружием, а затем делаете Шаг.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding a weapon from the <a href=\"https://2e.aonprd.com/WeaponGroups.aspx?ID=14\">spear</a> or <a href=\"https://2e.aonprd.com/WeaponGroups.aspx?ID=11\">polearm</a> group"
+   "Требования": "вы используете оружие из групп <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/14\" href=\"https://pf2.ru/weapongroups/spear\">Копья</a> или <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/11\" href=\"https://pf2.ru/weapongroups/polearm\">Древковое</a>"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7268",
-  "source": "War of Immortals pg. 67",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/spear%20dancer",
+  "source": "Война Бессмертных"
  },
  "feat-4808": {
-  "name": "Triple Shot",
-  "html": "<p>You can quickly fire multiple shots with greater control. When you use Double Shot, you can make the attacks against the same target. You can add an additional action to Double Shot to make three ranged Strikes instead of two. If you do, the penalty is –4. All attacks count toward your multiple attack penalty, but the penalty doesn’t increase until after you’ve made all of them.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4851\">Multishot Stance</a></p>",
-  "prereqText": "Double Shot",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4788\">Double Shot</a>",
-  "fields": {},
+  "name": "Тройной выстрел",
+  "html": "Вы повышаете свою скорострельность и точность. При использовании Двойного выстрела вы можете совершать атаки по одной цели. Если вы потратите на Двойной выстрел дополнительное действие, то можете совершить три дистанционных Удара вместо двух, но со штрафом -4. Каждая атака учитывается при определении штрафа за последовательные атаки, но его значение не увеличивается, пока вы не совершите все атаки.",
+  "prereqText": "Двойной выстрел",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4788\" href=\"https://pf2.ru/feats/double shot\">Двойной выстрел</a>",
+  "fields": {
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/238\" href=\"https://pf2.ru/archetypes/archer\">Лучник</a>"
+  },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4808",
-  "source": "Player Core pg. 145",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/triple%20shot",
+  "source": "Основная книга игрока"
  },
  "feat-4809": {
-  "name": "Blind-Fight",
-  "html": "<p>Your battle instincts make you more aware of concealed and invisible opponents. You don’t need to succeed at a flat check to target concealed creatures. You’re not off-guard to creatures that are hidden from you (unless you’re off-guard to them for reasons other than the hidden condition), and you need only a successful DC 5 flat check to target a hidden creature.</p><p>While you’re adjacent to an undetected creature of your level or lower, it is instead only hidden from you</p>",
-  "prereqText": "master in Perception",
-  "prereqHtml": "master in Perception",
-  "fields": {},
+  "name": "Бой вслепую",
+  "html": "Ваши инстинкты позволяют лучше чувствовать плохо видимых и невидимых противников. Вам не нужно совершать чистой проверки, чтобы выбрать целью плохо видимое существо. Вы не считаетесь застигнутым врасплох спрятанными от вас существами (если не застигнуты ими врасплох по иной причине, помимо спрятанности), и чтобы выбрать спрятанное существо целью, вам достаточно успешной чистой проверки со СЛ 5.<br>\nКогда вы рядом с необнаруженным существом, уровень которого равен или меньше вашего, оно вместо необнаруженного считается для вас спрятанным.",
+  "prereqText": "мастерское Внимание",
+  "prereqHtml": "мастерское Внимание",
+  "fields": {
+   "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/171\" href=\"https://pf2.ru/archetypes/exorcist\">Exorcist</a>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/63\" href=\"https://pf2.ru/archetypes/horizon walker\">Идущий за горизонт</a>"
+  },
   "traits": [
    {
+    "slug": "rogue",
+    "name": "Плут"
+   },
+   {
     "slug": "investigator",
-    "name": "Investigator"
+    "name": "Следователь"
    },
    {
     "slug": "ranger",
-    "name": "Ranger"
-   },
-   {
-    "slug": "rogue",
-    "name": "Rogue"
+    "name": "Следопыт"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4809",
-  "source": "Player Core pg. 145",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/blind-fight",
+  "source": "Основная книга игрока"
  },
  "feat-9026": {
   "name": "Cannonball Fall",
@@ -1088,40 +1071,38 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-4810": {
-  "name": "Disorienting Opening",
-  "html": "<p>You use your foes’ openings to expose even greater weaknesses. When you hit a creature as part of a Reactive Strike, that creature becomes off-guard until the start of your next turn.</p>",
-  "prereqText": "Reactive Strike",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Actions.aspx?ID=2256\">Reactive Strike</a>",
+  "name": "Дезориентирующее отвлечение",
+  "html": "Пользуясь брешью в обороне врага, вы раскрываете его слабости. Когда вы попадаете по существу в качестве части Внеочередной атаки, оно застигнуто врасплох до начала вашего следующего хода.",
+  "prereqText": "Внеочередная атака",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2256\" href=\"https://pf2.ru/actions/reactive strike\">Внеочередная атака</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4810",
-  "source": "Player Core pg. 146",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/disorienting%20opening",
+  "source": "Основная книга игрока"
  },
  "feat-4811": {
-  "name": "Dueling Riposte",
-  "html": "<p>You elegantly counterattack against your flailing enemy. Make a melee Strike against or attempt to Disarm the triggering creature.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4843\">Guiding Riposte</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4836\">Improved Dueling Riposte</a></p>",
-  "prereqText": "Dueling Parry (Fighter)",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4781\">Dueling Parry (Fighter)</a>",
+  "name": "Дуэльная контратака",
+  "html": "Вы элегантно контратакуете промахнувшегося врага. Совершите действие Разоружение или Удар в ближнем бою против спровоцировавшего это ответное действие существа.",
+  "prereqText": "Дуэльное парирование (воин)",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4781\" href=\"https://pf2.ru/feats/dueling parry (fighter)\">Дуэльное парирование (воин)</a>",
   "fields": {
-   "Requirements": "You are benefiting from Dueling Parry",
-   "Trigger": "A creature within your reach critically fails a Strike against you"
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/248\" href=\"https://pf2.ru/archetypes/duelist\">Дуэлянт</a>",
+   "Условие": "существо в вашей зоне досягаемости совершает по вам Удар и критически проваливает проверку атаки",
+   "Требования": "у вас есть преимущество Дуэльного парирования"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4811",
-  "source": "Player Core pg. 146",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/dueling%20riposte",
+  "source": "Основная книга игрока"
  },
  "feat-4812": {
-  "name": "Felling Strike",
-  "html": "<p>Your attack can ground an airborne foe. Make a Strike. If it hits and deals damage to a flying target, the target falls up to 120 feet. The fall is gradual enough that if it causes the target to hit the ground, the target takes no damage from the fall.</p><p>If the attack is a critical hit, the target can’t Fly, Leap, levitate, or otherwise leave the ground until the end of your next turn.</p>",
+  "name": "Валящий удар",
+  "html": "Ваша атака заставляет летающего противника приземлиться. Совершите Удар; если он попадает и наносит урон летающей цели, она падает на 120 футов или менее. Если при этом она падает на землю, то не получает урона от падения.<br>\nПри критическом ударе цель до конца вашего следующего хода лишается Полёта, Прыжка, левитации и иных способов оторваться от земли.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4812",
-  "source": "Player Core pg. 146",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/felling%20strike",
+  "source": "Основная книга игрока"
  },
  "feat-1091": {
   "name": "Impassable Wall Stance",
@@ -1150,20 +1131,19 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-4813": {
-  "name": "Incredible Aim",
-  "html": "<p>By spending a moment to focus, you can ensure your attack strikes true. Make a ranged weapon Strike. On this Strike, you gain a +2 circumstance bonus to the attack roll and ignore the target’s concealed condition.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4837\">Incredible Ricochet</a></p>",
+  "name": "Невероятная меткость",
+  "html": "Как только вы полностью сосредотачиваетесь на прицеливании, ваша меткость существенно возрастает. Совершите Удар дистанционным оружием. Для этого Удара вы получаете ситуативный бонус +2 к проверке атаки и игнорируете плохую видимость цели.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4813",
-  "source": "Player Core pg. 146",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/incredible%20aim",
+  "source": "Основная книга игрока"
  },
  "feat-3635": {
   "name": "Knight's Retaliation",
@@ -1189,38 +1169,38 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-4814": {
-  "name": "Mobile Shot Stance",
-  "html": "<p>Your shots become nimble and deadly. While you’re in this stance, your ranged Strikes don’t trigger Reactive Strike or other reactions that are triggered by a ranged attack.</p><p><b>Special</b> If you have Reactive Strike, you can use it with a loaded ranged weapon you’re wielding. The triggering creature must be within 5 feet of you for you to do so.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "stance",
-    "name": "Stance"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4814",
-  "source": "Player Core pg. 146",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-4815": {
-  "name": "Positioning Assault",
-  "html": "<p>With punishing blows, you force your opponent into position. Make a Strike with the required weapon. If you hit, you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2379\">Reposition</a> the target 5 feet.</p>",
+  "name": "Стойка подвижного стрелка",
+  "html": "Ваши выстрелы становятся быстрее и смертоноснее. Пока вы в этой стойке, ваши дистанционные Удары не провоцируют Внеочередных атак и прочих ответных действий, провоцируемых дистанционными атаками.<br>\n<b>Примечание:</b> если у вас есть Внеочередная атака, вы можете применить для неё заряженное дистанционное оружие, которое используете, но спровоцировавшее атаку существо должно быть в пределах 5 футов от вас.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding a two-handed melee weapon and your target is within your reach"
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/238\" href=\"https://pf2.ru/archetypes/archer\">Лучник</a>"
+  },
+  "traits": [
+   {
+    "slug": "stance",
+    "name": "Стойка"
+   }
+  ],
+  "url": "https://pf2.ru/feats/mobile%20shot%20stance",
+  "source": "Основная книга игрока"
+ },
+ "feat-4815": {
+  "name": "Смещающий удар",
+  "html": "Вы атакуете цель, заставляя отступить в нужное вам место. Совершите Удар требуемым оружием. Если он попадает, вы делаете Перестановку цели на 5 футов.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {
+   "Требования": "вы используете двуручное оружие ближнего боя и ваша цель в вашей зоне досягаемости"
   },
   "traits": [
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4815",
-  "source": "Player Core pg. 146",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/positioning%20assault",
+  "source": "Основная книга игрока"
  },
  "feat-4816": {
   "name": "Быстрый блок щитом",
@@ -1228,9 +1208,7 @@
   "prereqText": "Блок щитом",
   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5212\" href=\"https://pf2.ru/feats/shield block\">Блок щитом</a>",
   "fields": {
-   "Источник": "<a class=\"item-link quicklink item-link--source\" data-key=\"source/216\" href=\"https://pf2.ru/sources/player core\">Основная книга игрока</a>",
-   "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/240\" href=\"https://pf2.ru/archetypes/bastion\">Бастион</a>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/268\" href=\"https://pf2.ru/archetypes/viking\">Викинг</a>",
-   "Критерии": "<span class=\"rhombus-wrap\">"
+   "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/240\" href=\"https://pf2.ru/archetypes/bastion\">Бастион</a>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/268\" href=\"https://pf2.ru/archetypes/viking\">Викинг</a>"
   },
   "traits": [
    {
@@ -1242,15 +1220,14 @@
   "source": "Основная книга игрока"
  },
  "feat-4817": {
-  "name": "Resounding Bravery",
-  "html": "<p>Even your fears serve as fuel for your fighting spirit. When you critically succeed at a Will save against a foe’s ability, you gain a +1 status bonus to saves and a number of temporary Hit Points equal to half your level for 1 minute. These benefits are doubled if you critically succeed against a fear effect.</p>",
-  "prereqText": "bravery",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=7\">bravery</a>",
+  "name": "Поразительная храбрость",
+  "html": "Даже собственные страхи подпитывают ваш боевой дух. При вашем критическом успехе в испытании Воли против способности противника вы на 1 минуту получаете бонус состояния +1 к испытаниям, а также временные ПЗ в количестве, равном половине вашего уровня. Эти преимущества удваиваются при критическом успехе против эффекта с дескриптором «ужас».",
+  "prereqText": "храбрость",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/35\" href=\"https://pf2.ru/classes/fighter?tab=details\">храбрость</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4817",
-  "source": "Player Core pg. 147",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/resounding%20bravery",
+  "source": "Основная книга игрока"
  },
  "feat-9027": {
   "name": "Rock the Boat",
@@ -1267,72 +1244,69 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-4818": {
-  "name": "Sudden Leap",
-  "html": "<p>You make an impressive leap and swing while you soar. Make a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2298\">Leap</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2377\">High Jump</a>, or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2378\">Long Jump</a> and attempt one melee Strike at any point during your jump. Immediately after the Strike, you fall to the ground if you're in the air, even if you haven't reached the maximum distance of your jump. If the distance you fall is no more than the height of your jump, you take no damage and land upright.</p><p>When attempting a High Jump or Long Jump during a Sudden Leap, determine the jump distance using Long Jump's rules, and change your maximum distance to double your Speed.</p><p><b>Special</b> If you have Felling Strike, you can use Felling Strike instead of a normal Strike. This doesn’t change the number of actions Sudden Leap takes.</p>",
+  "name": "Внезапный прыжок",
+  "html": "Вы бьёте врага в прыжке. Совершите Прыжок, Прыжок в высоту или Прыжок в длину и в любой момент во время прыжка нанесите один Удар в ближнем бою. Сразу же после Удара вы падаете на землю, если находитесь в воздухе, даже если не достигли максимальной дистанции прыжка. Если дистанция падения не превышает высоты прыжка, вы не получаете урона и приземляетесь на ноги.<br>\nЕсли во время Внезапного прыжка вы совершаете Прыжок в высоту или Прыжок в длину, для определения дистанции прыжка используются правила Прыжка в длину, а максимальная дистанция увеличивается до удвоенного значения вашей скорости.<br>\n<b>Примечание:</b> если у вас есть Валящий удар, вы можете использовать Валящий удар вместо обычного Удара (необходимое число действий Внезапного прыжка не меняется).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "barbarian",
-    "name": "Barbarian"
+    "name": "Варвар"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4818",
-  "source": "Player Core pg. 147",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/sudden%20leap",
+  "source": "Основная книга игрока"
  },
  "feat-4819": {
-  "name": "Agile Grace",
-  "html": "<p>Your graceful moves with agile weapons are beyond compare. Your multiple attack penalty with agile weapons and agile unarmed attacks becomes –3 for your second attack and –6 for subsequent attacks (rather than –4 and –8).</p>",
+  "name": "Грациозная быстрота",
+  "html": "Вы невероятно ловко управляетесь с быстрым оружием. Штраф за последовательные атаки при использовании оружия и безоружных атак с дескриптором «быстрое» равен -3 для второй атаки и -6 для последующих атак (вместо -4 и -8 соответственно).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4819",
-  "source": "Player Core pg. 147",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/agile%20grace",
+  "source": "Основная книга игрока"
  },
  "feat-4820": {
-  "name": "Certain Strike",
-  "html": "<p>Even when you don’t hit squarely, you can still score a glancing blow. Make a melee Strike. It gains the following failure effect.</p><p><b>Failure</b> Your attack deals any damage it would have dealt on a hit, excluding all damage dice. (This removes damage dice from weapon runes, spells, and special abilities, in addition to weapon damage dice.)</p>",
+  "name": "Надёжный удар",
+  "html": "Даже если ваш удар пришёлся не туда, куда вы метили, вам всё равно удаётся зацепить цель. Совершите Удар в ближнем бою. Он получает следующий эффект провала.\n<br>\n<b>Провал:</b> ваша атака наносит цели урон, который она нанесла бы при попадании, но без учёта всех костей урона (вы не учитываете не только кости урона оружия, но и дополнительные кости урона от рун, заклинаний и особых способностей).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "press",
-    "name": "Press"
+    "name": "Напор"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4820",
-  "source": "Player Core pg. 147",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/certain%20strike",
+  "source": "Основная книга игрока"
  },
  "feat-4821": {
-  "name": "Crashing Slam",
-  "html": "<p>You can dash your foe to the ground with a single blow. When you use Slam Down, instead of making a Strike followed by a Trip, you can attempt a single Strike. If the Strike you make with Slam Down hits, you can automatically get a critical success on your Trip instead of rolling a check. (Both the Strike and Trip still count toward your multiple attack penalty.) If you used a two-handed melee weapon for the Strike, you can use the weapon’s damage die size instead of the regular die size for the damage from a critical Trip.</p>",
-  "prereqText": "Slam Down",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4794\">Slam Down</a>",
-  "fields": {},
+  "name": "Улучшенный нокдаун",
+  "html": "Вы способны уложить противника одним ударом. При использовании Нокдауна вы можете попытаться совершить только один Удар (а не Удар и затем Сбивание с ног, как обычно). Если этот Удар попадает, вместо проверки для Сбивания с ног вы автоматически применяете эффект критического успеха Сбивания с ног. Если для этого Удара вы использовали двуручное оружие ближнего боя, то для расчёта урона критического Сбивания с ног вы можете использовать не обычную величину кости урона, а величину кости урона этого оружия.",
+  "prereqText": "Нокдаун",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4794\" href=\"https://pf2.ru/feats/slam down\">Нокдаун</a>",
+  "fields": {
+   "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/256\" href=\"https://pf2.ru/archetypes/mauler\">Громила</a>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/224\" href=\"https://pf2.ru/archetypes/thlipit contestant\">Игрок в тлипит</a>"
+  },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4821",
-  "source": "Player Core pg. 147",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/crashing%20slam",
+  "source": "Основная книга игрока"
  },
  "feat-4822": {
-  "name": "Cut from the Air",
-  "html": "<p>You can knock aside ranged attacks. You gain a +4 circumstance bonus to AC against the triggering attack. If the attack misses, you knocked or cut it out of the air.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4856\">Smash from the Air</a></p>",
+  "name": "Сбивание в воздухе",
+  "html": "Вы умеете отбивать дистанционные атаки. Вы получаете ситуативный бонус +4 к КБ против спровоцировавшей атаки. Если она промахивается, вы сбили снаряд в воздухе или разрубили его.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You’re aware of the attack, not off-guard against it, and either have a hand free or are wielding a melee weapon",
-   "Trigger": "You are the target of a physical ranged Strike"
+   "Условие": "вы стали целью физического дистанционного Удара",
+   "Требования": "вы осведомлены об атаке, не считаетесь для неё застигнутым врасплох, у вас есть свободная рука или вы используете оружие ближнего боя"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4822",
-  "source": "Player Core pg. 147",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/cut%20from%20the%20air",
+  "source": "Основная книга игрока"
  },
  "feat-4131": {
   "name": "Dazzling Display",
@@ -1359,104 +1333,99 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-4823": {
-  "name": "Debilitating Shot",
-  "html": "<p>Aiming for a weak point, you impede your foe with a precise shot. Make a ranged weapon Strike. If it hits and deals damage, the target is slowed 1 until the end of its next turn.</p>",
+  "name": "Калечащий выстрел",
+  "html": "Вы целитесь в уязвимое место противника метким выстрелом. Совершите Удар дистанционным оружием. Если он попадает и наносит урон, цель получает замедление 1 до конца своего следующего\nхода.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4823",
-  "source": "Player Core pg. 147",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/debilitating%20shot",
+  "source": "Основная книга игрока"
  },
  "feat-4824": {
-  "name": "Disarming Twist",
-  "html": "<p>After your initial attack redirects your foe’s defenses, your follow-up wrests their weapon from their grasp. Make a melee Strike with a one-handed melee weapon. In addition to its other effects, this Strike gains the success and critical success effects of the <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2383\">Disarm</a> action. The Strike also has the following failure effect.</p><p><b>Failure</b> The target becomes <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> until the end of your current turn.</p><p><b>Special</b> If you’re in Disarming Stance, you gain a +1 circumstance bonus to the attack roll.</p>",
-  "prereqText": "Trained in Athletics",
-  "prereqHtml": "Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=3\">Athletics</a>",
+  "name": "Разоружающий залом",
+  "html": "Когда враг отвлёкся на вашу атаку, вы разоружаете его, заламывая руку. Совершите Удар в ближнем бою одноручным оружием ближнего боя. Этот Удар в дополнение к обычным эффектам получает эффекты успеха и критического успеха действия Разоружение. Удар также получает следующий эффект провала.\n<br>\n<b>Провал:</b> цель <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнута врасплох</a> до конца вашего текущего хода.<br>\nПримечание: если вы в Разоружающей стойке, то получаете ситуативный бонус +1 к этой проверке атаки.",
+  "prereqText": "Изученная Атлетика",
+  "prereqHtml": "Изученная Атлетика",
   "fields": {
-   "Requirements": "You are wielding a single one-handed melee weapon and hold nothing else in your hands"
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/248\" href=\"https://pf2.ru/archetypes/duelist\">Дуэлянт</a>",
+   "Требования": "вы используете только одно одноручное оружие ближнего боя и больше ничего не держите в руках"
   },
   "traits": [
    {
     "slug": "press",
-    "name": "Press"
+    "name": "Напор"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4824",
-  "source": "Player Core pg. 147",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/disarming%20twist",
+  "source": "Основная книга игрока"
  },
  "feat-4825": {
-  "name": "Disruptive Stance",
-  "html": "<p>The slightest distraction can provoke your wrath, and you’re prepared to foil enemies’ actions. As long as you are in this stance, you can use Reactive Strike when a creature within your reach uses a concentrate action, in addition to manipulate and move actions. Furthermore, you disrupt a triggering concentrate or manipulate action if your Strike hits (not only if it’s a critical hit).</p>",
+  "name": "Прерывающая стойка",
+  "html": "При малейшей возможности вы обрушиваете на врага свой гнев, срывая его планы. Пока вы в этой стойке, вы можете совершить Внеочередную атаку, когда существо в зоне досягаемости использует действие с дескриптором «концентрация» (а не только «движение» или «манипуляция»). Более того, вы срываете спровоцировавшее действие с дескриптором «концентрация» или «манипуляция» при попадании (а не только при критическом ударе).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "stance",
-    "name": "Stance"
+    "name": "Стойка"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4825",
-  "source": "Player Core pg. 147",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/disruptive%20stance",
+  "source": "Основная книга игрока"
  },
  "feat-4826": {
-  "name": "Fearsome Brute",
-  "html": "<p>Fear makes your foes weak and more vulnerable to your attacks. You gain a circumstance bonus to damage rolls for Strikes against frightened creatures. The bonus is equal to double the target’s frightened value.</p><p>If you’re a master in Intimidation, increase the bonus to triple the target’s frightened value.</p>",
+  "name": "Ужасный громила",
+  "html": "Ваше присутствие заставляет противников нервничать и делает уязвимее к вашим атакам. Вы получаете ситуативный бонус к броскам урона ваших Ударов по испуганным существам. Величина бонуса равна удвоенному значению испуга цели.<br>\nЕсли вы умелы в Запугивании на мастерском уровне, величина бонуса равна утроенному значению испуга цели.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4826",
-  "source": "Player Core pg. 147",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/fearsome%20brute",
+  "source": "Основная книга игрока"
  },
  "feat-4827": {
-  "name": "Flinging Charge",
-  "html": "<p>You throw a weapon to distract your opponent as you close the gap to begin your assault. You Stride twice; at any point during this movement, you can make a ranged Strike with a thrown weapon. If the Strike hits, the target is off-guard against the next melee attack that you attempt against it before the end of your current turn.</p>",
+  "name": "Натиск с метанием",
+  "html": "Вы метаете оружие, чтобы отвлечь противника, а сами сокращаете дистанцию. Совершите Перемещение дважды. В любой момент этого движения вы можете нанести дистанционный Удар метательным оружием. При попадании цель застигнута врасплох против следующей атаки ближнего боя, которую вы совершите по ней до конца вашего текущего хода.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4827",
-  "source": "Player Core pg. 148",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/flinging%20charge",
+  "source": "Основная книга игрока"
  },
  "feat-7238": {
-  "name": "Haft Beatdown",
-  "html": "<p>The momentum of each of your attacks feeds into the next blow in the routine, creating a brutal rhythm that enables you to give your target one continuous beatdown. <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strike</a> twice, once with your weapon and once with its haft. Each attack counts towards your multiple attack penalty, but do not increase your penalty until you have made both attacks. Then Strike twice again, once with your weapon and once with its haft.</p>",
-  "prereqText": "Haft Striker Stance",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=7237\">Haft Striker Stance</a>",
+  "name": "Избиение древком",
+  "html": "Импульс каждой из ваших атак подпитывает следующую, создавая брутальную серию взмахов, которые позволяет вам нанести по цели один непрерывный удар. Совершите <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> дважды, один раз оружием и один раз его рукоятью. Каждая атака учитывается при определении штрафа за последовательные атаки, но его значение не увеличивается, пока вы не совершите обе атаки. Затем совершите Удар ещё дважды, один раз оружием и один раз его рукоятью.",
+  "prereqText": "Стойка бьющего древком",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7237\" href=\"https://pf2.ru/feats/haft striker stance\">Стойка бьющего древком</a>",
   "fields": {
-   "Requirements": "You are in Haft Striker Stance.",
-   "Frequency": "once per minute"
+   "Частота": "1 в минуту",
+   "Требования": "вы в стойке бьющего древком"
   },
   "traits": [
    {
-    "slug": "ranger",
-    "name": "Ranger"
+    "slug": "rogue",
+    "name": "Плут"
    },
    {
-    "slug": "rogue",
-    "name": "Rogue"
+    "slug": "ranger",
+    "name": "Следопыт"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7238",
-  "source": "War of Immortals pg. 59",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/haft%20beatdown",
+  "source": "Война Бессмертных"
  },
  "feat-9028": {
   "name": "Halyard Strike",
@@ -1486,289 +1455,281 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-4828": {
-  "name": "Mirror Shield",
-  "html": "<p>You reflect the spell back against its caster. Make a ranged attack against the attacker using your highest proficiency with a ranged weapon. If you can cast spells, you can choose to make a spell attack roll instead. If you succeed, your opponent takes the effects of a successful spell attack roll for their own spell (or the effects of a critical success if your attack roll was a critical success).</p>",
+  "name": "Зеркальный щит",
+  "html": "Вы отражаете заклинание обратно в противника. Совершите дистанционную атаку по спровоцировавшему это ответное действие существу, используя ваш наивысший уровень умения для дистанционного оружия. Если вы способны творить заклинания, вы можете вместо этого совершить проверку атаки заклинанием. При успехе противник подвергается эффектам успешной атаки своим заклинанием (или эффектам критического успеха, если ваша проверка атаки критически успешная).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You have a shield raised",
-   "Trigger": "An opponent casting a spell that targets you critically fails a spell attack roll against your AC"
+   "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/240\" href=\"https://pf2.ru/archetypes/bastion\">Бастион</a>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/27\" href=\"https://pf2.ru/archetypes/knight vigilant\">Knight Vigilant</a>",
+   "Условие": "противник творит заклинание с вами в качестве цели и критически проваливает проверку атаки заклинанием по вашему КБ",
+   "Требования": "ваш щит поднят"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4828",
-  "source": "Player Core pg. 148",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/mirror%20shield",
+  "source": "Основная книга игрока"
  },
  "feat-4829": {
-  "name": "Overpowering Charge",
-  "html": "<p>You trample foes as you charge past. When you use Barreling Charge and successfully move through a creature’s space, that creature takes bludgeoning damage equal to your Strength modifier. On a critical success, the creature takes double damage and is off-guard until the end of your next turn.</p>",
-  "prereqText": "Barreling Charge",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4787\">Barreling Charge</a>",
+  "name": "Подавляющий натиск",
+  "html": "Вы буквально затаптываете врагов, продираясь среди них. Когда вы используете Разбрасывающий натиск и успешно передвигаетесь через пространство существа, это существо получает дробящий урон, равный вашему модификатору Силы. При критическом успехе существо получает двойной урон и становится застигнутым врасплох до конца вашего следующего хода.",
+  "prereqText": "Разбрасывающий натиск",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4787\" href=\"https://pf2.ru/feats/barreling charge\">Разбрасывающий натиск</a>",
   "fields": {},
   "traits": [
    {
     "slug": "barbarian",
-    "name": "Barbarian"
+    "name": "Варвар"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4829",
-  "source": "Player Core pg. 148",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/overpowering%20charge",
+  "source": "Основная книга игрока"
  },
  "feat-4830": {
-  "name": "Tactical Reflexes",
-  "html": "<p>You are particularly swift at punishing foes who leave you openings. At the start of each of your turns when you regain your actions, you gain an additional reaction that can be used only to make a Reactive Strike.</p>",
+  "name": "Боевые рефлексы",
+  "html": "Вы не оставляете беспечность врагов безнаказанной, немедленно атакуя их при любой возможности. В начале каждого своего хода при восстановлении действий вы получаете дополнительное ответное действие, которое можете использовать только для Внеочередной атаки.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4830",
-  "source": "Player Core pg. 148",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/tactical%20reflexes",
+  "source": "Основная книга игрока"
  },
  "feat-4831": {
-  "name": "Twin Riposte",
-  "html": "<p>A clever parry with one weapon leaves your opponent open to an attack with the other weapon. Make a melee Strike or Disarm action against the triggering opponent.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4844\">Improved Twin Riposte (Fighter)</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4903\">Improved Twin Riposte (Ranger)</a></p>",
+  "name": "Парная контратака",
+  "html": "Вы ловко парируете удар противника одним оружием и бьёте его другим. Совершите действие Разоружение или Удар в ближнем бою против спровоцировавшего это ответное действие противника.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are benefiting from Twin Parry",
-   "Trigger": "A creature within your reach critically fails to Strike you"
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/247\" href=\"https://pf2.ru/archetypes/dual-weapon warrior\">Боец парным оружием</a>",
+   "Условие": "существо в вашей зоне досягаемости критически проваливает Удар по вам",
+   "Требования": "у вас есть преимущество Парного парирования"
   },
   "traits": [
    {
     "slug": "ranger",
-    "name": "Ranger"
+    "name": "Следопыт"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4831",
-  "source": "Player Core pg. 148",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/twin%20riposte",
+  "source": "Основная книга игрока"
  },
  "feat-4832": {
-  "name": "Brutal Finish",
-  "html": "<p>Your final blow can make an impact even if it rebounds off a foe’s defenses. Make a Strike with a melee weapon you’re wielding in two hands. After the Strike, your turn ends. The Strike deals one additional weapon damage die, or two additional weapon damage dice if you’re at least 18th level. The Strike also gains the following failure effect.</p><p><b>Failure</b> You deal damage equal to one weapon damage die of the required weapon. Increase this to two dice if you’re at least 18th level.</p>",
+  "name": "Жестокое добивание",
+  "html": "Ваш завершающий удар настолько силён, что не останется незамеченным, даже если придётся на броню. Совершите Удар оружием ближнего боя, которое используете двумя руками; после этого ваш ход завершается. Удар наносит одну дополнительную кость урона оружия (или две кости урона начиная с 18 уровня). Удар получает следующий эффект провала.\n<br>\n<b>Провал:</b> вы наносите урон, равный одной кости урона требуемого оружия (двум костям урона начиная с 18 уровня).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding a melee weapon in two hands"
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/256\" href=\"https://pf2.ru/archetypes/mauler\">Громила</a>",
+   "Требования": "вы используете оружие ближнего боя двумя руками"
   },
   "traits": [
    {
     "slug": "press",
-    "name": "Press"
+    "name": "Напор"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4832",
-  "source": "Player Core pg. 148",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/brutal%20finish",
+  "source": "Основная книга игрока"
  },
  "feat-4833": {
-  "name": "Dashing Strike",
-  "html": "<p>Springing away from one foe, you Strike at another. Stride up to your Speed, but you must end that movement within melee reach of a different enemy. At the end of your movement, make a melee Strike against an enemy now within reach. You can use Dashing Strike while Burrowing, Climbing, Flying, or Swimming instead of Striding if you have the corresponding movement type.</p>",
+  "name": "Удар на проходе",
+  "html": "Вы отскакиваете от одного противника, чтобы нанести Удар по другому. Совершите Перемещение на расстояние вплоть до значения своей скорости, завершив его так, чтобы в вашей зоне досягаемости был другой противник. В конце движения нанесите Удар в ближнем бою противнику, который теперь в зоне досягаемости. Вы можете использовать эту черту во время Лазания, Плавания, Полёта или Рытья вместо Перемещения, если у вас есть соответствующий тип перемещения.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are adjacent to an enemy"
+   "Требования": "вы рядом с противником"
   },
   "traits": [
    {
     "slug": "press",
-    "name": "Press"
+    "name": "Напор"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4833",
-  "source": "Player Core pg. 149",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/dashing%20strike",
+  "source": "Основная книга игрока"
  },
  "feat-4834": {
-  "name": "Dueling Dance (Fighter)",
-  "html": "<p>Using a free hand as pivot and balance, you both attack and defend with your weapon. While you are in this stance, you constantly have the benefits of Dueling Parry</p>",
-  "prereqText": "Dueling Parry (Fighter)",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4781\">Dueling Parry (Fighter)</a>",
+  "name": "Дуэльный танец (воин)",
+  "html": "Вы атакуете и парируете удары своим оружием, используя свободную руку для удержания равновесия. Пока вы в этой стойке, вы постоянно получаете преимущество Дуэльного парирования.",
+  "prereqText": "Дуэльное парирование (воин)",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4781\" href=\"https://pf2.ru/feats/dueling parry (fighter)\">Дуэльное парирование (воин)</a>",
   "fields": {
-   "Requirements": "You are wielding a single one-handed melee weapon and hold nothing else in your hands"
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/248\" href=\"https://pf2.ru/archetypes/duelist\">Дуэлянт</a>",
+   "Требования": "вы используете только одно одноручное оружие ближнего боя и больше ничего не держите в руках"
   },
   "traits": [
    {
     "slug": "stance",
-    "name": "Stance"
+    "name": "Стойка"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4834",
-  "source": "Player Core pg. 149",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/dueling%20dance%20(fighter)",
+  "source": "Основная книга игрока"
  },
  "feat-4835": {
-  "name": "Flinging Shove",
-  "html": "<p>Whether you’re shoving opponents with a shield or a large weapon, you’ve learned to push them even further. Increase the distance you Shove your opponent with Aggressive Block or Brutish Shove to 10 feet on a success or 20 feet on a critical success. When you use Aggressive Block, you can choose whether the target is off-guard or Shoved. When you make a Brutish Shove, you also Shove the target 5 feet on a failure.</p>",
-  "prereqText": "Aggressive Block or Brutish Shove",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4776\">Aggressive Block</a> or <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4779\">Brutish Shove</a>",
+  "name": "Отбрасывающий толчок",
+  "html": "Вы отталкиваете врага ещё дальше своим щитом или тяжёлым оружием. При использовании Агрессивного блока или Жестокого толчка дистанция Толчка увеличивается на 10 футов в случае успеха и на 20 футов в случае критического успеха. При использовании Агрессивного блока вы сами выбираете, получит ли цель эффект Толчка или станет застигнутой врасплох. При использовании Жестокого толчка вы также совершаете Толчок цели на 5 футов в случае провала.",
+  "prereqText": "Агрессивный блок или Жестокий толчок",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4776\" href=\"https://pf2.ru/feats/aggressive block\">Агрессивный блок</a> или <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4779\" href=\"https://pf2.ru/feats/brutish shove\">Жестокий толчок</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4835",
-  "source": "Player Core pg. 149",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/flinging%20shove",
+  "source": "Основная книга игрока"
  },
  "feat-4836": {
-  "name": "Improved Dueling Riposte",
-  "html": "<p>Your weapon whirls and darts, striking foes whenever the slightest opening or moment of weakness presents itself. You can use Dueling Riposte even if you aren't benefiting from Dueling Parry (though you must be wielding a single one-handed weapon and nothing else). At the start of each of your turns, you gain an additional reaction that you can use only to make a Dueling Riposte.</p>",
-  "prereqText": "Dueling Riposte",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4811\">Dueling Riposte</a>",
-  "fields": {},
+  "name": "Улучшенная дуэльная контратака",
+  "html": "Ваше оружие пляшет, нанося удары, когда вы замечаете брешь в защите. Вы можете совершать Дуэльную контратаку, даже если у вас нет преимущества Дуэльного парирования. В начале каждого своего хода вы получаете дополнительное ответное действие, которое можете использовать только для Дуэльной контратаки.",
+  "prereqText": "Дуэльная контратака",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4811\" href=\"https://pf2.ru/feats/dueling riposte\">Дуэльная контратака</a>",
+  "fields": {
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/248\" href=\"https://pf2.ru/archetypes/duelist\">Дуэлянт</a>"
+  },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4836",
-  "source": "Player Core pg. 149",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/improved%20dueling%20riposte",
+  "source": "Основная книга игрока"
  },
  "feat-4837": {
-  "name": "Incredible Ricochet",
-  "html": "<p>After your first shot singles out your opponent’s position, you direct another that ricochets around obstacles and strikes unerringly. Make a ranged weapon Strike against a creature you previously attacked this turn. You ignore the target’s concealed condition and all cover.</p>",
-  "prereqText": "Incredible Aim",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4813\">Incredible Aim</a>",
+  "name": "Невероятный рикошет",
+  "html": "После первого выстрела, показавшего местоположение цели, вы стреляете повторно, заставляя снаряд рикошетить и направляя его точно в цель. Совершите Удар дистанционным оружием по существу, которое вы уже атаковали в этот ход. Вы игнорируете плохую видимость и всё укрытие цели.",
+  "prereqText": "Невероятная меткость",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4813\" href=\"https://pf2.ru/feats/incredible aim\">Невероятная меткость</a>",
   "fields": {},
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "press",
-    "name": "Press"
+    "name": "Напор"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4837",
-  "source": "Player Core pg. 149",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/incredible%20ricochet",
+  "source": "Основная книга игрока"
  },
  "feat-4838": {
-  "name": "Lunging Stance",
-  "html": "<p>Your body coiled to strike, you can lash out at distant enemies. While you are in this stance, you can use Reactive Strike against a creature that is outside your reach but within the reach you would have with a Lunge. If you do, you increase your range with the Strike by 5 feet.</p>",
-  "prereqText": "Reactive Strike; Lunge",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Actions.aspx?ID=2256\">Reactive Strike</a>; <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4784\">Lunge</a>",
+  "name": "Стойка для выпадов",
+  "html": "Вы сжимаетесь как пружина, чтобы распрямиться и поразить далёких противников. Пока вы в этой стойке, вы можете использовать Внеочередную атаку по противникам вне вашей зоны досягаемости, но в зоне досягаемости вашего Выпада; при этом дистанция вашего Удара увеличивается на 5 футов.",
+  "prereqText": "Внеочередная атака; Выпад",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2256\" href=\"https://pf2.ru/actions/reactive strike\">Внеочередная атака</a>; <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4784\" href=\"https://pf2.ru/feats/lunge\">Выпад</a>",
   "fields": {
-   "Requirements": "You are wielding a melee weapon"
+   "Требования": "вы используете оружие ближнего боя"
   },
   "traits": [
    {
     "slug": "stance",
-    "name": "Stance"
+    "name": "Стойка"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4838",
-  "source": "Player Core pg. 149",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/lunging%20stance",
+  "source": "Основная книга игрока"
  },
  "feat-4839": {
-  "name": "Paragon's Guard",
-  "html": "<p>Once you’ve had a moment to set your stance, you always have your shield ready without a thought. While you are in this stance, you constantly have your shield raised as if you’d used the Raise a Shield action.</p>",
+  "name": "Образцовая защита",
+  "html": "Когда вы заняли защитную стойку, ваш щит всегда наготове. Пока вы в этой стойке, ваш щит постоянно поднят (аналогично Поднятию щита).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding a shield"
+   "Требования": "вы используете щит"
   },
   "traits": [
    {
     "slug": "guardian",
-    "name": "Guardian"
+    "name": "Защитник"
    },
    {
     "slug": "stance",
-    "name": "Stance"
+    "name": "Стойка"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4839",
-  "source": "Player Core pg. 149",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/paragon's%20guard",
+  "source": "Основная книга игрока"
  },
  "feat-4840": {
-  "name": "Desperate Finisher",
-  "html": "<p>You throw everything you have into one last, reckless press. Use a single action that you know with the press trait. You forgo the ability to use reactions until the start of your next turn. This press uses your multiple attack penalty, as normal.</p>",
+  "name": "Отчаянное добивание",
+  "html": "Вы полностью вкладываетесь в один финальный удар. Совершите известное вам одиночное действие с дескриптором «напор». Вы не можете использовать ответные действия до начала вашего следующего хода. Для этого действия штраф за последовательные атаки используется как обычно.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You complete the last action on your turn, and your turn has not ended yet"
+   "Условие": "вы завершаете последнее действие своего хода и ваш ход ещё не завершился"
   },
   "traits": [
    {
     "slug": "press",
-    "name": "Press"
+    "name": "Напор"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4840",
-  "source": "Player Core pg. 149",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/desperate%20finisher",
+  "source": "Основная книга игрока"
  },
  "feat-4841": {
-  "name": "Determination",
-  "html": "<p>Your training allows you to shrug off your foes’ spells and conditions when the need is dire. Choose a single nonpermanent condition, spell, or magical effect that is affecting you. If you chose a condition, its effect on you ends. If you chose a spell or other magical effect, attempt to counteract the spell (your counteract rank is equal to half your level, rounded up, and you attempt a Will save as your counteract check).</p><p>This doesn’t remove any Hit Point damage you already took from the spell or condition, and it removes the effect from only you, not from other creatures or the environment around you. It can’t remove an ongoing affliction or prevent such an affliction from inflicting conditions on you later. It can’t remove conditions occurring automatically due to your situation or positioning (such as prone or flanked).</p>",
+  "name": "Решимость",
+  "html": "Тренировка помогает вам в экстремальной ситуации превозмогать заклинания противников и состояния. Выберите одно из действующих на вас заклинаний, состояний или магических эффектов (кроме постоянных). Если вы выбрали состояние, его эффект для вас прекращается. Если вы выбрали заклинание или магический эффект, совершите проверку нейтрализации (ваш круг нейтрализации равен половине вашего уровня с округлением вверх, а проверкой нейтрализации служит испытание Воли).<br>\nЭто действие не восстанавливает утраченные из-за заклинания или состояния ПЗ и снимает эффект только с вас, а не с других существ и окружения. Решимость не избавляет вас от длящихся недугов и не защищает от состояний, налагаемых недугами в дальнейшем. Она также не избавит вас от состояний, которые возникают автоматически из-за ситуации или местоположения (если вы, например, распластаны или взяты в тиски).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Frequency": "once per day"
+   "Частота": "1 в день"
   },
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4841",
-  "source": "Player Core pg. 149",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/determination",
+  "source": "Основная книга игрока"
  },
  "feat-4842": {
-  "name": "Guiding Finish",
-  "html": "<p>Using your weapon as a lever, you force your opponent to end up right where you want them. Make a Strike with a onehanded melee weapon. If the Strike hits, you can Reposition the target up to 10 feet. You can move the target through your space during this movement. Your Strike gains the following failure effect.</p><p><b>Failure</b> You can force the creature to move as you would on a success, but you can move the target only 5 feet.</p>",
+  "name": "Смещающее добивание",
+  "html": "Вы используете оружие как рычаг, чтобы переместить противника туда, куда вам нужно. Совершите Удар одноручным оружием ближнего боя. Если он попадает, вы можете сделать Перестановку цели на 10 или менее футов, в том числе и через занимаемое вами пространство. Удар получает следующий эффект провала.\n<br>\n<b>Провал:</b> вы можете принудительно переместить цель как при успехе, но только на 5 футов.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding a single one-handed melee weapon and hold nothing else in your hands"
+   "Требования": "вы используете только одно одноручное оружие ближнего боя и больше ничего не держите в руках"
   },
   "traits": [
    {
     "slug": "press",
-    "name": "Press"
+    "name": "Напор"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4842",
-  "source": "Player Core pg. 149",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/guiding%20finish",
+  "source": "Основная книга игрока"
  },
  "feat-4843": {
-  "name": "Guiding Riposte",
-  "html": "<p>By shifting your weight and angling your weapon, you guide your opponent to a more favorable position. When you use Dueling Riposte to Strike and you hit, you can Reposition up to 10 feet.</p>",
-  "prereqText": "Dueling Riposte",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4811\">Dueling Riposte</a>",
-  "fields": {},
+  "name": "Смещающая контратака",
+  "html": "Вы ловко переносите вес с одной ноги на другую и наносите удары под разными углами, чтобы направить противника туда, куда вам нужно. Когда вы используете Дуэльную контратаку для Удара и Удар попадает, вы можете сделать Перестановку цели на 10 или менее футов.",
+  "prereqText": "Дуэльная контратака",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4811\" href=\"https://pf2.ru/feats/dueling riposte\">Дуэльная контратака</a>",
+  "fields": {
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/248\" href=\"https://pf2.ru/archetypes/duelist\">Дуэлянт</a>"
+  },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4843",
-  "source": "Player Core pg. 150",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/guiding%20riposte",
+  "source": "Основная книга игрока"
  },
  "feat-4844": {
-  "name": "Improved Twin Riposte (Fighter)",
-  "html": "<p>Your weapons are a blur, blocking and biting at your foes. You can use Twin Riposte even if you aren't benefiting from Twin Parry (though you must be wielding two melee weapons, one in each hand). At the start of each of your turns, you gain an additional reaction that you can use only to make a Twin Riposte.</p>",
-  "prereqText": "Twin Riposte",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4831\">Twin Riposte</a>",
-  "fields": {},
+  "name": "Улучшенная парная контратака (воин)",
+  "html": "Видны лишь размытые очертания вашего оружия, блокирующие удары и разящие врагов. Вы можете совершать Парную контратаку, даже если у вас нет преимущества Парного парирования. В начале каждого своего хода вы получаете дополнительное ответное действие, которое можете использовать только для Парной контратаки.",
+  "prereqText": "Парная контратака",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4831\" href=\"https://pf2.ru/feats/twin riposte\">Парная контратака</a>",
+  "fields": {
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/247\" href=\"https://pf2.ru/archetypes/dual-weapon warrior\">Боец парным оружием</a>"
+  },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4844",
-  "source": "Player Core pg. 150",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/improved%20twin%20riposte%20(fighter)",
+  "source": "Основная книга игрока"
  },
  "feat-4845": {
-  "name": "Opening Stance (Fighter)",
-  "html": "<p>At the first sign of trouble, often before you consciously realize the danger, you drop into a stance with a mere thought. Use an action that has the stance trait.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4850\">Master of Many Styles</a></p>",
+  "name": "Начальная стойка",
+  "html": "При первых признаках опасности вы мгновенно занимаете стойку, даже не осознав происходящее. Используйте действие с дескриптором «стойка».",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You roll initiative"
+   "Условие": "вы совершаете проверку инициативы"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4845",
-  "source": "Player Core pg. 150",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/opening%20stance%20(fighter)",
+  "source": "Основная книга игрока"
  },
  "feat-9029": {
   "name": "Think Twice",
@@ -1810,214 +1771,205 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-4846": {
-  "name": "Two-Weapon Flurry",
-  "html": "<p>Using the momentum of your prior attack, you lash out with both your weapons in a sudden frenzy. Strike twice, once with each weapon.</p>",
+  "name": "Парный шквал",
+  "html": "Вы внезапно атакуете врага двумя руками, используя инерцию от прошлой атаки. Совершите два Удара, по одному каждым оружием.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding two weapons, each in a different hand"
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/247\" href=\"https://pf2.ru/archetypes/dual-weapon warrior\">Боец парным оружием</a>",
+   "Требования": "вы используете два оружия, каждое в отдельной руке"
   },
   "traits": [
    {
-    "slug": "flourish",
-    "name": "Flourish"
+    "slug": "press",
+    "name": "Напор"
    },
    {
-    "slug": "press",
-    "name": "Press"
+    "slug": "flourish",
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4846",
-  "source": "Player Core pg. 150",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/two-weapon%20flurry",
+  "source": "Основная книга игрока"
  },
  "feat-4847": {
-  "name": "Whirlwind Strike",
-  "html": "<p>You lash out in a blur of motion, attacking all nearby adversaries. Make a melee Strike against each enemy within your melee reach. Each attack counts toward your multiple attack penalty, but you do not increase your penalty until you have made all your attacks.</p>",
+  "name": "Вихрь ударов",
+  "html": "Вы атакуете всех стоящих рядом противников в размытом вихре. Совершите Удар в ближнем бою по каждому противнику в вашей зоне досягаемости в ближнем бою. Каждая атака учитывается при определении штрафа за последовательные атаки, но его значение не увеличивается, пока вы не совершите все атаки.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "barbarian",
-    "name": "Barbarian"
+    "name": "Варвар"
    },
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4847",
-  "source": "Player Core pg. 150",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/whirlwind%20strike",
+  "source": "Основная книга игрока"
  },
  "feat-4848": {
-  "name": "Graceful Poise",
-  "html": "<p>With the right positioning, your off-hand weapon can strike like a scorpion’s stinger. While you are in this stance, if you make your second Strike from Double Slice with an agile weapon, Double Slice counts as one attack when calculating your multiple attack penalty</p>",
-  "prereqText": "Double Slice",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4769\">Double Slice</a>",
+  "name": "Грациозная стойка",
+  "html": "Если вы занимаете правильную позицию, оружие во второй руке может разить противника, словно жало скорпиона. Пока вы в этой стойке, при Двойном взмахе и совершении второго Удара оружием с дескриптором «быстрое» Двойной взмах считается одной атакой при определении штрафа за последовательные атаки.",
+  "prereqText": "Двойной взмах",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4769\" href=\"https://pf2.ru/feats/double slice\">Двойной взмах</a>",
   "fields": {},
   "traits": [
    {
     "slug": "stance",
-    "name": "Stance"
+    "name": "Стойка"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4848",
-  "source": "Player Core pg. 150",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/graceful%20poise",
+  "source": "Основная книга игрока"
  },
  "feat-4849": {
-  "name": "Improved Reflexive Shield",
-  "html": "<p>Your shield can help save nearby allies. When you use Shield Block against damage resulting from a Reflex save, adjacent allies who would take damage due to Reflex saves against the same effect also benefit from the damage reduction.</p>",
-  "prereqText": "Reflexive Shield",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4803\">Reflexive Shield</a>",
+  "name": "Улучшенная реакция щитоносца",
+  "html": "Ваш щит может спасти союзников. Когда вы используете Блок щитом для защиты от урона, получаемого в результате испытания Реакции, союзники рядом с вами, получающие урон в результате испытания Реакции против того же эффекта, уменьшают урон на ту же величину.",
+  "prereqText": "Реакция щитоносца",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4803\" href=\"https://pf2.ru/feats/reflexive shield\">Реакция щитоносца</a>",
   "fields": {},
   "traits": [
    {
     "slug": "guardian",
-    "name": "Guardian"
+    "name": "Защитник"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4849",
-  "source": "Player Core pg. 150",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/improved%20reflexive%20shield",
+  "source": "Основная книга игрока"
  },
  "feat-4850": {
-  "name": "Master of Many Styles",
-  "html": "<p>You move fluidly between stances, using your mastery of combat to always adopt the best tactics. You use an action with the stance trait.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=6050\">Immortal Techniques</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=6045\">Qi Center</a></p>",
-  "prereqText": "[Fighter] Opening Stance (Fighter); [Monk] Reflexive Stance",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=35\">[Fighter</a>] <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4845\">Opening Stance (Fighter)</a>; <a href=\"https://2e.aonprd.com/Classes.aspx?ID=60\">[Monk</a>] <a href=\"https://2e.aonprd.com/Feats.aspx?ID=6030\">Reflexive Stance</a>",
+  "name": "Мастер множества стилей",
+  "html": "Вы с лёгкостью меняете стойки, используя боевое мастерство для выбора лучшей тактики. Используйте действие с дескриптором «стойка».",
+  "prereqText": "Начальная стойка",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4845\" href=\"https://pf2.ru/feats/opening stance (fighter)\">Начальная стойка</a>",
   "fields": {
-   "Trigger": "Your turn begins"
+   "Условие": "начинается ваш ход"
   },
   "traits": [
    {
     "slug": "monk",
-    "name": "Monk"
+    "name": "Монах"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4850",
-  "source": "Player Core pg. 150",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/master%20of%20many%20styles",
+  "source": "Основная книга игрока"
  },
  "feat-4851": {
-  "name": "Multishot Stance",
-  "html": "<p>You lock yourself in a stable position so you can fire swiftly and accurately. While you are in this stance, your penalty for Double Shot is reduced to –1. If you move from your position, this stance ends.</p><p><b>Special</b> If you have Triple Shot, when you use Double Shot to make three Strikes, the penalty is –2.</p>",
-  "prereqText": "Triple Shot",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4808\">Triple Shot</a>",
+  "name": "Скорострельная стойка",
+  "html": "Вы занимаете устойчивую стойку, чтобы быстрее и точнее стрелять. Пока вы в этой стойке, штраф при использовании Двойного выстрела снижается до -1. Если вы переместитесь с занимаемого места, стойка завершается.",
+  "prereqText": "Тройной выстрел",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4808\" href=\"https://pf2.ru/feats/triple shot\">Тройной выстрел</a>",
   "fields": {
-   "Requirements": "You are wielding a ranged weapon with reload 0"
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/238\" href=\"https://pf2.ru/archetypes/archer\">Лучник</a>",
+   "Требования": "вы используете дистанционное оружие с перезарядкой 0"
   },
   "traits": [
    {
     "slug": "stance",
-    "name": "Stance"
+    "name": "Стойка"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4851",
-  "source": "Player Core pg. 150",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/multishot%20stance",
+  "source": "Основная книга игрока"
  },
  "feat-7269": {
-  "name": "Needle In The God's Eyes",
-  "html": "<p>With sinews of bronze and thews of iron, you leap to the heavens, piercing the arrogant eyes of the gods. <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2298\">Leap</a> up to your total Speed, either horizontally or vertically, and <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strike</a> twice at any point or points during the Leap. Each attack counts toward your multiple attack penalty, but don’t increase your penalty until you have made both attacks.</p>",
+  "name": "Иголка в глазах бога",
+  "html": "С жилами из бронзы и железными мускулами вы совершаете прыжок в небеса, пронзая высокомерный взгляд богов. Совершите горизонтальный или вертикальный <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2298\" href=\"https://pf2.ru/actions/leap\">Прыжок</a> на расстояние до вашей полной cкорости и нанесите <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> дважды в любой точке или точках во время Прыжка. Каждая атака учитывается при определении штрафа за последовательные атаки, но его значение не увеличивается, пока вы не совершите обе атаки.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7269",
-  "source": "War of Immortals pg. 67",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/needle%20in%20the%20god's%20eyes",
+  "source": "Война Бессмертных"
  },
  "feat-4852": {
-  "name": "Overwhelming Blow",
-  "html": "<p>You throw your weight into a powerful attack that leaves you vulnerable. Make a melee Strike. This counts as three attacks when calculating your multiple attack penalty. If this Strike hits, you get a critical hit. If you roll a critical hit, your weapon or unarmed attack also gains the deadly d12 trait (this replaces any deadly trait it already has). Whether or not you hit, you become stunned 1 and are off-guard until the start of your next turn.</p>",
+  "name": "Подавляющий удар",
+  "html": "Всем своим весом вы наваливаетесь на врага, из-за чего становитесь уязвимы. Совершите Удар в ближнем бою. При определении штрафа за последовательные атаки этот Удар считается тремя атаками. Если Удар успешен, то вы наносите критический удар. Если же Удар критически успешен, то ваше оружие или безоружная атака также получают дескриптор «смертоносное d12» (эффект заменяет существующий дескриптор «смертоносное»). Вне зависимости от успешности вы получаете шок 1 и застигнуты врасплох до начала вашего следующего хода.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4852",
-  "source": "Player Core pg. 150",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/overwhelming%20blow",
+  "source": "Основная книга игрока"
  },
  "feat-4853": {
-  "name": "Twinned Defense (Fighter)",
-  "html": "<p>You’re always ready to use your off-hand weapon to interfere with attacks against you. While you are in this stance, you constantly gain the benefits of the Twin Parry action.</p>",
-  "prereqText": "Twin Parry",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4796\">Twin Parry</a>",
+  "name": "Парная защита (воин)",
+  "html": "Вы всегда готовы отбить атаку оружием во второй руке. Пока вы в этой стойке, вы постоянно получаете преимущество Парного парирования.",
+  "prereqText": "Парное парирование",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4796\" href=\"https://pf2.ru/feats/twin parry\">Парное парирование</a>",
   "fields": {
-   "Requirements": "You are wielding two melee weapons, one in each hand"
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/247\" href=\"https://pf2.ru/archetypes/dual-weapon warrior\">Боец парным оружием</a>",
+   "Требования": "вы используете два оружия ближнего боя, каждое в отдельной руке"
   },
   "traits": [
    {
     "slug": "stance",
-    "name": "Stance"
+    "name": "Стойка"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4853",
-  "source": "Player Core pg. 150",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/twinned%20defense%20(fighter)",
+  "source": "Основная книга игрока"
  },
  "feat-4854": {
-  "name": "Impossible Volley",
-  "html": "<p>You fire a volley at all foes in an area. Make one Strike with a –2 penalty against each enemy within a 10-foot-radius burst centered at or beyond your weapon’s volley range. Roll the damage only once for all targets.</p><p>Each attack counts toward your multiple attack penalty, but do not increase your penalty until you have made all your attacks.</p>",
+  "name": "Невероятный залп",
+  "html": "Вы поражаете залпом всех врагов в области. Совершите один Удар со штрафом -2 по каждому противнику в области взрыва радиусом 10 футов с центром на залповой дистанции вашего оружия или за её пределами. Совершите один бросок урона для всех целей. Каждая атака учитывается при определении штрафа за последовательные атаки, но его значение не увеличивается, пока вы не совершите все атаки.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding a ranged weapon with the volley trait and reload 0"
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/249\" href=\"https://pf2.ru/archetypes/eldritch archer\">Мистический лучник</a>",
+   "Требования": "вы используете дистанционное оружие с дескриптором «залповое» и перезарядкой 0"
   },
   "traits": [
    {
-    "slug": "flourish",
-    "name": "Flourish"
+    "slug": "ranger",
+    "name": "Следопыт"
    },
    {
-    "slug": "ranger",
-    "name": "Ranger"
+    "slug": "flourish",
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4854",
-  "source": "Player Core pg. 150",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/impossible%20volley",
+  "source": "Основная книга игрока"
  },
  "feat-4855": {
-  "name": "Savage Critical",
-  "html": "<p>The wounds you inflict are grievous. When you Strike with a weapon or unarmed attack for which you have legendary proficiency, you critically succeed if you roll a 19 on the die as long as that result would be a success. This has no effect on a 19 if the result would be a failure.</p>",
+  "name": "Дикий критический удар",
+  "html": "Ваши удары наносят зияющие раны. Когда вы совершаете Удар оружием или безоружной атакой, в которых умелы на легендарном уровне, вы получаете критический успех и в случае, если на d20 выпадает 19 (при условии что этот результат был бы успехом). Если на кости выпало 19, но результат проверки атаки был бы провалом, преимущества вы не получаете.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4855",
-  "source": "Player Core pg. 151",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/savage%20critical",
+  "source": "Основная книга игрока"
  },
  "feat-4856": {
-  "name": "Smash from the Air",
-  "html": "<p>Your expertise enables you to knock away spells. You can use Cut from the Air against ranged spell attacks.</p>",
-  "prereqText": "Cut from the Air",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4822\">Cut from the Air</a>",
+  "name": "Рассечение в воздухе",
+  "html": "Ваш опыт позволяет вам рассекать летящие в вас заклинания. Вы можете использовать Сбивание в воздухе против дистанционных атак заклинаниями.",
+  "prereqText": "Сбивание в воздухе",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4822\" href=\"https://pf2.ru/feats/cut from the air\">Сбивание в воздухе</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4856",
-  "source": "Player Core pg. 151",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/smash%20from%20the%20air",
+  "source": "Основная книга игрока"
  },
  "feat-4857": {
-  "name": "Boundless Reprisals",
-  "html": "<p>With a sixth sense for the flow of combat, you can quickly react to any situation as required. At the start of each enemy’s turn, you gain a reaction you can use only during that turn for any reaction from a class feat or class feature from the class that granted you this feat.</p>",
+  "name": "Безграничное возмездие",
+  "html": "Вы интуитивно следите за течением боя и быстро реагируете на любые изменения. В начале хода каждого противника вы получаете ответное действие, использовать которое можете только в течение этого хода и только для классовой особенности или черты воина.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "guardian",
-    "name": "Guardian"
+    "name": "Защитник"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4857",
-  "source": "Player Core pg. 151",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/boundless%20reprisals",
+  "source": "Основная книга игрока"
  },
  "feat-1247": {
   "name": "Reflecting Riposte",
@@ -2069,25 +2021,23 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-4858": {
-  "name": "Ultimate Flexibility",
-  "html": "<p>Your experience keeps you on your toes, helping you adopt complex strategies on the fly and face the most dangerous challenges. When you gain a fighter feat using combat flexibility, you gain three fighter feats instead of two. While the first feat must still be 8th level or lower, the second feat can be up to 14th level, and the third feat can be up to 18th level.</p><p>You can use the first feat to meet the prerequisites of the second or third feats and the second feat to meet the prerequisites of the third feat. You must meet all three feats’ other prerequisites normally.</p><p>In addition, you can adapt to the battlefield’s challenges by spending 1 hour to train. If you do, you can reselect the feats chosen with combat flexibility as if you had made your daily preparations. You can’t trade out limited-use abilities that you’ve already used, such as Determination.</p>",
-  "prereqText": "improved flexibility",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=7\">improved flexibility</a>",
+  "name": "Высочайшая боевая гибкость",
+  "html": "Благодаря боевой закалке вы вечно настороже и готовы в любой момент схлестнуться с самыми опасными врагами, быстро адаптируясь. При использовании боевой гибкости вы можете получить три черты воина вместо двух. Первая черта должна быть 8 или меньшего уровня, вторая — 14 или меньшего уровня, а третья — 18 или меньшего уровня.<br>\nПервую черту можно использовать для выполнения критериев второй, и, соответственно, вторую черту можно использовать для выполнения критериев третьей. Вы должны соответствовать критериям всех трёх черт.<br>\nКроме того, вы можете адаптироваться к новым условиям, проведя 1 час в тренировках. В этом случае вы можете выбрать другие черты для боевой гибкости, как во время вашей ежедневной подготовки. Вы не можете заменить черты с ограниченным числом применений, которые уже использовали, например Решимость.",
+  "prereqText": "улучшенная боевая гибкость",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/35\" href=\"https://pf2.ru/classes/fighter?tab=details\">улучшенная боевая гибкость</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4858",
-  "source": "Player Core pg. 151",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/ultimate%20flexibility",
+  "source": "Основная книга игрока"
  },
  "feat-4859": {
-  "name": "Weapon Supremacy",
-  "html": "<p>Your skill with weapons bends the laws of reality, allowing you to continuously attack with speed that would normally require magical assistance. You’re permanently quickened. You can use your extra action only to Strike.</p>",
+  "name": "Оружейное превосходство",
+  "html": "Даже без помощи магии вы атакуете невероятно быстро, словно презирая законы реальности. Вы постоянно получаете ускорение, но дополнительное действие можете использовать только для Удара.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4859",
-  "source": "Player Core pg. 151",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/weapon%20supremacy",
+  "source": "Основная книга игрока"
  }
 };

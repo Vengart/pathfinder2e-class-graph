@@ -31,6 +31,16 @@
       "Perfected Form"
     ]
   },
+  "pf2ru": {
+    "features": {
+      "Flurry of Blows": "Град ударов",
+      "Powerful Fist": "Могучий кулак",
+      "Incredible Movement": "Невероятная скорость",
+      "Mystic Strikes": "Магические удары",
+      "Path to Perfection": "Путь к совершенству",
+      "Perfected Form": "Совершенная форма"
+    }
+  },
   "themes": [
     "theme-beast",
     "theme-body",

@@ -281,6 +281,10 @@
     "name": "Ведьма"
    },
    {
+    "slug": "wizard",
+    "name": "Волшебник"
+   },
+   {
     "slug": "sorcerer",
     "name": "Чародей"
    }
@@ -900,28 +904,23 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-4699": {
-  "name": "Echoing Channel",
-  "html": "<p>When you pull forth vitality or void energy, you also create a smaller pocket of that energy. If the next action you use is to cast a 2-action harm or heal to heal or damage a single creature, choose one additional creature in range. Target that creature with a 1-action version of the same spell. This spell is the same rank as the 2-action harm or heal you cast and doesn’t cost another spell slot.</p><p><b>Special</b> When taken by an <a href=\"https://2e.aonprd.com/Classes.aspx?ID=64\">animist</a>, this feat has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=837\">apparition</a> trait.</p>",
-  "prereqText": "[Animist] Embodiment Of The Balance",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=64\">[Animist</a>] <a href=\"https://2e.aonprd.com/Feats.aspx?ID=7124\">Embodiment Of The Balance</a>",
+  "name": "Эхо проведения",
+  "html": "При проведении энергии жизни или пустоты вы создаёте небольшое её завихрение. Если вашим следующим действием будет сотворение излечения или повреждения за 2 действия и вы при этом будете наносить урон одному существу или исцелять одно существо, выберите одно дополнительное существо в пределах дистанции. Дополнительное существо становится целью того же заклинания, но в варианте за 1 действие. Вы не тратите ячейку на дополнительное заклинание, его круг равен кругу сотворённого вами заклинания.",
+  "prereqText": "[ Animist ] Embodiment Of The Balance",
+  "prereqHtml": "[ <a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/64\" href=\"https://pf2.ru/classes/animist?tab=details\">Animist</a> ] <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7124\" href=\"https://pf2.ru/feats/embodiment of the balance\">Embodiment Of The Balance</a>",
   "fields": {},
   "traits": [
    {
-    "slug": "cleric",
-    "name": "Cleric"
-   },
-   {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "spellshape",
-    "name": "Spellshape"
+    "name": "Метамагия"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4699",
-  "source": "Player Core pg. 121",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/echoing%20channel",
+  "source": "Основная книга игрока"
  },
  "feat-7151": {
   "name": "Spirit's Sacrifice",

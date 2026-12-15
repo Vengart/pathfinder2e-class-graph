@@ -1,0 +1,2067 @@
+{
+ "source": "https://pf2.ru/classes/monk",
+ "fetchedAt": "2026-12-15T02:28:30.740Z",
+ "feats": {
+  "Crane Stance": {
+   "name": "Стойка журавля",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    },
+    {
+     "slug": "stance",
+     "name": "Стойка"
+    }
+   ],
+   "html": "Вы раскидываете руки подобно журавлиным крыльям. Вы получаете ситуативный бонус +1 к КБ, но единственный Удар, который вы можете совершать, — крыло журавля. Эта атака наносит 1d6 дробящего урона, относится к <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/4\" href=\"https://pf2.ru/weapongroups/brawling\">кулачному</a> оружию и обладает дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">«безоружное»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/526\" href=\"https://pf2.ru/traits/agile\">«быстрое»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/661\" href=\"https://pf2.ru/traits/nonlethal\">«несмертельное»</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/602\" href=\"https://pf2.ru/traits/finesse\">«фехтовальное»</a>.<br>\nПока вы в Стойке журавля, СЛ <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2377\" href=\"https://pf2.ru/actions/high jump\">Прыжка в высоту</a> и <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2378\" href=\"https://pf2.ru/actions/long jump\">Прыжка в длину</a> снижается на 5, а дистанция <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2298\" href=\"https://pf2.ru/actions/leap\">Прыжка</a> увеличивается на 5 футов, если вы прыгаете в длину, и на 2 фута, если в высоту.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/255\" href=\"https://pf2.ru/archetypes/martial artist\">Мастер боевых искусств</a>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/226\" href=\"https://pf2.ru/archetypes/wild mimic\">Зверомимик</a>",
+    "Требования": "вы не носите брони"
+   },
+   "url": "https://pf2.ru/feats/crane%20stance",
+   "source": "Основная книга игрока 2"
+  },
+  "Dragon Stance": {
+   "name": "Стойка дракона",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    },
+    {
+     "slug": "stance",
+     "name": "Стойка"
+    }
+   ],
+   "html": "Вы принимаете стойку дракона и наносите мощные, как взмахи драконьего хвоста, удары ногами. Вы можете совершать атаки под названием хвост дракона. Эта атака наносит 1d10 дробящего урона, относится к <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/4\" href=\"https://pf2.ru/weapongroups/brawling\">кулачному</a> оружию и обладает дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">«безоружное»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/545\" href=\"https://pf2.ru/traits/backswing\">«инерционное»</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/661\" href=\"https://pf2.ru/traits/nonlethal\">«несмертельное»</a>.<br>\nПока вы в Стойке дракона, вы можете при Перемещении игнорировать первую клетку пересечённой местности.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/255\" href=\"https://pf2.ru/archetypes/martial artist\">Мастер боевых искусств</a>",
+    "Требования": "вы не носите брони"
+   },
+   "url": "https://pf2.ru/feats/dragon%20stance",
+   "source": "Основная книга игрока 2"
+  },
+  "Flood Stance": {
+   "name": "Стойка наводнения",
+   "traits": [
+    {
+     "slug": "water",
+     "name": "Вода"
+    },
+    {
+     "slug": "monk",
+     "name": "Монах"
+    },
+    {
+     "slug": "stance",
+     "name": "Стойка"
+    }
+   ],
+   "html": "Уроки наводнения учат стойке, которая распределяет и циркулирует единое дыхание по телу и позволяет вашим ударам\nсодержать сосредоточенную мощь водного потока. В этой стойке вы можете задерживать дыхание до 10 минут и выходите из\nстойки, если перестаёте его задерживать. Вы не теряете дополнительный воздух, если атакуете, получаете критическое\nпопадание или критически проваливаете испытание. Вы всё ещё теряете весь оставшийся воздух, если говорите, в том числе\nдля Сотворения Заклинания. Единственные Удары, которые вы можете совершать, — это безоружные атаки «Река наводнения».\nОни наносят 1d8 дробящего урона; относятся к группе кулачного боя; имеют дескрипторы <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/661\" href=\"https://pf2.ru/traits/nonlethal\">несмертельное</a>,\n<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/716\" href=\"https://pf2.ru/traits/trip\">сбивающее</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">безоружное</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/732\" href=\"https://pf2.ru/traits/water\">вода</a>; и не получают обычного штрафа за использование\nпод водой. Они также получают дескриптор «силовое», пока вы находитесь под водой.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/flood%20stance",
+   "source": "Академии — соперницы"
+  },
+  "Monastic Archer Stance": {
+   "name": "Стойка монаха-лучника",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    },
+    {
+     "slug": "stance",
+     "name": "Стойка"
+    }
+   ],
+   "html": "Вы занимаете особую монашескую стойку, специально предназначенную для стрельбы из лука. Пока вы в этой стойке, единственные Удары, которые вы можете совершать, — длинным луком, коротким луком или луком с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/656\" href=\"https://pf2.ru/traits/monk\">«монах»</a>. Вы можете использовать <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2817\" href=\"https://pf2.ru/actions/flurry of blows\">Град ударов</a> с этими луками. Кроме того, вы можете применять с ними другие черты и способности монаха, которые обычно требуют <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">безоружных</a> атак, если атакуете в пределах половины первого шага дистанции (обычно это 50 футов для длинного лука и 30 — для короткого) и если эта черта или способность не требует конкретного Удара.<br>\n<b>Примечание:</b> когда вы берёте эту черту, длинный лук, короткий лук и все простые и особые луки с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/656\" href=\"https://pf2.ru/traits/monk\">«монах»</a> становятся для вас изученными. Если вы получаете классовую особенность удары эксперта, ваш уровень умения для них повышается до экспертного, а если вы получаете особенность удары мастера, ваш уровень умения для них повышается до мастерского.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Требования": "вы не носите брони и используете <span class=\"rhombus-wrap\">"
+   },
+   "url": "https://pf2.ru/feats/monastic%20archer%20stance",
+   "source": "Основная книга игрока 2"
+  },
+  "Monastic Weaponry": {
+   "name": "Монашеское оружие",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы много упражнялись с традиционным оружием своей школы или монастыря. Вы получаете доступ ко всему <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/721\" href=\"https://pf2.ru/traits/uncommon\">необычному</a> оружию с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/656\" href=\"https://pf2.ru/traits/monk\">«монах»</a>; простое и особое оружие с этим дескриптором становится для вас изученным. Когда ваш уровень умения для безоружных атак повышается до экспертного или мастерского, ваш уровень умения для этого оружия увеличивается до того же уровня. Если вы умеете\nобращаться с <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/526\" href=\"https://pf2.ru/traits/agile\">быстрым</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/602\" href=\"https://pf2.ru/traits/finesse\">фехтовальным</a> оружием (например, за счёт черты <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5547\" href=\"https://pf2.ru/feats/catfolk weapon familiarity\">Оружие котолюдов</a>), то для вас оно считается обладающим дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/656\" href=\"https://pf2.ru/traits/monk\">«монах»</a>.<br>\nВы можете использовать оружие ближнего боя с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/656\" href=\"https://pf2.ru/traits/monk\">«монах»</a> для любых черт или способностей монаха, обычно требующих безоружных атак, но не в тех случаях, когда черта или способность требует, чтобы вы использовали один конкретный вид атаки (как, например, <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5976\" href=\"https://pf2.ru/feats/crane stance\">Стойка журавля</a>). Если вы имеете доступ к критическим эффектам безоружных атак (например, за счёт классовой особенности «удары эксперта»), то вы получаете доступ к критическим эффектам всего оружия с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/656\" href=\"https://pf2.ru/traits/monk\">«монах»</a>.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/monastic%20weaponry",
+   "source": "Основная книга игрока 2"
+  },
+  "Mountain Stance": {
+   "name": "Стойка горы",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    },
+    {
+     "slug": "stance",
+     "name": "Стойка"
+    }
+   ],
+   "html": "Вы принимаете стойку недвижимой горы, подобно <a class=\"item-link quicklink item-link--ancestry\" data-key=\"ancestry/59\" href=\"https://pf2.ru/ancestries/dwarf\">дварфам</a>, которые первыми освоили эту технику, и ваши удары обрушиваются\nна врагов подобно лавине — в то время как их удары вы принимаете на своё снаряжение. Единственный Удар, который вы можете совершать, — падающий камень. Эта атака наносит 1d8 дробящего урона, относится к <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/4\" href=\"https://pf2.ru/weapongroups/brawling\">кулачному</a> оружию и обладает дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">«безоружное»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/611\" href=\"https://pf2.ru/traits/forceful\">«напористое»</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/661\" href=\"https://pf2.ru/traits/nonlethal\">«несмертельное»</a>.<br>\nПока вы в Стойке горы, вы получаете бонус предмета +4 к КБ и ситуативный бонус +2 ко всем защитам против <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2379\" href=\"https://pf2.ru/actions/reposition\">Перестановки</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2382\" href=\"https://pf2.ru/actions/trip\">Сбивания с ног</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2380\" href=\"https://pf2.ru/actions/shove\">Толчка</a> и прочего насильственного перемещения. При этом ваш максимальный модификатор Ловкости к КБ не может быть выше +0, то есть вы не добавляете бонус Ловкости к КБ. Кроме того, все ваши скорости снижаются на 5 футов. Бонус предмета к КБ от стойки суммируется с рунами <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2785\" href=\"https://pf2.ru/equipment/armor potency\">усиления брони</a> на вашей <a class=\"item-link quicklink link--popup item-link--armor\" data-key=\"armor/39\" href=\"https://pf2.ru/armor/explorer's clothing\">одежде исследователя</a>, <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1611\" href=\"https://pf2.ru/spells/mystic armor\">магическим доспехом</a> и <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/3058\" href=\"https://pf2.ru/equipment/bands of force\">наплечниками защиты</a>.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/255\" href=\"https://pf2.ru/archetypes/martial artist\">Мастер боевых искусств</a>",
+    "Требования": "вы не носите брони и касаетесь земли"
+   },
+   "url": "https://pf2.ru/feats/mountain%20stance",
+   "source": "Основная книга игрока 2"
+  },
+  "Qi Spells": {
+   "name": "Заклинания ци",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Взрастив свой ци, вы научились создавать магические эффекты. Вы получаете заклинание <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2053\" href=\"https://pf2.ru/spells/inner upheaval\">внутренняя буря</a>, <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2054\" href=\"https://pf2.ru/spells/qi rush\">рывок ци</a> или другое заклинание ци 1 круга, к которому у вас есть доступ.\n<b>Примечание:</b> эту черту можно брать несколько раз. Каждый раз вы выбираете новое заклинание ци.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/qi%20spells",
+   "source": "Основная книга игрока 2"
+  },
+  "Reflective Ripple Stance": {
+   "name": "Стойка зеркальной ряби",
+   "traits": [
+    {
+     "slug": "water",
+     "name": "Вода"
+    },
+    {
+     "slug": "monk",
+     "name": "Монах"
+    },
+    {
+     "slug": "stance",
+     "name": "Стойка"
+    }
+   ],
+   "html": "Вы принимаете плавную, грациозную стойку, когда небольшое количество воды течёт вместе с вашими движениями и атаками. В этой стойке вы можете совершать <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> текущей волной. Эта атака наносит 1d6 дробящего урона, относится к <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/4\" href=\"https://pf2.ru/weapongroups/brawling\">кулачному</a> оружию и обладает дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/526\" href=\"https://pf2.ru/traits/agile\">«быстрое»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/577\" href=\"https://pf2.ru/traits/disarm\">«разоружающее»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/602\" href=\"https://pf2.ru/traits/finesse\">«фехтовальное»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/661\" href=\"https://pf2.ru/traits/nonlethal\">«несмертельное»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/716\" href=\"https://pf2.ru/traits/trip\">«сбивающее»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">«безоружное»</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/732\" href=\"https://pf2.ru/traits/water\">«вода»</a>. Пока вы в Стойке зеркальной ряби, вы получаете ситуативный бонус +1 для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2383\" href=\"https://pf2.ru/actions/disarm\">Разоружения</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2381\" href=\"https://pf2.ru/actions/swim\">Плавания</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2382\" href=\"https://pf2.ru/actions/trip\">Сбивания с ног</a>, а так же ситуативный бонус +2 к СЛ Реакции против Разоружения и Сбивания с ног.<br>\n<b>Примечание:</b> эта черта получает по вашему выбору дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/579\" href=\"https://pf2.ru/traits/divine\">«сакральный»</a> или\n<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/662\" href=\"https://pf2.ru/traits/occult\">«оккультный»</a>, соответствующий традиции ваших заклинаний ци, если это возможно.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Требования": "вы не носите брони"
+   },
+   "url": "https://pf2.ru/feats/reflective%20ripple%20stance",
+   "source": "Академии — соперницы"
+  },
+  "Rushing Goat Stance": {
+   "name": "Стойка стремительного козла",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    },
+    {
+     "slug": "stance",
+     "name": "Стойка"
+    }
+   ],
+   "html": "Вы принимаете стойку непокорного козла, опуская тело и готовясь бодаться с врагами. Единственный <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a>, который вы можете совершать, — боданием рогами. Эта атака наносит 1d8 дробящего урона, относится к <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/4\" href=\"https://pf2.ru/weapongroups/brawling\">кулачному</a> оружию и обладает дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/611\" href=\"https://pf2.ru/traits/forceful\">«напористое»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/661\" href=\"https://pf2.ru/traits/nonlethal\">«несмертельное»</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2380\" href=\"https://pf2.ru/actions/shove\">«толчок»</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">«безоружное»</a>. Когда вы совершаете атаку боданием рогами и вашим предыдущим действием было <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2374\" href=\"https://pf2.ru/actions/climb\">Лазание</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2304\" href=\"https://pf2.ru/actions/step\">Шаг</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2298\" href=\"https://pf2.ru/actions/leap\">Прыжок</a>, вы получаете ситуативный бонус к урону, равный количеству костей урона оружия. Вы можете совершать Удары боданием рогами во время лазания, даже если у вас нет свободной руки.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/255\" href=\"https://pf2.ru/archetypes/martial artist\">Мастер боевых искусств</a>",
+    "Требования": "вы не носите брони"
+   },
+   "url": "https://pf2.ru/feats/rushing%20goat%20stance",
+   "source": "Тянь-Ша. Руководство по персонажам"
+  },
+  "Stoked Flame Stance": {
+   "name": "Стойка разожжённого пламени",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    },
+    {
+     "slug": "fire",
+     "name": "Огонь"
+    },
+    {
+     "slug": "stance",
+     "name": "Стойка"
+    },
+    {
+     "slug": "evocation",
+     "name": "Эвокация"
+    }
+   ],
+   "html": "Вы принимаете стойку разожжённого пламени. Вы можете совершать атаки сверкающими искрами, которые наносят 1d8 режущего урона. Они относятся к группе <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/4\" href=\"https://pf2.ru/weapongroups/brawling\">кулачное</a> и имеют дескрипторы <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/611\" href=\"https://pf2.ru/traits/forceful\">напористое</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/661\" href=\"https://pf2.ru/traits/nonlethal\">несмертельное</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/708\" href=\"https://pf2.ru/traits/sweep\">размашистое</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">безоружное</a>. Если у вас есть доступ к <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2203\" href=\"https://pf2.ru/rules/critical specialization?rule=2203\">критическим эффектам</a> сверкающих искр, вы можете выбрать альтернативный эффект: если ваш критический удар нанёс урон, цель получает 1d6 <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительный урон огнём</a>.<br>\nНаходясь в стойке разожжённого пламени, вы получаете бонус состояния +5 футов к вашей скорости. Если у вас есть классовая особенность невероятная скорость, увеличьте преимущество от неё до бонуса состояния +15 футов плюс 5 футов за каждые 4 уровня персонажа выше 3.<br>\n<b>Примечание:</b> эта черта получает по вашему выбору дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/579\" href=\"https://pf2.ru/traits/divine\">сакральный</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/662\" href=\"https://pf2.ru/traits/occult\">оккультный</a>, соответствующий традиции ваших заклинаний ци, если это возможно.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Требования": "вы не носите брони"
+   },
+   "url": "https://pf2.ru/feats/stoked%20flame%20stance",
+   "source": "Secrets of Magic"
+  },
+  "Stumbling Stance": {
+   "name": "Спотыкающаяся стойка",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    },
+    {
+     "slug": "stance",
+     "name": "Стойка"
+    }
+   ],
+   "html": "Вы занимаете странную на вид стойку, походящую на движения пьяницы; покачиваясь из стороны в сторону, вы оставляете заведомо ложные бреши в обороне и отвлекаете врагов от грядущих ударов. Пока вы в этой стойке, вы получаете ситуативный бонус +1 к проверкам Обмана для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2390\" href=\"https://pf2.ru/actions/feint\">Финта</a>. Единственный Удар, который вы можете совершать, — нескладный замах. Эта атака наносит 1d8 дробящего урона, относится к <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/4\" href=\"https://pf2.ru/weapongroups/brawling\">кулачному</a> оружию и обладает дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">«безоружное»</a>,  <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/526\" href=\"https://pf2.ru/traits/agile\">«быстрое»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/661\" href=\"https://pf2.ru/traits/nonlethal\">«несмертельное»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/544\" href=\"https://pf2.ru/traits/backstabber\">«подлое»</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/602\" href=\"https://pf2.ru/traits/finesse\">«фехтовальное»</a>. Пока вы в этой стойке, если враг попадает по вам Ударом в ближнем бою, он становится <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнутым врасплох</a> для вашего следующего нескладного замаха по нему до конца вашего следующего хода.",
+   "prereqHtml": "Изученный Обман",
+   "prereqText": "Изученный Обман",
+   "fields": {
+    "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/255\" href=\"https://pf2.ru/archetypes/martial artist\">Мастер боевых искусств</a>"
+   },
+   "url": "https://pf2.ru/feats/stumbling%20stance",
+   "source": "Основная книга игрока 2"
+  },
+  "Tiger Stance": {
+   "name": "Стойка тигра",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    },
+    {
+     "slug": "stance",
+     "name": "Стойка"
+    }
+   ],
+   "html": "Вы принимаете стойку тигра и можете совершать атаки под названием коготь тигра. Эта атака наносит 1d8 режущего урона, относится к кулачному оружию и обладает дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">«безоружное»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/526\" href=\"https://pf2.ru/traits/agile\">«быстрое»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/661\" href=\"https://pf2.ru/traits/nonlethal\">«несмертельное»</a> и «фехтовальное». При критическом успехе атаки когтем тигра, если вы наносите урон, то цель получает 1d4 <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительного урона</a> от кровотечения.<br>\nПока вы в Стойке тигра и ваша скорость не менее 20 футов, вы можете совершать Шаг на 10 футов.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/255\" href=\"https://pf2.ru/archetypes/martial artist\">Мастер боевых искусств</a>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/226\" href=\"https://pf2.ru/archetypes/wild mimic\">Зверомимик</a>",
+    "Требования": "вы не носите брони"
+   },
+   "url": "https://pf2.ru/feats/tiger%20stance",
+   "source": "Основная книга игрока 2"
+  },
+  "Twisting Petal Stance": {
+   "name": "Стойка парящего лепестка",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    },
+    {
+     "slug": "stance",
+     "name": "Стойка"
+    }
+   ],
+   "html": "Ваше тело движется как лепесток, кружащийся на ветру, сбивая с толку противников и используя усилие от их движений против них самих. В этой стойке вы можете совершать <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> цветущего ветра. Эта атака наносит 1d6 режущего урона, относится к <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/4\" href=\"https://pf2.ru/weapongroups/brawling\">кулачному</a> оружию и обладает дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/526\" href=\"https://pf2.ru/traits/agile\">«быстрое»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/602\" href=\"https://pf2.ru/traits/finesse\">«фехтовальное»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/661\" href=\"https://pf2.ru/traits/nonlethal\">«несмертельное»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/694\" href=\"https://pf2.ru/traits/shove\">«толкающее»</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">«безоружное»</a>. Пока вы в Стойке парящего лепестка, вы получаете ситуативный бонус +1 к проверкам Атлетики для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2380\" href=\"https://pf2.ru/actions/shove\">Толчка</a> и ситуативный бонус +2 к вашей СЛ Стойкости против попыток оттолкнуть вас. Вы также получаете ситуативный бонус +1 к проверкам Обмана для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2390\" href=\"https://pf2.ru/actions/feint\">Финта</a> и ситуативный бонус +2 к вашей СЛ Внимания против Финта противника.",
+   "prereqHtml": "Изученный Обман",
+   "prereqText": "Изученный Обман",
+   "fields": {
+    "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/255\" href=\"https://pf2.ru/archetypes/martial artist\">Мастер боевых искусств</a>",
+    "Требования": "вы не носите брони"
+   },
+   "url": "https://pf2.ru/feats/twisting%20petal%20stance",
+   "source": "Тянь-Ша. Руководство по персонажам"
+  },
+  "Wolf Stance": {
+   "name": "Стойка волка",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    },
+    {
+     "slug": "stance",
+     "name": "Стойка"
+    }
+   ],
+   "html": "Вы занимаете стойку волка, приседая к земле и сгибая ладони подобно клыкам. Вы можете совершать атаки под названием клык волка. Эта атака наносит 1d8 колющего урона, относится к кулачному оружию и обладает дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">«безоружное»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/526\" href=\"https://pf2.ru/traits/agile\">«быстрое»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/661\" href=\"https://pf2.ru/traits/nonlethal\">«несмертельное»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/544\" href=\"https://pf2.ru/traits/backstabber\">«подлое»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/602\" href=\"https://pf2.ru/traits/finesse\">«фехтовальное»</a>.<br>\nПока вы в Стойке волка и берёте цель в тиски, ваш клык волка получает дескриптор  <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/716\" href=\"https://pf2.ru/traits/trip\">«сбивающее»</a>.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/255\" href=\"https://pf2.ru/archetypes/martial artist\">Мастер боевых искусств</a>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/226\" href=\"https://pf2.ru/archetypes/wild mimic\">Зверомимик</a>",
+    "Требования": "вы не носите брони"
+   },
+   "url": "https://pf2.ru/feats/wolf%20stance",
+   "source": "Основная книга игрока 2"
+  },
+  "Crushing Grab": {
+   "name": "Сокрушительный захват",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы, подобно мощному удаву, сдавливаете жертву железной хваткой. Когда вы успешно совершаете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2376\" href=\"https://pf2.ru/actions/grapple\">Захват</a> существа, вы можете нанести ему дробящий урон, равный вашему модификатору Силы. Вы можете сделать эту атаку несмертельной без штрафов.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/270\" href=\"https://pf2.ru/archetypes/wrestler\">Борец</a>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/182\" href=\"https://pf2.ru/archetypes/zombie\">Zombie</a>"
+   },
+   "url": "https://pf2.ru/feats/crushing%20grab",
+   "source": "Основная книга игрока 2"
+  },
+  "Dancing Leaf": {
+   "name": "Танцующий лист",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы легки, как влекомый ветром осенний лист. Когда вы совершаете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2298\" href=\"https://pf2.ru/actions/leap\">Прыжок</a> или успешный <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2377\" href=\"https://pf2.ru/actions/high jump\">Прыжок в высоту</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2378\" href=\"https://pf2.ru/actions/long jump\">Прыжок в длину</a>, дистанция вашего прыжка увеличивается на 5 футов. При расчёте урона, получаемого вами от падения, вы не учитываете дистанцию, которую преодолели, падая рядом со стеной.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/dancing%20leaf",
+   "source": "Основная книга игрока 2"
+  },
+  "Elemental Fist": {
+   "name": "Кулак стихий",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы можете окрасить свой ци яркой энергией стихий. Когда вы сотворяете внутреннюю бурю, для дополнительного урона вы можете использовать не только обычные типы урона, но и стихийные, что придаёт вашей атаке особый вид; при этом вы меняете тип урона на один из перечисленных далее и добавляете соответствующий дескриптор <b>Вода</b> холод (поток ледяной воды) <b>Воздух</b> электричество (порыв грозового ветра) <b>Дерево</b> дробящий (острые сосновые шишки) <b>Земля</b> дробящий (каменная глыба) <b>Металл</b> режущий (летящая шрапнель) <b>Огонь</b> огонь (языки пламени).",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2053\" href=\"https://pf2.ru/spells/inner upheaval\">Внутренняя буря</a>",
+   "prereqText": "Внутренняя буря",
+   "fields": {},
+   "url": "https://pf2.ru/feats/elemental%20fist",
+   "source": "Основная книга игрока 2"
+  },
+  "Shooting Stars Stance": {
+   "name": "Стойка падающих звезд",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    },
+    {
+     "slug": "stance",
+     "name": "Стойка"
+    }
+   ],
+   "html": "Вы занимаете стойку, позволяющую молниеносно метать <a class=\"item-link quicklink link--popup item-link--weapon\" data-key=\"weapon/439\" href=\"https://pf2.ru/weapons/shuriken\">сюрикены</a>. Пока вы в этой стойке, можете использовать ваши черты и способности монаха, которые требуют <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">безоружных</a> атак, с сюрикенами.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5979\" href=\"https://pf2.ru/feats/monastic weaponry\">Монашеское оружие</a>",
+   "prereqText": "Монашеское оружие",
+   "fields": {},
+   "url": "https://pf2.ru/feats/shooting%20stars%20stance",
+   "source": "Основная книга игрока 2"
+  },
+  "Student of Water": {
+   "name": "Ученик воды",
+   "traits": [
+    {
+     "slug": "water",
+     "name": "Вода"
+    },
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Следуя своим исследованиям воды, ваша ци пробуждает воды природного мира. Если вы находитесь под водой, у вас есть\nукрытие против существ вне воды. Как только вы удовлетворяете критерии для черт <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5230\" href=\"https://pf2.ru/feats/underwater marauder\">Подводный мародёр</a> и\n<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6515\" href=\"https://pf2.ru/feats/water sprint\">Бег по воде</a>, вы получаете эти черты.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/student%20of%20water",
+   "source": "Академии — соперницы"
+  },
+  "Stunning Blows": {
+   "name": "Шокирующий кулак",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Ваш <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2817\" href=\"https://pf2.ru/actions/flurry of blows\">Град ударов</a> бьёт в одну точку, шокируя противника. Когда\nпри использовании Града ударов вы выбираете целью обоих Ударов одно существо, вы можете попытаться повергнуть его в шок. Если любой из Ударов попадает и наносит урон, цель проходит испытание Стойкости против вашей классовой СЛ и при провале получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/93\" href=\"https://pf2.ru/conditions/stunned\">шок 1</a> (шок 3 при критическом провале). Это эффект с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/631\" href=\"https://pf2.ru/traits/incapacitation\">«устранение»</a>.",
+   "prereqHtml": "Град ударов",
+   "prereqText": "Град ударов",
+   "fields": {},
+   "url": "https://pf2.ru/feats/stunning%20blows",
+   "source": "Основная книга игрока 2"
+  },
+  "Waterfowl Stance": {
+   "name": "Стойка водоплавающей птицы",
+   "traits": [
+    {
+     "slug": "water",
+     "name": "Вода"
+    },
+    {
+     "slug": "monk",
+     "name": "Монах"
+    },
+    {
+     "slug": "stance",
+     "name": "Стойка"
+    }
+   ],
+   "html": "В ваших руках мечи танцуют, словно дождь над волнами; кто скажет, где заканчивается шторм и начинается море?\nРазработанная Мастером Меча Ганхилом для соперничества с Домом Нераскручивающегося Железа, эта стойка объединяет текучее\nфехтование даже с простейшими движениями.<br>\nВ Стойке водоплавающей птицы дандпатта, скимитар, талвар и зульфикар\nполучают для вас дескриптор «монах». Когда вы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2370\" href=\"https://pf2.ru/actions/tumble through\">Перекат</a> через пространство существа или\n<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2298\" href=\"https://pf2.ru/actions/leap\">Прыжок</a> через существо, держа одно из этих оружий, вы можете нанести этому существу 1d6 режущего урона.\nЭтот урон увеличивается до 2d6, если у оружия есть <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2829\" href=\"https://pf2.ru/equipment/striking\">большая разящая</a>, и до 3d6, если у него\n<a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2829\" href=\"https://pf2.ru/equipment/striking\">главная разящая</a>.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5979\" href=\"https://pf2.ru/feats/monastic weaponry\">Монашеское оружие</a>",
+   "prereqText": "Монашеское оружие",
+   "fields": {},
+   "url": "https://pf2.ru/feats/waterfowl%20stance",
+   "source": "Академии — соперницы"
+  },
+  "Cobra Stance": {
+   "name": "Стойка кобры",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    },
+    {
+     "slug": "stance",
+     "name": "Стойка"
+    }
+   ],
+   "html": "Вы напрягаетесь, будто готовая к броску кобра, и поднимаете руки подобно ядовитым клыкам. Пока вы в этой стойке, единственный Удар, который вы можете совершать, — клык кобры. Эта атака наносит 1d4 колющего урона, относится к <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/4\" href=\"https://pf2.ru/weapongroups/brawling\">кулачному</a> оружию и обладаёт дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">«безоружное»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/526\" href=\"https://pf2.ru/traits/agile\">«быстрое»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/661\" href=\"https://pf2.ru/traits/nonlethal\">«несмертельное»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/570\" href=\"https://pf2.ru/traits/deadly\">«смертоносное d10»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/602\" href=\"https://pf2.ru/traits/finesse\">«фехтовальное»</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/785\" href=\"https://pf2.ru/traits/venomous\">«ядовитое»</a>.<br>\nПока вы в этой стойке, вы получаете ситуативный бонус +1 к испытаниям Стойкости и вашей СЛ Стойкости, а также устойчивость к яду, равную половине вашего уровня.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/cobra%20stance",
+   "source": "Основная книга игрока 2"
+  },
+  "Deflect Projectile": {
+   "name": "Отражение снаряда",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы получаете ситуативный бонус +4 к КБ против спровоцировавшей это действие атаки. Если она промахивается, вы её отразили. Вы не можете использовать эту черту для отражения особенно крупных дистанционных снарядов (например, валунов или выпущённых из баллисты болтов).",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Условие": "вы стали целью физической дистанционной атаки",
+    "Требования": "вы осведомлены об атаке, не считаетесь для неё <span class=\"rhombus-wrap\">"
+   },
+   "url": "https://pf2.ru/feats/deflect%20projectile",
+   "source": "Основная книга игрока 2"
+  },
+  "Divert Streamflow": {
+   "name": "Отвод течения",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Коротким жестом вы быстро адаптируетесь к атаке, словно текущий ручей. Совершите проверку Атлетики, чтобы\n<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2379\" href=\"https://pf2.ru/actions/reposition\">Перестановка</a> существо, нанёсшее вызвавший срабатывание урон. При успехе вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2304\" href=\"https://pf2.ru/actions/step\">Шаг</a>\nсвободным действием.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Условие": "вы получили урон от Удара в ближнем бою от"
+   },
+   "url": "https://pf2.ru/feats/divert%20streamflow",
+   "source": "Академии — соперницы"
+  },
+  "Flurry of Maneuvers": {
+   "name": "Град манёвров",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы умеете комбинировать удары и боевые манёвры. При совершении <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2817\" href=\"https://pf2.ru/actions/flurry of blows\">Града ударов</a> вы можете заменить одну или обе атаки <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2376\" href=\"https://pf2.ru/actions/grapple\">Захватами</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2379\" href=\"https://pf2.ru/actions/reposition\">Перестановками</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2382\" href=\"https://pf2.ru/actions/trip\">Сбиваниями с ног</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2380\" href=\"https://pf2.ru/actions/shove\">Толчками</a>.",
+   "prereqHtml": "Экспертная Атлетика",
+   "prereqText": "Экспертная Атлетика",
+   "fields": {},
+   "url": "https://pf2.ru/feats/flurry%20of%20maneuvers",
+   "source": "Основная книга игрока 2"
+  },
+  "Flying Kick": {
+   "name": "Удар в прыжке",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы бьёте врага в прыжке. Совершите <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2298\" href=\"https://pf2.ru/actions/leap\">Прыжок</a> или попытайтесь совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2377\" href=\"https://pf2.ru/actions/high jump\">Прыжок в высоту</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2378\" href=\"https://pf2.ru/actions/long jump\">Прыжок в длину</a>. Если в конце прыжка вы рядом с противником, вы можете немедленно совершить по нему Удар <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">безоружной</a> атакой, даже если враг в воздухе. Сразу же после Удара вы падаете на землю, но если дистанция падения не превышает высоты прыжка, вы не получаете урона и приземляетесь на ноги.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/flying%20kick",
+   "source": "Основная книга игрока 2"
+  },
+  "Guarded Movement": {
+   "name": "Осторожное перемещение",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы всегда готовы защищаться, даже во время движения. Вы получаете ситуативный бонус +4 к КБ против ответных действий, спровоцированных вашим перемещением.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/178\" href=\"https://pf2.ru/archetypes/ghoul\">Ghoul</a>"
+   },
+   "url": "https://pf2.ru/feats/guarded%20movement",
+   "source": "Основная книга игрока 2"
+  },
+  "Harmonize Self": {
+   "name": "Внутренняя гармония",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы можете использовать энергию ци, чтобы залечивать свои раны. Вы получаете заклинание ци <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2064\" href=\"https://pf2.ru/spells/harmonize self\">внутренняя гармония</a>.",
+   "prereqHtml": "Заклинания ци",
+   "prereqText": "Заклинания ци",
+   "fields": {},
+   "url": "https://pf2.ru/feats/harmonize%20self",
+   "source": "Основная книга игрока 2"
+  },
+  "Stand Still": {
+   "name": "Остановка",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы бьёте отступающего врага. Совершите Удар в ближнем бою по спровоцировавшему существу. Если это критический удар,   а спровоцировало его действие с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/658\" href=\"https://pf2.ru/traits/move\">«движение»</a>, вы срываете это действие.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Условие": "существо в вашей зоне досягаемости использует действие с дескриптором <span class=\"rhombus-wrap\">"
+   },
+   "url": "https://pf2.ru/feats/stand%20still",
+   "source": "Основная книга игрока 2"
+  },
+  "Tributary Circulation": {
+   "name": "Циркуляция притоков",
+   "traits": [
+    {
+     "slug": "water",
+     "name": "Вода"
+    },
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "monk",
+     "name": "Монах"
+    },
+    {
+     "slug": "occult",
+     "name": "Оккультный"
+    }
+   ],
+   "html": "Никогда не отдаляясь от поддерживающего присутствия воды, ваши отточенные дыхательные техники фокусируют ваше\nосознание и контроль воды внутрь. Вы получаете ситуативный бонус +2 к испытаниям Воли и испытаниям против яда до начала\nвашего следующего хода. Если вы потратили два действия на Циркуляцию притоков, вы также можете совершить чистую\nпроверку, чтобы прекратить продолжительный урон ядом, который вы испытываете, снижая СЛ до 10, как если бы вы получили\nпреимущества помощи при восстановлении от <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительного урона</a>.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/tributary%20circulation",
+   "source": "Академии — соперницы"
+  },
+  "Advanced Monastic Weaponry": {
+   "name": "Продвинутое монашеское оружие",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Ваша интенсивная тренировка научила вас с лёгкостью владеть сложным оружием. При определении умения в оружии экзотическое оружие с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/656\" href=\"https://pf2.ru/traits/monk\">«монах»</a> считаются для вас особым.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5979\" href=\"https://pf2.ru/feats/monastic weaponry\">Монашеское оружие</a>",
+   "prereqText": "Монашеское оружие",
+   "fields": {
+    "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/255\" href=\"https://pf2.ru/archetypes/martial artist\">Мастер боевых искусств</a>"
+   },
+   "url": "https://pf2.ru/feats/advanced%20monastic%20weaponry",
+   "source": "Тянь-Ша. Руководство по персонажам"
+  },
+  "Advanced Qi Spells": {
+   "name": "Продвинутые заклинания ци",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Ваш талант в управлении ци достиг новых высот. Вы получаете <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2055\" href=\"https://pf2.ru/spells/qi blast\">выброс ци</a>, <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2056\" href=\"https://pf2.ru/spells/shrink the span\">сжатие пространства</a> или другое заклинание ци 3 круга, к которому у вас есть доступ.\n<br>\n<b>Примечание:</b> эту черту можно брать несколько раз. Каждый раз вы выбираете новое заклинание ци.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5981\" href=\"https://pf2.ru/feats/qi spells\">Заклинания ци</a>",
+   "prereqText": "Заклинания ци",
+   "fields": {},
+   "url": "https://pf2.ru/feats/advanced%20qi%20spells",
+   "source": "Основная книга игрока 2"
+  },
+  "Align Qi": {
+   "name": "Баланс ци",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Сила ци заживляет раны и вдохновляет. Вы восстанавливаете ПЗ, равные вашему уровню + модификатор вашей Мудрости.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5981\" href=\"https://pf2.ru/feats/qi spells\">Заклинания ци</a>",
+   "prereqText": "Заклинания ци",
+   "fields": {
+    "Частота": "1 в час",
+    "Условие": "вы <span class=\"rhombus-wrap\">"
+   },
+   "url": "https://pf2.ru/feats/align%20qi",
+   "source": "Основная книга игрока 2"
+  },
+  "Asp Stance": {
+   "name": "Стойка гадюки",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    },
+    {
+     "slug": "stance",
+     "name": "Стойка"
+    }
+   ],
+   "html": "Вы принимаете плавную, извилистую стойку, покачивая телом, скручивая руки и перебирая ногами так, словно почти скользите над землёй. В этой стойке ваши безоружные <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удары</a> наносят колющий урон, и вы получаете устойчивость к яду, равную половине вашего уровня. Когда вы нацеливаетесь на одно и то же существо двумя <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Ударами</a> из <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2817\" href=\"https://pf2.ru/actions/flurry of blows\">Града ударов</a> и хотя бы один из них становится критическим попаданием, цель получает состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/91\" href=\"https://pf2.ru/conditions/sickened\">тошнота</a> 1.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/asp%20stance",
+   "source": "Рука мёртвого бога"
+  },
+  "Crane Flutter": {
+   "name": "Взмах журавлиного крыла",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы выставляете руку между собой и противником. Получаемый благодаря Стойке журавля ситуативный бонус к КБ увеличивается до +3 против спровоцировавшей атаки. Если атака промахивается по вам, а атакующий находится в вашей зоне досягаемости, вы можете немедленно нанести ему Удар крылом журавля со штрафом –2.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5976\" href=\"https://pf2.ru/feats/crane stance\">Стойка журавля</a>",
+   "prereqText": "Стойка журавля",
+   "fields": {
+    "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/255\" href=\"https://pf2.ru/archetypes/martial artist\">Мастер боевых искусств</a>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/226\" href=\"https://pf2.ru/archetypes/wild mimic\">Зверомимик</a>",
+    "Условие": "вы становитесь целью атаки ближнего боя и видите атакующего",
+    "Требования": "вы в Стойке журавля"
+   },
+   "url": "https://pf2.ru/feats/crane%20flutter",
+   "source": "Основная книга игрока 2"
+  },
+  "Culvert's Collapse": {
+   "name": "Обрушение водопропускной трубы",
+   "traits": [
+    {
+     "slug": "water",
+     "name": "Вода"
+    },
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Под натиском врагов вода в вашей бурной крови вскипает. Ваше намерение убить нарастает, и ваши муки предвещают\nнеизбежное возрождение. Совершите Удар «Река наводнения» против врага, который нанёс вам урон после вашего предыдущего\nхода. Этот Удар наносит дополнительный 1d8 <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительного урона</a> кровотечением.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7492\" href=\"https://pf2.ru/feats/flood stance\">Стойка наводнения</a>",
+   "prereqText": "Стойка наводнения",
+   "fields": {
+    "Требования": "вы находитесь в Стойке наводнения и получили урон от врага после вашего предыдущего"
+   },
+   "url": "https://pf2.ru/feats/culvert's%20collapse",
+   "source": "Академии — соперницы"
+  },
+  "Dragon Roar": {
+   "name": "Драконий рык",
+   "traits": [
+    {
+     "slug": "mental",
+     "name": "Ментальный"
+    },
+    {
+     "slug": "monk",
+     "name": "Монах"
+    },
+    {
+     "slug": "auditory",
+     "name": "Слух"
+    },
+    {
+     "slug": "fear",
+     "name": "Ужас"
+    },
+    {
+     "slug": "emotion",
+     "name": "Эмоции"
+    }
+   ],
+   "html": "Вы издаёте рык, вселяя ужас в сердца врагов. Противники в области 15-футовой эманации проходят испытание Воли против вашей СЛ Запугивания и при провале получают <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/76\" href=\"https://pf2.ru/conditions/frightened\">испуг 1</a> (испуг 2 при критическом провале). Когда испуганное вашим рыком существо начинает свой ход рядом с вами, оно во время этого хода не может уменьшить значение своего испуга ниже 1. Ваша первая атака, попавшая по испуганному существу после рыка, но до конца вашего следующего хода, получает ситуативный бонус +4 к урону. После использования Драконьего рыка вы можете применить его повторно лишь через 1d4 раунда. Эффекты рыка немедленно прекращаются, если вы выйдете из Стойки дракона. Существа в области вашего рыка затем становятся временно невосприимчивы к нему на 1 минуту.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5977\" href=\"https://pf2.ru/feats/dragon stance\">Стойка дракона</a>",
+   "prereqText": "Стойка дракона",
+   "fields": {
+    "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/255\" href=\"https://pf2.ru/archetypes/martial artist\">Мастер боевых искусств</a>",
+    "Требования": "вы в Стойке дракона"
+   },
+   "url": "https://pf2.ru/feats/dragon%20roar",
+   "source": "Основная книга игрока 2"
+  },
+  "Inner Fire (SoM)": {
+   "name": "Внутренний огонь",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Пока вы в Стойке разожжённого пламени, у вас есть <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2318\" href=\"https://pf2.ru/rules/resistance?rule=2318\">устойчивость</a> к <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/555\" href=\"https://pf2.ru/traits/cold\">холоду</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/604\" href=\"https://pf2.ru/traits/fire\">огню</a>, равная половине вашего уровня. Любое существо, которое атакует вас <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">безоружной</a> атакой, использует <a class=\"item-link quicklink link--popup item-link--monsterability\" data-key=\"monsterability/45\" href=\"https://pf2.ru/monsterabilities/grab\">Хватку</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2376\" href=\"https://pf2.ru/actions/grapple\">Захват</a> или иным образом прикасается к вам, получает урон огнём, равный вашему модификатору Мудрости (минимум 1). Существо может получить этот урон не более одного раза за ход.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/2981\" href=\"https://pf2.ru/feats/stoked flame stance\">Стойка разожжённого пламени</a>",
+   "prereqText": "Стойка разожжённого пламени",
+   "fields": {},
+   "url": "https://pf2.ru/feats/inner%20fire%20(som)",
+   "source": "Secrets of Magic"
+  },
+  "Momentous Charge": {
+   "name": "Моментальный натиск",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы бросаетесь на врагов с огромной и безрассудной силой. Вы используете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2374\" href=\"https://pf2.ru/actions/climb\">Лазание</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2305\" href=\"https://pf2.ru/actions/stride\">Перемещение</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2298\" href=\"https://pf2.ru/actions/leap\">Прыжок</a>, после чего совершаете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> рогами. При успехе цель Удара отталкивается на 10 футов прямо от вас. При критическом успехе цель также получает состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/93\" href=\"https://pf2.ru/conditions/stunned\">шок</a> 1.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7106\" href=\"https://pf2.ru/feats/rushing goat stance\">Стойка стремительного козла</a>",
+   "prereqText": "Стойка стремительного козла",
+   "fields": {
+    "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/255\" href=\"https://pf2.ru/archetypes/martial artist\">Мастер боевых искусств</a>",
+    "Требования": "вы в стойке Стремительного козла"
+   },
+   "url": "https://pf2.ru/feats/momentous%20charge",
+   "source": "Тянь-Ша. Руководство по персонажам"
+  },
+  "Mountain Stronghold": {
+   "name": "Горная твердыня",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы сосредоточиваетесь на своей связи с землёй и взываете к силам гор, чтобы защитить себя от атак. Вы получаете ситуативный бонус +2 к КБ до начала вашего следующего хода.\n<br>\n<b>Примечание:</b> если у вас есть эта черта, ваш максимальный модификатор Ловкости к КБ в Стойке горы повышается с +0 до +1.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5980\" href=\"https://pf2.ru/feats/mountain stance\">Стойка горы</a>",
+   "prereqText": "Стойка горы",
+   "fields": {
+    "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/255\" href=\"https://pf2.ru/archetypes/martial artist\">Мастер боевых искусств</a>",
+    "Требования": "вы в Стойке горы"
+   },
+   "url": "https://pf2.ru/feats/mountain%20stronghold",
+   "source": "Основная книга игрока 2"
+  },
+  "One-inch Punch": {
+   "name": "Дюймовый удар",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы вкладываете всю свою силу в один мощный, тщательно выверенный удар. Совершите безоружный Удар. Если вы потратите два действия и Удар успешен, вы наносите дополнительный урон\nв размере кости урона оружия. Вы можете потратить три действия на ещё более сильную атаку: если Удар успешен, вы наносите дополнительный урон в размере двух костей урона оружия.<br>\nНа 10 уровне количество дополнительных костей урона от этой черты удваивается (2 дополнительные кости урона за 2 действия\nи 4 дополнительные кости урона за 3 действия). На 18 уровне количество дополнительных костей урона от этой черты увеличивается втрое (3 дополнительные кости урона за 2 действия и 6 дополнительных костей урона за 3 действия).",
+   "prereqHtml": "удары эксперта",
+   "prereqText": "удары эксперта",
+   "fields": {},
+   "url": "https://pf2.ru/feats/one-inch%20punch",
+   "source": "Основная книга игрока 2"
+  },
+  "Return Fire": {
+   "name": "Обратный выстрел",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Перехватив вражескую стрелу на лету, вы немедленно кладёте её на дугу лука и совершаете молниеносный выстрел. Когда вы успешно применяете Отражение снаряда против снаряда- стрелы, вы можете немедленно совершить дистанционный Удар луком в качестве части этого ответного действия: вы стреляете той же стрелой, которую отразили.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5991\" href=\"https://pf2.ru/feats/deflect projectile\">Отражение снаряда</a>; <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5978\" href=\"https://pf2.ru/feats/monastic archer stance\">Стойка монаха-лучника</a>",
+   "prereqText": "Отражение снаряда; Стойка монаха-лучника",
+   "fields": {
+    "Требования": "вы в Стойке монаха-лучника, используете лук, у вас есть свободная рука"
+   },
+   "url": "https://pf2.ru/feats/return%20fire",
+   "source": "Основная книга игрока 2"
+  },
+  "Stumbling Feint": {
+   "name": "Спотыкающийся финт",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы нарочно сбиваете врага с толку: обманчиво раскачиваетесь, будто испытываете слабость, но вдруг обрушиваете на него шквал могучих ударов. Когда вы используете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2817\" href=\"https://pf2.ru/actions/flurry of blows\">Град ударов</a>, вы можете совершить проверку для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2390\" href=\"https://pf2.ru/actions/feint\">Финта</a> в качестве свободного действия перед первым Ударом. При успехе цель <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнута врасплох</a> для обеих атак Града ударов (а не только для следующей атаки).",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5982\" href=\"https://pf2.ru/feats/stumbling stance\">Спотыкающаяся стойка</a>; Экспертный Обман",
+   "prereqText": "Спотыкающаяся стойка; Экспертный Обман",
+   "fields": {
+    "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/255\" href=\"https://pf2.ru/archetypes/martial artist\">Мастер боевых искусств</a>",
+    "Требования": "вы в Спотыкающейся стойке"
+   },
+   "url": "https://pf2.ru/feats/stumbling%20feint",
+   "source": "Основная книга игрока 2"
+  },
+  "Tiger Slash": {
+   "name": "Удар тигра",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы яростно атакуете обеими руками. Совершите Удар когтем тигра; он наносит две дополнительные кости урона (три, если вы 14 уровня и выше), и вы можете оттолкнуть цель на 5 футов, как при успешном <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2380\" href=\"https://pf2.ru/actions/shove\">Толчке</a>. Если эта атака критически успешна и наносит урон, её <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительный урон</a> от кровотечения увеличивается на значение модификатора вашей Силы.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5983\" href=\"https://pf2.ru/feats/tiger stance\">Стойка тигра</a>",
+   "prereqText": "Стойка тигра",
+   "fields": {
+    "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/255\" href=\"https://pf2.ru/archetypes/martial artist\">Мастер боевых искусств</a>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/226\" href=\"https://pf2.ru/archetypes/wild mimic\">Зверомимик</a>",
+    "Требования": "вы в Стойке тигра"
+   },
+   "url": "https://pf2.ru/feats/tiger%20slash",
+   "source": "Основная книга игрока 2"
+  },
+  "Water Step": {
+   "name": "Шаг по воде",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы можете совершать Перемещение по поверхностям, неспособным выдержать ваш вес. Эффект действует только во время вашего перемещения; если вы завершите его на поверхности, которая не выдерживает вас, вы проваливаетесь или обрушиваете её как обычно.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/water%20step",
+   "source": "Основная книга игрока 2"
+  },
+  "Whirling Throw": {
+   "name": "Бросок во вращении",
+   "traits": [
+    {
+     "slug": "attack",
+     "name": "Атака"
+    },
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы швыряете захваченного или обездвиженного противника\nна огромное расстояние. Совершите проверку Атлетики против СЛ Стойкости противника. Вы получаете ситуативный штраф –2 к своей проверке, если цель крупнее вас на одну категорию размера (или –4, если она крупнее вас на 2 и более категории). Вы получаете ситуативный бонус +2 к своей проверке, если цель меньше вас\nна одну категорию размера (или +4, если она меньше вас на 2 и более категории).\n<br>\n<b>Критический успех:</b> вы бросаете существо на любое расстояние, не превышающее 10 + (5 + ваш модификатор Силы) футов. Оно получает дробящий урон, равный вашему модификатору Силы + 1d6 за каждые 10 футов дистанции. Если вы бросили цель хотя бы на 10 футов и она врезалась в твёрдое препятствие, рассчитывайте урон, исходя из максимального расстояния, на которое могли её бросить. При приземлении существо распластывается.\n<br>\n<b>Успех:</b> аналогичен критическому успеху, но существо не народовпластывается.\n<br>\n<b>Провал:</b> вам не удаётся бросить существо.\n<br>\n<b>Критический провал:</b> вам не удаётся бросить существо, и оно больше не обездвижено вами и не в захвате.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/270\" href=\"https://pf2.ru/archetypes/wrestler\">Борец</a>",
+    "Требования": "вы <span class=\"rhombus-wrap\">"
+   },
+   "url": "https://pf2.ru/feats/whirling%20throw",
+   "source": "Основная книга игрока 2"
+  },
+  "Wolf Drag": {
+   "name": "Волчье сбивание",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы валите противника на землю. Совершите Удар клыком волка; на время этого Удара клык волка получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/597\" href=\"https://pf2.ru/traits/fatal\">«добивающее d12»</a>. Если атака успешна, цель <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/88\" href=\"https://pf2.ru/conditions/prone\">распластывается</a>.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5984\" href=\"https://pf2.ru/feats/wolf stance\">Стойка волка</a>",
+   "prereqText": "Стойка волка",
+   "fields": {
+    "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/255\" href=\"https://pf2.ru/archetypes/martial artist\">Мастер боевых искусств</a>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/226\" href=\"https://pf2.ru/archetypes/wild mimic\">Зверомимик</a>",
+    "Требования": "вы в Стойке волка"
+   },
+   "url": "https://pf2.ru/feats/wolf%20drag",
+   "source": "Основная книга игрока 2"
+  },
+  "Clinging Shadows Initiate": {
+   "name": "Ученик цепких теней",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы изучаете таинственную стойку, превращающую ваш ци в обволакивающий конечности дым. Вы получаете заклинание ци <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2061\" href=\"https://pf2.ru/spells/clinging shadows stance\">стойка цепких теней</a>. Заклинанием ци считается только принятие стойки, а совершаемые в ней удары теневой хваткой —\nнет, поэтому в этой стойке вы можете использовать их сколько угодно.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5981\" href=\"https://pf2.ru/feats/qi spells\">Заклинания ци</a>",
+   "prereqText": "Заклинания ци",
+   "fields": {},
+   "url": "https://pf2.ru/feats/clinging%20shadows%20initiate",
+   "source": "Основная книга игрока 2"
+  },
+  "Ironblood Stance": {
+   "name": "Стойка железной крови",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    },
+    {
+     "slug": "stance",
+     "name": "Стойка"
+    }
+   ],
+   "html": "Вы принимаете стойку, подобную несокрушимому железу, не склоняясь под ударами врагов. Вы можете совершать атаки под названием железный взмах. Эта атака наносит 1d8 дробящего урона, относится к <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/4\" href=\"https://pf2.ru/weapongroups/brawling\">кулачному</a> оружию и обладает дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">«безоружное»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/661\" href=\"https://pf2.ru/traits/nonlethal\">«несмертельное»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/667\" href=\"https://pf2.ru/traits/parry\">«парирующее»</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/708\" href=\"https://pf2.ru/traits/sweep\">«размашистое»</a>.<br>\nПока вы в Стойке железной крови, вы получаете устойчивость 2 ко всему урону. Устойчивость увеличивается до 3 на 12 уровне, до 4 на 16 уровне и до 5 на 20 уровне.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Требования": "вы не носите брони"
+   },
+   "url": "https://pf2.ru/feats/ironblood%20stance",
+   "source": "Основная книга игрока 2"
+  },
+  "Kaiju Stance": {
+   "name": "Стойка кайдзю",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    },
+    {
+     "slug": "polymorph",
+     "name": "Полиморф"
+    },
+    {
+     "slug": "stance",
+     "name": "Стойка"
+    }
+   ],
+   "html": "Ваша встреча с одной из редких сил природы, известных как кайдзю, наполнила вас знанием боевого искусства, позволяющего имитировать частичку их силы.\nКогда вы принимаете Стойку кайдзю, вы увеличиваетесь до Крупного <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2359\" href=\"https://pf2.ru/rules/size, space, and reach?rule=2359\">размера</a> получаете <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/61\" href=\"https://pf2.ru/conditions/clumsy\">неуклюжесть</a> 1. Единственный <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a>, который вы можете совершать, — крушение земли.  Эта атака наносит 1d8 дробящего урона, относится к <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/4\" href=\"https://pf2.ru/weapongroups/brawling\">кулачному</a> оружию и обладает дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/545\" href=\"https://pf2.ru/traits/backswing\">«инерционное»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/597\" href=\"https://pf2.ru/traits/fatal\">«добивающее d12»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/684\" href=\"https://pf2.ru/traits/reach\">«длинное»</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">«безоружное»</a>. При критическом успехе атаки крушением земли все существа кроме вас, находящиеся в пределах 10 футов от цели, включая саму цель, получают 1 дробящего урона <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/699\" href=\"https://pf2.ru/traits/splash\">брызгами</a> за каждую кость урона оружия.<br>\nПока вы находитесь в Стойке кайдзю, вы игнорируете эффекты <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2366\" href=\"https://pf2.ru/rules/difficult terrain?rule=2366\">пересечённой местности</a>.",
+   "prereqHtml": "Вы столкнулись с <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/383\" href=\"https://pf2.ru/traits/kaiju\">Кайдзю</a> и выжили.",
+   "prereqText": "Вы столкнулись с Кайдзю и выжили.",
+   "fields": {
+    "Требования": "вы не носите брони"
+   },
+   "url": "https://pf2.ru/feats/kaiju%20stance",
+   "source": "Тянь-Ша. Руководство по персонажам"
+  },
+  "Mixed Maneuver": {
+   "name": "Смешанный манёвр",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Благодаря познаниям в боевых искусствах вы совмещаете два разных манёвра в единое гармоничное целое. Выберите два любых манёвра: <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2376\" href=\"https://pf2.ru/actions/grapple\">Захват</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2379\" href=\"https://pf2.ru/actions/reposition\">Перестановка</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2380\" href=\"https://pf2.ru/actions/shove\">Толчок</a>, или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2382\" href=\"https://pf2.ru/actions/trip\">Сбивание с ног</a>. Совершите обе выбранные атаки по одному или разным существам. Штраф за последовательные атаки применяется только после совершения обеих атак.",
+   "prereqHtml": "Мастерская Атлетика",
+   "prereqText": "Мастерская Атлетика",
+   "fields": {},
+   "url": "https://pf2.ru/feats/mixed%20maneuver",
+   "source": "Основная книга игрока 2"
+  },
+  "Pinning Fire": {
+   "name": "Пригвождающий удар",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы целитесь в одежду, снаряжение или плоть противника так, чтобы пригвоздить его к земле или другой поверхности. Если обе ваши атаки попали в цель, она должна пройти испытание Реакции против вашей классовой СЛ и при провале получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/81\" href=\"https://pf2.ru/conditions/immobilized\">неподвижность</a>, пока она или существо рядом не совершат проверку Атлетики со СЛ 10, чтобы вытащить пригвождающий боеприпас. Эффект не действует на бестелесных, жидких (например, <a class=\"item-link quicklink item-link--monsterfamily\" data-key=\"monsterfamily/412\" href=\"https://pf2.ru/monsterfamilies/elemental, water\">элементалей воды</a> или некоторых <a class=\"item-link quicklink item-link--monsterfamily\" data-key=\"monsterfamily/453\" href=\"https://pf2.ru/monsterfamilies/ooze\">жиж</a>) и иных способных без труда освободиться существ.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Условие": "вы используете <span class=\"rhombus-wrap\">"
+   },
+   "url": "https://pf2.ru/feats/pinning%20fire",
+   "source": "Основная книга игрока 2"
+  },
+  "Projectile Snatching": {
+   "name": "Ловля снаряда",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы выхватываете снаряды из воздуха и бросаете их обратно. Когда вы успешно отражаете атаку при помощи Отражения снаряда, вы можете немедленно в качестве части этого ответного действия совершить дистанционный Удар по атаковавшему с использованием отражённого вами снаряда. Он считается <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/711\" href=\"https://pf2.ru/traits/thrown\">метательным</a> оружием с тем же шагом дистанции и эффектом при попадании, что   и у спровоцировавшей атаки.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5991\" href=\"https://pf2.ru/feats/deflect projectile\">Отражение снаряда</a>",
+   "prereqText": "Отражение снаряда",
+   "fields": {},
+   "url": "https://pf2.ru/feats/projectile%20snatching",
+   "source": "Основная книга игрока 2"
+  },
+  "Rippling Spin": {
+   "name": "Вращающаяся рябь",
+   "traits": [
+    {
+     "slug": "water",
+     "name": "Вода"
+    },
+    {
+     "slug": "monk",
+     "name": "Монах"
+    },
+    {
+     "slug": "occult",
+     "name": "Оккультный"
+    },
+    {
+     "slug": "flourish",
+     "name": "Усилие"
+    }
+   ],
+   "html": "После завершения спровоцировавшей ответное действие атаки совершите <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2304\" href=\"https://pf2.ru/actions/step\">Шаг</a>. Вы должны завершить этот Шаг в пределах досягаемости атакующего. Затем вы можете пройти проверку Атлетики для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2383\" href=\"https://pf2.ru/actions/disarm\">Разоружения</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2382\" href=\"https://pf2.ru/actions/trip\">Сбивания с ног</a> атакующего.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7493\" href=\"https://pf2.ru/feats/reflective ripple stance\">Стойка зеркальной ряби</a>",
+   "prereqText": "Стойка зеркальной ряби",
+   "fields": {
+    "Условие": "вы поражены физической атакой ближнего боя, атакующий виден вами и находится в пределах вашей досягаемости",
+    "Требования": "вы находитесь в Стойке зеркальной ряби"
+   },
+   "url": "https://pf2.ru/feats/rippling%20spin",
+   "source": "Академии — соперницы"
+  },
+  "Scattering in Spring": {
+   "name": "Весенний порыв",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы уклоняетесь от атаки, обращая действия врага в свою пользу. Вы получаете ситуативный бонус +2 к КБ против атаки, спровоцировавшей это ответное действие. Если атака промахивается, вы можете немедленно использовать <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2390\" href=\"https://pf2.ru/actions/feint\">Финт</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2380\" href=\"https://pf2.ru/actions/shove\">Толчок</a> против атакующего. Если вы получаете успех, он считается для вас критическим успехом.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7107\" href=\"https://pf2.ru/feats/twisting petal stance\">Стойка парящего лепестка</a>",
+   "prereqText": "Стойка парящего лепестка",
+   "fields": {
+    "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/255\" href=\"https://pf2.ru/archetypes/martial artist\">Мастер боевых искусств</a>",
+    "Условие": "вы стали целью атаки ближнего боя со стороны врага в пределах досягаемости и осведомлены об этой атаке",
+    "Требования": "вы в Стойке парящего лепестка"
+   },
+   "url": "https://pf2.ru/feats/scattering%20in%20spring",
+   "source": "Тянь-Ша. Руководство по персонажам"
+  },
+  "Snakebird's Shadow": {
+   "name": "Тень змеешейки",
+   "traits": [
+    {
+     "slug": "water",
+     "name": "Вода"
+    },
+    {
+     "slug": "monk",
+     "name": "Монах"
+    },
+    {
+     "slug": "occult",
+     "name": "Оккультный"
+    },
+    {
+     "slug": "flourish",
+     "name": "Усилие"
+    }
+   ],
+   "html": "Ганхил разработал эту технику, наблюдая за остроголовыми змейками, ловящими рыбу в водах Прада-Ханам, стремясь\nсравняться с их скоростью и гибкостью элементарной вспышкой своего клинка. Совершите Удар в ближнем бою требуемым\nоружием против каждого врага на 15-футовой линии, пока острые как бритва тени воды исходят от вашего клинка. Каждая\nатака учитывается при расчёте вашего штрафа за последовательные атаки, но вы не увеличиваете свой штраф, пока не\nсовершите все атаки.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7495\" href=\"https://pf2.ru/feats/waterfowl stance\">Стойка водоплавающей птицы</a>",
+   "prereqText": "Стойка водоплавающей птицы",
+   "fields": {
+    "Требования": "вы находитесь в Стойке водоплавающей птицы и держите оружие монаха из группы"
+   },
+   "url": "https://pf2.ru/feats/snakebird's%20shadow",
+   "source": "Академии — соперницы"
+  },
+  "Tangled Forest Stance": {
+   "name": "Стойка чащобы",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    },
+    {
+     "slug": "stance",
+     "name": "Стойка"
+    }
+   ],
+   "html": "Вы вытягиваете руки подобно искривлённым ветвям, мешая противникам перемещаться. Вы можете совершать атаки под названием хлёсткая ветвь. Эта атака наносит 1d8 режущего урона, относится к кулачному оружию и обладает дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">«безоружное»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/526\" href=\"https://pf2.ru/traits/agile\">«быстрое»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/661\" href=\"https://pf2.ru/traits/nonlethal\">«несмертельное»</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/602\" href=\"https://pf2.ru/traits/finesse\">«фехтовальное»</a>.<br>\nПока вы в Стойке чащобы и можете действовать, каждый противник в вашей зоне досягаемости, пытающийся переместиться\nот вас, должен пройти испытание Реакции, проверку Акробатики или проверку Атлетики против вашей классовой СЛ и при провале получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/81\" href=\"https://pf2.ru/conditions/immobilized\">неподвижность</a> на время этого действия. Если вы хотите, вы можете позволить противнику переместиться.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Требования": "вы не носите брони"
+   },
+   "url": "https://pf2.ru/feats/tangled%20forest%20stance",
+   "source": "Основная книга игрока 2"
+  },
+  "Wake to Strife": {
+   "name": "Пробуждение к раздору",
+   "traits": [
+    {
+     "slug": "water",
+     "name": "Вода"
+    },
+    {
+     "slug": "monk",
+     "name": "Монах"
+    },
+    {
+     "slug": "occult",
+     "name": "Оккультный"
+    }
+   ],
+   "html": "Вы призываете взрывную мощь гейзера под врагом. Спровоцировавшее существо должно пройти испытание Стойкости против\nвашей\nклассовой СЛ, пока элементальная вода сбивает его с толку; если существо распластано, оно может <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2303\" href=\"https://pf2.ru/actions/stand\">Встать</a>\nсвободным действием.<br>\n<b>Критический успех:</b> цель избегает эффекта.<br>\n<b>Успех:</b> цель получает состояние\n<a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/91\" href=\"https://pf2.ru/conditions/sickened\">тошнота</a> 1.<br>\n<b>Провал:</b> получают состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/91\" href=\"https://pf2.ru/conditions/sickened\">тошнота</a> 2. Если у вас есть свободная\nрука и цель не больше вас, вы можете попытаться совершить проверку Атлетики, чтобы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2376\" href=\"https://pf2.ru/actions/grapple\">Захватить</a> её\nсвободным\nдействием.<br>\n<b>Критический провал:</b> аналогичен провалу, но если вы преуспеваете в проверке Атлетики для Захвата,\nвы получаете критический успех.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Требования": "существо в вашей досягаемости"
+   },
+   "url": "https://pf2.ru/feats/wake%20to%20strife",
+   "source": "Академии — соперницы"
+  },
+  "Wall Run": {
+   "name": "Бег по стене",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "-->\nВы преодолеваете силу притяжения и перемещаетесь по вертикальным стенам как по земле. Совершите Перемещение на расстояние\nвплоть до значения вашей скорости. Начать перемещение нужно на горизонтальной поверхности. Во время этого перемещения вы можете взбегать вверх по вертикальным поверхностям (например, стенам) с полной скоростью. Если вы завершите Перемещение не на земле, вы падаете после совершения вашего следующего действия или когда ваш ход завершается (в зависимости от того, что случится раньше), но при этом можете попытаться использовать <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2313\" href=\"https://pf2.ru/actions/grab an edge\">Хватание за уступ</a>, если это возможно. Если вы обладаете способностью <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6007\" href=\"https://pf2.ru/feats/water step\">Шаг по воде</a> или аналогичной, Бег по стене позволяет вам взбегать по хрупким вертикальным поверхностям и потокам жидкости — например, по водопаду.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/178\" href=\"https://pf2.ru/archetypes/ghoul\">Ghoul</a>"
+   },
+   "url": "https://pf2.ru/feats/wall%20run",
+   "source": "Основная книга игрока 2"
+  },
+  "Wild Winds Initiate": {
+   "name": "Ученик буйных ветров",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы изучаете стойку, позволяющую вам совершать дистанционные атаки. Вы получаете заклинание ци <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2062\" href=\"https://pf2.ru/spells/wild winds stance\">стойка буйных ветров</a>. Заклинанием ци считается только принятие стойки, а совершаемые в ней удары ветра — нет, поэтому в этой стойке вы можете использовать их сколько угодно.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5981\" href=\"https://pf2.ru/feats/qi spells\">Заклинания ци</a>",
+   "prereqText": "Заклинания ци",
+   "fields": {},
+   "url": "https://pf2.ru/feats/wild%20winds%20initiate",
+   "source": "Основная книга игрока 2"
+  },
+  "Blazing Streak": {
+   "name": "Пылающая полоса",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    },
+    {
+     "slug": "flourish",
+     "name": "Усилие"
+    }
+   ],
+   "html": "Совершите <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2305\" href=\"https://pf2.ru/actions/stride\">Перемещение</a> дважды, нанося <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удары</a> максимум по четырём различным существам, находящимся в пределах вашей досягаемости, в любой момент этого движения. Удары, наносимые во время Пылающей полосы, наносят урон огнём вместо режущего.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/2981\" href=\"https://pf2.ru/feats/stoked flame stance\">Стойка разожжённого пламени</a>",
+   "prereqText": "Стойка разожжённого пламени",
+   "fields": {
+    "Требования": "аы в Стойке разожжённого пламени"
+   },
+   "url": "https://pf2.ru/feats/blazing%20streak",
+   "source": "Secrets of Magic"
+  },
+  "Cobra Envenom": {
+   "name": "Яд кобры",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    },
+    {
+     "slug": "poison",
+     "name": "Яд"
+    }
+   ],
+   "html": "Вы аккуратно выворачиваете собственные суставы, чтобы нанести особо коварный отравленный удар врагу. Совершите Удар клыком кобры. <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/684\" href=\"https://pf2.ru/traits/reach\">Зона досягаемости</a> этого Удара на 5 футов больше обычной. Если Удар успешен, цель дополнительно получает 1d4 <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительного урона</a> ядом за каждую кость урона оружия.\n<br>\n<b>Примечание:</b> если у вас есть эта черта, ситуативный бонус к испытаниям Стойкости и СЛ Стойкости от Стойки кобры увеличивается с +1 до +2.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5990\" href=\"https://pf2.ru/feats/cobra stance\">Стойка кобры</a>; экспертные безоружные атаки",
+   "prereqText": "Стойка кобры; экспертные безоружные атаки",
+   "fields": {
+    "Частота": "1 в минута",
+    "Требования": "вы в стойке кобры"
+   },
+   "url": "https://pf2.ru/feats/cobra%20envenom",
+   "source": "Основная книга игрока 2"
+  },
+  "Knockback Strike": {
+   "name": "Отталкивающий удар",
+   "traits": [
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы собираете силу в мощный удар, которого достаточно, чтобы отбросить врага. Совершите безоружный Удар. Если он попадает, совершите проверку Атлетики, чтобы сделать <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2380\" href=\"https://pf2.ru/actions/shove\">Толчок</a> цели; Толчок использует то же значение штрафа за последовательные атаки, что и ваш Удар, и не учитывается при определении штрафа за последовательные атаки.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/knockback%20strike",
+   "source": "Основная книга игрока 2"
+  },
+  "Lessons of Flux": {
+   "name": "Уроки перемен",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    },
+    {
+     "slug": "fortune",
+     "name": "Удача"
+    }
+   ],
+   "html": "Вы применяете настойчивость и гибкость, которым учат файдхааны, к своим провалам. Перебросьте проверку и\nиспользуйте второй результат. Если он всё равно провален или критически провален, вы можете задать вопрос о существе,\nкоторое пытались Захватить, Переставить, Толкнуть, Сбить с ног или через пространство которого пытались Перекатиться,\nкак если бы вы преуспели в проверке <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2367\" href=\"https://pf2.ru/actions/recall knowledge\">Вспомнить информацию</a>.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Условие": "вы проваливаете проверку навыка для Захвата,"
+   },
+   "url": "https://pf2.ru/feats/lessons%20of%20flux",
+   "source": "Академии — соперницы"
+  },
+  "Prevailing Position": {
+   "name": "Позиционное преимущество",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Ваша готовность плавно перетекать из одной стойки в другую позволяет вам пожертвовать преимуществами стойки, чтобы лучше обороняться. Вы покидаете стойку, в которой были, и получаете ситуативный бонус +4 к спровоцировавшему испытанию или к КБ против спровоцировавшей атаки.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Условие": "вы в стойке и стали целью атаки или должны пройти испытание Реакции против наносящего урон эффекта"
+   },
+   "url": "https://pf2.ru/feats/prevailing%20position",
+   "source": "Основная книга игрока 2"
+  },
+  "Sleeper Hold": {
+   "name": "Усыпляющий захват",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    },
+    {
+     "slug": "incapacitation",
+     "name": "Устранение"
+    }
+   ],
+   "html": "Вы нажимаете на особые точки тела цели, отключая его. Совершите проверку Атлетики, чтобы взять существо в <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2376\" href=\"https://pf2.ru/actions/grapple\">Захват</a>. Обычные эффекты успеха и критического успеха заменяются на следующие.\n<br>\n<b>Критический успех:</b> цель <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/95\" href=\"https://pf2.ru/conditions/unconscious\">теряет сознание</a> на 1 минуту, но остаётся стоять и не выпускает из рук то, что в них держит.\n<br>\n<b>Успех:</b> цель получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/61\" href=\"https://pf2.ru/conditions/clumsy\">неуклюжесть 1</a> до конца её следующего хода.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Требования": "вы <span class=\"rhombus-wrap\">"
+   },
+   "url": "https://pf2.ru/feats/sleeper%20hold",
+   "source": "Основная книга игрока 2"
+  },
+  "Wave Dashes Rocks": {
+   "name": "Волна разбивает скалы",
+   "traits": [
+    {
+     "slug": "water",
+     "name": "Вода"
+    },
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы обрушиваете на неудачливого врага чудовищную мощь падающей волны. Совершите Удар в ближнем бою по\nспровоцировавшему существу, после чего оно перестаёт быть захваченным или обездвиженным вами. Этот Удар совершается\nбезоружной атакой или оружием монаха. Если вы наносите урон этим Ударом, цель сбивается с ног и становится\n<a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/88\" href=\"https://pf2.ru/conditions/prone\">распластанной</a>, а также получает состояния <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/61\" href=\"https://pf2.ru/conditions/clumsy\">неуклюжесть</a> 1 и <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/71\" href=\"https://pf2.ru/conditions/enfeebled\">слабость</a>\n1 до конца своего следующего хода.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Требования": "вы <span class=\"rhombus-wrap\">"
+   },
+   "url": "https://pf2.ru/feats/wave%20dashes%20rocks",
+   "source": "Академии — соперницы"
+  },
+  "Wind Jump": {
+   "name": "Прыжок ветра",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы собираете под себя воздушные потоки и прыжком взмываете ввысь. Вы получаете заклинание ци <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2065\" href=\"https://pf2.ru/spells/wind jump\">прыжок ветра</a>.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5981\" href=\"https://pf2.ru/feats/qi spells\">Заклинания ци</a>",
+   "prereqText": "Заклинания ци",
+   "fields": {},
+   "url": "https://pf2.ru/feats/wind%20jump",
+   "source": "Основная книга игрока 2"
+  },
+  "Winding Flow": {
+   "name": "Извилистый поток",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Путешествие — не просто стремление достигнуть конца пути. Вы совершаете два из следующих действий в любом порядке: Вставание, Перемещение и Шаг. Нельзя применить одно действие дважды.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Частота": "1 в раунд"
+   },
+   "url": "https://pf2.ru/feats/winding%20flow",
+   "source": "Основная книга игрока 2"
+  },
+  "Diamond Soul": {
+   "name": "Алмазная душа",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы закалили тело и разум, сделав их устойчивее к магии. Вы получаете бонус состояния +1 к испытаниям против магии.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/diamond%20soul",
+   "source": "Основная книга правил"
+  },
+  "Disrupt Qi": {
+   "name": "Остановка ци",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    },
+    {
+     "slug": "void",
+     "name": "Пустота"
+    }
+   ],
+   "html": "Вы направляете атаку в особые точки тела существа, намереваясь заблокировать ток жизненной силы. Совершите безоружный Удар. Если он наносит урон живому существу, оно получает 2d6 <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительного урона</a> пустотой и <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/71\" href=\"https://pf2.ru/conditions/enfeebled\">слабость 1</a>, пока не прекратится продолжительный урон. Если вы 18 уровня и выше, атака вместо этого наносит 3d6 <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительного урона</a> пустотой.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/disrupt%20qi",
+   "source": "Основная книга игрока 2"
+  },
+  "Dodging Roll": {
+   "name": "Уклонение с перекатом",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вам удаётся уклониться в самый последний момент. Вы совершаете Шаг и получаете устойчивость ко всему урону, равную вашему уровню, против спровоцировавшего эффекта. Если Шаг выводит вас за пределы области спровоцировавшего эффекта, эта устойчивость будет равна вашему уровню + модификатор вашей Ловкости.",
+   "prereqHtml": "Мастерская Акробатика",
+   "prereqText": "Мастерская Акробатика",
+   "fields": {
+    "Условие": "вы получаете урон от эффекта с областью, позволяющего пройти испытание Реакции"
+   },
+   "url": "https://pf2.ru/feats/dodging%20roll",
+   "source": "Основная книга игрока 2"
+  },
+  "Five-gods Ram": {
+   "name": "Таран пяти богов",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы атакуете непрерывным потоком таранных ударов головой. Совершите <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2305\" href=\"https://pf2.ru/actions/stride\">Перемещение</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2374\" href=\"https://pf2.ru/actions/climb\">Лазание</a>, а затем совершите <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> боданием рогами. Если Удар успешен, вы отталкиваете цель на 10 футов, затем совершаете Перемещение или Лазание и совершаете второй Удар боданием рогами по той же цели. Если второй Удар успешен, вы накладываете на цель состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/88\" href=\"https://pf2.ru/conditions/prone\">распластанность</a>. Но если второй Удар провален или если вы не можете завершить весь набор действий, вы получаете состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/93\" href=\"https://pf2.ru/conditions/stunned\">шок</a> 1. Обе атаки учитываются при определении <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2289\" href=\"https://pf2.ru/rules/multiple attack penalty?rule=2289\">штрафа за последовательные атаки</a>, но его значение не увеличивается, пока вы не совершите обе атаки.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7106\" href=\"https://pf2.ru/feats/rushing goat stance\">Стойка стремительного козла</a>",
+   "prereqText": "Стойка стремительного козла",
+   "fields": {
+    "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/255\" href=\"https://pf2.ru/archetypes/martial artist\">Мастер боевых искусств</a>",
+    "Требования": "вы в Стойке стремительного козла"
+   },
+   "url": "https://pf2.ru/feats/five-gods%20ram",
+   "source": "Тянь-Ша. Руководство по персонажам"
+  },
+  "Focused Shot": {
+   "name": "Сосредоточенный выстрел",
+   "traits": [
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Прежде чем атаковать, вы погружаетесь в состояние идеального спокойствия. Ваш разум открывается мельчайшим переменам\nв окружающем мире, благодаря чему следующий ваш выстрел становится точнее. Совершите дистанционный Удар оружием\nпо цели в пределах первого шага дистанции вашего оружия. Этот Удар игнорирует <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/62\" href=\"https://pf2.ru/conditions/concealed\">плохую видимость</a> цели и все укрытия.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5978\" href=\"https://pf2.ru/feats/monastic archer stance\">Стойка монаха-лучника</a>",
+   "prereqText": "Стойка монаха-лучника",
+   "fields": {
+    "Требования": "вы в стойке монаха-лучника"
+   },
+   "url": "https://pf2.ru/feats/focused%20shot",
+   "source": "Основная книга игрока 2"
+  },
+  "Improved Knockback": {
+   "name": "Улучшенное отталкивание",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Когда вы успешно совершаете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2380\" href=\"https://pf2.ru/actions/shove\">Толчок</a> существа, дистанция самого   толчка и вашего перемещения вслед за целью увеличивается  на 5 футов при успехе или на 10 футов при критическом успехе. Если вы толкнули цель в препятствие, она получает по 1d6 дробящего урона за каждые 5 футов остававшегося перемещения.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6019\" href=\"https://pf2.ru/feats/knockback strike\">Отталкивающий удар</a>",
+   "prereqText": "Отталкивающий удар",
+   "fields": {},
+   "url": "https://pf2.ru/feats/improved%20knockback",
+   "source": "Основная книга игрока 2"
+  },
+  "Meditative Focus": {
+   "name": "Сила медитации",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Ваша медитация столь эффективна, что вы достигаете глубокой концентрации. При <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2621\" href=\"https://pf2.ru/actions/refocus\">Фокусировке</a> вы полностью восстанавливаете ФП.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5981\" href=\"https://pf2.ru/feats/qi spells\">Заклинания ци</a>",
+   "prereqText": "Заклинания ци",
+   "fields": {},
+   "url": "https://pf2.ru/feats/meditative%20focus",
+   "source": "Основная книга игрока 2"
+  },
+  "Overwhelming Breath": {
+   "name": "Подавляющее дыхание",
+   "traits": [
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "spellshape",
+     "name": "Метамагия"
+    },
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы контролируете дыхание и наполняете его ци, а затем мощным выдохом лишаете врага защиты. Если вашим следующим действием будет Сотворение заклинания с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/656\" href=\"https://pf2.ru/traits/monk\">«монах»</a>\nи без длительности, то заклинание и все Удары, совершаемые благодаря его сотворению, игнорируют устойчивость цели к физическому урону, равную вашему уровню.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5981\" href=\"https://pf2.ru/feats/qi spells\">Заклинания ци</a>",
+   "prereqText": "Заклинания ци",
+   "fields": {},
+   "url": "https://pf2.ru/feats/overwhelming%20breath",
+   "source": "Основная книга игрока 2"
+  },
+  "Reflexive Stance": {
+   "name": "Инстинктивная стойка",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "При возникновении опасности вы мгновенно занимаете стойку. Используйте действие с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/701\" href=\"https://pf2.ru/traits/stance\">«стойка»</a>.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Условие": "вы совершаете проверку инициативы"
+   },
+   "url": "https://pf2.ru/feats/reflexive%20stance",
+   "source": "Основная книга игрока 2"
+  },
+  "Wave Spiral": {
+   "name": "Волновая спираль",
+   "traits": [
+    {
+     "slug": "water",
+     "name": "Вода"
+    },
+    {
+     "slug": "monk",
+     "name": "Монах"
+    },
+    {
+     "slug": "occult",
+     "name": "Оккультный"
+    },
+    {
+     "slug": "flourish",
+     "name": "Усилие"
+    }
+   ],
+   "html": "Вы опускаетесь ближе к земле и активно вращаетесь, создавая обширный водоворот. Совершите проверку Атлетики для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2382\" href=\"https://pf2.ru/actions/trip\">Сбивания с ног</a> каждого существа, стоящего на земле в эманации радиусом 10 футов. Все эти атаки учитываются при подсчёте <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2289\" href=\"https://pf2.ru/rules/multiple attack penalty?rule=2289\">штрафа за последовательные атаки</a>, но штраф не увеличивается до тех пор, пока вы не совершите все атаки.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7493\" href=\"https://pf2.ru/feats/reflective ripple stance\">Стойка зеркальной ряби</a>",
+   "prereqText": "Стойка зеркальной ряби",
+   "fields": {
+    "Частота": "1 в минуту",
+    "Требования": "вы находитесь в Стойке зеркальной ряби"
+   },
+   "url": "https://pf2.ru/feats/wave%20spiral",
+   "source": "Академии — соперницы"
+  },
+  "Whirling in the Summer Storm": {
+   "name": "Вихрь в летней грозе",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Ваши руки движутся в гипнотическом и отвлекающем вихре, который выводит врагов из равновесия, прежде чем вы отбрасываете их яростным пируэтом. Вы совершаете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2304\" href=\"https://pf2.ru/actions/step\">Шаг</a>. Затем каждый враг в пределах вашей досягаемости должен пройти испытание Воли против вашей классовой СЛ или СЛ Обмана (что выше). При провале существо становится <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнутыми врасплох</a> для атак ближнего боя исходящих от вас и ваших союзников до конца вашего следующего хода. Затем совершите <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2380\" href=\"https://pf2.ru/actions/shove\">Толчок</a> вплоть до трёх находящихся рядом врагов. Все Толчки учитываются при определении <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2289\" href=\"https://pf2.ru/rules/multiple attack penalty?rule=2289\">штрафа за последовательные атаки</a>, но его значение не увеличивается, пока вы не совершите все попытки Толчка.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7107\" href=\"https://pf2.ru/feats/twisting petal stance\">Стойка парящего лепестка</a>",
+   "prereqText": "Стойка парящего лепестка",
+   "fields": {
+    "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/255\" href=\"https://pf2.ru/archetypes/martial artist\">Мастер боевых искусств</a>",
+    "Требования": "вы в Стойке парящего лепестка"
+   },
+   "url": "https://pf2.ru/feats/whirling%20in%20the%20summer%20storm",
+   "source": "Тянь-Ша. Руководство по персонажам"
+  },
+  "Form Lock": {
+   "name": "Разоблачение формы",
+   "traits": [
+    {
+     "slug": "attack",
+     "name": "Атака"
+    },
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы настолько хорошо владеете собственным ци, что способны заставить других существ принять истинную форму. Совершите проверку Атлетики для нейтрализации эффекта <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/670\" href=\"https://pf2.ru/traits/polymorph\">полиморфа</a>, действующего\nна вашу цель. Если цель каким-либо образом находится под несколькими эффектами полиморфа, вы можете выбрать, какой из них нейтрализовать; в ином случае, если граница между эффектами\nне очевидна, ведущий выбирает эффект случайным образом. Затем цель становится временно невосприимчива к этой способности на 1 день.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/270\" href=\"https://pf2.ru/archetypes/wrestler\">Борец</a>",
+    "Требования": "вы <span class=\"rhombus-wrap\">"
+   },
+   "url": "https://pf2.ru/feats/form%20lock",
+   "source": "Основная книга игрока 2"
+  },
+  "Ironblood Surge": {
+   "name": "Прилив железной крови",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы напрягаете мышцы, чтобы смягчить удары. Вы получаете преимущества дескриптора <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/667\" href=\"https://pf2.ru/traits/parry\">«парирующее»</a> железного взмаха (ситуативный бонус +1 к КБ до начала вашего следующего хода), а ваша устойчивость от Стойки железной крови повышается до значения вашего модификатора Силы (если он выше) на ту же длительность.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6011\" href=\"https://pf2.ru/feats/ironblood stance\">Стойка железной крови</a>",
+   "prereqText": "Стойка железной крови",
+   "fields": {
+    "Требования": "вы в Стойке железной крови"
+   },
+   "url": "https://pf2.ru/feats/ironblood%20surge",
+   "source": "Основная книга игрока 2"
+  },
+  "Mountain Quake": {
+   "name": "Горное землетрясение",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы бьёте ногой о землю, вызывая небольшое землетрясение. Существа на земле в 20-футовой эманации получают урон, равный вашему модификатору Силы (минимум 0), против которого проходят обычное испытание Стойкости со СЛ, равной вашей классовой СЛ. При провале цели также <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/88\" href=\"https://pf2.ru/conditions/prone\">распластываются</a>. После использования этого действия вы можете совершить его повторно только через 1d4 раунда.\n<br>\n<b>Примечание:</b> если у вас есть эта черта, максимальный модификатор Ловкости к КБ в Стойке горы повышается с +1 до +2.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6002\" href=\"https://pf2.ru/feats/mountain stronghold\">Горная твердыня</a>",
+   "prereqText": "Горная твердыня",
+   "fields": {
+    "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/255\" href=\"https://pf2.ru/archetypes/martial artist\">Мастер боевых искусств</a>",
+    "Требования": "вы в Стойке горы"
+   },
+   "url": "https://pf2.ru/feats/mountain%20quake",
+   "source": "Основная книга игрока 2"
+  },
+  "Peerless Form": {
+   "name": "Несравненное тело",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы столь совершенно контролируете своё тело, что над ним   не властно даже само время. Вы прекращаете стареть, хотя и умрёте, когда придёт срок. Кроме того, вы получаете бонус состояния +2   к испытаниям Воли и Стойкости.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/peerless%20form",
+   "source": "Основная книга игрока 2"
+  },
+  "Shadow's Web": {
+   "name": "Паутина теней",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы испускаете волну теневого ци, вредящую врагам и способную приковать их к месту. Вы получаете заклинание ци <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2063\" href=\"https://pf2.ru/spells/shadow's web\">паутина теней</a> .",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6010\" href=\"https://pf2.ru/feats/clinging shadows initiate\">Ученик цепких теней</a>",
+   "prereqText": "Ученик цепких теней",
+   "fields": {},
+   "url": "https://pf2.ru/feats/shadow's%20web",
+   "source": "Основная книга игрока 2"
+  },
+  "Tangled Forest Rake": {
+   "name": "Буйство чащобы",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Ваши хлещущие удары смещают врагов. Совершите Удар хлёсткой ветвью. Если он попадает и наносит урон, вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2379\" href=\"https://pf2.ru/actions/reposition\">переместить</a> его цель на расстояние вплоть до 10 футов; при этом вы можете перемещать её через свою клетку.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6015\" href=\"https://pf2.ru/feats/tangled forest stance\">Стойка чащобы</a>",
+   "prereqText": "Стойка чащобы",
+   "fields": {
+    "Требования": "вы в стойке чащобы"
+   },
+   "url": "https://pf2.ru/feats/tangled%20forest%20rake",
+   "source": "Основная книга игрока 2"
+  },
+  "Tongue of Sun and Moon": {
+   "name": "Язык солнца и луны",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Слова и значения для вас становятся единым целым. Вы можете понимать все устные языки и говорить на них.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/tongue%20of%20the%20sun%20and%20moon",
+   "source": "Основная книга правил"
+  },
+  "Whirling Blade Stance": {
+   "name": "Стойка кружащегося клинка",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    },
+    {
+     "slug": "stance",
+     "name": "Стойка"
+    }
+   ],
+   "html": "Вы занимаете стойку, позволяющую установить глубокую связь\nс вашим монашеским оружием: теперь вы можете манипулировать им с помощью ци даже на расстоянии. Всё используемое вами оружие ближнего боя с дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/656\" href=\"https://pf2.ru/traits/monk\">«монах»</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/602\" href=\"https://pf2.ru/traits/finesse\">«фехтовальное»</a> получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/711\" href=\"https://pf2.ru/traits/thrown\">«метательное 10 футов»</a>, если у него не было этого дескриптора с бoльшим шагом дистанции.<br>\nПосле совершения метательного Удара таким оружием вы можете нанести дополнительные удары с его помощью, даже на народовстоянии. Расчёт шага дистанции и укрытия для каждой следующей цели начинается от пространства цели прошлого Удара. В конце вашего хода использованное оружие летит обратно к вам по прямой. Если на его пути окажется твёрдая преграда, оружие ударится об неё и упадёт.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5979\" href=\"https://pf2.ru/feats/monastic weaponry\">Монашеское оружие</a>",
+   "prereqText": "Монашеское оружие",
+   "fields": {},
+   "url": "https://pf2.ru/feats/whirling%20blade%20stance",
+   "source": "Основная книга игрока 2"
+  },
+  "Wild Winds Gust": {
+   "name": "Порыв буйных ветров",
+   "traits": [
+    {
+     "slug": "air",
+     "name": "Воздух"
+    },
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "manipulate",
+     "name": "Манипуляция"
+    },
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Повторяющимися движениями вы нагнетаете давление воздуха, после чего высвобождаете его, создавая сокрушительный порыв ветра. Совершите Удар ударом ветра по каждому выбранному вами существу в области 30-футового конуса или 60-футовой линии. Каждая атака учитывается при определении штрафа за последовательные атаки, но его значение не увеличивается, пока вы не совершите все атаки.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6017\" href=\"https://pf2.ru/feats/wild winds initiate\">Ученик буйных ветров</a>",
+   "prereqText": "Ученик буйных ветров",
+   "fields": {
+    "Требования": "вы в стойке буйных ветров"
+   },
+   "url": "https://pf2.ru/feats/wild%20winds%20gust",
+   "source": "Основная книга игрока 2"
+  },
+  "World-breaking Footfall": {
+   "name": "Шаг, разрывающий мир",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы ударяете по поверхности и издаёте грозный рёв, разбрасывая во все стороны осколки земли. Поверхность земли в 20-футовой <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2387\" href=\"https://pf2.ru/rules/emanation?rule=2387\">эманации</a> вокруг вас становится <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2366\" href=\"https://pf2.ru/rules/difficult terrain?rule=2366\">пересечённой местностью</a>, или сильно пересечённой местностью, если она уже была таковой. Все другие существа в пределах эманации получают 7d6 дробящего урона с обычным испытанием Реакции против вашей классовой СЛ. После этого вы не можете использовать Шаг, разрывающий мир, в течение 1d4 раундов.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7110\" href=\"https://pf2.ru/feats/kaiju stance\">Стойка кайдзю</a>",
+   "prereqText": "Стойка кайдзю",
+   "fields": {
+    "Требования": "вы в стойке кайдзю и касаетесь земли"
+   },
+   "url": "https://pf2.ru/feats/world-breaking%20footfall",
+   "source": "Тянь-Ша. Руководство по персонажам"
+  },
+  "Enlightened Presence": {
+   "name": "Просветлённое присутствие",
+   "traits": [
+    {
+     "slug": "aura",
+     "name": "Аура"
+    },
+    {
+     "slug": "mental",
+     "name": "Ментальный"
+    },
+    {
+     "slug": "monk",
+     "name": "Монах"
+    },
+    {
+     "slug": "emotion",
+     "name": "Эмоции"
+    }
+   ],
+   "html": "Вы источаете ауру решимости. Вы и ваши союзники в пределах 15 футов от вас получают бонус состояния +2 к испытаниям Воли против ментальных эффектов.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/enlightened%20presence",
+   "source": "Основная книга правил"
+  },
+  "Fuse Stance": {
+   "name": "Гибридная стойка",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы создали свою собственную стойку, совместив две. Когда вы берёте эту черту, вы выбираете две стойки из уже известных вам и совмещаете их, создавая одну гибридную стойку, которой даёте своё собственное название. Когда вы принимаете гибридную стойку, вы получаете все эффекты обеих стоек наравне с их требованиями\nи ограничениями.<br>\nЕсли обе стойки дают особые атаки, вы получаете обе. Если стойка ограничивает вас одной конкретной атакой (как, например, <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5976\" href=\"https://pf2.ru/feats/crane stance\">Стойка журавля</a>), вы должны выполнять это ограничение. Если ограничения несовместимы, то вопрос, какие из них применяются\nи можете ли вы вообще соединить эти две стойки, остаётся на усмотрение ведущего.",
+   "prereqHtml": "как минимум две стойки",
+   "prereqText": "как минимум две стойки",
+   "fields": {},
+   "url": "https://pf2.ru/feats/fuse%20stance",
+   "source": "Основная книга игрока 2"
+  },
+  "Master of Many Styles": {
+   "name": "Мастер множества стилей",
+   "traits": [
+    {
+     "slug": "fighter",
+     "name": "Воин"
+    },
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы с лёгкостью меняете стойки, используя боевое мастерство для выбора лучшей тактики. Используйте действие с дескриптором «стойка».",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4845\" href=\"https://pf2.ru/feats/opening stance (fighter)\">Начальная стойка</a>",
+   "prereqText": "Начальная стойка",
+   "fields": {
+    "Условие": "начинается ваш ход"
+   },
+   "url": "https://pf2.ru/feats/master%20of%20many%20styles",
+   "source": "Основная книга игрока"
+  },
+  "Master Qi Spells": {
+   "name": "Мастерские заклинания ци",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы почти полностью овладели своим ци. Вы получаете заклинание <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2057\" href=\"https://pf2.ru/spells/medusa's wrath\">гнев медузы</a>, <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2058\" href=\"https://pf2.ru/spells/touch of death\">прикосновение смерти</a> или другое заклинание ци 8 круга, к которому у вас есть доступ.\n<br>\n<b>Примечание:</b> эту черту можно брать несколько раз. Каждый раз вы выбираете новое заклинание ци.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5981\" href=\"https://pf2.ru/feats/qi spells\">Заклинания ци</a>",
+   "prereqText": "Заклинания ци",
+   "fields": {},
+   "url": "https://pf2.ru/feats/master%20qi%20spells",
+   "source": "Основная книга игрока 2"
+  },
+  "One-millimeter Punch": {
+   "name": "Миллиметровый удар",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы обрели невероятный контроль над ударами. Когда вы наносите урон цели Дюймовым ударом, вы можете сконцентрировать ци, чтобы откинуть её прочь. В этом случае цель должна пройти испытание Стойкости против вашей классовой СЛ.\n<br>\n<b>Критический успех:</b> цель избегает эффекта.\n<br>\n<b>Успех:</b> цель отталкивается на 5 футов.\n<br>\n<b>Провал:</b> цель отталкивается на 10 футов.\n<br>\n<b>Критический провал:</b> цель отталкивается на 10 футов за каждое действие, потраченное на Дюймовый удар.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6003\" href=\"https://pf2.ru/feats/one-inch punch\">Дюймовый удар</a>",
+   "prereqText": "Дюймовый удар",
+   "fields": {},
+   "url": "https://pf2.ru/feats/one-millimeter%20punch",
+   "source": "Основная книга игрока 2"
+  },
+  "Shattering Strike (Monk)": {
+   "name": "Разбивающий удар (монах)",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Сила вашего точно рассчитанного удара разбивает и предметы, и доспехи. Совершите безоружный Удар; он игнорирует устойчивости цели. Если у цели есть твёрдость, для Удара она считается\nвдвое ниже.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/shattering%20strike%20(monk)",
+   "source": "Основная книга игрока 2"
+  },
+  "Diamond Fists": {
+   "name": "Алмазные кулаки",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Чем длиннее серия ваших атак, тем больше твердеет ваше тело  и тем смертоноснее ваши завершающие удары. Ваши безоружные атаки получают дескрипторы <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/611\" href=\"https://pf2.ru/traits/forceful\">«напористое»</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/570\" href=\"https://pf2.ru/traits/deadly\">«смертоносное d10»</a>. Если у атаки уже был хотя бы один из этих дескрипторов, вы увеличиваете её кость урона оружия на одну категорию.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/diamond%20fists",
+   "source": "Основная книга игрока 2"
+  },
+  "Grandmaster Qi Spells": {
+   "name": "Заклинания ци великого мастера",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы открыли для себя технику ци, доступную лишь тем, кто достиг абсолютного контроля над своим телом и духом. Вы получаете заклинание <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2059\" href=\"https://pf2.ru/spells/embrace nothingness\">объятия небытия</a>, <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2060\" href=\"https://pf2.ru/spells/qi form\">форма ци</a> или другое заклинание ци 9 круга, к которому у вас есть доступ.\n<br>\n<b>Примечание:</b> эту черту можно брать несколько раз. Каждый раз вы выбираете новое заклинание ци.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5981\" href=\"https://pf2.ru/feats/qi spells\">Заклинания ци</a>",
+   "prereqText": "Заклинания ци",
+   "fields": {},
+   "url": "https://pf2.ru/feats/grandmaster%20qi%20spells",
+   "source": "Основная книга игрока 2"
+  },
+  "Qi Center": {
+   "name": "Центр ци",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы напитываетесь безграничной силой Вселенной. Вы можете сотворить заклинание ци с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/701\" href=\"https://pf2.ru/traits/stance\">«стойка»</a>, требующее одно действие, без затрат ФП.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4850\" href=\"https://pf2.ru/feats/master of many styles\">Мастер множества стилей</a>; <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5981\" href=\"https://pf2.ru/feats/qi spells\">Заклинания ци</a>",
+   "prereqText": "Мастер множества стилей; Заклинания ци",
+   "fields": {
+    "Частота": "1 в минуту"
+   },
+   "url": "https://pf2.ru/feats/qi%20center",
+   "source": "Основная книга игрока 2"
+  },
+  "Swift River": {
+   "name": "Быстрая река",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы течёте подобно воде, огибая все препятствия. Отмените один штраф состояния к скорости или одно из действующих на вас состояний неподвижности или замедления.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Условие": "ваш ход завершается, у вас есть состояние <span class=\"rhombus-wrap\">"
+   },
+   "url": "https://pf2.ru/feats/swift%20river",
+   "source": "Основная книга игрока 2"
+  },
+  "Triangle Shot": {
+   "name": "Триада стрел",
+   "traits": [
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "monk",
+     "name": "Монах"
+    },
+    {
+     "slug": "fortune",
+     "name": "Удача"
+    }
+   ],
+   "html": "Вы кладёте на лук сразу три стрелы и выпускаете их вместе. Совершите три дистанционных Удара с дополнительным штрафом –2\nпо одной цели требуемым оружием. При определении штрафа\nза последовательные атаки это считается двумя атаками, но его значение не увеличивается, пока вы не совершите все атаки, также их урон суммируется перед применением уязвимостей и устойчивостей цели. Кроме того, они получают преимущества <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5989\" href=\"https://pf2.ru/feats/stunning blows\">Шокирующего кулака</a> (хотя вы и не использовали <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2817\" href=\"https://pf2.ru/actions/flurry of blows\">Град ударов</a>). Если все три Удара успешны, цель получает 3d6 <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительного урона</a> от кровотечения.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5978\" href=\"https://pf2.ru/feats/monastic archer stance\">Стойка монаха-лучника</a>; <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5989\" href=\"https://pf2.ru/feats/stunning blows\">Шокирующий кулак</a>",
+   "prereqText": "Стойка монаха-лучника; Шокирующий кулак",
+   "fields": {
+    "Требования": "вы в стойке монаха-лучника и используете требуемый для этой стойки лук"
+   },
+   "url": "https://pf2.ru/feats/triangle%20shot",
+   "source": "Основная книга игрока 2"
+  },
+  "Enduring Quickness": {
+   "name": "Непреходящая стремительность",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы движетесь с быстротой и лёгкостью ветра. Вы постоянно получаете <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/89\" href=\"https://pf2.ru/conditions/quickened\">ускорение</a>. Вы можете использовать дополнительное действие для Перемещения или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2298\" href=\"https://pf2.ru/actions/leap\">Прыжка</a> либо в качестве одного\nиз требуемых для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2377\" href=\"https://pf2.ru/actions/high jump\">Прыжка в высоту</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2378\" href=\"https://pf2.ru/actions/long jump\">Прыжка в длину</a> действий.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/enduring%20quickness",
+   "source": "Основная книга игрока 2"
+  },
+  "Godbreaker": {
+   "name": "Низвергатель",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы овладели величайшей техникой захвата, способной сломить даже самых могущественных врагов. Вы подбрасываете существо на 20 футов вверх, мощным прыжком взмываете в воздух вслед за ним, а затем наносите безоружный Удар. Если Удар успешен, вы можете повторить всё то же самое ещё раз, а затем — ещё (до трёх раз в сумме). С каждым Ударом вы подбрасываете существо ещё на 20 футов вверх; всё это время у существа сохраняется состояние захвата или обездвиженности. Как только вы промахиваетесь Ударом, действие прерывается, а цель избавляется от захвата или обез движенности; после этого вы вместе с противником падаете с высоты вашего прыжка, получая обычный урон от падения.<br>\nЕсли же вы попадаете всеми тремя Ударами, то вы хватаете существо и обрушиваете его наземь, нанося ему урон вашего безоружного Удара плюс урон от падения. Сами вы при этом приземляетесь на ноги рядом с ним, не получая урона от падения. Существо остаётся захваченным или обездвиженным вами.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5985\" href=\"https://pf2.ru/feats/crushing grab\">Сокрушительный захват</a>; <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6008\" href=\"https://pf2.ru/feats/whirling throw\">Бросок во вращении</a>",
+   "prereqText": "Сокрушительный захват; Бросок во вращении",
+   "fields": {
+    "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/270\" href=\"https://pf2.ru/archetypes/wrestler\">Борец</a>",
+    "Требования": "вы <span class=\"rhombus-wrap\">"
+   },
+   "url": "https://pf2.ru/feats/godbreaker",
+   "source": "Основная книга игрока 2"
+  },
+  "Immortal Techniques": {
+   "name": "Бессмертные техники",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Вы плавно переходите от техники к технике, и принятие каждой новой стойки позволяет вам обновить самого себя. Каждый раз, когда вы впервые за раунд используете действие, обладающее дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/656\" href=\"https://pf2.ru/traits/monk\">«монах»</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/701\" href=\"https://pf2.ru/traits/stance\">«стойка»</a>, вы получаете 20 временных ПЗ, сохраняющихся до начала вашего следующего хода.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4850\" href=\"https://pf2.ru/feats/master of many styles\">Мастер множества стилей</a>",
+   "prereqText": "Мастер множества стилей",
+   "fields": {},
+   "url": "https://pf2.ru/feats/immortal%20techniques",
+   "source": "Основная книга игрока 2"
+  },
+  "Impossible Technique": {
+   "name": "Невероятная техника",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    },
+    {
+     "slug": "fortune",
+     "name": "Удача"
+    }
+   ],
+   "html": "Вы совершаете немыслимый манёвр, чтобы уйти от атаки. Если это ответное действие спровоцировала попавшая по вам атака противника, противник перебрасывает проверку атаки и использует худший результат. Если же его спровоцировал провал испытания, вы перебрасываете испытание и используете лучший результат.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Условие": "атака противника попадает по вам или вы проваливаете испытание против его способности",
+    "Требования": "вы не <span class=\"rhombus-wrap\">"
+   },
+   "url": "https://pf2.ru/feats/impossible%20technique",
+   "source": "Основная книга игрока 2"
+  },
+  "Lightning Qi": {
+   "name": "Молниеносное заклинание ци",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Ци свободно течёт в вашем теле. Если вашим следующим действием будет сотворение заклинания ци, вы уменьшаете количество требуемых для его сотворения действий на 1 (вплоть до минимума в 1 действие).",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5981\" href=\"https://pf2.ru/feats/qi spells\">Заклинания ци</a>",
+   "prereqText": "Заклинания ци",
+   "fields": {
+    "Частота": "1 в 10 минут"
+   },
+   "url": "https://pf2.ru/feats/lightning%20qi",
+   "source": "Основная книга игрока 2"
+  },
+  "Wake of Devastation": {
+   "name": "След опустошения",
+   "traits": [
+    {
+     "slug": "monk",
+     "name": "Монах"
+    }
+   ],
+   "html": "Подобно <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/383\" href=\"https://pf2.ru/traits/kaiju\">Кайдзю</a>, вы оставляете за собой след разрушений. Ваши атаки крушением земли получают дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/784\" href=\"https://pf2.ru/traits/razing\">«сокрушающее»</a>. Каждый раз, когда вы успешно совершаете атаки крушением земли, стоя на земле, поверхность прогибается под силой удара, и все клетки под вами становятся <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2366\" href=\"https://pf2.ru/rules/difficult terrain?rule=2366\">пересечённой местностью</a>. Каждый раз, когда вы критически успешно совершаете атаку крушением земли по существу, стоящему на земле в области пересечённой местности, вы вбиваете существо в землю. Оно получает состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/81\" href=\"https://pf2.ru/conditions/immobilized\">неподвижность</a> до тех пор, пока не преуспеет в проверке для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2296\" href=\"https://pf2.ru/actions/escape\">Освобождения</a> против вашей классовой СЛ.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7110\" href=\"https://pf2.ru/feats/kaiju stance\">Стойка кайдзю</a>",
+   "prereqText": "Стойка кайдзю",
+   "fields": {
+    "Требования": "вы в Cтойке кайдзю и касаетесь земли"
+   },
+   "url": "https://pf2.ru/feats/wake%20of%20devastation",
+   "source": "Тянь-Ша. Руководство по персонажам"
+  }
+ },
+ "options": {},
+ "features": {
+  "Flurry of Blows": {
+   "name": "Град ударов",
+   "html": "Вы получаете действие Град ударов, позволяющее атаковать с невероятной скоростью."
+  },
+  "Powerful Fist": {
+   "name": "Могучий кулак",
+   "html": "Ваши кулаки — смертельное оружие. Кость урона ваших кулаков увеличивается до 1d6 (вместо обычной 1d4). Вы не получаете ситуативный штраф –2 при попытке совершить смертельную атаку кулаками и иными безоружными атаками."
+  },
+  "Incredible Movement": {
+   "name": "Невероятная скорость",
+   "html": "Вы быстры, словно ветер. Вы получаете бонус состояния +10 футов к своей скорости, когда не носите броню. Бонус увеличивается на 5 футов за каждые 4 уровня после третьего."
+  },
+  "Mystic Strikes": {
+   "name": "Магические удары",
+   "html": "Вы буквально собираете волю в кулак, наделяя свои физические атаки магическими свойствами. Ваши безоружные атаки становятся магическими, что позволяет преодолевать устойчивость к немагическим атакам. Тем не менее вам всё ещё нужны предметы вроде <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/3086\" href=\"https://pf2.ru/equipment/handwraps of mighty blows\">повязок могучих ударов</a>, чтобы получить бонус предмета к проверкам атаки или увеличить число костей урона ваших атак."
+  },
+  "Path to Perfection": {
+   "name": "Путь к совершенству",
+   "html": "Вы идёте к просветлению своим собственным путём. Выберите испытания Стойкости, Реакции или Воли. Ваш уровень умения в выбранном испытании повышается до мастерского. Если вы получаете успех в испытании выбранного типа, он считается для вас критическим успехом."
+  },
+  "Perfected Form": {
+   "name": "Совершенная форма",
+   "html": "Вы отточили техники ведения боя до абсолютного совершёнства. Если при проверке атаки для первого вашего Удара за ваш ход результат броска оказывается ниже 10, вы можете считать его равным 10. Это эффект удачи.\n        </div>\n      </div>\n      <div class=\"non-print\">\n      </div>\n    </div>\n    <div class=\"tab-content\""
+  }
+ }
+}

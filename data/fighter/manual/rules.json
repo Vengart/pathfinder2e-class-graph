@@ -31,6 +31,16 @@
       "Improved Flexibility"
     ]
   },
+  "pf2ru": {
+    "features": {
+      "Reactive Strike": "Внеочередная атака",
+      "Shield Block": "Блок щитом",
+      "Battlefield Surveyor": "Боевая наблюдательность",
+      "Fighter Weapon Mastery": "Воинское оружейное мастерство",
+      "Combat Flexibility": "Боевая гибкость",
+      "Improved Flexibility": "Улучшенная боевая гибкость"
+    }
+  },
   "themes": [
     "theme-power",
     "theme-charge",

@@ -128,7 +128,12 @@
   "fields": {
    "Архетипы": "Elementalist*, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/207\" href=\"https://pf2.ru/archetypes/elementalist\">Элементалист</a>,  <i>Shadowcaster</i>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/173\" href=\"https://pf2.ru/archetypes/soul warden\">Soul Warden</a>"
   },
-  "traits": [],
+  "traits": [
+   {
+    "slug": "wizard",
+    "name": "Волшебник"
+   }
+  ],
   "url": "https://pf2.ru/feats/familiar",
   "source": "Основная книга игрока"
  },
@@ -164,6 +169,14 @@
    {
     "slug": "witch",
     "name": "Ведьма"
+   },
+   {
+    "slug": "wizard",
+    "name": "Волшебник"
+   },
+   {
+    "slug": "cleric",
+    "name": "Жрец"
    },
    {
     "slug": "oracle",
@@ -209,6 +222,10 @@
    {
     "slug": "witch",
     "name": "Ведьма"
+   },
+   {
+    "slug": "wizard",
+    "name": "Волшебник"
    },
    {
     "slug": "sorcerer",
@@ -503,7 +520,6 @@
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Источник": "<a class=\"item-link quicklink item-link--source\" data-key=\"source/227\" href=\"https://pf2.ru/sources/player core 2\">Основная книга игрока 2</a>, <a class=\"item-link quicklink item-link--source\" data-key=\"source/355\" href=\"https://pf2.ru/sources/impossible magic\">Impossible Magic</a>",
    "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/254\" href=\"https://pf2.ru/archetypes/marshal\">Командир</a>",
    "Условие": "существо в вашей зоне досягаемости использует действие с дескриптором <span class=\"rhombus-wrap\">"
   },
@@ -941,6 +957,10 @@
    "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/179\" href=\"https://pf2.ru/archetypes/lich\">Lich</a>"
   },
   "traits": [
+   {
+    "slug": "wizard",
+    "name": "Волшебник"
+   },
    {
     "slug": "arcane",
     "name": "Мистический"

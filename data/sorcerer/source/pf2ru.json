@@ -1,0 +1,1223 @@
+{
+ "source": "https://pf2.ru/classes/sorcerer",
+ "fetchedAt": "2026-12-15T02:29:03.415Z",
+ "feats": {
+  "Blood Rising": {
+   "name": "Пробуждение крови",
+   "traits": [
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Текущая по вашим жилам магия откликается на чужое заклинание.\nВы получаете известный вам эффект магии крови, даже если у вас уже есть действующий эффект магии крови. Целью должны быть или вы, или существо, спровоцировавшее Пробуждение крови. <br>\nЕсли эффект магии крови даёт вам бонус к КБ или соответствующему испытанию, этот бонус применяется и против спровоцировавшего заклинания. Если у эффекта есть длительность, вместо неё он длится до начала вашего следующего хода.\n<br>\n<b>Примечание:</b> эта черта обладает дескриптором, соответствующим традиции вашего наследия.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Условие": "существо выбирает вас целью заклинания той традиции, которая связана с вашим наследием"
+   },
+   "url": "https://pf2.ru/feats/blood%20rising",
+   "source": "Основная книга игрока 2"
+  },
+  "Familiar": {
+   "name": "Фамильяр",
+   "traits": [
+    {
+     "slug": "wizard",
+     "name": "Волшебник"
+    },
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Вы заключили сделку с существом, которое вам прислуживает и помогает при сотворении заклинаний. Вы получаете фамильяра.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Архетипы": "Elementalist*, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/207\" href=\"https://pf2.ru/archetypes/elementalist\">Элементалист</a>,  <i>Shadowcaster</i>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/173\" href=\"https://pf2.ru/archetypes/soul warden\">Soul Warden</a>"
+   },
+   "url": "https://pf2.ru/feats/familiar",
+   "source": "Основная книга игрока"
+  },
+  "Reach Spell": {
+   "name": "Дальнее заклинание",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    },
+    {
+     "slug": "witch",
+     "name": "Ведьма"
+    },
+    {
+     "slug": "wizard",
+     "name": "Волшебник"
+    },
+    {
+     "slug": "druid",
+     "name": "Друид"
+    },
+    {
+     "slug": "cleric",
+     "name": "Жрец"
+    },
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "spellshape",
+     "name": "Метамагия"
+    },
+    {
+     "slug": "oracle",
+     "name": "Оракул"
+    },
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Вы можете увеличить дистанцию своих заклинаний. Если вашим следующим действием будет <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">Сотворение заклинания</a>, у которого есть дистанция, его дистанция увеличится на 30 футов. Увеличение дистанции заклинания происходит согласно обычным правилам: для заклинания с дистанцией «касание» она увеличится до 30 футов.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/reach%20spell",
+   "source": "Основная книга игрока"
+  },
+  "Tap Into Blood": {
+   "name": "Обращение к крови",
+   "traits": [
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Сила, текущая в крови, даёт вам творить особый вид магии. Вы можете выполнить одно из описанных ниже действий в зависимости от традиции вашего наследия.\n<ul>\n<li><b>Мистическая:</b> ваш разум ненадолго открывается для тайн этого мира. Вы пытаетесь <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2367\" href=\"https://pf2.ru/actions/recall knowledge\">Вспомнить информацию</a>; вместо навыка, соответствующего интересующей вас информации, вы можете использовать Мистицизм. Если вы получаете критический провал в этой проверке, он считается для вас обычным провалом.</li>\n<li>\n<b>Оккультная:</b> ваше перемещение скрывает загадочный туман или разноцветные вихри. Совершите <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2304\" href=\"https://pf2.ru/actions/step\">Шаг</a> на расстояние до 10 футов.</li>\n<li>\n<b>Первобытная:</b> в вашем голосе слышится отзвук великой мощи самой природы. Пройдите проверку Природы для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2395\" href=\"https://pf2.ru/actions/demoralize\">Деморализации</a> выбранной цели.</li>\n<li>\n<b>Сакральная:</b> божественное провидение, передавшееся вам по наследству, помогает вам избегать опасностей и уводить от них окружающих. Совершите <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2304\" href=\"https://pf2.ru/actions/step\">Шаг</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2379\" href=\"https://pf2.ru/actions/reposition\">Перестановку</a> находящейся в вашей зоне досягаемости цели, используя для неё проверку Религии вместо проверки Атлетики. </li>\n</ul>",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Требования": "у вас есть активный эффект магии крови"
+   },
+   "url": "https://pf2.ru/feats/tap%20into%20blood",
+   "source": "Основная книга игрока 2"
+  },
+  "Widen Spell": {
+   "name": "Обширное заклинание",
+   "traits": [
+    {
+     "slug": "witch",
+     "name": "Ведьма"
+    },
+    {
+     "slug": "wizard",
+     "name": "Волшебник"
+    },
+    {
+     "slug": "druid",
+     "name": "Друид"
+    },
+    {
+     "slug": "manipulate",
+     "name": "Манипуляция"
+    },
+    {
+     "slug": "spellshape",
+     "name": "Метамагия"
+    },
+    {
+     "slug": "oracle",
+     "name": "Оракул"
+    },
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Вы преобразуете энергию заклинания, чтобы оно подействовало на большую область. Если вашим следующим действием будет Сотворение заклинания без длительности и с областью в виде взрыва, конуса или линии, вы увеличиваете его область. Если радиус взрыва был не менее 10 футов, он увеличивается на 5 футов (область взрыва меньшего радиуса не меняется); если длина конуса или линии была равна 15 или менее футов, она увеличивается на 5 футов; если конус или линия были больше, их длина увеличивается на 10 футов.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/widen%20spell",
+   "source": "Основная книга игрока"
+  },
+  "Anoint Ally": {
+   "name": "Помазание союзника",
+   "traits": [
+    {
+     "slug": "manipulate",
+     "name": "Манипуляция"
+    },
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "С помощью капли своей крови вы устанавливаете с союзником мистическую связь, благодаря которой он получит преимущества вашей магии. Вы рисуете кровавую руну на находящемся рядом союзнике. Она существует 1 минуту. Когда срабатывает ваш эффект магии крови, вы можете дать его союзнику вместо себя, даже если он не был целью заклинания. Вы можете выбрать лишь одного союзника одновременно; если вы нарисуете ещё одну руну, прошлая руна перестанет работать.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/anoint%20ally",
+   "source": "Основная книга игрока 2"
+  },
+  "Bleed Out": {
+   "name": "Кровопускание",
+   "traits": [
+    {
+     "slug": "attack",
+     "name": "Атака"
+    },
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Вы собираете остаточную энергию последнего заклинания, намереваясь с её помощью пустить врагу кровь. Совершите проверку дистанционной атаки заклинанием против КБ находящейся в пределах 60 футов цели; эта атака наносит <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительный урон</a> от кровотечения, равный кругу предыдущего сотворённого вами заклинания.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Требования": "вашим последним действием было <span class=\"rhombus-wrap\">"
+   },
+   "url": "https://pf2.ru/feats/bleed%20out",
+   "source": "Основная книга игрока 2"
+  },
+  "Cantrip Expansion": {
+   "name": "Дополнительные фокусы",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    },
+    {
+     "slug": "witch",
+     "name": "Ведьма"
+    },
+    {
+     "slug": "wizard",
+     "name": "Волшебник"
+    },
+    {
+     "slug": "cleric",
+     "name": "Жрец"
+    },
+    {
+     "slug": "oracle",
+     "name": "Оракул"
+    },
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Ваши исследования позволили расширить арсенал простых заклинаний. <br>\n<b>Заклинатели, подготавливающие заклинания (Жрец, Волшебник, итд.):</b> каждый день вы можете подготавливать два дополнительных фокуса.<br>\n<b>Спонтанные заклинатели (Бард, Чародей, итд.):</b> добавьте два дополнительных фокуса из своего списка заклинаний в свой репертуар.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/cantrip%20expansion",
+   "source": "Основная книга игрока"
+  },
+  "Enhanced Familiar": {
+   "name": "Улучшенный фамильяр",
+   "traits": [
+    {
+     "slug": "animist",
+     "name": "Анимист"
+    },
+    {
+     "slug": "witch",
+     "name": "Ведьма"
+    },
+    {
+     "slug": "wizard",
+     "name": "Волшебник"
+    },
+    {
+     "slug": "druid",
+     "name": "Друид"
+    },
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Вы передаёте фамильяру больше первобытной энергии. Вы можете выбирать четыре способности фамильяра или хозяина каждый день (а не две, как обычно).<br>\n<b>Примечание:</b>.<br>\n[Ведьма] прибавьте дополнительные способности фамильяра, которые вы получаете благодаря классу ведьмы.<br>\n[Волшебник] если ваша магическая диссертация — улучшенная связь с фамильяром, изначальное количество способностей вашего фамильяра (до добавления дополнительных способностей благодаря диссертации) равно четырём.",
+   "prereqHtml": "у вас есть фамильяр",
+   "prereqText": "у вас есть фамильяр",
+   "fields": {
+    "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/207\" href=\"https://pf2.ru/archetypes/elementalist\">Элементалист</a>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/250\" href=\"https://pf2.ru/archetypes/familiar master\">Хозяин фамильяра</a>,  <i>Shadowcaster</i>"
+   },
+   "url": "https://pf2.ru/feats/enhanced%20familiar",
+   "source": "Основная книга игрока"
+  },
+  "Propelling Sorcery": {
+   "name": "Переносящие чары",
+   "traits": [
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Силы вашей магии хватает на то, чтобы ненадолго поднять кого нибудь в воздух. Вам становится доступен следующий эффект магии крови.\n<br>\n<b>Магия крови — Переносящие чары:</b> вы концентрируете свою магию, чтобы сдвинуть цель с места. Вы либо совершаете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2304\" href=\"https://pf2.ru/actions/step\">Шаг</a> в качестве свободного действия, либо перемещаете цель на 5 футов в выбранном вами направлении.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/propelling%20sorcery",
+   "source": "Основная книга игрока 2"
+  },
+  "Arcane Evolution": {
+   "name": "Мистическая эволюция",
+   "traits": [
+    {
+     "slug": "arcane",
+     "name": "Мистический"
+    },
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Мистическое наследие помогает вам ощущать, как магия влияет на всё. Вы изучаете один навык по своему выбору. Кроме того, с помощью мистического искусства вы можете менять свой набор заклинаний. Во время ежедневной подготовки вы выбираете одно любое заклинание из своего репертуара заклинаний — в этот день оно считается фирменным заклинанием. Кроме того, вы можете использовать <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2366\" href=\"https://pf2.ru/actions/learn a spell\">Изучение заклинания</a>, чтобы расширить список доступных для подобного выбора заклинаний; если во время ежедневной подготовки вы выбираете заклинание, которого нет в вашем репертуаре заклинаний, то вы временно добавляете его в свой репертуар на выбранном вами круге, а не делаете его фирменным.",
+   "prereqHtml": "наследие, дающее мистические заклинания",
+   "prereqText": "наследие, дающее мистические заклинания",
+   "fields": {},
+   "url": "https://pf2.ru/feats/arcane%20evolution",
+   "source": "Основная книга игрока 2"
+  },
+  "Bespell Strikes": {
+   "name": "Зачарование ударов",
+   "traits": [
+    {
+     "slug": "wizard",
+     "name": "Волшебник"
+    },
+    {
+     "slug": "oracle",
+     "name": "Оракул"
+    },
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Вы помещаете часть энергии заклинания в используемое вами оружие или одну из ваших безоружных атак. До конца вашего хода это оружие или безоружная атака дополнительно наносит 1d6 урона силой и получает дескриптор «мистический», если ещё им не обладала. Если сотворённое заклинание наносило урон другого типа, Удар вместо этого наносит дополнительный урон данного типа (если заклинание могло нанести урон двух и более типов, выберите один из них).",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Частота": "1 в ход",
+    "Требования": "вашим последним действием было Сотворение заклинания (но не фокуса)"
+   },
+   "url": "https://pf2.ru/feats/bespell%20strikes",
+   "source": "Основная книга игрока"
+  },
+  "Divine Evolution": {
+   "name": "Сакральная эволюция",
+   "traits": [
+    {
+     "slug": "divine",
+     "name": "Сакральный"
+    },
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Вас наполняет божественная сила, растворённая в вашей крови. <br>\nВы получаете дополнительную ячейку заклинаний наивысшего доступного вам круга, использовать которую можете только для сотворения заклинаний <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1554\" href=\"https://pf2.ru/spells/heal\">излечение</a> или <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1552\" href=\"https://pf2.ru/spells/harm\">повреждение</a>. Вы можете сотворить любое из этих заклинаний с использованием этой ячейки, даже если их нет в вашем репертуаре заклинаний.",
+   "prereqHtml": "наследие, дающее сакральные заклинания",
+   "prereqText": "наследие, дающее сакральные заклинания",
+   "fields": {},
+   "url": "https://pf2.ru/feats/divine%20evolution",
+   "source": "Основная книга игрока 2"
+  },
+  "Occult Evolution": {
+   "name": "Оккультная эволюция",
+   "traits": [
+    {
+     "slug": "occult",
+     "name": "Оккультный"
+    },
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Вы черпаете силу в незримых тайнах вселенной. Вы изучаете один навык по своему выбору. Кроме того, один раз в день вы можете потратить 1 минуту, чтобы добавить в свой репертуар заклинаний одно неизвестное вам оккультное заклинание с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/647\" href=\"https://pf2.ru/traits/mental\">«ментальный»</a>. Это временное заклинание исчезает во время следующей вашей ежедневной подготовки (хотя вы можете повторно воспользоваться этой способностью, чтобы добавить его снова).",
+   "prereqHtml": "наследие, дающее оккультные заклинания",
+   "prereqText": "наследие, дающее оккультные заклинания",
+   "fields": {},
+   "url": "https://pf2.ru/feats/occult%20evolution",
+   "source": "Основная книга игрока 2"
+  },
+  "Primal Evolution": {
+   "name": "Первобытная эволюция",
+   "traits": [
+    {
+     "slug": "primal",
+     "name": "Первобытный"
+    },
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Вы можете просить помощи у диких существ. Вы получаете дополнительную ячейку заклинания наивысшего доступного вам круга, использовать которую можете только для сотворения заклинаний <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1694\" href=\"https://pf2.ru/spells/summon animal\">призыв животного</a> или <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1705\" href=\"https://pf2.ru/spells/summon plant or fungus\">призыв растения или гриба</a>. Вы можете сотворить любое из этих заклинаний с использованием этой ячейки, даже если их нет в вашем репертуаре заклинаний.",
+   "prereqHtml": "наследие, дающее первобытные заклинания",
+   "prereqText": "наследие, дающее первобытные заклинания",
+   "fields": {},
+   "url": "https://pf2.ru/feats/primal%20evolution",
+   "source": "Основная книга игрока 2"
+  },
+  "Split Shot": {
+   "name": "Рассечённый выстрел",
+   "traits": [
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "spellshape",
+     "name": "Метамагия"
+    },
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Вы разделяете дистанционное заклинание на несколько отдельных частей. Если вашим следующим действием будет <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">Сотворение заклинания</a> без длительности, которое требует проверки атаки по одной цели, вы можете выбрать вторую цель в пределах дистанции заклинания. Вы совершаете одну проверку атаки и сравниваете её результат с КБ двух целей. Это считается одной атакой при определении штрафа за последовательные атаки. Вторая цель получает половину обычного урона заклинания и не подвергается воздействию каких-либо его эффектов, помимо начального урона (например, не получает состояний или штрафов).",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/283\" href=\"https://pf2.ru/archetypes/bloodrager\">Наследник ярости</a>"
+   },
+   "url": "https://pf2.ru/feats/split%20shot",
+   "source": "Основная книга игрока 2"
+  },
+  "Advanced Bloodline": {
+   "name": "Продвинутое наследие",
+   "traits": [
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Вы черпаете больше сил из своей крови. Вы получаете продвинутое заклинание наследия, связанное с вашим наследием.",
+   "prereqHtml": "заклинание наследия",
+   "prereqText": "заклинание наследия",
+   "fields": {},
+   "url": "https://pf2.ru/feats/advanced%20bloodline",
+   "source": "Основная книга игрока 2"
+  },
+  "Diverting Vortex": {
+   "name": "Отклоняющий вихрь",
+   "traits": [
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Воспользовавшись остаточной магией, вы создаёте защищающий вас вихрь. До начала вашего следующего хода вы получаете бонус состояния +1 к КБ против дистанционных атак оружием и физических дистанционных безоружных атак.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Требования": "вашим последним действием было <span class=\"rhombus-wrap\">"
+   },
+   "url": "https://pf2.ru/feats/diverting%20vortex",
+   "source": "Основная книга игрока 2"
+  },
+  "Energy Ward": {
+   "name": "Энергетический оберег",
+   "traits": [
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Вы заточаете остаточную энергию последнего заклинания в вашем теле, создавая защитный оберег. До начала вашего следующего хода вы получаете устойчивость к одному типу энергетического урона (<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/524\" href=\"https://pf2.ru/traits/acid\">кислота</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/555\" href=\"https://pf2.ru/traits/cold\">холод</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/586\" href=\"https://pf2.ru/traits/electricity\">электричество</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/604\" href=\"https://pf2.ru/traits/fire\">огонь</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/610\" href=\"https://pf2.ru/traits/force\">сила</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/697\" href=\"https://pf2.ru/traits/sonic\">звук</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/509\" href=\"https://pf2.ru/traits/vitality\">жизнь</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/510\" href=\"https://pf2.ru/traits/void\">пустота</a>), равную 4 + круг заклинания.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/283\" href=\"https://pf2.ru/archetypes/bloodrager\">Наследник ярости</a>",
+    "Частота": "1 в ход",
+    "Требования": "вашим последним действием было <span class=\"rhombus-wrap\">"
+   },
+   "url": "https://pf2.ru/feats/energy%20ward",
+   "source": "Основная книга игрока 2"
+  },
+  "Safeguard Spell": {
+   "name": "Безопасное заклинание",
+   "traits": [
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "spellshape",
+     "name": "Метамагия"
+    },
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Вы притерпелись к эффектам собственных заклинаний. Если вашим следующим действием будет <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">Сотворение заклинания</a> с областью, то оно не подействует на вас, даже если вы в области.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/safeguard%20spell",
+   "source": "Основная книга игрока 2"
+  },
+  "Spell Relay": {
+   "name": "Передача заклинания",
+   "traits": [
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Вы позволяете зову крови звучать в унисон с магией вашего союзника и увеличиваете её дальность. Ваш союзник может считать вас начальной точкой своего заклинания, рассчитывая дистанцию и укрытие относительно вашего пространства вместо своего.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Архетип": "<i>Wellspring Mage</i>",
+    "Условие": "союзник совершает <span class=\"rhombus-wrap\">"
+   },
+   "url": "https://pf2.ru/feats/spell%20relay",
+   "source": "Основная книга игрока 2"
+  },
+  "Steady Spellcasting": {
+   "name": "Невозмутимый заклинатель",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    },
+    {
+     "slug": "witch",
+     "name": "Ведьма"
+    },
+    {
+     "slug": "wizard",
+     "name": "Волшебник"
+    },
+    {
+     "slug": "druid",
+     "name": "Друид"
+    },
+    {
+     "slug": "cleric",
+     "name": "Жрец"
+    },
+    {
+     "slug": "necromancer",
+     "name": "Некромант"
+    },
+    {
+     "slug": "oracle",
+     "name": "Оракул"
+    },
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Вы редко тратите заклинания впустую. Если ответное действие должно сорвать ваше действие сотворения заклинания, вы совершаете чистую проверку со СЛ 15 и при успехе ваше действие не срывается.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/steady%20spellcasting",
+   "source": "Основная книга игрока"
+  },
+  "Bloodline Resistance": {
+   "name": "Сопротивляемость наследия",
+   "traits": [
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Ваша кровь противостоит влиянию магии. Вы получаете бонус состояния +1 к испытаниям против заклинаний и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/644\" href=\"https://pf2.ru/traits/magical\">магических</a> эффектов.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/bloodline%20resistance",
+   "source": "Основная книга игрока 2"
+  },
+  "Crossblooded Evolution": {
+   "name": "Гибридная эволюция",
+   "traits": [
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Благодаря странностям вашего наследия вы способны воспроизводить весьма неожиданные магические эффекты. Выберите ещё одно наследие. Вам становится известен эффект магии крови этого наследия. Если у магии крови есть постоянный эффект, зависящий от выбора, который обычно совершается на 1 уровне (например, выбор стихии у стихийного наследия), вы должны сделать выбор, когда получаете эту черту.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/crossblooded%20evolution",
+   "source": "Основная книга игрока 2"
+  },
+  "Explosion of Power": {
+   "name": "Всплеск силы",
+   "traits": [
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Текущая по вашим жилам магия становится всё яростнее. Вам становится доступен следующий эффект магии крови.\n<br>\n<b>Магия крови — Всплеск силы:</b> во все стороны от вас разлетается всплеск дикой необузданной силы. Все существа в 5-футовой эманации получают 1d6 урона × круг сотворённого заклинания (обычное испытание Реакции). Тип урона зависит от традиции вашего наследия: если вы творите <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/534\" href=\"https://pf2.ru/traits/arcane\">мистические</a> заклинания — урон <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/610\" href=\"https://pf2.ru/traits/force\">силой</a>, если <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/662\" href=\"https://pf2.ru/traits/occult\">оккультные</a> — <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/647\" href=\"https://pf2.ru/traits/mental\">ментальный</a> урон, если <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/676\" href=\"https://pf2.ru/traits/primal\">первобытные</a> — урон <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/604\" href=\"https://pf2.ru/traits/fire\">огнём</a>, и если <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/579\" href=\"https://pf2.ru/traits/divine\">сакральные</a> — урон <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/737\" href=\"https://pf2.ru/traits/spirit\">духом</a>.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/explosion%20of%20power",
+   "source": "Основная книга игрока 2"
+  },
+  "Soulsight": {
+   "name": "Духовный взор",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    },
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Ваша муза приоткрыла для вас завесу в мир извне. Вы получаете чутьё на духов (вспомогательный способ восприятия) на расстоянии до 60 футов. Чутьё на духов позволяет вам ощущать присутствие духов существ, в том числе живых существ, большинства разумной нежити и видений в пределах дистанции. Как и при использовании слуха или другого вспомогательного способа восприятия, вам необходимо совершить Поиск, чтобы обнаружить необнаруженное существо.<br>\nТак как чутьё на духов видит духовную сущность, а не физические тела, оно способно обнаружить духов, созданных заклинаниями вроде проекции образа или вселившихся в неодушевлённые объекты. Оно не помогает обнаружить неодушевлённые тела, конструкции и объекты и, как и большая часть способов восприятия, не проникает сквозь твёрдые объекты.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/soulsight",
+   "source": "Основная книга игрока"
+  },
+  "Energy Fusion": {
+   "name": "Слияние энергии",
+   "traits": [
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "spellshape",
+     "name": "Метамагия"
+    },
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Вы сливаете воедино два заклинания и тем самым совмещаете типы их энергий. Если вашим следующим действием будет <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">Сотворение заклинания</a>, которое наносит энергетический урон того или иного типа, выберите второе заклинание (кроме фокусов) из своего репертуара заклинаний, которое наносит энергетический урон другого типа. Потратьте дополнительную ячейку заклинания того же круга, что и второе заклинание. Сотворённое вами заклинание наносит дополнительный урон, равный кругу ячейки, потраченной на второе заклинание. Общий урон заклинания разделён поровну между типами энергии первого и второго заклинания.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/energy%20fusion",
+   "source": "Основная книга игрока 2"
+  },
+  "Greater Bloodline": {
+   "name": "Великое наследие",
+   "traits": [
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Вы раскрыли величайшие тайны своего наследия. Вы получаете великое заклинание наследия, связанное с вашим наследием.",
+   "prereqHtml": "заклинание наследия",
+   "prereqText": "заклинание наследия",
+   "fields": {},
+   "url": "https://pf2.ru/feats/greater%20bloodline",
+   "source": "Основная книга игрока 2"
+  },
+  "Overwhelming Energy": {
+   "name": "Проникающая энергия",
+   "traits": [
+    {
+     "slug": "wizard",
+     "name": "Волшебник"
+    },
+    {
+     "slug": "druid",
+     "name": "Друид"
+    },
+    {
+     "slug": "manipulate",
+     "name": "Манипуляция"
+    },
+    {
+     "slug": "spellshape",
+     "name": "Метамагия"
+    },
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "При помощи сложных жестов вы перенастраиваете первобытную энергию вашего заклинания так, что оно преодолевает устойчивость цели. Если вашим следующим действием будет Сотворение заклинания, это заклинание будет частично игнорировать устойчивость цели к звуку, кислоте, огню, холоду или электричеству. Величина игнорируемой устойчивости равна вашему уровню. Черта применяется ко всему наносимому заклинанием урону, в том числе продолжительному, а также урону, наносимому длящимися эффектами заклинания, например огненной стеной. На невосприимчивости существа черта не влияет.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/overwhelming%20energy",
+   "source": "Основная книга игрока"
+  },
+  "Quickened Casting": {
+   "name": "Быстрое заклинание",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    },
+    {
+     "slug": "witch",
+     "name": "Ведьма"
+    },
+    {
+     "slug": "wizard",
+     "name": "Волшебник"
+    },
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "spellshape",
+     "name": "Метамагия"
+    },
+    {
+     "slug": "necromancer",
+     "name": "Некромант"
+    },
+    {
+     "slug": "oracle",
+     "name": "Оракул"
+    },
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Если вашим следующим действием будет сотворение <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/550\" href=\"https://pf2.ru/traits/cantrip\">фокуса</a> или заклинания, круг которого как минимум на 2 ниже наивысшего доступного вам круга ячейки заклинания, вы уменьшаете количество требуемых для его сотворения действий на 1 (вплоть до минимума в 1 действие).\n<br>\n<b>Примечание:</b> это может может быть использовано только для фокуса или заклинания того класса, для которого вы взяли эту черту.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/348\" href=\"https://pf2.ru/archetypes/time mage\">Хрономант</a>",
+    "Частота": "1 в день"
+   },
+   "url": "https://pf2.ru/feats/quickened%20casting",
+   "source": "Основная книга игрока"
+  },
+  "Signature Spell Expansion": {
+   "name": "Дополнительные фирменные заклинания",
+   "traits": [
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Ваша врождённая связь с магией позволяет вам творить заклинания ещё более свободно. Вы получаете два дополнительных фирменных заклинания, минимальный круг каждого из которых должен быть равен 3 или ниже.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/signature%20spell%20expansion",
+   "source": "Основная книга игрока 2"
+  },
+  "Blood Sovereignty": {
+   "name": "Господство крови",
+   "traits": [
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Вы мастерски овладели магией крови. Применяя эффект магии крови, вы можете добровольно потерять ПЗ в количестве, равном удвоенному кругу сотворённого заклинания, чтобы высвободить часть заключённой в вашей крови энергии (это не требует дополнительного действия). Сделав это, вы применяете сразу два различных известных вам эффекта магии крови. У этих эффектов могут быть разные цели.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/blood%20sovereignty",
+   "source": "Основная книга игрока 2"
+  },
+  "Bloodline Focus": {
+   "name": "Сила наследия",
+   "traits": [
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Слушая биение своего сердца, вы быстрее пополняете внутренние резервы. При <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2621\" href=\"https://pf2.ru/actions/refocus\">Фокусировке</a> вы полностью восстанавливаете ФП.",
+   "prereqHtml": "заклинание наследия",
+   "prereqText": "заклинание наследия",
+   "fields": {},
+   "url": "https://pf2.ru/feats/bloodline%20focus",
+   "source": "Основная книга игрока 2"
+  },
+  "Greater Physical Evolution": {
+   "name": "Улучшенная эволюция материи",
+   "traits": [
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Вы легко меняете форму. Один раз в день вы можете использовать ячейку заклинания чародея, чтобы сотворить любое обычное заклинание боевой формы с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/670\" href=\"https://pf2.ru/traits/polymorph\">«полиморф»</a> соответствующего круга, как если бы это было фирменное заклинание из вашего репертуара. Вы также можете использовать для этого дополнительную ячейку заклинания Первобытной эволюции вместо ячейки заклинания чародея.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6097\" href=\"https://pf2.ru/feats/primal evolution\">Первобытная эволюция</a> или <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6094\" href=\"https://pf2.ru/feats/arcane evolution\">Мистическая эволюция</a>",
+   "prereqText": "Первобытная эволюция или Мистическая эволюция",
+   "fields": {},
+   "url": "https://pf2.ru/feats/greater%20physical%20evolution",
+   "source": "Основная книга игрока 2"
+  },
+  "Greater Spiritual Evolution": {
+   "name": "Улучшенная эволюция духа",
+   "traits": [
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Ваша магическая кровь позволяет вам эффективно воздействовать заклинаниями на <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/632\" href=\"https://pf2.ru/traits/incorporeal\">бестелесных</a> существ. Ваши заклинания обладают эффектами атрибутивной руны <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2840\" href=\"https://pf2.ru/equipment/ghost touch\">призрачного касания</a>. Они могут выбрать целью или подействовать на существ, проецирующих своё сознание (например, с помощью <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1640\" href=\"https://pf2.ru/spells/project image\">проекции образа</a>) или вселившихся в другое существо, даже если их собственные тела находятся где-либо ещё. Тем не менее вы всё ещё должны знать о проекции или вселении, чтобы решить подействовать на них. <br>\nВаши заклинания могут воздействовать на существ на Эфирном плане, хотя черта не даёт вам особого способа обнаружить их.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6095\" href=\"https://pf2.ru/feats/divine evolution\">Сакральная эволюция</a> или <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6096\" href=\"https://pf2.ru/feats/occult evolution\">Оккультная эволюция</a>",
+   "prereqText": "Сакральная эволюция или Оккультная эволюция",
+   "fields": {},
+   "url": "https://pf2.ru/feats/greater%20spiritual%20evolution",
+   "source": "Основная книга игрока 2"
+  },
+  "Magic Sense": {
+   "name": "Магическое чутьё",
+   "traits": [
+    {
+     "slug": "wizard",
+     "name": "Волшебник"
+    },
+    {
+     "slug": "arcane",
+     "name": "Мистический"
+    },
+    {
+     "slug": "detection",
+     "name": "Обнаружение"
+    },
+    {
+     "slug": "oracle",
+     "name": "Оракул"
+    },
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Вы шестым чувством ощущаете присутствие магии поблизости. Вы способны определять присутствие магических аур, как если бы всегда использовали обнаружение магии 1 круга. Вы способны обнаруживать магию только в своём поле зрения. При Поиске вы получаете преимущества обнаружения магии 3 круга для всего, что видите (помимо обычных преимуществ Поиска). Вы можете активировать и подавлять магическое чутьё в качестве свободного действия в начале или в конце своего хода.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/179\" href=\"https://pf2.ru/archetypes/lich\">Lich</a>"
+   },
+   "url": "https://pf2.ru/feats/magic%20sense",
+   "source": "Основная книга игрока"
+  },
+  "Terraforming Trickery": {
+   "name": "Меняющий землю трюк",
+   "traits": [
+    {
+     "slug": "earth",
+     "name": "Земля"
+    },
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Вы знаете, как преобразить окружающую местность, воспользовавшись переменчивостью сил вашей крови. Вам становится доступен следующий эффект магии крови.\n<br>\n<b>Магия крови — Меняющий землю трюк:</b> либо каждая клетка рядом с вами становится пересечённой местностью, либо каждая клетка рядом с вами перестаёт быть пересечённой местностью.\nЭффект не влияет на сильно пересечённую местность и не избавляет опасную местность от наносящих урон эффектов.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/terraforming%20trickery",
+   "source": "Основная книга игрока 2"
+  },
+  "Blood Ascendancy": {
+   "name": "Возвышение крови",
+   "traits": [
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Когда вы должны применить эффект магии крови за счёт Пробуждения крови, вы можете вместо этого применить два различных эффекта магии крови (из числа вам известных). Правила действия эффектов аналогичны Пробуждению крови. У этих эффектов могут быть разные цели.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6089\" href=\"https://pf2.ru/feats/blood rising\">Пробуждение крови</a>",
+   "prereqText": "Пробуждение крови",
+   "fields": {},
+   "url": "https://pf2.ru/feats/blood%20ascendancy",
+   "source": "Основная книга игрока 2"
+  },
+  "Interweave Dispel": {
+   "name": "Вплетённое рассеивание",
+   "traits": [
+    {
+     "slug": "spellshape",
+     "name": "Метамагия"
+    },
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Вы вплетаете рассеивающую энергию в заклинание. Если вашим следующим действием будет <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">Сотворение заклинания</a> с одним враждебным существом в качестве цели и вы либо успешно пройдёте проверку атаки заклинанием, либо цель провалит испытание против заклинания, вы можете сотворить <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1493\" href=\"https://pf2.ru/spells/dispel magic\">рассеивание магии</a> на эту цель в качестве свободного действия. При этом вы расходуете ячейку заклинания согласно обычным правилам и выбираете в качестве цели один из действующих на противника эффектов заклинаний.",
+   "prereqHtml": "в вашем репертуаре заклинаний есть  <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1493\" href=\"https://pf2.ru/spells/dispel magic\">Рассеивание магии</a>",
+   "prereqText": "в вашем репертуаре заклинаний есть Рассеивание магии",
+   "fields": {},
+   "url": "https://pf2.ru/feats/interweave%20dispel",
+   "source": "Основная книга игрока 2"
+  },
+  "Reflect Harm": {
+   "name": "Перенаправление урона",
+   "traits": [
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Вы можете закутаться в собственную магию, словно в плащ, чтобы те, кто дерзнёт нацелить на вас заклинания, разделили вашу участь. Вам становится доступен следующий эффект магии крови.\n<br>\n<b>Магия крови — Перенаправление урона:</b> благодаря вашей крови те, кто вредит вам, получают урон в ответ. Впервые получив урон от заклинания до начала вашего следующего хода, совершите проверку атаки заклинанием против существа, сотворившего спровоцировавшее заклинание. При попадании существо получает столько же урона того же типа, что и вы (при критическом попадании существо получает двойной урон).",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/reflect%20harm",
+   "source": "Основная книга игрока 2"
+  },
+  "Spell Shroud": {
+   "name": "Покров заклинания",
+   "traits": [
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "spellshape",
+     "name": "Метамагия"
+    },
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Ваше заклинание обволакивает вас клубами тумана. Если вашим следующим действием будет <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">Сотворение заклинания</a>, целью которого являетесь вы сами, вы окружаете себя 15-футовой эманацией плотного магического тумана до начала вашего следующего хода. <br>\nВсе существа в тумане становятся <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/62\" href=\"https://pf2.ru/conditions/concealed\">плохо видимыми</a>, а все существа вне тумана становятся плохо видимыми для тех, кто в тумане.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/spell%20shroud",
+   "source": "Основная книга игрока 2"
+  },
+  "Effortless Concentration": {
+   "name": "Непринуждённая концентрация",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    },
+    {
+     "slug": "witch",
+     "name": "Ведьма"
+    },
+    {
+     "slug": "wizard",
+     "name": "Волшебник"
+    },
+    {
+     "slug": "druid",
+     "name": "Друид"
+    },
+    {
+     "slug": "necromancer",
+     "name": "Некромант"
+    },
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Вы поддерживаете свои активные заклинания почти не задумываясь. Вы немедленно получаете эффекты действия <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддержание</a> для одного из ваших активных заклинаний некроманта.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Условие": "начинается ваш ход"
+   },
+   "url": "https://pf2.ru/feats/effortless%20concentration",
+   "source": "Основная книга игрока"
+  },
+  "Greater Mental Evolution": {
+   "name": "Улучшенная эволюция разума",
+   "traits": [
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Вы существенно расширяете свой репертуар благодаря глубокой связи вашего наследия с энергиями разума. Вы добавляете в свой репертуар заклинаний по одному заклинанию для каждого доступного вам круга.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6094\" href=\"https://pf2.ru/feats/arcane evolution\">Мистическая эволюция</a> или <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6096\" href=\"https://pf2.ru/feats/occult evolution\">Оккультная эволюция</a>",
+   "prereqText": "Мистическая эволюция или Оккультная эволюция",
+   "fields": {},
+   "url": "https://pf2.ru/feats/greater%20mental%20evolution",
+   "source": "Основная книга игрока 2"
+  },
+  "Greater Vital Evolution": {
+   "name": "Улучшенная эволюция тела",
+   "traits": [
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Жизненная энергия в вас бьёт ключом, выплёскиваясь наружу. Два раза в день вы можете сотворить заклинание, даже если уже израсходовали все ячейки соответствующего круга. Два заклинания, сотворённых с помощью этой черты, должны быть разных кругов.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6097\" href=\"https://pf2.ru/feats/primal evolution\">Первобытная эволюция</a> или <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6095\" href=\"https://pf2.ru/feats/divine evolution\">Сакральная эволюция</a>",
+   "prereqText": "Первобытная эволюция или Сакральная эволюция",
+   "fields": {},
+   "url": "https://pf2.ru/feats/greater%20vital%20evolution",
+   "source": "Основная книга игрока 2"
+  },
+  "Scintillating Spell": {
+   "name": "Блистающее заклинание",
+   "traits": [
+    {
+     "slug": "wizard",
+     "name": "Волшебник"
+    },
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "spellshape",
+     "name": "Метамагия"
+    },
+    {
+     "slug": "light",
+     "name": "Свет"
+    },
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Ваши заклинания чаруют яркой игрой цвета и света. Если вашим следующим действием будет Сотворение заклинания без длительности и дескриптора «тьма», которое требует от существ пройти испытание Реакции, это заклинание, помимо прочих своих эффектов, взрывается блистающей вспышкой. Каждое существо, провалившее испытание Реакции против заклинания, получает растерянность на 1 раунд (либо слепоту на 1 раунд при критическом провале).",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Архетип": "<i>Wellspring Mage</i>"
+   },
+   "url": "https://pf2.ru/feats/scintillating%20spell",
+   "source": "Основная книга игрока"
+  },
+  "Echoing Spell": {
+   "name": "Эхо заклинания",
+   "traits": [
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "spellshape",
+     "name": "Метамагия"
+    },
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Вы точно соединяете компоненты своего заклинания, тем самым создавая резонанс, который дублирует эффекты заклинания. Если вашим следующим действием будет <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">Сотворение заклинания</a> 4 круга или ниже без длительности, его энергия отражается эхом. Вы можете повторно сотворить это заклинание до конца вашего следующего хода без затрат ячеек.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/348\" href=\"https://pf2.ru/archetypes/time mage\">Хрономант</a>"
+   },
+   "url": "https://pf2.ru/feats/echoing%20spell",
+   "source": "Основная книга игрока 2"
+  },
+  "Greater Crossblooded Evolution": {
+   "name": "Улучшенная гибридная эволюция",
+   "traits": [
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "В вашей крови смешались самые разные силы. Выберите до трёх дарованных заклинаний от второго наследия. Добавьте эти заклинания в свой репертуар, повысив до наивысшего круга заклинаний, которые вы можете творить, или до наивысшего круга, до которого их возможно повысить (если он ниже, чем наивысший из тех, которые вы можете творить). Вы можете творить эти заклинания так, как если бы они были той же традиции, что и ваше основное наследие.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6105\" href=\"https://pf2.ru/feats/crossblooded evolution\">Гибридная эволюция</a>",
+   "prereqText": "Гибридная эволюция",
+   "fields": {},
+   "url": "https://pf2.ru/feats/greater%20crossblooded%20evolution",
+   "source": "Основная книга игрока 2"
+  },
+  "Bloodline Conduit": {
+   "name": "Проводник наследия",
+   "traits": [
+    {
+     "slug": "spellshape",
+     "name": "Метамагия"
+    },
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Ваши врождённые магические способности позволяют использовать окружающую магию, чтобы питать свои заклинания. Если вашим следующим действием будет <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">Сотворение заклинания</a> 5 круга или ниже без длительности, вы не расходуете ячейку заклинания при его сотворении.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Частота": "1 в минута"
+   },
+   "url": "https://pf2.ru/feats/bloodline%20conduit",
+   "source": "Основная книга игрока 2"
+  },
+  "Bloodline Mutation": {
+   "name": "Наследная мутация",
+   "traits": [
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Вы навсегда мутируете, становясь похожим на существ, связанных с вашим наследием. Вы получаете дескриптор или дескрипторы соответствующих типов существ (<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/523\" href=\"https://pf2.ru/traits/aberration\">«аберрация»</a> для противоестественного наследия, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/530\" href=\"https://pf2.ru/traits/angel\">«ангел»</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/551\" href=\"https://pf2.ru/traits/celestial\">«небожитель»</a> для ангельского, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/573\" href=\"https://pf2.ru/traits/demon\">«демон»</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/600\" href=\"https://pf2.ru/traits/fiend\">«бестия»</a> для демонического и так далее). Вы получаете сумеречное зрение или ночное зрение, если оно характерно для существ с такими дескрипторами. Выберите одно из следующего.\n<ul>\n<li>Если существа, связанные с вашим наследием, способны летать, вы получаете скорость полёта, равную вашей наземной скорости. </li>\n<li>\nЕсли существа, связанные с вашим наследием, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/533\" href=\"https://pf2.ru/traits/aquatic\">подводные</a> или амфибии, вы становитесь <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/529\" href=\"https://pf2.ru/traits/amphibious\">амфибией</a>, можете дышать под водой и в воздухе и получаете скорость <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2381\" href=\"https://pf2.ru/actions/swim\">Плавания</a>, равную вашей наземной скорости. </li>\n<li>\nЕсли существа, связанные с вашим наследием, обладают устойчивостью или невосприимчивостью к <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/697\" href=\"https://pf2.ru/traits/sonic\">звуку</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/524\" href=\"https://pf2.ru/traits/acid\">кислоте</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/604\" href=\"https://pf2.ru/traits/fire\">огню</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/555\" href=\"https://pf2.ru/traits/cold\">холоду</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/586\" href=\"https://pf2.ru/traits/electricity\">электричеству</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/510\" href=\"https://pf2.ru/traits/void\">пустоте</a>, выберите тип энергии, к которому ваше наследие невосприимчиво или устойчиво, и получите устойчивость 20 к нему. </li>\n</ul>",
+   "prereqHtml": "[[sorcererbloodline/|наследие]], основанное на типе существа",
+   "prereqText": "[[sorcererbloodline/|наследие]], основанное на типе существа",
+   "fields": {},
+   "url": "https://pf2.ru/feats/bloodline%20mutation",
+   "source": "Основная книга игрока 2"
+  },
+  "Bloodline Perfection": {
+   "name": "Идеальное наследие",
+   "traits": [
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Вы повелеваете величайшими силами своего наследия и магической традиции. Вы получаете дополнительную ячейку заклинания 10 круга.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/bloodline%20perfection",
+   "source": "Основная книга игрока 2"
+  },
+  "Spellshape Mastery": {
+   "name": "Мастер метамагии",
+   "traits": [
+    {
+     "slug": "wizard",
+     "name": "Волшебник"
+    },
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Изменение ваших заклинаний более не требует дополнительных затрат времени. Вы можете использовать одиночные действия с дескриптором «метамагия» как свободные действия.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/spellshape%20mastery",
+   "source": "Основная книга игрока"
+  }
+ },
+ "options": {
+  "Aberrant": {
+   "name": "Противоестественное",
+   "html": "Вы слышите чей-то зов, древний и непостижимый, из-под земли или из тьмы, что простирается за звёздами.\n<h2 class=\"h2-header\">Традиция</h2>\n<p class=\"subclass-feature-description\">оккультная.</p>\n<h2 class=\"h2-header\">Навыки наследия</h2>\n<p class=\"subclass-feature-description\">Запугивание, Оккультизм.</p>\n<h2 class=\"h2-header\">Дарованные заклинания</h2>\n<p class=\"subclass-feature-description\">фокус: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1482\" href=\"https://pf2.ru/spells/daze\">ступор</a>, 1 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1632\" href=\"https://pf2.ru/spells/phantom pain\">фантомная боль</a>, 2 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1691\" href=\"https://pf2.ru/spells/stupefy\">ошеломление</a>, 3 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1736\" href=\"https://pf2.ru/spells/vampiric feast\">касание вампира</a>, 4 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1471\" href=\"https://pf2.ru/spells/confusion\">замешательство</a>, 5 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1676\" href=\"https://pf2.ru/spells/slither\">ползучие гады</a>, 6 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1614\" href=\"https://pf2.ru/spells/never mind\">слабоумие</a>, 7 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1754\" href=\"https://pf2.ru/spells/warp mind\">искажение разума</a>, 8 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1730\" href=\"https://pf2.ru/spells/uncontrollable dance\">безудержная пляска</a>, 9 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1731\" href=\"https://pf2.ru/spells/unfathomable song\">непостижимая песнь</a>.</p>\n<h2 class=\"h2-header\">Заклинания наследия</h2>\n<p class=\"subclass-feature-description\">начальное: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2090\" href=\"https://pf2.ru/spells/tentacular limbs\">руки-щупальца</a>, продвинутое: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2091\" href=\"https://pf2.ru/spells/aberrant whispers\">противоестественный шёпот</a>, великое: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2092\" href=\"https://pf2.ru/spells/unusual anatomy\">неестественная анатомия</a>.</p>\n<h2 class=\"h2-header\">Магия крови — Зловещий покров</h2>\n<p class=\"subclass-feature-description\">Ваш разум подёргивает зловещей пеленой. Выберите эффект: одна цель получает штраф состояния –1 к испытаниям Воли на 1 раунд или вы получаете бонус состояния +2 к испытаниям Воли на 1 раунд. </p>",
+   "url": "https://pf2.ruhttps://pf2.ru/sorcererbloodlines/aberrant"
+  },
+  "Aesir": {
+   "name": "Ас",
+   "html": "Один из ваших предков был отмечен асом, и теперь звон стали о сталь и бесконечный зов битвы эхом отдаются в вашей крови.\n<h2 class=\"h2-header\">Традиция</h2>\nСакральная.\n<h2 class=\"h2-header\">Навыки наследия</h2>\nЗапугивание, Религия.\n<h2 class=\"h2-header\">Чародейские дары</h2>\n<b>Фокус:</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1671\" href=\"https://pf2.ru/spells/shield\">щит</a>, <b>1 круг</b> — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1611\" href=\"https://pf2.ru/spells/mystic armor\">магический доспех</a>, <b>2 круг</b> — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1687\" href=\"https://pf2.ru/spells/spiritual armament\">призрачное оружие</a>, <b>3 круг</b> — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1555\" href=\"https://pf2.ru/spells/heroism\">героизм</a>, <b>4 круг</b> — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2024\" href=\"https://pf2.ru/spells/seal fate\">приговор судьбы</a>, <b>5 круг</b> — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1578\" href=\"https://pf2.ru/spells/invoke spirits\">воззвание к духам</a>, <b>6 круг</b> — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1968\" href=\"https://pf2.ru/spells/blinding fury\">слепящая ярость</a>, <b>7 круг</b> — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1519\" href=\"https://pf2.ru/spells/execute\">казнь</a>, <b>8 круг</b> — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2029\" href=\"https://pf2.ru/spells/spirit song\">песнь духа</a>, <b>9 круг</b> — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1596\" href=\"https://pf2.ru/spells/massacre\">расправа</a>.\n<h2 class=\"h2-header\">Заклинания наследияя</h2>\n<b>Начальное:</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2490\" href=\"https://pf2.ru/spells/barbed spear\">зазубренное копьё</a>, <b>Продвинутое</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2491\" href=\"https://pf2.ru/spells/wings of the valkyrie\">крылья валькирии</a>, <b>Великое</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2492\" href=\"https://pf2.ru/spells/let not the fallen rest\">да не обретут павшие покой</a>.\n<h2 class=\"h2-header\">Магия крови — Призыв бури</h2>\nВы обрушиваете удар молнии, чтобы нанести урон врагу или зарядить себя энергией. Либо вы получаете бонус состояния +2 к испытаниям Реакции на 1 раунд, либо цель получает 1 урон электричеством за круг заклинания (если заклинание уже наносит начальный урон электричеством, объедините этот урон с начальным уроном заклинания перед определением уязвимостей и устойчивостей).",
+   "url": "https://pf2.ruhttps://pf2.ru/sorcererbloodlines/aesir"
+  },
+  "Angelic": {
+   "name": "Ангельское",
+   "html": "Один из ваших предков был небожителем или своим благочестием заслужил благословение для всех своих потомков.\n<h2 class=\"h2-header\">Традиция</h2>\n<p class=\"subclass-feature-description\">сакральная.</p>\n<h2 class=\"h2-header\">Навыки наследия</h2>\n<p class=\"subclass-feature-description\">Дипломатия, Религия.</p>\n<h2 class=\"h2-header\">Дарованные заклинания</h2>\n<p class=\"subclass-feature-description\">фокус: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1585\" href=\"https://pf2.ru/spells/light\">свет</a>, 1 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1554\" href=\"https://pf2.ru/spells/heal\">излечение</a>, 2 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1687\" href=\"https://pf2.ru/spells/spiritual armament\">призрачное оружие</a>, 3 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1557\" href=\"https://pf2.ru/spells/holy light\">священный свет</a>, 4 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1499\" href=\"https://pf2.ru/spells/divine wrath\">божественный гнев</a>, 5 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1496\" href=\"https://pf2.ru/spells/divine immolation\">божественное испепеление</a>, 6 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1452\" href=\"https://pf2.ru/spells/blessed boundary\">благословенный предел</a>, 7 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1495\" href=\"https://pf2.ru/spells/divine decree\">божественное повеление</a>, 8 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1607\" href=\"https://pf2.ru/spells/moment of renewal\">момент обновления</a>, 9 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1537\" href=\"https://pf2.ru/spells/foresight\">предвидение</a>.</p>\n<h2 class=\"h2-header\">Заклинания наследия</h2>\n<p class=\"subclass-feature-description\">начальное: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2093\" href=\"https://pf2.ru/spells/angelic halo\">ангельское сияние</a>, продвинутое: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2094\" href=\"https://pf2.ru/spells/angelic wings\">ангельские крылья</a>, великое: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2095\" href=\"https://pf2.ru/spells/celestial brand\">небесное клеймо</a>.</p>\n<h2 class=\"h2-header\">Магия крови — Божественная аура</h2>\n<p class=\"subclass-feature-description\">Вы излучаете тёплую ауру, которая защищает вас или одну цель, даруя бонус состояния +1 к испытаниям на 1 раунд.</p>",
+   "url": "https://pf2.ruhttps://pf2.ru/sorcererbloodlines/angelic"
+  },
+  "Demonic": {
+   "name": "Демоническое",
+   "html": "Демоны оскверняют всё, к чему прикасаются. Один из ваших предков поддался искушению, и вы несёте тяжесть его грехов.\n<h2 class=\"h2-header\">Традиция</h2>\n<p class=\"subclass-feature-description\">сакральная.</p>\n<h2 class=\"h2-header\">Навыки наследия</h2>\n<p class=\"subclass-feature-description\">Запугивание, Религия.</p>\n<h2 class=\"h2-header\">Дарованные заклинания</h2>\n<p class=\"subclass-feature-description\">фокус: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1461\" href=\"https://pf2.ru/spells/caustic blast\">всплеск кислоты</a>, 1 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1524\" href=\"https://pf2.ru/spells/fear\">ужас</a>, 2 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1514\" href=\"https://pf2.ru/spells/enlarge\">увеличение</a>, 3 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1677\" href=\"https://pf2.ru/spells/slow\">замедление</a>, 4 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1499\" href=\"https://pf2.ru/spells/divine wrath\">божественный гнев</a>, 5 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1969\" href=\"https://pf2.ru/spells/blister\">нарыв</a>, 6 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1492\" href=\"https://pf2.ru/spells/disintegrate\">дезинтеграция</a>, 7 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1495\" href=\"https://pf2.ru/spells/divine decree\">божественное повеление</a>, 8 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1459\" href=\"https://pf2.ru/spells/canticle of everlasting grief\">песнь вечной скорби</a>, 9 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1572\" href=\"https://pf2.ru/spells/implosion\">схлопывание</a>.</p>\n<h2 class=\"h2-header\">Заклинания наследия</h2>\n<p class=\"subclass-feature-description\">начальное: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2096\" href=\"https://pf2.ru/spells/glutton's jaws\">челюсти чревоугодника</a>, продвинутое: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2097\" href=\"https://pf2.ru/spells/swamp of sloth\">болото лени</a>, великое: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2098\" href=\"https://pf2.ru/spells/chthonian wrath\">хтонический гнев</a>.</p>\n<h2 class=\"h2-header\">Магия крови — Греховная порча</h2>\n<p class=\"subclass-feature-description\">Вы наводняете разум цели видениями её самых тёмных желаний. Выберите эффект: либо цель получает штраф состояния –1 к КБ на 1 раунд, либо вы получаете бонус состояния +2 к проверкам Запугивания на 1 раунд.</p>",
+   "url": "https://pf2.ruhttps://pf2.ru/sorcererbloodlines/demonic"
+  },
+  "Diabolic": {
+   "name": "Дьявольское",
+   "html": "Дьяволы — велеречивые служители зла, и один из ваших предков связался с тьмой или по неосторожности заключил с ними сделку.\n<h2 class=\"h2-header\">Традиция</h2>\n<p class=\"subclass-feature-description\">сакральная.</p>\n<h2 class=\"h2-header\">Навыки наследия</h2>\n<p class=\"subclass-feature-description\">Обман, Религия.</p>\n<h2 class=\"h2-header\">Дарованные заклинания</h2>\n<p class=\"subclass-feature-description\">фокус: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1565\" href=\"https://pf2.ru/spells/ignition\">поджигание</a>, 1 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1463\" href=\"https://pf2.ru/spells/charm\">приворот</a>, 2 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1533\" href=\"https://pf2.ru/spells/floating flame\">парящее пламя</a>, 3 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1516\" href=\"https://pf2.ru/spells/enthrall\">захватывающая речь</a>, 4 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1693\" href=\"https://pf2.ru/spells/suggestion\">внушение</a>, 5 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1757\" href=\"https://pf2.ru/spells/wave of despair\">сокрушительное отчаяние</a>, 6 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1727\" href=\"https://pf2.ru/spells/truesight\">истинное зрение</a>, 7 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1495\" href=\"https://pf2.ru/spells/divine decree\">божественное повеление</a>, 8 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1497\" href=\"https://pf2.ru/spells/divine inspiration\">божественное вдохновение</a>, 9 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1521\" href=\"https://pf2.ru/spells/falling stars\">метеориты</a>.</p>\n<h2 class=\"h2-header\">Заклинания наследия</h2>\n<p class=\"subclass-feature-description\">начальное: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2099\" href=\"https://pf2.ru/spells/diabolic edict\">дьявольский эдикт</a>, продвинутое: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2100\" href=\"https://pf2.ru/spells/embrace the pit\">объятия преисподней</a>, великое: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2101\" href=\"https://pf2.ru/spells/hellfire plume\">столп пламени преисподней</a>.</p>\n<h2 class=\"h2-header\">Магия крови — Язык пламени</h2>\n<p class=\"subclass-feature-description\">Ваш язык пропитывается пламенем Преисподней. Вы можете обрушить его гнев на врагов, а можете проглотить, чтобы сделать убедительнее свою ложь. Выберите эффект: либо цель получает 1 урон огнём за каждый\nкруг заклинания (если заклинание уже наносит урон огнём, суммируйте этот урон с начальным уроном заклинания перед применением уязвимостей и устойчивостей), либо вы получаете бонус состояния +2 к проверкам Обмана на 1 раунд.\n</p>",
+   "url": "https://pf2.ruhttps://pf2.ru/sorcererbloodlines/diabolic"
+  },
+  "Draconic": {
+   "name": "Драконье",
+   "html": "В ваших жилах струится кровь драконов. Эти могучие создания славятся не только мощью, но и могущественной магией.\n<h2 class=\"h2-header\">Традиция</h2>\nразличные (см. «Драконьи идеалы» далее).\n<h2 class=\"h2-header\">Навыки наследия</h2>\nЗапугивание и один другой навык (см. «Драконьи идеалы»).\n<h2 class=\"h2-header\">Дарованные заклинания</h2>\nфокус: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1671\" href=\"https://pf2.ru/spells/shield\">щит</a>, 1 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1524\" href=\"https://pf2.ru/spells/fear\">ужас</a>, 2 круг: см. «Драконьи идеалы», 3 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1553\" href=\"https://pf2.ru/spells/haste\">ускорение</a>, 4 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1534\" href=\"https://pf2.ru/spells/fly\">полёт</a>, 5 круг: см. «Драконьи идеалы», 6 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1502\" href=\"https://pf2.ru/spells/dragon form\">форма дракона</a> (в соответствии с вашим драконьим идеалом), 7 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1595\" href=\"https://pf2.ru/spells/mask of terror\">маска ужаса</a>, 8 круг: см. «Драконьи идеалы», 9 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1621\" href=\"https://pf2.ru/spells/overwhelming presence\">ошеломительное присутствие</a>.\n<h2 class=\"h2-header\">Заклинания наследия</h2>\nначальное: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2102\" href=\"https://pf2.ru/spells/flurry of claws\">раздирающие когти</a>, продвинутое: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2103\" href=\"https://pf2.ru/spells/dragon breath\">драконье дыхание</a>, великое: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2104\" href=\"https://pf2.ru/spells/dragon wings\">драконьи крылья</a>.\n<h2 class=\"h2-header\">Магия крови — Чешуя</h2>\nВы или одна цель ненадолго покрываетесь чешуёй, получая бонус состояния +1 к КБ на 1 раунд.\n<h5 class=\"h5-header\">Драконьи идеалы  </h5>\nНа 1 уровне вы выбираете, к какой традиции принадлежал дракон, повлиявший на ваше наследие. Этот выбор нельзя изменить впоследствии, и он влияет на ваши особенности наследия и дарованные заклинания.\n<table class=\"inner\">\n<tbody>\n<tr>\n<th>Драконий идеал</th>\n<th>Традиция</th>\n<th>Навык наследия</th>\n<th>Дарованные заклинания</th>\n</tr>\n<tr>\n<td>мистический</td>\n<td>мистическая</td>\n<td>Мистицизм</td>\n<td>2 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1450\" href=\"https://pf2.ru/spells/blazing bolt\">всполох пламени</a>; 5 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1692\" href=\"https://pf2.ru/spells/subconscious suggestion\">подсознательное внушение</a>; 8 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1644\" href=\"https://pf2.ru/spells/quandary\">головоломка</a></td>\n</tr>\n<tr>\n<td>сакральный</td>\n<td>сакральная</td>\n<td>Религия</td>\n<td>2 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1445\" href=\"https://pf2.ru/spells/augury\">гадание</a>; 5 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1496\" href=\"https://pf2.ru/spells/divine immolation\">божественное испепеление</a>; 8 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1497\" href=\"https://pf2.ru/spells/divine inspiration\">божественное вдохновение</a></td>\n</tr>\n<tr>\n<td>оккультный</td>\n<td>оккультная</td>\n<td>Оккультизм</td>\n<td>2 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1454\" href=\"https://pf2.ru/spells/blood vendetta\">кровавая месть</a>; 5 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1676\" href=\"https://pf2.ru/spells/slither\">ползучие гады</a>; 8 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1734\" href=\"https://pf2.ru/spells/unrelenting observation\">неусыпное наблюдение</a></td>\n</tr>\n<tr>\n<td>первобытный</td>\n<td>первобытная</td>\n<td>Природа</td>\n<td>2 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1670\" href=\"https://pf2.ru/spells/shatter\">разбивающий звук</a>; 5 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1559\" href=\"https://pf2.ru/spells/howling blizzard\">воющая вьюга</a>; 8 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1507\" href=\"https://pf2.ru/spells/earthquake\">землетрясение</a></td>\n</tr>\n</tbody>\n</table>\n<h3 class=\"h3-header\">ОСОБЫЕ ДРАКОНЬИ ИДЕАЛЫ </h3>\nЕсли вы хотите выбрать драконьим идеалом какой-то конкретный тип дракона, а не общую категорию, обсудите это с вашим ведущим — в таком случае вам, вероятно, следует заменить дарованные заклинания, указанные для драконьего идеала, заклинаниями соответствующего круга, указанными для драконов-заклинателей (они перечислены в «Основном бестиарии», во врезке рядом с описанием выбранного вами типа дракона). Ниже представлены варианты, соответствующие этим врезкам. Кроме того, тип урона от ваших фокальных заклинаний раздирающие когти и драконье дыхание также может измениться на соответствующий избранному дракону (звёздочкой обозначены типы урона, совпадающие с обычными для традиции).\n <details>\n<summary>ОСОБЫЕ ДРАКОНЬИ ИДЕАЛЫ.</summary>\n<table class=\"inner\">\n<tbody>\n<tr>\n<th>Вид дракона</th>\n<th>Традиция</th>\n<th>Навык наследия</th>\n<th>Чародейский дар</th>\n</tr>\n<tr>\n<td>Адамантиновый</td>\n<td>Первобытная</td>\n<td>Природа</td>\n<td><b>2 круг</b> — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1670\" href=\"https://pf2.ru/spells/shatter\">разбивающий звук</a>; <b>5 круг</b> — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1571\" href=\"https://pf2.ru/spells/impaling spike\">пронзающий шип</a>; <b>8 круг</b> — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1507\" href=\"https://pf2.ru/spells/earthquake\">землетрясение</a></td>\n</tr>\n<tr>\n<td>Махинатор</td>\n<td>Оккультная</td>\n<td>Оккультизм</td>\n<td><b>2 круг</b> — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1623\" href=\"https://pf2.ru/spells/paranoia\">паранойя</a>; <b>5 круг</b> — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1710\" href=\"https://pf2.ru/spells/synaptic pulse\">нейронный импульс</a>; <b>8 круг</b> — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1734\" href=\"https://pf2.ru/spells/unrelenting observation\">неусыпное наблюдение</a>\n</td>\n</tr>\n<tr>\n<td>Дьявольский</td>\n<td>Сакральная</td>\n<td>Религия</td>\n<td><b>2 круг</b> — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1454\" href=\"https://pf2.ru/spells/blood vendetta\">кровавая месть</a>; <b>5 круг</b> — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1496\" href=\"https://pf2.ru/spells/divine immolation\">божественное испепеление</a>; <b>8 круг</b> — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1459\" href=\"https://pf2.ru/spells/canticle of everlasting grief\">песнь вечной скорби</a></td>\n</tr>\n<tr>\n<td>Эмпирейский</td>\n<td>Сакральная</td>\n<td>Религия</td>\n<td><b>2 круг</b> — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1669\" href=\"https://pf2.ru/spells/share life\">кровные узы</a>; <b>5 круг</b> — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1456\" href=\"https://pf2.ru/spells/breath of life\">дыхание жизни</a>; <b>8 круг</b> — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1497\" href=\"https://pf2.ru/spells/divine inspiration\">божественное вдохновение</a></td>\n</tr>\n<tr>\n<td>Удачи</td>\n<td>Мистическая</td>\n<td>Мистицизм</td>\n<td><b>2 круг</b> — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1577\" href=\"https://pf2.ru/spells/invisibility\">невидимость</a>; <b>5 круг</b> — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1559\" href=\"https://pf2.ru/spells/howling blizzard\">воющая вьюга</a>; <b>8 круг</b> — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1730\" href=\"https://pf2.ru/spells/uncontrollable dance\">безудержная пляска</a>\n</td>\n</tr>\n<tr>\n<td>Рогатый</td>\n<td>Первобытная</td>\n<td>Природа</td>\n<td><b>2 круг</b> — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1618\" href=\"https://pf2.ru/spells/one with plants\">слияние с растениями</a>; <b>5 круг</b> — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1722\" href=\"https://pf2.ru/spells/toxic cloud\">токсичное облако</a>; <b>8 круг</b> — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1484\" href=\"https://pf2.ru/spells/desiccate\">жуткое иссушение</a></td>\n</tr>\n<tr>\n<td>Миражный</td>\n<td>Мистическая</td>\n<td>Мистицизм</td>\n<td><b>2 круг</b> — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1663\" href=\"https://pf2.ru/spells/see the unseen\">видение невидимого</a>; <b>5 круг</b> — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1551\" href=\"https://pf2.ru/spells/hallucination\">галлюцинация</a>; <b>8 круг</b> — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1490\" href=\"https://pf2.ru/spells/disappearance\">исчезновение</a></td>\n</tr>\n<tr>\n<td>Судьбы</td>\n<td>Оккультная</td>\n<td>Оккультизм</td>\n<td><b>2 круг</b> — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1690\" href=\"https://pf2.ru/spells/status\">состояние</a>; <b>5 круг</b> — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1757\" href=\"https://pf2.ru/spells/wave of despair\">сокрушительное отчаяние</a>; <b>8 круг</b> — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1644\" href=\"https://pf2.ru/spells/quandary\">головоломка</a></td>\n</tr>\n</tbody>\n</table>\n</details>\n<!--\n<h2 class=\"h2-header\">Related Bloodlines</h2>\n<b>Источник:</b>  <i>The Mwangi Expanse</i>Because the  <i>Wyrmblessed</i> and draconic bloodlines have similar origins, they count the same as each other for the purposes of prerequisites and access requirements. -->",
+   "url": "https://pf2.ruhttps://pf2.ru/sorcererbloodlines/draconic"
+  },
+  "Elemental": {
+   "name": "Стихийное",
+   "html": "Влияние стихий наполнило вашу кровь первобытной мощью.  <br>\nВаши дарованные заклинания и тип урона, наносимого магией крови, зависят от стихии, повлиявшей на ваше наследие.\n<h2 class=\"h2-header\">Традиция</h2>\n<p class=\"subclass-feature-description\">первобытная.</p>\n<h2 class=\"h2-header\">Навыки наследия</h2>\n<p class=\"subclass-feature-description\">Запугивание, Природа.</p>\n<h2 class=\"h2-header\">Дарованные заклинания</h2>\n<p class=\"subclass-feature-description\">фокус: см. «Влияние стихий», 1 круг: см. «Влияние стихий», 2 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1651\" href=\"https://pf2.ru/spells/resist energy\">устойчивость к энергии</a>, 3 круг: см. «Влияние стихий», 4 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1732\" href=\"https://pf2.ru/spells/unfettered movement\">свобода движений</a>, 5 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1510\" href=\"https://pf2.ru/spells/elemental form\">форма элементаля</a> (elemental influence only), 6 круг: см. «Влияние стихий», 7 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1512\" href=\"https://pf2.ru/spells/energy aegis\">энергетическая защита</a>, 8 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1507\" href=\"https://pf2.ru/spells/earthquake\">землетрясение</a>, 9 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1759\" href=\"https://pf2.ru/spells/wrathful storm\">буря гнева</a>.</p>\n<h2 class=\"h2-header\">Заклинания наследия</h2>\n<p class=\"subclass-feature-description\">начальное: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2105\" href=\"https://pf2.ru/spells/elemental toss\">стихийный бросок</a>, продвинутое: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2106\" href=\"https://pf2.ru/spells/elemental motion\">стихийное движение</a>, великое: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2107\" href=\"https://pf2.ru/spells/elemental blast\">стихийный взрыв</a>.</p>\n<h2 class=\"h2-header\">Магия крови — Стихийная ярость</h2>\n<p class=\"subclass-feature-description\">Вокруг вас сгущается энергия стихий, подпитывающая вашу магию. Выберите эффект: либо вы получаете бонус состояния +2 к проверкам Запугивания на 1 раунд, либо цель получает 1 урон за каждый круг заклинания; тип урона зависит от повлиявшей на вас стихии. Если заклинание уже наносит урон этого типа, суммируйте этот урон с начальным уроном заклинания перед применением уязвимостей и устойчивостей. </p>\n<h2 class=\"h2-header\">Влияние стихий</h2>\nНа 1 уровне вы выбираете, какая именно стихия повлияла на ваше наследие: вода, воздух, дерево, земля, металл или огонь.\n<table class=\"inner\">\n<tbody>\n<tr>\n<td><b>Стихия</b></td>\n<td><b>Дарованные заклинания</b> </td>\n<td><b>Урон магии крови</b></td>\n</tr>\n<tr>\n<td>Воздух</td>\n<td>фокус: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1994\" href=\"https://pf2.ru/spells/gale blast\">штормовой порыв</a>; 1 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1711\" href=\"https://pf2.ru/spells/tailwind\">попутный ветер</a>; 3 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1753\" href=\"https://pf2.ru/spells/wall of wind\">стена ветра</a>; 6 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1462\" href=\"https://pf2.ru/spells/chain lightning\">цепь молний</a></td>\n<td>режущий</td>\n</tr>\n<tr>\n<td>Земля</td>\n<td>фокус: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2021\" href=\"https://pf2.ru/spells/scatter scree\">камнепад</a>; 1 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1642\" href=\"https://pf2.ru/spells/pummeling rubble\">град обломков</a>; 3 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1506\" href=\"https://pf2.ru/spells/earthbind\">приземление</a>; 6 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1628\" href=\"https://pf2.ru/spells/petrify\">окаменение</a></td>\n<td>дробящий</td>\n</tr>\n<tr>\n<td>Огонь</td>\n<td>фокус: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1565\" href=\"https://pf2.ru/spells/ignition\">поджигание</a>, 1 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1457\" href=\"https://pf2.ru/spells/breathe fire\">огненное дыхание</a>; 3 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1530\" href=\"https://pf2.ru/spells/fireball\">огненный шар</a>; 6 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1725\" href=\"https://pf2.ru/spells/tree of seasons\">древо времён года</a> (все жёлуди летние)</td>\n<td>fire</td>\n</tr>\n<tr>\n<td>Металл</td>\n<td>фокус <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1509\" href=\"https://pf2.ru/spells/electric arc\">электрическая дуга</a>; 1 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1721\" href=\"https://pf2.ru/spells/thunderstrike\">раскат грома</a>; 3 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1586\" href=\"https://pf2.ru/spells/lightning bolt\">удар молнии</a>; 6 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1462\" href=\"https://pf2.ru/spells/chain lightning\">цепь молний</a></td>\n<td>колющий</td>\n</tr>\n<tr>\n<td>Вода</td>\n<td>фокус: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1539\" href=\"https://pf2.ru/spells/frostbite\">обморожение</a>; 1 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1561\" href=\"https://pf2.ru/spells/hydraulic push\">гидравлический толчок</a>; 3 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1443\" href=\"https://pf2.ru/spells/aqueous orb\">водная сфера</a>; 6 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2023\" href=\"https://pf2.ru/spells/scintillating safeguard\">блистающий заслон</a></td>\n<td>дробящий</td>\n</tr>\n<tr>\n<td>Дерево</td>\n<td>фокус: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1713\" href=\"https://pf2.ru/spells/tangle vine\">опутывающая лиана</a>; 1 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1468\" href=\"https://pf2.ru/spells/cleanse cuisine\">очищение провизии</a>; 3 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1752\" href=\"https://pf2.ru/spells/wall of thorns\">терновая стена</a>; 6 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1714\" href=\"https://pf2.ru/spells/tangling creepers\">опутывающие побеги</a></td>\n<td>дробящий</td>\n</tr>\n</tbody>\n</table>",
+   "url": "https://pf2.ruhttps://pf2.ru/sorcererbloodlines/elemental"
+  },
+  "Fey": {
+   "name": "Наследие фей",
+   "html": "Из-за мимолётной прихоти фей или в результате свидания в залитой лунным светом роще магия Первого мира просочилась в кровь ваших предков.\n<h2 class=\"h2-header\">Традиция</h2>\n<p class=\"subclass-feature-description\">первобытная.</p>\n<h2 class=\"h2-header\">Навыки наследия</h2>\n<p class=\"subclass-feature-description\">Обман, Природа.</p>\n<h2 class=\"h2-header\">Дарованные заклинания</h2>\n<p class=\"subclass-feature-description\">фокус: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1528\" href=\"https://pf2.ru/spells/figment\">вымысел</a>, 1 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1463\" href=\"https://pf2.ru/spells/charm\">приворот</a>, 2 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1583\" href=\"https://pf2.ru/spells/laughing fit\">безудержный смех</a>, 3 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1516\" href=\"https://pf2.ru/spells/enthrall\">захватывающая речь</a>, 4 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1693\" href=\"https://pf2.ru/spells/suggestion\">внушение</a>, 5 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1551\" href=\"https://pf2.ru/spells/hallucination\">галлюцинация</a>, 6 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1605\" href=\"https://pf2.ru/spells/mislead\">обманка</a>, 7 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2040\" href=\"https://pf2.ru/spells/visions of danger\">опасные видения</a>, 8 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1730\" href=\"https://pf2.ru/spells/uncontrollable dance\">безудержная пляска</a>, 9 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1599\" href=\"https://pf2.ru/spells/metamorphosis\">метаморфоза</a>.</p>\n<h2 class=\"h2-header\">Заклинания наследия</h2>\n<p class=\"subclass-feature-description\">начальное: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2108\" href=\"https://pf2.ru/spells/faerie dust\">фейская пыльца</a>, продвинутое: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2109\" href=\"https://pf2.ru/spells/fey disappearance\">фейское исчезновение</a>, великое: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2110\" href=\"https://pf2.ru/spells/fey glamour\">фейский морок</a>.</p>\n<h2 class=\"h2-header\">Магия крови — Ленточный плащ</h2>\n<p class=\"subclass-feature-description\">Вокруг вас порхают разноцветные сказочные ленточки. Выберите эффект: вы получаете бонус состояния +2 к проверкам Исполнения на 1 раунд или становитесь плохо видимы на 1 раунд. Из-за заметности подобную плохую видимость нельзя использовать, чтобы Спрятаться. </p>",
+   "url": "https://pf2.ruhttps://pf2.ru/sorcererbloodlines/fey"
+  },
+  "Hag": {
+   "name": "Наследие карги",
+   "html": "Давным-давно карга наложила проклятие на ваш род, а может, вы — потомок карги или подменыша, а ваши кровь и душа осквернены её магией.\n<h2 class=\"h2-header\">Традиция</h2>\n<p class=\"subclass-feature-description\">оккультная.</p>\n<h2 class=\"h2-header\">Навыки наследия</h2>\n<p class=\"subclass-feature-description\">Обман, Оккультизм.</p>\n<h2 class=\"h2-header\">Дарованные заклинания</h2>\n<p class=\"subclass-feature-description\">фокус: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1482\" href=\"https://pf2.ru/spells/daze\">ступор</a>, 1 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1568\" href=\"https://pf2.ru/spells/illusory disguise\">иллюзорный облик</a>, 2 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1691\" href=\"https://pf2.ru/spells/stupefy\">ошеломление</a>, 3 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1453\" href=\"https://pf2.ru/spells/blindness\">слепота</a>, 4 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1620\" href=\"https://pf2.ru/spells/outcast's curse\">проклятие изгоя</a>, 5 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1593\" href=\"https://pf2.ru/spells/mariner's curse\">проклятие моряка</a>, 6 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1479\" href=\"https://pf2.ru/spells/cursed metamorphosis\">проклятие полиморфа</a>, 7 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1754\" href=\"https://pf2.ru/spells/warp mind\">искажение разума</a>, 8 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1644\" href=\"https://pf2.ru/spells/quandary\">головоломка</a>, 9 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1629\" href=\"https://pf2.ru/spells/phantasmagoria\">фантасмагория</a>.</p>\n<h2 class=\"h2-header\">Заклинания наследия</h2>\n<p class=\"subclass-feature-description\">начальное: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2111\" href=\"https://pf2.ru/spells/jealous hex\">завистливый наговор</a>, продвинутое: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2112\" href=\"https://pf2.ru/spells/horrific visage\">кошмарный облик</a>, великое: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2113\" href=\"https://pf2.ru/spells/you're mine\">теперь ты мой</a>.</p>\n<h2 class=\"h2-header\">Магия крови — Злобное возмездие</h2>\n<p class=\"subclass-feature-description\">Ваши злоба и язвительность принимают физическую форму. Первое существо, которое нанесёт вам урон до конца вашего следующего хода, получает 4 ментального урона за каждый круг заклинания (обычное испытание Воли). Если за это время ни одно существо не наносит вам урона, вы поглощаете свою злобу и в начале вашего следующего хода получаете временные ПЗ в количестве, равном кругу заклинания. Они сохраняются до начала вашего последующего хода. </p>",
+   "url": "https://pf2.ruhttps://pf2.ru/sorcererbloodlines/hag"
+  },
+  "Imperial": {
+   "name": "Наследие древнего рода",
+   "html": "Одним из ваших предков был смертный, сумевший подчинить себе магические силы.\n<h2 class=\"h2-header\">Традиция</h2>\n<p class=\"subclass-feature-description\">мистическая.</p>\n<h2 class=\"h2-header\">Навыки наследия</h2>\n<p class=\"subclass-feature-description\">Мистицизм, Общество.</p>\n<h2 class=\"h2-header\">Дарованные заклинания</h2>\n<p class=\"subclass-feature-description\">фокус: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1485\" href=\"https://pf2.ru/spells/detect magic\">обнаружение магии</a>, 1 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1536\" href=\"https://pf2.ru/spells/force barrage\">силовой залп</a>, 2 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1493\" href=\"https://pf2.ru/spells/dispel magic\">рассеивание магии</a>, 3 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1553\" href=\"https://pf2.ru/spells/haste\">ускорение</a>, 4 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1724\" href=\"https://pf2.ru/spells/translocate\">транслокация</a>, 5 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1661\" href=\"https://pf2.ru/spells/scouting eye\">глаз-разведчик</a>, 6 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1492\" href=\"https://pf2.ru/spells/disintegrate\">дезинтеграция</a>, 7 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1652\" href=\"https://pf2.ru/spells/retrocognition\">ретрокогниция</a>, 8 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1644\" href=\"https://pf2.ru/spells/quandary\">головоломка</a>, 9 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1572\" href=\"https://pf2.ru/spells/implosion\">схлопывание</a>.</p>\n<h2 class=\"h2-header\">Заклинания наследия</h2>\n<p class=\"subclass-feature-description\">начальное: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2114\" href=\"https://pf2.ru/spells/ancestral memories\">память предков</a>, продвинутое: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2115\" href=\"https://pf2.ru/spells/extend blood magic\">длительная магия крови</a>, великое: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2116\" href=\"https://pf2.ru/spells/arcane countermeasure\">мистическое противодействие</a>.</p>\n<h2 class=\"h2-header\">Магия крови — Родовая защита</h2>\n<p class=\"subclass-feature-description\">Каждая клеточка вашего тела излучает сырую магию, которая способна защитить вас от опасностей. Вы получаете бонус состояния +1 к КБ или бонус состояния +1 к испытаниям (на ваш выбор) до начала вашего следующего хода. </p>",
+   "url": "https://pf2.ruhttps://pf2.ru/sorcererbloodlines/imperial"
+  },
+  "Undead": {
+   "name": "Загробное",
+   "html": "К вашей крови примешана энергия нежити. Возможно, кто-то из ваших предков был могущественной нежитью (например, вампир).\n<h2 class=\"h2-header\">Традиция</h2>\n<p class=\"subclass-feature-description\">сакральная.</p>\n<h2 class=\"h2-header\">Навыки наследия</h2>\n<p class=\"subclass-feature-description\">Запугивание, Религия.</p>\n<h2 class=\"h2-header\">Дарованные заклинания</h2>\n<p class=\"subclass-feature-description\">фокус: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1745\" href=\"https://pf2.ru/spells/void warp\">пустотное искажение</a>, 1 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1552\" href=\"https://pf2.ru/spells/harm\">повреждение</a>, 2 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1663\" href=\"https://pf2.ru/spells/see the unseen\">видение невидимого</a>, 3 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1449\" href=\"https://pf2.ru/spells/bind undead\">управление нежитью</a>, 4 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1712\" href=\"https://pf2.ru/spells/talking corpse\">разговор с мёртвым</a>, 5 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1578\" href=\"https://pf2.ru/spells/invoke spirits\">воззвание к духам</a>, 6 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1735\" href=\"https://pf2.ru/spells/vampiric exsanguination\">вампирическое обескровливание</a>, 7 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1519\" href=\"https://pf2.ru/spells/execute\">казнь</a>, 8 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1459\" href=\"https://pf2.ru/spells/canticle of everlasting grief\">песнь вечной скорби</a>, 9 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1747\" href=\"https://pf2.ru/spells/wails of the damned\">вой проклятых</a>.</p>\n<h2 class=\"h2-header\">Заклинания наследия</h2>\n<p class=\"subclass-feature-description\">начальное: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2117\" href=\"https://pf2.ru/spells/undeath's blessing\">мертвенное благословение</a>, продвинутое: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2118\" href=\"https://pf2.ru/spells/drain life\">вытягивание жизни</a>, великое: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2119\" href=\"https://pf2.ru/spells/grasping grave\">могильная хватка</a>.</p>\n<h2 class=\"h2-header\">Магия крови — Краденая жизнь</h2>\n<p class=\"subclass-feature-description\">Вы подчиняете некромантическую энергию, текущую в вашей крови. Выберите эффект: либо вы получаете временные ПЗ в количестве, равном кругу заклинания, до начала вашего следующего хода, либо цель получает 1 урон пустотой за каждый круг заклинания (если заклинание уже наносит урон этого типа, суммируйте этот урон с начальным уроном заклинания перед применением уязвимостей и устойчивостей). </p>",
+   "url": "https://pf2.ruhttps://pf2.ru/sorcererbloodlines/undead"
+  }
+ },
+ "features": {
+  "Bloodline": {
+   "name": "Наследие",
+   "html": "Выберите наследие, определяющее ваши магические способности. От вашего выбора будет зависеть, какие заклинания вы сможете использовать, из какого списка будете их выбирать, какие дополнительные заклинания и изученные навыки получите.\nКроме того, выбранное наследие даёт вам запас ФП и особые фокальные заклинания."
+  },
+  "Sorcerer Spellcasting": {
+   "name": "Заклинания чародея",
+   "html": "Наследие наделило вас невероятными магическими способностями. Вы можете творить заклинания, используя занятие <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2233\" href=\"https://pf2.ru/rules/casting spells?rule=2233\">Сотворение заклинания</a>. Традиция ваших заклинаний зависит от вашего наследия. Чародей черпает силы из самого себя, а правильные слова и жесты помогают придать этим силам форму, часто отражая природу вашего наследия. Например, чародей с демоническим наследием может творить заклинания, хрипло рыча фразы на языках исчадий и сопровождая их грубыми отрывистыми жестами. <br>\nКаждый день вы можете сотворить до трёх известных вам заклинаний 1 круга. Заклинания изучаются при помощи классовой особенности репертуар заклинаний. Количество ежедневно доступных вам для сотворения заклинаний называется вашими ячейками заклинаний. <br>\nПо мере роста чародея в уровне ваше количество заклинаний в день будет увеличиваться, максимальный круг доступных для сотворения заклинаний также будет расти. <br>\nДля определения эффективности некоторых заклинаний может потребоваться проверка атаки заклинанием или бросок врага против вашей СЛ заклинаний (как правило, испытание).  <br>\nВашей ключевой характеристикой служит Харизма, поэтому именно её модификатор используется для проверок атаки заклинанием и СЛ заклинаний.\n<p><strong>Повышение заклинаний</strong></p>\nКогда вы получите ячейки заклинаний 2 круга и выше, вы можете занять их усиленными версиями заклинаний низких кругов. При этом круг заклинания повышается до круга ячейки. Ваш  уровень Для повышения заклинания в вашем репертуаре должен быть его вариант нужного вам круга. Эффект многих заклинаний усиливается при повышении до определённого круга. Классовая особенность фирменные заклинания позволяет вам свободно повышать определённые заклинания.\n<p><strong>Фокусы</strong></p>\nФокусы — заклинания особого типа, не использующие ячейки заклинаний. Фокусы можно применять неограниченно, любое количество раз в день. Фокус всегда автоматически повышается до значения круга, равного половине вашего уровня (с округлением вверх), — как правило, это максимально доступный вам круг ячейки заклинания чародея. Так, фокусы чародея 1 уровня будут заклинаниями 1 круга, а фокусы чародея 5 уровня — заклинаниями 3 круга."
+  },
+  "Spell Repertoire": {
+   "name": "Репертуар заклинаний",
+   "html": "Набор доступных вам для сотворения заклинаний называется репертуаром заклинаний. На 1 уровне вы изучаете два выбранных вами заклинания 1 круга и четыре выбранных вами фокуса, а также дополнительное заклинание и фокус, зависящие от вашего наследия. Выбирайте их из обычных заклинаний из списка заклинаний соответствующей вашему наследию традиции либо из числа иных заклинаний этой традиции, к которым у вас есть доступ. Вы можете сотворить любое заклинание из своего репертуара заклинаний, потратив на это ячейку соответствующего круга. <br>\nПо мере вашего роста в уровне растёт и ваш репертуар заклинаний. Всякий раз, когда вы получаете новую ячейку заклинания (см. таблицу «Ежедневные заклинания чародея»), вы добавляете в репертуар заклинаний заклинание того же круга. Когда вы получаете доступ к новому кругу, первое новое заклинание будет дарованным заклинанием вашего наследия, а остальные вы выбираете самостоятельно. На 2 уровне вы выбираете новое заклинание 1 круга, на 3 уровне — одно заклинание 2 круга благодаря наследию и два на выбор и так далее. При этом вы можете добавить и вариант уже известного вам заклинания, но более высокого круга, чтобы получить возможность творить его повышенную версию. <br>\nВы получаете заклинания для репертуара и ячейки заклинаний с одинаковой скоростью, но это отдельные параметры. Если\nчерта или иная способность добавляет в ваш репертуар заклинаний новое заклинание, вы не получаете дополнительной ячейки — и наоборот.\n<p><strong>Замена заклинаний в репертуаре</strong></p>\nПо мере расширения репертуара вы можете заменить некоторые из уже изученных заклинаний новыми. Каждый раз, когда вы получаете уровень и изучаете новые заклинания, вы можете заменить одно из старых заклинаний (в том числе фокус) другим заклинанием того же круга. Заклинания, полученные благодаря наследию, нельзя заменить таким образом. Кроме этого, вы можете заменять заклинания в свободное время, занимаясь Переподготовкой."
+  },
+  "Sorcerous Potency": {
+   "name": "Могущество чародея",
+   "html": "Поскольку магия течёт прямо по вашим венам, ваши заклинания ранят и лечат сильней, чем у других магов. Когда вы Сотворяете заклинание с использованием ячейки заклинания, то, если это заклинание наносит урон или восстанавливает ПЗ, вы получаете бонус состояния к урону или исцелению этого заклинания, равный кругу заклинания. Бонус применяется только к начальному урону или исцелению при сотворении заклинания. Каждое существо получает увеличенный урон или увеличенное лечение только один раз за одно сотворение заклинания, даже если заклинание способно наносить урон или восстанавливать ПЗ несколько раз."
+  },
+  "Signature Spells": {
+   "name": "Фирменные заклинания",
+   "html": "Природный дар позволяет вам более гибко применять некоторые из своих заклинаний. Вы выбираете по одному заклинанию на каждом доступном вам круге. Эти заклинания становятся вашими фирменными заклинаниями, и вам больше не требуется изучать их варианты более высокого круга — вместо этого вы можете повышать их совершенно свободно. Если вы изучили фирменное заклинание на круге выше минимального, вы можете применять и все его варианты более низких кругов без необходимости отдельно их изучать. Если вы заменяете фирменное заклинание, то фирменным станет другое; круг нового фирменного заклинания должен быть равен кругу, для которого вы выбрали предыдущее фирменное заклинание. Кроме того, вы можете пройти переподготовку, чтобы фирменным стало другое известное вам заклинание того же круга без замены заклинаний; она занимает столько же времени, сколько и обычная переподготовка для замены заклинания."
+  },
+  "Magical Fortitude": {
+   "name": "Магическая стойкость",
+   "html": "Магические силы закалили ваш организм. Ваш уровень умения в испытаниях Стойкости повышается до экспертного."
+  },
+  "Majestic Will": {
+   "name": "Непоколебимость",
+   "html": "Магическая сила закалила ваш разум и вашу волю. Ваш уровень умения в испытаниях Воли повышается до мастерского. Если вы получаете успех в испытании Воли, он считается для вас критическим успехом."
+  },
+  "Bloodline Paragon": {
+   "name": "Эталон наследия",
+   "html": "Вы в совершенстве овладели магией своего наследия. Добавьте в свой репертуар два обычных заклинания 10 круга из списка традиции вашего наследия. Вы получаете одну ячейку 10 круга, которую можете потратить на сотворение одного из этих заклинаний в качестве заклинания чародея. Повышая уровень, вы не получаете дополнительных ячеек 10 круга и не можете использовать ячейки 10 круга в сочетании со способностями, даю щими дополнительные ячейки заклинаний или позволяющими творить заклинания без затрат ячеек. Вы можете взять черту Идеальное наследие, чтобы получить вторую такую ячейку."
+  }
+ }
+}

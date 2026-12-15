@@ -88,23 +88,18 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-4772": {
-  "name": "Reactive Shield",
-  "html": "<p>You can snap your shield into place just as you would take a blow, avoiding the hit at the last second. You immediately use the Raise a Shield action and gain your shield’s bonus to AC. The circumstance bonus from the shield applies to your AC when you’re determining the outcome of the triggering attack.</p>",
+  "name": "Рефлекторная защита",
+  "html": "Вы поднимаете щит за секунду до того, как получаете удар, и отводите атаку в сторону. Вы немедленно совершаете действие Поднятие щита и получаете бонус щита к КБ. Ситуативный бонус щита к вашему КБ учитывается при определении успешности спровоцировавшей это ответное действие атаки.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding a shield",
-   "Trigger": "An enemy hits you with a melee Strike"
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/268\" href=\"https://pf2.ru/archetypes/viking\">Викинг</a>",
+   "Условие": "противник должен попасть по вам Ударом в ближнем бою",
+   "Требования": "вы используете щит"
   },
-  "traits": [
-   {
-    "slug": "fighter",
-    "name": "Fighter"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4772",
-  "source": "Player Core pg. 140",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "traits": [],
+  "url": "https://pf2.ru/feats/reactive%20shield",
+  "source": "Основная книга игрока"
  },
  "feat-7835": {
   "name": "Shield Warfare",
@@ -129,22 +124,16 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-4776": {
-  "name": "Aggressive Block",
-  "html": "<p>You push back as you block, knocking your foe away or off balance. You use your shield to push the triggering creature, either automatically Shoving it 5 feet or causing it to become off-guard until the start of your next turn. The triggering creature chooses whether to be moved or become off-guard. If it chooses to be moved, you choose the direction. If the Shove would cause it to hit a solid object, enter a square of difficult terrain, or enter another creature’s space, it must become off-guard instead of being moved.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4835\">Flinging Shove</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4791\">Powerful Shove</a></p>",
+  "name": "Агрессивный блок",
+  "html": "Вы блокируете атаку и сразу же отталкиваете противника или заставляете его покачнуться. Вы используете щит, чтобы толкнуть спровоцировавшее существо. Противник либо автоматически отталкивается на 5 футов (аналогично действию Толчок), либо становится застигнут врасплох до начала вашего следующего хода (по выбору противника). Если противник выберет Толчок, то вы выбираете направление перемещения. Если при этом противник должен натолкнуться на твёрдый объект, переместиться на клетку пересечённой местности или в пространство другого существа, он становится застигнутым врасплох вместо перемещения.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You use the Shield Block reaction, and the opponent that triggered Shield Block is adjacent to you and is your size or smaller"
+   "Условие": "вы используете ответное действие Блок щитом; спровоцировавший его противник рядом с вами, и его размер не превышает ваш"
   },
-  "traits": [
-   {
-    "slug": "fighter",
-    "name": "Fighter"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4776",
-  "source": "Player Core pg. 141",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "traits": [],
+  "url": "https://pf2.ru/feats/aggressive%20block",
+  "source": "Основная книга игрока"
  },
  "feat-7837": {
   "name": "Covering Stance",
@@ -394,7 +383,6 @@
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Источник": "<a class=\"item-link quicklink item-link--source\" data-key=\"source/227\" href=\"https://pf2.ru/sources/player core 2\">Основная книга игрока 2</a>, <a class=\"item-link quicklink item-link--source\" data-key=\"source/355\" href=\"https://pf2.ru/sources/impossible magic\">Impossible Magic</a>",
    "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/254\" href=\"https://pf2.ru/archetypes/marshal\">Командир</a>",
    "Условие": "существо в вашей зоне досягаемости использует действие с дескриптором <span class=\"rhombus-wrap\">"
   },
@@ -424,20 +412,16 @@
   "source": "Основная книга игрока 2"
  },
  "feat-4803": {
-  "name": "Reflexive Shield",
-  "html": "<p>You can use your shield to fend off explosions and the like. When you Raise your Shield, you gain your shield’s circumstance bonus to Reflex saves.</p><p><b>Special</b> If you have the Shield Block reaction, damage you take as a result of a Reflex save can trigger that reaction, even if the damage isn’t physical damage.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4849\">Improved Reflexive Shield</a></p>",
+  "name": "Реакция щитоносца",
+  "html": "Вы прикрываетесь щитом от эффектов с областью и иного урона. Когда вы используете Поднятие щита, вы добавляете ситуативный бонус щита к испытаниям Реакции.<br>\n<b>Примечание:</b> если у вас есть ответное действие Блок щитом, его можно использовать, если вы получаете урон (даже не физический) в результате испытания Реакции.",
   "prereqText": "",
   "prereqHtml": "",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "fighter",
-    "name": "Fighter"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4803",
-  "source": "Player Core pg. 145",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "fields": {
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/240\" href=\"https://pf2.ru/archetypes/bastion\">Бастион</a>"
+  },
+  "traits": [],
+  "url": "https://pf2.ru/feats/reflexive%20shield",
+  "source": "Основная книга игрока"
  },
  "feat-7854": {
   "name": "Retaliating Rescue",
@@ -693,26 +677,21 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-4839": {
-  "name": "Paragon's Guard",
-  "html": "<p>Once you’ve had a moment to set your stance, you always have your shield ready without a thought. While you are in this stance, you constantly have your shield raised as if you’d used the Raise a Shield action.</p>",
+  "name": "Образцовая защита",
+  "html": "Когда вы заняли защитную стойку, ваш щит всегда наготове. Пока вы в этой стойке, ваш щит постоянно поднят (аналогично Поднятию щита).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding a shield"
+   "Требования": "вы используете щит"
   },
   "traits": [
    {
-    "slug": "fighter",
-    "name": "Fighter"
-   },
-   {
     "slug": "stance",
-    "name": "Stance"
+    "name": "Стойка"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4839",
-  "source": "Player Core pg. 149",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/paragon's%20guard",
+  "source": "Основная книга игрока"
  },
  "feat-7870": {
   "name": "Right Where you Want Them",
@@ -840,20 +819,14 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-4849": {
-  "name": "Improved Reflexive Shield",
-  "html": "<p>Your shield can help save nearby allies. When you use Shield Block against damage resulting from a Reflex save, adjacent allies who would take damage due to Reflex saves against the same effect also benefit from the damage reduction.</p>",
-  "prereqText": "Reflexive Shield",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4803\">Reflexive Shield</a>",
+  "name": "Улучшенная реакция щитоносца",
+  "html": "Ваш щит может спасти союзников. Когда вы используете Блок щитом для защиты от урона, получаемого в результате испытания Реакции, союзники рядом с вами, получающие урон в результате испытания Реакции против того же эффекта, уменьшают урон на ту же величину.",
+  "prereqText": "Реакция щитоносца",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4803\" href=\"https://pf2.ru/feats/reflexive shield\">Реакция щитоносца</a>",
   "fields": {},
-  "traits": [
-   {
-    "slug": "fighter",
-    "name": "Fighter"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4849",
-  "source": "Player Core pg. 150",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "traits": [],
+  "url": "https://pf2.ru/feats/improved%20reflexive%20shield",
+  "source": "Основная книга игрока"
  },
  "feat-7879": {
   "name": "Never!",
@@ -911,20 +884,14 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-4857": {
-  "name": "Boundless Reprisals",
-  "html": "<p>With a sixth sense for the flow of combat, you can quickly react to any situation as required. At the start of each enemy’s turn, you gain a reaction you can use only during that turn for any reaction from a class feat or class feature from the class that granted you this feat.</p>",
+  "name": "Безграничное возмездие",
+  "html": "Вы интуитивно следите за течением боя и быстро реагируете на любые изменения. В начале хода каждого противника вы получаете ответное действие, использовать которое можете только в течение этого хода и только для классовой особенности или черты воина.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
-  "traits": [
-   {
-    "slug": "fighter",
-    "name": "Fighter"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4857",
-  "source": "Player Core pg. 151",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "traits": [],
+  "url": "https://pf2.ru/feats/boundless%20reprisals",
+  "source": "Основная книга игрока"
  },
  "feat-7884": {
   "name": "Great Shield Mastery",

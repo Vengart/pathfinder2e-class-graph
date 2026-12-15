@@ -2,28 +2,25 @@
 (window.CLASS_TEXT = window.CLASS_TEXT || {})["pf2ru"] = {
  "root": {
   "name": "Варвар",
-  "html": "A warrior of rage: Rage adds damage and temporary Hit Points, and an instinct — animal, dragon, fury, giant, spirit, superstition and others — shapes it. The instinct is chosen at 1st level (cards above the tree); some feats require a particular instinct.<hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=57\">Rage</a></h4><p>You gain the Rage action, which lets you fly into a frenzy.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=57\">Quick-Tempered</a></h4><p>You gain the Quick-Tempered free action, which lets you Rage at the slightest provocation.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=57\">Furious Footfalls</a></h4><p>The urge to fight drives you ever forward. You gain a +5-foot status bonus to your Speed. This bonus increases to +10 feet while you’re <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2802\">raging</a>.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=57\">Brutality</a></h4><p>Your fury makes your weapons lethal. Your proficiency ranks for simple weapons, martial weapons, and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=719\">unarmed</a> attacks increase to expert. While <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2802\">raging</a>, you have the critical specialization benefits for melee weapons and unarmed attacks.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=57\">Juggernaut</a></h4><p>Your body is accustomed to physical hardship and resistant to ailments. Your proficiency rank for Fortitude saves increases to master. When you roll a success on a Fortitude save, you get a critical success instead.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=57\">Raging Resistance</a></h4><p>Repeated exposure and toughened skin allow you to fend off harm. While <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2802\">raging</a>, you gain <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2318\">resistance</a> equal to 3 + your Constitution modifier to damage types based on your instinct.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=57\">Mighty Rage</a></h4><p>Your rage intensifies and lets you hit harder at the start of a fight. Your proficiency rank for your barbarian class DC increases to expert. In addition, when you use <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2803\">Quick-Tempered</a>, the first Strike you make during your first turn deals additional damage equal to your <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2802\">Rage</a> damage.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=57\">Indomitable Will</a></h4><p>Your rage makes it difficult to control you. Your proficiency rank for Will saves increases to master. When you roll a success on a Will save, you get a critical success instead.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=57\">Revitalizing Rage</a></h4><p>Your rage sustains you more frequently, leaving you ready to jump into battle anew. Instead of needing to wait 1 minute before you can gain <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2321\">temporary Hit Points</a> from <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2802\">Rage</a> again, you need only to spend at least one full turn not in a Rage.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=57\">Devastator</a></h4><p>Your Strikes are so devastating that you hardly care about resistance, and your barbarian abilities are unparalleled. Your proficiency rank for your barbarian class DC increases to master. Your melee Strikes ignore up to 10 <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2318\">resistance</a> to the physical damage they deal.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=57",
-  "note": "Описание есть только в оригинале Archives of Nethys."
+  "html": "<h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/barbarian\">Ярость</a></h4>Вы получаете действие Ярость, позволяющее впадать в неистовство.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/barbarian\">Вспыльчивость</a></h4>Вы получаете свободное действие Вспыльчивость, позволяющее вам впадать в ярость при малейшей провокации.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/barbarian\">Яростная поступь</a></h4>Вами движет жажда битвы. Вы получаете бонус состояния +5 футов к вашей Скорости. Когда вы в ярости, бонус увеличивается до +10 футов.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/barbarian\">Жестокость</a></h4>Ярость делает ваше оружие более смертоносным. Ваш уровень умения для простого оружия, особого оружия и безоружных атак повышается до экспертного. Когда вы в ярости, вы получаете доступ к критическим эффектам оружия ближнего боя и безоружных атак.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/barbarian\">Джаггернаут</a></h4>Ваше тело привычно к невзгодам и стало более устойчиво к недугам. Ваш уровень умения в испытаниях Стойкости повышается до мастерского. Если вы получаете успех в испытании Стойкости, он считается для вас критическим успехом.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/barbarian\">Яростная устойчивость</a></h4>После неоднократных ранений ваша кожа огрубела, и вы перестали замечать боль. В ярости вы получаете устойчивость к указанным для вашего инстинкта типам урона. Значение устойчивости равно 3 + ваш модификатор Выносливости.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/barbarian\">Сокрушительная ярость</a></h4>Ваша ярость становится сильнее — что, помимо прочего, позволяет вам наносить более жестокие удары в начале боя. Ваш уровень умения в классовой СЛ варвара повышается до экспертного. Кроме того, когда вы используете Вспыльчивость, первый Удар, совершённый вами в течение вашего первого хода, наносит дополнительный урон, равный урону вашей Ярости.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/barbarian\">Несокрушимая воля</a></h4>Свирепая ярость не даёт вами помыкать. Ваш уровень умения в испытаниях Воли повышается до мастерского. Если вы получаете успех в испытании Воли, он считается для вас критическим успехом.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/barbarian\">Бодрящая ярость</a></h4>Ярость придаёт вам сил, и вы всегда готовы броситься в гущу новой битвы. Для того, чтобы получить временные ПЗ от Ярости, вам больше не нужно проводить 1 минуту вне ярости — достаточного одного хода.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/barbarian\">Разрушитель</a></h4>Ваши Удары столь разрушительны, а варварские умения настолько совершенны, что устойчивость врага теряет всякий смысл. Ваш уровень умения в классовой СЛ варвара повышается до мастерского. Ваши Удары в ближнем бою игнорируют 10 пунктов устойчивости существа к их физическому урону.\n        </div>\n      </div>\n      <div class=\"non-print\">\n      </div>\n    </div>\n    <div class=\"tab-content\"",
+  "url": "https://2e.aonprd.com/Classes.aspx?ID=57"
  },
  "group-instinct": {
   "name": "Инстинкт",
-  "html": "<p>Your rage wells up from a dominant instinct—one you learned from a tradition or that comes naturally to you. Your instinct gives you an ability, requires you to avoid certain behaviors, grants you increased damage and resistances at higher levels, and allows you to select feats tied to your instinct.</p><p>Instincts can be found <a href=\"https://2e.aonprd.com/Instincts.aspx\">here</a>.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=57"
+  "html": "Секрет вашей ярости кроется в вашем главенствующем инстинкте — приобретённом или врождённом. Ваш инстинкт дарует вам способность, заставляет избегать определённого поведения, на более высоких уровнях увеличивает ваши устойчивости и урон, а также позволяет брать связанные с ним черты.",
+  "url": "https://pf2.ru/classes/barbarian"
  },
  "instinct-animal": {
-  "name": "Animal",
-  "html": "<p>The fury of a wild predator fills you when you Rage, granting you ferocious unarmed attacks. Cultures that revere vicious animals (such as apes or bears) give rise to barbarians with this instinct. You might also be at war with an uncontrollable, animalistic side of your personality, or you might be a descendant of a werewolf or another werecreature. Select an animal from the Animal Instincts table that best matches your chosen animal.</p><h4>Animal Instincts</h4><p><table> <tr> <th>Animal</th> <th>Attack</th> <th>Damage</th> <th>Traits</th> </tr> <tr> <td>Ape</td> <td>Fist</td> <td>1d10 B</td> <td><a href=\"https://2e.aonprd.com/Traits.aspx?ID=619\">Grapple</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=719\">unarmed</a></td> </tr> <tr> <td rowspan=\"3\">Bear</td> <td rowspan=\"2\">Jaws</td> <td rowspan=\"2\">1d10 P</td> <td rowspan=\"2\"><a href=\"https://2e.aonprd.com/Traits.aspx?ID=719\">Unarmed</a></td> </tr> <tr></tr> <tr> <td>Claw</td> <td>1d6 S</td> <td><a href=\"https://2e.aonprd.com/Traits.aspx?ID=526\">Agile</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=719\">unarmed</a></td> </tr> <tr> <td>Bull</td> <td>Horn</td> <td>1d10 P</td> <td><a href=\"https://2e.aonprd.com/Traits.aspx?ID=694\">Shove</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=719\">unarmed</a></td> </tr> <tr> <td rowspan=\"3\">Cat</td> <td rowspan=\"2\">Jaws</td> <td rowspan=\"2\">1d10 P</td> <td rowspan=\"2\"><a href=\"https://2e.aonprd.com/Traits.aspx?ID=719\">Unarmed</a></td> </tr> <tr></tr> <tr> <td>Claw</td> <td>1d6 S</td> <td><a href=\"https://2e.aonprd.com/Traits.aspx?ID=526\">Agile</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=719\">unarmed</a></td> </tr> <tr> <td>Deer</td> <td>Antler</td> <td>1d10 P</td> <td><a href=\"https://2e.aonprd.com/Traits.aspx?ID=619\">Grapple</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=719\">unarmed</a></td> </tr> <tr> <td rowspan=\"3\">Frog</td> <td rowspan=\"2\">Jaws</td> <td rowspan=\"2\">1d10 B</td> <td rowspan=\"2\"><a href=\"https://2e.aonprd.com/Traits.aspx?ID=719\">Unarmed</a></td> </tr> <tr></tr> <tr> <td>Tongue</td> <td>1d6 B</td> <td><a href=\"https://2e.aonprd.com/Traits.aspx?ID=526\">Agile</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=719\">unarmed</a></td> </tr> <tr> <td>Shark</td> <td>Jaws</td> <td>1d10 P</td> <td><a href=\"https://2e.aonprd.com/Traits.aspx?ID=619\">Grapple</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=719\">unarmed</a></td> </tr> <tr> <td>Snake</td> <td>Fangs</td> <td>1d10 P</td> <td><a href=\"https://2e.aonprd.com/Traits.aspx?ID=619\">Grapple</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=719\">unarmed</a></td> </tr> <tr> <td>Wolf</td> <td>Jaws</td> <td>1d10 P</td> <td><a href=\"https://2e.aonprd.com/Traits.aspx?ID=716\">Trip</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=719\">unarmed</a></td> </tr></table></p><h4>Howl of the Wild Animal Instinct Options</h4><p><table> <tr> <th>Animal</th> <th>Attack</th> <th>Damage</th> <th>Traits</th> </tr> <tr> <td>Ankylosaurus</td> <td>Tail</td> <td>1d10 B</td> <td><a href=\"https://2e.aonprd.com/Traits.aspx?ID=784\">Razing</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=719\">unarmed</a></td> </tr> <tr> <td>Ant</td> <td>Mandibles</td> <td>1d10 P</td> <td><a href=\"https://2e.aonprd.com/Traits.aspx?ID=619\">Grapple</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=719\">unarmed</a></td> </tr> <tr> <td rowspan=\"3\">Bat</td> <td rowspan=\"2\">Fangs</td> <td rowspan=\"2\">1d10 P</td> <td rowspan=\"2\"><a href=\"https://2e.aonprd.com/Traits.aspx?ID=719\">Unarmed</a></td> </tr> <tr></tr> <tr> <td>Wings</td> <td>1d4 P</td> <td><a href=\"https://2e.aonprd.com/Traits.aspx?ID=667\">Parry</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=719\">unarmed</a></td> </tr> <tr> <td rowspan=\"3\">Bird</td> <td rowspan=\"2\">Beak</td> <td rowspan=\"2\">1d10 P</td> <td rowspan=\"2\"><a href=\"https://2e.aonprd.com/Traits.aspx?ID=719\">Unarmed</a></td> </tr> <tr></tr> <tr> <td>Talon</td> <td>1d6 S</td> <td><a href=\"https://2e.aonprd.com/Traits.aspx?ID=526\">Agile</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=719\">unarmed</a></td> </tr> <tr> <td>Brontosaurus</td> <td>Tail</td> <td>1d10 B</td> <td><a href=\"https://2e.aonprd.com/Traits.aspx?ID=716\">Trip</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=719\">unarmed</a></td> </tr> <tr> <td rowspan=\"3\">Crab</td> <td rowspan=\"2\">Big Claw</td> <td rowspan=\"2\">1d10 B</td> <td rowspan=\"2\"><a href=\"https://2e.aonprd.com/Traits.aspx?ID=784\">Razing</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=719\">unarmed</a></td> </tr> <tr></tr> <tr> <td>Claw</td> <td>1d4 S</td> <td><a href=\"https://2e.aonprd.com/Traits.aspx?ID=667\">Parry</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=719\">unarmed</a></td> </tr> <tr> <td rowspan=\"3\">Crocodile</td> <td rowspan=\"2\">Jaws</td> <td rowspan=\"2\">1d10 P</td> <td rowspan=\"2\"><a href=\"https://2e.aonprd.com/Traits.aspx?ID=719\">Unarmed</a></td> </tr> <tr></tr> <tr> <td>Tail</td> <td>1d6 B</td> <td><a href=\"https://2e.aonprd.com/Traits.aspx?ID=526\">Agile</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=719\">unarmed</a></td> </tr> <tr> <td>Orca</td> <td>Jaws</td> <td>1d8 P</td> <td><a href=\"https://2e.aonprd.com/Traits.aspx?ID=611\">Forceful</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=719\">unarmed</a></td> </tr> <tr> <td rowspan=\"3\">Scorpion</td> <td rowspan=\"2\">Stinger</td> <td rowspan=\"2\">1d6 P</td> <td rowspan=\"2\"><a href=\"https://2e.aonprd.com/Traits.aspx?ID=684\">Reach</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=719\">unarmed</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=785\">venomous</a></td> </tr> <tr></tr> <tr> <td>Pincer</td> <td>1d4 S</td> <td><a href=\"https://2e.aonprd.com/Traits.aspx?ID=667\">Parry</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=719\">unarmed</a></td> </tr> <tr> <td>Seal</td> <td>Jaws</td> <td>1d10 P</td> <td><a href=\"https://2e.aonprd.com/Traits.aspx?ID=619\">Grapple</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=719\">unarmed</a></td> </tr> <tr> <td rowspan=\"3\">Spider</td> <td rowspan=\"2\">Fangs</td> <td rowspan=\"2\">1d8 P</td> <td rowspan=\"2\"><a href=\"https://2e.aonprd.com/Traits.aspx?ID=619\">Grapple</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=719\">unarmed</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=785\">venomous</a></td> </tr> <tr></tr> <tr> <td>Web</td> <td>Special*</td> <td><a href=\"https://2e.aonprd.com/Traits.aspx?ID=248\">Range increment 15 feet</a></td> </tr> <tr> <td rowspan=\"3\">Tyrannosaurus</td> <td rowspan=\"2\">Jaws</td> <td rowspan=\"2\">1d8 P</td> <td rowspan=\"2\"><a href=\"https://2e.aonprd.com/Traits.aspx?ID=570\">Deadly d12</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=719\">unarmed</a></td> </tr> <tr></tr> <tr> <td>Tail</td> <td>1d6 B</td> <td><a href=\"https://2e.aonprd.com/Traits.aspx?ID=526\">Agile</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=719\">unarmed</a></td> </tr> <tr> <td>Wasp</td> <td>Stinger</td> <td>1d4 P</td> <td><a href=\"https://2e.aonprd.com/Traits.aspx?ID=544\">Backstabber</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=570\">deadly d8</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=719\">unarmed</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=785\">venomous</a></td> </tr> </table></p><ul><li>The spider’s web attack deals no damage, but the target takes a –10-foot circumstance penalty to its Speeds for 1 round on a hit. If a target is hit a second time by the same character’s web attack while they have this penalty, they’re instead <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=81\">immobilized</a> until they succeed at a check to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2296\">Escape</a> against your class DC.</li></ul><p>While raging, you gain your chosen animal’s unarmed attack (or attacks), but you’re unable to use weapons. The specific attack gained, the damage it deals, and its traits are listed in the Animal Instincts table. These attacks are in the <a href=\"https://2e.aonprd.com/WeaponGroups.aspx?ID=4\">brawling</a> group. Your Rage action gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=657\">morph</a> and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=676\">primal</a> traits.</p><p>Increase the damage die size for the unarmed attacks granted by your chosen animal by one step, and increase the additional damage from Rage from 2 to 5 for your chosen animal’s unarmed attacks. If you have greater weapon specialization, increase the damage from Rage from 5 to 12 for your chosen animal’s unarmed attacks.</p><p>You resist piercing and slashing damage</p>",
-  "url": "https://2e.aonprd.com/Instincts.aspx?ID=8",
-  "source": "Player Core 2",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Инстинкт животного",
+  "html": "Во время Ярости вас наполняет свирепость дикого хищника, позволяя использовать опасные безоружные атаки. Варвары с подобными инстинктами часто вырастают в племенах, почитающих свирепых зверей, например приматов или медведей. Впрочем, вы можете и противостоять буйной и звериной части своей личности или быть потомком волка-оборотня или другого перевёртыша. Выберите из приведённой таблицы наиболее подходящее вам животное.\n<h5 class=\"h5-header\">Инстинкт животного</h5>\n<table class=\"inner\">\n<tbody>\n<tr>\n<th><b>Животное</b></th>\n<th><b>Атака</b></th>\n<th><b>Урон</b></th>\n<th><b>Дескрипторы</b></th>\n</tr>\n<tr>\n<td>Примат</td>\n<td>Кулак</td>\n<td>1d10 Д</td>\n<td><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/619\" href=\"https://pf2.ru/traits/grapple\">Хваткое</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">Безоружное</a></td>\n</tr>\n<tr>\n<td rowspan=\"3\">Медведь</td>\n<td rowspan=\"2\">Челюсти</td>\n<td rowspan=\"2\">1d10 Ко</td>\n<td rowspan=\"2\"><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">Безоружное</a></td>\n</tr>\n<tr></tr>\n<tr>\n<td>Когти</td>\n<td>1d6 Р</td>\n<td><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/526\" href=\"https://pf2.ru/traits/agile\">Быстрое</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">Безоружное</a></td>\n</tr>\n<tr>\n<td>Бык</td>\n<td>Рога</td>\n<td>1d10 Ко</td>\n<td><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/694\" href=\"https://pf2.ru/traits/shove\">Толкающее</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">Безоружное</a></td>\n</tr>\n<tr>\n<td rowspan=\"3\">Кошка</td>\n<td rowspan=\"2\">Челюсти</td>\n<td rowspan=\"2\">1d10 Ко</td>\n<td rowspan=\"2\"><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">Безоружное</a></td>\n</tr>\n<tr></tr>\n<tr>\n<td>Когти</td>\n<td>1d6 Р</td>\n<td><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/526\" href=\"https://pf2.ru/traits/agile\">Быстрое</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">Безоружное</a></td>\n</tr>\n<tr>\n<td>Олень</td>\n<td>Оленьи рога</td>\n<td>1d10 Ко</td>\n<td><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/619\" href=\"https://pf2.ru/traits/grapple\">Хваткое</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">Безоружное</a></td>\n</tr>\n<tr>\n<td rowspan=\"3\">Лягушка</td>\n<td rowspan=\"2\">Челюсти</td>\n<td rowspan=\"2\">1d10 Д</td>\n<td rowspan=\"2\"><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">Безоружное</a></td>\n</tr>\n<tr></tr>\n<tr>\n<td>Язык</td>\n<td>1d4 Д</td>\n<td><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/526\" href=\"https://pf2.ru/traits/agile\">Быстрое</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">Безоружное</a></td>\n</tr>\n<tr>\n<td>Акула</td>\n<td>Челюсти</td>\n<td>1d10 Ко</td>\n<td><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/619\" href=\"https://pf2.ru/traits/grapple\">Хваткое</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">Безоружное</a></td>\n</tr>\n<tr>\n<td>Змея</td>\n<td>Клыки</td>\n<td>1d10 Ко</td>\n<td><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/619\" href=\"https://pf2.ru/traits/grapple\">Хваткое</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">Безоружное</a></td>\n</tr>\n<tr>\n<td>Волк</td>\n<td>Челюсти</td>\n<td>1d10 Ко</td>\n<td><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/716\" href=\"https://pf2.ru/traits/trip\">Сбивающее</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">Безоружное</a></td>\n</tr>\n</tbody>\n</table>\n<h5 class=\"h5-header\">Опции для инстинкта животного из Рёва дикой природы</h5>\n<table class=\"inner\">\n<tbody><tr>\n<th>Животное</th>\n<th>Атака</th>\n<th>Урон</th>\n<th>Дескрипторы</th>\n</tr>\n<tr>\n<td>Анкилозавр</td>\n<td>Хвост</td>\n<td>1d10 Д</td>\n<td><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/784\" href=\"https://pf2.ru/traits/razing\">Сокрушающее</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">Безоружное</a></td>\n</tr>\n<tr>\n<td>Муравей</td>\n<td>Жвала</td>\n<td>1d10 Ко</td>\n<td><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/619\" href=\"https://pf2.ru/traits/grapple\">Хваткое</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">Безоружное</a></td>\n</tr>\n<tr>\n<td rowspan=\"3\">Летучая мышь</td>\n<td rowspan=\"2\">Клыки</td>\n<td rowspan=\"2\">1d10 Ко</td>\n<td rowspan=\"2\"><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">Безоружное</a></td>\n</tr>\n<tr></tr>\n<tr>\n<td>Крылья</td>\n<td>1d4 Ко</td>\n<td><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/667\" href=\"https://pf2.ru/traits/parry\">Парирующее</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">Безоружное</a></td>\n</tr>\n<tr>\n<td rowspan=\"3\">Птица</td>\n<td rowspan=\"2\">Клюв</td>\n<td rowspan=\"2\">1d10 Ко</td>\n<td rowspan=\"2\"><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">Безоружное</a></td>\n</tr>\n<tr></tr>\n<tr>\n<td>Когти</td>\n<td>1d6 Р</td>\n<td><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/526\" href=\"https://pf2.ru/traits/agile\">Быстрое</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">Безоружное</a></td>\n</tr>\n<tr>\n<td>Бронтозавр</td>\n<td>Хвост</td>\n<td>1d10 Д</td>\n<td><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/716\" href=\"https://pf2.ru/traits/trip\">Сбивающее</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">Безоружное</a></td>\n</tr>\n<tr>\n<td rowspan=\"3\">Краб</td>\n<td rowspan=\"2\">Большая клешня</td>\n<td rowspan=\"2\">1d10 Д</td>\n<td rowspan=\"2\"><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/784\" href=\"https://pf2.ru/traits/razing\">Сокрушающее</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">Безоружное</a></td>\n</tr>\n<tr></tr>\n<tr>\n<td>Клешня</td>\n<td>1d4 Р</td>\n<td><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/667\" href=\"https://pf2.ru/traits/parry\">Парирующее</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">Безоружное</a></td>\n</tr>\n<tr>\n<td rowspan=\"3\">Крокодил</td>\n<td rowspan=\"2\">Челюсти</td>\n<td rowspan=\"2\">1d10 Ко</td>\n<td rowspan=\"2\"><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">Безоружное</a></td>\n</tr>\n<tr></tr>\n<tr>\n<td>Хвост</td>\n<td>1d6 Д</td>\n<td><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/526\" href=\"https://pf2.ru/traits/agile\">Быстрое</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">Безоружное</a></td>\n</tr>\n<tr>\n<td>Касатка</td>\n<td>Челюсти</td>\n<td>1d8 Ко</td>\n<td><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/611\" href=\"https://pf2.ru/traits/forceful\">Напористое</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">Безоружное</a></td>\n</tr>\n<tr>\n<td rowspan=\"3\">Скорпион</td>\n<td rowspan=\"2\">Жало</td>\n<td rowspan=\"2\">1d6 Ко</td>\n<td rowspan=\"2\"><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/684\" href=\"https://pf2.ru/traits/reach\">Длинное</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">Безоружное</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/785\" href=\"https://pf2.ru/traits/venomous\">Ядовитое</a></td>\n</tr>\n<tr></tr>\n<tr>\n<td>Клещи</td>\n<td>1d4 Р</td>\n<td><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/667\" href=\"https://pf2.ru/traits/parry\">Парирующее</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">Безоружное</a></td>\n</tr>\n<tr>\n<td>Тюлень</td>\n<td>Челюсти</td>\n<td>1d10 Ко</td>\n<td><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/619\" href=\"https://pf2.ru/traits/grapple\">Хваткое</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">Безоружное</a></td>\n</tr>\n<tr>\n<td rowspan=\"3\">Паук</td>\n<td rowspan=\"2\">Клыки</td>\n<td rowspan=\"2\">1d8 Ко</td>\n<td rowspan=\"2\"><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/619\" href=\"https://pf2.ru/traits/grapple\">Хваткое</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">Безоружное</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/785\" href=\"https://pf2.ru/traits/venomous\">Ядовитое</a></td>\n</tr>\n<tr></tr>\n<tr>\n<td>Паутина</td>\n<td>Примечание*</td>\n<td><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/248\" href=\"https://pf2.ru/traits/range\">Шаг дистанции 15 футов</a></td>\n</tr>\n<tr>\n<td rowspan=\"3\">Тираннозавр</td>\n<td rowspan=\"2\">Челюсти</td>\n<td rowspan=\"2\">1d8 Ко</td>\n<td rowspan=\"2\"><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/570\" href=\"https://pf2.ru/traits/deadly\">Смертоносное d12</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">Безоружное</a></td>\n</tr>\n<tr></tr>\n<tr>\n<td>Хвост</td>\n<td>1d6 Д</td>\n<td><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/526\" href=\"https://pf2.ru/traits/agile\">Быстрое</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">Безоружное</a></td>\n</tr>\n<tr>\n<td>Оса</td>\n<td>Жало</td>\n<td>1d4 Ко</td>\n<td><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/544\" href=\"https://pf2.ru/traits/backstabber\">Подлое</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/570\" href=\"https://pf2.ru/traits/deadly\">Смертоносное d8</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">Безоружное</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/785\" href=\"https://pf2.ru/traits/venomous\">Ядовитое</a></td>\n</tr>\n</tbody></table>\n* Паучья атака паутиной не наносит урон, но цель подвержена ситуативному штрафу -10 футов к своим скоростям на 1 раунд при попадании. Если по цели нанесено ещё одно попадание атакой паутиной того же персонажа пока у них есть этот штраф, вместо этого они <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/81\" href=\"https://pf2.ru/conditions/immobilized\">обездвижены</a> пока они не преуспеют в проверке <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2296\" href=\"https://pf2.ru/actions/escape\">Освобождения</a> против вашей классовой СЛ.\n<h2 class=\"h2-header\">Инстинктивная Способность—Звериная ярость</h2>\n<p class=\"subclass-feature-description\">Во время Ярости   вы получаете безоружную атаку (или атаки) выбранного животного, однако лишаетесь возможности использовать оружие. Названия атак, их урон и дескрипторы указаны в таблице ранее. Все эти атаки относятся к <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/4\" href=\"https://pf2.ru/weapongroups/brawling\">кулачному</a> оружию. Ваше действие Ярость получает дескрипторы <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/657\" href=\"https://pf2.ru/traits/morph\">«метаморфоза»</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/676\" href=\"https://pf2.ru/traits/primal\">«первобытный»</a>.\n    </p>\n<h2 class=\"h2-header\">Привычная Способность<span class=\"item-type\">7 уровень</span></h2>\n<p class=\"subclass-feature-description\">Вы на одну категорию увеличиваете кость урона безоружных атак, которые получили благодаря выбранному животному. Дополнительный урон от Ярости для безоружных атак выбранного животного увеличивается с 2 до 5. Если у вас есть классовая особенность улучшенное привычное оружие, дополнительный урон от Ярости для безоружных атак выбранного животного увеличивается с 5 до 12.</p>\n<h2 class=\"h2-header\">Яростная устойчивость<span class=\"item-type\">9 уровень</span></h2>\n<p class=\"subclass-feature-description\">Вы устойчивы к колющему и режущему урону.</p>",
+  "url": "https://pf2.ruhttps://pf2.ru/barbarianinstincts/animal",
+  "source": "Player Core 2"
  },
  "instinct-bloodrager": {
-  "name": "Bloodrager",
-  "html": "<p>This Instinct can be taken by <a href=\"https://2e.aonprd.com/Archetypes.aspx?ID=283\">Bloodragers</a>.</p><p>Drinking the potent magical blood of supernatural creatures has changed you and awakened magical power within you, along with a grim thirst. <b>Blood Rage (Instinct Ability):</b> When <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2802\">raging</a>, your physical attacks deal extra <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=86\">persistent bleed damage</a> equal to half your additional damage from Rage. When you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2734\">Cast a Spell</a> that requires a spell attack roll while raging, apply the additional damage from Rage to that spell, even on a failure. <b>Specialization Ability:</b> When using blood rage, increase the additional damage from Rage from 2 to 4. If you have greater weapon specialization, instead increase the damage from 4 to 8. <b>Raging Resistance:</b> You resist slashing damage and persistent bleed damage, as well as damage dealt by the creature whose blood you last drank using Harvest Blood (see <a href=\"https://2e.aonprd.com/Feats.aspx?ID=7241\">here</a>), regardless of the damage type.</p>",
-  "url": "https://2e.aonprd.com/Instincts.aspx?ID=14",
-  "source": "War of Immortals",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Наследник ярости",
+  "html": "Этот инстинкт может быть взят <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/283\" href=\"https://pf2.ru/archetypes/bloodrager\">Наследником ярости</a>.<br>\nИспив наполненную силой магическую кровь сверхъестественных существ вы изменились. В вас пробудилась собственная магическая сила, а вместе с ней — и нестерпимая жажда крови.\n<h2 class=\"h2-header\">Кровавая ярость (Инстинктивная способность)</h2>\nВ ярости ваши физические атаки наносят дополнительный <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительный урон кровотечением</a>, равный половине вашего дополнительного урона от Ярости. Когда вы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">Сотворяете заклинание</a>, требующее проверки атаки заклинанием, находясь в ярости, применяйте дополнительный урон от Ярости при подсчёте урона от этого заклинания, даже в случае провала.\n<h2 class=\"h2-header\">Привычная способность <span class=\"item-type\">7 уровень</span> </h2>\n  При использовании Кровавой ярости увеличьте дополнительный урон от Ярости с 2 до 4. Если у вас есть особенность Улучшенное привычное оружие, дополнительный урон от Ярости увеличивается с 4 до 8.\n<h2 class=\"h2-header\">Яростная устойчивость<span class=\"item-type\">9 уровень</span></h2>\n  Вы получаете устойчивость к рубящему урону и продолжительному урону кровотечением, а также урону, нанесённому существом, чью кровь вы в последний раз пили, используя Кровавую жатву, независимо от типа урона.",
+  "url": "https://pf2.ruhttps://pf2.ru/barbarianinstincts/bloodrager",
+  "source": "War of Immortals"
  },
  "instinct-decay": {
   "name": "Decay",
@@ -33,32 +30,28 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "instinct-dragon": {
-  "name": "Dragon",
-  "html": "<p>You summon the fury of a mighty dragon and manifest incredible abilities. Perhaps your culture reveres draconic majesty, or you gained insights by drinking or bathing in dragon's blood or watching a marauding wyrm burn your village. Select a type of dragon from the Dragon Instincts table as your instinct's dragon type. These are the dragons from <i><a href=\"https://2e.aonprd.com/Sources.aspx?ID=221\">Monster Core</a></i>, but your GM might allow you to <a href=\"https://2e.aonprd.com/DraconicBenefactors.aspx\">choose dragons from other sources</a> and determine their tradition and dragon breath type.</p><h4>Dragon Instincts</h4><p><table> <tr> <th>Dragon</th> <th>Tradition</th> <th>Dragon Breath</th> </tr> <tr> <td><a href=\"https://2e.aonprd.com/MonsterFamilies.aspx?ID=396\">Adamantine</a></td> <td><a href=\"https://2e.aonprd.com/Traits.aspx?ID=676\">Primal</a></td> <td>Bludgeoning</td> </tr> <tr> <td><a href=\"https://2e.aonprd.com/MonsterFamilies.aspx?ID=397\">Conspirator</a></td> <td><a href=\"https://2e.aonprd.com/Traits.aspx?ID=662\">Occult</a></td> <td><a href=\"https://2e.aonprd.com/Traits.aspx?ID=669\">Poison</a></td> </tr> <tr> <td><a href=\"https://2e.aonprd.com/MonsterFamilies.aspx?ID=398\">Diabolic</a></td> <td><a href=\"https://2e.aonprd.com/Traits.aspx?ID=579\">Divine</a></td> <td><a href=\"https://2e.aonprd.com/Traits.aspx?ID=604\">Fire</a></td> </tr> <tr> <td><a href=\"https://2e.aonprd.com/MonsterFamilies.aspx?ID=399\">Empyreal</a></td> <td><a href=\"https://2e.aonprd.com/Traits.aspx?ID=579\">Divine</a></td> <td><a href=\"https://2e.aonprd.com/Traits.aspx?ID=737\">Spirit</a></td> </tr> <tr> <td><a href=\"https://2e.aonprd.com/MonsterFamilies.aspx?ID=400\">Fortune</a></td> <td><a href=\"https://2e.aonprd.com/Traits.aspx?ID=534\">Arcane</a></td> <td><a href=\"https://2e.aonprd.com/Traits.aspx?ID=610\">Force</a></td> </tr> <tr> <td><a href=\"https://2e.aonprd.com/MonsterFamilies.aspx?ID=401\">Horned</a></td> <td><a href=\"https://2e.aonprd.com/Traits.aspx?ID=676\">Primal</a></td> <td><a href=\"https://2e.aonprd.com/Traits.aspx?ID=669\">Poison</a></td> </tr> <tr> <td><a href=\"https://2e.aonprd.com/MonsterFamilies.aspx?ID=402\">Mirage</a></td> <td><a href=\"https://2e.aonprd.com/Traits.aspx?ID=534\">Arcane</a></td> <td><a href=\"https://2e.aonprd.com/Traits.aspx?ID=647\">Mental</a></td> </tr> <tr> <td><a href=\"https://2e.aonprd.com/MonsterFamilies.aspx?ID=403\">Omen</a></td> <td><a href=\"https://2e.aonprd.com/Traits.aspx?ID=662\">Occult</a></td> <td><a href=\"https://2e.aonprd.com/Traits.aspx?ID=647\">Mental</a></td> </tr> </table></p><p>When you rage, you can increase the additional damage from Rage from 2 to 4 and change its damage type to match that of your instinct’s dragon breath instead of the damage type for your weapon or unarmed attack. If you do this, your Rage action gains the trait matching your dragon instinct’s tradition, as well as the trait matching the damage type where applicable.</p><p>When you use draconic rage, you increase the additional damage from Rage from 4 to 8. If you have greater weapon specialization, instead increase the damage from Rage when using draconic rage from 8 to 16.</p><p>You resist piercing damage and the damage type of your instinct’s dragon breath.</p>",
-  "url": "https://2e.aonprd.com/Instincts.aspx?ID=9",
-  "source": "Player Core 2",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Инстинкт дракона",
+  "html": "Вашу ярость питает гнев могущественного дракона, наделяя вас невероятными способностями. Возможно, ваш народ благоговеет перед великолепием этих существ, а может, вы установили эту связь, когда испили драконьей крови, искупались   в ней или увидели, как змей спалил дотла вашу родную деревню. Выберите наиболее подходящий вам вид дракона из таблицы ниже. Приведённые в ней драконы — из «Основного бестиария», однако ведущий может позволить вам выбрать дракона из другого источника, определив его традицию и тип драконьего дыхания.\n<h5 class=\"h5-header\">Инстинкты дракона</h5>\n<table class=\"inner\"><tbody>\n<tr>\n<th>Дракон</th>\n<th>Традиция</th>\n<th>Губительное дыхание</th>\n</tr>\n<tr>\n<td><a class=\"item-link quicklink item-link--monsterfamily\" data-key=\"monsterfamily/396\" href=\"https://pf2.ru/monsterfamilies/dragon, adamantine\">Адамантиновый</a></td>\n<td><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/676\" href=\"https://pf2.ru/traits/primal\">Первобытная</a></td>\n<td>Дробящий</td>\n</tr><tr><td><a class=\"item-link quicklink item-link--monsterfamily\" data-key=\"monsterfamily/397\" href=\"https://pf2.ru/monsterfamilies/dragon, conspirator\">Дракон махинатор</a></td>\n<td><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/662\" href=\"https://pf2.ru/traits/occult\">Оккультная</a></td>\n<td><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/669\" href=\"https://pf2.ru/traits/poison\">Ядовитый</a></td>\n</tr><tr><td><a class=\"item-link quicklink item-link--monsterfamily\" data-key=\"monsterfamily/398\" href=\"https://pf2.ru/monsterfamilies/dragon, diabolic\">Дьявольский</a></td>\n<td><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/579\" href=\"https://pf2.ru/traits/divine\">Сакральная</a></td>\n<td><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/604\" href=\"https://pf2.ru/traits/fire\">Огненный</a></td>\n</tr><tr><td><a class=\"item-link quicklink item-link--monsterfamily\" data-key=\"monsterfamily/399\" href=\"https://pf2.ru/monsterfamilies/dragon, empyreal\">Эмпирейский</a></td>\n<td><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/579\" href=\"https://pf2.ru/traits/divine\">Сакральная</a></td>\n<td><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/737\" href=\"https://pf2.ru/traits/spirit\">Духовный</a></td>\n</tr><tr><td><a class=\"item-link quicklink item-link--monsterfamily\" data-key=\"monsterfamily/400\" href=\"https://pf2.ru/monsterfamilies/dragon, fortune\">Дракон удачи</a></td>\n<td><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/534\" href=\"https://pf2.ru/traits/arcane\">Мистическая</a></td>\n<td><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/610\" href=\"https://pf2.ru/traits/force\">Силовой</a></td>\n</tr><tr><td><a class=\"item-link quicklink item-link--monsterfamily\" data-key=\"monsterfamily/401\" href=\"https://pf2.ru/monsterfamilies/dragon, horned\">Рогатый</a></td>\n<td><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/676\" href=\"https://pf2.ru/traits/primal\">Первобытная</a></td>\n<td><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/669\" href=\"https://pf2.ru/traits/poison\">Ядовитый</a></td>\n</tr><tr><td><a class=\"item-link quicklink item-link--monsterfamily\" data-key=\"monsterfamily/402\" href=\"https://pf2.ru/monsterfamilies/dragon, mirage\">Миражный</a></td>\n<td><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/534\" href=\"https://pf2.ru/traits/arcane\">Мистическая</a></td>\n<td><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/647\" href=\"https://pf2.ru/traits/mental\">Ментальный</a></td>\n</tr><tr><td><a class=\"item-link quicklink item-link--monsterfamily\" data-key=\"monsterfamily/403\" href=\"https://pf2.ru/monsterfamilies/dragon, omen\">Дракон судьбы</a></td>\n<td><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/662\" href=\"https://pf2.ru/traits/occult\">Оккультная</a></td>\n<td><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/647\" href=\"https://pf2.ru/traits/mental\">Ментальный</a></td>\n</tr></tbody>\n</table>\n<h2 class=\"h2-header\">Инстинктивная Способность—Драконья ярость</h2>\n<p class=\"subclass-feature-description\">Входя в Ярость, вы можете увеличить дополнительный урон от Ярости с 2 до 4\nи сменить его тип с обычного для оружия или безоружной атаки на тип урона драконьего дыхания вашего дракона. Если вы решаете так поступить, действие Ярость получает дескриптор соответствующей традиции дракона, а также дескриптор, соответствующий типу урона.\n</p>\n<h2 class=\"h2-header\">Привычная Способность<span class=\"item-type\">7 уровень</span></h2>\n<p class=\"subclass-feature-description\">При использовании драконьей ярости дополнительный урон от Ярости увеличивается с 4 до 8. Если у вас есть классовая особенность улучшенное привычное оружие, дополнительный урон от Ярости увеличивается с 8 до 16.</p>\n<h2 class=\"h2-header\">Яростная устойчивость<span class=\"item-type\">9 уровень</span></h2>\n<p class=\"subclass-feature-description\">Вы устойчивы к колющему урону и типу урона драконьего дыхания вашего дракона.</p>",
+  "url": "https://pf2.ruhttps://pf2.ru/barbarianinstincts/dragon",
+  "source": "Player Core 2"
  },
  "instinct-elemental": {
-  "name": "Elemental",
-  "html": "<p>This instinct option for barbarians allows you to channel elemental forces, bonding with a single element and its associated plane. Perhaps your ancestors were elemental conjurers or blessed by an elemental lord. Select an element from the Elemental Instincts table to be your instinct's element. If your element offers multiple damage types, choose one of those type when you select your element.</p><h4>Elemental Instincts</h4><p><table><tr><td><b>Element</b></td><td><b>Trait</b></td><td><b>Damage</b></td></tr> <tr><td>Air</td><td>Air</td><td>Electricity or slashing</td></tr> <tr><td>Earth</td><td>Earth</td><td>Bludgeoning or piercing</td></tr> <tr><td>Fire</td><td>Fire</td><td>Fire</td></tr> <tr><td>Metal</td><td>Metal</td><td>Piercing or slashing</td></tr> <tr><td>Water</td><td>Water</td><td>Bludgeoning or cold</td></tr> <tr><td>Wood</td><td>Wood</td><td>Bludgeoning or piercing</td></tr></table></p><p>Disrespecting an elemental creature is anathema to your instinct; defending yourself against one is not. Purposefully despoiling the elemental plane associated with your element is anathema to your instinct, though this doesn't prevent you from responsibly altering that plane.</p><p>While raging, you're cloaked in a vortex of elemental matter; you become <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=4\">concealed</a> against ranged attacks. You can't use this concealment to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=62\">Hide</a> or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=63\">Sneak</a>. While raging, you increase the additional damage from <a href=\"https://2e.aonprd.com/Actions.aspx?ID=3\">Rage</a> from 2 to 4 and change its damage type to the one you selected for your element. If you have any <a href=\"https://2e.aonprd.com/Classes.aspx?ID=23\">kineticist</a> <a href=\"https://2e.aonprd.com/Traits.aspx?ID=502\">impulses</a> with the same element type as the one you chose for your instinct, such as ones gained by taking the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4333\">Kineticist Dedication</a> multiclass feat, you can use them while raging even if they have the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=561\">concentrate</a> trait.</p><p>When you use elemental rage, you increase the damage from <a href=\"https://2e.aonprd.com/Actions.aspx?ID=3\">Rage</a> from 4 to 6. If you have greater weapon specialization, instead increase the damage from Rage when using elemental rage from 6 to 12.</p><p>You resist the damage dealt by attacks and abilities of elemental creatures of your chosen element, as well as creatures made of your element, regardless of the damage type. You also resist damage dealt by attacks, spells, and abilities with your elemental trait.</p>",
-  "url": "https://2e.aonprd.com/Instincts.aspx?ID=7",
-  "source": "Rage of Elements",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Инстинкт стихии",
+  "html": "Этот инстинкт для варвара позволяет вам управлять силами стихий, связываясь с одной стихией и её планом. Возможно, ваши предки были стихийными заклинателями или получили благословение повелителя стихии. Если ваша стихия предлагает несколько типов урона, выберите один из этих типов при выборе стихии.\n<h2 class=\"h2-header\">Инстинкт стихии</h2>\n<table class=\"inner\">\n<tbody>\n<tr>\n<td><b>Стихия</b></td><td><b>Дескриптор</b></td><td><b>Урон</b></td></tr>\n<tr>\n<td>Воздух</td><td>Воздух</td><td>Режущий или электричество</td></tr>\n<tr>\n<td>Земля</td><td>Земля</td><td>Дробящий или колющий</td></tr>\n<tr>\n<td>Огонь</td><td>Огонь</td><td>Огонь</td></tr>\n<tr>\n<td>Металл</td><td>Металл</td><td>Колющий или режущий</td></tr>\n<tr>\n<td>Вода</td><td>Вода</td><td>Дробящий или холод</td></tr>\n<tr>\n<td>Дерево</td><td>Дерево</td><td>Дробящий или колющий</td></tr>\n</tbody>\n</table>\n<h2 class=\"h2-header\">Табу</h2>\nНеуважение к стихийному существу является нарушением табу для вашего инстинкта; защита себя от одного из них — нет. Умышленная порча плана, связанного с вашей стихией, является нарушением табу для вашего инстинкта, хотя это не мешает вам, с принятием на себя ответственности, изменять этот план.\n<h2 class=\"h2-header\">Стихийная ярость (инстинктивная способность)</h2>\nВо время ярости вы окутаны вихрем стихийной материи; вы становитесь <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/62\" href=\"https://pf2.ru/conditions/concealed\">плохо видимыми</a> для дистанционных атак. Вы не можете использовать эту способность для того, чтобы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2404\" href=\"https://pf2.ru/actions/hide\">Спрятаться</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2405\" href=\"https://pf2.ru/actions/sneak\">Красться</a>. Во время <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2802\" href=\"https://pf2.ru/actions/rage\">Ярости</a> вы увеличиваете дополнительный урон от Ярости с 2 до 4 и изменяете его тип на тот, который вы выбрали для своей стихии.<br>\nЕсли у вас есть <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/502\" href=\"https://pf2.ru/traits/impulse\">импульсы</a> <a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/23\" href=\"https://pf2.ru/classes/kineticist?tab=details\">кинетика</a> того же типа стихии, что вы выбрали для своего инстинкта, такие же как те, которые вы получаете, взяв мультиклассовую черту Посвящение в Кинетики, они получают дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/680\" href=\"https://pf2.ru/traits/rage\">«ярость»</a>.\n<h2 class=\"h2-header\">Привычная способность<span class=\"item-type\">7 уровень</span>\n</h2>\nКогда вы используете стихийную ярость, вы увеличиваете урон от Ярости с 4 до 6. Если у вас есть улучшенное привычное оружие, увеличьте урон от Ярости при использовании стихийной ярости с 6 до 12.\n<h2 class=\"h2-header\">Яростная устойчивость<span class=\"item-type\">9 уровень</span>\n</h2>\nВы устойчивы к урону, получаемому от атак и способностей стихийных существ вашей выбранной стихии, а также от существ, состоящих из вашей стихии, независимо от типа урона. Вы также устойчивы к урону, полученному от атак, заклинаний и способностей с дескриптором вашей стихии.",
+  "url": "https://pf2.ruhttps://pf2.ru/barbarianinstincts/elemental%20instinct",
+  "source": "Rage of Elements"
  },
  "instinct-fury": {
-  "name": "Fury",
-  "html": "<p>Your rage comes from a deep and purely personal well within you. You use your rage as you choose.</p><p>Increase the additional damage from Rage from 2 to 3. You gain a bonus 1st-level barbarian feat.</p><p>Increase the additional damage from Rage from 3 to 7. If you have greater weapon specialization, instead increase the additional damage from Rage to 13.</p><p>You resist physical weapon damage, but not physical damage from other sources (such as unarmed attacks).</p>",
-  "url": "https://2e.aonprd.com/Instincts.aspx?ID=10",
-  "source": "Player Core 2",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Инстинкт гнева",
+  "html": "Источник вашей ярости кроется в вас самом. Вы используете свою ярость как пожелаете.\n<h2 class=\"h2-header\">Инстинктивная Способность—Неудержимое неистовство</h2>\n<p class=\"subclass-feature-description\">Дополнительный урон от Ярости увеличивается с 2 до 3. Вы получаете дополнительную черту варвара 1 уровня.</p>\n<h2 class=\"h2-header\">Привычная Способность<span class=\"item-type\">7 уровень</span></h2>\n<p class=\"subclass-feature-description\">Дополнительный урон от Ярости увеличивается с 3 до 7.  Если у вас есть классовая особенность улучшенное привычное оружие, дополнительный урон   от Ярости увеличивается до 13.  </p>\n<h2 class=\"h2-header\">Яростная устойчивость<span class=\"item-type\">9 уровень</span></h2>\n<p class=\"subclass-feature-description\">Вы устойчивы ко всему физическому урону от оружия, но не к физическому урону от других источников (например, безоружных атак).</p>",
+  "url": "https://pf2.ruhttps://pf2.ru/barbarianinstincts/fury",
+  "source": "Player Core 2"
  },
  "instinct-giant": {
-  "name": "Giant",
-  "html": "<p>Your rage gives you the raw power and size of a giant. This doesn’t necessarily mean you revere giants—you might scoff at them or even aspire to slay them! You could instead seem like a giant to other people due to your exceptional strength or larger-than-life emotions and ego.</p><p>You can use a weapon built for a Large creature if you are Small or Medium (both normally and when raging). If you’re not Small or Medium, you can use a weapon built for a creature one size larger than you. You start with one such weapon, which you receive for free. It must be a common melee or ranged weapon, it must have a Price of 9 gp or less (not including the Price adjustment for being a larger weapon), and it must be common or you must otherwise have access to it. It is your personal weapon and has no value if sold unless you later add runes to it, and it has the normal Bulk for a weapon of its <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2163\">size</a>.</p><p>When wielding a larger weapon in combat, increase your additional damage from Rage from 2 to 6, but you have the <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=61\">clumsy</a> 1 condition because of the weapon’s unwieldy size. You can’t remove this clumsy condition or ignore its penalties by any means while wielding the weapon.</p><p>Increase the damage from Rage when using a larger weapon from 6 to 10; if you have greater weapon specialization, increase it from 10 to 18.</p><p>You resist bludgeoning damage and your choice of cold, electricity, or fire, chosen when you gain raging resistance.</p>",
-  "url": "https://2e.aonprd.com/Instincts.aspx?ID=11",
-  "source": "Player Core 2",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Инстинкт великана",
+  "html": "Впав в ярость, вы получаете грубую силу и размеры великана. Это не означает, что вы почитаете великанов, — напротив, вы можете и презирать их, и даже стараться искоренить! Кроме того, вы можете казаться великаном из-за исключительной физической мощи или силы эмоций и величины самомнения.\n<h2 class=\"h2-header\">Инстинктивная Способность—Убийца титанов</h2>\n<p class=\"subclass-feature-description\">Если вы — существо среднего или небольшого размера, то можете использовать оружие, предназначенное для существ крупного размера (и во время Ярости, и вообще). Если же вы любого другого размера, то можете использовать оружие для существ размером на одну категорию больше вашей. Вы начинаете с одним таким оружием, полученным бесплатно. Это может быть как оружие ближнего боя, так и дистанционное, но его цена не должна превышать 9 зм (без учёта изменения цены за счёт размера оружия); оно должно быть обычным, или у вас должен быть к нему доступ. Это ваше личное оружие — оно не имеет цены при продаже, если только вы не нанесёте на него руны. Весит оно как обычное оружие соответствующего размера.<br>\nКогда вы используете это оружие в бою, дополнительный урон от Ярости увеличивается с 2 до 6, но вы получаете <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/61\" href=\"https://pf2.ru/conditions/clumsy\">неуклюжесть 1</a>, поскольку оружие достаточно громоздкое. Вы никаким образом не можете избавиться от этого состояния или игнорировать его штрафы, пока используете это оружие.</p>\n<h2 class=\"h2-header\">Привычная Способность<span class=\"item-type\">7 уровень</span></h2>\n<p class=\"subclass-feature-description\">При использовании более крупного оружия дополнительный урон от Ярости увеличивается с 6 до 10. Если у вас есть классовая особенность улучшенное привычное оружие, дополнительный урон от Ярости увеличивается с 10 до 18.</p>\n<h2 class=\"h2-header\">Яростная устойчивость<span class=\"item-type\">9 уровень</span></h2>\n<p class=\"subclass-feature-description\">Вы устойчивы к дробящему урону и к ещё одному типу урона, который выбираете при получении этой способности: огонь, холод или электричество.</p>",
+  "url": "https://pf2.ruhttps://pf2.ru/barbarianinstincts/giant",
+  "source": "Player Core 2"
  },
  "instinct-ligneous": {
   "name": "Ligneous",
@@ -68,18 +61,16 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "instinct-spirit": {
-  "name": "Spirit",
-  "html": "<p>Whether you are emotionally sensitive to the spirits around you; worship ancestors or apparitions; or are haunted by the specter of an ancestor, relative, friend, or foe, your rage takes the form of a spiritual possession.</p><p>When you rage, you can increase the additional damage from Rage from 2 to 3 and change its damage type to spirit, instead of the damage type for your weapon or unarmed attack (choose each time you Rage). If you choose to deal spirit damage, your weapon or unarmed attack gains the effects of the <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2840\"><i>ghost touch</i></a> property rune, which makes it more effective against <a href=\"https://2e.aonprd.com/Traits.aspx?ID=632\">incorporeal</a> creatures, and your Rage action gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=579\">divine</a> and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=737\">spirit</a> traits.</p><p>When using spirit rage, increase the damage from Rage from 3 to 7. If you have greater weapon specialization, instead increase the damage when using spirit rage to 13.</p><p>You resist void damage, as well as damage dealt by the attacks and abilities of <a href=\"https://2e.aonprd.com/Traits.aspx?ID=722\">undead</a> creatures, regardless of the damage type.</p>",
-  "url": "https://2e.aonprd.com/Instincts.aspx?ID=12",
-  "source": "Player Core 2",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Инстинкт духа",
+  "html": "Вы можете быть эмоционально восприимчивы к окружающим вас духам, почитать призраков или духов предков, а может быть, вас преследует призрак предка, родственника, друга или врага — вне зависимости от причин ваша ярость выглядит как вселение духа.\n<h2 class=\"h2-header\">Инстинктивная Способность—Призрачная ярость</h2>\n<p class=\"subclass-feature-description\">Входя в Ярость, вы можете увеличить дополнительный урон от Ярости с 2 до 3\nи сменить его тип с обычного для оружия или безоружной атаки на урон духом (выбор вы совершаете каждый раз, когда используете Ярость). Если вы решите наносить урон духом, ваше оружие или безоружная атака получает эффекты атрибутивной руны <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2840\" href=\"https://pf2.ru/equipment/ghost touch\">призрачного касания</a>, становясь эффективнее против <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/632\" href=\"https://pf2.ru/traits/incorporeal\">бестелесных</a> существ, а ваше действие Ярость получает дескрипторы <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/737\" href=\"https://pf2.ru/traits/spirit\">«дух»</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/579\" href=\"https://pf2.ru/traits/divine\">«сакральный»</a>.</p>\n<h2 class=\"h2-header\">Привычная Способность<span class=\"item-type\">7 уровень</span></h2>\n<p class=\"subclass-feature-description\">При использовании призрачной ярости дополнительный урон от Ярости увеличивается с 3 до 7. Если у вас есть классовая особенность улучшенное привычное оружие, дополнительный урон при использовании призрачной ярости вместо этого увеличивается до 13.</p>\n<h2 class=\"h2-header\">Яростная устойчивость<span class=\"item-type\">9 уровень</span></h2>\n<p class=\"subclass-feature-description\">Вы устойчивы к урону пустотой, а также к урону, наносимому атаками и способностями нежити (вне зависимости от типа).</p>",
+  "url": "https://pf2.ruhttps://pf2.ru/barbarianinstincts/spirit",
+  "source": "Player Core 2"
  },
  "instinct-superstition": {
-  "name": "Superstition",
-  "html": "<p>A deep distrust of magic drives you to forgo and counter the metaphysical nonsense of spellcasters. Whether you’re a member of a superstitious family or culture that distrusts magic, a warrior in constant battle against wizards and witches, a survivor of a magical accident that instilled an intense aversion in your mind and body, or a scion of a bloodline known for its magic resistance, your rage is inimical to magic. This makes you an excellent mage hunter but slow to trust practitioners of magical arts.</p><p>Your deep superstition means it’s anathema for you to learn or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2734\">Cast a Spell</a>, or to wield or use an item that can be activated to Cast a Spell. If you violate this anathema, you lose the instinct’s abilities and any feats that list the instinct as a prerequisite until you spend 1 day of downtime re-centering yourself, though you keep all your other barbarian abilities.</p><p>While raging, you gain a +2 status bonus to all saves against magic. Increase your damage from Rage from 2 to 3, or 4 against creatures you have witnessed Casting a Spell within the last hour. When you Rage, you regain Hit Point equal to the temporary HP you gained from the Rage action; you then can’t regain HP in this way again for 10 minutes. While raging, if you willingly accept the effects of a magic spell or effect, you are <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=76\">frightened</a> 1. You cannot reduce your frightened condition below 1 as long as you are affected by the spell or effect.</p><p>Increase the damage from Rage from 3 to 7, or 8 against creatures you have witnessed <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2734\">Casting a Spell</a> within the last hour. If you have greater weapon specialization, instead increase the damage from Rage to 13, or 16 against creatures you have witnessed Casting a Spell within the last hour.</p><p>Choose two associated magical traditions: <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=1\">arcane</a> and <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=3\">occult</a>, arcane and <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=4\">primal</a>, <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=2\">divine</a> and occult, or divine and primal. The resistance from your raging resistance class feature applies against all damage you take from spells cast with these two traditions of magic, regardless of the type of damage dealt by the spell.</p>",
-  "url": "https://2e.aonprd.com/Instincts.aspx?ID=13",
-  "source": "Player Core 2",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Инстинкт предрассудков",
+  "html": "Из-за глубокого недоверия к магии вы терпеть не можете метафизические бредни заклинателей. Возможно, вы родом из суеверной семьи или культуры, опасливо относящейся к магии,   или же по собственной воле вышли на тропу войны против ведьм и волшебников. Быть может, вы выжили в некоем магическом инциденте, из-за чего ваши тело и дух начали отторгать магию, либо же это передалось вам по наследству. Так или иначе, ваша ярость губительна для любых проявлений магии. Благодаря этой особенности из вас вышел отличный охотник на магов, однако доверяете вы им неохотно.\n<h2 class=\"h2-header\">Инстинктивная Способность—Стойкость предрассудков</h2>\n<p class=\"subclass-feature-description\">Вы настолько предубеждены против магии, что изучение и <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">Сотворение заклинаний</a> стало для вас табу, так же как и использование предметов, активация которых позволяет Сотворить заклинание. Нарушив это табу, вы теряете способности инстинкта и все черты, для которых инстинкт предрассудков является критерием. Чтобы вернуть их, вам нужно провести 1 день в режиме свободного времени, восстанавливая внутреннее равновесие. На остальные способности варвара это табу никак не влияет.<br>\nВо время Ярости вы получаете бонус состояния +2 ко всем испытаниям против магии. Ваш дополнительный урон от Ярости увеличивается с 2 до 3, а урон по существам, Сотворявшим заклинания в вашем присутствии в течение последнего часа, — до 4. При использовании действия Ярость вы восстанавливаете ПЗ, равные временным ПЗ, полученным от этой Ярости; после этого вы не можете восстанавливать ПЗ таким же образом в течение 10 минут. Если во время ярости вы добровольно принимаете магический эффект или эффект заклинания, вы получаете <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/76\" href=\"https://pf2.ru/conditions/frightened\">испуг 1</a>. Вы не можете снизить состояние испуга ниже 1, пока  не окончится действие этого заклинания или эффекта.\n</p>\n<h2 class=\"h2-header\">Привычная Способность<span class=\"item-type\">7 уровень</span></h2>\n<p class=\"subclass-feature-description\">Ваш дополнительный урон   от Ярости увеличивается до 7, а урон по существам, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">Сотворявшим заклинания</a> в вашем присутствии в течение последнего часа, — до 8. Если у вас есть классовая особенность улучшенное привычное оружие, дополнительный урон от Ярости вместо этого увеличивается до 13, а урон по существам, Сотворявшим заклинания в вашем присутствии в течение последнего часа, — до 16.  </p>\n<h2 class=\"h2-header\">Яростная устойчивость<span class=\"item-type\">9 уровень</span></h2>\n<p class=\"subclass-feature-description\">Выберите две связанные магические традиции: мистическая и оккультная, мистическая и первобытная, оккультная и сакральная или первобытная и сакральная. Вы устойчивы к урону заклинаний этих магических традиций (вне зависимости от типа).</p>",
+  "url": "https://pf2.ruhttps://pf2.ru/barbarianinstincts/superstition",
+  "source": "Player Core 2"
  },
  "theme-rage": {
   "name": "Ярость",
@@ -106,301 +97,285 @@
   "html": "Feats of the spirit, giant, elemental, fury and superstition instincts."
  },
  "feat-5806": {
-  "name": "Acute Vision",
-  "html": "<p>When you are raging, your visual senses improve, granting you <a href=\"https://2e.aonprd.com/Rules.aspx?ID=415\">darkvision</a>.</p>",
+  "name": "Острое зрение",
+  "html": "Когда вы в ярости, ваше зрение обостряется: вы получаете ночное зрение.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5806",
-  "source": "Player Core 2 pg. 77",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/acute%20vision",
+  "source": "Основная книга игрока 2"
  },
  "feat-5807": {
-  "name": "Adrenaline Rush",
-  "html": "<p>In the heat of battle, you are capable of amazing feats of strength. While you are raging, increase your encumbered and maximum Bulk limits by 2; you also gain a +1 status bonus to <a href=\"https://2e.aonprd.com/Skills.aspx?ID=36\">Athletics</a> checks to lift heavy objects, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2296\">Escape</a>, and <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2375\">Force Open</a>.</p>",
+  "name": "Выброс адреналина",
+  "html": "В пылу битвы вы способны на невероятные подвиги. Пока вы в ярости, ваш максимальный переносимый вес и вес, который вы можете переносить, не становясь нагруженным, увеличиваются на 2; вы также получаете бонус состояния +1 к проверкам Атлетики для поднятия тяжёлых объектов, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2375\" href=\"https://pf2.ru/actions/force open\">Ломания</a> и <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2296\" href=\"https://pf2.ru/actions/escape\">Освобождения</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5807",
-  "source": "Player Core 2 pg. 77",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/adrenaline%20rush",
+  "source": "Основная книга игрока 2"
  },
  "feat-5808": {
-  "name": "Draconic Arrogance",
-  "html": "<p>Few can sway you from your goals while the fury of combat fills you. While raging, you gain a +2 status bonus to saving throws against <a href=\"https://2e.aonprd.com/Traits.aspx?ID=590\">emotion</a> effects.</p>",
-  "prereqText": "dragon instinct",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Instincts.aspx?ID=9\">dragon instinct</a>",
+  "name": "Высокомерие дракона",
+  "html": "Мало кто способен помешать вам достичь цели, покуда вас наполняет ярость битвы. Пока вы в ярости, вы получаете бонус состояния +2 к испытаниям против эффектов с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/590\" href=\"https://pf2.ru/traits/emotion\">«эмоции»</a>.",
+  "prereqText": "инстинкт дракона",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--barbarianinstinct\" data-key=\"barbarianinstinct/9\" href=\"https://pf2.ru/barbarianinstincts/dragon\">инстинкт дракона</a>",
   "fields": {},
   "traits": [
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5808",
-  "source": "Player Core 2 pg. 77",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/draconic%20arrogance",
+  "source": "Основная книга игрока 2"
  },
  "feat-5809": {
-  "name": "Moment of Clarity",
-  "html": "<p>You push back your rage for a moment in order to think clearly. Until the end of this turn, you can use actions with the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=561\">concentrate</a> trait even if those actions don't have the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=680\">rage</a> trait.</p>",
+  "name": "Мгновение ясности",
+  "html": "Вы на мгновение сдерживаете ярость, чтобы трезво оценить ситуацию. До конца этого хода вы можете совершать действия с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/561\" href=\"https://pf2.ru/traits/concentrate\">«концентрация»</a>, даже если у них нет дескриптора <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/680\" href=\"https://pf2.ru/traits/rage\">«ярость»</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5809",
-  "source": "Player Core 2 pg. 77",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/moment%20of%20clarity",
+  "source": "Основная книга игрока 2"
  },
  "feat-5810": {
-  "name": "Raging Intimidation",
-  "html": "<p>Your fury fills your foes with fear. While you are raging, your <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2395\">Demoralize</a> and <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5208\">Scare to Death</a> actions (from the Intimidation skill and an Intimidation skill feat, respectively) gain the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=680\">rage</a> trait, allowing you to use them while raging. As soon as you meet the prerequisites for the skill feats <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5162\">Intimidating Glare</a> and Scare to Death, you gain these feats.</p>",
+  "name": "Яростное запугивание",
+  "html": "Ваш гнев пугает врагов. Пока вы в ярости, ваши действия <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2395\" href=\"https://pf2.ru/actions/demoralize\">Деморализация</a> и <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5208\" href=\"https://pf2.ru/feats/scare to death\">Смертельный испуг</a> (задача навыка Запугивание и черта навыка Запугивание соответственно) получают дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/680\" href=\"https://pf2.ru/traits/rage\">«ярость»</a>, позволяя использовать их во время ярости. Вы получите черты Смертельный испуг и <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5162\" href=\"https://pf2.ru/feats/intimidating glare\">Устрашающий взгляд</a>, как только будете удовлетворять их критериям.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5810",
-  "source": "Player Core 2 pg. 77",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/raging%20intimidation",
+  "source": "Основная книга игрока 2"
  },
  "feat-5811": {
-  "name": "Raging Thrower",
-  "html": "<p><a href=\"https://2e.aonprd.com/Traits.aspx?ID=711\">Thrown</a> weapons become especially deadly in your fury. You apply the additional damage from <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2802\">Rage</a> to your thrown weapon attacks. If you have the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=174\">Brutal Critical</a> feat or the <a href=\"https://2e.aonprd.com/Classes.aspx?ID=2\">devastator class feature</a>, apply their benefits to thrown weapon attacks.</p>",
+  "name": "Яростный метатель",
+  "html": "<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/711\" href=\"https://pf2.ru/traits/thrown\">Метательное</a> оружие становится более смертоносным во время ярости. Вы добавляете дополнительный урон от <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2802\" href=\"https://pf2.ru/actions/rage\">Ярости</a> к атакам метательным оружием. Если у вас есть черта <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5873\" href=\"https://pf2.ru/feats/brutal critical\">Жестокий критический удар</a> или классовая особенность разрушитель, атаки метательным оружием также получают их преимущества.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5811",
-  "source": "Player Core 2 pg. 77",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/raging%20thrower",
+  "source": "Основная книга игрока 2"
  },
  "feat-4774": {
-  "name": "Sudden Charge",
-  "html": "<p>With a quick sprint, you dash up to your foe and swing. Stride twice. If you end your movement within melee reach of at least one enemy, you can make a melee Strike against that enemy. You can use Sudden Charge while Burrowing, Climbing, Flying, or Swimming instead of Striding if you have the corresponding movement type.</p>",
+  "name": "Внезапный натиск",
+  "html": "Вы быстро подбегаете к врагу и атакуете его. Совершите Перемещение дважды. Если по завершении движения в пределах вашей зоны досягаемости в ближнем бою будет хотя бы один противник, вы можете совершить по нему Удар в ближнем бою. Вы можете использовать эту черту для Лазания, Плавания, Полёта или Рытья вместо Перемещения, если у вас есть соответствующий тип перемещения.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "fighter",
-    "name": "Fighter"
+    "name": "Воин"
    },
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4774",
-  "source": "Player Core pg. 141",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/sudden%20charge",
+  "source": "Основная книга игрока"
  },
  "feat-5812": {
-  "name": "Acute Scent",
-  "html": "<p>When your anger is heightened, your sense of smell improves. While you're raging, you gain <a href=\"https://2e.aonprd.com/Rules.aspx?ID=412\">imprecise</a> <a href=\"https://2e.aonprd.com/Rules.aspx?ID=417\">scent</a> with a range of 30 feet.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=5840\">Instinctive Strike</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5822\">Supernatural Senses</a></p>",
+  "name": "Острый нюх",
+  "html": "Когда вы в Ярости, вы лучше различаете запахи. Вы получаете вспомогательный способ восприятия: нюх на расстоянии до 30 футов.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5812",
-  "source": "Player Core 2 pg. 77",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/acute%20scent",
+  "source": "Основная книга игрока 2"
  },
  "feat-5813": {
-  "name": "Bashing Charge",
-  "html": "<p>You smash, bust, and charge through solid obstacles without hesitation. Stride twice. Once during your movement, if your movement passes through or ends adjacent to a door, window, fence, wall, or similar obstacle, you can attempt an <a href=\"https://2e.aonprd.com/Skills.aspx?ID=36\">Athletics</a> check to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2375\">Force Open</a> the obstacle with a +1 circumstance bonus to the roll; on a failure, your movement ends at that obstacle.</p>",
-  "prereqText": "Trained in Athletics",
-  "prereqHtml": "Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=36\">Athletics</a>",
-  "fields": {},
+  "name": "Ломающий натиск",
+  "html": "Без намёка на сомнения вы пробиваетесь сквозь преграды, не гнушаясь рвать, ломать и крушить. Совершите Перемещение дважды. Если вы двигаетесь сквозь дверь, окно, забор, стену либо прочие подобные преграды или заканчиваете рядом с ними перемещение, вы можете один раз совершить проверку Атлетики для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2375\" href=\"https://pf2.ru/actions/force open\">Ломания</a> преграды с ситуативным бонусом +1. При провале ваше перемещение прекращается у преграды. За одно перемещение вы можете проломить лишь одну преграду.",
+  "prereqText": "Изученная Атлетика",
+  "prereqHtml": "Изученная Атлетика",
+  "fields": {
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/182\" href=\"https://pf2.ru/archetypes/zombie\">Zombie</a>"
+  },
   "traits": [
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5813",
-  "source": "Player Core 2 pg. 77",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/bashing%20charge",
+  "source": "Основная книга игрока 2"
  },
  "feat-4353": {
-  "name": "Elemental Evolution",
-  "html": "<p>The elemental power within you is more mutable and versatile than most. Choose a second damage type for your element. Whenever you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=3\">Rage</a>, you can choose that type instead of the damage type you would normally gain. The new damage type can be the one you did not choose when you selected the element initially if you had multiple options available for your element, or one of the following types: <b>air</b> cold, <b>earth</b> poison, <b>fire</b> cold, <b>metal</b> electricity, <b>water</b> acid, <b>wood</b> poison.</p>",
-  "prereqText": "elemental instinct",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Instincts.aspx?ID=7\">elemental instinct</a>",
+  "name": "Стихийная эволюция",
+  "html": "Сила стихии внутри вас изменчивей и универсальней, чем та, которой наделены остальные. Выберите второй тип стихийного урона. Всякий раз, когда вы впадаете в <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2802\" href=\"https://pf2.ru/actions/rage\">Ярость</a>, вы можете выбрать этот тип урона вместо того, который наносите обычно. Новый тип урона может быть как одним из тех, который не был получен вами при первоначальном выборе стихии (если вы выбирали один из предлагаемых типов урона), так и одним из следующих типов: <b>воздух</b> холод, <b>земля</b> яд, <b>огонь</b> холод, <b>металл</b> электричество, <b>вода</b> кислота, <b>дерево</b> яд.",
+  "prereqText": "Инстинкт стихии",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--barbarianinstinct\" data-key=\"barbarianinstinct/7\" href=\"https://pf2.ru/barbarianinstincts/elemental instinct\">Инстинкт стихии</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4353",
-  "source": "Rage of Elements pg. 54",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/elemental%20evolution",
+  "source": "Ярость стихий"
  },
  "feat-5814": {
-  "name": "Furious Finish",
-  "html": "<p>Desperate to finish the fight, you pour all your rage into one final blow. Make a Strike. If it hits, you gain a circumstance bonus to damage equal to the number of rounds remaining in your Rage (maximum 10). After this Strike, your <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2802\">Rage</a> immediately ends, and you are <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=73\">fatigued</a> until you rest for at least 10 minutes.</p>",
+  "name": "Яростное добивание",
+  "html": "Вы стремитесь покончить с врагом и вкладываете в последний удар всю ярость. Совершите Удар. При попадании вы получаете ситуативный бонус к урону, равный оставшейся длительности Ярости в раундах (максимум 10). После этого Удара ваша <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2802\" href=\"https://pf2.ru/actions/rage\">Ярость</a> немедленно завершается, и вы <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/73\" href=\"https://pf2.ru/conditions/fatigued\">утомлены</a>, пока не отдохнёте хотя бы 10 минут.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5814",
-  "source": "Player Core 2 pg. 77",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/furious%20finish",
+  "source": "Основная книга игрока 2"
  },
  "feat-4782": {
-  "name": "Intimidating Strike",
-  "html": "<p>Your blow not only wounds creatures but also shatters their confidence. Make a melee Strike. If you hit and deal damage, the target is frightened 1, or frightened 2 on a critical hit.</p>",
+  "name": "Устрашающий удар",
+  "html": "Ваши удары не только наносят раны, но и подрывают решимость цели. Совершите Удар в ближнем бою. Если он попадает и наносит урон, цель получает испуг 1 (или испуг 2 при критическом ударе).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "emotion",
-    "name": "Emotion"
+    "slug": "fighter",
+    "name": "Воин"
+   },
+   {
+    "slug": "mental",
+    "name": "Ментальный"
    },
    {
     "slug": "fear",
-    "name": "Fear"
+    "name": "Ужас"
    },
    {
-    "slug": "fighter",
-    "name": "Fighter"
-   },
-   {
-    "slug": "mental",
-    "name": "Mental"
+    "slug": "emotion",
+    "name": "Эмоции"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4782",
-  "source": "Player Core pg. 141",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/intimidating%20strike",
+  "source": "Основная книга игрока"
  },
  "feat-5815": {
-  "name": "No Escape",
-  "html": "<p>You keep pace with a retreating foe. Stride up to your Speed, following the enemy and keeping it in reach throughout its movement until it stops moving or you've moved your full Speed. You can use No Escape to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2310\">Burrow</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2374\">Climb</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2312\">Fly</a>, or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2381\">Swim</a> instead of Stride if you have the corresponding movement type.</p>",
+  "name": "Враг не уйдёт",
+  "html": "Вы следуете за отступающим по пятам. Совершите Перемещение на расстояние вплоть до вашей скорости, следуя за противником\nи удерживая его в зоне досягаемости в ходе движения. Вы двигаетесь до тех пор, пока противник не остановится или пока вы не переместитесь на полное значение своей скорости. Вы можете использовать эту черту для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2374\" href=\"https://pf2.ru/actions/climb\">Лазания</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2381\" href=\"https://pf2.ru/actions/swim\">Плавания</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2312\" href=\"https://pf2.ru/actions/fly\">Полёта</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2310\" href=\"https://pf2.ru/actions/burrow\">Рытья</a>, если у вас есть соответствующий тип перемещения.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "An enemy within reach attempts to <a href=\"https://2e.aonprd.com/Traits.aspx?ID=658\">move</a> away from you."
+   "Условие": "противник в вашей зоне досягаемости пытается <span class=\"rhombus-wrap\">"
   },
   "traits": [
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5815",
-  "source": "Player Core 2 pg. 77",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/no%20escape",
+  "source": "Основная книга игрока 2"
  },
  "feat-5816": {
-  "name": "Second Wind",
-  "html": "<p>You can enter a second rage, but afterward you need to catch your breath. When you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2802\">Rage</a>, you can choose to gain  temporary HP from the Rage even if 1 minute hasn't passed (or a full turn if you have the <a href=\"https://2e.aonprd.com/Classes.aspx?ID=2\">revitalizing rage class feature</a>). If you do, once this Rage ends you become <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=73\">fatigued</a> until you rest for 10 minutes.</p>",
+  "name": "Второе дыхание",
+  "html": "Вы можете впасть в ярость повторно, но после этого должны перевести дух. При использовании <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2802\" href=\"https://pf2.ru/actions/rage\">Ярости</a> вы можете получить временные ПЗ, даже если ещё не прошла 1 минута с окончания предыдущей ярости (или не прошёл ход, если у вас есть способность «бодрящая ярость»). Поступив таким образом, по окончании Ярости вы становитесь <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/73\" href=\"https://pf2.ru/conditions/fatigued\">утомлены</a> до тех пор, пока не отдохнёте хотя бы 10 минут.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5816",
-  "source": "Player Core 2 pg. 77",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/second%20wind",
+  "source": "Основная книга игрока 2"
  },
  "feat-5817": {
-  "name": "Shake It Off",
-  "html": "<p>You concentrate on your rage, overcoming fear and fighting back sickness. Reduce your <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=76\">frightened</a> condition value by 1, and attempt a Fortitude save to recover from the <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=91\">sickened</a> condition as if you had spent an action retching; you reduce your sickened condition value by 1 on a failure (but not on a critical failure), by 2 on a success, or by 3 on a critical success.</p>",
+  "name": "Яростное избавление",
+  "html": "Вы концентрируетесь на своей ярости, чтобы преодолеть страх и заставить отступить тошноту. Снизьте значение своего <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/76\" href=\"https://pf2.ru/conditions/frightened\">испуга</a> на 1 и пройдите испытание Стойкости, чтобы избавиться от <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/91\" href=\"https://pf2.ru/conditions/sickened\">тошноты</a>, как если бы потратили действие, чтобы вызвать рвоту; при провале (но не критическом провале) значение тошноты снижается на 1,\nпри успехе — на 2, при критическом успехе — на 3.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5817",
-  "source": "Player Core 2 pg. 78",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/shake%20it%20off",
+  "source": "Основная книга игрока 2"
  },
  "feat-4787": {
-  "name": "Barreling Charge",
-  "html": "<p>You rush forward, moving enemies aside to reach your foe. You <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2305\">Stride</a>, attempting to move through your enemies’ spaces. Roll an <a href=\"https://2e.aonprd.com/Skills.aspx?ID=36\">Athletics</a> check and compare the result to the Fortitude DC of each creature whose space you attempt to move through during your Stride, moving through its space on a success but ending your movement before entering its space on a failure. You can then <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strike</a>, regardless of how your Stride ended. You can use Barreling Charge to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2310\">Burrow</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2374\">Climb</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2312\">Fly</a>, or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2381\">Swim</a> instead of Stride if you have the corresponding movement type.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4829\">Overpowering Charge</a></p>",
-  "prereqText": "Trained in Athletics",
-  "prereqHtml": "Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=3\">Athletics</a>",
+  "name": "Разбрасывающий натиск",
+  "html": "Вы несётесь к врагу, раскидывая всех на своём пути. Вы совершаете Перемещение, пытаясь двигаться через пространства врагов. Пройдите проверку Атлетики и сравните её результат со СЛ Стойкости каждого существа, через чьё пространство пытаетесь пройти во время Перемещения. При успехе вы проходите, а при провале ваше Перемещение прекращается перед пространством существа. После этого вы можете совершить Удар, вне зависимости от результата Перемещения. Вы можете использовать эту черту для Лазания, Плавания, Полёта или Рытья вместо Перемещения, если у вас есть соответствующий тип перемещения.",
+  "prereqText": "Изученная Атлетика",
+  "prereqHtml": "Изученная Атлетика",
   "fields": {},
   "traits": [
    {
     "slug": "fighter",
-    "name": "Fighter"
+    "name": "Воин"
    },
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4787",
-  "source": "Player Core pg. 143",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/barreling%20charge",
+  "source": "Основная книга игрока"
  },
  "feat-5399": {
-  "name": "Brutal Crush",
-  "html": "<p>You've learned how to cloud your foes' minds with the brutal impact of your repeated attacks. Make an unarmed Strike against the same target. If the Strike hits and deals bludgeoning damage, the target is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=94\">stupefied 2</a> for 1 round (stupefied 3 on a critical hit).</p>",
-  "prereqText": "animal instinct or untamed order",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Instincts.aspx?ID=1\">animal instinct</a> or <a href=\"https://2e.aonprd.com/DruidicOrders.aspx?ID=11\">untamed order</a>",
+  "name": "Жестокий сокрушительный удар",
+  "html": "Вы научились затуманивать разум врагов болью от ваших жестоких повторяющихся атак. Совершите безоружный <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> по той же цели. Если Удар попадает в цель и наносит дробящий урон, цель получает состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/94\" href=\"https://pf2.ru/conditions/stupefied\">ошеломление 2</a> на 1 раунд (ошеломление 3 при критическом попадании).",
+  "prereqText": "инстинкт животного или дикий орден",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--barbarianinstinct\" data-key=\"barbarianinstinct/8\" href=\"https://pf2.ru/barbarianinstincts/animal\">инстинкт животного</a> или <a class=\"item-link quicklink item-link--druidicorder\" data-key=\"druidicorder/11\" href=\"https://pf2.ru/druidicorders/untamed\">дикий орден</a>",
   "fields": {
-   "Requirements": "Your last action dealt bludgeoning damage using an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=719\">unarmed</a> Strike granted by a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=657\">morph</a> or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=670\">polymorph</a> effect."
+   "Требования": "ваше последнее действие нанесло дробящий урон с использованием <span class=\"rhombus-wrap\">"
   },
   "traits": [
    {
     "slug": "druid",
-    "name": "Druid"
+    "name": "Друид"
    },
    {
     "slug": "mental",
-    "name": "Mental"
+    "name": "Ментальный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5399",
-  "source": "Howl of the Wild pg. 56",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/brutal%20crush",
+  "source": "Рёв дикой природы"
  },
  "feat-5400": {
-  "name": "Creature Comforts",
-  "html": "<p>You've found comfort in the forms of other creatures, insulating yourself from feelings of fear. Reduce your frightened condition value by 1 (to a minimum of 0).</p>",
-  "prereqText": "animal instinct or untamed order",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Instincts.aspx?ID=1\">animal instinct</a> or <a href=\"https://2e.aonprd.com/DruidicOrders.aspx?ID=11\">untamed order</a>",
+  "name": "Утешение в обличье",
+  "html": "Вы нашли утешение в формах других существ, изолировав себя от чувства страха. Уменьшите значение вашего состояния испуг на 1 (до минимума 0).",
+  "prereqText": "инстинкт животного или дикий орден",
+  "prereqHtml": "инстинкт животного или дикий орден",
   "fields": {
-   "Requirements": "You’re under a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=657\">morph</a> or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=670\">polymorph</a> effect.",
-   "Trigger": "You become <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=76\">frightened</a>."
+   "Условие": "вы получаете состояние <span class=\"rhombus-wrap\">",
+   "Требования": "вы находитесь под действием эффекта с дескриптором <span class=\"rhombus-wrap\">"
   },
   "traits": [
    {
     "slug": "druid",
-    "name": "Druid"
+    "name": "Друид"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5400",
-  "source": "Howl of the Wild pg. 56",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/creature%20comforts",
+  "source": "Рёв дикой природы"
  },
  "feat-2275": {
   "name": "Farabellus Flip",
@@ -486,315 +461,298 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-5818": {
-  "name": "Oversized Throw",
-  "html": "<p>With a great heave, you seize a piece of your surroundings, such as a boulder, log, table, wagon, or chunk of earth, and hurl it at your foes. The object must be your size or one size smaller than you, and it must not have too much Bulk for you to lift it in the first place. Make a ranged Strike with the object; regardless of the result, the object takes the same amount of damage it would deal on a success. The object is a simple ranged weapon that deals 1d10 bludgeoning damage, has a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=248\">range increment</a> of 20 feet, and has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=711\">thrown</a> weapon trait. The damage increases to 2d10 if you have weapon specialization in simple weapons, or 3d10 if you have greater weapon specialization.</p>",
+  "name": "Бросок тяжести",
+  "html": "Вы хватаетесь за нечто тяжёлое: валун, бревно, стол, повозку или попросту ком земли и с недюжинным усилием метаете это во врага. Объект должен быть вашего размера или на одну категорию размера меньше; также вы должны быть способны поднять соответствующий вес. Совершите дистанционный Удар этим объектом. Вне зависимости от результата объект получает столько же урона, сколько бы нанёс при успехе. Этот объект считается простым <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/248\" href=\"https://pf2.ru/traits/range\">дистанционным</a> оружием, которое наносит 1d10 дробящего урона, имеет шаг дистанции 20 футов и дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/711\" href=\"https://pf2.ru/traits/thrown\">«метательное»</a>. Этот урон увеличивается до 2d10, если у вас есть классовая особенность привычное оружие для простого оружия, и до 3d10, если у вас есть классовая особенность улучшенное привычное оружие.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You have one or more hands free."
+   "Требования": "хотя бы одна свободная рука"
   },
   "traits": [
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5818",
-  "source": "Player Core 2 pg. 78",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/oversized%20throw",
+  "source": "Основная книга игрока 2"
  },
  "feat-5819": {
-  "name": "Raging Athlete",
-  "html": "<p>Physical obstacles can't hold back your fury. While you are raging, you gain a climb Speed and swim Speed equal to your land Speed, and the DC of <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2377\">High Jumps</a> and <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2378\">Long Jumps</a> decreases by 10, and you increase your distance on a successful Long Jump by 10 feet. Your distance for a vertical <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2298\">Leap</a> increases to 5 feet vertically, and your distance for a horizontal Leap increases to 15 feet if your Speed is at least 15 feet, and to 20 feet if your Speed is at least 30 feet.</p>",
-  "prereqText": "Expert in Athletics",
-  "prereqHtml": "Expert in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=36\">Athletics</a>",
+  "name": "Яростный атлет",
+  "html": "Ни одно препятствие не сдержит ваш гнев. Пока вы в ярости, вы получаете скорость лазания и скорость плавания, равные вашей наземной скорости. СЛ <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2377\" href=\"https://pf2.ru/actions/high jump\">Прыжка в высоту</a> и <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2378\" href=\"https://pf2.ru/actions/long jump\">Прыжка в длину</a> снижается на 10, а дистанция успешного <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2298\" href=\"https://pf2.ru/actions/leap\">Прыжка</a> в длину увеличивается\nна 10 футов. Кроме того, высота вашего вертикального Прыжка увеличивается до 5 футов, а длина горизонтального Прыжка — до 15 футов, если ваша скорость не меньше 15 футов, или до 20 футов, если она 30 футов и более.",
+  "prereqText": "Экспертная Атлетика",
+  "prereqHtml": "Экспертная Атлетика",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5819",
-  "source": "Player Core 2 pg. 78",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/raging%20athlete",
+  "source": "Основная книга игрока 2"
  },
  "feat-5401": {
-  "name": "Rip and Tear",
-  "html": "<p>You've learned to debilitate your enemies in the same way a hunter tears at their prey. Make an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=719\">unarmed</a> Strike against the same target. If the Strike hits and deals piercing or slashing damage, the target takes an additional 1d6 <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent bleed damage</a>. If you're at least 12th level, increase this to 2d6 persistent bleed damage.</p>",
-  "prereqText": "animal instinct or untamed order",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Instincts.aspx?ID=1\">animal instinct</a> or <a href=\"https://2e.aonprd.com/DruidicOrders.aspx?ID=11\">untamed order</a>",
+  "name": "Рвать и метать",
+  "html": "Вы научились истощать своих врагов так же, как это делает охотник, преследующий свою добычу. Совершите безоружный Удар по той же цели. Если Удар попадает и наносит колющий или режущий урон, цель получает дополнительные 1d6 <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительного урона кровотечением</a>. Если ваш уровень 12 или выше, этот продолжительный урон увеличивается до 2d6.",
+  "prereqText": "инстинкт животного или дикий орден",
+  "prereqHtml": "инстинкт животного или дикий орден",
   "fields": {
-   "Requirements": "Your last action dealt piercing or slashing damage using an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=719\">unarmed</a> Strike granted by a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=657\">morph</a> or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=670\">polymorph</a> effect."
+   "Требования": "вашим последним действием был <span class=\"rhombus-wrap\">"
   },
   "traits": [
    {
     "slug": "druid",
-    "name": "Druid"
+    "name": "Друид"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5401",
-  "source": "Howl of the Wild pg. 56",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/rip%20and%20tear",
+  "source": "Рёв дикой природы"
  },
  "feat-5820": {
-  "name": "Scars of Steel",
-  "html": "<p>When you are struck with the mightiest of blows, you can flex your muscles to turn aside some of the damage. You gain resistance to the triggering attack equal to your Constitution modifier plus half your level.</p>",
-  "prereqText": "fury instinct",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Instincts.aspx?ID=10\">fury instinct</a>",
+  "name": "Стальные шрамы",
+  "html": "Когда вам грозит страшный удар, вы способны напрячь мускулы так, чтобы уменьшить получаемый урон. Вы получаете устойчивость к урону от спровоцировавшей атаки, равную половине вашего уровня + ваш модификатор Выносливости.",
+  "prereqText": "инстинкт гнева",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--barbarianinstinct\" data-key=\"barbarianinstinct/10\" href=\"https://pf2.ru/barbarianinstincts/fury\">инстинкт гнева</a>",
   "fields": {
-   "Trigger": "An opponent critically hits you with an attack that deals physical damage.",
-   "Frequency": "once per day"
+   "Частота": "1 в день",
+   "Условие": "противник наносит вам критический удар атакой, наносящей физический урон"
   },
   "traits": [
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5820",
-  "source": "Player Core 2 pg. 78",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/scars%20of%20steel",
+  "source": "Основная книга игрока 2"
  },
  "feat-5821": {
-  "name": "Spiritual Guides",
-  "html": "<p>Though no one sees them and only you can hear them, the spirits around you constantly chatter, save when you are raging. Sometimes they're even helpful, and their guidance can even cut through the haze of your rage. Reroll the triggering check, using the second result even if it's worse.</p>",
-  "prereqText": "spirit instinct",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Instincts.aspx?ID=12\">spirit instinct</a>",
+  "name": "Духи-наставники",
+  "html": "Хотя никто не видит окружающих вас духов, а слышите их лишь вы, они беспрестанно разговаривают, кроме тех моментов, когда вы пребываете в ярости. Порой эти духи даже полезны. Вы можете прислушаться к их совету, чтобы перебросить спровоцировавшую проверку, но вы должны будете использовать новый результат, даже если он хуже.",
+  "prereqText": "инстинкт духа",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--barbarianinstinct\" data-key=\"barbarianinstinct/12\" href=\"https://pf2.ru/barbarianinstincts/spirit\">инстинкт духа</a>",
   "fields": {
-   "Trigger": "You fail, but don’t critically fail, a Perception check or a skill check.",
-   "Frequency": "once per day"
+   "Частота": "1 в день",
+   "Условие": "вы проваливаете (но не критически проваливаете) проверку Внимания или навыка"
   },
   "traits": [
    {
     "slug": "fortune",
-    "name": "Fortune"
+    "name": "Удача"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5821",
-  "source": "Player Core 2 pg. 78",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/spiritual%20guides",
+  "source": "Основная книга игрока 2"
  },
  "feat-5822": {
-  "name": "Supernatural Senses",
-  "html": "<p>Your scent is preternaturally sharp, and you can always rely on your sense of smell to help guide you when your vision is compromised. When you target a <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=62\">concealed</a> or <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=79\">hidden</a> opponent while you are raging, you reduce the DC of the flat check to 3 for a concealed target or to 9 for a hidden one.</p>",
-  "prereqText": "Acute Scent or scent",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=5812\">Acute Scent</a> or <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2412\">scent</a>",
+  "name": "Сверхъестественное чутьё",
+  "html": "Ваш нюх необыкновенно остёр, и вы всегда можете положиться\nна него, если вашему зрению что-то мешает. Когда вы в ярости и выбираете целью <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/62\" href=\"https://pf2.ru/conditions/concealed\">плохо видимое</a> или <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/79\" href=\"https://pf2.ru/conditions/hidden\">спрятанное</a> существо, вы снижаете СЛ чистой проверки до 3 для цели в условиях плохой видимости или до 9 для спрятанной цели.",
+  "prereqText": "Острый нюх или нюх",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5812\" href=\"https://pf2.ru/feats/acute scent\">Острый нюх</a> или нюх",
   "fields": {},
   "traits": [
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5822",
-  "source": "Player Core 2 pg. 78",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/supernatural%20senses",
+  "source": "Основная книга игрока 2"
  },
  "feat-4795": {
-  "name": "Swipe",
-  "html": "<p>You make a wide, arcing swing. Make a melee Strike and compare the attack roll result to the AC of up to two foes, each of whom must be within your melee reach and adjacent to each other. Roll damage only once and apply it to each creature you hit. A Swipe counts as two attacks for your multiple attack penalty.</p><p>If you’re using a weapon with the sweep trait, its modifier applies to all your Swipe attacks.</p>",
+  "name": "Размах",
+  "html": "Вы широко размахиваетесь, нанося удар по дуге. Совершите один Удар в ближнем бою и сравните результат проверки атаки с КБ двух или менее противников, стоящих рядом друг с другом в вашей зоне досягаемости в ближнем бою. Совершите один бросок урона и примените его результат к каждому существу, по которому попали. При определении штрафа за последовательные атаки Размах считается двумя атаками.<br>\nЕсли вы используете оружие с дескриптором «размашистое», его модификатор применяется для всех атак при Размахе.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "fighter",
-    "name": "Fighter"
+    "name": "Воин"
    },
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4795",
-  "source": "Player Core pg. 144",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/swipe",
+  "source": "Основная книга игрока"
  },
  "feat-5823": {
-  "name": "Wounded Rage",
-  "html": "<p>You roar in pain, awakening the rage within you. You <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2802\">Rage</a>.</p>",
+  "name": "Вскипающая ярость",
+  "html": "Вы рычите от боли, пробуждая свой гнев. Вы впадаете в <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2802\" href=\"https://pf2.ru/actions/rage\">Ярость</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You take damage and are capable of entering a rage."
+   "Условие": "вы получаете урон и способны впасть в ярость"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5823",
-  "source": "Player Core 2 pg. 78",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/wounded%20rage",
+  "source": "Основная книга игрока 2"
  },
  "feat-5824": {
-  "name": "Animal Skin",
-  "html": "<p>Your proficiency in unarmored defense increases to expert. When you are raging and unarmored, your skin transforms into a thick hide. You gain a +2 item bonus to AC (+3 if you have the <a href=\"https://2e.aonprd.com/Classes.aspx?ID=2\">greater juggernaut class feature</a>). The thickness of your hide gives you a Dexterity modifier cap to your AC of +3. This item bonus to AC is cumulative with <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2785\"><i>armor potency</i></a> runes on your <a href=\"https://2e.aonprd.com/Armor.aspx?ID=39\">explorer's clothing</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1611\"><i>mystic armor</i></a>, and <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3058\"><i>bands of force</i></a>.</p>",
-  "prereqText": "animal instinct",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Instincts.aspx?ID=8\">animal instinct</a>",
+  "name": "Звериная шкура",
+  "html": "Ваш уровень умения для защиты без брони повышается до экспертного. Пока вы в ярости и не носите брони, ваша кожа превращается в толстую шкуру. Вы получаете бонус предмета +2 к КБ (+3, если у вас есть классовая особенность улучшенный джаггернаут). Из-за толщины шкуры ваш максимальный модификатор Ловкости к КБ ограничен +3. Этот бонус предмета к КБ суммируется с рунами <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2785\" href=\"https://pf2.ru/equipment/armor potency\">усиления брони</a> на вашей <a class=\"item-link quicklink link--popup item-link--armor\" data-key=\"armor/39\" href=\"https://pf2.ru/armor/explorer's clothing\">одежде исследователя</a>, <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1611\" href=\"https://pf2.ru/spells/mystic armor\">магическим доспехом</a> и <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/3058\" href=\"https://pf2.ru/equipment/bands of force\">наплечниками защиты</a>.",
+  "prereqText": "инстинкт животного",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--barbarianinstinct\" data-key=\"barbarianinstinct/8\" href=\"https://pf2.ru/barbarianinstincts/animal\">инстинкт животного</a>",
   "fields": {},
   "traits": [
    {
     "slug": "morph",
-    "name": "Morph"
+    "name": "Метаморфоза"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5824",
-  "source": "Player Core 2 pg. 78",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/animal%20skin",
+  "source": "Основная книга игрока 2"
  },
  "feat-5825": {
-  "name": "Brutal Bully",
-  "html": "<p>You push your foes around and leave bruises. While raging, when you successfully <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2383\">Disarm</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2376\">Grapple</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2379\">Reposition</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2380\">Shove</a>, or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2382\">Trip</a> an enemy, you deal that enemy bludgeoning damage equal to your Strength modifier; add this to the damage from a critical success to Trip.</p>",
-  "prereqText": "Expert in Athletics",
-  "prereqHtml": "Expert in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=36\">Athletics</a>",
+  "name": "Жестокий притеснитель",
+  "html": "Вы расталкиваете врагов, отвешивая им тумаки. Пока вы в ярости, успешные <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2383\" href=\"https://pf2.ru/actions/disarm\">Разоружение</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2376\" href=\"https://pf2.ru/actions/grapple\">Захват</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2379\" href=\"https://pf2.ru/actions/reposition\">Перестановка</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2380\" href=\"https://pf2.ru/actions/shove\">Толчок</a>, и <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2382\" href=\"https://pf2.ru/actions/trip\">Сбивание с ног</a>  наносят врагу дробящий урон, равный вашему модификатору Силы; этот урон суммируется с уроном от критического успеха Сбивания с ног.",
+  "prereqText": "Экспертная Атлетика",
+  "prereqHtml": "Экспертная Атлетика",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5825",
-  "source": "Player Core 2 pg. 79",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/brutal%20bully",
+  "source": "Основная книга игрока 2"
  },
  "feat-5826": {
-  "name": "Cleave",
-  "html": "<p>You swing clear through one foe and into another. Make a melee Strike against the second enemy.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=5847\">Great Cleave</a></p>",
+  "name": "Бойня",
+  "html": "Вы одним махом начисто сметаете одного противника и поражаете второго. Совершите Удар в ближнем бою по второму противнику.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "Your melee Strike reduces an enemy to 0 Hit Points, and another enemy is adjacent to that creature."
+   "Условие": "ваш Удар в ближнем бою уменьшает ПЗ противника   до нуля; рядом с этим существом находится второй противник"
   },
   "traits": [
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5826",
-  "source": "Player Core 2 pg. 79",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/cleave",
+  "source": "Основная книга игрока 2"
  },
  "feat-5827": {
-  "name": "Dragon's Rage Breath",
-  "html": "<p>You breathe deeply and exhale powerful energy in a 30-foot cone, dealing 1d6 damage per level to each creature in the area with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. The damage type matches your instinct's dragon breath, and this action gains the trait of your dragon instinct's tradition.</p>",
-  "prereqText": "dragon instinct",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Instincts.aspx?ID=9\">dragon instinct</a>",
+  "name": "Дыхание драконьей ярости",
+  "html": "Вы делаете глубокий вдох и исторгаете мощное энергетическое дыхание в области 30-футового конуса, нанося 1d6 урона за уровень всем существам в области (обычное испытание Реакции против вашей классовой СЛ). Тип урона зависит от драконьего дыхания выбранного вами дракона (стр. 75). Это действие получает дескриптор, соответствующий традиции вашего инстинкта дракона.",
+  "prereqText": "инстинкт дракона",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--barbarianinstinct\" data-key=\"barbarianinstinct/9\" href=\"https://pf2.ru/barbarianinstincts/dragon\">инстинкт дракона</a>",
   "fields": {
-   "Frequency": "once per 10 minutes"
+   "Частота": "1 в 10 минут"
   },
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5827",
-  "source": "Player Core 2 pg. 79",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/dragon's%20rage%20breath",
+  "source": "Основная книга игрока 2"
  },
  "feat-4354": {
-  "name": "Elemental Explosion",
-  "html": "<p>You unleash the energy roiling within you, exploding elemental matter in a 15-foot emanation. Each creature in the area takes 1d8 damage per level you possess, with the same type you chose for elemental rage. Each creature in the area must attempt a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. Elemental Explosion gains the trait of your element.</p>",
-  "prereqText": "elemental instinct",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Instincts.aspx?ID=7\">elemental instinct</a>",
+  "name": "Стихийный взрыв",
+  "html": "Вы высвобождаете энергию, бурлящую внутри вас, взрывая стихийную материю в 15-футовой эманации. Каждое существо в области получает 1d8 урона за уровень, которым вы обладаете, с тем же типом, который вы выбрали для стихийной ярости. Каждое существо в области должно пройти обычное испытание Реакции против вашей классовой СЛ. Стихийный удар получает дескриптор вашей стихии.",
+  "prereqText": "Инстинкт стихии",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--barbarianinstinct\" data-key=\"barbarianinstinct/7\" href=\"https://pf2.ru/barbarianinstincts/elemental instinct\">Инстинкт стихии</a>",
   "fields": {
-   "Requirements": "You're <a href=\"https://2e.aonprd.com/Actions.aspx?ID=3\">raging</a>, and you haven't used this ability since you last Raged."
+   "Требования": "вы в <span class=\"rhombus-wrap\">"
   },
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    },
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4354",
-  "source": "Rage of Elements pg. 54",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/elemental%20explosion",
+  "source": "Ярость стихий"
  },
  "feat-5828": {
-  "name": "Giant's Stature",
-  "html": "<p>You grow to incredible size. You become Large, increasing your <a href=\"https://2e.aonprd.com/Traits.aspx?ID=684\">reach</a> by 5 feet and gaining the <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=61\">clumsy 1</a> condition until you stop raging. Your equipment grows with you.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=5860\">Titan's Stature</a></p>",
-  "prereqText": "Giant instinct",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Instincts.aspx?ID=11\">Giant instinct</a>",
+  "name": "Великанский рост",
+  "html": "Вы вырастаете до невероятных размеров. Ваш размер становится крупным. Ваша <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/684\" href=\"https://pf2.ru/traits/reach\">зона досягаемости</a> увеличивается на 5 футов и вы получаете <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/61\" href=\"https://pf2.ru/conditions/clumsy\">неуклюжесть 1</a>, пока ярость не закончится. Ваше снаряжение меняет размер вместе с вами.",
+  "prereqText": "инстинкт великана",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--barbarianinstinct\" data-key=\"barbarianinstinct/11\" href=\"https://pf2.ru/barbarianinstincts/giant\">инстинкт великана</a>",
   "fields": {
-   "Requirements": "You are Medium or smaller."
+   "Требования": "вы среднего или меньшего размера"
   },
   "traits": [
    {
-    "slug": "polymorph",
-    "name": "Polymorph"
+    "slug": "primal",
+    "name": "Первобытный"
    },
    {
-    "slug": "primal",
-    "name": "Primal"
+    "slug": "polymorph",
+    "name": "Полиморф"
    },
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5828",
-  "source": "Player Core 2 pg. 79",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/giant's%20stature",
+  "source": "Основная книга игрока 2"
  },
  "feat-5829": {
-  "name": "Inner Strength",
-  "html": "<p>Your strength is part of your rage. As long as your anger remains, you can gather your strength and rage to overcome any sort of enfeeblement. You reduce your <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=71\">enfeebled</a> condition's value by 1.</p>",
-  "prereqText": "spirit instinct",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Instincts.aspx?ID=12\">spirit instinct</a>",
+  "name": "Внутренняя сила",
+  "html": "Сила напитывает вашу ярость, и пока гнев застилает вам глаза, вы можете собраться с духом и преодолеть <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/71\" href=\"https://pf2.ru/conditions/enfeebled\">слабость</a>. Вы уменьшаете ваше значение слабости на 1.",
+  "prereqText": "инстинкт духа",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--barbarianinstinct\" data-key=\"barbarianinstinct/12\" href=\"https://pf2.ru/barbarianinstincts/spirit\">инстинкт духа</a>",
   "fields": {},
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5829",
-  "source": "Player Core 2 pg. 79",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/inner%20strength",
+  "source": "Основная книга игрока 2"
  },
  "feat-5830": {
-  "name": "Mage Hunter",
-  "html": "<p>You use your hatred of magic to lash out at a known spellcaster. Make a melee Strike against the required creature. If you hit and deal damage, the target is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=94\">stupefied 1</a>, or stupefied 2 on a critical hit, until the beginning of your next turn.</p>",
-  "prereqText": "superstition instinct",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Instincts.aspx?ID=13\">superstition instinct</a>",
+  "name": "Охотник на магов",
+  "html": "Вы настолько озлоблены на магов, что немедленно обрушиваете\nна них свою ярость. Совершите Удар в ближнем бою против спровоцировавшего существа. Если вы попадаете и наносите урон, цель получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/94\" href=\"https://pf2.ru/conditions/stupefied\">ошеломление 1</a> (при критическом ударе — ошеломление 2) до начала вашего следующего хода.",
+  "prereqText": "инстинкт предрассудков",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--barbarianinstinct\" data-key=\"barbarianinstinct/13\" href=\"https://pf2.ru/barbarianinstincts/superstition\">инстинкт предрассудков</a>",
   "fields": {
-   "Requirements": "You’ve seen the target <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2734\">Cast a Spell</a>."
+   "Требования": "вы видели, как цель <span class=\"rhombus-wrap\">"
   },
   "traits": [
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5830",
-  "source": "Player Core 2 pg. 79",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/mage%20hunter",
+  "source": "Основная книга игрока 2"
  },
  "feat-5831": {
-  "name": "Nocturnal Senses",
-  "html": "<p>Your senses gain even greater clarity. While raging, if you have <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2411\">low-light vision</a> you gain <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2410\">darkvision</a>, and if you have scent the range of your <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2407\">imprecise</a> <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2412\">scent</a> increases to 60 feet.</p>",
-  "prereqText": "low-light vision or scent",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/MonsterAbilities.aspx?ID=69\">low-light vision</a> or <a href=\"https://2e.aonprd.com/MonsterAbilities.aspx?ID=74\">scent</a>",
+  "name": "Ночное чутьё",
+  "html": "Теперь вы ещё острее ощущаете то, что происходит вокруг вас. Когда вы в ярости, ваши чувства усиливаются: если вы обладаете сумеречным зрением, вы получаете ночное зрение; если вы обладаете нюхом как вспомогательным способом восприятия, его дистанция увеличивается до 60 футов.",
+  "prereqText": "сумеречное зрение или нюх",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--monsterability\" data-key=\"monsterability/69\" href=\"https://pf2.ru/monsterabilities/low-light vision\">сумеречное зрение</a> или <a class=\"item-link quicklink link--popup item-link--monsterability\" data-key=\"monsterability/74\" href=\"https://pf2.ru/monsterabilities/scent\">нюх</a>",
   "fields": {},
   "traits": [
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5831",
-  "source": "Player Core 2 pg. 80",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/nocturnal%20senses",
+  "source": "Основная книга игрока 2"
  },
  "feat-3574": {
   "name": "Pain Tolerance",
@@ -824,7 +782,6 @@
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Источник": "<a class=\"item-link quicklink item-link--source\" data-key=\"source/227\" href=\"https://pf2.ru/sources/player core 2\">Основная книга игрока 2</a>, <a class=\"item-link quicklink item-link--source\" data-key=\"source/355\" href=\"https://pf2.ru/sources/impossible magic\">Impossible Magic</a>",
    "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/254\" href=\"https://pf2.ru/archetypes/marshal\">Командир</a>",
    "Условие": "существо в вашей зоне досягаемости использует действие с дескриптором <span class=\"rhombus-wrap\">"
   },
@@ -858,290 +815,275 @@
   "source": "Основная книга игрока 2"
  },
  "feat-5833": {
-  "name": "Scouring Rage",
-  "html": "<p>You emit a powerful surge of instinctual energy when you unleash your anger. Each enemy within 20 feet takes damage equal to your level (<a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Fortitude save against your class DC) of the same type as your additional damage during that Rage.</p>",
-  "prereqText": "an instinct that allows you to change your additional damage from Rage to a different damage type",
-  "prereqHtml": "an instinct that allows you to change your additional damage from <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2802\">Rage</a> to a different damage type",
+  "name": "Очищающая ярость",
+  "html": "Когда вы входите в ярость, от вас исходит мощный всплеск энергии. Все существа в пределах 20 футов получают урон, равный вашему уровню (обычное испытание Стойкости против вашей классовой СЛ). Тип урона тот же, что и тип дополнительного урона\nот Ярости.",
+  "prereqText": "инстинкт, позволяющий изменить дополнительный урон от Ярости на другой тип урона.",
+  "prereqHtml": "инстинкт, позволяющий изменить дополнительный урон от Ярости на другой тип урона.",
   "fields": {
-   "Trigger": "You Rage."
+   "Условие": "вы применяете Ярость"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5833",
-  "source": "Player Core 2 pg. 80",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/scouring%20rage",
+  "source": "Основная книга игрока 2"
  },
  "feat-5834": {
-  "name": "Spirits' Interference",
-  "html": "<p>You call forth protective spirits to ward off ranged attacks. Until your rage ends, anyone making a ranged attack against you must succeed at a DC 5 flat check or the attack misses with no effect.</p>",
-  "prereqText": "spirit instinct",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Instincts.aspx?ID=12\">spirit instinct</a>",
+  "name": "Вмешательство духов",
+  "html": "Вы взываете к духам-защитникам, чтобы те охраняли вас от дистанционных атак. Пока ваша ярость не закончится, каждый, кто совершает по вам дистанционную атаку, должен пройти чистую проверку со СЛ 5. При провале атака промахивается без эффекта.",
+  "prereqText": "инстинкт духа",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--barbarianinstinct\" data-key=\"barbarianinstinct/12\" href=\"https://pf2.ru/barbarianinstincts/spirit\">инстинкт духа</a>",
   "fields": {},
   "traits": [
    {
     "slug": "divine",
-    "name": "Divine"
+    "name": "Сакральный"
    },
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5834",
-  "source": "Player Core 2 pg. 80",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/spirits'%20interference",
+  "source": "Основная книга игрока 2"
  },
  "feat-151": {
-  "name": "Animal Rage",
-  "html": "<p>You transform into your animal. You gain the effects of the 3rd-level <a href=\"https://2e.aonprd.com/Spells.aspx?ID=10\"><i>animal form</i></a> spell except you use your own statistics, temporary Hit Points, and unarmed attacks instead of those granted by animal form. You also retain the constant abilities of your gear. If your animal is a frog, your tongue’s reach increases to 15 feet. Dismissing the transformation gains the rage trait.</p>",
-  "prereqText": "animal instinct",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Instincts.aspx?ID=1\">animal instinct</a>",
+  "name": "Животная ярость",
+  "html": "Вы превращаетесь в ваше животное. Эффект аналогичен <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1440\" href=\"https://pf2.ru/spells/animal form\">форме животного</a> 3 круга, но при этом вы используете собственные параметры, временные ПЗ и безоружные атаки вместо тех, что даёт форма животного. Кроме того, вы сохраняете постоянные способности своего снаряжения. Если ваше животное — лягушка, зона досягаемости вашего языка увеличивается до 15 футов. Действие Прекращение для этого превращения получает дескриптор «ярость».",
+  "prereqText": "инстинкт животного",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--barbarianinstinct\" data-key=\"barbarianinstinct/8\" href=\"https://pf2.ru/barbarianinstincts/animal\">инстинкт животного</a>",
   "fields": {},
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
+   },
+   {
+    "slug": "primal",
+    "name": "Первобытный"
    },
    {
     "slug": "polymorph",
-    "name": "Polymorph"
-   },
-   {
-    "slug": "primal",
-    "name": "Primal"
-   },
-   {
-    "slug": "rage",
-    "name": "Rage"
+    "name": "Полиморф"
    },
    {
     "slug": "transmutation",
-    "name": "Transmutation"
+    "name": "Превращение"
+   },
+   {
+    "slug": "rage",
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=151",
-  "source": "Core Rulebook pg. 91",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/animal%20rage",
+  "source": "Основная книга правил"
  },
  "feat-5835": {
-  "name": "Animalistic Brutality",
-  "html": "<p>You deepen the connection into your animal instincts. Your unarmed attack from bestial rage gains one of the following traits until you stop raging: <a href=\"https://2e.aonprd.com/Traits.aspx?ID=545\">backswing</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=611\">forceful</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=667\">parry</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=784\">razing</a>, or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=708\">sweep</a>. You can't use this ability again until the next time you Rage. You can choose a different trait each time you use Animalistic Brutality</p>",
-  "prereqText": "animal instinct",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Instincts.aspx?ID=8\">animal instinct</a>",
+  "name": "Звериная жестокость",
+  "html": "Вы углубляете связь с животными инстинктами. Пока вы не выйдете из Ярости, ваша безоружная атака от звериной ярости получает один из следующих дескрипторов на ваш выбор: <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/545\" href=\"https://pf2.ru/traits/backswing\">«инерционное»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/611\" href=\"https://pf2.ru/traits/forceful\">«напористое»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/667\" href=\"https://pf2.ru/traits/parry\">«парирующее»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/708\" href=\"https://pf2.ru/traits/sweep\">«размашистое»</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/784\" href=\"https://pf2.ru/traits/razing\">«сокрушающее»</a>. Вы не можете снова использовать эту способность до тех пор, пока заново не впадёте в Ярость. Вы выбираете дескриптор каждый раз, когда используете Звериную жестокость.",
+  "prereqText": "инстинкт животного",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--barbarianinstinct\" data-key=\"barbarianinstinct/8\" href=\"https://pf2.ru/barbarianinstincts/animal\">инстинкт животного</a>",
   "fields": {},
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "morph",
-    "name": "Morph"
+    "name": "Метаморфоза"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    },
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5835",
-  "source": "Player Core 2 pg. 80",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/animalistic%20brutality",
+  "source": "Основная книга игрока 2"
  },
  "feat-5836": {
-  "name": "Disarming Assault",
-  "html": "<p>You attack with enough force to knock the weapon out of your foe's hands. Make a melee Strike; if you hit, you can attempt an <a href=\"https://2e.aonprd.com/Skills.aspx?ID=36\">Athletics</a> check to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2383\">Disarm</a> that enemy.</p>",
-  "prereqText": "Trained in Athletics",
-  "prereqHtml": "Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=36\">Athletics</a>",
+  "name": "Разоружающий удар",
+  "html": "Ваши удары настолько мощны, что способны выбить из рук противника оружие. Совершите Удар в ближнем бою. При успехе вы можете пройти проверку Атлетики для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2383\" href=\"https://pf2.ru/actions/disarm\">Разоружения</a> этого врага.",
+  "prereqText": "Изученная Атлетика",
+  "prereqHtml": "Изученная Атлетика",
   "fields": {},
   "traits": [
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    },
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5836",
-  "source": "Player Core 2 pg. 81",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/disarming%20assault",
+  "source": "Основная книга игрока 2"
  },
  "feat-5837": {
-  "name": "Follow-up Assault",
-  "html": "<p>Even in the face of failure you press the attack, determined to succeed. Make a Strike with the same weapon, adding the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=545\">backswing</a> and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=611\">forceful</a> weapon traits to that Strike.</p>",
+  "name": "Повторный удар",
+  "html": "Даже несмотря на неудачу, вы упорно продолжаете наседать   на врага. Совершите Удар тем же оружием, он получает эффекты дескрипторов <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/545\" href=\"https://pf2.ru/traits/backswing\">«инерционное»</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/611\" href=\"https://pf2.ru/traits/forceful\">«напористое»</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You used your previous action to make a melee <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">strike</a> that missed."
+   "Требования": "вашим предыдущим действием был <span class=\"rhombus-wrap\">"
   },
   "traits": [
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5837",
-  "source": "Player Core 2 pg. 81",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/follow-up%20assault",
+  "source": "Основная книга игрока 2"
  },
  "feat-5838": {
-  "name": "Friendly Toss",
-  "html": "<p>You toss your friends around the battlefield. Pick up an adjacent ally of your size or smaller and throw them to an unoccupied space you can see within 30 feet. Their movement doesn't trigger reactions. Your ally ends this movement on their feet and doesn't take damage from the fall. If your ally ends this movement within melee reach of at least one enemy, they can use their reaction to make a melee Strike against such an enemy.</p>",
+  "name": "Дружеский бросок",
+  "html": "Вы способны кидать ваших друзей по всему полю боя. Поднимите находящегося рядом союзника вашего размера или меньше и метните его в свободное пространство, которое видите в пределах 30 футов. Это перемещение не провоцирует ответных действий. Ваш союзник заканчивает это перемещение стоя и не получает урон от падения. Если после этого перемещения в зоне досягаемости союзника есть хотя бы один враг, союзник может нанести по нему Удар в ближнем бою в качестве ответного действия.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are adjacent to an ally and have one or more hands free."
+   "Требования": "вы рядом с союзником и у вас есть свободная рука"
   },
   "traits": [
    {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Манипуляция"
    },
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5838",
-  "source": "Player Core 2 pg. 81",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/friendly%20toss",
+  "source": "Основная книга игрока 2"
  },
  "feat-5839": {
-  "name": "Furious Bully",
-  "html": "<p>You bully foes across the battlefield. While raging, you gain a +2 circumstance bonus to <a href=\"https://2e.aonprd.com/Skills.aspx?ID=36\">Athletics</a> checks for <a href=\"https://2e.aonprd.com/Traits.aspx?ID=540\">attack</a> actions.</p>",
-  "prereqText": "Master in Athletics",
-  "prereqHtml": "Master in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=36\">Athletics</a>",
+  "name": "Яростный притеснитель",
+  "html": "Вы не даёте покоя противникам на поле боя. Пока вы в ярости, вы получаете ситуативный бонус +2 к проверкам Атлетики для действий с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/540\" href=\"https://pf2.ru/traits/attack\">«атака»</a>.",
+  "prereqText": "Мастерская Атлетика",
+  "prereqHtml": "Мастерская Атлетика",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5839",
-  "source": "Player Core 2 pg. 81",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/furious%20bully",
+  "source": "Основная книга игрока 2"
  },
  "feat-5840": {
-  "name": "Instinctive Strike",
-  "html": "<p>You trust your instincts and your sense of smell, using all your senses to pinpoint your opponent's location. When you make a melee Strike against an opponent you're detecting using <a href=\"https://2e.aonprd.com/Rules.aspx?ID=417\">scent</a>, ignore any flat check required due to the target being <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=62\">concealed</a> or <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=79\">hidden</a>.</p>",
-  "prereqText": "Acute Scent or Scent",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=5812\">Acute Scent</a> or <a href=\"https://2e.aonprd.com/MonsterAbilities.aspx?ID=74\">Scent</a>",
+  "name": "Инстинктивный удар",
+  "html": "Вы доверяете вашим инстинктам и нюху — они помогают вам отыскать врага. Совершая Удар в ближнем бою по противнику, запах которого вы чувствуете, вы игнорируете чистые проверки из-за <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/62\" href=\"https://pf2.ru/conditions/concealed\">плохой видимости</a> или <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/79\" href=\"https://pf2.ru/conditions/hidden\">спрятанной</a> цели.",
+  "prereqText": "Острый нюх; нюх",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5812\" href=\"https://pf2.ru/feats/acute scent\">Острый нюх</a>; <a class=\"item-link quicklink link--popup item-link--monsterability\" data-key=\"monsterability/74\" href=\"https://pf2.ru/monsterabilities/scent\">нюх</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5840",
-  "source": "Player Core 2 pg. 81",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/instinctive%20strike",
+  "source": "Основная книга игрока 2"
  },
  "feat-5841": {
-  "name": "Invulnerable Rager",
-  "html": "<p>Even the heaviest armors serve only to enhance your unbridled fury. You are trained in heavy armor. Whenever you gain a barbarian class feature that grants you expert or greater proficiency in medium armor, you also gain that proficiency in heavy armor. If you have the <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2803\">Quick-Tempered</a> action, you can use it while wearing heavy armor.</p>",
+  "name": "Неуязвимый в ярости",
+  "html": "Самая тяжёлая броня лишь усиливает ваш неукротимый гнев. Тяжёлая броня становится для вас изученной. Каждый раз, когда вы получаете классовую особенность варвара, дающую вам экспертное, мастерское или легендарное умение в средней броне, вы получаете тот же уровень умения в тяжёлой броне. Вы можете использовать <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2803\" href=\"https://pf2.ru/actions/quick-tempered\">Вспыльчивость</a>, даже когда носите тяжёлую броню.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5841",
-  "source": "Player Core 2 pg. 81",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/invulnerable%20rager",
+  "source": "Основная книга игрока 2"
  },
  "feat-5842": {
-  "name": "Renewed Vigor",
-  "html": "<p>Through the haze of battle, you quickly recover your raging vigor. You gain temporary Hit Points equal to half your level plus your Constitution modifier. If you made an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=540\">attack</a> action this turn, increase the number of temporary Hit Points to your level plus your Constitution modifier. These temporary Hit Points last until the end of your rage.</p>",
+  "name": "Восстановление сил",
+  "html": "В бою вы быстро восстанавливаете подпитыва ющую вас яростную энергию. Вы получаете временные ПЗ в количестве, равном половине вашего уровня + ваш модификатор Выносливости. Если вы совершили на этом ходу хотя бы одно действие с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/540\" href=\"https://pf2.ru/traits/attack\">«атака»</a>, число получаемых временных ПЗ увеличивается до вашего уровня + ваш модификатор Выносливости. Полученные таким образом временные ПЗ пропадают, когда ярость заканчивается.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5842",
-  "source": "Player Core 2 pg. 81",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/renewed%20vigor",
+  "source": "Основная книга игрока 2"
  },
  "feat-5843": {
-  "name": "Share Rage",
-  "html": "<p>You stoke an ally's fury. While you are raging, one willing creature within 30 feet gains the effects of the <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2802\">Rage</a> action, except it can still use <a href=\"https://2e.aonprd.com/Traits.aspx?ID=561\">concentrate</a> actions. It doesn't get any added benefits from your instinct, feats, or the like.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=5878\">Contagious Rage</a></p>",
+  "name": "Совместная ярость",
+  "html": "Вы разжигаете ярость в союзнике. Пока вы в ярости, одно согласное на это существо в пределах 30 футов от вас получает эффекты действия <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2802\" href=\"https://pf2.ru/actions/rage\">Ярость</a>, но при этом всё ещё может использовать действия с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/561\" href=\"https://pf2.ru/traits/concentrate\">«концентрация»</a>. Цель не получает дополнительных преимуществ от вашего инстинкта, ваших черт и тому подобных способностей.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You haven’t used this ability since you last Raged."
+   "Требования": "вы не использовали эту способность с тех пор, как последний раз впадали в Ярость"
   },
   "traits": [
    {
+    "slug": "visual",
+    "name": "Зрение"
+   },
+   {
     "slug": "auditory",
-    "name": "Auditory"
+    "name": "Слух"
    },
    {
     "slug": "rage",
-    "name": "Rage"
-   },
-   {
-    "slug": "visual",
-    "name": "Visual"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5843",
-  "source": "Player Core 2 pg. 81",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/share%20rage",
+  "source": "Основная книга игрока 2"
  },
  "feat-4818": {
-  "name": "Sudden Leap",
-  "html": "<p>You make an impressive leap and swing while you soar. Make a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2298\">Leap</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2377\">High Jump</a>, or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2378\">Long Jump</a> and attempt one melee Strike at any point during your jump. Immediately after the Strike, you fall to the ground if you're in the air, even if you haven't reached the maximum distance of your jump. If the distance you fall is no more than the height of your jump, you take no damage and land upright.</p><p>When attempting a High Jump or Long Jump during a Sudden Leap, determine the jump distance using Long Jump's rules, and change your maximum distance to double your Speed.</p><p><b>Special</b> If you have Felling Strike, you can use Felling Strike instead of a normal Strike. This doesn’t change the number of actions Sudden Leap takes.</p>",
+  "name": "Внезапный прыжок",
+  "html": "Вы бьёте врага в прыжке. Совершите Прыжок, Прыжок в высоту или Прыжок в длину и в любой момент во время прыжка нанесите один Удар в ближнем бою. Сразу же после Удара вы падаете на землю, если находитесь в воздухе, даже если не достигли максимальной дистанции прыжка. Если дистанция падения не превышает высоты прыжка, вы не получаете урона и приземляетесь на ноги.<br>\nЕсли во время Внезапного прыжка вы совершаете Прыжок в высоту или Прыжок в длину, для определения дистанции прыжка используются правила Прыжка в длину, а максимальная дистанция увеличивается до удвоенного значения вашей скорости.<br>\n<b>Примечание:</b> если у вас есть Валящий удар, вы можете использовать Валящий удар вместо обычного Удара (необходимое число действий Внезапного прыжка не меняется).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "fighter",
-    "name": "Fighter"
+    "name": "Воин"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4818",
-  "source": "Player Core pg. 147",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/sudden%20leap",
+  "source": "Основная книга игрока"
  },
  "feat-5844": {
-  "name": "Thrash",
-  "html": "<p>You thrash your foe around. An enemy you have <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=77\">grabbed</a> or <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=90\">restrained</a> takes bludgeoning damage equal to your Strength modifier plus your weapon specialization damage plus your <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2802\">Rage</a> damage, with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Fortitude save against your class DC.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=5867\">Collateral Thrash</a></p>",
+  "name": "Взбучка",
+  "html": "Вы колошматите <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/77\" href=\"https://pf2.ru/conditions/grabbed\">захваченного</a> или <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/90\" href=\"https://pf2.ru/conditions/restrained\">обездвиженного</a> противника, нанося ему дробящий урон, равный модификатору вашей Силы + урон привычного оружия + урон от <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2802\" href=\"https://pf2.ru/actions/rage\">Ярости</a>. Противник проходит обычное испытание Стойкости против вашей классовой СЛ.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You have an enemy <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=77\">grabbed</a> or <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=90\">restrained</a>."
+   "Требования": "вы держите в <span class=\"rhombus-wrap\">"
   },
   "traits": [
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5844",
-  "source": "Player Core 2 pg. 81",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/thrash",
+  "source": "Основная книга игрока 2"
  },
  "feat-5845": {
-  "name": "Come and Get Me",
-  "html": "<p>You open yourself to attacks so you can respond in turn. Until your rage ends, you are <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a>, and damage rolls against you gain a +2 circumstance bonus. If a creature hits you, that creature is off-guard to you until the end of your next turn. If you hit it before the end of your next turn, you gain temporary Hit Points equal to your Constitution modifier, or double that on a critical hit. These temporary Hit Points last until the end of your rage.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=5866\">Vengeful Strike</a></p>",
+  "name": "Подходи по одному",
+  "html": "Вы пренебрегаете защитой, сосредоточиваясь на нападении. Пока ваша ярость не закончится, вы считаетесь <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнутым врасплох</a>\nи броски урона по вам получают ситуативный бонус +2. Если существо попадает по вам, оно до конца вашего следующего хода считается для вас застигнутым врасплох. Если вы попадёте по нему до конца своего следующего хода, то получите временные ПЗ, равные вашему модификатору Выносливости (при критическом ударе — вдвое больше). Полученные таким образом временные ПЗ пропадают, когда ярость заканчивается.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5845",
-  "source": "Player Core 2 pg. 81",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/come%20and%20get%20me",
+  "source": "Основная книга игрока 2"
  },
  "feat-3638": {
   "name": "Corpse-Killer's Defiance",
@@ -1183,747 +1125,706 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-5846": {
-  "name": "Furious Sprint",
-  "html": "<p>You rush forward. Stride up to five times, or up to eight times if you used 3 actions. All this movement must be in a straight line (though the GM might allow reasonable variance). You can replace any of these Strides with a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2369\">Balance</a> action if you need to, which you attempt using an <a href=\"https://2e.aonprd.com/Skills.aspx?ID=36\">Athletics</a> check instead of an <a href=\"https://2e.aonprd.com/Skills.aspx?ID=34\">Acrobatics</a> check, using the same DC.</p>",
+  "name": "Яростный рывок",
+  "html": "Вы бросаетесь вперёд. Совершите Перемещение вплоть до пяти раз, если вы потратили два действия, или вплоть до восьми раз, если вы потратили три действия. Все Перемещения должны быть совершены по одной прямой линии (хотя ведущий может допустить небольшие отклонения). При необходимости вы можете заменить любое из Перемещений на Удержание равновесия; при этом вы проходите проверку Атлетики вместо проверки Акробатики, используя ту же СЛ.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5846",
-  "source": "Player Core 2 pg. 81",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/furious%20sprint",
+  "source": "Основная книга игрока 2"
  },
  "feat-5847": {
-  "name": "Great Cleave",
-  "html": "<p>Your fury carries your weapon through multiple foes. When you Cleave, if your Strike also reduces its target to 0 HP, you can continue to make melee Strikes until you make a Strike that doesn't reduce a creature to 0 HP, or until there are no creatures adjacent to the most recent creature you attacked while Cleaving, whichever comes first.</p>",
-  "prereqText": "Cleave",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=5826\">Cleave</a>",
+  "name": "Великая бойня",
+  "html": "Во время ярости ваше оружие легко проходит сквозь врагов. Если во время Бойни ваш Удар также уменьшает ПЗ цели до 0, вы можете продолжить совершать Удары в ближнем бою по противникам, стоящим рядом с последним атакованным существом и в вашей зоне досягаемости. Следующего противника можно атаковать, только если вы уменьшили ПЗ предыдущего до 0. Если рядом с последним атакованным вами во время Бойни существом нет противников, процесс завершается.",
+  "prereqText": "Бойня",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5826\" href=\"https://pf2.ru/feats/cleave\">Бойня</a>",
   "fields": {},
   "traits": [
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5847",
-  "source": "Player Core 2 pg. 82",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/great%20cleave",
+  "source": "Основная книга игрока 2"
  },
  "feat-5848": {
-  "name": "Impressive Landing",
-  "html": "<p>You slam into the ground, shattering it around you. Treat the fall as 10 feet shorter. You land on your feet. The ground in a 5-foot emanation becomes <a href=\"https://2e.aonprd.com/Rules.aspx?ID=453\">difficult terrain</a>. Any creature in the emanation when you land takes 5 bludgeoning damage as the debris hits it and is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> until the start of its next turn.</p>",
+  "name": "Впечатляющее приземление",
+  "html": "Приземляясь, вы способны проломить под собой пол. Считайте, что ваше падение было на 10 футов короче. Вы приземляетесь\nна ноги. Соседние клетки становятся пересечённой местностью,\nа существа в них получают 5 дробящего урона при вашем приземлении. До начала их следующего хода они становятся <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнутыми врасплох</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You fall at least 10 feet and land on a solid surface."
+   "Условие": "вы падаете с высоты не менее 10 футов и приземляетесь на твёрдую поверхность"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5848",
-  "source": "Player Core 2 pg. 82",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/impressive%20landing",
+  "source": "Основная книга игрока 2"
  },
  "feat-5849": {
-  "name": "Knockback",
-  "html": "<p>The weight of your swing drives your enemy back. You <a href=\"https://2e.aonprd.com/Rules.aspx?ID=451\">push</a> the enemy back 5 feet, with the effects of a successful <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2380\">Shove</a>. You can follow the enemy as normal for a successful Shove.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=5862\">Awesome Blow</a></p>",
+  "name": "Отбрасывание",
+  "html": "Сила вашего удара отбрасывает противника. Вы отталкиваете противника назад на 5 футов, эффект аналогичен успешному Толчку. Как и в случае с успешным <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2380\" href=\"https://pf2.ru/actions/shove\">Толчком</a>, вы можете последовать за противником.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "Your last action was a successful <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strike</a>."
+   "Требования": "последним вашим действием был успешный <span class=\"rhombus-wrap\">"
   },
   "traits": [
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5849",
-  "source": "Player Core 2 pg. 82",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/knockback",
+  "source": "Основная книга игрока 2"
  },
  "feat-4829": {
-  "name": "Overpowering Charge",
-  "html": "<p>You trample foes as you charge past. When you use Barreling Charge and successfully move through a creature’s space, that creature takes bludgeoning damage equal to your Strength modifier. On a critical success, the creature takes double damage and is off-guard until the end of your next turn.</p>",
-  "prereqText": "Barreling Charge",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4787\">Barreling Charge</a>",
+  "name": "Подавляющий натиск",
+  "html": "Вы буквально затаптываете врагов, продираясь среди них. Когда вы используете Разбрасывающий натиск и успешно передвигаетесь через пространство существа, это существо получает дробящий урон, равный вашему модификатору Силы. При критическом успехе существо получает двойной урон и становится застигнутым врасплох до конца вашего следующего хода.",
+  "prereqText": "Разбрасывающий натиск",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4787\" href=\"https://pf2.ru/feats/barreling charge\">Разбрасывающий натиск</a>",
   "fields": {},
   "traits": [
    {
     "slug": "fighter",
-    "name": "Fighter"
+    "name": "Воин"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4829",
-  "source": "Player Core pg. 148",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/overpowering%20charge",
+  "source": "Основная книга игрока"
  },
  "feat-5850": {
-  "name": "Resounding Blow",
-  "html": "<p>You strike your enemy in the head with such force that its ears ring. Make a melee Strike. If the Strike hits and deals damage, the target is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=66\">deafened</a> until the start of your next turn (or for 1 minute on a critical hit).</p>",
+  "name": "Звучный удар",
+  "html": "Вы бьёте вашего врага по голове настолько сильно, что у него долго звенит в ушах. Совершите Удар в ближнем бою. Если Удар попадает и наносит урон, эта цель также получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/66\" href=\"https://pf2.ru/conditions/deafened\">глухоту</a> до начала вашего следующего хода (или на 1 минуту при критическом ударе).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding a melee weapon that deals bludgeoning damage."
+   "Требования": "вы используете оружие ближнего боя, которое наносит дробящий урон"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5850",
-  "source": "Player Core 2 pg. 82",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/resounding%20blow",
+  "source": "Основная книга игрока 2"
  },
  "feat-5851": {
-  "name": "Silencing Strike",
-  "html": "<p>A quick strike to the face or mouth silences your opponent. Make a melee Strike against an enemy. If it hits, the enemy must succeed at a Fortitude save against your class DC.</p><p><b>Success</b> The target is unaffected.</p><p><b>Failure</b> The target is dazed and can barely vocalize. It's <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=93\">stunned 1</a> and its speech is raspy and hard to understand. It must succeed at a DC 11 flat check to use <a href=\"https://2e.aonprd.com/Traits.aspx?ID=642\">linguistic</a> actions or Cast a Spell, unless the spell has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=522\">subtle</a> trait.</p><p><b>Critical Failure</b> As failure, but the creature is stunned 3 instead of stunned 1.</p>",
+  "name": "Заглушающий удар",
+  "html": "Молниеносного удара по лицу хватает, чтобы заставить вашего\nврага замолчать. Совершите Удар в ближнем бою по врагу. Он должён пройти испытание Стойкости против вашей классовой СЛ.\n<br>\n<b>Успех:</b> цель избегает эффекта.\n<br>\n<b>Провал:</b> цель цепенеет и не может проронить ни слова. Она получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/93\" href=\"https://pf2.ru/conditions/stunned\">шок 1</a>, а её речь становится неразборчивой и хриплой. До конца своего следующего хода существо должно проходить чистые проверки со СЛ 11, чтобы использовать действия с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/642\" href=\"https://pf2.ru/traits/linguistic\">«язык»</a> или Сотворять заклинания без дескриптора <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/522\" href=\"https://pf2.ru/traits/subtle\">«незаметное»</a>.\n<br>\n<b>Критический провал:</b> аналогичен провалу, но существо получает шок 3 (вместо шока 1).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "incapacitation",
-    "name": "Incapacitation"
+    "name": "Устранение"
    },
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5851",
-  "source": "Player Core 2 pg. 82",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/silencing%20strike",
+  "source": "Основная книга игрока 2"
  },
  "feat-5852": {
-  "name": "Tangle of Battle",
-  "html": "<p>Your vicious strike pulls your foe closer, giving you the opportunity to grab them. Attempt to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2376\">Grapple</a> the triggering enemy.</p>",
+  "name": "Путаница сражения",
+  "html": "После удара вы приближаетесь к врагу, чтобы схватить его. Совершите попытку <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2376\" href=\"https://pf2.ru/actions/grapple\">Захвата</a> спровоцировавшего врага.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You critically hit an adjacent enemy."
+   "Условие": "вы наносите критический удар по врагу рядом"
   },
   "traits": [
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5852",
-  "source": "Player Core 2 pg. 82",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/tangle%20of%20battle",
+  "source": "Основная книга игрока 2"
  },
  "feat-5853": {
-  "name": "Terrifying Howl",
-  "html": "<p>You unleash a terrifying howl. Attempt <a href=\"https://2e.aonprd.com/Skills.aspx?ID=40\">Intimidation</a> checks to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2395\">Demoralize</a> each enemy within 30 feet: you don't take a penalty if the creature doesn't understand your language. Regardless of the results of your checks, each target is then temporarily immune to Terrifying Howl for 1 minute.</p>",
+  "name": "Ужасный вой",
+  "html": "Вы испускаете ужасный вой. Совершите проверку Запугивания для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2395\" href=\"https://pf2.ru/actions/demoralize\">Деморализации</a> против каждого противника в пределах\n30 футов. Вы не получаете штрафа на эту проверку, если существо не понимает ваш язык. После этого все существа вне зависимости от результата проверок временно невосприимчивы к Ужасному вою на 1 минуту.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "auditory",
-    "name": "Auditory"
+    "name": "Слух"
    },
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5853",
-  "source": "Player Core 2 pg. 82",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/terrifying%20howl",
+  "source": "Основная книга игрока 2"
  },
  "feat-5854": {
-  "name": "Dragon's Rage Wings",
-  "html": "<p>You sprout dragon wings from your back of the same color as your chosen dragon. While you are raging, you gain a fly Speed equal to your land Speed. If you are flying when your rage ends, you start to fall, but your transformation doesn't revert until the last moment, so you take no damage from the fall and land standing up. This action gains the trait of your dragon instinct's tradition.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=5869\">Dragon Transformation</a></p>",
-  "prereqText": "dragon instinct",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Instincts.aspx?ID=9\">dragon instinct</a>",
+  "name": "Крылья драконьей ярости",
+  "html": "Из вашей спины вырастают крылья соответствующего вашему дракону цвета. Пока вы в ярости, вы получаете скорость полёта, равную вашей наземной скорости. Если по завершении ярости вы летаете, то начинаете падать, но ваше обратное превращение завершается, лишь когда вы коснётесь земли, поэтому вы не получаете урона от падения и приземляетесь на ноги. Это действие получает дескриптор, соответствующий традиции вашего инстинкта\nдракона.",
+  "prereqText": "инстинкт дракона",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--barbarianinstinct\" data-key=\"barbarianinstinct/9\" href=\"https://pf2.ru/barbarianinstincts/dragon\">инстинкт дракона</a>",
   "fields": {},
   "traits": [
    {
     "slug": "morph",
-    "name": "Morph"
+    "name": "Метаморфоза"
    },
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5854",
-  "source": "Player Core 2 pg. 82",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/dragon's%20rage%20wings",
+  "source": "Основная книга игрока 2"
  },
  "feat-5855": {
-  "name": "Embrace the Pain",
-  "html": "<p>Ignoring your pain, you reach out and grab the creature or weapon that caused you harm. Attempt an <a href=\"https://2e.aonprd.com/Skills.aspx?ID=36\">Athletics</a> check to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2376\">Grapple</a> the triggering creature or to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2383\">Disarm</a> the creature of the weapon it damaged you with.</p>",
+  "name": "Принятие боли",
+  "html": "Невзирая на боль, вы хватаетесь за существо или оружие, которое навредило вам. Совершите проверку Атлетики для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2376\" href=\"https://pf2.ru/actions/grapple\">Захвата</a> спровоцировавшего существа или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2383\" href=\"https://pf2.ru/actions/disarm\">Разоружения</a> существа, выбрав целью спровоцировавшее оружие.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "A creature within your reach damages you with a melee attack."
+   "Условие": "находящееся в зоне вашей досягаемости существо наносит вам урон атакой в ближнем бою"
   },
   "traits": [
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5855",
-  "source": "Player Core 2 pg. 82",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/embrace%20the%20pain",
+  "source": "Основная книга игрока 2"
  },
  "feat-5856": {
-  "name": "Furious Grab",
-  "html": "<p>You grab your foe while it's distracted by your attack. The enemy you hit becomes grabbed by you, as if you had succeeded at an <a href=\"https://2e.aonprd.com/Skills.aspx?ID=36\">Athletics</a> check to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2376\">Grapple</a> it.</p>",
+  "name": "Яростный захват",
+  "html": "Вы хватаете противника, пока он отвлечён вашей атакой. Противник, по которому вы попали, оказывается в захвате, как если бы вы совершили против него успешную проверку Атлетики для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2376\" href=\"https://pf2.ru/actions/grapple\">Захвата</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "Your last action was a successful <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strike</a>, and either you have a hand free or your Strike used a weapon with the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=619\">grapple trait</a>."
+   "Требования": "последним вашим действием был успешный <span class=\"rhombus-wrap\">"
   },
   "traits": [
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5856",
-  "source": "Player Core 2 pg. 82",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/furious%20grab",
+  "source": "Основная книга игрока 2"
  },
  "feat-5857": {
-  "name": "Predator's Pounce",
-  "html": "<p>You close the distance to your prey in a blur, pouncing on the creature before it can react. You Stride up to your Speed and make a Strike at the end of your movement.</p>",
-  "prereqText": "animal instinct",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Instincts.aspx?ID=8\">animal instinct</a>",
+  "name": "Хищный наскок",
+  "html": "Вы в мгновение ока сближаетесь с добычей и набрасываетесь   на неё, не давая возможности отреагировать. Вы совершаете Перемещение на расстояние вплоть до значения вашей скорости  и в конце перемещения совершаете Удар.",
+  "prereqText": "инстинкт животного",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--barbarianinstinct\" data-key=\"barbarianinstinct/8\" href=\"https://pf2.ru/barbarianinstincts/animal\">инстинкт животного</a>",
   "fields": {
-   "Requirements": "You are unarmored or wearing light armor."
+   "Требования": "вы не носите брони или носите лёгкую броню"
   },
   "traits": [
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    },
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5857",
-  "source": "Player Core 2 pg. 82",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/predator's%20pounce",
+  "source": "Основная книга игрока 2"
  },
  "feat-5858": {
-  "name": "Spirit's Wrath",
-  "html": "<p>You call forth an ephemeral spirit, typically the apparition of an ancestor or a nature spirit, which takes the form of a wisp. The wisp makes a melee wisp rush unarmed attack against an enemy within 120 feet of you. The wisp's attack modifier is equal to your proficiency bonus for martial weapons plus your Strength modifier plus a +2 item bonus, and it applies the same circumstance and status bonuses and penalties that you have. On a hit, the wisp deals spirit damage equal to 4d8 plus your Constitution modifier. Don't apply your <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2802\">Rage</a> damage or your weapon specialization damage, but circumstance and status bonuses and penalties that would also affect the wisp's damage apply. On a critical hit, the wisp deals double damage and the target becomes <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=76\">frightened 1</a>. This attack uses and counts toward your multiple attack penalty as if you were the one attacking.</p>",
-  "prereqText": "spirit instinct",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Instincts.aspx?ID=12\">spirit instinct</a>",
+  "name": "Гнев духов",
+  "html": "Вы взываете к бесплотной сущности — как правило, к привидению предка или духу природы, который принимает форму огонька. Призрачный огонёк совершает безоружную атаку огонька в ближнем бою по противнику в пределах 120 футов от вас. Модификатор атаки огонька равен вашему бонусу умения для особого оружия + ваш модификатор Силы + 2 (бонус предмета), и к нему применяются те же бонусы и штрафы (ситуативные и состояния), что действуют на вас. При попадании огонёк наносит урон, равный 4d8 + ваш модификатор Выносливости. Дополнительный урон от <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2802\" href=\"https://pf2.ru/actions/rage\">Ярости</a> или привычного оружия не применяется, но вы учитываете все бонусы и штрафы\n(ситуативные и состояния), которые влияют на урон огонька. Если огонёк наносит критический удар, цель получает двойной урон и <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/76\" href=\"https://pf2.ru/conditions/frightened\">испуг 1</a>. Данная атака учитывается при определении штрафа за последовательные атаки, и к ней применяется этот же штраф, как если бы её совершали вы.",
+  "prereqText": "инстинкт духа",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--barbarianinstinct\" data-key=\"barbarianinstinct/12\" href=\"https://pf2.ru/barbarianinstincts/spirit\">инстинкт духа</a>",
   "fields": {},
   "traits": [
    {
     "slug": "attack",
-    "name": "Attack"
+    "name": "Атака"
    },
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5858",
-  "source": "Player Core 2 pg. 83",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/spirit's%20wrath",
+  "source": "Основная книга игрока 2"
  },
  "feat-5859": {
-  "name": "Sunder Spell",
-  "html": "<p>You draw upon your superstitious fury to destroy a spell. Make a melee Strike with a weapon or unarmed attack against a creature, object, or a spell manifestation (such as the wall created by <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1748\"><i>wall of fire</i></a> or the guardian from <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1688\"><i>spiritual guardian</i></a>). If you're targeting something that doesn't have an AC listed, its AC against this Strike is usually 10 for targets that are very easy to hit, like a wall, or a different AC determined by the GM. If your Strike hits, you can attempt to <a href=\"https://2e.aonprd.com/Rules.aspx?ID=371\">counteract</a> a single spell or magical effect on the target. Your counteract rank for this attempt is equal to half your level rounded up, and you use the result of your attack roll for the counteract check.</p><p>Whether or not you succeed at your Strike, the target becomes temporarily immune to your Sunder Spell for 24 hours.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=5865\">Sunder Enchantment</a></p>",
-  "prereqText": "superstition instinct",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Instincts.aspx?ID=13\">superstition instinct</a>",
+  "name": "Разрушение заклинания",
+  "html": "Вы взываете к бушующим в вас инстинктам, чтобы с их помощью уничтожить заклинание. Совершите Удар оружием ближнего боя или безоружной атакой по существу, объекту или проявлению  какого-либо заклинания (например, по стене, созданной <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1748\" href=\"https://pf2.ru/spells/wall of fire\">стеной огня</a>, либо стражу, созданному <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1688\" href=\"https://pf2.ru/spells/spiritual guardian\">призрачным стражем</a>). Если у цели не указан КБ, то для простых целей вроде стены он будет равен 10, а для других целей его определит ведущий. При успехе Удара вы можете попытаться нейтрализовать одно заклинание или магический эффект на цели. Ваш круг нейтрализации для этой попытки равен половине вашего уровня (с округлением вверх), а для проверки нейтрализации вы должны использовать результат вашей проверки атаки.<br>\nВне зависимости от успешности Удара цель становится времённо невосприимчива к вашему Разрушению заклинания на 24 часа.",
+  "prereqText": "инстинкт предрассудков",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--barbarianinstinct\" data-key=\"barbarianinstinct/13\" href=\"https://pf2.ru/barbarianinstincts/superstition\">инстинкт предрассудков</a>",
   "fields": {},
   "traits": [
    {
     "slug": "attack",
-    "name": "Attack"
+    "name": "Атака"
    },
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5859",
-  "source": "Player Core 2 pg. 83",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/sunder%20spell",
+  "source": "Основная книга игрока 2"
  },
  "feat-5860": {
-  "name": "Titan's Stature",
-  "html": "<p>You grow to even greater size. When using Giant's Stature, you can instead become Huge (increasing your <a href=\"https://2e.aonprd.com/Traits.aspx?ID=684\">reach</a> by 10 feet if you were Medium or smaller).</p>",
-  "prereqText": "Giant's Stature",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=5828\">Giant's Stature</a>",
+  "name": "Титанический рост",
+  "html": "Вы вырастаете до ещё больших размеров. При использовании Великанского роста вы можете увеличить свой размер на время ярости до огромного (при этом ваша <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/684\" href=\"https://pf2.ru/traits/reach\">досягаемость</a> увеличивается на 10 футов, если вы были среднего или меньшего размера).",
+  "prereqText": "Великанский рост",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5828\" href=\"https://pf2.ru/feats/giant's stature\">Великанский рост</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5860",
-  "source": "Player Core 2 pg. 83",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/titan's%20stature",
+  "source": "Основная книга игрока 2"
  },
  "feat-5861": {
-  "name": "Unbalancing Sweep",
-  "html": "<p>You make a great sweep with your weapon or fists about yourself, knocking creatures off their feet and away from you. Choose up to three enemies within your reach and choose whether to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2380\">Shove</a> or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2382\">Trip</a> all three of them. Whichever of the two options you choose, roll a separate <a href=\"https://2e.aonprd.com/Skills.aspx?ID=36\">Athletics</a> check against each enemy, performing the same action against each enemy. Each attempt counts toward your multiple attack penalty, but don't increase your penalty until you have made all the attempts.</p>",
+  "name": "Ошарашивающий взмах",
+  "html": "Вы разудало машете и сбиваете врагов с ног или отбрасываете прочь. Выберите трёх или менее врагов рядом с вами и решите, применить ли <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2382\" href=\"https://pf2.ru/actions/trip\">Сбивание с ног</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2380\" href=\"https://pf2.ru/actions/shove\">Толчок</a> (одно и то же действие против всех). Вне зависимости от выбора совершите отдельную проверку Атлетики против каждого из них. Каждая попытка учитывается при определении штрафа за последовательные атаки, но его значение не увеличивается, пока вы не совершите все попытки.",
   "prereqText": "",
   "prereqHtml": "",
-  "fields": {},
+  "fields": {
+   "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/256\" href=\"https://pf2.ru/archetypes/mauler\">Громила</a>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/286\" href=\"https://pf2.ru/archetypes/warrior of legend\">Воитель из легенд</a>"
+  },
   "traits": [
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5861",
-  "source": "Player Core 2 pg. 83",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/unbalancing%20sweep",
+  "source": "Основная книга игрока 2"
  },
  "feat-5862": {
-  "name": "Awesome Blow",
-  "html": "<p>Your attacks are so powerful, they can flatten your opponents. When you use Knockback, you can attempt an Athletics check against your target's Fortitude DC.</p><p><b>Critical Success</b> You gain the critical success effect of a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2380\">Shove</a>, then the critical success effect of a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2382\">Trip</a> against the target.</p><p><b>Success</b> You gain the success effect of a Shove, then the success effect of a Trip against the target.</p><p><b>Failure</b> You gain the normal effect of Knockback.</p>",
-  "prereqText": "Knockback",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=5849\">Knockback</a>",
+  "name": "Сметающий удар",
+  "html": "Ваши атаки настолько мощны, что могут запросто расплющить врага. При использовании Отбрасывания вы можете совершить проверку Атлетики против СЛ Стойкости цели.\n<br>\n<b>Критический успех:</b> вы получаете эффект критического успеха <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2380\" href=\"https://pf2.ru/actions/shove\">Толчка</a>, затем эффект критического успеха <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2382\" href=\"https://pf2.ru/actions/trip\">Сбивания с ног</a> против цели.\n<br>\n<b>Успех:</b> вы получаете эффект успеха Толчка, затем эффект успеха Сбивания с ног против цели.\n<br>\n<b>Провал:</b> обычный эффект Отбрасывания.",
+  "prereqText": "Отбрасывание",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5849\" href=\"https://pf2.ru/feats/knockback\">Отбрасывание</a>",
   "fields": {},
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5862",
-  "source": "Player Core 2 pg. 83",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/awesome%20blow",
+  "source": "Основная книга игрока 2"
  },
  "feat-5863": {
-  "name": "Giant's Lunge",
-  "html": "<p>You extend your body and prepare to attack foes outside your normal reach. Until your rage ends, all your melee weapons and unarmed attacks gain a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=684\">reach</a> of 10 feet. This doesn't increase the reach of any weapon or unarmed attack that already has the reach trait, but it does combine with abilities that increase your reach due to increased size, such as <a href=\"https://2e.aonprd.com/Feats.aspx?ID=149\">Giant's Stature</a>.</p>",
-  "prereqText": "Giant instinct",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Instincts.aspx?ID=11\">Giant instinct</a>",
+  "name": "Великанский выпад",
+  "html": "Вы вытягиваете своё тело, чтобы атаковать противников за пределами досягаемости. Пока длится ваша ярость, все ваши безоружные атаки и оружие ближнего боя получают <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/684\" href=\"https://pf2.ru/traits/reach\">длинное</a> 10 футов.<br>\nЧерта не увеличивает зону досягаемости оружия и безоружных атак, которые уже обладают дескриптором «длинное», но суммируется со способностями, увеличивающими вашу зону досягаемости за счёт увеличения размера, как, например, <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5828\" href=\"https://pf2.ru/feats/giant's stature\">Великанский рост</a>.",
+  "prereqText": "инстинкт великана",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--barbarianinstinct\" data-key=\"barbarianinstinct/11\" href=\"https://pf2.ru/barbarianinstincts/giant\">инстинкт великана</a>",
   "fields": {},
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5863",
-  "source": "Player Core 2 pg. 83",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/giant's%20lunge",
+  "source": "Основная книга игрока 2"
  },
  "feat-5864": {
-  "name": "Impaling Thrust",
-  "html": "<p>You impale your enemy and hold it in place with your weapon, and leave it bleeding when it gets free. Make a melee Strike with a melee weapon that deals piercing damage. If the Strike hits and deals damage, your target is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=77\">grabbed</a> until it successfully <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2296\">Escapes</a>, you attack with the weapon again, or you Release the required weapon, whichever comes first. When the target is no longer grabbed, it takes <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent bleed damage</a> equal to the weapon's number of weapon damage dice.</p>",
+  "name": "Пронзающий выпад",
+  "html": "Вы пронзаете врага, не давая ему пошевелиться, а после освобождения он начинает истекать кровью. Совершите Удар в ближнем бою оружием, которое наносит колющий урон. Если Удар попадает и наносит урон, вы также берёте цель в <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/77\" href=\"https://pf2.ru/conditions/grabbed\">захват</a> до успешного <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2296\" href=\"https://pf2.ru/actions/escape\">Освобождения</a>, либо пока вы снова не атакуете тем же оружием, либо до Отпускания требуемого оружия (смотря что раньше). Когда цель перестанет быть в захвате, она получит <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительный урон</a> от кровотечения, равный количеству костей урона оружия.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding a melee weapon that deals piercing damage."
+   "Требования": "вы используете оружие ближнего боя, которое наносит колющий урон"
   },
   "traits": [
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5864",
-  "source": "Player Core 2 pg. 83",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/impaling%20thrust",
+  "source": "Основная книга игрока 2"
  },
  "feat-7072": {
-  "name": "Meditate on This!",
-  "html": "<p>You meditate to alter your qi, coloring it with your resentment and anger. Until the start of your next turn, whenever you hit a creature with an unarmed <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strike</a>, or an adjacent creature deals piercing, slashing, or <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=86\">bleed damage</a> to you, the creature that you hit or that damaged you must attempt a Will save against your class DC. The creature is then temporarily immune for 1 minute.</p><p><b>Critical Success</b> The creature is unaffected.</p><p><b>Success</b> The creature is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=76\">frightened</a> 1.</p><p><b>Failure</b> The creature is frightened 2.</p><p><b>Critical Failure</b> The creature is frightened 3 and <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=74\">fleeing</a> until the end of its next turn.</p>",
-  "prereqText": "Trained in Medicine or Tian Xia Lore",
-  "prereqHtml": "Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=42\">Medicine</a> or Tian Xia Lore",
+  "name": "Помедитируй над этим!",
+  "html": "Вы медитируете, чтобы изменить свою ци, окрашивая её своей обидой и гневом. До начала вашего следующего хода, каждый раз, когда вы попадаете по существу безоружным <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Ударом</a> или соседнее существо наносит вам колющий или режущий урон или <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительный урон</a> кровотечением, существо, по которому вы попали или которое нанесло вам урон, должно пройти испытание Воли против вашей классовой СЛ. Затем существо становится временно невосприимчивым к этому эффекту на 1 минуту.<br>\n<b>Критический успех:</b> существо избегает эффекта.<br>\n<b>Успех:</b> существо получает состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/76\" href=\"https://pf2.ru/conditions/frightened\">испуг</a> 1.<br>\n<b>Провал:</b> существо получает состояние испуг 2.<br>\n<b>Критический провал:</b> существо получает состояние испуг 3 и <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/74\" href=\"https://pf2.ru/conditions/fleeing\">паника</a> до конца своего следующего хода.",
+  "prereqText": "Изученная Медицина или Знание (Тянь-Ша)",
+  "prereqHtml": "Изученная Медицина или Знание (Тянь-Ша)",
   "fields": {
-   "Access": "Tian Xia origin"
+   "Доступ": "вы из <a class=\"item-link quicklink item-link--toponym\" data-key=\"toponym/12\" href=\"https://pf2.ru/toponyms/tian xia\">Тянь-Ша</a>"
   },
   "traits": [
    {
-    "slug": "uncommon",
-    "name": "Uncommon"
-   },
-   {
     "slug": "concentrate",
-    "name": "Concentrate"
-   },
-   {
-    "slug": "emotion",
-    "name": "Emotion"
-   },
-   {
-    "slug": "incapacitation",
-    "name": "Incapacitation"
+    "name": "Концентрация"
    },
    {
     "slug": "mental",
-    "name": "Mental"
+    "name": "Ментальный"
+   },
+   {
+    "slug": "incapacitation",
+    "name": "Устранение"
+   },
+   {
+    "slug": "emotion",
+    "name": "Эмоции"
    },
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7072",
-  "source": "Tian Xia Character Guide pg. 109",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/meditate%20on%20this!",
+  "source": "Тянь-Ша. Руководство по персонажам"
  },
  "feat-5865": {
-  "name": "Sunder Enchantment",
-  "html": "<p>You can focus your superstition to break the magic of an item, in addition to destroying freestanding spells and those active on creatures. When you Sunder a Spell, you can instead attempt to <a href=\"https://2e.aonprd.com/Rules.aspx?ID=371\">counteract</a> either an unattended magic item or one of your target's magic items. If your counteract attempt succeeds, the item becomes a mundane item of its type for 10 minutes. If you target an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=537\">artifact</a>, an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=636\">intelligent item</a>, or a similarly particularly powerful item, your counteract attempt automatically fails.</p>",
-  "prereqText": "Sunder Spell",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=5859\">Sunder Spell</a>",
+  "name": "Разрушение чар",
+  "html": "Сила ваших предрассудков способна не только развеивать заклинания и магические эффекты, но и разрушать магию предметов. Когда вы применяете Разрушение заклинания, вы можете вместо обычного эффекта совершить попытку нейтрализации одного магического предмета (бесхозного либо находящегося у вашей цели). При успехе нейтрализации этот предмет на 10 минут станет немагическим предметом того же типа. Если целью стал <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/537\" href=\"https://pf2.ru/traits/artifact\">артефакт</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/636\" href=\"https://pf2.ru/traits/intelligent\">разумный</a> предмет или особенно мощный предмет, ваша попытка нейтрализации автоматически окончится провалом.",
+  "prereqText": "Разрушение заклинания",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5859\" href=\"https://pf2.ru/feats/sunder spell\">Разрушение заклинания</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5865",
-  "source": "Player Core 2 pg. 83",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/sunder%20enchantment",
+  "source": "Основная книга игрока 2"
  },
  "feat-5407": {
-  "name": "Towering Transformation",
-  "html": "<p>The physical growth of your transformation is a spectacle that shakes foes to their core. Each enemy smaller than your new size within 30 feet of you must attempt a Will save against your class DC or spell DC, whichever is higher.</p><p><b>Success</b> The creature is unaffected.</p><p><b>Failure</b> The creature becomes <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=76\">frightened 1</a>.</p><p><b>Critical Failure</b> The creature becomes frightened 2, and you can push it up to 10 feet from you. This is <a href=\"https://2e.aonprd.com/Rules.aspx?ID=451\">forced movement</a>.</p>",
+  "name": "Возвышающее превращение",
+  "html": "Физический рост вашего тела в процессе трансформации — это зрелище, которое потрясает врагов до глубины души. Каждый враг, чей <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2359\" href=\"https://pf2.ru/rules/size, space, and reach?rule=2359\">размер</a> меньше нового размера вашей формы в пределах 30 футов от вас, должен пройти испытание Воли против вашей классовой СЛ или СЛ заклинаний (что выше).<br>\n<b>Успех:</b> существо избегает эффекта.<br>\n<b>Провал:</b> существо получает состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/76\" href=\"https://pf2.ru/conditions/frightened\">испуг 1</a>.<br>\n<b>Критический провал:</b> существо получает состояние испуг 2, и вы можете отодвинуть его на расстояние до 10 футов от себя. Это <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2364\" href=\"https://pf2.ru/rules/forced movement?rule=2364\">принудительное перемещение</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "Your size increases due to a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=670\">polymorph</a> effect."
+   "Условие": "ваш размер увеличился из-за действия эффекта с дескриптором <span class=\"rhombus-wrap\">"
   },
   "traits": [
    {
     "slug": "druid",
-    "name": "Druid"
-   },
-   {
-    "slug": "emotion",
-    "name": "Emotion"
-   },
-   {
-    "slug": "fear",
-    "name": "Fear"
-   },
-   {
-    "slug": "mental",
-    "name": "Mental"
-   },
-   {
-    "slug": "rage",
-    "name": "Rage"
+    "name": "Друид"
    },
    {
     "slug": "visual",
-    "name": "Visual"
+    "name": "Зрение"
+   },
+   {
+    "slug": "mental",
+    "name": "Ментальный"
+   },
+   {
+    "slug": "fear",
+    "name": "Ужас"
+   },
+   {
+    "slug": "emotion",
+    "name": "Эмоции"
+   },
+   {
+    "slug": "rage",
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5407",
-  "source": "Howl of the Wild pg. 57",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/towering%20transformation",
+  "source": "Рёв дикой природы"
  },
  "feat-5866": {
-  "name": "Vengeful Strike",
-  "html": "<p>When struck by an enemy, you respond in turn. Make a melee Strike against the triggering creature. If the triggering attack was a critical success, you can use Vengeful Strike as a free action instead of a reaction.</p>",
-  "prereqText": "Come and Get Me",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=5845\">Come and Get Me</a>",
+  "name": "Удар в отместку",
+  "html": "Когда противник бьёт вас, вы бьёте в ответ. Совершите Удар  в ближнем бою по существу, спровоцировавшему это ответное действие. Если спровоцировавшая атака была критически успешной, вы можете использовать Удар в отместку за свободное действие,  а не за ответное действие.",
+  "prereqText": "Подходи по одному",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5845\" href=\"https://pf2.ru/feats/come and get me\">Подходи по одному</a>",
   "fields": {
-   "Requirements": "You’re under the effect of Come and Get Me.",
-   "Trigger": "A creature within your reach succeeds at an attack against you."
+   "Условие": "существо в вашей зоне досягаемости успешно совершает по вам атаку",
+   "Требования": "вы находитесь под эффектом Подходи по одному"
   },
   "traits": [
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5866",
-  "source": "Player Core 2 pg. 83",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/vengeful%20strike",
+  "source": "Основная книга игрока 2"
  },
  "feat-4847": {
-  "name": "Whirlwind Strike",
-  "html": "<p>You lash out in a blur of motion, attacking all nearby adversaries. Make a melee Strike against each enemy within your melee reach. Each attack counts toward your multiple attack penalty, but you do not increase your penalty until you have made all your attacks.</p>",
+  "name": "Вихрь ударов",
+  "html": "Вы атакуете всех стоящих рядом противников в размытом вихре. Совершите Удар в ближнем бою по каждому противнику в вашей зоне досягаемости в ближнем бою. Каждая атака учитывается при определении штрафа за последовательные атаки, но его значение не увеличивается, пока вы не совершите все атаки.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "fighter",
-    "name": "Fighter"
+    "name": "Воин"
    },
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4847",
-  "source": "Player Core pg. 150",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/whirlwind%20strike",
+  "source": "Основная книга игрока"
  },
  "feat-5867": {
-  "name": "Collateral Thrash",
-  "html": "<p>You smack the foe you're thrashing into someone else. When you Thrash, choose another enemy adjacent to the grabbed enemy. That enemy also takes your Thrash damage, with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=5876\">Whirlwind Toss</a></p>",
-  "prereqText": "Thrash",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=5844\">Thrash</a>",
+  "name": "Двойная взбучка",
+  "html": "Вы бьёте одного врага другим. Когда вы применяете Взбучку против противника в захвате, вы бьёте им другого противника, стоящего неподалёку. Противник, стоящий рядом с существом в захвате, также получает урон от Взбучки (и проходит обычное испытание Реакции против вашей классовой СЛ).",
+  "prereqText": "Взбучка",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5844\" href=\"https://pf2.ru/feats/thrash\">Взбучка</a>",
   "fields": {},
   "traits": [
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5867",
-  "source": "Player Core 2 pg. 84",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/collateral%20thrash",
+  "source": "Основная книга игрока 2"
  },
  "feat-5868": {
-  "name": "Desperate Wrath",
-  "html": "<p>Your blood boils when you take a beating, and you throw caution to the wind to finish the fight. You get a +2 circumstance bonus to attack rolls, a –1 penalty to AC, and a –1 penalty to saves. These bonuses and penalties last until your Rage ends or until you are above half Hit Points, whichever comes first.</p>",
+  "name": "Безрассудное неистовство",
+  "html": "Побои лишь распаляют вас, и когда в ваших жилах вскипает кровь, вы плюёте на осторожность и сломя голову бросаетесь в бой. Вы получаете ситуативный бонус +2 к проверкам атаки, штраф –1 к КБ\nи штраф –1 к испытаниям. Бонусы и штрафы сохраняются либо пока длится Ярость, либо пока у вас не станет более половины от максимума ПЗ, в зависимости от того, что случится раньше.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "Your turn begins, and your current Hit Points are at half your maximum or less."
+   "Условие": "начинается ваш ход, у вас половина от максимума ПЗ или меньше"
   },
   "traits": [
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5868",
-  "source": "Player Core 2 pg. 84",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/desperate%20wrath",
+  "source": "Основная книга игрока 2"
  },
  "feat-5869": {
-  "name": "Dragon Transformation",
-  "html": "<p>You transform into a ferocious Large dragon, gaining the effects of 6th-rank <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1502\"><i>dragon form</i></a> except that you use your own AC and attack modifier, you apply your extra damage from <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2802\">Rage</a>, and the Dragon Breath action uses your class DC. Add the temporary Hit Points from <i>dragon form</i> to any you already have from entering a rage (or any other action with the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=680\">rage</a> trait). The action to Dismiss the transformation gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=680\">rage</a> trait.</p><p>At 18th level, you gain a +20-foot status bonus to your fly Speed, your damage bonus with dragon Strikes increases to +12, and you gain a +14 status bonus to your Dragon Breath damage.</p>",
-  "prereqText": "Dragon's Rage Wings",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=5854\">Dragon's Rage Wings</a>",
+  "name": "Превращение в дракона",
+  "html": "Вы превращаетесь в свирепого дракона крупного размера, получая эффекты заклинания <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1502\" href=\"https://pf2.ru/spells/dragon form\">форма дракона</a> 6 круга, но используете при этом собственный КБ и модификатор атаки; вы также применяете дополнительный урон от <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2802\" href=\"https://pf2.ru/actions/rage\">Ярости</a>. Полученное драконье дыхание использует вашу классовую СЛ. Временные ПЗ от формы дракона добавляются к тем, которые вы получили за то, что впали в Ярость (или за счёт какого-либо другого действия с дескриптором «ярость»). Действие Прекращение\nдля этого превращения получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/680\" href=\"https://pf2.ru/traits/rage\">«ярость»</a>.<br>\nНа 18 уровне вы получаете бонус состояния +20 футов к скорости полёта, бонус урона для Ударов дракона увеличивается до +12, и вы получаете бонус состояния +14 к урону вашего губительного дыхания.",
+  "prereqText": "Крылья драконьей ярости",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5854\" href=\"https://pf2.ru/feats/dragon's rage wings\">Крылья драконьей ярости</a>",
   "fields": {
-   "Frequency": "once per 10 minutes"
+   "Частота": "1 в 10 минут"
   },
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
-   },
-   {
-    "slug": "polymorph",
-    "name": "Polymorph"
+    "name": "Концентрация"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
+   },
+   {
+    "slug": "polymorph",
+    "name": "Полиморф"
    },
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5869",
-  "source": "Player Core 2 pg. 84",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/dragon%20transformation",
+  "source": "Основная книга игрока 2"
  },
  "feat-5870": {
-  "name": "Furious Vengeance",
-  "html": "<p>Your enemy's blow fuels your rage and provokes your immediate retaliation. Make a melee Strike against the triggering enemy.</p>",
-  "prereqText": "fury instinct",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Instincts.aspx?ID=10\">fury instinct</a>",
+  "name": "Яростное отмщение",
+  "html": "Чужой напор лишь питает вашу ярость, и вы немедленно отвечаете на вражеский удар. Совершите Удар в ближнем бою по спровоцировавшему врагу.",
+  "prereqText": "инстинкт гнева",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--barbarianinstinct\" data-key=\"barbarianinstinct/10\" href=\"https://pf2.ru/barbarianinstincts/fury\">инстинкт гнева</a>",
   "fields": {
-   "Trigger": "An enemy within your melee reach critically hits you with a melee <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strike</a>."
+   "Условие": "враг в вашей зоне досягаемости попадает по вам критическим <span class=\"rhombus-wrap\">"
   },
   "traits": [
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5870",
-  "source": "Player Core 2 pg. 84",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/furious%20vengeance",
+  "source": "Основная книга игрока 2"
  },
  "feat-5871": {
-  "name": "Penetrating Projectile",
-  "html": "<p>Your projectiles are unhindered by flesh and bone. Make a ranged Strike with a ranged or thrown weapon that deals piercing damage against each creature in a 30-foot line (this uses only one projectile despite the number of Strikes). These Strikes ignore all <a href=\"https://2e.aonprd.com/Rules.aspx?ID=459\">cover</a> granted by creatures. Roll damage only once and apply it to each creature you hit. Each attack counts toward your multiple attack penalty, but don't increase your penalty until you have made all your attacks.</p>",
+  "name": "Пробивающий снаряд",
+  "html": "Ваши снаряды пронзают плоть и пробивают кости. Совершите один дистанционный Удар по каждому существу на 30-футовой линии.\nЭти атаки игнорируют любое укрытие, создаваемое существами. Совершите один бросок урона и примените его результат к каждому существу, по которому попали. Каждая атака учитывается\nпри определении штрафа за последовательные атаки, но его значение не увеличивается, пока вы не совершите все атаки.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding a ranged or thrown weapon that deals piercing damage"
+   "Требования": "вы используете дистанционное или метательное оружие, которое наносит колющий урон"
   },
   "traits": [
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    },
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5871",
-  "source": "Player Core 2 pg. 85",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/penetrating%20projectile",
+  "source": "Основная книга игрока 2"
  },
  "feat-5872": {
-  "name": "Shattering Blows",
-  "html": "<p>Your forceful blows shatter objects with ease. While you are raging, damage from your melee Strikes ignores the first 5 Hardness of an object. If you have the <a href=\"https://2e.aonprd.com/Classes.aspx?ID=2\">devastator class feature</a>, the damage instead ignores the first 10 points Hardness of an object.</p>",
+  "name": "Разбивающие удары",
+  "html": "Вы с лёгкостью ломаете вещи. Пока вы в ярости, ваши Удары\nв ближнем бою игнорируют первые 5 пунктов твёрдости объектов. Если у вас есть классовая особенность разрушитель, эти удары игнорируют первые 10 пунктов твёрдости объектов вместо 5.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5872",
-  "source": "Player Core 2 pg. 85",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/shattering%20blows",
+  "source": "Основная книга игрока 2"
  },
  "feat-5873": {
-  "name": "Brutal Critical",
-  "html": "<p>Your critical hits are particularly devastating. On a critical hit with a melee Strike, add one extra damage die. This is in addition to any extra dice you gain if the weapon is <a href=\"https://2e.aonprd.com/Traits.aspx?ID=570\">deadly</a> or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=597\">fatal</a>. The target also takes <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent bleed damage</a> equal to two damage dice.</p>",
+  "name": "Жестокий критический удар",
+  "html": "Ваши критические удары особенно смертоносны. При критическом успехе Удара в ближнем бою вы добавляете одну дополнительную кость урона. Она добавляется к дополнительным костям от дескрипторов <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/597\" href=\"https://pf2.ru/traits/fatal\">«добивающее»</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/570\" href=\"https://pf2.ru/traits/deadly\">«смертоносное»</a>. Кроме того, цель получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительный урон</a> от кровотечения в размере двух костей урона.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5873",
-  "source": "Player Core 2 pg. 85",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/brutal%20critical",
+  "source": "Основная книга игрока 2"
  },
  "feat-5874": {
-  "name": "Perfect Clarity",
-  "html": "<p>You burn out all your rage to ensure that your attack lands and your mind remains free. Reroll the triggering attack roll or Will save with a +2 circumstance bonus, and use the better result. You then immediately stop raging.</p>",
+  "name": "Идеальная ясность",
+  "html": "Вы выпускаете всю ярость, чтобы направить атаку точно в цель\nи очистить свой разум. Перебросьте спровоцировавшую это ответное действие атаку или испытание с ситуативным бонусом +2 и используйте лучший результат. После этого ваша Ярость немедленно завершается.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You fail or critically fail an attack roll or Will save."
+   "Условие": "вы проваливаете или критически проваливаете проверку атаки или испытание Воли"
   },
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "fortune",
-    "name": "Fortune"
+    "name": "Удача"
    },
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5874",
-  "source": "Player Core 2 pg. 85",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/perfect%20clarity",
+  "source": "Основная книга игрока 2"
  },
  "feat-5875": {
-  "name": "Vicious Evisceration",
-  "html": "<p>You make a vicious attack that maims your enemy. Make a melee Strike. If the Strike hits and deals damage, the target is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=68\">drained 1</a>, or drained 2 on a critical success.</p>",
+  "name": "Ожесточённое потрошение",
+  "html": "Вы совершаете жестокую калечащую атаку. Совершите Удар в ближнем бою. Если он попадает и наносит урон, цель получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/68\" href=\"https://pf2.ru/conditions/drained\">истощение 1</a> (при критическом успехе — истощение 2).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5875",
-  "source": "Player Core 2 pg. 85",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/vicious%20evisceration",
+  "source": "Основная книга игрока 2"
  },
  "feat-5876": {
-  "name": "Whirlwind Toss",
-  "html": "<p>You whirl a foe to smash into all nearby creatures before throwing them far away. You <a href=\"https://2e.aonprd.com/Feats.aspx?ID=156\">Thrash</a>. During this Thrash, your Collateral Thrash feat applies to all other enemies adjacent to you. You can then throw the <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=77\">grabbed</a> creature 10 feet, where they fall <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=88\">prone</a>.</p><p>If the enemy you choose for Collateral Thrash is also adjacent to you, it attempts only one save and takes the damage only once.</p>",
-  "prereqText": "Collateral Thrash",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=5867\">Collateral Thrash</a>",
+  "name": "Ураганная взбучка",
+  "html": "Вы взмахиваете схваченным врагом, избивая им всех существ вокруг, после чего отшвыриваете его куда подальше. Вы совершаете <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5844\" href=\"https://pf2.ru/feats/thrash\">Взбучку</a>; при этом эффекты Двойной взбучки применяются ко всем врагам рядом с вами. После этого вы можете бросить <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/77\" href=\"https://pf2.ru/conditions/grabbed\">захваченное</a> существо на расстояние вплоть до 10 футов; оно <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/88\" href=\"https://pf2.ru/conditions/prone\">распластывается</a>\nв выбранной вами клетке.<br>\nЕсли враг, выбранный для Двойной взбучки, тоже находится рядом с вами, он проходит только одно испытание и получает урон только один раз.",
+  "prereqText": "Двойная взбучка",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5867\" href=\"https://pf2.ru/feats/collateral thrash\">Двойная взбучка</a>",
   "fields": {},
   "traits": [
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5876",
-  "source": "Player Core 2 pg. 85",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/whirlwind%20toss",
+  "source": "Основная книга игрока 2"
  },
  "feat-5877": {
-  "name": "Annihilating Swing",
-  "html": "<p>You have embraced brute destructive power. You make a melee Strike that ignores any resistances the target has. If you target a solid unattended object or surface with your Strike, you might automatically destroy it without an attack roll. If you target any object or surface with Hardness 20 or less that isn't a magic item or the effect of a spell, you destroy it.</p><p>If the target object or surface is a magic item or the effect of a spell, you attempt to <a href=\"https://2e.aonprd.com/Rules.aspx?ID=371\">counteract</a> it using your attack bonus with the Strike for the counteract check. Your counteract rank is 10th. On a successful counteract check, you destroy the object or surface unless it has Hardness greater than 20, in an artifact, or is similarly difficult to destroy.</p><p>You destroy up to a 5-foot cube of an object or surface larger than Medium.</p>",
+  "name": "Аннигилирующий удар",
+  "html": "Вы стали воплощением грубой разрушительной силы. Совершите Удар в ближнем бою, игнорируя любые устойчивости цели. Если цель Удара — твёрдый бесхозный предмет или поверхность, вы автоматически попадаете, не совершая проверки атаки. Если это немагический предмет и не являющаяся эффектом заклинания поверхность с твёрдостью не более 20, вы уничтожаете её.<br>\nЕсли цель — магический предмет или эффект заклинания, вы совершаете проверку нейтрализации, используя в качестве модификатора нейтрализации бонус атаки Ударом; ваш круг нейтрализации — 10. При успешной проверке нейтрализации вы уничтожаете объект или поверхность, если их твёрдость не выше 20 и если цель не является артефактом или по иной причине трудноуничтожимым предметом.\nЕсли размер предмета или поверхности превосходит средний, вы уничтожаете не более 5-футового куба за одно применение Аннигилирующего удара.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5877",
-  "source": "Player Core 2 pg. 85",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/annihilating%20swing",
+  "source": "Основная книга игрока 2"
  },
  "feat-5878": {
-  "name": "Contagious Rage",
-  "html": "<p>You can drive your allies into a frenzy, granting them incredible benefits. You can ignore the requirements of Share Rage, using it multiple times in a Rage. Allies affected by Share Rage can choose to gain your instinct ability and the specialization ability it gains from weapon specialization, but not greater weapon specialization. They must abide by any restrictions of your instinct if they do so (such as the anathema of the superstition instinct).</p>",
-  "prereqText": "Share Rage",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=5843\">Share Rage</a>",
+  "name": "Заразная ярость",
+  "html": "Вы можете привести ваших союзников в убийственное исступление, давая им невероятные преимущества. Вы можете игнорировать требования Совместной ярости и использовать её несколько раз во время Ярости. Все союзники, находящиеся под эффектом Совместной ярости, могут получить вашу инстинктивную способность и привычную способность, получаемую благодаря привычному (но не улучшенному привычному) оружию. Для этого они должны соблюдать ограничения вашего инстинкта (например, табу инстинк та предрассудков).",
+  "prereqText": "Совместная ярость",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5843\" href=\"https://pf2.ru/feats/share rage\">Совместная ярость</a>",
   "fields": {},
   "traits": [
    {
+    "slug": "visual",
+    "name": "Зрение"
+   },
+   {
     "slug": "auditory",
-    "name": "Auditory"
+    "name": "Слух"
    },
    {
     "slug": "rage",
-    "name": "Rage"
-   },
-   {
-    "slug": "visual",
-    "name": "Visual"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5878",
-  "source": "Player Core 2 pg. 85",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/contagious%20rage",
+  "source": "Основная книга игрока 2"
  },
  "feat-5879": {
-  "name": "Quaking Stomp",
-  "html": "<p>You stomp the ground with such force that it creates a minor earthquake, with the effects of the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1507\"><i>earthquake</i></a> spell.</p>",
+  "name": "Сотрясающий топот",
+  "html": "Вы топаете по земле с такой силой, что создаёте небольшое землетрясение. Эффект аналогичен заклинанию <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1507\" href=\"https://pf2.ru/spells/earthquake\">землетрясение</a>; СЛ равна вашей классовой СЛ.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Frequency": "once per 10 minutes"
+   "Частота": "1 в 10 минут"
   },
   "traits": [
    {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Манипуляция"
    },
    {
     "slug": "rage",
-    "name": "Rage"
+    "name": "Ярость"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5879",
-  "source": "Player Core 2 pg. 85",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/quaking%20stomp",
+  "source": "Основная книга игрока 2"
  },
  "feat-5880": {
-  "name": "Unstoppable Juggernaut",
-  "html": "<p>You have become a brutal, unstoppable force of nature, able to shrug off mortal wounds with ease. You gain resistance equal to 3 + your Constitution modifier to all damage, and your resistance from raging increases to 8 + your Constitution modifier.</p><p>In addition, if you are reduced to 0 Hit Points while raging, you can end your rage as a reaction to stay at 1 Hit Point. If you do, you become <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=99\">wounded 2</a> (or increase your wounded condition by 2 if you are already wounded).</p>",
+  "name": "Неостановимый джаггернаут",
+  "html": "Вы превратились в жестокую, неостановимую силу природы, и никакие раны вам не помеха. Вы получаете устойчивость ко всему урону, равную 3 + модификатор вашей Выносливости, а ваша устойчивость от Ярости повышается до 8 + модификатор вашей Выносливости.<br>\nКроме того, если во время ярости ваши ПЗ должны снизиться до 0, вы можете прекратить ярость в качестве ответного действия и остаться с 1 ПЗ. В этом случае вы получите <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/99\" href=\"https://pf2.ru/conditions/wounded\">ранение 2</a> (или повысите ваше значение ранения на 2, если у вас уже было ранение).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5880",
-  "source": "Player Core 2 pg. 85",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/unstoppable%20juggernaut",
+  "source": "Основная книга игрока 2"
  }
 };

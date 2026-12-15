@@ -45,6 +45,21 @@
       }
     }
   },
+  "pf2ru": {
+    "cards": "investigatormethodology",
+    "features": {
+      "Methodology": "Методология",
+      "On the Case": "Расследование дела",
+      "Devise a Stratagem": "Выработка стратагемы",
+      "Strategic Strike": "Стратегический удар",
+      "Keen Recollection": "Острая память",
+      "Skillful Lessons": "Достойный урок",
+      "Vigilant Senses": "Неусыпное внимание",
+      "Deductive Improvisation": "Дедуктивная импровизация",
+      "Incredible Senses": "Невероятное внимание",
+      "Master Detective": "Мастер-детектив"
+    }
+  },
   "themes": [
     "theme-stratagem",
     "theme-case",

@@ -2,42 +2,37 @@
 (window.CLASS_TEXT = window.CLASS_TEXT || {})["pf2ru"] = {
  "root": {
   "name": "Следопыт",
-  "html": "A hunter of the wilds: Hunt Prey marks a single target, and a hunter's edge — flurry, precision, outwit or vindication — shapes how you bring it down. The edge is chosen at 1st level (cards above the tree).<hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=36\">Hunt Prey</a></h4><p>When you focus your attention on a single foe, you become unstoppable in your pursuit. You gain the Hunt Prey action.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=36\">Trackless Journey</a></h4><p>When you move through natural terrains, you are hard to track. You always gain the benefits of the <a href=\"https://2e.aonprd.com/Actions.aspx?ID=65\">Cover Tracks</a> action in such terrains, without moving at half your Speed.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=36\">Natural Reflexes</a></h4><p>You've honed your reflexes dodging falling trees and pounding hail. Your proficiency rank for Reflex saves increases to master. When you roll a success on a Reflex save, you get a critical success instead.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=36\">Nature's Edge</a></h4><p>You always find the weak points in your foes' defenses when they're on unfavorable terrain. Enemies are <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> to you if they're in <a href=\"https://2e.aonprd.com/Rules.aspx?ID=453\">difficult terrain</a>.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=36\">Warden's Endurance</a></h4><p>You shake off a grizzly's grab or a poison's ill effects with equal ease. Your proficiency rank for Fortitude saves increases to master. When you roll a success on a Fortitude save, you get a critical success instead.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=36\">Unimpeded Journey</a></h4><p>You move quickly through obstacles, whether they're tumbled stone or tangled undergrowth. You can ignore the effects of <a href=\"https://2e.aonprd.com/Rules.aspx?ID=453\">difficult terrain</a>. As normal for ignoring difficult terrain, this also lets you treat the hindrances of greater difficult terrain as those of difficult terrain.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=36\">Masterful Hunter</a></h4><p>You have honed your abilities as a hunter to incredible levels. Your proficiency rank for your ranger class DC increases to master. If you have warden spells, your proficiency rank for spell attacks and spell DCs increases to master. When using a ranged weapon that you have master proficiency in, you can ignore the penalty if attacking your hunted prey within the weapon's second and third range increments.</p><p>If you have master proficiency in Perception, you gain a +4 circumstance bonus to Perception checks when you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=84\">Seek</a> your prey, and if you have master proficiency in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=16\">Survival</a>, you gain a +4 circumstance bonus to Survival checks when you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=66\">Track</a> your prey.</p><p>You also gain an additional benefit depending on your hunter's edge.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=36\">Swift Prey</a></h4><p>You size up your prey with a glance. You can use <a href=\"https://2e.aonprd.com/Actions.aspx?ID=10\">Hunt Prey</a> as a free action if it's your first action of your turn.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=36",
-  "note": "Описание есть только в оригинале Archives of Nethys."
+  "html": "<h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/ranger\">Охота на добычу</a></h4>Когда вы сосредотачиваетесь на одном враге, остановить вас становится невозможно. Вы получаете действие Охота на добычу.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/ranger\">Тайные тропы</a></h4>При перемещении по природной местности вас очень сложно выследить. Вы всегда получаете преимущества занятия <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2407\" href=\"https://pf2.ru/actions/cover tracks\">Заметание следов</a> в такой местности, даже если идёте с полной скоростью.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/ranger\">Уклонение</a></h4>Вы научились быстро двигаться, избегая падающих деревьев, крупного града и прочих неприятных вещей. Ваш уровень умения в испытаниях Реакции повышается до мастерского. Когда вы получаете успех в испытании Реакции, он считается для вас критическим успехом.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/ranger\">Природное преимущество</a></h4>Вы всегда замечаете уязвимые места противника, когда он находится в непривычных условиях. Противники считаются для вас <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнутыми врасплох</a>, когда находятся на пересечённой местности.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/ranger\">Джаггернаут</a></h4>Вам нипочём медвежьи объятья и змеиный яд. Ваш уровень умения в испытаниях Стойкости повышается до мастерского. Когда вы получаете успех в испытании Стойкости, он считается для вас критическим успехом.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/ranger\">На природе как дома</a></h4>Вы быстро преодолеваете препятствия вне зависимости от того, завалы это или густой подлесок. Вы можете игнорировать эффекты пересечённой местности. Согласно обычным правилам, эта особенность также позволяет перемещаться по сильно пересечённой местности, считая её обычной пересечённой местностью.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/ranger\">Охотничье мастерство</a></h4>Вы отточили свои охотничьи навыки до небывалых высот. Ваш уровень умения в классовой СЛ следопыта повышается до мастерского. Если у вас есть заклинания заступника, ваш уровень умения в атаке заклинанием и СЛ заклинаний повышается до мастерского. Когда вы используете дистанционное оружие, в котором умелы на мастерском уровне, вы игнорируете штраф за дистанцию для дистанционных атак по добыче в пределах второго и третьего шага дистанции оружия.\n<br>\nЕсли вы умелы во Внимании на мастерском уровне, вы получаете ситуативный бонус +4 к проверкам Внимания при Поиске вашей добычи, а если вы умелы в Выживании на мастерском уровне, то получаете ситуативный бонус +4 к проверкам Выживания при её <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2408\" href=\"https://pf2.ru/actions/track\">Выслеживании</a>.\n<br>\nКроме того, вы улучшаете своё преимущество охотника.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/ranger\">Быстрая охота</a></h4>Вам достаточно лишь одного взгляда, чтобы оценить добычу. Вы можете использовать <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2257\" href=\"https://pf2.ru/actions/hunt prey\">Охоту на добычу</a> в качестве свободного действия, если это первое действие в ваш ход.\n        </div>\n      </div>\n      <div class=\"non-print\">\n      </div>\n    </div>\n    <div class=\"tab-content\"",
+  "url": "https://2e.aonprd.com/Classes.aspx?ID=36"
  },
  "group-edge": {
   "name": "Грань охотника",
-  "html": "<p>You have trained to become a skilled hunter and tracker, gaining an extra benefit when you Hunt Prey depending on the focus of your training. Choose a hunter's edge.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=36"
+  "html": "Вы провели бессчётные часы, оттачивая мастерство охотника и следопыта, и в результате своих трудов получили дополнительное преимущество при Охоте на добычу. Выберите одно из перечисленных преимуществ охотника.",
+  "url": "https://pf2.ru/classes/ranger"
  },
  "edge-flurry": {
-  "name": "Flurry",
-  "html": "<p>You have trained to unleash a devastating flurry of attacks upon your prey. Your multiple attack penalty for attacks against your hunted prey is –3 (–2 with an agile attack) on your second attack of the turn instead of –5, and –6 (–4 with an agile attack) on your third or subsequent attack of the turn, instead of –10.</p><p>You can blend your weapon mastery with skillful targeting to make a series of precise attacks. If you have master proficiency with your weapon, your multiple attack penalty for attacks against your hunted prey is –2 (–1 with an agile weapon) on your second attack of the turn, and –4 (–2 with an agile weapon) on your third and subsequent attacks of the turn.</p>",
-  "url": "https://2e.aonprd.com/HuntersEdge.aspx?ID=4",
-  "source": "Player Core",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Шквал",
+  "html": "Вы умеете обрушивать на добычу шквал атак. Штраф  за последовательные атаки по выбранной добыче уменьшается  до -3 (-2 для <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/526\" href=\"https://pf2.ru/traits/agile\">быстрых</a> атак) для второй атаки за ход (вместо  -5) и до -6 (-4 для быстрых атак) для третьей и последующих  атак (вместо -10).\n<h2 class=\"h2-header\">Охотничье мастерство<span class=\"item-type\">Уровень 17</span></h2>\nВы сочетаете природную меткость с мастерством,  поражая цель сериями точных атак. Если вы умелы  в своём оружии на мастерском уровне, штраф за последовательные  атаки по выбранной добыче уменьшается  до -2 (-1 для быстрых атак) для второй атаки  за ход и до -4 (-2 для быстрых атак) для третьей  и последующих атак.",
+  "url": "https://pf2.ruhttps://pf2.ru/rangerhuntersedges/flurry",
+  "source": "Player Core"
  },
  "edge-outwit": {
-  "name": "Outwit",
-  "html": "<p>You are talented at outwitting and evading your prey. You gain a +2 circumstance bonus to <a href=\"https://2e.aonprd.com/Skills.aspx?ID=5\">Deception</a> checks, <a href=\"https://2e.aonprd.com/Skills.aspx?ID=7\">Intimidation</a> checks, <a href=\"https://2e.aonprd.com/Skills.aspx?ID=15\">Stealth</a> checks, and any checks to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=26\">Recall Knowledge</a> about the prey, and a +1 circumstance bonus to AC against your prey's attacks.</p><p>Your mastery of skills allows you to overwhelm your prey. If you have master proficiency in Deception, Intimidation, Stealth, or the skill you use to Recall Knowledge about your prey, increase the circumstance bonus against the prey with that skill from +2 to +4. If you have master proficiency with your armor, increase the circumstance bonus to AC against the prey from +1 to +2.</p>",
-  "url": "https://2e.aonprd.com/HuntersEdge.aspx?ID=6",
-  "source": "Player Core",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Хитрость",
+  "html": "Вы способны обхитрить свою добычу. Вы получаете  ситуативный бонус +1 к КБ против атак добычи. Вы также  получаете ситуативный бонус +2 к проверкам Запугивания, Обмана  и Скрытности против добычи, а также ко всем проверкам,  чтобы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2367\" href=\"https://pf2.ru/actions/recall knowledge\">Вспомнить информацию</a> о добыче.\n<h2 class=\"h2-header\">Охотничье мастерство<span class=\"item-type\">Уровень 17</span></h2>\nВаше мастерство не даёт цели опомниться. Если вы  умелы на мастерском уровне в Запугивании, Обмане, Скрытности  или навыке, используемом, чтобы Вспомнить информацию  о добыче, получаемый вами против добычи ситуативный  бонус к этому навыку увеличивается с +2 до +4. Если вы  умелы в вашей броне на мастерском уровне, ваш ситуативный  бонус к КБ против атак добычи увеличивается с +1 до +2.",
+  "url": "https://pf2.ruhttps://pf2.ru/rangerhuntersedges/outwit",
+  "source": "Player Core"
  },
  "edge-precision": {
-  "name": "Precision",
-  "html": "<p>You have trained to aim for your prey’s weak points. The first time you hit your hunted prey in a round, you also deal 1d8 additional precision damage. (Precision damage increases the damage you already deal, using the same type, but is ineffective against creatures that lack vital organs or weak points.) At 11th level, the extra damage increases to 2d8 precision damage, and at 19th level, the extra damage increases to 3d8 precision damage.</p><p>Your weapon mastery allows you to hit your prey’s vital areas multiple times. The second time in a round you hit your hunted prey, you also deal 1d8 precision damage. At 19th level, your second hit in a round against your hunted prey deals 2d8 precision damage, and your third hit in a round against your hunted prey deals 1d8 precision damage.</p>",
-  "url": "https://2e.aonprd.com/HuntersEdge.aspx?ID=5",
-  "source": "Player Core",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Меткость",
+  "html": "Вы умеете точно бить в уязвимые места цели. Когда  вы впервые за раунд успешно атакуете выбранную добычу  вы дополнительно наносите 1d8 урона за точность (урон  за точность увеличивает обычный урон атаки с сохранением  типа, но не может быть нанесён существам без уязвимых органов).  На 11 уровне этот урон за точность увеличивается до 2d8,  а на 19 уровне — до 3d8.\n<h2 class=\"h2-header\">Охотничье мастерство<span class=\"item-type\">Уровень 17</span></h2>\nВаше мастерство позволяет вновь и вновь бить  в уязвимые места цели. Когда вы второй раз за раунд успешно  атакуете свою добычу, вы дополнительно наносите 1d8 урона  за точность. На 19 уровне вторая успешная атака по добыче  за раунд дополнительно наносит 2d8 урона за точность, а третья  успешная атака по добыче за раунд — 1d8 урона за точность.",
+  "url": "https://pf2.ruhttps://pf2.ru/rangerhuntersedges/precision",
+  "source": "Player Core"
  },
  "edge-vindication": {
-  "name": "Vindication",
-  "html": "<p>This Hunter's Edge can be taken by <a href=\"https://2e.aonprd.com/Archetypes.aspx?ID=285\">Vindicators</a>.</p><p>Your specialized training gives you a unique edge that allows you to more effectively bring the tools of your faith to bear against the monsters that lurk in the night or hide among the faithful.</p><p>You gain a +1 status bonus to your spell attack rolls against your <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2257\">hunted prey</a>, and they take a –1 status penalty to their saving throws against <a href=\"https://2e.aonprd.com/Traits.aspx?ID=579\">divine</a> spells you cast. You gain the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2148\"><i>vindicator’s mark</i></a> warden spell.</p><p>You combine skill and magic to swiftly defeat your prey. The status bonus to divine spell attack rolls against your hunted prey increases to +2, and the status penalty to their saving throws against divine spells you cast is –2.</p>",
-  "url": "https://2e.aonprd.com/HuntersEdge.aspx?ID=7",
-  "source": "War of Immortals",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Воздаятель",
+  "html": "Это преимущество охотника может быть выбрано <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/285\" href=\"https://pf2.ru/archetypes/vindicator\">Воздаятелем</a>.<br>\nВаша особенная подготовка даёт вам уникальное преимущество, которое позволяет вам более эффективно использовать орудия вашей веры чтобы противостоять монстрам, которые таятся в ночи или прячутся среди верующих.<br>\nВы получаете бонус состояния +1 к проверкам атаки заклинаниями против вашей <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2257\" href=\"https://pf2.ru/actions/hunt prey\">добычи</a>, а добыча получает штраф состояния -1 к испытаниям против сотворённых вами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/579\" href=\"https://pf2.ru/traits/divine\">сакральных</a> заклинаний. Вы получаете заклинание заступника <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2148\" href=\"https://pf2.ru/spells/vindicator's mark\">метка воздаятеля</a>.\n<h2 class=\"h2-header\">Обновлённое охотничье мастерство<span class=\"item-type\">Уровень 17</span>\n</h2>\nВы сочетаете навык и магию чтобы быстро одолеть вашу добычу. Бонус состояния к проверкам атаки сакральных заклинаний против вашей добычи увеличивается до +2, а штраф состояния для добычи к испытаниям против сотворённых вами сакральных заклинаний увеличивается до –2.",
+  "url": "https://pf2.ruhttps://pf2.ru/rangerhuntersedges/vindicator",
+  "source": "War of Immortals"
  },
  "theme-prey": {
   "name": "Добыча и чудовища",
@@ -72,160 +67,157 @@
   "html": "Rare feats of the Greenwatch: tracking and defying the fey."
  },
  "feat-4708": {
-  "name": "Animal Companion",
-  "html": "<p>You gain the service of a <a href=\"https://2e.aonprd.com/Companions.aspx\">young animal companion</a> that travels with you on your adventures and obeys any simple commands you give it to the best of its abilities. See <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2113\">Animal Companions</a> for more information.</p><p><b><a href=\"https://2e.aonprd.com/Classes.aspx?ID=36\">Ranger</a></b>: When you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=10\">Hunt Prey</a>, your animal companion gains the action's benefits and your hunter's edge benefit if you have one.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4731\">Instinctive Support</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4909\">Masterful Companion</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4725\">Mature Animal Companion (Druid)</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4879\">Mature Animal Companion (Ranger)</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4747\">Side by Side (Druid)</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4900\">Stealthy Companion</a></p>",
-  "prereqText": "[Druid] animal order",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=6\">[Druid</a>] <a href=\"https://2e.aonprd.com/DruidicOrders.aspx?ID=1\">animal order</a>",
+  "name": "Верный зверь",
+  "html": "Вам служит молодой верный зверь, который сопровождает вас в странствиях и выполняет ваши простые команды в меру своих возможностей.\n<br>\n<b><a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/36\" href=\"https://pf2.ru/classes/ranger?tab=details\">Следопыт</a>:</b> при совершении действия <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2257\" href=\"https://pf2.ru/actions/hunt prey\">Охота на добычу</a> ваш верный зверь получает его преимущества и ваше преимущество охотника, если оно у вас есть.",
+  "prereqText": "[ Друид ] орден зверя",
+  "prereqHtml": "[ <a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/34\" href=\"https://pf2.ru/classes/druid?tab=details\">Друид</a> ] <a class=\"item-link quicklink item-link--druidicorder\" data-key=\"druidicorder/8\" href=\"https://pf2.ru/druidicorders/animal\">орден зверя</a>",
   "fields": {},
   "traits": [
    {
     "slug": "druid",
-    "name": "Druid"
+    "name": "Друид"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4708",
-  "source": "Player Core pg. 127",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/animal%20companion",
+  "source": "Основная книга игрока"
  },
  "feat-4860": {
-  "name": "Crossbow Ace",
-  "html": "<p>Your deep understanding of the crossbow allows you to reload efficiently while moving yourself out of the line of return fire. Either Create a Diversion or Take Cover, then Interact to reload. As normal, you must meet the requirements to Take Cover; you must be prone, benefiting from cover, or near a feature that allows you to Take Cover</p>",
+  "name": "Первоклассный арбалетчик",
+  "html": "Вы отлично управляетесь с арбалетом и быстро перезаряжаете его, избегая ответных выстрелов. Совершите Отвлекающий манёвр или Укрытие, а затем Взаимодействие для перезарядки. Вы должны соответствовать обычным требованиям Укрытия: получаете преимущества укрытия, находитесь рядом с местом, где можно занять укрытие, или распластаны.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding a crossbow with reload 1 or higher"
+   "Требования": "вы используете арбалет с перезарядкой 1 или больше"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4860",
-  "source": "Player Core pg. 157",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/crossbow%20ace",
+  "source": "Основная книга игрока"
  },
  "feat-4861": {
-  "name": "Hunted Shot",
-  "html": "<p>You take two quick shots against the one you hunt. Make two Strikes against your prey with the required weapon. If both hit the same creature, combine their damage for the purpose of resistances and weaknesses. Apply your multiple attack penalty to each Strike normally</p>",
+  "name": "Охотничий выстрел",
+  "html": "Вы быстро дважды стреляете в свою добычу. Совершите два Удара по своей добыче, используя требуемое оружие. Если обе атаки попадают в одно существо, их урон суммируется перед применением уязвимостей и устойчивостей цели. Штраф за последовательные атаки для этих Ударов применяется согласно обычным правилам.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding a ranged weapon with reload 0"
+   "Требования": "вы используете дистанционное оружие с перезарядкой 0"
   },
   "traits": [
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4861",
-  "source": "Player Core pg. 157",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/hunted%20shot",
+  "source": "Основная книга игрока"
  },
  "feat-4862": {
-  "name": "Initiate Warden",
-  "html": "<p>You’ve trained with one of the ranger sects known as wardens, who practice a specialized type of primal magic. You gain your choice of one warden spell from the initial <a href=\"https://2e.aonprd.com/Spells.aspx?Trait=136\">warden spells</a> (or another you have access to).</p><p><b>Special</b> You can take this feat multiple times, choosing a different initial warden spell each time.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4870\">Advanced Warden</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4878\">Masterful Warden</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4890\">Peerless Warden</a></p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4862",
-  "source": "Player Core pg. 157",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-4863": {
-  "name": "Monster Hunter",
-  "html": "<p>You quickly assess your prey and apply what you know. As part of the action used to Hunt your Prey, you can attempt a check to Recall Knowledge about your prey. When you critically succeed at identifying your hunted prey with Recall Knowledge, you note a weakness in the creature’s defenses in addition to any other benefits. You gain a +1 circumstance bonus to your next attack roll against that prey, and any ally you tell gains the same benefit. You can give bonuses from Monster Hunter only once per day against a particular creature.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4889\">Master Monster Hunter</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4868\">Monster Warden</a></p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4863",
-  "source": "Player Core pg. 157",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-4864": {
-  "name": "Twin Takedown",
-  "html": "<p>You swiftly attack your hunted prey with each of your weapons, potentially combining their damage into a single devastating attack. Make two Strikes against your hunted prey, one with each of the required weapons. If both hit the same hunted prey, combine their damage for the purpose of its resistances and weaknesses. Apply your multiple attack penalty to each Strike normally.</p>",
+  "name": "Начальное заклинание заступника",
+  "html": "Вы обучались у следопытов, известных как заступники, которые способны творить особую первобытную магию. Вы получаете одно заклинание заступника на ваш выбор из начальных <a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/36\" href=\"https://pf2.ru/classes/ranger?tab=details\">заклинаний заступника</a> (или других начальных заклинаний заступника, к которым у вас есть доступ).<br>\n<b>Примечание:</b> эту черту можно брать несколько раз, каждый раз выбирая другое начальное заклинание заступника.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding two melee weapons, each in a different hand"
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/241\" href=\"https://pf2.ru/archetypes/beastmaster\">Повелитель зверей</a> (только <span class=\"rhombus-wrap\">"
+  },
+  "traits": [],
+  "url": "https://pf2.ru/feats/initiate%20warden",
+  "source": "Основная книга игрока"
+ },
+ "feat-4863": {
+  "name": "Охотник на чудовищ",
+  "html": "Вы быстро оцениваете свою добычу, применяя накопленные знания. Вы можете попытаться Вспомнить информацию о своей добыче в качестве части действия Охота на добычу. При критическом успехе попытки Вспомнить информацию при опознании своей добычи вы замечаете её уязвимое место в дополнение к прочим эффектам. Вы и союзники, которым вы об этом сказали, получаете ситуативный бонус +1 к следующей проверке атаки по этой добыче. Вы можете дать бонус Охотника на чудовищ только один раз в день для каждого конкретного существа.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {},
+  "traits": [],
+  "url": "https://pf2.ru/feats/monster%20hunter",
+  "source": "Основная книга игрока"
+ },
+ "feat-4864": {
+  "name": "Парный удар",
+  "html": "Вы быстро атакуете добычу каждым оружием. Совершите два Удара по своей добыче — по одному каждым из двух оружий. Если оба попадут в одну и ту же добычу, их урон суммируется перед применением уязвимостей и устойчивостей цели. Штраф за последовательные атаки для этих Ударов применяется согласно обычным правилам.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {
+   "Требования": "вы используете два оружия ближнего боя, каждое в отдельной руке"
   },
   "traits": [
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4864",
-  "source": "Player Core pg. 157",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/twin%20takedown",
+  "source": "Основная книга игрока"
  },
  "feat-4865": {
-  "name": "Animal Empathy (Ranger)",
-  "html": "<p>You have a connection to the creatures of the natural world that allows you to communicate with them on a rudimentary level. You can use Diplomacy to Make an Impression on animals and to make very simple Requests of them. In most cases, wild animals will give you time to make your case.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=5520\">Wild Speech</a></p>",
+  "name": "Понимание животных (следопыт)",
+  "html": "Вы чувствуете родство с обитателями живой природы и можете общаться с ними на базовом уровне. Вы можете использовать Дипломатию для Улучшения впечатления животного или попросить его выполнить очень простую Просьбу. В большинстве случаев дикие животные как минимум вас выслушают.",
   "prereqText": "",
   "prereqHtml": "",
-  "fields": {},
+  "fields": {
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/226\" href=\"https://pf2.ru/archetypes/wild mimic\">Зверомимик</a>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/241\" href=\"https://pf2.ru/archetypes/beastmaster\">Повелитель зверей</a>"
+  },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4865",
-  "source": "Player Core pg. 158",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/animal%20empathy%20(ranger)",
+  "source": "Основная книга игрока"
  },
  "feat-4866": {
-  "name": "Favored Terrain",
-  "html": "<p>You have studied a specific terrain to overcome its challenges. Choose aquatic, arctic, desert, forest, mountain, plains, sky, swamp, or underground as your favored terrain. When in that terrain, you can ignore the effects of non-magical difficult terrain. If you have the unimpeded journey class feature, you gain a second benefit while in your favored terrain, depending on your choice:</p><p><ul><li><b>Aquatic</b> You gain a swim Speed equal to your Speed. If you already had a swim Speed, you instead gain a +10-foot status bonus to your swim Speed.</li><li><b>Arctic</b> You need to eat and drink only one-tenth as much as usual, you aren’t affected by severe or extreme cold, and you can walk across ice and snow at full Speed without needing to Balance.</li><li><b>Desert</b> You need to eat and drink only one-tenth as much as usual, you aren’t affected by severe or extreme heat, and you can walk along sand at full Speed without needing to Balance.</li><li><b>Forest, Mountain, or Underground</b> You gain a climb Speed equal to your Speed. If you already had a climb Speed, you instead gain a +10-foot status bonus to your climb Speed.</li><li><b>Plains</b> You gain a +10-foot status bonus to your land Speed.</li><li><b>Sky</b> You gain a +10-foot status bonus to your fly Speed, if you have one.</li><li><b>Swamp</b> You can move across bogs at full Speed, even if they are deep enough to be greater difficult terrain or to normally require you to Swim.</li></ul></p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4885\">Terrain Master</a></p>",
+  "name": "Излюбленная местность",
+  "html": "Вы изучили определённую местность и её особенности. Выберите излюбленную местность одного из типов: болота, вода, горы, лес, небо, подземная местность, приполярье, пустыня или равнины. Находясь в выбранной местности, вы можете игнорировать эффекты немагической пересечённой местности. Если у вас есть классовая особенность на природе как дома, то вы получаете второе преимущество, когда находитесь в излюбленной местности.\n<ul>\n<li><b>Болота:</b> вы можете перемещаться по топям с полной скоростью, даже если они достаточно глубокие, чтобы считаться сильно пересечённой местностью или обычно требовать Плавания. </li>\n<li><b>Вода:</b> вы получаете скорость плавания, равную вашей наземной скорости. Если у вас уже есть скорость плавания, вы вместо этого получаете к ней бонус состояния +10 футов. </li>\n<li> <b>Горы, лес или подземная местность:</b> вы получаете скорость лазания, равную вашей наземной корости. Если у вас уже есть скорость лазания, вы вместо этого получаете к ней бонус состояния +10 футов. </li>\n<li><b>Небо:</b> вы получаете бонус состояния +10 футов к своей скорости полёта, если она у вас есть. </li>\n<li><b>Приполярье:</b> вам надо есть и пить в десять раз меньше, чем обычно, на вас не влияет сильный и лютый холод, и вы можете с полной скоростью передвигаться по льду и снегу без необходимости Удержания равновесия. </li>\n<li><b>Пустыня:</b> вам надо есть и пить в десять раз меньше, чем обычно, на вас не влияет сильная и лютая жара, и вы можете с полной скоростью передвигаться по песку без необходимости Удержания равновесия. </li>\n<li><b>Равнины:</b> вы получаете бонус состояния +10 футов к своей наземной скорости. </li>\n</ul>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4866",
-  "source": "Player Core pg. 158",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/favored%20terrain",
+  "source": "Основная книга игрока"
  },
  "feat-4867": {
-  "name": "Hunter's Aim",
-  "html": "<p>When you focus on aiming, your attack becomes particularly accurate. Make a ranged weapon Strike against your hunted prey. On this Strike, you gain a +2 circumstance bonus to the attack roll and ignore your prey’s concealed condition and any lesser cover.</p>",
+  "name": "Охотничья меткость",
+  "html": "Когда вы сосредоточены, меткость намного возрастает. Совершите Удар дистанционным оружием по вашей добыче. Для этого Удара вы получаете ситуативный бонус +2 к проверке атаки и игнорируете плохую видимость и частичное укрытие цели.",
   "prereqText": "",
   "prereqHtml": "",
-  "fields": {},
+  "fields": {
+   "Архетип": "<i>Game Hunter</i>"
+  },
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4867",
-  "source": "Player Core pg. 158",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/hunter's%20aim",
+  "source": "Основная книга игрока"
  },
  "feat-4868": {
-  "name": "Monster Warden",
-  "html": "<p>You understand how to defend against your prey. When you grant bonuses from Monster Hunter, each creature who benefits also gains a +2 circumstance bonus either to their AC the next time the creature attacks them or to their next saving throw against an effect from that particular creature (whichever comes first.)</p>",
-  "prereqText": "Monster Hunter",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4863\">Monster Hunter</a>",
+  "name": "Защитник от чудовищ",
+  "html": "Вы понимаете, как лучше защитить себя и окружающих от своей добычи. Когда вы даёте бонус Охотника на чудовищ, тот кто его принимает, дополнительно получает ситуативный бонус +2 к КБ против следующей атаки этого существа по нему или к следующему испытанию против эффекта, исходящего от этого существа - в зависимости от того, что случится раньше.",
+  "prereqText": "Охотник на чудовищ",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4863\" href=\"https://pf2.ru/feats/monster hunter\">Охотник на чудовищ</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4868",
-  "source": "Player Core pg. 159",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/monster%20warden",
+  "source": "Основная книга игрока"
  },
  "feat-4869": {
-  "name": "Quick Draw",
-  "html": "<p>You draw your weapon and attack with the same motion. You Interact to draw a weapon, then Strike with that weapon.</p>",
+  "name": "Быстрое выхватывание",
+  "html": "Вы одним движением выхватываете оружие и сразу же атакуете им. Вы совершаете Взаимодействие, чтобы выхватить оружие, после чего наносите им Удар.",
   "prereqText": "",
   "prereqHtml": "",
-  "fields": {},
+  "fields": {
+   "Архетипы": "<i>Alkenstar Agent</i>,  <i>Butterfly Blade</i>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/267\" href=\"https://pf2.ru/archetypes/vigilante\">Вигилант</a>"
+  },
   "traits": [
    {
-    "slug": "gunslinger",
-    "name": "Gunslinger"
+    "slug": "rogue",
+    "name": "Плут"
    },
    {
-    "slug": "rogue",
-    "name": "Rogue"
+    "slug": "gunslinger",
+    "name": "Стрелок"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4869",
-  "source": "Player Core pg. 159",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/quick%20draw",
+  "source": "Основная книга игрока"
  },
  "feat-867": {
   "name": "Relentless Stalker",
@@ -250,15 +242,14 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-1766": {
-  "name": "Snare Hopping",
-  "html": "<p>You can magically move your snares around. You gain the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=776\"><i>snare hopping</i></a> warden spell. Increase the number of Focus Points in your focus pool by 1.</p>",
-  "prereqText": "Snare Crafting; warden spells",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=843\">Snare Crafting</a>; warden spells",
+  "name": "Переброска западни",
+  "html": "Вы способны магически передвигать ваши западни. Вы получаете заклинание заступника <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/776\" href=\"https://pf2.ru/spells/snare hopping\">переброска западни</a>. Ваш запас ФП увеличивается на 1.",
+  "prereqText": "Ремесло западней; заклинания заступника",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6506\" href=\"https://pf2.ru/feats/snare crafting\">Ремесло западней</a>; заклинания заступника",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=1766",
-  "source": "Advanced Player's Guide pg. 132",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/snare%20hopping",
+  "source": "Руководство продвинутого игрока"
  },
  "feat-3626": {
   "name": "United Assault",
@@ -287,50 +278,48 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-4870": {
-  "name": "Advanced Warden",
-  "html": "<p>You unlock more powerful primal spells. You gain your choice of one warden spell from the advanced <a href=\"https://2e.aonprd.com/Spells.aspx?Trait=136\">warden spells</a> (or another you have access to).</p><p><b>Special</b> You can take this feat multiple times, choosing a different advanced warden spell each time.</p>",
-  "prereqText": "Initiate Warden",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4862\">Initiate Warden</a>",
+  "name": "Продвинутое заклинание заступника",
+  "html": "Вы постигаете более могущественную первобытную магию. Вы получаете одно заклинание заступника на ваш выбор из продвинутых заклинаний заступника (или других продвинутых заклинаний заступника, к которым у вас есть доступ).<br>\n<b>Примечание:</b> эту черту можно брать несколько раз, каждый раз выбирая другое продвинутое заклинание заступника.",
+  "prereqText": "Начальное заклинание заступника",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4862\" href=\"https://pf2.ru/feats/initiate warden\">Начальное заклинание заступника</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4870",
-  "source": "Player Core pg. 159",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/advanced%20warden",
+  "source": "Основная книга игрока"
  },
  "feat-4871": {
-  "name": "Companion's Cry",
-  "html": "<p>You can urge your companion to do its utmost. You can spend 2 actions to Command an Animal instead of 1 when commanding your animal companion. If you do, your animal companion uses an additional action.</p>",
-  "prereqText": "an animal companion",
-  "prereqHtml": "an animal companion",
-  "fields": {},
+  "name": "Выкрик зверю",
+  "html": "Вы командуете верному зверю сделать больше обычного. Если вы потратите 2 действия вместо 1 на Команду животному, отдаваемую верному зверю, он сможет использовать дополнительное действие.",
+  "prereqText": "Верный зверь",
+  "prereqHtml": "Верный зверь",
+  "fields": {
+   "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/241\" href=\"https://pf2.ru/archetypes/beastmaster\">Повелитель зверей</a>,  <i>Mammoth Lord</i>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/176\" href=\"https://pf2.ru/archetypes/undead master\">Undead Master</a>"
+  },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4871",
-  "source": "Player Core pg. 159",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/companion's%20cry",
+  "source": "Основная книга игрока"
  },
  "feat-4872": {
-  "name": "Disrupt Prey",
-  "html": "<p>Make a melee Strike against your prey. If the attack is a critical hit, you <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2342\">disrupt</a> the triggering action.</p>",
+  "name": "Помеха добыче",
+  "html": "Совершите по своей добыче Удар в ближнем бою. Если это критический удар, вы срываете спровоцировавшее его действие.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "Your hunted prey is within your reach, and it uses a manipulate action, uses a move action, or leaves a square during a move action it’s using"
+   "Условие": "ваша добыча в вашей зоне досягаемости использует действие с дескриптором «движение» или «манипуляция» или покидает клетку в ходе совершаемого ею действия с дескриптором «движение»"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4872",
-  "source": "Player Core pg. 159",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/disrupt%20prey",
+  "source": "Основная книга игрока"
  },
  "feat-4873": {
-  "name": "Far Shot",
-  "html": "<p>Your experience in the field has taught you how to focus your aim at a distance, increasing your accuracy. Double your weapons’ range increments.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4912\">Legendary Shot</a></p>",
+  "name": "Дальний выстрел",
+  "html": "Благодаря полученному во время странствий опыту вы научились стрелять далеко без потери точности. Значения шагов дистанции вашего оружия удваиваются.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4873",
-  "source": "Player Core pg. 159",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/far%20shot",
+  "source": "Основная книга игрока"
  },
  "feat-2275": {
   "name": "Farabellus Flip",
@@ -360,15 +349,14 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-4874": {
-  "name": "Favored Prey",
-  "html": "<p>You have studied a specific type of wild creature and can hunt it more easily. When you gain this feat, choose animals, beasts, dragons, or both fungi and plants as your favored prey. When you roll initiative and can see an enemy that belongs to the chosen category, you can Hunt Prey as a free action, designating that enemy.</p><p>You can use this free action even if you haven’t identified the creature yet with Recall Knowledge. The benefit doesn’t apply against favored enemies disguised as other creatures, and the GM determines whether it applies against a creature disguised as a favored prey</p>",
+  "name": "Излюбленная добыча",
+  "html": "Вы досконально изучили один из видов существ, чтобы проще на них охотиться. Когда вы получаете эту черту, выберите излюбленную добычу из списка: драконы, животные, звери или растения и грибы (оба типа сразу). Когда при совершении проверки инициативы вы видите противника, относящегося к выбранному типу, вы можете в качестве свободного действия использовать Охоту на добычу против него.<br>\nВы можете применить это свободное действие, даже если ещё не пытались Вспомнить информацию, чтобы опознать это существо. Преимущество не применяется против излюбленной добычи, замаскированной под других существ, а если какое-то другое существо замаскировалось под излюбленную добычу, ведущий решает, применимо преимущество или нет.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4874",
-  "source": "Player Core pg. 159",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/favored%20prey",
+  "source": "Основная книга игрока"
  },
  "feat-9511": {
   "name": "Galloping Launch",
@@ -389,20 +377,14 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-3900": {
-  "name": "Giant Hunter",
-  "html": "<p>You have studied <a href=\"https://2e.aonprd.com/Traits.aspx?ID=79\">giants</a> and hunt them with efficiency. When you roll initiative and can see a giant, you can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=10\">Hunt Prey</a> as a free action, designating that enemy as your prey.</p><p>You can use this free action even if you haven't identified the giant yet with <a href=\"https://2e.aonprd.com/Actions.aspx?ID=26\">Recall Knowledge</a>. The benefit doesn't apply against giants disguised as other creatures, and the GM determines whether it applies against a creature disguised as a giant.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=3904\">Giant Slayer</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=3903\">Roll with It (Ranger)</a></p><p><b>Source</b> <a href=\"https://2e.aonprd.com/Sources.aspx?ID=151\">Kingmaker Companion Guide</a> pg. 23</p><p>Ekundayo eventually develops his own methods to pursue his favored enemies—giants. Once he gains the Magical Crafting feat at 4th level, he begins to craft specialized ammunition and runes for weapons. As long as his attitude toward the PCs is at least friendly, he shares these discoveries with them, unlocking the following ranger class feats and items as soon as his level equals the level of the feat or item.</p><p><b>Related Feats</b>: <a href=\"https://2e.aonprd.com/Feats.aspx?ID=3904\">Giant Slayer</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=3902\">Hamstringing Strike</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=3903\">Roll with It (Ranger)</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=3901\">The Harder They Fall (Ranger)</a></p>",
+  "name": "Охотник на великанов",
+  "html": "<b>Источник:</b> <a class=\"item-link quicklink item-link--source\" data-key=\"source/151\" href=\"https://pf2.ru/sources/kingmaker companion guide\">Серия приключений Kingmaker. Руководство по спутникам</a>.<br>\nВы изучали <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/616\" href=\"https://pf2.ru/traits/giant\">великанов</a> и умеете эффективно на них охотиться. Когда вы совершаете проверку инициативы и в вашей зоне видимости находится великан, вы можете использовать действие <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2257\" href=\"https://pf2.ru/actions/hunt prey\">Охота на добычу</a> как свободное действие, назначив своей добычей этого врага.<br>\nВы можете использовать это свободное действие, даже если вы ещё не опознали великана с помощью действия <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2367\" href=\"https://pf2.ru/actions/recall knowledge\">Вспомнить информацию</a>. Подобное преимущество не действует против великанов, замаскированных под других существ, и ведущий определяет, действует ли оно против существа, замаскированного под великана.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
-  "traits": [
-   {
-    "slug": "rare",
-    "name": "Rare"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3900",
-  "source": "Kingmaker Companion Guide pg. 23",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "traits": [],
+  "url": "https://pf2.ru/feats/giant%20hunter",
+  "source": "Руководство по спутникам (Kingmaker)."
  },
  "feat-4053": {
   "name": "Greenwatch Initiate",
@@ -429,150 +411,149 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-7237": {
-  "name": "Haft Striker Stance",
-  "html": "<p>You enter a stance that allows you to leverage the haft of your weapon to brutal effect as an effective and frighteningly efficient weapon in its own right. You treat the haft of your wielded weapon as a simple weapon dealing 1d4 bludgeoning damage. The haft is in the <a href=\"https://2e.aonprd.com/WeaponGroups.aspx?ID=5\">club</a> group and has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=526\">agile</a> and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=602\">finesse</a> traits. The haft shares any <a href=\"https://2e.aonprd.com/Rules.aspx?ID=3167\">fundamental runes</a> attached to the main weapon, so long as it would normally qualify for them.</p><p>While in Haft Striker Stance, you can use feats and abilities that normally require you to be wielding two melee weapons each in a different hand, treating the haft as the second weapon, but you can’t use abilities that require you to be wielding a two-handed weapon.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=7238\">Haft Beatdown</a></p>",
+  "name": "Стойка бьющего древком",
+  "html": "Вы принимаете стойку, которая позволяет вам использовать рукоять оружие для неожиданно грубых приёмов, эффективных и пугающе действенных. Вы считаете рукоять вашего оружия простым оружием с 1d4 дробящего урона. Рукоять относится к группе <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/5\" href=\"https://pf2.ru/weapongroups/club\">Дубины</a> и имеет дескрипторы <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/526\" href=\"https://pf2.ru/traits/agile\">«быстрое»</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/602\" href=\"https://pf2.ru/traits/finesse\">«фехтовальное»</a>. Рукоять разделяет эффекты любых фундаментальных рун, прикреплённых к основному оружию, до тех пор, пока она соответствует их критериям.<br>\nНаходясь в Стойке бьющего древком, вы можете использовать черты и способности, которые обычно требуют от вас владения двумя оружиями ближнего боя в разных руках, рассматривая рукоять как второе оружие, но вы не можете использовать способности, которые требуют от вас использования двуручного оружия.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding a two-handed <a href=\"https://2e.aonprd.com/WeaponGroups.aspx?ID=8\">hammer</a>, <a href=\"https://2e.aonprd.com/WeaponGroups.aspx?ID=14\">spear</a>, or <a href=\"https://2e.aonprd.com/WeaponGroups.aspx?ID=11\">polearm</a>."
+   "Требования": "вы используете двуручное оружие из групп <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/8\" href=\"https://pf2.ru/weapongroups/hammer\">Молоты</a>, <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/14\" href=\"https://pf2.ru/weapongroups/spear\">Копья</a> или <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/11\" href=\"https://pf2.ru/weapongroups/polearm\">Древковое</a>"
   },
   "traits": [
    {
     "slug": "fighter",
-    "name": "Fighter"
+    "name": "Воин"
    },
    {
     "slug": "rogue",
-    "name": "Rogue"
+    "name": "Плут"
    },
    {
     "slug": "stance",
-    "name": "Stance"
+    "name": "Стойка"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7237",
-  "source": "War of Immortals pg. 59",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/haft%20striker%20stance",
+  "source": "Война Бессмертных"
  },
  "feat-5409": {
-  "name": "Natural Conduit",
-  "html": "<p>You can use an animal as a conduit for your magic. If the next action you use is to Cast a Spell that has a range, the spell uses the animal as its origin point.</p>",
-  "prereqText": "warden spells",
-  "prereqHtml": "warden spells",
+  "name": "Природный проводник",
+  "html": "Вы можете использовать животное как проводник для своей магии. Если вашим следующим действием будет <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">Сотворение заклинания</a>, у которого есть <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2379\" href=\"https://pf2.ru/rules/range and reach?rule=2379\">дистанция</a>, начальной точкой для определения дистанции можно выбрать животное.",
+  "prereqText": "заклинания заступника",
+  "prereqHtml": "заклинания заступника",
   "fields": {
-   "Requirements": "You have line of effect to your animal companion or another <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=75\">friendly</a> <a href=\"https://2e.aonprd.com/Traits.aspx?ID=531\">animal</a> within 60 feet."
+   "Требования": "ваш верный зверь или другое  <i>дружелюбное</i> животное находится на вашей <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2382\" href=\"https://pf2.ru/rules/line of effect?rule=2382\">линии досягаемости</a> в пределах 60 футов"
   },
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "spellshape",
-    "name": "Spellshape"
+    "name": "Метамагия"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5409",
-  "source": "Howl of the Wild pg. 59",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/natural%20conduit",
+  "source": "Рёв дикой природы"
  },
  "feat-4875": {
-  "name": "Running Reload",
-  "html": "<p>You can reload your weapon on the move. You <a href=\"https://2e.aonprd.com/Actions.aspx?ID=88\">Stride</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=87\">Step</a>, or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=63\">Sneak</a>, then <a href=\"https://2e.aonprd.com/Actions.aspx?ID=80\">Interact</a> to reload.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "gunslinger",
-    "name": "Gunslinger"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4875",
-  "source": "Player Core pg. 159",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-4876": {
-  "name": "Scout's Warning",
-  "html": "<p>You visually or audibly warn your allies of danger, granting them each a +1 circumstance bonus to their initiative rolls, or a +2 circumstance bonus if you're using the Scout exploration activity. Depending on whether you use gestures or call out, this action gains either the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=727\">visual</a> or the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=541\">auditory</a> trait, respectively.</p>",
+  "name": "Перезарядка на ходу",
+  "html": "Вы можете перезаряжать оружие в движении. Вы совершаете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2305\" href=\"https://pf2.ru/actions/stride\">Перемещение</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2304\" href=\"https://pf2.ru/actions/step\">Шаг</a>, или пытаетесь <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2405\" href=\"https://pf2.ru/actions/sneak\">Красться</a>, а затем используете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2297\" href=\"https://pf2.ru/actions/interact\">Взаимодействие</a>, чтобы перезарядить оружие.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You are about to roll a Perception or Survival check for initiative"
+   "Архетипы": "<i>Alkenstar Agent</i>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/238\" href=\"https://pf2.ru/archetypes/archer\">Лучник</a>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/325\" href=\"https://pf2.ru/archetypes/crossbow infiltrator\">дроу-стрелок</a>,  <i>Game Hunter</i>"
+  },
+  "traits": [
+   {
+    "slug": "gunslinger",
+    "name": "Стрелок"
+   }
+  ],
+  "url": "https://pf2.ru/feats/running%20reload",
+  "source": "Основная книга игрока"
+ },
+ "feat-4876": {
+  "name": "Предупреждение разведчика",
+  "html": "Вы предупреждаете союзников об опасности голосом или жестами. Ваши союзники получают ситуативный бонус +1 к проверкам инициативы или +2, если вы совершали <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2629\" href=\"https://pf2.ru/actions/scout\">разведку</a>. Действие получает дескриптор «зрение» или «слух» в зависимости оттого, как именно вы подали сигнал.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/28\" href=\"https://pf2.ru/archetypes/knight reclaimant\">Knight Reclaimant</a>",
+   "Условие": "вы должны совершить проверку Внимания, Выживания или Скрытности для определения инициативы"
   },
   "traits": [
    {
     "slug": "rogue",
-    "name": "Rogue"
+    "name": "Плут"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4876",
-  "source": "Player Core pg. 159",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/scout's%20warning",
+  "source": "Основная книга игрока"
  },
  "feat-506": {
-  "name": "Snare Specialist",
-  "html": "<p>You specialize in creating quick traps to obstruct your enemies on the battlefield. If your proficiency rank in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=4\">Crafting</a> is expert, you gain the formulas for three common or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=159\">uncommon</a> <a href=\"https://2e.aonprd.com/Equipment.aspx?Category=31\">snares</a>. If your rank is master, you gain 6. If your rank is legendary, you gain 9.</p><p>Each day during your daily preparations, you can prepare four snares from your formula book for quick deployment; if they normally take 1 minute to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=43\">Craft</a>, you can Craft them with 3 Interact actions. The number of snares increases to six if you have master proficiency in Crafting and eight if you have legendary proficiency in Crafting. Snares prepared in this way don't cost you any resources to Craft.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=527\">Lightning Snares</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=516\">Powerful Snares</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=509\">Quick Snares</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=3134\">Trapsmith Dedication</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=8636\">Trapsmith Dedication</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=539\">Ubiquitous Snares</a></p>",
-  "prereqText": "Expert in Crafting; Snare Crafting",
-  "prereqHtml": "Expert in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=4\">Crafting</a>; <a href=\"https://2e.aonprd.com/Feats.aspx?ID=843\">Snare Crafting</a>",
+  "name": "Специалист по западням",
+  "html": "Вы специализируетесь на создании несложных ловушек, чтобы мешать врагам на поле боя. Если вы умелы в Ремесле на экспертном уровне, вы получаете формулы трёх обычных или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/721\" href=\"https://pf2.ru/traits/uncommon\">необычных западнёй</a>; если вы умелы на мастерском уровне, то получаете шесть формул, а если на легендарном — девять. <br>\nКаждый день во время ежедневной подготовки вы можете подготовить четыре западни из своей книги формул для быстрого создания. Если для них <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2385\" href=\"https://pf2.ru/actions/craft\">Создание предмета</a> занимает одну минуту, вы можете создать их за три действия Взаимодействия. Если вы мастер Ремесла, то можете создать шесть западнёй, а если умелы на легендарном уровне — восемь. <br>\nДля создания подготовленных таким образом западнёй не требуется затрат материалов.",
+  "prereqText": "экспертное Ремесло; Ремесло западней",
+  "prereqHtml": "экспертное Ремесло; <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6506\" href=\"https://pf2.ru/feats/snare crafting\">Ремесло западней</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=506",
-  "source": "Core Rulebook pg. 172",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/snare%20specialist",
+  "source": "Основная книга правил"
  },
  "feat-4796": {
-  "name": "Twin Parry",
-  "html": "<p>You use your two weapons to parry attacks. You gain a +1 circumstance bonus to AC until the start of your next turn, or a +2 circumstance bonus if either weapon has the parry trait. You lose this circumstance bonus if you no longer meet this feat’s requirement.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4853\">Twinned Defense (Fighter)</a></p>",
+  "name": "Парное парирование",
+  "html": "Вы можете использовать оба оружия для отражения атак. Вы получаете ситуативный бонус +1 к КБ до начала своего следующего хода (или ситуативный бонус +2, если хотя бы у одного оружия есть дескриптор «парирующее»). Вы лишаетесь ситуативного бонуса, если перестаёте соответствовать требованиям этой черты.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding two melee weapons, one in each hand"
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/247\" href=\"https://pf2.ru/archetypes/dual-weapon warrior\">Боец парным оружием</a>",
+   "Требования": "вы используете два оружия ближнего боя, каждое в отдельной руке"
   },
   "traits": [
    {
     "slug": "fighter",
-    "name": "Fighter"
+    "name": "Воин"
+   },
+   {
+    "slug": "swashbuckler",
+    "name": "Сорвиголова"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4796",
-  "source": "Player Core pg. 144",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/twin%20parry",
+  "source": "Основная книга игрока"
  },
  "feat-8417": {
-  "name": "Wolf in Sheep's Clothing",
-  "html": "<p>With a bit of hide, some antlers, and some cast-off fur, you can create a disguise that will fool even an experienced hunter. You can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2388\">Impersonate</a> creatures with the animal, beast, or plant traits, so long as they are either the same size or one size larger than you and have a body shape that conforms at least vaguely to your own (in other words, a typical humanoid could Impersonate a bear or an arboreal, but not a horse, giant scorpion, or assassin vine). Impersonating a larger creature doesn't change your actual size.</p>",
-  "prereqText": "Trained in Deception",
-  "prereqHtml": "Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=38\">Deception</a>",
+  "name": "Волк в овечьей шкуре",
+  "html": "С помощью куска шкуры, нескольких оленьих рогов и клочков меха вы можете создать маскировку, которая обманет даже опытного охотника. Вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2388\" href=\"https://pf2.ru/actions/impersonate\">Маскироваться</a> под существ с дескрипторами «животное», «зверь» или «растение», если они того же размера, что и вы, или на один размер больше, и имеют форму тела, хотя бы отдалённо соответствующую вашей (иными словами, типичный гуманоид может выдать себя за медведя или древесное существо, но не за лошадь, гигантского скорпиона или лозу-убийцу). Выдача себя за существо большего размера не меняет ваш фактический размер.",
+  "prereqText": "Изученный Обман",
+  "prereqHtml": "Изученный Обман",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8417",
-  "source": "Dark Archive (Remastered) pg. 64",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/wolf%20in%20sheep's%20clothing",
+  "source": "Тёмный архив"
  },
  "feat-4877": {
-  "name": "Additional Recollection",
-  "html": "<p>You scan the battlefield quickly, remembering critical details about multiple opponents you face. You immediately attempt a check to Recall Knowledge about a different creature you can perceive.</p>",
+  "name": "Дополнительные воспоминания",
+  "html": "Вы быстро оглядываете поле боя и вспоминаете важные детали о врагах, с которыми сражаетесь. Вы немедленно совершаете проверку, чтобы Вспомнить информацию о другом существе, которое воспринимаете.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You succeed or critically succeed at a check to Recall Knowledge on your hunted prey"
+   "Условие": "вы получаете успех или критический успех при проверке, чтобы Вспомнить информацию о добыче"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4877",
-  "source": "Player Core pg. 159",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/additional%20recollection",
+  "source": "Основная книга игрока"
  },
  "feat-5410": {
-  "name": "Animal Strength",
-  "html": "<p>You tap into the primal strength of your <i>animal feature</i>. When you gain a claw or jaws attack from <i>animal feature</i>, you can choose a weapon you're carrying and apply all runes from that weapon (if they're applicable) to that <a href=\"https://2e.aonprd.com/Traits.aspx?ID=719\">unarmed</a> attack. This replaces any runes the unarmed attacks would normally have from other sources, like <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3086\"><i>handwraps of mighty blows</i></a>. In addition, when you critically hit with a claw or jaws attack from animal feature, you deal 1d6 <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent bleed damage</a>.</p>",
-  "prereqText": "_animal feature_ warden spell",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Spells.aspx?ID=1866\"><i>animal feature</i></a> warden spell",
+  "name": "Звериная мощь",
+  "html": "Вы задействуете исконную силу своей <i>звериной черты</i>. Когда вы получаете атаку когтями или челюстями от <i>звериной черты</i>, вы можете выбрать оружие, которое вы носите, и применить все руны нанесённые на это оружие (если они применимы) к своей <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">безоружной</a> атаке. Это заменяет любые руны, которые обычно используются в безоружных атаках из других источников, например, от <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/3086\" href=\"https://pf2.ru/equipment/handwraps of mighty blows\">повязок могучих ударов</a>. Кроме того, когда вы наносите критический удар атакой когтями или челюстями от <i>звериной черты</i>, вы наносите 1d6 <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительного урона кровотечением</a>.",
+  "prereqText": "Заклинание заступника Звериная черта",
+  "prereqHtml": "Заклинание заступника <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1866\" href=\"https://pf2.ru/spells/animal feature\">Звериная черта</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5410",
-  "source": "Howl of the Wild pg. 59",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/animal%20strength",
+  "source": "Рёв дикой природы"
  },
  "feat-9512": {
   "name": "Chiardmar Steed",
@@ -653,64 +634,56 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-7070": {
-  "name": "Intensified Element Stance",
-  "html": "<p>You expend the elemental medicine in your body to empower your attacks, though you can’t consume any more elemental medicine until the next day. While in Intensified Element Stance, your strikes and damaging spells deal an additional 1d6 damage against certain creatures, depending on the type of elemental medicine you expended. If the person who crafted the elemental medicine expended was legendary in the skill they used, increase this damage to 2d6.</p><p><b>Earth</b> <a href=\"https://2e.aonprd.com/Traits.aspx?ID=524\">acid</a> damage against water creatures</p><p><b>Fire</b> <a href=\"https://2e.aonprd.com/Traits.aspx?ID=604\">fire</a> damage against metal creatures and constructs that are primarily metallic</p><p><b>Metal</b> <a href=\"https://2e.aonprd.com/Traits.aspx?ID=586\">electricity</a> damage against wood or plant creatures and constructs primarily made of wood or plant matter</p><p><b>Water</b> <a href=\"https://2e.aonprd.com/Traits.aspx?ID=697\">sonic</a> damage against fire creatures</p><p><b>Wood</b> <a href=\"https://2e.aonprd.com/Traits.aspx?ID=555\">cold</a> damage against earth creatures and constructs that are primarily made of rock or earth</p>",
-  "prereqText": "Trained in Medicine",
-  "prereqHtml": "Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=42\">Medicine</a>",
+  "name": "Усиленная стихийная стойка",
+  "html": "Вы расходуете стихийное лекарство в своём теле, чтобы усилить собственные атаки, хотя не можете потреблять больше стихийного лекарства до следующего дня. Когда вы находитесь в Усиленной стихийной стойке, ваши удары и вредоносные заклинания дополнительно наносят 1d6 урона определённым существам в зависимости от типа употреблённого стихийного лекарства. Если создатель стихийного лекарства владел навыком приготовления на легендарном уровне, этот урон увеличивается до 2d6. <br>\n<b>Земля:</b> урон <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/524\" href=\"https://pf2.ru/traits/acid\">кислотой</a> против существ с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/732\" href=\"https://pf2.ru/traits/water\">«вода»</a>.<br>\n<b>Огонь:</b> урон <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/604\" href=\"https://pf2.ru/traits/fire\">огнём</a> против существ с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/505\" href=\"https://pf2.ru/traits/metal\">«металл»</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/563\" href=\"https://pf2.ru/traits/construct\">конструкций</a>, преимущественно состоящих из металла.<br>\n<b>Металл:</b> урон <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/586\" href=\"https://pf2.ru/traits/electricity\">электричеством</a> против существ с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/508\" href=\"https://pf2.ru/traits/wood\">«дерево»</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/668\" href=\"https://pf2.ru/traits/plant\">«растение»</a> или конструкций, преимущественно состоящих из дерева или растительных материалов.<br>\n<b>Вода:</b> урон <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/697\" href=\"https://pf2.ru/traits/sonic\">звуком</a> против существ с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/604\" href=\"https://pf2.ru/traits/fire\">«огонь»</a>.<br>\n<b>Дерево:</b> урон <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/555\" href=\"https://pf2.ru/traits/cold\">холодом</a> против существ с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/585\" href=\"https://pf2.ru/traits/earth\">«земля»</a> или конструкций, преимущественно состоящих из земли или камня.",
+  "prereqText": "Изученная Медицина",
+  "prereqHtml": "Изученная Медицина",
   "fields": {
-   "Requirements": "You were the recipient of <a href=\"https://2e.aonprd.com/Feats.aspx?ID=7065\">elemental medicine</a> during your last daily preparations.",
-   "Access": "Tian Xia origin"
+   "Доступ": "вы из <a class=\"item-link quicklink item-link--toponym\" data-key=\"toponym/12\" href=\"https://pf2.ru/toponyms/tian xia\">Тянь-Ша</a>",
+   "Требования": "вы употребили <span class=\"rhombus-wrap\">"
   },
   "traits": [
    {
-    "slug": "uncommon",
-    "name": "Uncommon"
-   },
-   {
     "slug": "druid",
-    "name": "Druid"
+    "name": "Друид"
    },
    {
     "slug": "stance",
-    "name": "Stance"
+    "name": "Стойка"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7070",
-  "source": "Tian Xia Character Guide pg. 109",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/intensified%20element%20stance",
+  "source": "Тянь-Ша. Руководство по персонажам"
  },
  "feat-4878": {
-  "name": "Masterful Warden",
-  "html": "<p>Your mastery of warden magic increases. You gain your choice of one warden spell from the master <a href=\"https://2e.aonprd.com/Spells.aspx?Trait=136\">warden spells</a>(or another you have access to).</p><p><b>Special</b> You can take this feat multiple times, choosing a different master warden spell each time.</p>",
-  "prereqText": "Initiate Warden",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4862\">Initiate Warden</a>",
+  "name": "Мастерское заклинание заступника",
+  "html": "Ваше мастерство в магии заступников растёт. Вы получаете одно заклинание заступника на ваш выбор из мастерских заклинаний заступника (или других мастерских заклинаний заступника, к которым у вас есть доступ).<br>\nПримечание: эту черту можно брать несколько раз, каждый раз выбирая другое мастерское заклинание заступника.",
+  "prereqText": "Начальное заклинание заступника",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4862\" href=\"https://pf2.ru/feats/initiate warden\">Начальное заклинание заступника</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4878",
-  "source": "Player Core pg. 159",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/masterful%20warden",
+  "source": "Основная книга игрока"
  },
  "feat-4879": {
-  "name": "Mature Animal Companion (Ranger)",
-  "html": "<p>Your animal companion becomes a mature animal companion and gains <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2117\">additional capabilities</a>.</p><p>Your animal companion has greater independence. During an encounter, even if you don't use the Command an Animal action, your animal companion can still use 1 action that round on your turn to Strike or Stride (or Burrow, Climb, Fly, or Swim if it has that Speed). It can do this at any point during your turn, as long as you aren’t currently taking an action. If it does, that’s all the actions it gets that round—you can’t Command it later.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4888\">Incredible Companion (Ranger)</a></p>",
-  "prereqText": "Animal Companion",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4708\">Animal Companion</a>",
+  "name": "Взрослый верный зверь (следопыт)",
+  "html": "Ваш верный зверь вырастает и становится взрослым верным зверем, получая ряд дополнительных возможностей.<br>\nВаш верный зверь более самостоятелен. В ходе сцены он может использовать 1 действие во время вашего хода (но не во время другого вашего действия) для Перемещения или Удара, даже если вы не совершали действие Команда животному. В этом случае он не сможет получить дополнительные действия в этот раунд благодаря вашей Команде животному.",
+  "prereqText": "Верный зверь",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4708\" href=\"https://pf2.ru/feats/animal companion\">Верный зверь</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4879",
-  "source": "Player Core pg. 159",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/mature%20animal%20companion%20(ranger)",
+  "source": "Основная книга игрока"
  },
  "feat-5411": {
-  "name": "Nature Prowler",
-  "html": "<p>When you begin your turn <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=79\">hidden</a> or <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=98\">unnoticed</a> by your hunted prey, that creature is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> to you until the end of your turn. If you're in natural surroundings, you can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2669\">Avoid Notice</a> and <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2405\">Sneak</a> at full speed.</p>",
+  "name": "Природный хищник",
+  "html": "Когда вы начинаете свой ход в состоянии <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/79\" href=\"https://pf2.ru/conditions/hidden\">спрятанность</a> или <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/98\" href=\"https://pf2.ru/conditions/unnoticed\">незамеченность</a> по отношению к вашей <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2257\" href=\"https://pf2.ru/actions/hunt prey\">добыче</a>, это существо <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнуто врасплох</a> для вас до конца вашего хода. Если вы находитесь в естественной природной среде, вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2622\" href=\"https://pf2.ru/actions/avoid notice\">Незаметно перемещаться</a> и <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2405\" href=\"https://pf2.ru/actions/sneak\">Красться</a> на полной скорости.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=5411",
-  "source": "Howl of the Wild pg. 59",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/nature%20prowler",
+  "source": "Рёв дикой природы"
  },
  "feat-9513": {
   "name": "Nidarrmar Steed",
@@ -743,157 +716,156 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-509": {
-  "name": "Quick Snares",
-  "html": "<p>You can rig a snare in only moments. You can Craft snares that normally take 1 minute to Craft with 3 Interact actions, even if you haven’t prepared them.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=527\">Lightning Snares</a></p>",
-  "prereqText": "Expert in Crafting; Snare Specialist",
-  "prereqHtml": "Expert in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=4\">Crafting</a>; <a href=\"https://2e.aonprd.com/Feats.aspx?ID=506\">Snare Specialist</a>",
-  "fields": {},
+  "name": "Быстрые западни",
+  "html": "Вы можете соорудить западню за считанные мгновения. Если для западни Создание предмета занимает 1 минуту, вы можете создать её за три действия Взаимодействия, даже если западня вами не подготовлена.\n<h2 class=\"h2-header h2-header--legacy\">Черта Архетипа</h2>\nЭта черта может быть взята как черта Архетипа вдобавок в перечисленным выше классам. Когда она выбрана как черта Архетипа, она не имеет классовых дескрипторов.",
+  "prereqText": "экспертное Ремесло; Специалист по западням",
+  "prereqHtml": "экспертное Ремесло; <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/506\" href=\"https://pf2.ru/feats/snare specialist\">Специалист по западням</a>",
+  "fields": {
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/265\" href=\"https://pf2.ru/archetypes/snarecrafter\">Создатель западнёй</a>"
+  },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=509",
-  "source": "Core Rulebook pg. 173",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/quick%20snares",
+  "source": "Основная книга правил"
  },
  "feat-4880": {
-  "name": "Skirmish Strike",
-  "html": "<p>Your feet and weapon move in tandem. Either <a href=\"https://2e.aonprd.com/Actions.aspx?ID=87\">Step</a> and then <a href=\"https://2e.aonprd.com/Actions.aspx?ID=89\">Strike</a>, or Strike and then Step.</p>",
+  "name": "Удар с подходом",
+  "html": "Вы координируете перемещение и удар. Совершите <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2304\" href=\"https://pf2.ru/actions/step\">Шаг</a> и затем <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> либо Удар и затем Шаг.",
   "prereqText": "",
   "prereqHtml": "",
-  "fields": {},
+  "fields": {
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/325\" href=\"https://pf2.ru/archetypes/crossbow infiltrator\">дроу-стрелок</a>"
+  },
   "traits": [
    {
-    "slug": "flourish",
-    "name": "Flourish"
+    "slug": "rogue",
+    "name": "Плут"
    },
    {
-    "slug": "rogue",
-    "name": "Rogue"
+    "slug": "flourish",
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4880",
-  "source": "Player Core pg. 160",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/skirmish%20strike",
+  "source": "Основная книга игрока"
  },
  "feat-4881": {
-  "name": "Snap Shot",
-  "html": "<p>You can react with ranged weapons when a creature is in close quarters. You can use a reaction that normally allows you to make a melee weapon Strike to instead make a ranged weapon Strike. You must be Striking an adjacent target. If necessary for the reaction’s trigger, you treat your ranged weapon as if it had a reach of 5 feet. If the reaction has other requirements, such as wielding a specific kind of weapon, Snap Shot doesn’t allow you to ignore them; it allows you only to replace a melee weapon Strike with a ranged weapon Strike.</p>",
+  "name": "Выстрел навскидку",
+  "html": "Вы научились ловко управляться с дистанционным оружием, когда противник рядом. Вы можете использовать ответное действие, которое обычно позволяет совершить Удар оружием в ближнем бою, чтобы вместо этого совершить Удар дистанционным оружием (но только по цели рядом с вами). При определении соответствия условиям ответного действия считается, что зона досягаемости вашего дистанционного оружия равна 5 футам. Эта черта позволяет только заменить Удар оружием в ближнем бою на Удар дистанционным оружием и не даёт игнорировать дополнительные условия ответного действия, например необходимость использования определённого вида оружия.",
   "prereqText": "",
   "prereqHtml": "",
-  "fields": {},
+  "fields": {
+   "Архетипы": "<i>Alkenstar Agent</i>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/117\" href=\"https://pf2.ru/archetypes/bullet dancer\">Пулевой танцор</a>"
+  },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4881",
-  "source": "Player Core pg. 160",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/snap%20shot",
+  "source": "Основная книга игрока"
  },
  "feat-4882": {
-  "name": "Swift Tracker",
-  "html": "<p>Your keen eyes catch signs of passage even when you’re moving. You can move at your full Speed while you Track. If you have master proficiency in Survival, you don’t need to attempt a new Survival check every hour while Tracking. If you have legendary proficiency in Survival, you can use another exploration activity while Tracking.</p><p>If you roll Survival for initiative while tracking your hunted prey, when you start your first turn of the encounter, you can Stride toward your hunted prey as a free action.</p>",
-  "prereqText": "Expert in Survival; Experienced Tracker",
-  "prereqHtml": "Expert in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=16\">Survival</a>; <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5146\">Experienced Tracker</a>",
+  "name": "Быстрый ловчий",
+  "html": "Ваш острый взор безошибочно подмечает следы, даже если вы быстро двигаетесь. При Выслеживании вы можете перемещаться с полной скоростью. Если вы мастер Выживания, то вам больше не нужно при Выслеживании каждый час проходить проверку Выживания. Если вы умелы в Выживании на легендарном уровне, то при Выслеживании можете выбрать ещё одно занятие исследования.<br>\nЕсли во время выслеживания своей добычи вы совершаете проверку Выживания для определения инициативы, то в начале своего первого хода в сцене вы можете совершить Перемещение в сторону своей добычи в качестве свободного действия.",
+  "prereqText": "Экспертное Выживание; Опытный ловчий",
+  "prereqHtml": "Экспертное Выживание; <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5146\" href=\"https://pf2.ru/feats/experienced tracker\">Опытный ловчий</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4882",
-  "source": "Player Core pg. 160",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/swift%20tracker",
+  "source": "Основная книга игрока"
  },
  "feat-4809": {
-  "name": "Blind-Fight",
-  "html": "<p>Your battle instincts make you more aware of concealed and invisible opponents. You don’t need to succeed at a flat check to target concealed creatures. You’re not off-guard to creatures that are hidden from you (unless you’re off-guard to them for reasons other than the hidden condition), and you need only a successful DC 5 flat check to target a hidden creature.</p><p>While you’re adjacent to an undetected creature of your level or lower, it is instead only hidden from you</p>",
-  "prereqText": "master in Perception",
-  "prereqHtml": "master in Perception",
-  "fields": {},
+  "name": "Бой вслепую",
+  "html": "Ваши инстинкты позволяют лучше чувствовать плохо видимых и невидимых противников. Вам не нужно совершать чистой проверки, чтобы выбрать целью плохо видимое существо. Вы не считаетесь застигнутым врасплох спрятанными от вас существами (если не застигнуты ими врасплох по иной причине, помимо спрятанности), и чтобы выбрать спрятанное существо целью, вам достаточно успешной чистой проверки со СЛ 5.<br>\nКогда вы рядом с необнаруженным существом, уровень которого равен или меньше вашего, оно вместо необнаруженного считается для вас спрятанным.",
+  "prereqText": "мастерское Внимание",
+  "prereqHtml": "мастерское Внимание",
+  "fields": {
+   "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/171\" href=\"https://pf2.ru/archetypes/exorcist\">Exorcist</a>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/63\" href=\"https://pf2.ru/archetypes/horizon walker\">Идущий за горизонт</a>"
+  },
   "traits": [
    {
     "slug": "fighter",
-    "name": "Fighter"
-   },
-   {
-    "slug": "investigator",
-    "name": "Investigator"
+    "name": "Воин"
    },
    {
     "slug": "rogue",
-    "name": "Rogue"
+    "name": "Плут"
+   },
+   {
+    "slug": "investigator",
+    "name": "Следователь"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4809",
-  "source": "Player Core pg. 145",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/blind-fight",
+  "source": "Основная книга игрока"
  },
  "feat-8418": {
-  "name": "Can't You See?",
-  "html": "<p>The eye rebels, the mind recoils—no matter how much those who can see you try to explain what's there, their friends' gazes just skitter over you, like a bird afraid to land. A character who attempts to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2315\">Point Out</a> your location must attempt a DC 14 flat check. If they fail, their allies misunderstand them and aren't sure where you are. On a critical failure, their allies think they pointed you out in a different location entirely, chosen by the GM. Similarly, when a creature critically fails to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2301\">Seek</a> you while you're <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=79\">hidden</a> to or <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=96\">undetected</a> by it, it thinks you're in a different location chosen by the GM. In either case, you appear to be hidden to a creature that thinks you're in a different location, though you're actually undetected by it for targeting and further uses of the Seek action.</p>",
-  "prereqText": "Trained in Occultism; Expert in Stealth",
-  "prereqHtml": "Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=44\">Occultism</a>; Expert in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=48\">Stealth</a>",
+  "name": "Разве вы не видите?",
+  "html": "Глаз бунтует, разум отторгает увиденное — как бы ни старались те, кто может вас видеть, объяснить, что там, взгляды их друзей просто соскальзывают с вас, как птица, боящаяся приземлиться. Персонаж, пытающийся <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2315\" href=\"https://pf2.ru/actions/point out\">Указать</a> ваше местоположение, должен пройти чистую проверку со СЛ 14. При провале его союзники не понимают его и не уверены, где вы. При критическом провале его союзники думают, что он указал на вас в совершенно другом месте, выбранном ведущим. Аналогично, когда существо критически проваливает <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2301\" href=\"https://pf2.ru/actions/seek\">Поиск</a> вас, пока вы <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/79\" href=\"https://pf2.ru/conditions/hidden\">спрятаны</a> от него или <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/96\" href=\"https://pf2.ru/conditions/undetected\">необнаружены</a> им, оно думает, что вы находитесь в другом месте, выбранном ведущим. В любом случае вы кажетесь спрятанным для существа, которое думает, что вы в другом месте, хотя фактически вы необнаружены им для выбора цели и дальнейшего использования действия Поиск.",
+  "prereqText": "Изученный Оккультизм; Экспертная Скрытность",
+  "prereqHtml": "Изученный Оккультизм; Экспертная Скрытность",
   "fields": {},
   "traits": [
    {
     "slug": "druid",
-    "name": "Druid"
+    "name": "Друид"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8418",
-  "source": "Dark Archive (Remastered) pg. 64",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/can't%20you%20see%253F",
+  "source": "Тёмный архив"
  },
  "feat-4883": {
-  "name": "Deadly Aim",
-  "html": "<p>You aim for your prey’s weak spots, making your shot more challenging but dealing more damage if you hit. Make a ranged Strike against your hunted prey at a –2 penalty. You gain a +4 circumstance bonus to damage on that Strike. This bonus increases to +6 at 11th level and +8 at 15th level.</p>",
-  "prereqText": "weapon specialization",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=9\">weapon specialization</a>",
+  "name": "Убийственная меткость",
+  "html": "Вы метите в уязвимые места добычи — целиться при этом сложнее, но урон будет выше. Совершите по добыче дистанционный Удар со штрафом -2. Вы получаете ситуативный бонус +4 к урону этого Удара. На 11 уровне бонус увеличивается до +6, а на 15 уровне — до +8.",
+  "prereqText": "привычное оружие",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/36\" href=\"https://pf2.ru/classes/ranger?tab=details\">привычное оружие</a>",
   "fields": {},
   "traits": [
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4883",
-  "source": "Player Core pg. 161",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/deadly%20aim",
+  "source": "Основная книга игрока"
  },
  "feat-8419": {
-  "name": "Eerie Environs",
-  "html": "<p>The natural world can be scary to those not used to it—and you make it scarier still. If you're <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=79\">hidden</a> from a creature, you can attempt to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2395\">Demoralize</a> it without losing your hidden condition— imitating the sounds of strange beasts or causing the foliage to rustle menacingly. When you do so, you don't take a penalty to your check if the target doesn't understand your language.</p>",
-  "prereqText": "Trained in Intimidation; Trained in Stealth",
-  "prereqHtml": "Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=40\">Intimidation</a>; Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=48\">Stealth</a>",
+  "name": "Жуткое окружение",
+  "html": "Хотя природный мир может пугать тех, кто к нему не привык — но вы делаете его ещё страшнее. Если вы <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/79\" href=\"https://pf2.ru/conditions/hidden\">спрятаны</a> от существа, вы можете попытаться <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2395\" href=\"https://pf2.ru/actions/demoralize\">Деморализовать</a> его, не теряя состояния спрятанности — имитируя звуки странных зверей или заставляя листву угрожающе шелестеть. При этом вы не получаете штраф к проверке, если цель не понимает ваш язык.",
+  "prereqText": "Изученное Запугивание; Изученная Скрытность",
+  "prereqHtml": "Изученное Запугивание; Изученная Скрытность",
   "fields": {},
   "traits": [
    {
     "slug": "druid",
-    "name": "Druid"
+    "name": "Друид"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8419",
-  "source": "Dark Archive (Remastered) pg. 65",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/eerie%20environs",
+  "source": "Тёмный архив"
  },
  "feat-8420": {
-  "name": "Eerie Traces",
-  "html": "<p>The tracks you leave behind are strange, somehow disconcerting and unnerving—they might travel backward, or through places no one would think to pass through. You change your tracks into eerie traces, moving up to half your travel speed as you do so. You don't need to attempt a Survival check to change your tracks, but anyone <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2408\">tracking</a> you must attempt a Will save against the higher of your class DC or spell DC.</p><p><b>Success</b> The tracker is unaffected.</p><p><b>Failure</b> The tracker becomes <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=76\">frightened</a> 1 for as long as it follows your tracks. This condition doesn't decrease until the tracker stops following you, and it comes back if the tracker resumes following your tracks. If the tracker enters into an encounter with you after following your tracks, it begins the encounter frightened 1.</p><p><b>Critical Failure</b> As failure, but your disturbing traces cause the tracker to be frightened 2 instead.</p>",
-  "prereqText": "Trained in Intimidation; Trained in Survival",
-  "prereqHtml": "Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=40\">Intimidation</a>; Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=49\">Survival</a>",
+  "name": "Жуткие следы",
+  "html": "Следы, которые вы оставляете, странны, каким-то образом обескураживают и выбивают из колеи — они могут идти назад или вести через места, куда никто не додумался бы пройти. Вы превращаете свои следы в жуткие, перемещаясь при этом на расстояние до половины вашей скорости путешествия. Вам не нужно проходить проверку Выживания, чтобы изменить следы, но любой, кто <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2408\" href=\"https://pf2.ru/actions/track\">выслеживает</a> вас, должен пройти испытание Воли против более высокой из ваших классовой СЛ или СЛ заклинаний.<br>\n<b>Успех:</b> выслеживающий не подвергается эффекту.<br>\n<b>Провал:</b> выслеживающий получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/76\" href=\"https://pf2.ru/conditions/frightened\">испуг</a> 1, пока следует за вашими следами. Это состояние не уменьшается, пока выслеживающий не перестанет следовать за вами, и возвращается, если он возобновляет преследование. Если выслеживающий вступает с вами в боевую сцену после преследования, он начинает его с испугом 1.<br>\n<b>Критический провал:</b> аналогично провалу, но ваши тревожные следы заставляют выслеживающего получить испуг 2.",
+  "prereqText": "Изученное Запугивание; Изученное Выживание",
+  "prereqHtml": "Изученное Запугивание; Изученное Выживание",
   "fields": {},
   "traits": [
    {
-    "slug": "concentrate",
-    "name": "Concentrate"
+    "slug": "move",
+    "name": "Движение"
    },
    {
     "slug": "druid",
-    "name": "Druid"
+    "name": "Друид"
    },
    {
     "slug": "exploration",
-    "name": "Exploration"
+    "name": "Исследование"
    },
    {
-    "slug": "move",
-    "name": "Move"
+    "slug": "concentrate",
+    "name": "Концентрация"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8420",
-  "source": "Dark Archive (Remastered) pg. 65",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/eerie%20traces",
+  "source": "Тёмный архив"
  },
  "feat-4056": {
   "name": "Greenwatch Veteran",
@@ -922,69 +894,58 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-3902": {
-  "name": "Hamstringing Strike",
-  "html": "<p>You slow your foes with a well-aimed attack. Make a Strike against your hunted prey with a –2 penalty. If you hit your prey, the creature takes a –5-foot status penalty to Speed. If you critically hit your prey, the creature takes a –10-foot status penalty to Speed. A creature immune to bleed damage does not take this penalty. The penalty can be removed using any method that removes <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent bleed damage</a> or offers a flat check to do so, such as <a href=\"https://2e.aonprd.com/Actions.aspx?ID=54\">Administer First Aid</a>.</p><p><b>Source</b> <a href=\"https://2e.aonprd.com/Sources.aspx?ID=151\">Kingmaker Companion Guide</a> pg. 23</p><p>Ekundayo eventually develops his own methods to pursue his favored enemies—giants. Once he gains the Magical Crafting feat at 4th level, he begins to craft specialized ammunition and runes for weapons. As long as his attitude toward the PCs is at least friendly, he shares these discoveries with them, unlocking the following ranger class feats and items as soon as his level equals the level of the feat or item.</p><p><b>Related Feats</b>: <a href=\"https://2e.aonprd.com/Feats.aspx?ID=3900\">Giant Hunter</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=3904\">Giant Slayer</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=3903\">Roll with It (Ranger)</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=3901\">The Harder They Fall (Ranger)</a></p>",
+  "name": "Калечащий удар",
+  "html": "Меткой атакой вы замедляете врага. Нанесите вашей добыче Удар со штрафом -2. При попадании существо получает штраф состояния к скорости -5 футов. Если попадание было критическим, существо получает штраф состояния к скорости -10 футов. Существо, невосприимчивое к урону от <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">кровотечения</a>, не получает этот штраф. Штраф может быть снят любым способом, который снимает постоянный урон от кровотечения или предлагает пройти чистую проверку, чтобы это сделать; например, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2396\" href=\"https://pf2.ru/actions/administer first aid\">Первая помощь</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
-  "traits": [
-   {
-    "slug": "rare",
-    "name": "Rare"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3902",
-  "source": "Kingmaker Companion Guide pg. 23",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "traits": [],
+  "url": "https://pf2.ru/feats/hamstringing%20strike",
+  "source": "Руководство по спутникам (Kingmaker)."
  },
  "feat-4884": {
-  "name": "Hazard Finder",
-  "html": "<p>You have an intuitive ability to sense hazards. You gain a +1 circumstance bonus to Perception checks to find traps and hazards, to AC against their attacks, and to saves against their effects. You can find hazards that would normally require you to Search even if you aren’t Searching.</p>",
+  "name": "Поиск опасностей",
+  "html": "Вы интуитивно чувствуете присутствие опасностей. Вы получаете ситуативный бонус +1 к проверкам Внимания для обнаружения опасностей и ловушек, а также ситуативный бонус +1 к КБ против их атак и к испытаниям против их эффектов. Даже не совершая Обыск, вы получаете возможность провести проверку для обнаружения опасностей, обычно требующую Обыск.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4884",
-  "source": "Player Core pg. 161",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/hazard%20finder",
+  "source": "Основная книга игрока"
  },
  "feat-516": {
-  "name": "Powerful Snares",
-  "html": "<p>Your snares are particularly difficult for enemies to avoid. When you set a snare, the saving throw DC for that snare is equal to its normal DC or your class DC, whichever is higher.</p>",
-  "prereqText": "Master in Crafting; Snare Specialist",
-  "prereqHtml": "Master in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=4\">Crafting</a>; <a href=\"https://2e.aonprd.com/Feats.aspx?ID=506\">Snare Specialist</a>",
-  "fields": {},
+  "name": "Искусные западни",
+  "html": "Ваших западнёй сложно избежать. Когда вы устанавливаете западню, СЛ испытания для неё равна либо её обычной СЛ, либо вашей классовой СЛ, в зависимости оттого, что выше.\n<h2 class=\"h2-header h2-header--legacy\">Черта Архетипа</h2>\nЭта черта может быть взята как черта Архетипа вдобавок в перечисленным выше классам. Когда она выбрана как черта Архетипа, она не имеет классовых дескрипторов.",
+  "prereqText": "мастерское Ремесло; Специалист по западням",
+  "prereqHtml": "мастерское Ремесло; <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/506\" href=\"https://pf2.ru/feats/snare specialist\">Специалист по западням</a>",
+  "fields": {
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/265\" href=\"https://pf2.ru/archetypes/snarecrafter\">Создатель западнёй</a>"
+  },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=516",
-  "source": "Core Rulebook pg. 174",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/powerful%20snares",
+  "source": "Основная книга правил"
  },
  "feat-4885": {
-  "name": "Terrain Master",
-  "html": "<p>You are able to adapt to your surroundings in any natural terrain. You can spend 1 hour practicing in your current terrain in order to make it your favored terrain, replacing your current favored terrain temporarily. If you spend a full day out of the new favored terrain, your favored terrain reverts back to your original choice when you took the Favored Terrain feat.</p>",
-  "prereqText": "Master in Survival; Favored Terrain",
-  "prereqHtml": "Master in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=16\">Survival</a>; <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4866\">Favored Terrain</a>",
-  "fields": {},
+  "name": "Адаптация к местности",
+  "html": "Вы способны адаптироваться к любой природной местности. Вы можете провести один час в текущей местности, чтобы изучить её и временно сделать излюбленной, заменяя основную излюбленную местность. Если вы проведёте сутки вне этой местности, вашей излюбленной местностью станет та, которую вы выбирали изначально, взяв черту.",
+  "prereqText": "Мастерское Выживание; Излюбленная местность",
+  "prereqHtml": "Мастерское Выживание; <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4866\" href=\"https://pf2.ru/feats/favored terrain\">Излюбленная местность</a>",
+  "fields": {
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/63\" href=\"https://pf2.ru/archetypes/horizon walker\">Идущий за горизонт</a>"
+  },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4885",
-  "source": "Player Core pg. 161",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/terrain%20master",
+  "source": "Основная книга игрока"
  },
  "feat-3901": {
-  "name": "The Harder They Fall (Ranger)",
-  "html": "<p>You know how to make a larger creature hurt when it falls to the ground. If you successfully <a href=\"https://2e.aonprd.com/Actions.aspx?ID=40\">Trip</a> a foe that's larger than you, it takes 1d8 bludgeoning damage (or 2d8 bludgeoning damage on a critical success). If you are master in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=3\">Athletics</a>, the damage increases to 2d8 bludgeoning (or 4d8 bludgeoning on a critical success).</p><p><b>Source</b> <a href=\"https://2e.aonprd.com/Sources.aspx?ID=151\">Kingmaker Companion Guide</a> pg. 23</p><p>Ekundayo eventually develops his own methods to pursue his favored enemies—giants. Once he gains the Magical Crafting feat at 4th level, he begins to craft specialized ammunition and runes for weapons. As long as his attitude toward the PCs is at least friendly, he shares these discoveries with them, unlocking the following ranger class feats and items as soon as his level equals the level of the feat or item.</p><p><b>Related Feats</b>: <a href=\"https://2e.aonprd.com/Feats.aspx?ID=3900\">Giant Hunter</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=3904\">Giant Slayer</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=3902\">Hamstringing Strike</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=3903\">Roll with It (Ranger)</a></p>",
-  "prereqText": "Titan Wrestler",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=854\">Titan Wrestler</a>",
+  "name": "Тем больнее падать",
+  "html": "Вы знаете, как сделать существу крупнее вас больно, когда оно падает. Если вы успешно <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2382\" href=\"https://pf2.ru/actions/trip\">Сбиваете с ног</a> цель, которая крупнее вас, она получает 1d8 дробящего урона (или 2d8 дробящего урона при критическом успехе). Если вы мастер в Атлетике, цель получает 2d8 дробящего урона (или 4d8 дробящего урона при критическом успехе).",
+  "prereqText": "Борец с титанами",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5226\" href=\"https://pf2.ru/feats/titan wrestler\">Борец с титанами</a>",
   "fields": {},
-  "traits": [
-   {
-    "slug": "rare",
-    "name": "Rare"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3901",
-  "source": "Kingmaker Companion Guide pg. 23",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "traits": [],
+  "url": "https://pf2.ru/feats/the%20harder%20they%20fall%20(ranger)",
+  "source": "Руководство по спутникам (Kingmaker)."
  },
  "feat-4057": {
   "name": "Unseen Passage",
@@ -1013,26 +974,26 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-4886": {
-  "name": "Warden's Boon",
-  "html": "<p>You point out vulnerabilities present in your hunted prey, granting the benefits listed in Hunt Prey and your hunter’s edge to an ally until the end of their next turn. Depending on whether you call out or use gestures, this action gains either the auditory or visual trait.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4899\">Shared Prey</a></p>",
+  "name": "Дар заступника",
+  "html": "Указывая союзнику на уязвимые места добычи, вы до конца его следующего хода даёте ему преимущества действия Охота на добычу и своё преимущество охотника. Действие получает дескриптор «зрение» или «слух» в зависимости оттого, указываете ли вы уязвимые места голосом или жестами.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4886",
-  "source": "Player Core pg. 161",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/warden's%20boon",
+  "source": "Основная книга игрока"
  },
  "feat-4887": {
-  "name": "Camouflage",
-  "html": "<p>You alter your appearance to blend in to the wilderness. In natural terrain, you can Hide and Sneak even without cover or being concealed.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4911\">Shadow Hunter</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4900\">Stealthy Companion</a></p>",
-  "prereqText": "Master in Stealth",
-  "prereqHtml": "Master in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=15\">Stealth</a>",
-  "fields": {},
+  "name": "Камуфляж",
+  "html": "Вы изменяете свою внешность, чтобы слиться с пейзажем. Находясь в природной местности, вы можете Спрятаться и Красться даже без укрытия или плохой видимости.",
+  "prereqText": "Мастерская Скрытность",
+  "prereqHtml": "Мастерская Скрытность",
+  "fields": {
+   "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/28\" href=\"https://pf2.ru/archetypes/knight reclaimant\">Knight Reclaimant</a>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/261\" href=\"https://pf2.ru/archetypes/scout\">Разведчик</a>"
+  },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4887",
-  "source": "Player Core pg. 161",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/camouflage",
+  "source": "Основная книга игрока"
  },
  "feat-4131": {
   "name": "Dazzling Display",
@@ -1059,51 +1020,46 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-8422": {
-  "name": "Eerie Proclamation",
-  "html": "<p>You know there are places in the world that are just wrong— places where the birds don't sing and where you always feel like you're being watched. You can spot these places, and you can awaken them. To do so, you must gesture toward a 10-foot by 10- foot square you can see and make an ominous proclamation of some manner (i.e. “This is cursed ground,” “That is an ill-omened place.”). The next creature that enters the marked territory must attempt a Will save against your spell DC (if you're a druid) or class DC (if you're a ranger).</p><p><b>Success</b> The target is unaffected.</p><p><b>Failure</b> Something goes horribly awry for the victim in the cursed ground. The details are up to the GM—it can be a purely “natural” accident (they step into an old bear trap, perhaps) or something stranger and more spectral. The target gains a condition for 2 rounds. Roll 1d4 on the table and use the failure column to determine which condition.</p><p><b>Critical Failure</b> As failure, but the effect is astonishingly gruesome. Use the critical failure column, and the condition lasts for 1 minute.</p><p><table><tr><td><b>d4</b></td><td><b>Failure</b></td><td><b>Critical Failure</b></td></tr><tr><td>1</td><td><a href=\"https://2e.aonprd.com/Conditions.aspx?ID=61\">Clumsy 2</a></td><td>Clumsy 3</td></tr><tr><td>2</td><td><a href=\"https://2e.aonprd.com/Conditions.aspx?ID=71\">Enfeebled 2</a></td><td>Enfeebled 3</td></tr><tr><td>3</td><td><a href=\"https://2e.aonprd.com/Conditions.aspx?ID=94\">Stupefied 2</a></td><td>Stupefied 3</td></tr><tr><td>4</td><td><a href=\"https://2e.aonprd.com/Conditions.aspx?ID=65\">Dazzled</a></td><td><a href=\"https://2e.aonprd.com/Conditions.aspx?ID=59\">Blinded</a> for 1 round, then dazzled</td></tr></table></p>",
-  "prereqText": "Expert in Occultism; Expert in Survival",
-  "prereqHtml": "Expert in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=44\">Occultism</a>; Expert in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=49\">Survival</a>",
+  "name": "Жуткое провозглашение",
+  "html": "Вы знаете, что в мире есть места, которые просто неправильны — места, где птицы не поют и где вам всегда кажется, что за вами наблюдают. Вы можете замечать эти места и пробуждать их. Для этого вы должны указать на квадрат 10 на 10 футов, который видите, и произнести зловещее провозглашение в той или иной форме (например, «Это проклятая земля», «Это место с дурным предзнаменованием»). Следующее существо, вошедшее на отмеченную территорию, должно пройти испытание Воли против СЛ ваших заклинаний (если вы друид) или классовой СЛ (если вы следопыт).<br>\n<b>Успех:</b> цель избегает эффекта.<br>\n<b>Провал:</b> с жертвой на проклятой земле происходит что-то ужасное. Детали определяет ведущий — это может быть чисто «природный» несчастный случай (например, она наступает в старый медвежий капкан) или нечто более странное и призрачное. Цель получает состояние на 2 раунда. Бросьте 1d4 по таблице и используйте столбец провала, чтобы определить состояние.<br>\n<b>Критический провал:</b> аналогично провалу, но эффект ошеломляюще мерзок. Используйте столбец критического провала, и состояние длится 1 минуту.\n<table class=\"inner\">\n<tbody>\n<tr>\n<td><b>d4</b></td>\n<td><b>Провал</b></td>\n<td><b>Критический провал</b></td>\n</tr>\n<tr>\n<td>1</td>\n<td><a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/61\" href=\"https://pf2.ru/conditions/clumsy\">Неуклюжесть 2</a></td>\n<td>Неуклюжесть 3</td>\n</tr>\n<tr>\n<td>2</td>\n<td><a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/71\" href=\"https://pf2.ru/conditions/enfeebled\">Слабость 2</a></td>\n<td>Слабость 3</td>\n</tr>\n<tr>\n<td>3</td>\n<td><a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/94\" href=\"https://pf2.ru/conditions/stupefied\">Ошеломление 2</a></td>\n<td>Ошеломление 3</td>\n</tr>\n<tr>\n<td>4</td>\n<td><a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/65\" href=\"https://pf2.ru/conditions/dazzled\">растерянность</a></td>\n<td><a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/59\" href=\"https://pf2.ru/conditions/blinded\">слепота</a> на 1 раунд, затем растерянность</td>\n</tr>\n</tbody>\n</table>",
+  "prereqText": "Экспертный Оккультизм; Экспертное Выживание",
+  "prereqHtml": "Экспертный Оккультизм; Экспертное Выживание",
   "fields": {
-   "Requirements": "You must be in either natural terrain or in abandoned or relatively unused artificial terrain (such as a darkened alley or haunted house).",
-   "Frequency": "once per hour"
+   "Частота": "1 в час",
+   "Требования": "вы должны находиться либо на природной местности, либо на заброшенной или относительно неиспользуемой искусственной местности (например, в тёмном переулке или доме с привидениями)"
   },
   "traits": [
    {
-    "slug": "uncommon",
-    "name": "Uncommon"
-   },
-   {
-    "slug": "auditory",
-    "name": "Auditory"
+    "slug": "druid",
+    "name": "Друид"
    },
    {
     "slug": "concentrate",
-    "name": "Concentrate"
-   },
-   {
-    "slug": "curse",
-    "name": "Curse"
-   },
-   {
-    "slug": "druid",
-    "name": "Druid"
-   },
-   {
-    "slug": "linguistic",
-    "name": "Linguistic"
+    "name": "Концентрация"
    },
    {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Манипуляция"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
+   },
+   {
+    "slug": "curse",
+    "name": "Проклятие"
+   },
+   {
+    "slug": "auditory",
+    "name": "Слух"
+   },
+   {
+    "slug": "linguistic",
+    "name": "Язык"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8422",
-  "source": "Dark Archive (Remastered) pg. 65",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/eerie%20proclamation",
+  "source": "Тёмный архив"
  },
  "feat-4058": {
   "name": "Greenwatcher",
@@ -1130,480 +1086,442 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-7238": {
-  "name": "Haft Beatdown",
-  "html": "<p>The momentum of each of your attacks feeds into the next blow in the routine, creating a brutal rhythm that enables you to give your target one continuous beatdown. <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strike</a> twice, once with your weapon and once with its haft. Each attack counts towards your multiple attack penalty, but do not increase your penalty until you have made both attacks. Then Strike twice again, once with your weapon and once with its haft.</p>",
-  "prereqText": "Haft Striker Stance",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=7237\">Haft Striker Stance</a>",
+  "name": "Избиение древком",
+  "html": "Импульс каждой из ваших атак подпитывает следующую, создавая брутальную серию взмахов, которые позволяет вам нанести по цели один непрерывный удар. Совершите <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> дважды, один раз оружием и один раз его рукоятью. Каждая атака учитывается при определении штрафа за последовательные атаки, но его значение не увеличивается, пока вы не совершите обе атаки. Затем совершите Удар ещё дважды, один раз оружием и один раз его рукоятью.",
+  "prereqText": "Стойка бьющего древком",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7237\" href=\"https://pf2.ru/feats/haft striker stance\">Стойка бьющего древком</a>",
   "fields": {
-   "Requirements": "You are in Haft Striker Stance.",
-   "Frequency": "once per minute"
+   "Частота": "1 в минуту",
+   "Требования": "вы в стойке бьющего древком"
   },
   "traits": [
    {
     "slug": "fighter",
-    "name": "Fighter"
+    "name": "Воин"
    },
    {
     "slug": "rogue",
-    "name": "Rogue"
+    "name": "Плут"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7238",
-  "source": "War of Immortals pg. 59",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/haft%20beatdown",
+  "source": "Война Бессмертных"
  },
  "feat-4888": {
-  "name": "Incredible Companion (Ranger)",
-  "html": "<p>Your animal companion continues to grow and develop. It becomes a <a href=\"https://2e.aonprd.com/Companions.aspx?Type=Advancement\">nimble or savage</a> animal companion (your choice), gaining additional capabilities determined by the type of companion.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4905\">Specialized Companion (Ranger)</a></p>",
-  "prereqText": "Mature Animal Companion (Ranger)",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4879\">Mature Animal Companion (Ranger)</a>",
+  "name": "Невероятный зверь",
+  "html": "Ваш верный зверь продолжает расти и развиваться и становится ловким или лютым верным зверем (на ваш выбор), получая дополнительные возможности в зависимости от своего типа.",
+  "prereqText": "Взрослый верный зверь (следопыт)",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4879\" href=\"https://pf2.ru/feats/mature animal companion (ranger)\">Взрослый верный зверь (следопыт)</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4888",
-  "source": "Player Core pg. 161",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/incredible%20companion%20(ranger)",
+  "source": "Основная книга игрока"
  },
  "feat-4889": {
-  "name": "Master Monster Hunter",
-  "html": "<p>You have a nearly encyclopedic knowledge of all creatures of the world. You can use Nature to Recall Knowledge to identify any creature. In addition, you gain the benefits of Monster Hunter (and Monster Warden, if you have it) on a success as well as a critical success.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4904\">Legendary Monster Hunter</a></p>",
-  "prereqText": "Master in Nature; Monster Hunter",
-  "prereqHtml": "Master in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=10\">Nature</a>; <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4863\">Monster Hunter</a>",
+  "name": "Мастер охоты на чудовищ",
+  "html": "Вы обладаете почти энциклопедическими познаниями обо всех существах. Вы можете использовать Природу, чтобы Вспомнить информацию и опознать любое существо. Кроме этого, при успехе или критическом успехе вы получаете преимущества черты Охотник на чудовищ (а также черты Защитник от чудовищ, если она у вас есть).",
+  "prereqText": "Мастерская Природа; Охотник на чудовищ",
+  "prereqHtml": "Мастерская Природа; <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4863\" href=\"https://pf2.ru/feats/monster hunter\">Охотник на чудовищ</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4889",
-  "source": "Player Core pg. 161",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/master%20monster%20hunter",
+  "source": "Основная книга игрока"
  },
  "feat-4890": {
-  "name": "Peerless Warden",
-  "html": "<p>Your mastery of primal magic has given you access to the greatest secrets of warden magic. You gain your choice of one warden spell from the peerless <a href=\"https://2e.aonprd.com/Spells.aspx?Trait=136\">warden spells</a> (or another you have access to).</p><p><b>Special</b> You can take this feat multiple times, choosing a different peerless warden spell each time.</p>",
-  "prereqText": "Initiate Warden",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4862\">Initiate Warden</a>",
+  "name": "Безупречное заклинание заступника",
+  "html": "Вам ведомы величайшие тайны магии заступников. Вы получаете одно заклинание заступника на ваш выбор из безупречных заклинаний заступника (или других безупречных заклинаний заступника, к которым у вас есть доступ).<br>\n<b>Примечание:</b> эту черту можно брать несколько раз, каждый раз выбирая другое безупречное заклинание заступника.",
+  "prereqText": "Начальное заклинание заступника",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4862\" href=\"https://pf2.ru/feats/initiate warden\">Начальное заклинание заступника</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4890",
-  "source": "Player Core pg. 161",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/peerless%20warden",
+  "source": "Основная книга игрока"
  },
  "feat-4891": {
-  "name": "Penetrating Shot",
-  "html": "<p>You shoot clear through an intervening creature to hit your prey. Choose a target that is giving lesser cover to your hunted prey. Make a single ranged Strike with the required weapon against the chosen target and your hunted prey. This attack ignores any lesser cover the chosen target provides your hunted prey. Roll damage only once, and apply it to each creature you hit. A Penetrating Shot counts as two attacks for your multiple attack penalty</p>",
+  "name": "Пронзающий выстрел",
+  "html": "Если какое-то существо прикрывает собой вашу добычу, вы можете прострелить его насквозь. Выберите цель, которая даёт частичное укрытие вашей добыче. Совершите один дистанционный Удар требуемым оружием по выбранной цели и по своей добыче. Эта атака игнорирует частичное укрытие, которое выбранная цель даёт вашей добыче. Совершите один бросок урона и примените его результат к каждому существу, по которому попали. При определении штрафа за последовательные атаки Пронзающий выстрел считается двумя атаками.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding a ranged weapon"
+   "Требования": "вы используете дистанционное оружие"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4891",
-  "source": "Player Core pg. 161",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/penetrating%20shot",
+  "source": "Основная книга игрока"
  },
  "feat-4831": {
-  "name": "Twin Riposte",
-  "html": "<p>A clever parry with one weapon leaves your opponent open to an attack with the other weapon. Make a melee Strike or Disarm action against the triggering opponent.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4844\">Improved Twin Riposte (Fighter)</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4903\">Improved Twin Riposte (Ranger)</a></p>",
+  "name": "Парная контратака",
+  "html": "Вы ловко парируете удар противника одним оружием и бьёте его другим. Совершите действие Разоружение или Удар в ближнем бою против спровоцировавшего это ответное действие противника.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are benefiting from Twin Parry",
-   "Trigger": "A creature within your reach critically fails to Strike you"
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/247\" href=\"https://pf2.ru/archetypes/dual-weapon warrior\">Боец парным оружием</a>",
+   "Условие": "существо в вашей зоне досягаемости критически проваливает Удар по вам",
+   "Требования": "у вас есть преимущество Парного парирования"
   },
   "traits": [
    {
     "slug": "fighter",
-    "name": "Fighter"
+    "name": "Воин"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4831",
-  "source": "Player Core pg. 148",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/twin%20riposte",
+  "source": "Основная книга игрока"
  },
  "feat-4892": {
-  "name": "Warden's Step",
-  "html": "<p>You can guide your allies to move quietly through the wilderness. When you Avoid Notice during exploration in natural terrain, you can designate any number of your allies to gain the benefits as if they were using that activity during that exploration. This requires no action on their part</p>",
-  "prereqText": "Master in Stealth",
-  "prereqHtml": "Master in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=15\">Stealth</a>",
-  "fields": {},
+  "name": "Поступь заступника",
+  "html": "Вы можете неслышно вести своих союзников сквозь дикую местность. Когда вы совершаете Незаметное перемещение по природной местности во время исследования, вы можете дать любому количеству своих союзников преимущества, как если бы они использовали это занятие. Это не требует действий с их стороны.",
+  "prereqText": "Мастерская Скрытность",
+  "prereqHtml": "Мастерская Скрытность",
+  "fields": {
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/63\" href=\"https://pf2.ru/archetypes/horizon walker\">Идущий за горизонт</a>"
+  },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4892",
-  "source": "Player Core pg. 161",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/warden's%20step",
+  "source": "Основная книга игрока"
  },
  "feat-4893": {
-  "name": "Distracting Shot",
-  "html": "<p>The sheer power of your attacks, or the overwhelming number of them, leaves an enemy flustered. If you critically hit your hunted prey with a ranged weapon, or hit it at least twice on the same turn with a ranged weapon, it’s off-guard until the start of your next turn.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4902\">Greater Distracting Shot</a></p>",
+  "name": "Отвлекающий выстрел",
+  "html": "Мощь или количество ваших атак выбивают противника из колеи. Если вы наносите своей добыче критический удар дистанционным оружием или как минимум дважды попадаете по ней в течение одного хода дистанционным оружием, она становится застигнутой врасплох до начала вашего следующего хода.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4893",
-  "source": "Player Core pg. 161",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/distracting%20shot",
+  "source": "Основная книга игрока"
  },
  "feat-4894": {
-  "name": "Double Prey",
-  "html": "<p>You can focus on two foes at once, hunting both of them down. When you use the Hunt Prey action, you can pick two creatures as your prey.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4899\">Shared Prey</a></p>",
+  "name": "Вторая добыча",
+  "html": "Вы можете преследовать сразу двух врагов. При использовании Охоты на добычу вы можете выбрать в качестве добычи двух существ.",
   "prereqText": "",
   "prereqHtml": "",
-  "fields": {},
+  "fields": {
+   "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/243\" href=\"https://pf2.ru/archetypes/bounty hunter\">Охотник за головами</a>,  <i>Game Hunter</i>"
+  },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4894",
-  "source": "Player Core pg. 162",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/double%20prey",
+  "source": "Основная книга игрока"
  },
  "feat-8423": {
-  "name": "Obscured Emergence",
-  "html": "<p>You are, by nature, a thing of gloomy woods and barren wilds, and when you choose show yourself, a bit of this gloom clings to you, obscuring your form with strange distortions or mist. When you stop being <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=79\">hidden</a> due to your own actions (not due to someone successfully finding you), you gain <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=62\">concealment</a> until the start of your next turn as people's eyes find it oddly hard to focus on you. As usual for concealment involving an obvious visual manifestation, you can't use this concealment to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2404\">Hide</a>.</p>",
-  "prereqText": "Expert in Stealth",
-  "prereqHtml": "Expert in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=48\">Stealth</a>",
+  "name": "Мрачное появление",
+  "html": "Вы по природе своей — создание мрачных лесов и бесплодных пустошей, и когда вы решаете показаться, немного этой мрачности цепляется за вас, затуманивая вашу форму странными искажениями или туманом. Когда вы перестаёте быть <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/79\" href=\"https://pf2.ru/conditions/hidden\">спрятанным</a> по собственным действиям (а не потому, что кто-то успешно вас нашёл), вы получаете <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/62\" href=\"https://pf2.ru/conditions/concealed\">плохую видимость</a> до начала вашего следующего хода, так как глазам людей становится странно трудно сфокусироваться на вас. Как обычно для сокрытия, связанного с очевидным визуальным проявлением, вы не можете использовать это сокрытие, чтобы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2404\" href=\"https://pf2.ru/actions/hide\">Спрятаться</a>.",
+  "prereqText": "Экспертная Скрытность",
+  "prereqHtml": "Экспертная Скрытность",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8423",
-  "source": "Dark Archive (Remastered) pg. 65",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/obscured%20emergence",
+  "source": "Тёмный архив"
  },
  "feat-3903": {
-  "name": "Roll with It (Ranger)",
-  "html": "<p>You can dodge attacks from giants. Attempt a Reflex save using 10 + the giant's attack bonus as the save DC. If the result allows you to Stride as part of the reaction, you may instead <a href=\"https://2e.aonprd.com/Actions.aspx?ID=94\">Fly</a> or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=39\">Swim</a> if you have the corresponding movement type.</p><p><b>Critical Success</b> The attack misses you (or if the attack was a critical hit, it becomes a regular hit). You can Stride up to 10 feet as part of the reaction; if you do so, the reaction gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=114\">move</a> trait.</p><p><b>Success</b> The attack deals half damage. You can Stride up to 5 feet as part of the reaction, but you must end this movement adjacent to the triggering giant. If you do so, the reaction gains the move trait.</p><p><b>Critical Failure</b> You fail to avoid the attack and are knocked <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=31\">prone</a> by the blow.</p><p><b>Source</b> <a href=\"https://2e.aonprd.com/Sources.aspx?ID=151\">Kingmaker Companion Guide</a> pg. 23</p><p>Ekundayo eventually develops his own methods to pursue his favored enemies—giants. Once he gains the Magical Crafting feat at 4th level, he begins to craft specialized ammunition and runes for weapons. As long as his attitude toward the PCs is at least friendly, he shares these discoveries with them, unlocking the following ranger class feats and items as soon as his level equals the level of the feat or item.</p><p><b>Related Feats</b>: <a href=\"https://2e.aonprd.com/Feats.aspx?ID=3900\">Giant Hunter</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=3904\">Giant Slayer</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=3902\">Hamstringing Strike</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=3901\">The Harder They Fall (Ranger)</a></p>",
-  "prereqText": "Giant Hunter",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=3900\">Giant Hunter</a>",
+  "name": "Перекати-поле",
+  "html": "Вы можете уклоняться от атак великанов. Пройдите испытание Реакции со СЛ 10 +бонус атаки великана. Если результат позволяет вам совершить Перемещение в рамках ответного действия, вы можете вместо этого передвинуться с помощью <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2312\" href=\"https://pf2.ru/actions/fly\">Полёта</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2381\" href=\"https://pf2.ru/actions/swim\">Плавания</a>, если у вас есть соответствующий тип передвижения.\n<br>\n<b>Критический успех:</b> великан не попадает по вам (в случае критического удара это становится обычным попаданием). Вы можете совершить Перемещение на 10 футов в рамках ответного действия; если вы это сделаете, ответное действие получит дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/658\" href=\"https://pf2.ru/traits/move\">«движение»</a>.\n<br>\n<b>Успех:</b> атака наносит половину урона. Вы можете совершить Перемещение на 5 футов в рамках ответного действия, но вы должны закончить это движение рядом с великаном, активировавшим эту способность. Если вы это сделаете, ответное действие получит дескриптор «движение».\n<br>\n<b>Критический провал:</b> вы не смогли избежать атаки и теперь <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/88\" href=\"https://pf2.ru/conditions/prone\">распластаны</a>.",
+  "prereqText": "Охотник на великанов",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/3900\" href=\"https://pf2.ru/feats/giant hunter\">Охотник на великанов</a>",
   "fields": {
-   "Trigger": "Your hunted prey, which must be a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=79\">giant</a>, hits you with a melee attack."
+   "Условие": "<span class=\"rhombus-wrap\">"
   },
-  "traits": [
-   {
-    "slug": "rare",
-    "name": "Rare"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3903",
-  "source": "Kingmaker Companion Guide pg. 23",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "traits": [],
+  "url": "https://pf2.ru/feats/roll%20with%20it%20(ranger)",
+  "source": "Руководство по спутникам (Kingmaker)."
  },
  "feat-4895": {
-  "name": "Second Sting",
-  "html": "<p>You read your prey’s movements and transform them into openings, so failures with one weapon set up glancing blows with the other. Make a melee Strike with one of the required weapons against your hunted prey. The Strike gains the following failure effect.</p><p><b>Failure</b> You deal the damage the other required weapon would have dealt on a hit, excluding all damage dice. (This removes dice from weapon runes, spells, and special abilities, not just weapon damage dice.)</p>",
+  "name": "Повторный укол",
+  "html": "Вы предугадываете движения добычи и пользуетесь этим, чтобы после ложной атаки одним оружием зацепить её вторым. Совершите по своей добыче Удар в ближнем бою с использованием одного требуемого оружия. Он получает следующий эффект провала.\n<br>\n<b>Провал:</b> вы наносите цели урон, который второе требуемое оружие нанесло бы при попадании, но без учёта всех костей урона (вы не учитываете не только кости урона оружия, но и все дополнительные кости урона от рун, заклинаний и особых способностей).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding two melee weapons, each in a different hand"
+   "Требования": "вы используете два оружия ближнего боя, каждое в отдельной руке"
   },
   "traits": [
    {
     "slug": "press",
-    "name": "Press"
+    "name": "Напор"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4895",
-  "source": "Player Core pg. 162",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/second%20sting",
+  "source": "Основная книга игрока"
  },
  "feat-4896": {
-  "name": "Side by Side (Ranger)",
-  "html": "<p>You and your animal companion fight in tandem. Whenever you and your animal companion are adjacent to the same foe, you are both flanking that foe with each other, regardless of your actual positions.</p>",
-  "prereqText": "an animal companion",
-  "prereqHtml": "an animal companion",
+  "name": "Бок о бок (следопыт)",
+  "html": "В сражении вы координируете действия с верным зверем, попеременно отвлекая врагов и не давая им передышки. Когда вы и ваш верный зверь находитесь рядом с одним противником, вы оба берёте его в тиски вне зависимости от местоположения относительно него.",
+  "prereqText": "Верный зверь",
+  "prereqHtml": "Верный зверь",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4896",
-  "source": "Player Core pg. 162",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/side%20by%20side%20(ranger)",
+  "source": "Основная книга игрока"
  },
  "feat-4897": {
-  "name": "Warden's Focus",
-  "html": "<p>Your connection with your surroundings deepens and expands, allowing you to draw in more of nature’s primal power as you focus. When you Refocus, you regain all your Focus Points instead of 1.</p>",
-  "prereqText": "warden spells",
-  "prereqHtml": "warden spells",
+  "name": "Сила заступника",
+  "html": "Ваша связь с окружающим миром становится лишь глубже, когда вы концентрируетесь, и наполняет вас первобытной силой природы. При Фокусировке вы полностью восстанавливаете ФП.",
+  "prereqText": "заклинания заступника",
+  "prereqHtml": "заклинания заступника",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4897",
-  "source": "Player Core pg. 162",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/warden's%20focus",
+  "source": "Основная книга игрока"
  },
  "feat-4898": {
-  "name": "Sense the Unseen",
-  "html": "<p>When you look for foes, you can catch even the slightest cues, such as their minute movements or the shifting of air currents on your skin. Even though you failed at the triggering check, you automatically sense any undetected creatures in the area where you’re Seeking, making them merely hidden to you.</p>",
+  "name": "Чутьё на незримое",
+  "html": "Высматривая врагов, вы обращаете внимание на мельчайшие детали. Хотя вы провалили проверку, вы автоматически чувствуете всех необнаруженных существ в области вашего Поиска и они становятся для вас спрятанными.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You fail a check to Seek"
+   "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/171\" href=\"https://pf2.ru/archetypes/exorcist\">Exorcist</a>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/77\" href=\"https://pf2.ru/archetypes/shadowdancer\">Танцор теней</a>",
+   "Условие": "вы провалили проверку для Поиска"
   },
   "traits": [
    {
-    "slug": "investigator",
-    "name": "Investigator"
+    "slug": "rogue",
+    "name": "Плут"
    },
    {
-    "slug": "rogue",
-    "name": "Rogue"
+    "slug": "investigator",
+    "name": "Следователь"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4898",
-  "source": "Player Core pg. 162",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/sense%20the%20unseen",
+  "source": "Основная книга игрока"
  },
  "feat-4899": {
-  "name": "Shared Prey",
-  "html": "<p>Hunting as a duo, you and your ally both single out your prey. When you use Hunt Prey and select only one prey, you can grant your Hunt Prey benefits and hunter’s edge to an ally in addition to gaining them yourself. The ally retains these benefits until you use Hunt Prey again.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4914\">Triple Threat</a></p>",
-  "prereqText": "Double Prey; Warden's Boon",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4894\">Double Prey</a>; <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4886\">Warden's Boon</a>",
+  "name": "Общая добыча",
+  "html": "Вы охотитесь с напарником, и каждый из вас выбирает себе добычу. Когда вы используете действие Охота на добычу и выбираете только одно существо в качестве своей добычи, вы можете не только сами получить преимущества Охоты на добычу и своё преимущество охотника, но и дать их своему союзнику. Союзник сохраняет полученные преимущества, пока вы снова не используете Охоту на добычу.",
+  "prereqText": "Вторая добыча; Дар заступника",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4894\" href=\"https://pf2.ru/feats/double prey\">Вторая добыча</a>; <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4886\" href=\"https://pf2.ru/feats/warden's boon\">Дар заступника</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4899",
-  "source": "Player Core pg. 162",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/shared%20prey",
+  "source": "Основная книга игрока"
  },
  "feat-4900": {
-  "name": "Stealthy Companion",
-  "html": "<p>You’ve trained your animal companion to blend in to its surroundings. Your animal companion gains the benefit of the Camouflage feat. If your companion is a specialized ambusher, its proficiency rank for Stealth increases to master (or legendary if it was already master).</p>",
-  "prereqText": "Animal Companion; Camouflage",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4708\">Animal Companion</a>; <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4887\">Camouflage</a>",
+  "name": "Скрытный зверь",
+  "html": "Вы научили верного зверя сливаться с окружающей местностью. Ваш верный зверь получает преимущества черты Камуфляж. Если ваш верный зверь со специализацией засадного бойца, его уровень умения в Скрытности повышается до мастерского (или до легендарного, если был мастерским).",
+  "prereqText": "Верный зверь; Камуфляж",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4708\" href=\"https://pf2.ru/feats/animal companion\">Верный зверь</a>; <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4887\" href=\"https://pf2.ru/feats/camouflage\">Камуфляж</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4900",
-  "source": "Player Core pg. 162",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/stealthy%20companion",
+  "source": "Основная книга игрока"
  },
  "feat-533": {
-  "name": "Targeting Shot",
-  "html": "<p>You carefully track your prey’s position and defenses, allowing you to follow up around obstacles that block your shot. Make a ranged weapon Strike against your hunted prey. You ignore the target’s concealed condition and all cover.</p>",
-  "prereqText": "Hunter's Aim",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=496\">Hunter's Aim</a>",
+  "name": "Прицельный выстрел",
+  "html": "Вы пристально следите за положением и действиями добычи и способны поразить её, несмотря на препятствия. Совершите по своей добыче Удар дистанционным оружием, игнорируя при этом плохую видимость и любое укрытие цели.",
+  "prereqText": "Охотничья меткость",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4867\" href=\"https://pf2.ru/feats/hunter's aim\">Охотничья меткость</a>",
   "fields": {},
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "press",
-    "name": "Press"
+    "name": "Напор"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=533",
-  "source": "Core Rulebook pg. 176",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/targeting%20shot",
+  "source": "Основная книга правил"
  },
  "feat-4901": {
-  "name": "Warden's Guidance",
-  "html": "<p>You convey your prey’s location to your allies with a series of careful words or gestures. As long as your hunted prey is observed by you, all your allies who roll failures and critical failures when Seeking it get a success instead. Your allies need to be able to see or hear you to gain this benefit. You have to be able to call out or make visible gestures for your allies to get this benefit.</p>",
+  "name": "Наставления заступника",
+  "html": "Вы можете раскрыть союзникам местоположение добычи устно или жестами. Если добыча видима для вас, все провалы и критические провалы союзников при её Поиске считаются успехами. Чтобы получить это преимущество, союзники должны вас видеть или слышать, а вы должны быть способны указать на местоположение добычи словом или жестом.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4901",
-  "source": "Player Core pg. 162",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/warden's%20guidance",
+  "source": "Основная книга игрока"
  },
  "feat-3904": {
-  "name": "Giant Slayer",
-  "html": "<p>Your well-placed blows can fell mighty giants. If you critically hit the same <a href=\"https://2e.aonprd.com/Traits.aspx?ID=79\">giant</a> twice on the same turn, the target must succeed at a Fortitude saving throw or die. Use your class DC for this saving throw.</p><p><b>Source</b> <a href=\"https://2e.aonprd.com/Sources.aspx?ID=151\">Kingmaker Companion Guide</a> pg. 23</p><p>Ekundayo eventually develops his own methods to pursue his favored enemies—giants. Once he gains the Magical Crafting feat at 4th level, he begins to craft specialized ammunition and runes for weapons. As long as his attitude toward the PCs is at least friendly, he shares these discoveries with them, unlocking the following ranger class feats and items as soon as his level equals the level of the feat or item.</p><p><b>Related Feats</b>: <a href=\"https://2e.aonprd.com/Feats.aspx?ID=3900\">Giant Hunter</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=3902\">Hamstringing Strike</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=3903\">Roll with It (Ranger)</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=3901\">The Harder They Fall (Ranger)</a></p>",
-  "prereqText": "Giant Hunter",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=3900\">Giant Hunter</a>",
+  "name": "Убийца великанов",
+  "html": "Ваши меткие удары способны повергнуть могучих <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/616\" href=\"https://pf2.ru/traits/giant\">великанов</a>. Если вы дважды за один ход нанесли критический удар одному и тому же великану, цель должна успешно пройти испытание Стойкости или умереть. В качестве СЛ испытания используйте СЛ вашего класса.",
+  "prereqText": "Охотник на великанов",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/3900\" href=\"https://pf2.ru/feats/giant hunter\">Охотник на великанов</a>",
   "fields": {},
-  "traits": [
-   {
-    "slug": "rare",
-    "name": "Rare"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3904",
-  "source": "Kingmaker Companion Guide pg. 24",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "traits": [],
+  "url": "https://pf2.ru/feats/giant%20slayer",
+  "source": "Руководство по спутникам (Kingmaker)."
  },
  "feat-4902": {
-  "name": "Greater Distracting Shot",
-  "html": "<p>Even a single missile can throw off your enemy’s balance, and more powerful attacks leave it flustered for longer. If you hit your hunted prey with a ranged weapon, it’s off-guard until the start of your next turn. If you critically hit your prey or hit it twice on the same turn with a ranged weapon, it’s off-guard until the end of your next turn instead.</p>",
-  "prereqText": "Distracting Shot",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4893\">Distracting Shot</a>",
+  "name": "Улучшенный отвлекающий выстрел",
+  "html": "Даже одна ваша стрела выбивает противника из колеи, а более мощные атаки отвлекают его надолго. Если вы успешно попадёте по добыче атакой дистанционным оружием, она становится застигнутой врасплох до начала вашего следующего хода. При критическом успехе такой атаки по добыче или если вы дважды за ход попадёте по ней дистанционным оружием, она вместо этого становится застигнутой врасплох до конца вашего следующего хода.",
+  "prereqText": "Отвлекающий выстрел",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4893\" href=\"https://pf2.ru/feats/distracting shot\">Отвлекающий выстрел</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4902",
-  "source": "Player Core pg. 162",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/greater%20distracting%20shot",
+  "source": "Основная книга игрока"
  },
  "feat-4903": {
-  "name": "Improved Twin Riposte (Ranger)",
-  "html": "<p>At the start of each of your turns, you gain an additional reaction that you can use only to perform a Twin Riposte. You can use Twin Riposte even if you aren't benefiting from Twin Parry (though you must be wielding two melee weapons, one in each hand).</p>",
-  "prereqText": "Twin Riposte",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4831\">Twin Riposte</a>",
+  "name": "Улучшенная парная контратака (следопыт)",
+  "html": "Вы можете совершать Парную контратаку, даже если у вас нет преимущества Парного парирования. В начале каждого своего хода вы получаете дополнительное ответное действие, которое можете использовать только для Парной контратаки.",
+  "prereqText": "Парная контратака",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4831\" href=\"https://pf2.ru/feats/twin riposte\">Парная контратака</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4903",
-  "source": "Player Core pg. 162",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/improved%20twin%20riposte%20(ranger)",
+  "source": "Основная книга игрока"
  },
  "feat-4904": {
-  "name": "Legendary Monster Hunter",
-  "html": "<p>Your knowledge of monsters is so incredible that it reveals glaring flaws in your prey. Your bonus from Monster Hunter (and the bonus from Monster Warden if you have it) increases from +1 to +2 for you and any allies who benefit.</p>",
-  "prereqText": "Legendary in Nature; Master Monster Hunter",
-  "prereqHtml": "Legendary in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=10\">Nature</a>; <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4889\">Master Monster Hunter</a>",
+  "name": "Легендарный охотник на чудовищ",
+  "html": "Вы знаете о чудовищах так много, что видите зияющие бреши в защите добычи.<br>\nБонус черты Охотник на чудовищ (а также черты Защитник от чудовищ, если она у вас есть) увеличивается с +1 до +2 как для вас, так и для тех союзников, которые его получают.",
+  "prereqText": "Легендарная Природа; Мастер охоты на чудовищ",
+  "prereqHtml": "Легендарная Природа; <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4889\" href=\"https://pf2.ru/feats/master monster hunter\">Мастер охоты на чудовищ</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4904",
-  "source": "Player Core pg. 162",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/legendary%20monster%20hunter",
+  "source": "Основная книга игрока"
  },
  "feat-4905": {
-  "name": "Specialized Companion (Ranger)",
-  "html": "<p>Your animal companion continues to grow in power and ability, and it is now cunning enough to become specialized. Your animal companion gains one <a href=\"https://2e.aonprd.com/Companions.aspx?Type=Specialized\">specialization</a> of your choice.</p><p><b>Special</b> You can select this feat up to three times. Each time, add a different specialization to your companion.</p>",
-  "prereqText": "Incredible Companion (Ranger)",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4888\">Incredible Companion (Ranger)</a>",
+  "name": "Специализированный зверь (следопыт)",
+  "html": "Ваш верный зверь продолжает развиваться. Ваш верный зверь получает одну выбранную вами специализацию.<br>\n<b>Примечание:</b> вы можете взять эту черту до трёх раз, каждый раз выбирая верному зверю новую специализацию.",
+  "prereqText": "Невероятный зверь",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4888\" href=\"https://pf2.ru/feats/incredible companion (ranger)\">Невероятный зверь</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4905",
-  "source": "Player Core pg. 162",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/specialized%20companion%20(ranger)",
+  "source": "Основная книга игрока"
  },
  "feat-539": {
-  "name": "Ubiquitous Snares",
-  "html": "<p>You can prepare a seemingly impossible number of snares in advance, and you’re ready to spring them on unsuspecting foes. Double the number of prepared snares from Snare Specialist.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=1779\">Impossible Snares</a></p>",
-  "prereqText": "Snare Specialist",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=506\">Snare Specialist</a>",
+  "name": "Бесчисленные западни",
+  "html": "Вы можете заранее подготовить совсем невероятное количество западнёй. Число западнёй, которые вы подготавливаете с помощью черты Специалист по западням, удваивается.",
+  "prereqText": "Специалист по западням",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/506\" href=\"https://pf2.ru/feats/snare specialist\">Специалист по западням</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=539",
-  "source": "Core Rulebook pg. 177",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/ubiquitous%20snares",
+  "source": "Основная книга правил"
  },
  "feat-4906": {
-  "name": "Warden’s Reload",
-  "html": "<p>Your mastery of magic and weapons like the crossbow allow you to wield both with equal ease. Interact to reload a weapon you are currently wielding.</p>",
+  "name": "Перезарядка заступника",
+  "html": "Вы умело овладели магией и оружием вроде арбалетов, применяя их с равным мастерством.<br>\nСовершите Взаимодействие для перезарядки оружия, которое сейчас используете.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "Your last action or activity this turn was to cast a warden spell",
-   "Frequency": "once per round"
+   "Частота": "1 в раунд",
+   "Требования": "вашим последним действием или занятием в этот ход было сотворение заклинания заступника"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4906",
-  "source": "Player Core pg. 163",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/warden%E2%80%99s%20reload",
+  "source": "Основная книга игрока"
  },
  "feat-4907": {
-  "name": "Impossible Flurry",
-  "html": "<p>You forgo precision to attack at an impossible speed. Make three melee Strikes with each of the required weapons. Your first attack with each weapon takes the multiple attack penalty as though you had already made one attack this turn. All of the remaining Strikes take the maximum multiple attack penalty.</p>",
+  "name": "Невероятный шквал",
+  "html": "Вы атакуете с невероятной скоростью, пренебрегая точностью. Совершите по три Удара в ближнем бою каждым требуемым оружием. Штраф за последовательные атаки для первой атаки каждым оружием такой, как если бы вы уже совершили одну атаку в этот ход. Все прочие Удары совершаются с максимальным штрафом за последовательные атаки.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding two melee weapons, each in a different hand"
+   "Требования": "вы используете два оружия ближнего боя, каждое в отдельной руке"
   },
   "traits": [
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4907",
-  "source": "Player Core pg. 163",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/impossible%20flurry",
+  "source": "Основная книга игрока"
  },
  "feat-4854": {
-  "name": "Impossible Volley",
-  "html": "<p>You fire a volley at all foes in an area. Make one Strike with a –2 penalty against each enemy within a 10-foot-radius burst centered at or beyond your weapon’s volley range. Roll the damage only once for all targets.</p><p>Each attack counts toward your multiple attack penalty, but do not increase your penalty until you have made all your attacks.</p>",
+  "name": "Невероятный залп",
+  "html": "Вы поражаете залпом всех врагов в области. Совершите один Удар со штрафом -2 по каждому противнику в области взрыва радиусом 10 футов с центром на залповой дистанции вашего оружия или за её пределами. Совершите один бросок урона для всех целей. Каждая атака учитывается при определении штрафа за последовательные атаки, но его значение не увеличивается, пока вы не совершите все атаки.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding a ranged weapon with the volley trait and reload 0"
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/249\" href=\"https://pf2.ru/archetypes/eldritch archer\">Мистический лучник</a>",
+   "Требования": "вы используете дистанционное оружие с дескриптором «залповое» и перезарядкой 0"
   },
   "traits": [
    {
     "slug": "fighter",
-    "name": "Fighter"
+    "name": "Воин"
    },
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4854",
-  "source": "Player Core pg. 150",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/impossible%20volley",
+  "source": "Основная книга игрока"
  },
  "feat-4908": {
-  "name": "Manifold Edge",
-  "html": "<p>You’ve learned to leverage every possible edge. When you use Hunt Prey, you can gain a different hunter’s edge benefit instead of the one you selected at 1st level. If you do, you don’t gain the additional benefit from masterful hunter.</p>",
-  "prereqText": "hunter's edge, masterful hunter",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=9\">hunter's edge, masterful hunter</a>",
+  "name": "Дополнительное преимущество",
+  "html": "Вам ведомы все возможные преимущества, которые можно получить против врагов. Когда вы используете Охоту на добычу, вы можете получить не выбранное на 1 уровне преимущество охотника, а любое другое. Если вы решите так поступить, то не получаете дополнительных преимуществ охотничьего мастерства.",
+  "prereqText": "преимущество охотника, охотничье мастерство",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/36\" href=\"https://pf2.ru/classes/ranger?tab=details\">преимущество охотника, охотничье мастерство</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4908",
-  "source": "Player Core pg. 163",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/manifold%20edge",
+  "source": "Основная книга игрока"
  },
  "feat-4909": {
-  "name": "Masterful Companion",
-  "html": "<p>Your animal companion shares your incredible hunting skills, allowing it to take down your shared prey with ease. When you Hunt Prey, your animal companion gains the masterful hunter benefit associated with your hunter’s edge, rather than just your original hunter’s edge benefit.</p>",
-  "prereqText": "masterful hunter; Animal Companion",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=9\">masterful hunter</a>; <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4708\">Animal Companion</a>",
+  "name": "Охотничье мастерство зверя",
+  "html": "Ваш верный зверь разделяет ваши охотничьи навыки и с лёгкостью расправляется с добычей. Когда вы используете Охоту на добычу, ваш верный зверь дополнительно получает преимущество охотничьего мастерства для вашего преимущества охотника, а не только ваше преимущество охотника.",
+  "prereqText": "охотничье мастерство; Верный зверь",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/36\" href=\"https://pf2.ru/classes/ranger?tab=details\">охотничье мастерство</a>; <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4708\" href=\"https://pf2.ru/feats/animal companion\">Верный зверь</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4909",
-  "source": "Player Core pg. 163",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/masterful%20companion",
+  "source": "Основная книга игрока"
  },
  "feat-4910": {
-  "name": "Perfect Shot",
-  "html": "<p>After watching the motions of combat with incredible intensity and precision, you fire at your prey at the perfect moment to deliver maximum pain. Make a ranged Strike with the required weapon against your hunted prey. If you hit, the Strike deals maximum damage. After the Strike, your turn ends.</p>",
+  "name": "Идеальный выстрел",
+  "html": "Вы крайне внимательно следите за ходом боя и в подходящий момент стреляете, целясь в самое слабое место цели. Совершите по своей добыче дистанционный Удар требуемым оружием. При попадании Удар наносит максимальный урон. После этого Удара ваш ход завершается.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding a loaded ranged weapon with reload 1 or more, and you have not reloaded your weapon since your last turn"
+   "Требования": "вы используете заряженное дистанционное оружие с перезарядкой 1 или более и не перезаряжали его с последнего хода"
   },
   "traits": [
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4910",
-  "source": "Player Core pg. 163",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/perfect%20shot",
+  "source": "Основная книга игрока"
  },
  "feat-4911": {
-  "name": "Shadow Hunter",
-  "html": "<p>You blend in to your surroundings so well that others have trouble telling you apart from the terrain. While in natural terrain, you’re always concealed from all foes if you choose to be, except for your hunted prey</p>",
-  "prereqText": "Camouflage",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4887\">Camouflage</a>",
+  "name": "Замаскированный охотник",
+  "html": "Вы настолько хорошо сливаетесь с местностью, что вас практически невозможно заметить. Пока вы в природной местности, вы всегда считаетесь плохо видимым для всех противников (если хотите), кроме своей добычи.",
+  "prereqText": "Камуфляж",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4887\" href=\"https://pf2.ru/feats/camouflage\">Камуфляж</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4911",
-  "source": "Player Core pg. 163",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/shadow%20hunter",
+  "source": "Основная книга игрока"
  },
  "feat-1778": {
-  "name": "Accurate Flurry",
-  "html": "<p>You refine the precision of your unbelievable storm of blows. When you perform an <a href=\"https://2e.aonprd.com/Feats.aspx?ID=540\">Impossible Flurry</a>, your first attack with each weapon instead takes the multiple attack penalty as though you had already made one attack this turn. All subsequent attacks take the maximum multiple attack penalty, as though you had already made two or more attacks this turn.</p>",
-  "prereqText": "Impossible Flurry",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=540\">Impossible Flurry</a>",
+  "name": "Точный шквал",
+  "html": "Ваш невероятный шквал ударов становится точнее. <br>\nКогда вы используете <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4907\" href=\"https://pf2.ru/feats/impossible flurry\">Невероятный шквал</a>, считайте, что ваши первые атаки каждым оружием получают штраф за последовательные атаки так, как если бы вы уже один раз атаковали в этот ход. <br>\nВсе последующие атаки совершаются с максимальным штрафом за последовательные атаки, как если бы вы уже дважды атаковали в этот ход.",
+  "prereqText": "Невероятный шквал",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4907\" href=\"https://pf2.ru/feats/impossible flurry\">Невероятный шквал</a>",
   "fields": {
-   "Requirements": "You are wielding two melee weapons, each in a different hand."
+   "Требования": "вы используете два оружия ближнего"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=1778",
-  "source": "Advanced Player's Guide pg. 133",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/accurate%20flurry",
+  "source": "Руководство продвинутого игрока"
  },
  "feat-1779": {
-  "name": "Impossible Snares",
-  "html": "<p>You can create endless shorter-lived snares, protecting your lair or using them against foes. Once per minute, you can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=43\">Craft</a> one of the snares you've prepared for quick deployment without expending the prepared snare. Once deployed, such a snare lasts for 10 minutes before losing its effectiveness.</p>",
-  "prereqText": "Ubiquitous Snares",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=539\">Ubiquitous Snares</a>",
+  "name": "Невероятные западни",
+  "html": "Вы способны создать бесчисленное число западнёй для защиты или борьбы с врагами. <br>\nОдин раз в минуту вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2385\" href=\"https://pf2.ru/actions/craft\">создать</a> одну из западнёй, подготовленных для быстрой установки, не потратив её. Как только вы установите её, она существует 10 минут, а потом утрачивает эффективность.",
+  "prereqText": "Бесчисленные западни",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/539\" href=\"https://pf2.ru/feats/ubiquitous snares\">Бесчисленные западни</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=1779",
-  "source": "Advanced Player's Guide pg. 133",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/impossible%20snares",
+  "source": "Руководство продвинутого игрока"
  },
  "feat-4912": {
-  "name": "Legendary Shot",
-  "html": "<p>You focus on your hunted prey, perceiving angles, air resistance, and every variable that would affect your ranged attack. If you have master proficiency with your ranged weapon, you can ignore the penalty for attacking up to five range increments away when attacking your hunted prey.</p>",
-  "prereqText": "legendary in Perception; Far Shot",
-  "prereqHtml": "legendary in Perception; <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4873\">Far Shot</a>",
+  "name": "Легендарный стрелок",
+  "html": "Вы полностью сосредотачиваетесь на добыче, оценивая угол стрельбы, сопротивление воздуха и иные параметры, способные повлиять на вашу дистанционную атаку. Если вы умелы в своём дистанционном оружии на мастерском уровне, вы можете игнорировать штраф за дистанцию при атаке своей добычи в пределах пяти шагов дистанции.",
+  "prereqText": "легендарное Внимание; Дальний выстрел",
+  "prereqHtml": "легендарное Внимание; <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4873\" href=\"https://pf2.ru/feats/far shot\">Дальний выстрел</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4912",
-  "source": "Player Core pg. 163",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/legendary%20shot",
+  "source": "Основная книга игрока"
  },
  "feat-1245": {
   "name": "Mimic Protections",
@@ -1658,36 +1576,33 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-4913": {
-  "name": "To the Ends of the Earth",
-  "html": "<p>Your ability to track your prey has surpassed explanation, allowing you to trace your prey’s movements and predict its location with ease. When you use Hunt Prey on a creature within 100 feet, you can follow that creature’s movements, allowing you to know the creature’s exact location no matter how far away it becomes, as long as it remains your prey. You must be legendary in Nature to track your prey’s location across teleportation or planar travel. This feat gains the detection and primal traits if you’re legendary in Nature.</p>",
-  "prereqText": "Legendary in Survival",
-  "prereqHtml": "Legendary in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=16\">Survival</a>",
+  "name": "Хоть до края света",
+  "html": "Ваши способности выслеживания добычи поистине необъяснимы, вы можете отслеживать любые перемещения цели и с лёгкостью предсказывать её местоположение. Когда вы используете Охоту на добычу против существа в пределах 100 футов, вы можете следить за его перемещениями, что позволит вам знать его точное местоположение, как бы далеко оно ни оказалось, пока оно остаётся вашей добычей. Чтобы отследить местоположение добычи после телепортации или планарного путешествия, вы должны быть умелы в Природе на легендарном уровне. Эта черта получает дескрипторы «обнаружение» и «первобытный», если вы умелы в Природе на легендарном уровне.",
+  "prereqText": "Легендарное Выживание",
+  "prereqHtml": "Легендарное Выживание",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4913",
-  "source": "Player Core pg. 163",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/to%20the%20ends%20of%20the%20earth",
+  "source": "Основная книга игрока"
  },
  "feat-4914": {
-  "name": "Triple Threat",
-  "html": "<p>You can divide your attention three ways when hunting. When you use Hunt Prey, you can designate three creatures as prey, designate two creatures as prey and share the effect with one ally (as Shared Prey), or designate one creature as prey and share the effect with two allies.</p>",
-  "prereqText": "Shared Prey",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4899\">Shared Prey</a>",
+  "name": "Тройная угроза",
+  "html": "Вы можете следить сразу за тремя целями во время охоты. При использовании Охоты на добычу вы можете либо выбрать трёх существ в качестве добычи, либо выбрать двух существ в качестве добычи и разделить эффект с одним союзником (аналогично черте Общая добыча), либо выбрать одно существо в качестве добычи и разделить эффект с двумя союзниками.",
+  "prereqText": "Общая добыча",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4899\" href=\"https://pf2.ru/feats/shared prey\">Общая добыча</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4914",
-  "source": "Player Core pg. 163",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/triple%20threat",
+  "source": "Основная книга игрока"
  },
  "feat-4915": {
-  "name": "Ultimate Skirmisher",
-  "html": "<p>You are so skilled at navigating the wild, your movement is completely unaffected by terrain. You ignore the effects of all difficult terrain, greater difficult terrain, and hazardous terrain, and you don’t trigger traps and hazards that are triggered by moving into an area (such as trip wires and pressure plates), unless you want to.</p>",
-  "prereqText": "unimpeded journey",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=9\">unimpeded journey</a>",
+  "name": "Повсюду как дома",
+  "html": "Вы настолько хорошо ориентируетесь в дикой местности, что её особенности никак не влияют на вашу скорость. Вы игнорируете эффекты любой пересечённой местности, сильно пересечённой местности и опасной местности, а также не активируете ловушки и опасности, которые срабатывают при перемещении в определённую область (например, растяжки и нажимные плиты), если не хотите этого сделать.",
+  "prereqText": "на природе как дома",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/36\" href=\"https://pf2.ru/classes/ranger?tab=details\">на природе как дома</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4915",
-  "source": "Player Core pg. 163",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/ultimate%20skirmisher",
+  "source": "Основная книга игрока"
  }
 };

@@ -2,40 +2,36 @@
 (window.CLASS_TEXT = window.CLASS_TEXT || {})["pf2ru"] = {
  "root": {
   "name": "Жрец",
-  "html": "A divine spellcaster devoted to a deity: prepared divine spells, a divine font of healing or harming, and a doctrine — cloistered cleric, warpriest or battle creed. The doctrine, font and sanctification are chosen at 1st level (cards above the tree).<hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=33\">Deity</a></h4><p>As a cleric, you are a mortal servitor of a deity you revere above all others. The most common <a href=\"https://2e.aonprd.com/Deities.aspx\">deities</a> in Pathfinder have edicts, areas of concern, and the benefits you get for being a cleric of that deity. Your deity grants you the trained proficiency rank in one skill and with the deity's favored weapon. If the favored weapon is uncommon, you also get access to that weapon. Your deity also adds spells to your spell list. You can prepare these just like you can any spell on the divine spell list once you can prepare spells of their rank as a cleric. Any of these spells that aren't normally on the divine list are still divine spells if you prepare them this way.</p><p>Depending on your deity, their sanctification can make you holy or unholy. This gives you the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=517\">holy</a> or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=521\">unholy</a> trait, which commits you to one side of a struggle over the souls of the planes and may be referenced in other abilities. If you “can be” holy or unholy according to your deity, you make that choice, and if you “must be” holy or unholy you gain the trait automatically. If you gain the opposing trait in some way, you lose the previous trait until you complete an <a href=\"https://2e.aonprd.com/Rituals.aspx?ID=2\"><i>atone</i></a> ritual.</p><p>Acts fundamentally opposed to your deity's ideals are anathema to your faith. Learning or casting spells, committing acts, and using items that are anathema to your deity remove you from your deity's good graces.</p><p>Casting spells with the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=521\">unholy</a> trait is almost always anathema to deities who don't allow unholy sanctification, and casting <a href=\"https://2e.aonprd.com/Traits.aspx?ID=517\">holy</a> spells is likewise anathema to those who don't allow holy sanctification. Similarly, casting spells that are anathema to the tenets or goals of your faith could interfere with your connection to your deity. For example, casting a spell to create <a href=\"https://2e.aonprd.com/Traits.aspx?ID=160\">undead</a> would be anathema to <a href=\"https://2e.aonprd.com/Deities.aspx?ID=14\">Pharasma</a>, the goddess of death. Many actions that are anathema don't appear in any deity's formal list. For borderline cases, you and your GM determine which acts are anathema.</p><p>If you perform enough acts that are anathema to your deity, you lose the magical abilities that come from your connection to your deity. The class features that you lose are determined by the GM, but they likely include your divine font and all cleric spellcasting. These abilities can be regained only if you repent by conducting an <a href=\"https://2e.aonprd.com/Rituals.aspx?ID=2\"><i>atone</i></a> ritual.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=33\">Cleric Spellcasting</a></h4><p>Your deity bestows on you the power to cast divine spells. You are a spellcaster, and you can cast spells of the divine tradition using the <a href=\"https://2e.aonprd.com/Actions.aspx?ID=72\">Cast a Spell</a> activity. As a cleric, your chants generally invoke your deity and their powerful servants by name or title, while your gestures are followed by sacred symbols or other representations of your deity</p><p>At 1st level, you can prepare two 1st-rank spells and five cantrips each morning from the common spells on the <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=2\">divine</a> spell list or from other divine spells to which you gain access and learn via <a href=\"https://2e.aonprd.com/Actions.aspx?ID=25\">Learn a Spell</a>. Prepared spells remain available to you until you cast them or until you prepare your spells again. The number of spells you can prepare each day is called your spell slots.</p><p>As you increase in level as a cleric, the number of spells you can prepare each day increases, as does the highest rank of spell you can cast, as shown in Cleric Spells per Day table above.</p><p>Some of your spells require you to attempt a spell attack to see how effective they are or for your enemies to roll against your spell DC (typically by attempting a saving throw). Since your key attribute is Wisdom, your spell attack modifier and spell DC use your Wisdom modifier.</p><p>When you get spell slots of 2nd rank and higher, you can fill those slots with stronger versions of lower-rank spells. This increases the spell's rank, heightening it to match the spell slot. Many spells have specific improvements when they are heightened to certain ranks.</p><p>Some of your spells are cantrips. A cantrip is a special type of spell that doesn't use spell slots. You can cast a cantrip at will, any number of times per day. A cantrip is always automatically heightened to half your level rounded up—this is usually equal to the highest rank of cleric spell slot you have. For example, as a 1st-level cleric, your cantrips are 1st-rank spells, and as a 5th-level cleric, your cantrips are 3rd-rank spells.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=33\">Resolute Faith</a></h4><p>Belief provides a bulwark against insidious thoughts. Your proficiency rank for Will saves increases to master. When you roll a success at a Will save, you get a critical success instead.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=33\">Divine Defense</a></h4><p>Your training and your deity protect you from harm. Your proficiency rank in unarmored defense increases to expert.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=33\">Miraculous Spell</a></h4><p>You're exalted by your deity and gain truly incredible spells. You gain a single 10th-rank spell slot and can prepare a spell in that slot using cleric spellcasting. Unlike with other spell slots, you can't use 10-rank slots with abilities that give you more spell slots or that let you cast spells without expending spell slots. You don't gain more 10th-rank spells as you level up, but you can take the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=309\">Maker of Miracles</a> feat to gain a second slot.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=33",
-  "note": "Описание есть только в оригинале Archives of Nethys."
+  "html": "<h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/cleric\">Божество</a></h4>Жрец — смертный служитель божества, которого почитает превыше всех остальных. Самые известные божества мира Pathfinder, а также их наказы, области интересов и преимущества, которые получают их последователи, перечислены на страницах божеств. Ваше божество даёт вам изученный уровень умения в одном из навыков и своём любимом оружии. В случае если это необычное оружие, вы получаете к нему доступ.\n<br>\nКроме этого, ваше божество добавляет заклинания в ваш список заклинаний. Вы можете подготавливать эти заклинания точно так же, как и другие заклинания из списка сакральных заклинаний, как только получите возможность подготавливать заклинания жреца соответствующего круга. Некоторые из этих заклинаний отсутствуют в списке сакральных заклинаний, но будут считаться сакральными заклинаниями, если вы подготовите их таким образом.\n<p><strong>Табу</strong></p>\nДеяния, идущие вразрез с идеалами вашего божества, считаются нарушением табу вашей религии. Если вы изучаете или творите запретные заклинания, а также совершаете богопротивные деяния и используете запрещённые предметы, вы впадаете в немилость божества.\n<br>\nСотворение заклинаний с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/521\" href=\"https://pf2.ru/traits/unholy\">«нечестивый»</a> — почти всегда табу для жрецов богов, которые не позволяют брать дескриптор «нечестивый», а сотворение заклинаний с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/517\" href=\"https://pf2.ru/traits/holy\">«священный»</a> — табу для жрецов богов, которые не позволяют брать дескриптор «священный». Сотворение заклинаний, являющихся табу для вашего божества или целей вашей веры, — прямая дорога к его немилости. Например, сотворение заклинания для создания <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/722\" href=\"https://pf2.ru/traits/undead\">нежити</a> — табу для <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/290\" href=\"https://pf2.ru/deities/pharasma\">Фаразмы</a>, богини смерти. В случае спорных ситуаций проконсультируйтесь с ведущим, чтобы вместе определить, что именно считать нарушением табу (подобные действия могут быть не ограничены формальным списком).\n<br>\nЕсли вы совершите достаточно нарушающих табу деяний, вы потеряете все магические способности, полученные благодаря связи с вашим божеством. Ведущий также решит, каких классовых особенностей вы лишитесь, но в их число, скорее всего, попадут божественный источник и заклинания жреца. Эти способности можно вернуть, лишь если вы продемонстрируете своё раскаяние, совершив ритуал <a class=\"item-link quicklink link--popup item-link--ritual\" data-key=\"ritual/108\" href=\"https://pf2.ru/rituals/atone\">покаяния</a>.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/cleric\">Заклинания жреца</a></h4>Божество дарует вам заклинания. Вы заклинатель и можете творить заклинания сакральной традиции, используя занятие <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">Сотворение заклинания</a> (см. «Сотворение заклинаний»). При сотворении заклинаний как жрец ваши слова силы с помощью имён или титулов взывают к вашему божеству или его могущественным служителям, а жесты связаны с сакральными символами или иными проявлениями божества. На 1 уровне вы каждое утро можете подготовить два заклинания 1 круга и 5 фокусов. Выбирайте их из числа обычных заклинаний из списка сакральных заклинаний либо из числа иных сакральных заклинаний, к которым у вас есть доступ и которые вы изучили с помощью <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2366\" href=\"https://pf2.ru/actions/learn a spell\">Изучения заклинания</a>. Подготовленные заклинания остаются доступны, пока вы их не сотворите либо пока не будете снова подготавливать заклинания. Количество заклинаний, которые вы можете подготовить в день, называется вашими ячейками заклинаний.\n<br>\nПо мере роста жреца в уровне количество заклинаний, которые вы можете подготовить в день, будет увеличиваться, максимальный круг доступных для сотворения заклинаний также будет расти (см. таблицу выше).\n<br>\nДля определения эффективности некоторых заклинаний может потребоваться проверка атаки заклинанием или бросок врага против вашей СЛ заклинаний (как правило, испытание). Вашей ключевой характеристикой служит Мудрость, поэтому именно её модификатор используется для проверок атаки заклинанием и СЛ заклинаний.\n<p><strong>Повышение заклинаний</strong></p>\nКогда вы получите ячейки заклинаний 2 круга и выше, вы можете занять их усиленными версиями заклинаний низких кругов. При этом круг заклинания повышается до круга ячейки. Эффект многих заклинаний усиливается при повышении до определённого круга.\n<p><strong>Фокусы</strong></p>\nФокусы — заклинания особого типа, не использующие ячейки заклинаний. Фокусы можно применять неограниченно, любое количество раз в день. Фокус всегда автоматически повышается до значения круга, равного половине вашего уровня (с округлением вверх), — как правило, это максимально доступный вам круг ячейки заклинания жреца. Так, фокусы жреца 1 уровня будут заклинаниями 1 круга, а фокусы жреца 5 уровня — заклинаниями 3 круга.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/cleric\">Непоколебимость</a></h4>Вера надёжно оберегает вас от дурных мыслей. Ваш уровень умения в испытаниях Воли повышается до мастерского. Когда вы получаете успех в испытании Воли, он считается для вас критическим успехом.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/cleric\">Божественная защита</a></h4>Ваши умения и божественное провидение защищают вас от ран. Ваш уровень умения для защиты без брони повышается до экспертного.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/cleric\">Чудесное заклинание</a></h4>Ваше божество наградило вас, даровав поистине невероятные заклинания. Вы получаете одну ячейку 10 круга, в которой можете подготовить заклинание как заклинание жреца. Вы не можете использовать ячейки 10 круга в сочетании со способностями, дающими дополнительные ячейки заклинаний или позволяющими творить заклинания без затрат ячеек. Повышая уровень, вы не получаете дополнительных ячеек 10 круга, но можете взять черту <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4706\" href=\"https://pf2.ru/feats/maker of miracles\">Жрец-чудотворец</a>, чтобы получить вторую такую ячейку.\n        </div>\n      </div>\n      <div class=\"non-print\">\n      </div>\n    </div>\n    <div class=\"tab-content\"",
+  "url": "https://2e.aonprd.com/Classes.aspx?ID=33"
  },
  "group-doctrine": {
   "name": "Доктрина",
-  "html": "<p>Even among followers of the same deity, approaches vary. At 1st level, you select cloistered cleric or warpriest and gain the benefits of its first doctrine. At 3rd level and every four levels thereafter, you gain another benefit from your doctrine.</p><p>Doctrines can be found <a href=\"https://2e.aonprd.com/Doctrines.aspx\">here</a>.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=33"
+  "html": "Последователи одного и того же божества могут почитать его по-разному. На 1 уровне вы выбираете доктрину (жрец-затворник или капеллан) и получаете преимущества первой доктрины. Каждая из доктрин даёт вам дополнительные преимущества на 3 уровне и каждые 4 уровня после этого.",
+  "url": "https://pf2.ru/classes/cleric"
  },
  "doctrine-battle-creed": {
-  "name": "Battle Creed",
-  "html": "<p>The doctrine can only be selected by <a href=\"https://2e.aonprd.com/Archetypes.aspx?ID=304\">battle harbingers</a>.</p><p>You've undergone a special training to focus your body toward combat. While you still adhere to the teachings of your faith, you also know that you serve as an instrument of your church. More so than any warpriest, the physical rigors that come with battle are key to your training. You've dedicated yourself to the battle creed, a specific approach that puts combat prowess first, even at the expense of a cleric's typical spellcasting and restorative abilities. Defeating one's enemies is more important than healing an ally in the heat of battle; the time for healing comes after. As you abide by the battle creed, your physical and martial capabilities grow stronger. You must select <a href=\"https://2e.aonprd.com/Feats.aspx?ID=7505\">Battle Harbinger Dedication</a> as your 2nd-level class feat.</p><p><b>Prerequisites</b>: You must be a <a href=\"https://2e.aonprd.com/Classes.aspx?ID=33\">cleric</a>.</p><p>You don't gain the Resolute Faith class feature.</p><p>You don't gain the Miraculous Spell class feature.</p><p><b>Spellcasting Adjustment:</b> Your spellcasting capabilities are more restricted. At 1st level, you can prepare one 1st-rank spell and five cantrips. As you increase in level, your number of spell slots and the highest rank of spells you can cast from spell slots increases, shown in Battle Harbinger Spells per Day. Because of your focus on your physical training at the expense of magical aptitude, you have no more than two spell slots of your highest rank and, if you can cast 2nd-rank spells or higher, two spell slots of 1 rank lower than your highest spell rank. For anything that requires the ability to cast spells of a certain rank that's lower than the highest slots you have, you still qualify even if you no longer have spell slots at those ranks.</p><p><b>Divine Font Adjustment:</b> Instead of preparing heal or harm spells with your divine font, you instead gain the battle font, which allows you to prepare battle aura spells. You gain 4 additional spell slots each day at your highest rank of cleric spell slots. You can prepare only <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1447\"><i>bane</i></a> or <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1451\"><i>bless</i></a> in these slots. Any feats and effects that refer to a battle aura refers to these spells, regardless of whether they were cast with your standard spell slots or your divine font spell slots. At 5th level, the number of additional slots increases to 5, and at 15th level, the total number of additional slots increases to 6. Your battle auras use your class DC instead of your spell DC.</p><p><b>Doctrine Adjustment:</b> Instead of choosing a doctrine, you follow the battle creed. At 1st level, you gain the benefits of the initial creed. You gain additional benefits from your creed at the listed levels.</p><p><b>Initial Creed (1st):</b>You're trained in light and medium armor, and you have expert proficiency in Fortitude saves. You're trained in martial weapons. If your deity's favored weapon is a simple weapon or an unarmed attack, you gain the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4642\">Deadly Simplicity</a> cleric feat. At 13th level when you gain the Divine Defense class feature, you also gain expert proficiency in light and medium armor. <b>Lesser Creed (5th):</b> You gain expert proficiency with your deity's favored weapon, martial weapons, simple weapons, and unarmed attacks. When you critically succeed at an attack roll using your deity's favored weapon, you apply the weapon's <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2203\">critical specialization</a> effect. Your proficiency rank for your class DC increases to expert. <b>Moderate Creed (9th):</b> You gain <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5832\">Reactive Strike</a> as a cleric feat. <b>Greater Creed (11th):</b> Your proficiency ranks for the spell attack modifier and spell DC statistics increase to expert. <b>Major Creed (13th):</b>You gain master proficiency with your deity's favored weapon. Your proficiency rank for Fortitude saves increases to master. When you roll a success on a Fortitude save, you get a critical success instead. <b>True Creed (15th):</b>Your proficiency rank for your class DC increases to master. Your proficiency rank for Will saves increases to master. <b>Final Creed (19th):</b>Your proficiency ranks for light and medium armor, as well as for unarmed defense, increase to master. Your proficiency rank for your class DC increases to legendary.</p><ul><li><b>First Doctrine (1st)</b></li><li><b>Second Doctrine (3rd)</b></li><li><b>Third Doctrine (7th)</b></li><li><b>Fourth Doctrine (11th)</b></li><li><b>Fifth Doctrine (15th)</b></li><li><b>Final Doctrine (19th)</b></li></ul>",
-  "url": "https://2e.aonprd.com/Doctrines.aspx?ID=6",
-  "source": "Divine Mysteries",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Вероучение битвы",
+  "html": "Эта доктрина может быть взята <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/304\" href=\"https://pf2.ru/archetypes/battle harbinger\">Предвестником битвы</a>.<br>\nВы прошли специальную тренировку, чтобы подготовить свое тело к бою. Хотя вы по-прежнему придерживаетесь учения своей веры, вы также знаете, что служите инструментом своей церкви. Физические нагрузки, сопутствующие сражениям, являются ключом к вашей подготовке в большей степени, чем у любого Капеллана. Вы посвятили себя Вероучению битвы — специфическому подходу, который ставит боевое мастерство на первое место, даже в ущерб типичным магическим и целительным способностям жреца. Победить своих врагов важнее, чем исцелить союзника в пылу битвы; время для исцеления придёт позже. По мере того как вы придерживаетесь Вероучения битвы, ваши физические и боевые способности становятся всё сильнее. Вы должны выбрать <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7505\" href=\"https://pf2.ru/feats/battle harbinger dedication\">Посвящение в предвестники битвы</a> как классовую черту 2 уровня. <br>\n<b>Критерии:</b> вы должны быть <a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/33\" href=\"https://pf2.ru/classes/cleric?tab=details\">жрецом</a>. <br>\nВы не получаете классовую особенность Непоколебимость. <br>\nВы не получаете классовую особенность Чудесное заклинание. <br>\n<b>Изменения заклинаний:</b> ваши магические способности более ограничены. На 1 уровне вы можете подготовить одно заклинание 1 круга и пять фокусов. По мере того как вы повышаете свой уровень, увеличивается количество ячеек для заклинаний и самый высокий доступный круг заклинаний, которые вы можете использовать из ячеек для заклинаний, как указано в таблице Заклинания Предвестника битвы в день. Из-за того что вы сосредоточены на своей физической подготовке в ущерб магическим способностям, у вас есть не более двух ячеек для заклинаний самого высокого круга, а если вы можете использовать заклинания 2 круга или выше, то, дополнительно, только две ячейки для заклинаний на 1 круг ниже вашего самого высокого круга. Для всего, что требует умения произносить заклинания определённого круга, который ниже самого высокого из имеющихся у вас кругов, вы по-прежнему можете их использовать, даже если у вас больше нет ячеек для заклинаний этих кругов.<br>\n<b>Изменения Божественного источника:</b> вместо того чтобы готовить заклинания <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1554\" href=\"https://pf2.ru/spells/heal\">излечения</a> или <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1552\" href=\"https://pf2.ru/spells/harm\">повреждения</a> с помощью Божественного источника, вы получаете Боевой источник, который позволяет вам готовить заклинания Боевой ауры. Каждый день вы получаете 4 дополнительных ячейки для заклинаний наивысшего круга среди заклинаний жреца. В этих ячейках вы можете готовить только <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1447\" href=\"https://pf2.ru/spells/bane\">отповедь</a> или <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1451\" href=\"https://pf2.ru/spells/bless\">благословение</a>. Любые умения и эффекты, относящиеся к Боевой ауре, распространяются на эти заклинания, независимо от того, были ли они применены вашими стандартными ячейками для заклинаний или ячейками для заклинаний Божественного источника. На 5 уровне количество дополнительных ячеек увеличивается до 5, а на 15 уровне общее количество дополнительных ячеек увеличивается до 6. Ваши Боевые ауры используют вашу классовую СЛ вместо СЛ ваших заклинаний.<br>\n<b>Изменения доктрины:</b> вместо того чтобы выбирать доктрину, вы следуете Вероучению битвы. На 1 уровне вы получаете преимущества Первоначального вероучения. На последующих уровнях вы получаете дополнительные преимущества от Вероучения битвы.<br>\n<b>Первоначальное вероучение (1 уровень):</b> У вас изучено владение лёгкой и средней бронёй, и вы являетесь экспертом Стойкости. У вас изучено владение особым оружием. Если любимое оружие вашего божества — простое оружие или безоружная атака, вы получаете черту жреца <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4642\" href=\"https://pf2.ru/feats/deadly simplicity\">Смертоносная простота</a>. На 13 уровне, когда вы получаете классовую особенность Божественная защита, вы также становитесь экспертом во владении лёгкой и средней бронёй.<br>\n<b>Малое вероучение (5 уровень):</b> вы получаете экспертное умение владения любимым оружием вашего божества, особым оружием, простым оружием и безоружной атакой. Когда вы добиваетесь критического успеха при проверке атаки с использованием любимого оружия вашего божества, вы применяете <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2203\" href=\"https://pf2.ru/rules/critical specialization?rule=2203\">критические эффекты</a> этого оружия. Уровень умения вашей классовой СЛ повышается до экспертного.<br>\n<b>Среднее вероучение (9 уровень):</b> вы получаете <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5832\" href=\"https://pf2.ru/feats/reactive strike\">Внеочередную атака</a> как черту жреца.<br>\n<b>Улучшенное вероучение (11 уровень):</b> ваш уровень умения атаки заклинаниями и СЛ заклинаний повышается до экспертного.<br>\n<b>Высшее вероучение (13 уровень):</b> ваш уровень умения владения любимым оружием вашего божества увеличивается до мастерского. Ваш уровень умения в испытаниях Стойкости увеличивается до мастерского. Когда вы получаете успех в испытании Стойкости, он считается для вас критическим успехом.<br>\n<b>Истинное вероучение (15 уровень):</b> ваш уровень умения классовой СЛ увеличивается до мастерского. Ваш уровень умения в испытаниях Воли увеличивается до мастерского.<br>\n<b>Последнее вероучение (19 уровень):</b> ваш уровень умения для лёгкой брони, средней брони и защиты без брони повышается до мастерского. Ваш уровень умения для классовой СЛ увеличивается до легендарного.\n<h3 class=\"h3-header\">Заклинания Предвестника битвы в день</h3>\n<table class=\"inner spells-per-day\">\n<tbody>\n<tr>\n<td><b>Уровень</b></td><td><b>Фокусы</b></td><td><b>1</b></td><td><b>2</b></td><td><b>3</b></td><td><b>4</b></td><td><b>5</b></td><td><b>6</b></td><td><b>7</b></td><td><b>8</b></td><td><b>9</b></td></tr>\n<tr>\n<td>1</td><td>5</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>\n<tr>\n<td>2</td><td>5</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>\n<tr>\n<td>3</td><td>5</td><td>2</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>\n<tr>\n<td>4</td><td>5</td><td>2</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>\n<tr>\n<td>5</td><td>5</td><td>—</td><td>2</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>\n<tr>\n<td>6</td><td>5</td><td>—</td><td>2</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>\n<tr>\n<td>7</td><td>5</td><td>—</td><td>—</td><td>2</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>\n<tr>\n<td>8</td><td>5</td><td>—</td><td>—</td><td>2</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>\n<tr>\n<td>9</td><td>5</td><td>—</td><td>—</td><td>—</td><td>2</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>\n<tr>\n<td>10</td><td>5</td><td>—</td><td>—</td><td>—</td><td>2</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>\n<tr>\n<td>11</td><td>5</td><td>—</td><td>—</td><td>—</td><td>—</td><td>2</td><td>2</td><td>—</td><td>—</td><td>—</td></tr>\n<tr>\n<td>12</td><td>5</td><td>—</td><td>—</td><td>—</td><td>—</td><td>2</td><td>2</td><td>—</td><td>—</td><td>—</td></tr>\n<tr>\n<td>13</td><td>5</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>2</td><td>2</td><td>—</td><td>—</td></tr>\n<tr>\n<td>14</td><td>5</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>2</td><td>2</td><td>—</td><td>—</td></tr>\n<tr>\n<td>15</td><td>5</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>2</td><td>2</td><td>—</td></tr>\n<tr>\n<td>16</td><td>5</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>2</td><td>2</td><td>—</td></tr>\n<tr>\n<td>17</td><td>5</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>2</td><td>2</td></tr>\n<tr>\n<td>18</td><td>5</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>2</td><td>2</td></tr>\n<tr>\n<td>19</td><td>5</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>2</td><td>2</td></tr>\n<tr>\n<td>20</td><td>5</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>2</td><td>2</td></tr>\n</tbody>\n</table>",
+  "url": "https://pf2.ruhttps://pf2.ru/clericdoctrines/battle%20creed",
+  "source": "Divine Mysteries"
  },
  "doctrine-cloistered-cleric": {
-  "name": "Cloistered Cleric",
-  "html": "<p>You are a cleric of the cloth, focusing on divine magic and your connection to your deity’s <a href=\"https://2e.aonprd.com/Domains.aspx\">domains</a>.</p><ul><li><b>First Doctrine (1st)</b> You gain the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4644\">Domain Initiate</a> cleric feat.</li><li><b>Second Doctrine (3rd)</b> Your proficiency rank for Fortitude saves increases to expert.</li><li><b>Third Doctrine (7th)</b> Your proficiency ranks for the spell</li></ul><p>attack modifier and spell DC statistics increase to expert.</p><ul><li><b>Fourth Doctrine (11th)</b> You gain expert proficiency with your deity's favored weapon, simple weapons, and unarmed attacks. When you critically succeed at an attack roll using your deity's favored weapon, you apply the weapon's <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2203\">critical specialization</a> effect; use your spell DC in place of your class DC.</li><li><b>Fifth Doctrine (15th)</b> Your proficiency ranks for the spell attack modifier and spell DC statistics increase to master.</li><li><b>Final Doctrine (19th)</b> Your proficiency ranks for the spell attack modifier and spell DC statistics increase to legendary.</li></ul>",
-  "url": "https://2e.aonprd.com/Doctrines.aspx?ID=4",
-  "source": "Player Core",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Жрец-затворник",
+  "html": "Вы посвятили себя изучению сакральной магии и укреплению  связи с доменами своего божества.\n<br>\n<b>Первая Доктрина (1 уровень):</b> вы получаете черту жреца <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4644\" href=\"https://pf2.ru/feats/domain initiate\">Начальное заклинание домена</a>.<br>\n<b>Вторая Доктрина (3 уровень):</b> ваш уровень умения в испытаниях  Стойкости повышается до экспертного.<br>\n<b>Третья Доктрина (7 уровень):</b> ваш уровень умения в атаке заклинанием и СЛ заклинаний повышается до экспертного.<br>\n<b>Четвёртая Доктрина (11 уровень):</b> ваш уровень умения для любимого оружия вашего божества, простого оружия и безоружных атак повышается до экспертного. Когда вы наносите критический удар любимым оружием вашего божества, вы применяете его <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2203\" href=\"https://pf2.ru/rules/critical specialization?rule=2203\">критический эффект</a>; вы можете использовать  вашу СЛ заклинаний вместо классовой СЛ.<br>\n<b>Пятая Доктрина (15 уровень):</b> ваш уровень умения в атаке заклинанием и СЛ заклинаний повышается до мастерского.<br>\n<b>Последняя Доктрина (19 уровень):</b> ваш уровень умения в атаке  заклинанием и СЛ заклинаний повышается до легендарного.",
+  "url": "https://pf2.ruhttps://pf2.ru/clericdoctrines/cloistered%20cleric",
+  "source": "Player Core"
  },
  "doctrine-warpriest": {
-  "name": "Warpriest",
-  "html": "<p>You have trained in the more militant doctrine of your church, focusing on both spells and battle.</p><ul><li><b>First Doctrine (1st)</b> You’re trained in light and medium armor, and you have expert proficiency in Fortitude saves. You gain the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5212\">Shield Block</a> general feat, a reaction to reduce damage with a shield. If your deity’s weapon is a simple weapon or an unarmed attack, you gain the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4642\">Deadly Simplicity</a> cleric feat. At 13th level, if you gain the divine defense class feature, you also gain expert proficiency in light and medium armor.</li><li><b>Second Doctrine (3rd)</b> You’re trained in martial weapons.</li><li><b>Third Doctrine (7th)</b> You gain expert proficiency with your deity's favored weapon, martial weapons, simple weapons, and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=199\">unarmed</a> attacks. When you critically succeed at an attack roll using your deity's favored weapon, you apply the weapon's <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2203\">critical specialization</a> effect; You can use your spell DC in place of your class DC.</li><li><b>Fourth Doctrine (11th)</b> Your proficiency ranks for the spell attack modifier and spell DC statistics increase to expert.</li><li><b>Fifth Doctrine (15th)</b> Your proficiency rank for Fortitude saves increases to master. When you roll a success at a Fortitude save, you get a critical success instead.</li><li><b>Final Doctrine (19th)</b> You gain master proficiency with your deity's favored weapon, spell attack modifier, and spell DC.</li></ul>",
-  "url": "https://2e.aonprd.com/Doctrines.aspx?ID=5",
-  "source": "Player Core",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Капеллан",
+  "html": "Учения вашей церкви уделяют больше внимания сражениям, поэтому вы изучаете не только заклинания, но и оружие.<br>\n<b>Первая Доктрина (1 уровень):</b> ваш уровень умения для  лёгкой и средней брони повышается до изученного, а ваш  уровень умения в испытаниях Стойкости — до экспертного.  Вы получаете общую черту <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5212\" href=\"https://pf2.ru/feats/shield block\">Блок щитом</a>, позволяющую  использовать ответное действие, чтобы принять часть  урона на щит. Если любимое оружие вашего божества —  простое (или безоружная атака), вы получаете черту жреца  <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4642\" href=\"https://pf2.ru/feats/deadly simplicity\">Смертоносная простота</a>. Если на 13 уровне вы  получите классовую особенность божественная защита, ваш  уровень умения для лёгкой и средней брони также повышается  до экспертного.\n<br>\n<b>Вторая Доктрина (3 уровень):</b> ваш уровень умения для особого оружия повышается до изученного.\n<br>\n<b>Третья Доктрина (7 уровень):</b> ваш уровень умения для любимого  оружия вашего божества, особого оружия, простого  оружия и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">безоружных</a> атак повышается до экспертного. Когда  вы наносите критический удар любимым оружием вашего божества,  вы применяете его <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2203\" href=\"https://pf2.ru/rules/critical specialization?rule=2203\">критический эффект</a>; вы можете использовать  вашу СЛ заклинаний вместо классовой СЛ.\n<br>\n<b>Четвёртая Доктрина (11 уровень):</b> ваш уровень умения в атаке заклинанием и СЛ заклинаний повышается до экспертного.\n<br>\n<b>Пятая Доктрина (15 уровень):</b> ваш уровень умения в испытаниях  Стойкости повышается до мастерского. Когда вы получаете  успех в испытании Стойкости, он считается для вас критическим  успехом.\n<br>\n<b>Последняя Доктрина (19 уровень):</b> ваш уровень умения для  любимого оружия вашего божества, а также в атаке заклинанием  и СЛ заклинаний повышается до мастерского.",
+  "url": "https://pf2.ruhttps://pf2.ru/clericdoctrines/warpriest",
+  "source": "Player Core"
  },
  "group-font": {
   "name": "Божественный источник",
-  "html": "<p>Through your deity's blessing, you gain additional spells that channel either the life force called vitality or its counterforce, the void. When you prepare your spells each day, you can prepare additional <a href=\"https://2e.aonprd.com/Spells.aspx?ID=148\"><i>heal</i></a> or <a href=\"https://2e.aonprd.com/Spells.aspx?ID=146\"><i>harm</i></a> spells, depending on your deity. The divine font spell your deity provides is listed in the Divine Font entry for your <a href=\"https://2e.aonprd.com/Deities.aspx\">deity</a>; if both are listed, you can choose between heal or harm. Once you choose, you can't change your choice short of divine intervention.</p><p><b>Healing Font</b>: You gain 4 additional spell slots each day at your highest rank of cleric spell slots. You can prepare only <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1554\"><i>heal</i></a> spells in these slots. At 5th level, the number of additional slots increases to 5, and at 15th level, the total number of additional slots increases to 6.</p><p><b>Harmful Font</b>: You gain 4 additional spell slots each day at your highest rank of cleric spell slots. You can prepare only <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1552\"><i>harm</i></a> spells in these slots. At 5th level, the number of additional slots increases to 5, and at 15th level, the total number of additional slots increases to 6.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=33"
+  "html": "Ваше божество благословляет вас, даруя дополнительные заклинания, проводящие либо энергию жизни, либо её противоположность — энергию пустоты. Во время ежедневной подготовки заклинаний вы можете подготовить дополнительные заклинания <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1554\" href=\"https://pf2.ru/spells/heal\">излечение</a> или <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1552\" href=\"https://pf2.ru/spells/harm\">повреждение</a>. Какое именно заклинание божественного источника вы можете подготавливать, указано в описании вашего божества; если в разделе «Божественный источник» указаны оба заклинания, вы можете выбрать одно из двух, но сделанный выбор можно будет изменить лишь посредством божественного вмешательства.\n<br>\n<b>Исцеляющий источник:</b> каждый день вы получаете 4 дополнительные ячейки заклинаний жреца самого высокого доступного вам круга. В этих ячейках вы можете подготовить только излечение. На 5 уровне число дополнительных ячеек повысится до 5, а на 15 уровне — до 6.\n<br>\n<b>Повреждающий источник:</b> каждый день вы получаете 4 дополнительные ячейки заклинаний жреца самого высокого доступного вам круга. В этих ячейках вы можете подготовить только повреждение. На 5 уровне число дополнительных ячеек повысится до 5, а на 15 уровне — до 6.",
+  "url": "https://pf2.ru/classes/cleric"
  },
  "font-healing": {
   "name": "Healing Font",
@@ -51,8 +47,8 @@
  },
  "group-sanct": {
   "name": "Освящение",
-  "html": "<p>Depending on your deity, their sanctification can make you holy or unholy. This gives you the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=517\">holy</a> or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=521\">unholy</a> trait, which commits you to one side of a struggle over the souls of the planes and may be referenced in other abilities. If you “can be” holy or unholy according to your deity, you make that choice, and if you “must be” holy or unholy you gain the trait automatically. If you gain the opposing trait in some way, you lose the previous trait until you complete an <a href=\"https://2e.aonprd.com/Rituals.aspx?ID=2\"><i>atone</i></a> ritual.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=33"
+  "html": "В зависимости от вашего божества, ниспосланное им освящение может сделать вас <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/517\" href=\"https://pf2.ru/traits/holy\">священным</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/521\" href=\"https://pf2.ru/traits/unholy\">нечестивым</a>, что дарует вам соответствующий дескриптор. Таким образом, вы становитесь привязаны к одной из сторон вечной борьбы за души, и это может быть отражено в других ваших способностях. Если божество позволяет выбрать быть священным или нечестивым, то вы вправе сделать этот выбор самостоятельно, а если же оно обязывает взять дескриптор, вы получаете его автоматически. Если вы каким-либо образом получите противоположный дескриптор, то теряете первый, пока не завершите ритуал <a class=\"item-link quicklink link--popup item-link--ritual\" data-key=\"ritual/108\" href=\"https://pf2.ru/rituals/atone\">покаяния</a>.",
+  "url": "https://pf2.ru/classes/cleric"
  },
  "sanct-holy": {
   "name": "Священный",
@@ -101,37 +97,36 @@
   "html": "Faith itself: false and splintered faiths, the mind of the devout, miracles and the avatar of a god."
  },
  "feat-4642": {
-  "name": "Deadly Simplicity",
-  "html": "<p>When you are wielding your deity’s favored weapon, increase the damage die size of that weapon by one step.</p><p>If your deity’s favored weapon is an unarmed attack (such as a fist, if you worship Irori) and its damage die is smaller than d6, instead increase its damage die size to d6.</p>",
-  "prereqText": "deity with a simple or unarmed attack favored weapon, trained with your deity's favored weapon",
-  "prereqHtml": "deity with a simple or unarmed attack favored weapon, trained with your deity's favored weapon",
+  "name": "Смертоносная простота",
+  "html": "Когда вы используете любимое оружие своего божества, его кость урона увеличивается на одну категорию.<br>\nЕсли любимое оружие вашего божества — безоружная атака (например, любимое оружие Ирори — кулак), кость урона которой меньше d6, величина её кости урона вместо этого возрастает до d6.",
+  "prereqText": "божество с простым любимым оружием или безоружной атакой в качестве любимого оружия, изученное любимое оружие своего божества.",
+  "prereqHtml": "божество с простым любимым оружием или безоружной атакой в качестве любимого оружия, изученное любимое оружие своего божества.",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4642",
-  "source": "Player Core pg. 113",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/deadly%20simplicity",
+  "source": "Основная книга игрока"
  },
  "feat-4643": {
-  "name": "Divine Castigation",
-  "html": "<p>Your deity’s grace doesn’t extend to your sworn enemies. When you cast a harm or heal spell, you can add your holy or unholy trait to it. If you do, the spell deals damage to creatures with the opposing trait, even if it wouldn’t normally damage them. The spell deals spirit damage when used this way. For example, if you are holy, you could add the holy trait to a heal spell and deal spirit damage to a fiend that has the unholy trait.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4675\">Castigating Weapon</a></p>",
-  "prereqText": "holy or unholy trait",
-  "prereqHtml": "holy or unholy trait",
+  "name": "Божественное наказание",
+  "html": "Милосердие божества не распространяется на врагов. Когда вы творите заклинание <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1554\" href=\"https://pf2.ru/spells/heal\">излечение</a> или <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1552\" href=\"https://pf2.ru/spells/harm\">повреждение</a>, вы можете добавить ему свой дескриптор «нечестивый» или «священный». При этом заклинание нанесёт урон существам с противоположным дескриптором, даже если те обычно не получили бы урон (тип урона меняется на урон духом). Например, если у вас дескриптор «священный», вы можете добавить его излечению и нанести урон духом бестии с дескриптором «нечестивый».",
+  "prereqText": "дескриптор «нечестивый» или «священный»",
+  "prereqHtml": "дескриптор «нечестивый» или «священный»",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4643",
-  "source": "Player Core pg. 113",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/divine%20castigation",
+  "source": "Основная книга игрока"
  },
  "feat-4644": {
-  "name": "Domain Initiate",
-  "html": "<p>Your deity bestows a special spell related to their powers. Select one <a href=\"https://2e.aonprd.com/Domains.aspx\">domain</a>—a subject of particular interest to you within your religion—from your deity’s list. You gain an initial domain spell for that domain, a spell unique to the domain and not available to other clerics.</p><p>Domain spells are a type of focus spell. It costs 1 Focus Point to cast a focus spell, and you start with a focus pool of 1 Focus Point. You refill your focus pool during your daily preparations, and you can regain 1 Focus Point by spending 10 minutes using the Refocus activity to pray to your deity or do service toward their causes.</p><p>Focus spells are automatically heightened to half your level rounded up, much like cantrips. Focus spells don’t require spell slots, and can’t be cast using spell slots. Your focus pool can hold one Focus Point for each focus spell you have, up to 3 points. The full rules for focus spells appear <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2228\">here.</a></p><p><b>Special</b> You can select this feat multiple times, selecting a different domain each time and gaining its domain spell.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4666\">Advanced Domain</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4679\">Shield of Faith</a></p>",
+  "name": "Начальное заклинание домена",
+  "html": "Ваше божество дарует вам особое заклинание, связанное с его силами. Выберите из списка своего божества один интересующий вас домен, для него вы получаете начальное заклинание домена. Такое заклинание уникально для домена и недоступно иным жрецам.<br>\nЗаклинания домена — фокальные заклинания, для сотворения которых требуется потратить 1 ФП. Вначале ваш запас ФП равен 1. Вы восстанавливаете все ФП во время ежедневной подготовки, а также можете восстановить 1 ФП, если потратите 10 минут на занятие Фокусировка, чтобы помолиться своему божеству или совершить богоугодное деяние.<br>\nФокальные заклинания автоматически повышаются до значения круга, равного половине вашего уровня (с округлением вверх). Фокальные заклинания не требуют использования ячеек заклинаний, сотворить их с помощью ячеек нельзя. Ваш максимум ФП равен числу известных вам фокальных заклинаний, но единовременно более 3 ФП у вас быть не может.<br>\n<b>Примечание:</b> вы можете взять эту черту несколько раз. Каждый раз вы выбираете новый домен и получаете его начальное заклинание домена.",
   "prereqText": "",
   "prereqHtml": "",
-  "fields": {},
+  "fields": {
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/173\" href=\"https://pf2.ru/archetypes/soul warden\">Soul Warden</a>"
+  },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4644",
-  "source": "Player Core pg. 113",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/domain%20initiate",
+  "source": "Основная книга игрока"
  },
  "feat-1144": {
   "name": "False Faith",
@@ -145,48 +140,45 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-4645": {
-  "name": "Harming Hands",
-  "html": "<p>The mordant power of your void energy grows. When you cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1552\"><i>harm</i></a>, you roll d10s instead of d8s.</p>",
-  "prereqText": "harmful font",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=5\">harmful font</a>",
+  "name": "Повреждающие руки",
+  "html": "Губительная сила проводимой вами энергии пустоты растёт. Когда вы сотворяете <i>повреждение</i>, вы используете d10 вместо d8.",
+  "prereqText": "повреждающий источник",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/33\" href=\"https://pf2.ru/classes/cleric?tab=details\">повреждающий источник</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4645",
-  "source": "Player Core pg. 114",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/harming%20hands",
+  "source": "Основная книга игрока"
  },
  "feat-4646": {
-  "name": "Healing Hands",
-  "html": "<p>Your vitality is even more vibrant and restorative. When you cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1554\"><i>heal</i></a>, you roll d10s instead of d8s.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4664\">Magic Hands</a></p>",
-  "prereqText": "healing font",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=5\">healing font</a>",
+  "name": "Лечащие руки",
+  "html": "Проводимая вами энергия жизни становится чище и мощнее. Когда вы сотворяете <i>излечение</i>, вы используете d10 вместо d8.",
+  "prereqText": "исцеляющий источник",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/33\" href=\"https://pf2.ru/classes/cleric?tab=details\">исцеляющий источник</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4646",
-  "source": "Player Core pg. 114",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/healing%20hands",
+  "source": "Основная книга игрока"
  },
  "feat-4647": {
-  "name": "Premonition of Avoidance",
-  "html": "<p>Your deity grants you a moment’s foresight. You gain a +2 circumstance bonus to the triggering saving throw.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4678\">Shared Avoidance</a></p>",
+  "name": "Предотвращающее предостережение",
+  "html": "Ваше божество наделяет вас способностью кратковременно предвидеть угрозы. Вы получаете ситуативный бонус +2 к спровоцировавшему испытанию.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You are about to roll a saving throw against a hazard"
+   "Условие": "вы проходите испытание против опасности, но ещё не совершили бросок"
   },
   "traits": [
    {
-    "slug": "divine",
-    "name": "Divine"
+    "slug": "prediction",
+    "name": "Предсказание"
    },
    {
-    "slug": "prediction",
-    "name": "Prediction"
+    "slug": "divine",
+    "name": "Сакральный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4647",
-  "source": "Player Core pg. 114",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/premonition%20of%20avoidance",
+  "source": "Основная книга игрока"
  },
  "feat-4577": {
   "name": "Дальнее заклинание",
@@ -196,8 +188,20 @@
   "fields": {},
   "traits": [
    {
+    "slug": "bard",
+    "name": "Бард"
+   },
+   {
     "slug": "witch",
     "name": "Ведьма"
+   },
+   {
+    "slug": "wizard",
+    "name": "Волшебник"
+   },
+   {
+    "slug": "druid",
+    "name": "Друид"
    },
    {
     "slug": "concentrate",
@@ -224,9 +228,7 @@
   "html": "Ваша вера в ваше божество выражена крайне необычным образом, который некоторые могли бы назвать еретическим. При выборе этой черты вам следует определить основные принципы вашего отколовшегося вероучения, хотя оно не должно затрагивать наказы или анафемы божества. Выберите четыре домена. Эти домены должны быть выбраны из числа доменов вашего божества, альтернативных доменов вашего божества, а также не более одного домена, который не входит ни в один из этих списков и не является анафемой для вашего божества. Любое заклинание домена, которое вы сотворяете из домена, отсутствующего в списках вашего божества, всегда поднимается на 1 ранг ниже обычного для заклинания фокуса. Для целей способностей, зависящих от доменов вашего божества, четыре выбранных вами домена считаются доменами вашего божества, а любые домены вашего божества, которые вы не выбрали, теперь относятся к его альтернативным доменам.<br>\n<b>Примечание:</b> если вы не брали это умение на 1 уровне, изменение способа связи с вашим божеством требует переобучения, как написано в разделе <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/3350\" href=\"https://pf2.ru/rules/changing faith?rule=3350\">смена верований</a>. Если вы берёте эту черту и ранее получали преимущество от любого эффекта, требующего домена, например <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4644\" href=\"https://pf2.ru/feats/domain initiate\">Начальное заклинание домена</a>, вы теряете этот эффект.<br>\nНа усмотрение Ведущего, вы можете взять это умение с другими классами или архетипами, которые получают доступ к доменам через божество.",
   "prereqText": "",
   "prereqHtml": "",
-  "fields": {
-   "Источник": "<a class=\"item-link quicklink item-link--source\" data-key=\"source/234\" href=\"https://pf2.ru/sources/divine mysteries\">Сакральные таинства</a>"
-  },
+  "fields": {},
   "traits": [
    {
     "slug": "champion",
@@ -255,8 +257,16 @@
   "fields": {},
   "traits": [
    {
+    "slug": "bard",
+    "name": "Бард"
+   },
+   {
     "slug": "witch",
     "name": "Ведьма"
+   },
+   {
+    "slug": "wizard",
+    "name": "Волшебник"
    },
    {
     "slug": "oracle",
@@ -271,77 +281,73 @@
   "source": "Основная книга игрока"
  },
  "feat-4648": {
-  "name": "Communal Healing",
-  "html": "<p>You’re an exceptional conduit for vitality and, as you channel it through you, you can divert some to heal yourself or another creature. When you cast the heal spell to heal a single creature, choose another willing living creature within range of your heal to regain Hit Points equal to the heal spell’s rank.</p>",
+  "name": "Совместное лечение",
+  "html": "Вы стали восприимчивее к энергии жизни, и всякий раз, когда вы проводите её через себя, она исцеляет ваши раны или раны другого существа. Когда вы сотворяете заклинание <b>излечение</b>, чтобы исцелить одно существо, выберите второе согласное живое существо в пределах дистанции излечения, которое восстановит ПЗ в количестве, равном кругу заклинания излечение.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "healing",
-    "name": "Healing"
+    "slug": "vitality",
+    "name": "Жизнь"
    },
    {
-    "slug": "vitality",
-    "name": "Vitality"
+    "slug": "healing",
+    "name": "Исцеление"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4648",
-  "source": "Player Core pg. 115",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/communal%20healing",
+  "source": "Основная книга игрока"
  },
  "feat-4649": {
-  "name": "Emblazon Armament",
-  "html": "<p>Carefully etching a sacred image into a physical object, you steel yourself for battle. You can spend 10 minutes emblazoning a symbol of your deity upon a weapon or shield. The symbol doesn’t fade until 1 year has passed, but if you Emblazon an Armament, any symbol you previously emblazoned, and any symbol already emblazoned on that item instantly disappears. The emblazoned item is a religious symbol of your deity in addition to its normal purpose, and it gains another benefit determined by the type of item. The benefit applies only to followers of the deity the symbol represents, but others can use the item normally.</p><p><ul><li><b>Shield</b> The shield gains a +1 status bonus to its Hardness. (This causes it to reduce more damage with the Shield Block reaction.).</li><li><b>Weapon</b> The wielder gains a +1 status bonus to damage rolls with the weapon.</li></ul></p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4682\">Emblazon Antimagic</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4668\">Emblazon Energy</a></p>",
+  "name": "Эмблема на вооружении",
+  "html": "Вы готовитесь к битве, тщательно нанося священный символ на материальном объекте. Вы можете потратить 10 минут, чтобы нанести на оружие или щит символ своего божества. Нанесённый вами символ существует в течение 1 года, но, когда вы снова используете эту черту, любой ранее нанесённый вами с её помощью символ, а также уже имеющийся на этом предмете символ немедленно исчезают.<br>\nПредмет становится символом религии вашего божества в дополнение к основному назначению, а также получает дополнительное преимущество в зависимости от своего типа. Преимущество действует только для последователей божества, чей символ нанесён на предмете.\n<ul>\n<li><b>Оружие:</b> существо, использующее оружие, получает бонус состояния +1 к броскам урона этим оружием.</li>\n<li><b>Щит:</b> щит получает бонус состояния +1 к твёрдости (и благодаря этому сильнее снижает урон при использовании Блока щитом).</li></ul>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "exploration",
-    "name": "Exploration"
+    "name": "Исследование"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4649",
-  "source": "Player Core pg. 115",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/emblazon%20armament",
+  "source": "Основная книга игрока"
  },
  "feat-4650": {
-  "name": "Panic the Dead",
-  "html": "<p>Vitality strikes terror in the undead. When you use a heal spell to damage undead, any undead that fails its saving throw is also frightened 1. If it critically failed, the creature also gains the fleeing condition until the start of your next turn. Mindless undead are not immune to this effect due to being mindless.</p>",
+  "name": "Изгнание нежити",
+  "html": "Энергия жизни приводит нежить в ужас. Когда вы используете заклинание излечение, чтобы нанести урон нежити, каждое существо-нежить при провале получает испуг 1. При критическом провале нежить также получает панику до начала вашего следующего хода. Если нежить неразумная, это не даёт ей невосприимчивости к данному эффекту.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "emotion",
-    "name": "Emotion"
+    "slug": "mental",
+    "name": "Ментальный"
    },
    {
     "slug": "fear",
-    "name": "Fear"
+    "name": "Ужас"
    },
    {
-    "slug": "mental",
-    "name": "Mental"
+    "slug": "emotion",
+    "name": "Эмоции"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4650",
-  "source": "Player Core pg. 115",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/panic%20the%20dead",
+  "source": "Основная книга игрока"
  },
  "feat-4651": {
-  "name": "Rapid Response",
-  "html": "<p>You work quickly in emergencies. You Stride towards the triggering ally. You gain a +10-foot circumstance bonus to your Speed during this movement.</p>",
+  "name": "Быстрая реакция",
+  "html": "Вы быстро устремляетесь к тому, кому угрожает опасность. Вы совершаете Перемещение к спровоцировавшему союзнику с ситуативным бонусом +10 к вашей скорости.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "An ally is reduced to 0 Hit Points"
+   "Условие": "ПЗ союзника снижаются до 0"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4651",
-  "source": "Player Core pg. 115",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/rapid%20response",
+  "source": "Основная книга игрока"
  },
  "feat-3625": {
   "name": "Resilient Mind",
@@ -366,122 +372,116 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-4652": {
-  "name": "Sap Life",
-  "html": "<p>You draw the life force out of your enemies. When you cast a <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1552\"><i>harm</i></a> spell and damage at least one living creature, you regain Hit Points equal to the spell rank of your harm spell. If you aren't a living creature, you gain no benefit from this feat.</p>",
+  "name": "Откачка жизни",
+  "html": "Вы вытягиваете жизненные силы из врагов. Когда вы сотворяете заклинание повреждение и наносите им урон хотя бы одному живому существу, вы восстанавливаете ПЗ в количестве, равном кругу заклинания повреждение. Если вы не живое существо, то преимуществ этой черты не получаете.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "healing",
-    "name": "Healing"
+    "name": "Исцеление"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4652",
-  "source": "Player Core pg. 115",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/sap%20life",
+  "source": "Основная книга игрока"
  },
  "feat-4653": {
-  "name": "Versatile Font",
-  "html": "<p>As you explore your deity’s aspects, you move beyond restrictions on healing or harming. You can prepare either harm or heal in the spell slots gained from the harmful font or healing font.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4688\">Ebb and Flow</a></p>",
-  "prereqText": "harmful font or healing font; deity that allows clerics to have both fonts",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=5\">harmful font or healing font</a>; deity that allows clerics to have both fonts",
+  "name": "Универсальный источник",
+  "html": "Вы постигаете различные стороны вашего божества и выходите за рамки привычных ограничений. Вы можете использовать ячейки заклинаний исцеляющего или повреждающего источника для подготовки как заклинаний <i>излечение</i>, так и заклинаний <i>повреждение</i>.",
+  "prereqText": "исцеляющий источник или повреждающий источник; божество, которое позволяет выбрать любой из источников",
+  "prereqHtml": "исцеляющий источник или повреждающий источник; божество, которое позволяет выбрать любой из источников",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4653",
-  "source": "Player Core pg. 115",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/versatile%20font",
+  "source": "Основная книга игрока"
  },
  "feat-4654": {
-  "name": "Warpriest’s Armor",
-  "html": "<p>Your training has helped you adapt to ever-heavier armor. You are trained in heavy armor. Whenever you gain a class feature that grants you expert or greater proficiency in medium armor, you also gain that proficiency in heavy armor. You treat armor you wear of 2 Bulk or higher as though it were 1 Bulk lighter (to a minimum of 1 Bulk).</p>",
-  "prereqText": "warpriest doctrine",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Doctrines.aspx?ID=5\">warpriest doctrine</a>",
+  "name": "Броня капеллана",
+  "html": "Тренировки помогли вам адаптироваться к более тяжёлой броне. Ваш уровень умения для тяжёлой брони повышается до изученного. Всякий раз, когда вы получаете классовую особенность, дающую умение в средней броне на экспертном или более высоком уровне, вы получаете такое же умение для тяжёлой брони. Если вес брони, которую вы носите, равен 2 или больше, он считается на 1 меньше (минимум 1).",
+  "prereqText": "капеллан",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--clericdoctrine\" data-key=\"clericdoctrine/5\" href=\"https://pf2.ru/clericdoctrines/warpriest\">капеллан</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4654",
-  "source": "Player Core pg. 116",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/warpriest%E2%80%99s%20armor",
+  "source": "Основная книга игрока"
  },
  "feat-4655": {
-  "name": "Channel Smite",
-  "html": "<p>You siphon the energies of life and death through a melee attack and into your foe. Make a melee Strike. On a hit, you cast the 1-action version of the expended spell to damage the target, in addition to the normal damage from your Strike. The target automatically gets a failure on its save (or a critical failure if your Strike was a critical hit). The spell doesn’t have the manipulate trait when cast this way.</p><p>The spell is expended with no effect if your Strike fails or hits a creature that isn’t damaged by that energy type (such as if you hit a non-undead creature with a heal spell).</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4695\">Rebounding Smite</a></p>",
+  "name": "Сокрушительное проведение",
+  "html": "Вы направляете разрушительные эманации энергии жизни и смерти прямо в противника посредством атаки в ближнем бою. Совершите Удар в ближнем бою. При попадании вы творите потраченное заклинание за 1 действие, чтобы нанести урон цели (добавьте урон заклинания к урону Удара). Цель автоматически проваливает испытание против заклинания (или критически проваливает, если это был критический удар). При таком сотворении заклинание теряет дескриптор «манипуляция».<br>\nЗаклинание тратится впустую, если Удар промахнулся или если существо не получает урона от энергии этого типа (например, если вы ударили не являющееся нежитью существо излечением).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Cost": "Expend a harm or heal spell"
+   "Стоимость": "потратьте заклинание излечение или повреждение"
   },
   "traits": [
    {
     "slug": "divine",
-    "name": "Divine"
+    "name": "Сакральный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4655",
-  "source": "Player Core pg. 116",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/channel%20smite",
+  "source": "Основная книга игрока"
  },
  "feat-277": {
-  "name": "Command Undead",
-  "html": "<p>You grasp the animating force within an undead creature and bend it to your will. If the next action you use is to cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=146\"><i>harm</i></a> targeting one undead creature, you transform the effects of that <i>harm</i> spell. Instead of <i>harm’s</i> normal effects, the target becomes controlled by you if its level is equal to or lower than your level – 3. It can attempt a Will saving throw to resist being controlled by you. If the target is already under someone else’s command, the controlling creature also rolls a saving throw, and the undead uses the better result.</p><p><b>Critical Success</b> The target is unaffected and is temporarily immune for 24 hours.</p><p><b>Success</b> The target is unaffected.</p><p><b>Failure</b> The undead creature becomes a minion under your control. The spell gains a duration of 1 minute, but it is dismissed if you or an ally attacks the minion undead.</p><p><b>Critical Failure</b> As failure, but the duration is 1 hour.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=292\">Improved Command Undead</a></p><p>Controlled undead gain the minion trait. Minions can use 2 actions per turn and can’t use reactions. A minion acts on your turn in combat when you spend an action to issue it verbal commands (this action has the auditory and concentrate traits). If given no commands, undead minions use no actions except to defend themselves or to escape obvious harm. If left unattended for at least 1 minute, mindless undead minions don’t act, and intelligent ones act as they please. You can’t have more than four undead minions at a time.</p>",
-  "prereqText": "harmful font; evil alignment",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=5\">harmful font</a>; evil alignment",
+  "name": "Власть над нежитью",
+  "html": "Вы находите в нежити питающую её силу и подчиняете её своей воле. Если вашим следующим действием будет сотворение <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1552\" href=\"https://pf2.ru/spells/harm\">повреждения</a> на одно существо-нежить, вы меняете эффекты этого заклинания. Вместо обычного эффекта <i>повреждение</i> позволит контролировать цель, если её уровень меньше вашего на 3 или более. Цель может пройти испытание Воли, чтобы не дать себя контролировать. Если цель уже кто-то контролирует, контролирующее существо также проходит испытание, и нежить использует лучший результат.\n<br>\n<b>Критический успех:</b> цель избегает эффекта и становится временно невосприимчива к нему на 24 часа.\n<br>\n<b>Успех:</b> цель избегает эффекта.\n<br>\n<b>Провал:</b> цель-нежить становится подручным под вашим контролем. Длительность заклинания становится равна 1 минуте, но оно превращается, если вы или ваш союзник атакуете нежить-подручного.\n<br>\n<b>Критический провал:</b> аналогичен провалу, но длительность равна 1 часу.",
+  "prereqText": "повреждающий источник; злое мировоззрение",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/33\" href=\"https://pf2.ru/classes/cleric?tab=details\">повреждающий источник</a>; злое мировоззрение",
   "fields": {},
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
-   },
-   {
-    "slug": "metamagic",
-    "name": "Metamagic"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=277",
-  "source": "Core Rulebook pg. 123",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-4656": {
-  "name": "Directed Channel",
-  "html": "<p>You can shape the energy you channel in a single direction. When you cast a version of harm or heal that has an area, you can make its area a 60-foot cone instead of a 30-foot emanation.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4656",
-  "source": "Player Core pg. 116",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-4657": {
-  "name": "Divine Infusion",
-  "html": "<p>You pour energy into the subject of your healing to empower its attacks. If the next action you use is to cast harm or heal to restore Hit Points to a single creature, the target then deals an additional 1d6 damage with its melee weapons and unarmed attacks until the end of its next turn. The damage type is void if you cast harm and vitality if you cast heal.</p><p>If the spell cast is at least 5th rank, this damage increases to 2d6, and if the spell is at least 8th rank, the damage increases to 3d6.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "spellshape",
-    "name": "Spellshape"
+    "name": "Метамагия"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4657",
-  "source": "Player Core pg. 116",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/command%20undead",
+  "source": "Основная книга правил"
  },
- "feat-7595": {
-  "name": "Expanded Domain Initiate",
-  "html": "<p>You have long venerated one of your deity's lesser-known aspects. Select one domain from your deity's alternate domains. You gain access to that domain and an initial domain spell for that domain.</p>",
+ "feat-4656": {
+  "name": "Направленное проведение",
+  "html": "Вы можете направить проводимую энергию в одну сторону, увеличивая дальность действия. При сотворении излечения или повреждения в варианте с областью вы можете выбрать в качестве области 60-футовый конус вместо 30-футовой эманации.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7595",
-  "source": "Divine Mysteries pg. 9",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/directed%20channel",
+  "source": "Основная книга игрока"
+ },
+ "feat-4657": {
+  "name": "Божественная подпитка",
+  "html": "Вы направляете энергию в исцеляемого, чтобы усилить его атаки. Если вашим следующим действием будет сотворение излечения или повреждения, чтобы восстановить ПЗ одному существу, цель после этого будет до конца своего следующего хода дополнительно наносить 1d6 урона (урон жизнью после излечения или урон пустотой после повреждения) при совершении безоружных атак и атак оружием ближнего боя.<br>\nПри использовании заклинания 5 круга и выше дополнительный урон увеличивается до 2d6, а при использовании заклинания 8 круга и выше — до 3d6.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {},
+  "traits": [
+   {
+    "slug": "concentrate",
+    "name": "Концентрация"
+   },
+   {
+    "slug": "spellshape",
+    "name": "Метамагия"
+   }
+  ],
+  "url": "https://pf2.ru/feats/divine%20infusion",
+  "source": "Основная книга игрока"
+ },
+ "feat-7595": {
+  "name": "Расширенные заклинания домена",
+  "html": "Вы долгое время почитали один из менее известных аспектов вашего божества. Выберите один из альтернативных доменов вашего божества. Вы получаете доступ к этому домену и заклинание этого домена.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/173\" href=\"https://pf2.ru/archetypes/soul warden\">Soul Warden</a>*"
+  },
+  "traits": [],
+  "url": "https://pf2.ru/feats/expanded%20domain%20initiate",
+  "source": "Сакральные таинства"
  },
  "feat-3631": {
   "name": "Prayer-Touched Weapon",
@@ -508,56 +508,53 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-4658": {
-  "name": "Raise Symbol",
-  "html": "<p>You present your religious symbol emphatically. You gain a +2 circumstance bonus to saving throws until the start of your next turn. While it’s raised, if you roll a success at a saving throw against a vitality or void effect, you get a critical success instead.</p><p>If the religious symbol you’re raising is a shield, such as with Emblazon Armaments, you gain the effects of Raise a Shield when you use this action and the effects of this action when you Raise a Shield.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4684\">Sapping Symbol</a></p>",
+  "name": "Поднятие символа",
+  "html": "Вы яро выставляете свой символ религии. Вы получаете ситуативный бонус +2 к испытаниям до начала вашего следующего хода. Пока символ поднят, если вы получаете успех в испытании против эффекта с дескриптором «жизнь» или «пустота», он считается для вас критическим успехом.<br>\nЕсли символ религии, который вы поднимаете, — это щит (например, благодаря Эмблеме на вооружении), вы также получаете эффекты Поднятия щита, когда используете это действие, и эффекты этого действия, когда применяете Поднятие щита.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding a religious symbol"
+   "Требования": "вы держите религиозный символ"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4658",
-  "source": "Player Core pg. 116",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/raise%20symbol",
+  "source": "Основная книга игрока"
  },
  "feat-4659": {
-  "name": "Restorative Strike",
-  "html": "<p>You balance both sides of the scales, restoring yourself while striking a foe. Cast a 1-action <i>harm</i> or <i>heal</i> spell to heal yourself, expending the spell normally. It loses the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=645\">manipulate</a> trait when cast this way. Then make a melee Strike. If you make this Strike with your deity's favored weapon, you gain a +1 status bonus to the attack roll.</p><p>If the Strike hits, you can target a second willing creature to heal the same amount from the spell. This creature can be outside of the spell's range, provided it's adjacent to the enemy you hit.</p>",
+  "name": "Восстанавливающий удар",
+  "html": "Вы поддерживаете баланс, восстанавливая своё тело и при этом нанося урон врагу. Сотворите излечение или повреждение за 1 действие, чтобы излечить себя, как обычно тратя ячейку заклинания. При таком сотворении заклинание теряет дескриптор «манипуляция». Затем совершите Удар в ближнем бою. Если вы совершаете его любимым оружием вашего божества, вы получаете бонус состояния +1 к проверке атаки.<br>\nПри попадании Удара вы можете выбрать второе согласное существо, чтобы излечить такое же количество ПЗ. Это существо может находиться за пределами дистанции заклинания, если оно рядом с врагом, по которому вы попали.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You have a <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1552\">harm</a> or <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1554\">heal</a> spell you can cast"
+   "Требования": "у вас есть заклинание излечение или повреждение, которое вы можете сотворить"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4659",
-  "source": "Player Core pg. 116",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/restorative%20strike",
+  "source": "Основная книга игрока"
  },
  "feat-4660": {
-  "name": "Sacred Ground",
-  "html": "<p>You pray continuously for 1 minute to call a subtle shadow of your deity’s realm over a 30-foot burst centered on you. It lasts for 10 minutes, and a creature that remains in the area for the entire 10 minutes regains Hit Points equal to your level. If you have a healing font, this activity has the healing and vitality traits and heals living creatures.</p><p>If you have a harmful font, this activity has the healing and void traits and heals undead creatures (or other creatures with void healing). Clerics with Versatile Font can choose either or both. It can’t damage creatures in any case.</p>",
-  "prereqText": "harmful font or healing font",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=5\">harmful font or healing font</a>",
+  "name": "Святая земля",
+  "html": "Вы непрерывно молитесь в течение 1 минуты, вызывая едва заметную тень царства вашего божества в 30-футовом взрыве с центром на вас. Она существует в течение 10 минут, и существо, которое остаётся в области в течение всех 10 минут, восстанавливает ПЗ в количестве, равном вашему уровню.<br>\nЕсли у вас исцеляющий источник, это занятие получает дескрипторы «жизнь» и «исцеление» и исцеляет живых существ. Если у вас повреждающий источник, это занятие получает дескрипторы «исцеление» и «пустота» и исцеляет нежить (или иных существ с пустотным исцелением). Жрецы с Универсальным источником могут выбрать один из вариантов или оба сразу. Эффект в любом случае не наносит урон существам.",
+  "prereqText": "исцеляющий источник или повреждающий источник",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/33\" href=\"https://pf2.ru/classes/cleric?tab=details\">исцеляющий источник или повреждающий источник</a>",
   "fields": {
-   "Frequency": "once per 10 minutes"
+   "Частота": "1 в 10 минут"
   },
   "traits": [
    {
+    "slug": "exploration",
+    "name": "Исследование"
+   },
+   {
     "slug": "consecration",
-    "name": "Consecration"
+    "name": "Освящение"
    },
    {
     "slug": "divine",
-    "name": "Divine"
-   },
-   {
-    "slug": "exploration",
-    "name": "Exploration"
+    "name": "Сакральный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4660",
-  "source": "Player Core pg. 116",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/sacred%20ground",
+  "source": "Основная книга игрока"
  },
  "feat-3483": {
   "name": "Неугасимая убеждённость",
@@ -573,32 +570,39 @@
     "name": "Аура"
    },
    {
+    "slug": "wizard",
+    "name": "Волшебник"
+   },
+   {
     "slug": "necromancy",
     "name": "Некромантия"
+   },
+   {
+    "slug": "oracle",
+    "name": "Оракул"
    }
   ],
   "url": "https://pf2.ru/feats/undying%20conviction",
   "source": "Книга мёртвых"
  },
  "feat-4661": {
-  "name": "Cast Down",
-  "html": "<p>The sheer force of your faith can bring a foe crashing down. If the next action you use is to cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1552\"><i>harm</i></a> or <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1554\"><i>heal</i></a> to damage one creature, the target is knocked <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=88\">prone</a> if it takes any damage from the spell. If the target critically fails its save against the spell, it also takes a –10-foot status penalty to its Speed for 1 minute.</p>",
+  "name": "Низвержение",
+  "html": "Вы можете низвергнуть противника сокрушительной силой вашей веры. Если вашим следующим действием будет сотворение излечения или повреждения, чтобы нанести урон одному существу, цель распластывается, если получает урон от заклинания. При критическом провале испытания против заклинания цель дополнительно получает штраф состояния -10 футов к скорости на 1 минуту.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "spellshape",
-    "name": "Spellshape"
+    "name": "Метамагия"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4661",
-  "source": "Player Core pg. 116",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/cast%20down",
+  "source": "Основная книга игрока"
  },
  "feat-3632": {
   "name": "Detonating Spell",
@@ -643,59 +647,55 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-4662": {
-  "name": "Divine Rebuttal",
-  "html": "<p>You strive against magical threats physically and spiritually. You can Strike the adjacent creature with your deity’s favored weapon. If you are holy or unholy, the Strike gains that trait. If your Strike hits, all your allies gain a +2 circumstance bonus to the triggering saving throw (or a +3 circumstance bonus on a critical hit).</p>",
+  "name": "Божественный ответ",
+  "html": "Вы боретесь против магических угроз как физически, так и духом. Вы можете нанести Удар по существу рядом с вами любимым оружием вашего божества. Если у вас есть дескриптор «нечестивый» или «священный», Удар получает этот дескриптор. При попадании все ваши союзники получают ситуативный бонус +2 к спровоцировавшему испытанию (или ситуативный бонус +3 при критическом ударе).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding your deity’s favored weapon",
-   "Trigger": "Your ally is about to roll a saving throw against a magical ability of a creature you’re adjacent to"
+   "Условие": "ваш союзник должен пройти испытание против магической способности существа рядом с вами",
+   "Требования": "вы используете любимое оружие вашего божества"
   },
   "traits": [
    {
     "slug": "divine",
-    "name": "Divine"
+    "name": "Сакральный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4662",
-  "source": "Player Core pg. 116",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/divine%20rebuttal",
+  "source": "Основная книга игрока"
  },
  "feat-4663": {
-  "name": "Divine Weapon",
-  "html": "<p>You siphon residual spell energy into a weapon you’re wielding. Until the end of your turn, the weapon deals an additional 1d4 spirit damage. If you are holy or unholy, Strikes with the weapon also gain that trait, and the additional damage increases to 2d4 against creatures of the opposing trait.</p>",
+  "name": "Божественное оружие",
+  "html": "Вы наполняете остаточной энергией заклинания используемое вами оружие. До конца вашего хода это оружие дополнительно наносит 1d4 урона духом. Если у вас есть дескриптор «нечестивый» или «священный», Удары этим оружием также получают этот дескриптор, а дополнительный урон увеличивается до 2d4 по существам с противоположным дескриптором.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You finish Casting a Spell using one of your divine spell slots on your turn",
-   "Frequency": "once per turn"
+   "Частота": "1 в ход",
+   "Условие": "вы в свой ход завершаете Сотворение заклинания с использованием одной из ваших ячеек сакральных заклинаний"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4663",
-  "source": "Player Core pg. 117",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/divine%20weapon",
+  "source": "Основная книга игрока"
  },
  "feat-4664": {
-  "name": "Magic Hands",
-  "html": "<p>The blessing of your deity heightens your healing ability, integrating magical healing with the mundane. When you succeed at a Medicine check to Treat Wounds, you can roll d10s instead of d8s for the healing and add a status bonus to the healing equal to your level.</p>",
-  "prereqText": "Healing Hands",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4646\">Healing Hands</a>",
+  "name": "Чудо-руки",
+  "html": "Благословение вашего божества питает ваши способности к исцелению — теперь даже обычное лечение выглядит так, будто вы творите чудеса. Когда вы успешно проходите проверку Медицины для Лечения ранений, вы используете d10 вместо d8 для лечения и добавляете бонус состояния, равный вашему уровню.",
+  "prereqText": "Лечащие руки",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4646\" href=\"https://pf2.ru/feats/healing hands\">Лечащие руки</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4664",
-  "source": "Player Core pg. 117",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/magic%20hands",
+  "source": "Основная книга игрока"
  },
  "feat-4665": {
-  "name": "Selective Energy",
-  "html": "<p>As you call down divine power, you can prevent some enemies from benefiting or some allies from being hurt. When you cast a version of harm or heal that has an area, you can designate up to 5 creatures in the area. They are not targeted by the spell.</p>",
+  "name": "Прицельная энергия",
+  "html": "Когда вы взываете к божественным силам, вы можете уберечь союзников от вреда или не исцелять врагов. При сотворении излечения или повреждения с областью вы можете выбрать 5 или менее существ в ней, которые не будут целью заклинания.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4665",
-  "source": "Player Core pg. 117",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/selective%20energy",
+  "source": "Основная книга игрока"
  },
  "feat-4602": {
   "name": "Невозмутимый заклинатель",
@@ -705,8 +705,20 @@
   "fields": {},
   "traits": [
    {
+    "slug": "bard",
+    "name": "Бард"
+   },
+   {
     "slug": "witch",
     "name": "Ведьма"
+   },
+   {
+    "slug": "wizard",
+    "name": "Волшебник"
+   },
+   {
+    "slug": "druid",
+    "name": "Друид"
    },
    {
     "slug": "necromancer",
@@ -725,129 +737,121 @@
   "source": "Основная книга игрока"
  },
  "feat-4666": {
-  "name": "Advanced Domain",
-  "html": "<p>Your prayers have unlocked deeper secrets of your deity’s domain. You gain an advanced domain spell from one of your <a href=\"https://2e.aonprd.com/Domains.aspx\">domains</a> for which you have an initial domain spell.</p><p><b>Special</b> You can select this feat multiple times. Each time, you must select a different advanced domain spell.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4687\">Deity's Protection</a></p>",
-  "prereqText": "Domain Initiate",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4644\">Domain Initiate</a>",
-  "fields": {},
+  "name": "Продвинутое заклинание домена",
+  "html": "Ваши молитвы открыли вам новые тайны домена вашего божества. Вы получаете продвинутое заклинание домена одного из своих доменов, для которого у вас есть начальное заклинание домена.<br>\n<b>Примечание:</b> вы можете взять эту черту несколько раз. Каждый раз вы выбираете новое продвинутое заклинание домена.",
+  "prereqText": "Начальное заклинание домена",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4644\" href=\"https://pf2.ru/feats/domain initiate\">Начальное заклинание домена</a>",
+  "fields": {
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/173\" href=\"https://pf2.ru/archetypes/soul warden\">Soul Warden</a>"
+  },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4666",
-  "source": "Player Core pg. 117",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/advanced%20domain",
+  "source": "Основная книга игрока"
  },
  "feat-4667": {
-  "name": "Cremate Undead",
-  "html": "<p>Your overwhelming vitality sets undead alight. When you use a heal spell to damage undead, each undead that takes damage also takes persistent fire damage equal to the spell’s rank.</p>",
+  "name": "Кремация нежити",
+  "html": "Ваша энергия жизни поджигает нежить. Когда вы используете заклинание излечение, чтобы нанести урон нежити, каждая нежить, получившая урон от этого заклинания, дополнительно получает продолжительный урон огнём, равный кругу заклинания.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4667",
-  "source": "Player Core pg. 117",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/cremate%20undead",
+  "source": "Основная книга игрока"
  },
  "feat-4668": {
-  "name": "Emblazon Energy",
-  "html": "<p>With elemental forces, you make your emblazoned symbols more potent. When you Emblazon an Armament, you can choose from the following effects instead of the effects listed in that feat. These effects have the same restrictions as the base options.</p><p><ul><li><b>Shield</b> Choose acid, cold, electricity, fire, or sonic. The wielder gains the shield’s circumstance bonus to saving throws against that damage type and can use Shield Block against damage of that type. The shield also gains resistance to that damage type equal to half your level if you have a domain spell with a trait matching that type (such as fire ray).</li><li><b>Weapon</b> Choose acid, cold, electricity, fire, or sonic. The weapon deals an extra 1d4 damage of that type. Increase this extra damage to 1d6 if you have a domain spell with a trait matching that type (such as fire ray).</li></ul></p>",
-  "prereqText": "Emblazon Armament",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4649\">Emblazon Armament</a>",
+  "name": "Энергетическая эмблема",
+  "html": "Вы наполняете нанесённые вами символы энергией стихий, наделяя их особой силой. При применении черты Эмблема на вооружении вы можете использовать следующие эффекты вместо тех, что указаны в её описании. На перечисленные эффекты распространяются те же ограничения, что и на основные.\n<ul>\n<li><b>Оружие:</b> выберите звук, кислоту, огонь, холод или электричество. Оружие дополнительно наносит 1d4 урона выбранного типа. Этот дополнительный урон возрастает до 1d6, если у вас есть заклинание домена с дескриптором, соответствующим типу (например, огненный луч). </li>\n<li><b>Щит:</b> выберите звук, кислоту, огонь, холод или электричество. Тот, кто использует щит, получает его ситуативный бонус к испытаниям против урона выбранного типа и может применять Блок щитом против урона этого типа. Кроме этого, щит получает устойчивость к урону выбранного типа, равную половине вашего уровня, если у вас есть заклинание домена с дескриптором, соответствующим типу (например, огненный луч). </li>\n</ul>",
+  "prereqText": "Эмблема на вооружении",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4649\" href=\"https://pf2.ru/feats/emblazon armament\">Эмблема на вооружении</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4668",
-  "source": "Player Core pg. 117",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/emblazon%20energy",
+  "source": "Основная книга игрока"
  },
  "feat-4669": {
-  "name": "Martyr",
-  "html": "<p>You go to extreme lengths to support your allies, even when it means bringing harm to yourself. If your next action is to cast harm or heal to restore Hit Points to a single ally, you can channel your own vitality along with the spell. You lose 1d8 Hit Points per rank of the spell, which can’t be reduced or mitigated in any way, and your ally regains an equal number of Hit Points</p>",
+  "name": "Мученик",
+  "html": "Чтобы помочь союзникам, вы готовы пойти на большие жертвы. Если вашим следующим действием будет сотворение излечения или повреждения для восстановления ПЗ одному союзнику, вы также можете передать ему собственную жизненную энергию. Вы теряете 1d8 ПЗ за каждый круг заклинания, эту потерю нельзя снизить или ослабить никаким образом. Ваш союзник восстанавливает такое же количество ПЗ.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "spellshape",
-    "name": "Spellshape"
+    "name": "Метамагия"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4669",
-  "source": "Player Core pg. 117",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/martyr",
+  "source": "Основная книга игрока"
  },
  "feat-4670": {
-  "name": "Restorative Channel",
-  "html": "<p>You can remove conditions with divine grace. You can sacrifice one heal spell you've prepared in your extra slots from your healing font to cast one of the following spells instead: <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1467\"><i>cleanse affliction</i></a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1469\"><i>clear mind</i></a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1679\"><i>sound body</i></a>, or <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1708\"><i>sure footing</i></a>. The spell is heightened to the same rank as the spell you sacrificed.</p>",
-  "prereqText": "healing font",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=5\">healing font</a>",
+  "name": "Избавительное проведение",
+  "html": "Божественная благодать позволяет вам снимать состояния. Вы можете пожертвовать одним заклинанием <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1554\" href=\"https://pf2.ru/spells/heal\">излечение</a>, которое подготовлено в дополнительной ячейке исцеляющего источника, чтобы сотворить вместо него одно из следующих заклинаний: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1467\" href=\"https://pf2.ru/spells/cleanse affliction\">избавление от недуга</a>, <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1679\" href=\"https://pf2.ru/spells/sound body\">крепкое тело</a>, <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1469\" href=\"https://pf2.ru/spells/clear mind\">очищение разума</a> или <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1708\" href=\"https://pf2.ru/spells/sure footing\">устойчивая опора</a>. Это заклинание повышается до круга излечения, которым вы пожертвовали.",
+  "prereqText": "исцеляющий источник",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/33\" href=\"https://pf2.ru/classes/cleric?tab=details\">исцеляющий источник</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4670",
-  "source": "Player Core pg. 117",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/restorative%20channel",
+  "source": "Основная книга игрока"
  },
  "feat-4671": {
-  "name": "Sanctify Armament",
-  "html": "<p>You touch a weapon and bring it into concordance with your deity. For 1 round, that weapon gains your holy or unholy trait. It also deals an additional 2d6 spirit damage to creatures of the opposed trait. For example, if you are holy, the weapon would deal an extra 2d6 spirit damage to unholy creatures.</p><p>If you use Sanctify Armament again, any previous use of it expires.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4690\">Lasting Armament</a></p>",
-  "prereqText": "holy or unholy trait",
-  "prereqHtml": "holy or unholy trait",
+  "name": "Освящение вооружения",
+  "html": "Вы приводите ваше оружие в соответствие с учением вашего божества, коснувшись его. Оно на 1 раунд получает ваш дескриптор «нечестивый» или «священный», а также дополнительно наносит 2d6 урона духом существам с противоположным дескриптором. Например, если у вас дескриптор «священный», оружие будет дополнительно наносить нечестивым существам 2d6 урона духом.<br>\nЕсли вы совершите Освящение вооружения повторно, предыдущий эффект прекращается.",
+  "prereqText": "дескриптор «нечестивый» или «священный»",
+  "prereqHtml": "дескриптор «нечестивый» или «священный»",
   "fields": {},
   "traits": [
    {
     "slug": "divine",
-    "name": "Divine"
+    "name": "Сакральный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4671",
-  "source": "Player Core pg. 117",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/sanctify%20armament",
+  "source": "Основная книга игрока"
  },
  "feat-4672": {
-  "name": "Surging Focus",
-  "html": "<p>When an ally you can see falls in battle, your surge of righteous indignation allows you to draw upon untapped reserves of divine power. You instantly regain 1 Focus Point.</p>",
+  "name": "Бушующая сила",
+  "html": "Видя, как в битве пал ваш союзник, вы тут же ощущаете внутренний всплеск божественной мощи. Вы немедленно восстанавливаете 1 ФП.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "An ally you can see falls to 0 Hit Points",
-   "Frequency": "once per day"
+   "Частота": "1 в день",
+   "Условие": "ПЗ союзника, которого вы видите, снижаются до 0"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4672",
-  "source": "Player Core pg. 117",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/surging%20focus",
+  "source": "Основная книга игрока"
  },
  "feat-4673": {
-  "name": "Void Siphon (Cleric)",
-  "html": "<p>The raw energy of the Void saps the essence of the living. Any living creature that critically fails its save against a harm spell you cast is drained 1.</p>",
+  "name": "Пустотное истощение",
+  "html": "Чистая энергия пустоты вытягивает эссенцию живых существ. Каждое живое существо, критически провалившее испытание против сотворённого вами заклинания повреждение, получает истощение 1.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4673",
-  "source": "Player Core pg. 117",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/void%20siphon",
+  "source": "Основная книга игрока"
  },
  "feat-4674": {
-  "name": "Zealous Rush",
-  "html": "<p>You bless yourself on the move. Stride up to 10 feet. If the spell took 2 or more actions, you can Stride up to your full Speed instead.</p>",
+  "name": "Фанатичный рывок",
+  "html": "Вы благословляете себя на ходу. Совершите Перемещение на 10 или менее футов. Если для сотворения заклинания требуется 2 действия или больше, вы можете вместо этого совершить Перемещение на расстояние вплоть до значения скорости.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You cast a divine spell that takes 1 action or more to cast and that affects only you or your equipment"
+   "Условие": "вы сотворяете сакральное заклинание, которое требует 1 действия или больше для сотворения и воздействует только на вас или на ваше снаряжение"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4674",
-  "source": "Player Core pg. 118",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/zealous%20rush",
+  "source": "Основная книга игрока"
  },
  "feat-4675": {
-  "name": "Castigating Weapon",
-  "html": "<p>The force of your deity’s castigation strengthens your body so you can strike down the enemy and its allies. After you deal spirit damage due to Divine Castigation, your weapon or unarmed Strikes gain your holy or unholy trait and deal additional spirit damage until the end of your turn. The spirit damage is equal to the rank of harm or heal you dealt spirit damage with, and is in addition to any spirit damage the weapon already deals (such as from a holy rune).</p>",
-  "prereqText": "Divine Castigation",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4643\">Divine Castigation</a>",
+  "name": "Наказующее оружие",
+  "html": "Наказующая сила вашего божества передаётся и вам, позволяя покарать врага и его союзников. После того как вы нанесёте урон духом благодаря Божественному наказанию, ваши Удары (оружием и безоружные) до конца вашего хода получают ваш дескриптор «нечестивый» или «священный» и наносят дополнительный урон духом, равный кругу потраченного на Божественное наказание заклинания. Этот урон суммируется с любым другим уроном духом, который наносит оружие (например, благодаря священной руне).",
+  "prereqText": "Божественное наказание",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4643\" href=\"https://pf2.ru/feats/divine castigation\">Божественное наказание</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4675",
-  "source": "Player Core pg. 118",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/castigating%20weapon",
+  "source": "Основная книга игрока"
  },
  "feat-3637": {
   "name": "Consecrate Spell",
@@ -884,24 +888,23 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-4676": {
-  "name": "Heroic Recovery",
-  "html": "<p>The restorative power of your healing invigorates the recipient. If the next action you use is to cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1554\"><i>heal</i></a> targeting a single living creature and the target regains Hit Points from the spell, the target also gains three bonuses until the end of its next turn: a +5-foot status bonus to its Speed, a +1 status bonus to attack rolls, and a +1 status bonus to damage rolls. In addition, if the target is prone, it can immediately Stand as a free action that doesn’t trigger reactions.</p>",
-  "prereqText": "healing font",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=5\">healing font</a>",
+  "name": "Героическое восстановление",
+  "html": "Цель вашего исцеления испытывает прилив бодрости. Если вашим следующим действием будет сотворение излечения с одним живым существом в качестве цели и это существо восстановит ПЗ под действием заклинания, оно до конца своего следующего хода дополнительно получит три бонуса: бонус состояния +5 футов к скорости, бонус состояния +1 к проверкам атаки, бонус состояния +1 к броскам урона. Кроме того, если цель распластана, она может немедленно встать в качестве свободного действия, не провоцирующего ответные действия.",
+  "prereqText": "исцеляющий источник",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/33\" href=\"https://pf2.ru/classes/cleric?tab=details\">исцеляющий источник</a>",
   "fields": {},
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "spellshape",
-    "name": "Spellshape"
+    "name": "Метамагия"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4676",
-  "source": "Player Core pg. 118",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/heroic%20recovery",
+  "source": "Основная книга игрока"
  },
  "feat-3639": {
   "name": "Holy Light",
@@ -942,48 +945,44 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-292": {
-  "name": "Improved Command Undead",
-  "html": "<p>Undead creatures find it all but impossible to resist your commands. When you use Command Undead, if the undead succeeds at its save but doesn’t critically succeed, it is your minion for 1 round. If the undead fails its save, it is your minion for 10 minutes. If it critically fails, it is your minion for 24 hours.</p>",
-  "prereqText": "harmful font; Command Undead; evil alignment",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=5\">harmful font</a>; <a href=\"https://2e.aonprd.com/Feats.aspx?ID=277\">Command Undead</a>; evil alignment",
+  "name": "Улучшенная власть над нежитью",
+  "html": "Нежити крайне сложно противиться вашим приказаниям. Когда вы используете Власть над нежитью и цель успешно проходит испытание, но это не критический успех, она становится вашим подручным на 1 раунд. При провале испытания нежить становится вашим подручным на 10 минут, а при критическом провале — на 24 часа.",
+  "prereqText": "повреждающий источник; Власть над нежитью; злое мировоззрение",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/33\" href=\"https://pf2.ru/classes/cleric?tab=details\">повреждающий источник</a>; <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/277\" href=\"https://pf2.ru/feats/command undead\">Власть над нежитью</a>; злое мировоззрение",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=292",
-  "source": "Core Rulebook pg. 125",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/improved%20command%20undead",
+  "source": "Основная книга правил"
  },
  "feat-4677": {
-  "name": "Replenishment of War",
-  "html": "<p>Striking out against your enemies draws praise and protection from your deity. When you damage a creature with a Strike using your deity’s favored weapon, you gain a number of temporary Hit Points equal to half your level, or equal to your level if the Strike was a critical hit. These temporary Hit Points last until the start of your next turn.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4685\">Shared Replenishment</a></p>",
-  "prereqText": "expert in your deity’s favored weapon",
-  "prereqHtml": "expert in your deity’s favored weapon",
+  "name": "Боевое подкрепление",
+  "html": "Ваше божество поощряет нападение на врагов и дарует вам свою защиту. Когда ваш Удар любимым оружием вашего божества наносит урон существу, вы получаете временные ПЗ в количестве, равном половине вашего уровня (при критическом ударе — равном вашему уровню). Временные ПЗ существуют до начала вашего следующего хода.",
+  "prereqText": "эксперт в любимом оружии вашего божества",
+  "prereqHtml": "эксперт в любимом оружии вашего божества",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4677",
-  "source": "Player Core pg. 118",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/replenishment%20of%20war",
+  "source": "Основная книга игрока"
  },
  "feat-4678": {
-  "name": "Shared Avoidance",
-  "html": "<p>You can project your premonitions of danger to your allies. When you use Premonition of Avoidance, allies within 20 feet of you who are rolling the same saving throw against the same hazard also gain a +2 circumstance bonus to their saving throws.</p>",
-  "prereqText": "Premonition of Avoidance",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4647\">Premonition of Avoidance</a>",
+  "name": "Общее предостережение",
+  "html": "Вы можете разделить своё предчувствие опасности с союзниками. Когда вы используете Предотвращающее предостережение, союзники в пределах 20 футов от вас, проходящие то же испытание против той же опасности, также получают ситуативный бонус +2 к этим испытаниям.",
+  "prereqText": "Предотвращающее предостережение",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4647\" href=\"https://pf2.ru/feats/premonition of avoidance\">Предотвращающее предостережение</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4678",
-  "source": "Player Core pg. 118",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/shared%20avoidance",
+  "source": "Основная книга игрока"
  },
  "feat-4679": {
-  "name": "Shield of Faith",
-  "html": "<p>Residual energy from your domain spells bolsters your defenses. When you spend a Focus Point to cast a domain spell, you gain a +1 status bonus to your AC until the start of your next turn.</p>",
-  "prereqText": "Domain Initiate",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4644\">Domain Initiate</a>",
+  "name": "Щит веры",
+  "html": "Остаточная энергия заклинаний вашего домена помогает вам защищаться. Когда вы тратите ФП на сотворение заклинания домена, вы получаете бонус состояния +1 к вашему КБ до начала вашего следующего хода.",
+  "prereqText": "Начальное заклинание домена",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4644\" href=\"https://pf2.ru/feats/domain initiate\">Начальное заклинание домена</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4679",
-  "source": "Player Core pg. 118",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/shield%20of%20faith",
+  "source": "Основная книга игрока"
  },
  "feat-1705": {
   "name": "Through Spell",
@@ -1006,62 +1005,58 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-4680": {
-  "name": "Defensive Recovery",
-  "html": "<p>Your faith provides temporary protection in addition to healing. If the next action you use is to cast harm or heal on a single target and the target regains Hit Points from the spell, it also gains a +2 status bonus to AC and saving throws for 1 round.</p>",
+  "name": "Защитное восстановление",
+  "html": "Сила вашей веры не только исцеляет, но и защищает. Если вашим следующим действием будет сотворение излечения или повреждения на одну цель и эта цель восстановит ПЗ под действием заклинания, она на 1 раунд получает бонус состояния +2 к КБ и испытаниям.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "spellshape",
-    "name": "Spellshape"
+    "name": "Метамагия"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4680",
-  "source": "Player Core pg. 119",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/defensive%20recovery",
+  "source": "Основная книга игрока"
  },
  "feat-4681": {
-  "name": "Domain Focus",
-  "html": "<p>Your devotion to your deity’s domains grows greater, and so does the power granted to you. Whenever you Refocus, completely refill your focus pool.</p>",
+  "name": "Сила домена",
+  "html": "Ваша связь с доменами божества становится всё крепче, растёт и дарованная вам сила. При Фокусировке вы полностью восстанавливаете ФП.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4681",
-  "source": "Player Core pg. 119",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/domain%20focus",
+  "source": "Основная книга игрока"
  },
  "feat-4682": {
-  "name": "Emblazon Antimagic",
-  "html": "<p>Your deity’s symbol protects against offensive magic. When you Emblazon an Armament, you can choose from the following effects instead of the effects listed in that feat. These effects have the same restrictions as the base options.</p><p><ul><li><b>Shield</b> When the wielder has the shield raised, they gain the shield’s circumstance bonus to saving throws against magic, and they can use Shield Block against damage from their enemies’ spells.</li><li><b>Weapon</b> When the weapon’s wielder critically hits with the weapon, they can attempt to counteract a spell on their target, using half their level, rounded up, as the counteract rank. After the attempt, the emblazoned symbol immediately disappears.</li></ul></p>",
-  "prereqText": "Emblazon Armament",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4649\">Emblazon Armament</a>",
+  "name": "Антимагическая эмблема",
+  "html": "Символ вашего божества защищает от вредоносной магии. При применении черты Эмблема на вооружении вы можете использовать следующие эффекты вместо тех, что указаны в её описании. На перечисленные эффекты распространяются те же ограничения, что и на основные.<ul>\n<li><b>Оружие:</b> когда использующий это оружие наносит им критический удар, он может попытаться нейтрализовать одно из действующих на цель заклинаний, используя половину своего уровня (с округлением вверх) в качестве круга нейтрализации. Если он решает так поступить, нанесённый символ исчезает после попытки. </li>\n<li><b>Щит:</b> когда щит поднят, тот, кто его использует, получает его ситуативный бонус к испытаниям против магии и может применять действие Блок щитом против урона вражеских заклинаний. </li>\n</ul>",
+  "prereqText": "Эмблема на вооружении",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4649\" href=\"https://pf2.ru/feats/emblazon armament\">Эмблема на вооружении</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4682",
-  "source": "Player Core pg. 119",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/emblazon%20antimagic",
+  "source": "Основная книга игрока"
  },
  "feat-4683": {
-  "name": "Fortunate Relief",
-  "html": "<p>Your god favors your attempts to remove afflictions and conditions. When you cast a healing spell that attempts to <a href=\"https://2e.aonprd.com/Rules.aspx?ID=371\">counteract</a> an effect, you can roll the counteract check twice and take the higher value.</p>",
+  "name": "Удачное избавление",
+  "html": "Божество помогает вам исцелять недуги и состояния. Когда вы сотворяете заклинание исцеления, которое пытается нейтрализовать эффект, вы можете совершить проверку нейтрализации дважды и выбрать лучший результат.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "fortune",
-    "name": "Fortune"
+    "name": "Удача"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4683",
-  "source": "Player Core pg. 119",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/fortunate%20relief",
+  "source": "Основная книга игрока"
  },
  "feat-3640": {
   "name": "Miraculous Intervention",
@@ -1096,124 +1091,124 @@
   },
   "traits": [
    {
+    "slug": "wizard",
+    "name": "Волшебник"
+   },
+   {
     "slug": "necromancy",
     "name": "Некромантия"
+   },
+   {
+    "slug": "oracle",
+    "name": "Оракул"
    }
   ],
   "url": "https://pf2.ru/feats/necromancer's%20visage",
   "source": "Книга мёртвых"
  },
  "feat-4684": {
-  "name": "Sapping Symbol",
-  "html": "<p>Your religious symbol glows with sacred energy, turning the attacker’s strength to weakness. Attempt a Religion check against the triggering creature’s Will DC. Regardless of the result, the creature is temporarily immune for 1 minute.</p><p><b>Critical Success</b> The creature is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=13\">enfeebled 2</a> until it spends at least 1 action moving away from you.</p><p><b>Success</b> As critical success, but enfeebled 1.</p>",
-  "prereqText": "Raise Symbol",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4658\">Raise Symbol</a>",
+  "name": "Ослабляющий символ",
+  "html": "Ваш символ религии светится божественной энергией, обращая силу атакующего в слабость. Пройдите проверку Религии против СЛ Воли спровоцировавшего существа. Вне зависимости от результата существо временно невосприимчиво к этому эффекту на 1 минуту.\n<br>\n<b>Критический успех:</b> существо получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/71\" href=\"https://pf2.ru/conditions/enfeebled\">слабость 2</a>, пока не потратит хотя бы 1 действие, чтобы отойти от вас.\n<br>\n<b>Успех:</b> аналогичен критическому успеху, но слабость 1.",
+  "prereqText": "Поднятие символа",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4658\" href=\"https://pf2.ru/feats/raise symbol\">Поднятие символа</a>",
   "fields": {
-   "Trigger": "While you have your symbol raised, you are about to take damage from a melee attack"
+   "Условие": "вы должны получить урон от атаки в ближнем бою, пока ваш символ поднят"
   },
   "traits": [
    {
     "slug": "divine",
-    "name": "Divine"
+    "name": "Сакральный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4684",
-  "source": "Player Core pg. 119",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/sapping%20symbol",
+  "source": "Основная книга игрока"
  },
  "feat-4685": {
-  "name": "Shared Replenishment",
-  "html": "<p>When your deity blesses your warlike acts, you can extend that favor to your allies. You can grant the temporary Hit Points from Replenishment of War to an ally within 10 feet instead of gaining them yourself. You can grant these temporary Hit Points to a different ally each time, meaning you might be able to grant them to multiple creatures in a single turn.</p>",
-  "prereqText": "Replenishment of War",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4677\">Replenishment of War</a>",
+  "name": "Совместное подкрепление",
+  "html": "Когда ваше божество награждает вас за ратные подвиги, вы можете разделить его награду с союзниками. Вместо получения временных ПЗ благодаря Боевому подкреплению вы можете передать их союзнику в пределах 10 футов от вас. Каждый раз при срабатывании черты вы можете передавать временные ПЗ новому союзнику, что вполне может позволить в течение одного хода дать их сразу нескольким существам.",
+  "prereqText": "Боевое подкрепление",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4677\" href=\"https://pf2.ru/feats/replenishment of war\">Боевое подкрепление</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4685",
-  "source": "Player Core pg. 119",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/shared%20replenishment",
+  "source": "Основная книга игрока"
  },
  "feat-4686": {
-  "name": "Channeling Block",
-  "html": "<p>You pour divine energy into a desperate block. When you Shield Block, you can expend a harm or heal spell. Roll 1d8 for each rank of the spell, and increase the shield’s Hardness by the total for this block.</p>",
-  "prereqText": "Shield Block",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=5212\">Shield Block</a>",
+  "name": "Проводящий блок",
+  "html": "Вы направляете божественную энергию, чтобы заблокировать удар. Когда вы совершаете Блок щитом, вы можете потратить заклинание излечение или повреждение. Твёрдость щита для этого блока увеличивается на 1d8 за каждый круг этого заклинания.",
+  "prereqText": "Блок щитом",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5212\" href=\"https://pf2.ru/feats/shield block\">Блок щитом</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4686",
-  "source": "Player Core pg. 119",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/channeling%20block",
+  "source": "Основная книга игрока"
  },
  "feat-4687": {
-  "name": "Deity's Protection",
-  "html": "<p>When you call upon your deity’s power to fulfill the promise of their domain, you gain divine protection. After you cast a domain spell, you gain resistance to all damage until the start of your next turn. The amount of resistance is equal to the rank of the domain spell you cast.</p>",
-  "prereqText": "Advanced Domain",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4666\">Advanced Domain</a>",
+  "name": "Защита божества",
+  "html": "Когда вы взываете к силе божества в рамках его домена, оно наделяет вас своей защитой. После сотворения заклинания домена вы до начала своего следующего хода получаете устойчивость ко всему урону. Величина устойчивости равна кругу сотворённого вами заклинания домена.",
+  "prereqText": "Продвинутое заклинание домена",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4666\" href=\"https://pf2.ru/feats/advanced domain\">Продвинутое заклинание домена</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4687",
-  "source": "Player Core pg. 119",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/deity's%20protection",
+  "source": "Основная книга игрока"
  },
  "feat-4688": {
-  "name": "Ebb and Flow",
-  "html": "<p>You can pull forth both vitality and the void simultaneously to harm your enemies and heal your allies. If your next action is to cast a 1-action or 2-action heal or harm spell, choose one creature in range that would be harmed by the spell, and choose another creature within range that would be healed by the spell. Your heal or harm targets both creatures.</p>",
-  "prereqText": "Versatile Font",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4653\">Versatile Font</a>",
+  "name": "Прилив и отлив",
+  "html": "Чтобы одновременно вредить врагам и лечить союзников, вы можете воззвать сразу к энергии жизни и пустоты. Если вашим следующим действием будет сотворение излечения или повреждения за 1 или 2 действия, выберите одно существо в пределах дистанции, которое должно быть исцелено этим заклинанием, и второе существо, которое должно получить урон от этого заклинания. Оба существа станут целями вашего излечения или повреждения.",
+  "prereqText": "Универсальный источник",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4653\" href=\"https://pf2.ru/feats/versatile font\">Универсальный источник</a>",
   "fields": {},
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "spellshape",
-    "name": "Spellshape"
+    "name": "Метамагия"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4688",
-  "source": "Player Core pg. 119",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/ebb%20and%20flow",
+  "source": "Основная книга игрока"
  },
  "feat-4689": {
-  "name": "Fast Channel",
-  "html": "<p>Divine power is always at your fingertips, swiftly responding to your call. When you cast harm or heal by spending 2 actions, you can get the effects of the 3-action version instead of the 2-action version.</p><p>You can do this with harm if you have harmful font or heal if you have healing font (or both if you have Versatile Font).</p>",
-  "prereqText": "harmful font or healing font",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=5\">harmful font or healing font</a>",
+  "name": "Быстрое проведение",
+  "html": "Божественная сила всегда в вашем распоряжении, быстро отзываясь на ваш зов. Когда вы тратите 2 действия для сотворения излечения или повреждения, вы можете вместо этого получить эффекты варианта, требующего 3 действия.<br>\nВы можете использовать эту черту для повреждения, если у вас повреждающий источник, и для излечения, если у вас исцеляющий источник (а если у вас черта Универсальный источник — то для любого из этих заклинаний).",
+  "prereqText": "исцеляющий источник или повреждающий источник",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/33\" href=\"https://pf2.ru/classes/cleric?tab=details\">исцеляющий источник или повреждающий источник</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4689",
-  "source": "Player Core pg. 119",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/fast%20channel",
+  "source": "Основная книга игрока"
  },
  "feat-4690": {
-  "name": "Lasting Armament",
-  "html": "<p>When you sanctify a weapon, it remains sanctified for an extended period. The duration of Sanctify Armament is increased to 1 hour, but it still ends if you use Sanctify Armament on another weapon.</p>",
-  "prereqText": "Sanctify Armament",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4671\">Sanctify Armament</a>",
+  "name": "Длительное освящение вооружения",
+  "html": "Освящение оружия сохраняется намного дольше. Длительность Освящения вооружения увеличивается до 1 часа, но оно всё ещё прекращается при повторном применении на другую цель.",
+  "prereqText": "Освящение вооружения",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4671\" href=\"https://pf2.ru/feats/sanctify armament\">Освящение вооружения</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4690",
-  "source": "Player Core pg. 119",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/lasting%20armament",
+  "source": "Основная книга игрока"
  },
  "feat-4691": {
-  "name": "Premonition of Clarity",
-  "html": "<p>Your deity sends you a vision of faith to steel you against mental attacks. Reroll the triggering saving throw with a +2 circumstance bonus. You must use the second result, even if it’s worse.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4703\">Shared Clarity</a></p>",
+  "name": "Ясное предостережение",
+  "html": "Ваше божество ниспосылает вам видение, ограждающее разум от ментальных атак. Перебросьте спровоцировавшее испытание с ситуативным бонусом +2 и используйте новый результат, даже если он хуже.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You fail a saving throw against a mental effect",
-   "Frequency": "once per hour"
+   "Частота": "1 в час",
+   "Условие": "вы проваливаете испытание против ментального эффекта"
   },
   "traits": [
    {
     "slug": "fortune",
-    "name": "Fortune"
+    "name": "Удача"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4691",
-  "source": "Player Core pg. 120",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/premonition%20of%20clarity",
+  "source": "Основная книга игрока"
  },
  "feat-3643": {
   "name": "Purifying Breeze",
@@ -1253,6 +1248,10 @@
   },
   "traits": [
    {
+    "slug": "wizard",
+    "name": "Волшебник"
+   },
+   {
     "slug": "concentrate",
     "name": "Концентрация"
    },
@@ -1263,196 +1262,186 @@
    {
     "slug": "necromancy",
     "name": "Некромантия"
+   },
+   {
+    "slug": "oracle",
+    "name": "Оракул"
    }
   ],
   "url": "https://pf2.ru/feats/sepulchral%20sublimation",
   "source": "Книга мёртвых"
  },
  "feat-4692": {
-  "name": "Swift Banishment",
-  "html": "<p>The force of your blow sends your victim back to its home plane. You expend a <a href=\"https://2e.aonprd.com/Spells.aspx?ID=19\"><i>banishment</i></a> spell you have prepared, affecting the creature you critically hit without needing to cast the spell. The creature can attempt to resist the spell as normal.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4700\">Improved Swift Banishment</a></p>",
+  "name": "Быстрое изгнание",
+  "html": "Мощь вашего удара столь сильна, что отправляет жертву обратно на родной план. Вы тратите подготовленное заклинание <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1448\" href=\"https://pf2.ru/spells/banishment\">изгнание</a> на цель вашего критического удара без необходимости его сотворения. Существо может пройти испытание против заклинания согласно обычным правилам.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You have a banishment spell prepared",
-   "Trigger": "You critically hit a creature that is not on its home plane"
+   "Условие": "вы наносите критический удар существу, которое не на своём родном плане",
+   "Требования": "у вас есть подготовленное заклинание изгнание"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4692",
-  "source": "Player Core pg. 120",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/swift%20banishment",
+  "source": "Основная книга игрока"
  },
  "feat-4693": {
-  "name": "Eternal Bane",
-  "html": "<p>Your life has made you a nexus for your deity’s vile power. You’re continuously surrounded by a bane spell, with a spell rank equal to half your level (rounded up). The radius is 15 feet, and you can’t increase it. You can Dismiss the spell; if you do, it returns automatically after 1 minute.</p>",
-  "prereqText": "unholy",
-  "prereqHtml": "unholy",
+  "name": "Вечная отповедь",
+  "html": "Преданное служение злу превратило вас в настоящее средоточие нечестивой силы вашего божества. Вас постоянно окружает эффект заклинания отповедь, круг которого равен половине вашего уровня (с округлением вверх). Радиус эффекта — 15 футов, вы не можете его увеличить. Вы можете использовать действие Прекращение для этого заклинания, но в этом случае оно автоматически восстановится через 1 минуту.",
+  "prereqText": "дескриптор «нечестивый»",
+  "prereqHtml": "дескриптор «нечестивый»",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4693",
-  "source": "Player Core pg. 120",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/eternal%20bane",
+  "source": "Основная книга игрока"
  },
  "feat-4694": {
-  "name": "Eternal Blessing",
-  "html": "<p>Your deeds have brought your deity’s grace to you for all of eternity. You’re continuously surrounded by a bless spell, with a spell rank equal to half your level (rounded up). The radius is 15 feet, and you can’t increase it. You can Dismiss the spell; if you do, it returns automatically after 1 minute.</p>",
-  "prereqText": "holy",
-  "prereqHtml": "holy",
+  "name": "Вечное благословение",
+  "html": "Ваши добрые дела не остались незамеченными, и божество ниспослало вам свою вечную милость. Вас постоянно окружает эффект заклинания благословение, круг которого равен половине вашего уровня (с округлением вверх). Радиус эффекта — 15 футов, вы не можете его увеличить. Вы можете использовать действие Прекращение для этого заклинания, но в этом случае оно автоматически восстановится через 1 минуту.",
+  "prereqText": "дескриптор «священный»",
+  "prereqHtml": "дескриптор «священный»",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4694",
-  "source": "Player Core pg. 120",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/eternal%20blessing",
+  "source": "Основная книга игрока"
  },
  "feat-4695": {
-  "name": "Rebounding Smite",
-  "html": "<p>The energy from your smite persists for a moment, allowing you to pass it to a new target. Cast the 1-action version of the harm or heal spell you expended, targeting a creature other than the target of your Strike.</p>",
-  "prereqText": "Channel Smite",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4655\">Channel Smite</a>",
+  "name": "Перенаправленное сокрушение",
+  "html": "Энергия вашего сокрушения на какое-то мгновение задерживается, позволяя вам направить его на новую цель. Сотворите излечение или повреждение (в зависимости от того, что потратили) за 1 действие и выберите целью существо, которое не было целью вашего Удара.",
+  "prereqText": "Сокрушительное проведение",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4655\" href=\"https://pf2.ru/feats/channel smite\">Сокрушительное проведение</a>",
   "fields": {
-   "Trigger": "You miss with your Strike during Channel Smite"
+   "Условие": "вы промахиваетесь Ударом, совершая Сокрушительное проведение"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4695",
-  "source": "Player Core pg. 120",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/rebounding%20smite",
+  "source": "Основная книга игрока"
  },
  "feat-4696": {
-  "name": "Remediate",
-  "html": "<p>If your next action is to use your divine font to cast a 3-action heal or harm spell, you can harness the residual energy to counterbalance opposing forces. In addition to its normal effects, you use your heal or harm spell to attempt to counteract one divine effect in the spell’s area.</p>",
+  "name": "Уравновешивание",
+  "html": "Если вашим следующим действием будет сотворение излечения или повреждения за 3 действия благодаря божественному источнику, вы можете вобрать остаточную энергию заклинания, чтобы уравновесить противоборствующие силы. В дополнение к обычным эффектам вы используете ваше излечение или повреждение, чтобы попытаться нейтрализовать один сакральный эффект в области заклинания.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Frequency": "once per hour"
+   "Частота": "1 в час"
   },
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "spellshape",
-    "name": "Spellshape"
+    "name": "Метамагия"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4696",
-  "source": "Player Core pg. 120",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/remediate",
+  "source": "Основная книга игрока"
  },
  "feat-4697": {
-  "name": "Resurrectionist",
-  "html": "<p>You can cause a creature you bring back from the brink of death to thrive and continue healing. When you restore Hit Points to a dying creature or bring a dead creature back to life and restore Hit Points to it, you grant that creature fast healing 5 for 1 minute. This fast healing ends if the creature is knocked unconscious.</p>",
+  "name": "Воскреситель",
+  "html": "Вы можете запустить восстановительные процессы в организме существа, которое вытащили с того света. Когда вы восстанавливаете ПЗ существу, которое при смерти, или возвращаете к жизни умершее существо и восстанавливаете ему ПЗ, вы даёте ему быстрое исцеление 5 на 1 минуту. Быстрое исцеление прекращается, если существо теряет сознание.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4697",
-  "source": "Player Core pg. 121",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/resurrectionist",
+  "source": "Основная книга игрока"
  },
  "feat-4698": {
-  "name": "Divine Apex",
-  "html": "<p>You can pour divine power into an item, letting the wearer exceed their limits. When you complete your daily preparations, you can touch one worn magical item that doesn't have the apex trait. It gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=532\">apex</a> trait until your next preparations, and you choose one of your deity's <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2071\">divine attributes</a>. The item increases that attribute modifier by 1 or to +4, whichever is higher. A character can benefit from only one apex item at a time, as normal.</p>",
+  "name": "Божественное возвышение",
+  "html": "Вы можете наполнить предмет божественной силой, позволяя носителю превзойти свои пределы. Когда вы завершаете вашу ежедневную подготовку, вы можете прикоснуться к одному носимому магическому предмету без дескриптора «возвышающий». Этот предмет получает дескриптор «возвышающий» до вашей следующей ежедневной подготовки (см. «Основную книгу ведущего»), и вы выбираете одну из божественных характеристик вашего божества. Предмет увеличивает модификатор этой характеристики на 1 или до +4 (смотря что выше). Персонаж может получить преимущество только от одного возвышающего предмета, как обычно.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4698",
-  "source": "Player Core pg. 121",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/divine%20apex",
+  "source": "Основная книга игрока"
  },
  "feat-4699": {
-  "name": "Echoing Channel",
-  "html": "<p>When you pull forth vitality or void energy, you also create a smaller pocket of that energy. If the next action you use is to cast a 2-action harm or heal to heal or damage a single creature, choose one additional creature in range. Target that creature with a 1-action version of the same spell. This spell is the same rank as the 2-action harm or heal you cast and doesn’t cost another spell slot.</p><p><b>Special</b> When taken by an <a href=\"https://2e.aonprd.com/Classes.aspx?ID=64\">animist</a>, this feat has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=837\">apparition</a> trait.</p>",
-  "prereqText": "[Animist] Embodiment Of The Balance",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=64\">[Animist</a>] <a href=\"https://2e.aonprd.com/Feats.aspx?ID=7124\">Embodiment Of The Balance</a>",
+  "name": "Эхо проведения",
+  "html": "При проведении энергии жизни или пустоты вы создаёте небольшое её завихрение. Если вашим следующим действием будет сотворение излечения или повреждения за 2 действия и вы при этом будете наносить урон одному существу или исцелять одно существо, выберите одно дополнительное существо в пределах дистанции. Дополнительное существо становится целью того же заклинания, но в варианте за 1 действие. Вы не тратите ячейку на дополнительное заклинание, его круг равен кругу сотворённого вами заклинания.",
+  "prereqText": "[ Animist ] Embodiment Of The Balance",
+  "prereqHtml": "[ <a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/64\" href=\"https://pf2.ru/classes/animist?tab=details\">Animist</a> ] <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7124\" href=\"https://pf2.ru/feats/embodiment of the balance\">Embodiment Of The Balance</a>",
   "fields": {},
   "traits": [
    {
     "slug": "animist",
-    "name": "Animist"
+    "name": "Анимист"
    },
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "spellshape",
-    "name": "Spellshape"
+    "name": "Метамагия"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4699",
-  "source": "Player Core pg. 121",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/echoing%20channel",
+  "source": "Основная книга игрока"
  },
  "feat-4700": {
-  "name": "Improved Swift Banishment",
-  "html": "<p>You easily banish creatures with your weapon. You can use Swift Banishment as long as you have a spell slot of 5th rank or higher remaining, even if you don’t have banishment prepared. You must sacrifice a prepared spell of 5th rank or higher, and the banishment effect you create is heightened to the rank of that spell. The target takes a –2 circumstance penalty to its save as though you’d paid the extra cost for banishment.</p>",
-  "prereqText": "Swift Banishment",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4692\">Swift Banishment</a>",
+  "name": "Улучшенное быстрое изгнание",
+  "html": "Изгонять существ вашим оружием гораздо проще. Вы можете использовать черту Быстрое изгнание, даже если не подготовили изгнание, — достаточно, чтобы оставалась ячейка 5 круга или выше. Вы жертвуете подготовленным заклинанием 5 круга или выше, а эффект изгнания повышается до значения круга этого заклинания. Цель получает ситуативный штраф -2 к испытанию, как если бы вы заплатили дополнительную стоимость.",
+  "prereqText": "Быстрое изгнание",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4692\" href=\"https://pf2.ru/feats/swift banishment\">Быстрое изгнание</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4700",
-  "source": "Player Core pg. 121",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/improved%20swift%20banishment",
+  "source": "Основная книга игрока"
  },
  "feat-4701": {
-  "name": "Inviolable",
-  "html": "<p>Your deity punishes creatures that harm you. Creatures that hit you with an attack take 3d6 spirit damage every time they do. If you have the holy or unholy trait, you can apply it to this damage.</p>",
+  "name": "Неосквернимость",
+  "html": "Ваше божество карает существ, что вредят вам. Существа, которые попадают по вам атакой, получают 3d6 урона духом. Если у вас есть дескриптор «нечестивый» или «священный», вы можете применить его к этому урону.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4701",
-  "source": "Player Core pg. 121",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/inviolable",
+  "source": "Основная книга игрока"
  },
  "feat-4702": {
-  "name": "Miraculous Possibility",
-  "html": "<p>Your deity empowers you to perform minor miracles, allowing you to readily adapt to the fluctuating needs of your duties. Once during your daily preparations, you can use a spell slot to hold sheer divine potential, rather than using it to prepare a spell. You can use this spell slot to cast any spell you know from the divine spell list that’s at least 2 ranks lower than the slot you designate. The spell acts in all ways as a spell of 2 ranks lower. You don’t have any particular spell prepared in that slot until you cast it.</p>",
+  "name": "Чудесная возможность",
+  "html": "Божество дарует вам способность творить малые чудеса, что позволяет вам лучше исполнять свой долг. Один раз во время вашей ежедневной подготовки вы можете потратить ячейку заклинания, чтобы заполнить её мощью сакрального потенциала, а не каким-то конкретным заклинанием. Вы можете использовать эту ячейку, чтобы сотворить любое известное вам заклинание из списка сакральных заклинаний, но оно должно быть хотя бы на два круга ниже, чем ячейка. Сотворённое таким образом заклинание во всех отношениях будет заклинанием на 2 круга ниже. Пока вы не сотворите заклинание из этой ячейки, в ней не подготовлено никаких заклинаний.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4702",
-  "source": "Player Core pg. 121",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/miraculous%20possibility",
+  "source": "Основная книга игрока"
  },
  "feat-4703": {
-  "name": "Shared Clarity",
-  "html": "<p>You can project your premonitions of clarity to your allies. When you use Premonition of Clarity, allies within 15 feet of you who failed the same saving throw against the same mental effect can also spend their reactions to reroll the failed saving throw with a +2 circumstance bonus.</p>",
-  "prereqText": "Premonition of Clarity",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4691\">Premonition of Clarity</a>",
+  "name": "Общая ясность",
+  "html": "Вы способны разделить своё предчувствие с союзниками. Когда вы используете Ясное предостережение, союзники в пределах 15 футов от вас, провалившие то же испытание против того же ментального эффекта, также могут потратить ответные действия, чтобы перебросить это испытание с ситуативным бонусом +2.",
+  "prereqText": "Ясное предостережение",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4691\" href=\"https://pf2.ru/feats/premonition of clarity\">Ясное предостережение</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4703",
-  "source": "Player Core pg. 121",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/shared%20clarity",
+  "source": "Основная книга игрока"
  },
  "feat-4704": {
-  "name": "Avatar's Audience",
-  "html": "<p>Your extensive service affords you certain divine privileges. First, any creature you encounter knows instinctively that you speak for your deity. Second, if you conduct the commune ritual to contact your deity, you don’t have to pay any cost, and you automatically get a critical success. Third, once per day, you can cast interplanar teleport as a divine innate spell, but only to travel to the realm of your deity. When you cast it this way, its casting time is 1 minute, your religious symbol is a sufficient planar key for this spell, and you appear exactly where you want to be. If you’re in your deity’s realm due to this spell, you can return to the point you left when you cast it by spending a single action, which has the concentrate and divine traits.</p>",
+  "name": "Привилегии аватара",
+  "html": "Благодаря непрекращающемуся служению божество наделило вас определёнными привилегиями. Во-первых, любое встреченное вами существо инстинктивно понимает, что вы говорите от лица своего божества. Во-вторых, при проведении ритуала откровения для связи со своим божеством вам не требуется оплачивать стоимость и вы автоматически получаете критический успех. В-третьих, вы можете один раз в день сотворить межпланарную телепортацию в качестве врождённого сакрального заклинания, но при этом можете переместиться только во владения своего божества. При таком использовании время сотворения заклинания равно 1 минуте, ваш символ религии считается подходящим планарным ключом и вы появляетесь в точности там, где намеревались. Если вы во владениях своего божества благодаря этому заклинанию, то можете вернуться обратно в точку отправления, совершив одиночное действие с дескрипторами «концентрация» и «сакральный».",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4704",
-  "source": "Player Core pg. 121",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/avatar's%20audience",
+  "source": "Основная книга игрока"
  },
  "feat-4705": {
-  "name": "Avatar's Protection",
-  "html": "<p>In moments of danger, you can call upon your god’s form in an instant. You cast avatar from your spell slots. The triggering critical hit is reduced to a normal hit, and its damage is applied after gaining the avatar spell’s temporary Hit Points.</p>",
+  "name": "Защита аватара",
+  "html": "В случае опасности вы мгновенно обретаете облик вашего божества. Вы творите заклинание аватар из своей ячейки заклинания. Спровоцировавший критический удар становится обычным попаданием и наносит урон после того, как вы получите временные ПЗ от заклинания аватар.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You have an avatar spell prepared",
-   "Trigger": "You are critically hit by an enemy"
+   "Условие": "враг попадает по вам критическим ударом",
+   "Требования": "у вас есть подготовленное заклинание аватар"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4705",
-  "source": "Player Core pg. 121",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/avatar's%20protection",
+  "source": "Основная книга игрока"
  },
  "feat-2745": {
   "name": "Dance of Intercession",
@@ -1508,30 +1497,28 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-4706": {
-  "name": "Maker of Miracles",
-  "html": "<p>You are a conduit for truly deific power. You gain an additional 10th-rank spell slot.</p>",
-  "prereqText": "miraculous spell",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=5\">miraculous spell</a>",
+  "name": "Жрец-чудотворец",
+  "html": "Вы — проводник истинной божественной мощи. Вы получаете дополнительную ячейку заклинания 10 круга.",
+  "prereqText": "чудесное заклинание",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/33\" href=\"https://pf2.ru/classes/cleric?tab=details\">чудесное заклинание</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4706",
-  "source": "Player Core pg. 121",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/maker%20of%20miracles",
+  "source": "Основная книга игрока"
  },
  "feat-4707": {
-  "name": "Spellshape Channel",
-  "html": "<p>Deep understanding of divine revelations into the nature of vital essence allows you to freely manipulate the energy of life and death. Use one spellshape action you can perform that normally takes 1 action and can be applied to the harm or heal spell. If you use it in this way, its effects apply only to a harm or heal spell.</p>",
+  "name": "Метамагическое проведение",
+  "html": "Глубокое понимание божественных откровений позволяет вам с лёгкостью проводить энергию. Используйте 1 доступное вам действие с дескриптором «метамагия», которое обычно требует одиночного действия и может быть применено к заклинанию излечение или повреждение. При использовании таким образом его эффекты применяются только к заклинанию излечение или повреждение.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4707",
-  "source": "Player Core pg. 121",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/spellshape%20channel",
+  "source": "Основная книга игрока"
  }
 };

@@ -1071,6 +1071,18 @@
   },
   "traits": [
    {
+    "slug": "witch",
+    "name": "Ведьма"
+   },
+   {
+    "slug": "wizard",
+    "name": "Волшебник"
+   },
+   {
+    "slug": "druid",
+    "name": "Друид"
+   },
+   {
     "slug": "necromancer",
     "name": "Некромант"
    },

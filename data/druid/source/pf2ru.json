@@ -1,0 +1,1900 @@
+{
+ "source": "https://pf2.ru/classes/druid",
+ "fetchedAt": "2026-12-15T02:28:10.302Z",
+ "feats": {
+  "Animal Companion": {
+   "name": "Верный зверь",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    },
+    {
+     "slug": "ranger",
+     "name": "Следопыт"
+    }
+   ],
+   "html": "Вам служит молодой верный зверь, который сопровождает вас в странствиях и выполняет ваши простые команды в меру своих возможностей.\n<br>\n<b><a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/36\" href=\"https://pf2.ru/classes/ranger?tab=details\">Следопыт</a>:</b> при совершении действия <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2257\" href=\"https://pf2.ru/actions/hunt prey\">Охота на добычу</a> ваш верный зверь получает его преимущества и ваше преимущество охотника, если оно у вас есть.",
+   "prereqHtml": "[ <a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/34\" href=\"https://pf2.ru/classes/druid?tab=details\">Друид</a> ] <a class=\"item-link quicklink item-link--druidicorder\" data-key=\"druidicorder/8\" href=\"https://pf2.ru/druidicorders/animal\">орден зверя</a>",
+   "prereqText": "[ Друид ] орден зверя",
+   "fields": {},
+   "url": "https://pf2.ru/feats/animal%20companion",
+   "source": "Основная книга игрока"
+  },
+  "Animal Empathy (Druid)": {
+   "name": "Понимание животных (друид)",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Вы чувствуете родство с обитателями живой природы и можете общаться с ними на базовом уровне. Вы можете общаться с животными: задавать им вопросы, получать ответы и использовать Дипломатию. В большинстве случаев дикие животные как минимум вас выслушают.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/241\" href=\"https://pf2.ru/archetypes/beastmaster\">Повелитель зверей</a>,  <i>Mammoth Lord</i>"
+   },
+   "url": "https://pf2.ru/feats/animal%20empathy%20(druid)",
+   "source": "Основная книга игрока"
+  },
+  "Fire Lung": {
+   "name": "Огненное лёгкое",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Вы провели всю жизнь близко контактируя с пламенем, что приучило ваши лёгкие и глаза к дыму. Вы можете нормально дышать в областях, наполненных пеплом и дымом, без риска задохнуться, и вы игнорируете состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/62\" href=\"https://pf2.ru/conditions/concealed\">плохая видимость</a>, вызванное дымом. Вам нужна успешная чистая проверка со СЛ 10, чтобы оправиться от <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительного урона огнём</a>, а не со СЛ 15 (и СЛ после получения эффективной помощи составляет 5 вместо 10).",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--druidicorder\" data-key=\"druidicorder/5\" href=\"https://pf2.ru/druidicorders/flame\">Орден пламени</a>",
+   "prereqText": "Орден пламени",
+   "fields": {},
+   "url": "https://pf2.ru/feats/fire%20lung",
+   "source": "Secrets of Magic"
+  },
+  "Leshy Familiar": {
+   "name": "Фамильяр-леший",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Вы воплощаете маленький дух природы в растительном теле, создавая спутника-лешего, который помогает вам. Вы получаете фамильяра, у которого есть способность фамильяра гриб или растение на ваш выбор; она не учитывается в обычном числе способностей фамильяра. Связь духа с новым телом недостаточно прочная, поэтому размер фамильяра маленький, как у прочих фамильяров.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--druidicorder\" data-key=\"druidicorder/9\" href=\"https://pf2.ru/druidicorders/leaf\">орден листа</a>",
+   "prereqText": "орден листа",
+   "fields": {},
+   "url": "https://pf2.ru/feats/leshy%20familiar",
+   "source": "Основная книга игрока"
+  },
+  "Plant Empathy": {
+   "name": "Понимание растений",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Вы чувствуете родство с флорой и можете общаться с ней на базовом уровне. Вы можете общаться с грибами и растениями: задавать им вопросы, получать ответы и использовать Дипломатию.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/plant%20empathy",
+   "source": "Основная книга игрока"
+  },
+  "Reach Spell": {
+   "name": "Дальнее заклинание",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    },
+    {
+     "slug": "witch",
+     "name": "Ведьма"
+    },
+    {
+     "slug": "wizard",
+     "name": "Волшебник"
+    },
+    {
+     "slug": "druid",
+     "name": "Друид"
+    },
+    {
+     "slug": "cleric",
+     "name": "Жрец"
+    },
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "spellshape",
+     "name": "Метамагия"
+    },
+    {
+     "slug": "oracle",
+     "name": "Оракул"
+    },
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Вы можете увеличить дистанцию своих заклинаний. Если вашим следующим действием будет <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">Сотворение заклинания</a>, у которого есть дистанция, его дистанция увеличится на 30 футов. Увеличение дистанции заклинания происходит согласно обычным правилам: для заклинания с дистанцией «касание» она увеличится до 30 футов.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/reach%20spell",
+   "source": "Основная книга игрока"
+  },
+  "Shore Step": {
+   "name": "Прибрежный шаг",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Отмели и приливные бассейны всегда манили вас и позволяли вам беспрепятственно передвигаться по ним. Вы игнорируете пересечённую местность, возникающую из-за мелководья. Кроме того, если вы преуспеваете в проверке Акробатики для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2369\" href=\"https://pf2.ru/actions/balance\">Удержания равновесия</a> на скользкой или мокрой поверхности или при проверке Атлетики для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2381\" href=\"https://pf2.ru/actions/swim\">Плавания</a>, результат считается для вас критическим успехом.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--druidicorder\" data-key=\"druidicorder/7\" href=\"https://pf2.ru/druidicorders/wave\">Орден волны</a>",
+   "prereqText": "Орден волны",
+   "fields": {},
+   "url": "https://pf2.ru/feats/shore%20step",
+   "source": "Secrets of Magic"
+  },
+  "Steadying Stone": {
+   "name": "Устойчивый камень",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Земля научила вас оставаться непреклонным и твёрдым. Если вы преуспеваете в проверке Акробатики для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2369\" href=\"https://pf2.ru/actions/balance\">Удержания равновесия</a> на неровной поверхности, состоящей из земли или камня, результат для вас считается критическим успехом. Пока вы остаётесь на земле, вы получаете ситуативный бонус +2 к СЛ вашей Стойкости или Реакции против <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2380\" href=\"https://pf2.ru/actions/shove\">Толчка</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2382\" href=\"https://pf2.ru/actions/trip\">Сбивания с ног</a> направленных на вас. Этот бонус также применяется к испытаниям против заклинаний или эффектов, которые накладывают <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/88\" href=\"https://pf2.ru/conditions/prone\">распластанность</a>. Если вы — <a class=\"item-link quicklink item-link--heritage\" data-key=\"heritage/237\" href=\"https://pf2.ru/heritages/rock dwarf\">скальный дварф</a>, этот бонус увеличивается до +3.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--druidicorder\" data-key=\"druidicorder/6\" href=\"https://pf2.ru/druidicorders/stone\">Орден камня</a>",
+   "prereqText": "Орден камня",
+   "fields": {},
+   "url": "https://pf2.ru/feats/steadying%20stone",
+   "source": "Secrets of Magic"
+  },
+  "Storm Born": {
+   "name": "Бурерождённый",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Под открытым небом в непогоду вы чувствуете себя прекрасно, упиваясь проявлениями природной мощи. Вы не получаете ситуативных штрафов к дистанционным атакам заклинаниями и проверкам Внимания, если они вызваны погодой, а ваши заклинания с целью не требуют совершения чистой проверки против целей в условиях плохой видимости из-за погоды (тумана, например).",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--druidicorder\" data-key=\"druidicorder/10\" href=\"https://pf2.ru/druidicorders/storm\">орден бури</a>",
+   "prereqText": "орден бури",
+   "fields": {},
+   "url": "https://pf2.ru/feats/storm%20born",
+   "source": "Основная книга игрока"
+  },
+  "Untamed Form": {
+   "name": "Дикий облик",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Вы едины с природой и тоже постоянно изменяетесь, адаптируясь под новые условия. Вы получаете заклинание ордена <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1861\" href=\"https://pf2.ru/spells/untamed form\">дикий облик</a>, позволяющее вам превращаться во множество различных форм, список которых вы можете расширить при помощи черт друида.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--druidicorder\" data-key=\"druidicorder/11\" href=\"https://pf2.ru/druidicorders/untamed\">дикий орден</a>",
+   "prereqText": "дикий орден",
+   "fields": {},
+   "url": "https://pf2.ru/feats/untamed%20form",
+   "source": "Основная книга игрока"
+  },
+  "Verdant Weapon": {
+   "name": "Растительное оружие",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    },
+    {
+     "slug": "exploration",
+     "name": "Исследование"
+    }
+   ],
+   "html": "Вы проращиваете семечко, из которого может появиться деревянный посох, кнут-лоза или другое оружие. Вы тратите 10 минут на сбор первобытной энергии в семечке, тем самым помещая в него образ одного изученного вами оружия 0 уровня без механических частей и металлических компонентов. Когда вы держите такое семечко в руке, вы можете потратить одно действие Взаимодействия, чтобы немедленно вырастить из него это оружие; в качестве второго Взаимодействия вы можете вернуть его в форму семечка. Ваше растительное оружие аналогично обычному: на него можно нанести руны и прикрепить талисманы, однако их действие подавляется, пока оружие в форме семечка.<br>\nУ вас может быть только одно такое семечко одновременно. Если вы вырастите другое семечко, то первое немедленно потеряет магические свойства; все руны со старого семечка, подходящие новому оружию, будут перенесены на него бесплатно, но неподходящие руны подавляются.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/verdant%20weapon",
+   "source": "Основная книга игрока"
+  },
+  "Widen Spell": {
+   "name": "Обширное заклинание",
+   "traits": [
+    {
+     "slug": "witch",
+     "name": "Ведьма"
+    },
+    {
+     "slug": "wizard",
+     "name": "Волшебник"
+    },
+    {
+     "slug": "druid",
+     "name": "Друид"
+    },
+    {
+     "slug": "manipulate",
+     "name": "Манипуляция"
+    },
+    {
+     "slug": "spellshape",
+     "name": "Метамагия"
+    },
+    {
+     "slug": "oracle",
+     "name": "Оракул"
+    },
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Вы преобразуете энергию заклинания, чтобы оно подействовало на большую область. Если вашим следующим действием будет Сотворение заклинания без длительности и с областью в виде взрыва, конуса или линии, вы увеличиваете его область. Если радиус взрыва был не менее 10 футов, он увеличивается на 5 футов (область взрыва меньшего радиуса не меняется); если длина конуса или линии была равна 15 или менее футов, она увеличивается на 5 футов; если конус или линия были больше, их длина увеличивается на 10 футов.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/widen%20spell",
+   "source": "Основная книга игрока"
+  },
+  "Call of the Wild": {
+   "name": "Зов природы",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Вы взываете к диким существам за помощью. Вы можете провести 10 минут в единении с природой, чтобы заменить одно из заклинаний, подготовленных в ячейке заклинания друида, призывом животного или призывом растения или гриба равного круга.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/call%20of%20the%20wild",
+   "source": "Основная книга игрока"
+  },
+  "Enhanced Familiar": {
+   "name": "Улучшенный фамильяр",
+   "traits": [
+    {
+     "slug": "animist",
+     "name": "Анимист"
+    },
+    {
+     "slug": "witch",
+     "name": "Ведьма"
+    },
+    {
+     "slug": "wizard",
+     "name": "Волшебник"
+    },
+    {
+     "slug": "druid",
+     "name": "Друид"
+    },
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Вы передаёте фамильяру больше первобытной энергии. Вы можете выбирать четыре способности фамильяра или хозяина каждый день (а не две, как обычно).<br>\n<b>Примечание:</b>.<br>\n[Ведьма] прибавьте дополнительные способности фамильяра, которые вы получаете благодаря классу ведьмы.<br>\n[Волшебник] если ваша магическая диссертация — улучшенная связь с фамильяром, изначальное количество способностей вашего фамильяра (до добавления дополнительных способностей благодаря диссертации) равно четырём.",
+   "prereqHtml": "у вас есть фамильяр",
+   "prereqText": "у вас есть фамильяр",
+   "fields": {
+    "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/207\" href=\"https://pf2.ru/archetypes/elementalist\">Элементалист</a>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/250\" href=\"https://pf2.ru/archetypes/familiar master\">Хозяин фамильяра</a>,  <i>Shadowcaster</i>"
+   },
+   "url": "https://pf2.ru/feats/enhanced%20familiar",
+   "source": "Основная книга игрока"
+  },
+  "Order Explorer": {
+   "name": "Последователь ордена",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Вы изучили тайны другого друидического ордена и прошли все необходимые обряды инициации для вступления в него. Выберите другой друидический орден, кроме своего. Вы получаете черту 1 уровня, для которой выбранный орден указан как критерий. Вы считаетесь членом выбранного ордена при определении критериев соответствия для новых черт. Если вы нарушите табу нового ордена, то лишитесь всех черт и способностей, для которых он требуется, но сохраните остальные способности и черты друида. Вы не получаете никаких других преимуществ нового ордена.<br>\n<b>Примечание:</b> эту черту можно брать несколько раз, каждый раз выбирая новый орден.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/order%20explorer",
+   "source": "Основная книга игрока"
+  },
+  "Poison Resistance": {
+   "name": "Устойчивость к яду",
+   "traits": [
+    {
+     "slug": "alchemist",
+     "name": "Алхимик"
+    },
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Ваша связь с миром природы защищает от некоторых его опасностей. Вы получаете устойчивость к яду, равную половине вашего уровня, а также бонус состояния +1 к испытаниям против ядов.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/239\" href=\"https://pf2.ru/archetypes/assassin\">Ассасин</a>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/259\" href=\"https://pf2.ru/archetypes/poisoner\">Отравитель</a>"
+   },
+   "url": "https://pf2.ru/feats/poison%20resistance",
+   "source": "Основная книга игрока"
+  },
+  "Anthropomorphic Shape": {
+   "name": "Антропоморфный облик",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Гуманоиды не так уж и отличаются от животных — чтобы принять их облик, нужно лишь немного попрактиковаться. Вы добавляете в список дикого облика все формы заклинания <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1560\" href=\"https://pf2.ru/spells/humanoid form\">форма гуманоида</a>.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4713\" href=\"https://pf2.ru/feats/untamed form\">Дикий облик</a>",
+   "prereqText": "Дикий облик",
+   "fields": {},
+   "url": "https://pf2.ru/feats/anthropomorphic%20shape",
+   "source": "Основная книга игрока"
+  },
+  "Brutal Crush": {
+   "name": "Жестокий сокрушительный удар",
+   "traits": [
+    {
+     "slug": "barbarian",
+     "name": "Варвар"
+    },
+    {
+     "slug": "druid",
+     "name": "Друид"
+    },
+    {
+     "slug": "mental",
+     "name": "Ментальный"
+    }
+   ],
+   "html": "Вы научились затуманивать разум врагов болью от ваших жестоких повторяющихся атак. Совершите безоружный <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> по той же цели. Если Удар попадает в цель и наносит дробящий урон, цель получает состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/94\" href=\"https://pf2.ru/conditions/stupefied\">ошеломление 2</a> на 1 раунд (ошеломление 3 при критическом попадании).",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--barbarianinstinct\" data-key=\"barbarianinstinct/8\" href=\"https://pf2.ru/barbarianinstincts/animal\">инстинкт животного</a> или <a class=\"item-link quicklink item-link--druidicorder\" data-key=\"druidicorder/11\" href=\"https://pf2.ru/druidicorders/untamed\">дикий орден</a>",
+   "prereqText": "инстинкт животного или дикий орден",
+   "fields": {
+    "Требования": "ваше последнее действие нанесло дробящий урон с использованием <span class=\"rhombus-wrap\">"
+   },
+   "url": "https://pf2.ru/feats/brutal%20crush",
+   "source": "Рёв дикой природы"
+  },
+  "Creature Comforts": {
+   "name": "Утешение в обличье",
+   "traits": [
+    {
+     "slug": "barbarian",
+     "name": "Варвар"
+    },
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Вы нашли утешение в формах других существ, изолировав себя от чувства страха. Уменьшите значение вашего состояния испуг на 1 (до минимума 0).",
+   "prereqHtml": "инстинкт животного или дикий орден",
+   "prereqText": "инстинкт животного или дикий орден",
+   "fields": {
+    "Условие": "вы получаете состояние <span class=\"rhombus-wrap\">",
+    "Требования": "вы находитесь под действием эффекта с дескриптором <span class=\"rhombus-wrap\">"
+   },
+   "url": "https://pf2.ru/feats/creature%20comforts",
+   "source": "Рёв дикой природы"
+  },
+  "Cryptic Spell": {
+   "name": "Таинственное заклинание",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    },
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "spellshape",
+     "name": "Метамагия"
+    }
+   ],
+   "html": "Вы прячете свою магию в кваканье лягушки, в колыхании деревьев, в вое ветра и мерцании болотного огонька. Если ваше следующее действие — Сотворение заклинания, заклинание получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/522\" href=\"https://pf2.ru/traits/subtle\">незаметное</a>, маскируя проявления заклинания в природных видах и звуках окружающей среды.<br>\nЭтот дескриптор скрывает только действия и проявления сотворения заклинания, но не его эффекты, поэтому наблюдатель всё ещё может увидеть, как вы превращаетесь в гигантского медведя.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Требования": "вы находитесь на природной местности"
+   },
+   "url": "https://pf2.ru/feats/cryptic%20spell",
+   "source": "Тёмный архив"
+  },
+  "Elemental Summons": {
+   "name": "Стихийный призыв",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Вы способны воззвать ко всем стихиям. Вы можете потратить 10 минут в единении с природой, чтобы заменить одно из заклинаний, подготовленных в ячейке заклинаний друида, на призыв элементаля того же круга.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/elemental%20summons",
+   "source": "Основная книга игрока"
+  },
+  "Fire Resistance": {
+   "name": "Устойчивость к огню",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Ваша связь с жаром и пламенем столь крепка, что огонь неохотно использует против вас всю свою силу. Вы получаете устойчивость к огню, равную половине вашего уровня, и ситуативный бонус +1 к испытаниям против эффектов с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/604\" href=\"https://pf2.ru/traits/fire\">огонь</a>.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--druidicorder\" data-key=\"druidicorder/5\" href=\"https://pf2.ru/druidicorders/flame\">Орден пламени</a>",
+   "prereqText": "Орден пламени",
+   "fields": {},
+   "url": "https://pf2.ru/feats/fire%20resistance",
+   "source": "Secrets of Magic"
+  },
+  "Forest Passage": {
+   "name": "В лесу как дома",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Вы всегда находите путь, а растительность будто бы сама расступается, пропуская вас. Вы игнорируете пересечённую местность, создаваемую растениями и грибами, например кусты, лианы и подлесок.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--druidicorder\" data-key=\"druidicorder/9\" href=\"https://pf2.ru/druidicorders/leaf\">орден листа</a>",
+   "prereqText": "орден листа",
+   "fields": {},
+   "url": "https://pf2.ru/feats/forest%20passage",
+   "source": "Основная книга игрока"
+  },
+  "Form Control": {
+   "name": "Власть над обликом",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    },
+    {
+     "slug": "manipulate",
+     "name": "Манипуляция"
+    },
+    {
+     "slug": "spellshape",
+     "name": "Метамагия"
+    }
+   ],
+   "html": "Приложив достаточно стараний и сил, вы можете менять форму на более продолжительное время. Если вашим следующим действием будет сотворение дикого облика, круг дикого облика считается на 2 ниже, чем обычно (минимум 1 круг), но вы можете сохранять его на протяжении указанной длительности заклинания или до 1 часа (смотря что дольше). Вы можете использовать Прекращение в любое время согласно описанию заклинания.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4713\" href=\"https://pf2.ru/feats/untamed form\">Дикий облик</a>",
+   "prereqText": "Дикий облик",
+   "fields": {},
+   "url": "https://pf2.ru/feats/form%20control",
+   "source": "Основная книга игрока"
+  },
+  "Leshy Familiar Secrets": {
+   "name": "Секреты леших-фамильяров",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Секреты ордена листа позволяют вашему фамильяру-лешему лучше пользоваться преимуществами своей формы. Каждый день вы можете выбрать одну дополнительную способность фамильяра из следующего списка. Вы не можете взять больше одной такой способности одновременно благодаря этой черте.\n<ul>\n<li><b>Всплеск растительности:</b> когда ваш фамильяр умирает, из его тела вырывается волна первобытной энергии. Он творит излечение в варианте, требующем 3 действия. Его круг на 1 ниже наивысшего доступного вам круга ячейки заклинания. Излечение получает бонус состояния к ПЗ, восстанавливаемым растениям, равный удвоенному кругу заклинания. Эту способность фамильяра можно выбрать лишь в случае, если вы способны творить заклинания 2 круга с помощью ячеек. </li>\n<li><b>Очищение воздуха:</b> ваш фамильяр очищает воздух, создавая достаточно кислорода для одного существа среднего размера в областях со спёртым воздухом, например в запечатанном зале или межпространственном кармане. Существа в 15-футовой эманации вокруг лешего получают ситуативный бонус +2 к испытаниям против эффектов яда с дескриптором «дыхание», эффектов с дескриптором «обоняние» или, по усмотрению ведущего, иных эффектов, зависящих от дыхания (например, токсичное облако). </li>\n<li><b>Цепкие усики:</b> лианы или иные отростки вашего фамильяра удлиняются и его зона досягаемости увеличивается до 15 футов. </li>\n</ul>",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--druidicorder\" data-key=\"druidicorder/9\" href=\"https://pf2.ru/druidicorders/leaf\">орден листа</a>",
+   "prereqText": "орден листа",
+   "fields": {},
+   "url": "https://pf2.ru/feats/leshy%20familiar%20secrets",
+   "source": "Основная книга игрока"
+  },
+  "Mature Animal Companion (Druid)": {
+   "name": "Взрослый верный зверь",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Ваш верный зверь вырастает и становится взрослым верным зверем, получая ряд дополнительных возможностей.<br>\nВаш верный зверь более самостоятелен. В ходе сцены он может использовать 1 действие во время вашего хода (но не во время другого вашего действия) для Перемещения или Удара, даже если вы не совершали действие Команда животному. В этом случае он не сможет получить дополнительные действия в этот раунд благодаря вашей Команде животному.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4708\" href=\"https://pf2.ru/feats/animal companion\">Верный зверь</a>",
+   "prereqText": "Верный зверь",
+   "fields": {},
+   "url": "https://pf2.ru/feats/mature%20animal%20companion%20(druid)",
+   "source": "Основная книга игрока"
+  },
+  "Natural Swimmer": {
+   "name": "Прирождённый пловец",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Поток воды плавно обтекают вас, позволяя рассекать волны так, как будто вы рождены для этого. Вы получаете скорость плавания 15 футов. Если у вас уже есть постоянная скорость плавания, то плавание в вертикальной плоскости (при погружении или всплытии) не считается для вас движением по пересечённой местности.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--druidicorder\" data-key=\"druidicorder/7\" href=\"https://pf2.ru/druidicorders/wave\">Орден волны</a>",
+   "prereqText": "Орден волны",
+   "fields": {},
+   "url": "https://pf2.ru/feats/natural%20swimmer",
+   "source": "Secrets of Magic"
+  },
+  "Order Magic": {
+   "name": "Магия ордена",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Вы глубже изучили учения нового ордена, получив доступ к заклинанию ордена. Выберите один из орденов, взятых для черты Последователь ордена. Вы получаете начальное заклинание ордена, указанное в его описании.<br>\n<b>Примечание:</b> вы можете брать эту черту несколько раз, каждый раз выбирая для неё новый орден из числа взятых для черты Последователь ордена.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4718\" href=\"https://pf2.ru/feats/order explorer\">Последователь ордена</a>",
+   "prereqText": "Последователь ордена",
+   "fields": {},
+   "url": "https://pf2.ru/feats/order%20magic",
+   "source": "Основная книга игрока"
+  },
+  "Rip and Tear": {
+   "name": "Рвать и метать",
+   "traits": [
+    {
+     "slug": "barbarian",
+     "name": "Варвар"
+    },
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Вы научились истощать своих врагов так же, как это делает охотник, преследующий свою добычу. Совершите безоружный Удар по той же цели. Если Удар попадает и наносит колющий или режущий урон, цель получает дополнительные 1d6 <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительного урона кровотечением</a>. Если ваш уровень 12 или выше, этот продолжительный урон увеличивается до 2d6.",
+   "prereqHtml": "инстинкт животного или дикий орден",
+   "prereqText": "инстинкт животного или дикий орден",
+   "fields": {
+    "Требования": "вашим последним действием был <span class=\"rhombus-wrap\">"
+   },
+   "url": "https://pf2.ru/feats/rip%20and%20tear",
+   "source": "Рёв дикой природы"
+  },
+  "Sheltering Cave": {
+   "name": "Пещера-убежище",
+   "traits": [
+    {
+     "slug": "conjuration",
+     "name": "Воплощение"
+    },
+    {
+     "slug": "druid",
+     "name": "Друид"
+    },
+    {
+     "slug": "earth",
+     "name": "Земля"
+    },
+    {
+     "slug": "exploration",
+     "name": "Исследование"
+    },
+    {
+     "slug": "primal",
+     "name": "Первобытный"
+    }
+   ],
+   "html": "Вы проводите 10 минут, общаясь с духами земли и камня, прося у них убежища. По истечении этого времени земля поднимается и открывается, образуя небольшую пещеру или земляную насыпь диаметром 20 футов и высотой 10 футов. Эта пещера имеет дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/704\" href=\"https://pf2.ru/traits/structure\">строение</a> и те же ограничения, что и строения, созданные магическими предметами. Пещера имеет один вход и обеспечивает укрытие от сил стихий. Пещера сохраняется в течение 12 часов или пока вы не потратите ещё 10 минут, уговорив землю закрыться.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--druidicorder\" data-key=\"druidicorder/6\" href=\"https://pf2.ru/druidicorders/stone\">Орден камня</a>",
+   "prereqText": "Орден камня",
+   "fields": {
+    "Требования": "вы стоите на поверхности, состоящей из земли, камня или схожего материала"
+   },
+   "url": "https://pf2.ru/feats/sheltering%20cave",
+   "source": "Secrets of Magic"
+  },
+  "Snowdrift Spell": {
+   "name": "Снежное заклинание",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    },
+    {
+     "slug": "manipulate",
+     "name": "Манипуляция"
+    },
+    {
+     "slug": "spellshape",
+     "name": "Метамагия"
+    },
+    {
+     "slug": "cold",
+     "name": "Холод"
+    }
+   ],
+   "html": "Воющий ветер и осадки, созданные вашей магией, превращаются в глубокий снег. Если вашим следующим действием будет Сотворение заклинания с дескриптором «вода», «воздух» или «холод» и без дескриптора «огонь», выберите одно существо на земле, попавшее под действие заклинания. Все клетки на земле под этим существом или рядом с ним заполняются снегом по колено. Эти клетки становятся пересечённой местностью до начала вашего следующего хода. Существо может совершить Взаимодействие, чтобы очистить клетку от снега, также снег в клетке тает, если она подвергается воздействию эффекта с дескриптором «огонь».",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--druidicorder\" data-key=\"druidicorder/10\" href=\"https://pf2.ru/druidicorders/storm\">орден бури</a>",
+   "prereqText": "орден бури",
+   "fields": {},
+   "url": "https://pf2.ru/feats/snowdrift%20spell",
+   "source": "Основная книга игрока"
+  },
+  "Advanced Elemental Spell": {
+   "name": "Продвинутое стихийное заклинание",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Ваша связь с одним из великих стихийных аспектов природы углубляется, позволяя вам в большей степени контролировать его силы. Вы получаете продвинутое заклинание, связанное с вашим орденом: если вы являетесь членом Ордена пламени, вы получаете заклинание <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1309\" href=\"https://pf2.ru/spells/combustion\">воспламенение</a>; если вы являетесь членом Ордена камня, вы получаете заклинание <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1307\" href=\"https://pf2.ru/spells/stone lance\">каменное копьё</a>; если вы являетесь членом Ордена бури, вы получаете заклинание <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1305\" href=\"https://pf2.ru/spells/powerful inhalation\">мощный вдох</a>; если вы являетесь членом Ордена волны, вы получаете заклинание <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1311\" href=\"https://pf2.ru/spells/pulverizing cascade\">измельчающий каскад</a>. Увеличьте количество фокальных пунктов в вашем запасе ФП на 1.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--druidicorder\" data-key=\"druidicorder/5\" href=\"https://pf2.ru/druidicorders/flame\">Орден пламени</a>, <a class=\"item-link quicklink item-link--druidicorder\" data-key=\"druidicorder/6\" href=\"https://pf2.ru/druidicorders/stone\">Орден камня</a>, <a class=\"item-link quicklink item-link--druidicorder\" data-key=\"druidicorder/10\" href=\"https://pf2.ru/druidicorders/storm\">Орден Бури</a> или <a class=\"item-link quicklink item-link--druidicorder\" data-key=\"druidicorder/7\" href=\"https://pf2.ru/druidicorders/wave\">Орден волны</a>",
+   "prereqText": "Орден пламени, Орден камня, Орден Бури или Орден волны",
+   "fields": {},
+   "url": "https://pf2.ru/feats/advanced%20elemental%20spell",
+   "source": "Secrets of Magic"
+  },
+  "Current Spell": {
+   "name": "Поточное заклинание",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    },
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "spellshape",
+     "name": "Метамагия"
+    }
+   ],
+   "html": "Повелевая водой или воздухом с помощью магии, вы перенаправляете некоторые из этих потоков, создавая вокруг себя защитный барьер. Если вашим следующим действием будет Сотворение заклинания с дескриптором «вода» или «воздух», то до начала вашего следующего хода вы получаете ситуативный бонус+1 к КБ или ситуативный бонус +2 против дистанционных атак. У этого эффекта будут дескрипторы «вода» и «воздух», если они были у заклинания. Вы также получаете ситуативный бонус +1 ко всем испытаниям против эффектов с этими дескрипторами (если они были у заклинания) до начала своего следующего хода.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Архетип": "Elementalist*"
+   },
+   "url": "https://pf2.ru/feats/current%20spell",
+   "source": "Основная книга игрока"
+  },
+  "Grown of Oak": {
+   "name": "Выращенный из дуба",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Вы можете заставить свою кожу стать крепкой, как древнее дерево, и проделать то же самое для вашего фамильяра. Вы можете творить <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1617\" href=\"https://pf2.ru/spells/oaken resilience\">дубовую кожу</a> неограниченно в качестве врождённого первобытного заклинания с кругом на 1 ниже, чем самый высокий доступный вам круг заклинаний. Это заклинание выбирает целью вас, а также вашего фамильяра-лешего, если он в пределах 30 футов от вас.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--druidicorder\" data-key=\"druidicorder/9\" href=\"https://pf2.ru/druidicorders/leaf\">орден листа</a>",
+   "prereqText": "орден листа",
+   "fields": {},
+   "url": "https://pf2.ru/feats/grown%20of%20oak",
+   "source": "Основная книга игрока"
+  },
+  "Insect Shape": {
+   "name": "Облик насекомого",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Вы лучше узнаёте живую природу, что позволяет вам принимать формы большего количества существ. Вы добавляете в список дикого облика все формы заклинания <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1575\" href=\"https://pf2.ru/spells/insect form\">форма насекомого</a>. Когда вы используете дикий облик, чтобы превратиться в нелетающее насекомое из списка формы зверька, его длительность составляет 24 часа (а не 10 минут, как обычно).",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4713\" href=\"https://pf2.ru/feats/untamed form\">Дикий облик</a>",
+   "prereqText": "Дикий облик",
+   "fields": {},
+   "url": "https://pf2.ru/feats/insect%20shape",
+   "source": "Основная книга игрока"
+  },
+  "Instinctive Support": {
+   "name": "Инстинктивная поддержка",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Когда вы поддерживаете верного зверя, тот поддерживает вас в ответ. После того как ваше заклинание срабатывает, ваш верный зверь получает свои действия на этот ход, как если бы вы отдали Команду животному, но одно из этих действий должно быть Поддержкой. Если ваш верный зверь уже использовал любое другое действие в этот ход, то, как обычно, Поддержку он оказать не сможет.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4708\" href=\"https://pf2.ru/feats/animal companion\">Верный зверь</a>",
+   "prereqText": "Верный зверь",
+   "fields": {
+    "Условие": "вы творите заклинание (кроме фокусов), которое выбирает целью только вашего верного зверя"
+   },
+   "url": "https://pf2.ru/feats/instinctive%20support",
+   "source": "Основная книга игрока"
+  },
+  "Intensified Element Stance": {
+   "name": "Усиленная стихийная стойка",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    },
+    {
+     "slug": "ranger",
+     "name": "Следопыт"
+    },
+    {
+     "slug": "stance",
+     "name": "Стойка"
+    }
+   ],
+   "html": "Вы расходуете стихийное лекарство в своём теле, чтобы усилить собственные атаки, хотя не можете потреблять больше стихийного лекарства до следующего дня. Когда вы находитесь в Усиленной стихийной стойке, ваши удары и вредоносные заклинания дополнительно наносят 1d6 урона определённым существам в зависимости от типа употреблённого стихийного лекарства. Если создатель стихийного лекарства владел навыком приготовления на легендарном уровне, этот урон увеличивается до 2d6. <br>\n<b>Земля:</b> урон <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/524\" href=\"https://pf2.ru/traits/acid\">кислотой</a> против существ с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/732\" href=\"https://pf2.ru/traits/water\">«вода»</a>.<br>\n<b>Огонь:</b> урон <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/604\" href=\"https://pf2.ru/traits/fire\">огнём</a> против существ с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/505\" href=\"https://pf2.ru/traits/metal\">«металл»</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/563\" href=\"https://pf2.ru/traits/construct\">конструкций</a>, преимущественно состоящих из металла.<br>\n<b>Металл:</b> урон <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/586\" href=\"https://pf2.ru/traits/electricity\">электричеством</a> против существ с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/508\" href=\"https://pf2.ru/traits/wood\">«дерево»</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/668\" href=\"https://pf2.ru/traits/plant\">«растение»</a> или конструкций, преимущественно состоящих из дерева или растительных материалов.<br>\n<b>Вода:</b> урон <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/697\" href=\"https://pf2.ru/traits/sonic\">звуком</a> против существ с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/604\" href=\"https://pf2.ru/traits/fire\">«огонь»</a>.<br>\n<b>Дерево:</b> урон <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/555\" href=\"https://pf2.ru/traits/cold\">холодом</a> против существ с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/585\" href=\"https://pf2.ru/traits/earth\">«земля»</a> или конструкций, преимущественно состоящих из земли или камня.",
+   "prereqHtml": "Изученная Медицина",
+   "prereqText": "Изученная Медицина",
+   "fields": {
+    "Доступ": "вы из <a class=\"item-link quicklink item-link--toponym\" data-key=\"toponym/12\" href=\"https://pf2.ru/toponyms/tian xia\">Тянь-Ша</a>",
+    "Требования": "вы употребили <span class=\"rhombus-wrap\">"
+   },
+   "url": "https://pf2.ru/feats/intensified%20element%20stance",
+   "source": "Тянь-Ша. Руководство по персонажам"
+  },
+  "Misty Transformation": {
+   "name": "Туманное превращение",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    },
+    {
+     "slug": "primal",
+     "name": "Первобытный"
+    }
+   ],
+   "html": "Дикие туманы окутывают ваше тело. Вы создаёте туманное облако в 5-футовом взрыве, с центром на одном из углов вашего пространства. Если ваша новая форма Крупная или большего <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2359\" href=\"https://pf2.ru/rules/size, space, and reach?rule=2359\">размера</a>, облако покрывает всё ваше пространство. Все существа в области получают состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/62\" href=\"https://pf2.ru/conditions/concealed\">плохая видимость</a>, а все остальные плохо видимы для них. Облако существует до начала вашего следующего хода, но немедленно рассеивается сильным ветром.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Частота": "1 в минуту",
+    "Условие": "вы трансформируетесь под воздействием эффекта с дескриптором <span class=\"rhombus-wrap\">"
+   },
+   "url": "https://pf2.ru/feats/misty%20transformation",
+   "source": "Рёв дикой природы"
+  },
+  "Steady Spellcasting": {
+   "name": "Невозмутимый заклинатель",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    },
+    {
+     "slug": "witch",
+     "name": "Ведьма"
+    },
+    {
+     "slug": "wizard",
+     "name": "Волшебник"
+    },
+    {
+     "slug": "druid",
+     "name": "Друид"
+    },
+    {
+     "slug": "cleric",
+     "name": "Жрец"
+    },
+    {
+     "slug": "necromancer",
+     "name": "Некромант"
+    },
+    {
+     "slug": "oracle",
+     "name": "Оракул"
+    },
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Вы редко тратите заклинания впустую. Если ответное действие должно сорвать ваше действие сотворения заклинания, вы совершаете чистую проверку со СЛ 15 и при успехе ваше действие не срывается.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/steady%20spellcasting",
+   "source": "Основная книга игрока"
+  },
+  "Storm Retribution": {
+   "name": "Месть бури",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Вы направляете в обидчика поток грозовых ветров и разрядов. Вы сотворяете <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1860\" href=\"https://pf2.ru/spells/tempest surge\">грозовой разряд</a> на противника, спровоцировавшего это ответное действие, и отталкиваете его от себя, перемещая на 5 футов, если он провалит испытание Реакции (или на 10 футов при критическом провале). Это принудительное перемещение.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--druidicorder\" data-key=\"druidicorder/10\" href=\"https://pf2.ru/druidicorders/storm\">орден бури</a>; заклинание ордена <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1860\" href=\"https://pf2.ru/spells/tempest surge\">Грозовой разряд</a>",
+   "prereqText": "орден бури; заклинание ордена Грозовой разряд",
+   "fields": {
+    "Условие": "стоящий рядом с вами противник наносит вам критический удар оружием ближнего боя или безоружной атакой",
+    "Требования": "у вас есть хотя бы 1 неизрасходованный ФП"
+   },
+   "url": "https://pf2.ru/feats/storm%20retribution",
+   "source": "Основная книга игрока"
+  },
+  "Toppling Transformation": {
+   "name": "Сбивающее превращение",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Вы используете образуемое усилие от расширения своего тела, чтобы сместить ближайшее существо. Вы совершаете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2380\" href=\"https://pf2.ru/actions/shove\">Толчок</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2382\" href=\"https://pf2.ru/actions/trip\">Сбивание с ног</a> против находящегося рядом существа. При определении максимального <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2359\" href=\"https://pf2.ru/rules/size, space, and reach?rule=2359\">размера</a> существа, на которое можно воздействовать этой способностью, используйте ваш конечный размер после срабатывания эффекта полиморфа.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Условие": "ваш размер увеличивается под воздействием эффекта с дескриптором <span class=\"rhombus-wrap\">"
+   },
+   "url": "https://pf2.ru/feats/toppling%20transformation",
+   "source": "Рёв дикой природы"
+  },
+  "Can't You See?": {
+   "name": "Разве вы не видите?",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    },
+    {
+     "slug": "ranger",
+     "name": "Следопыт"
+    }
+   ],
+   "html": "Глаз бунтует, разум отторгает увиденное — как бы ни старались те, кто может вас видеть, объяснить, что там, взгляды их друзей просто соскальзывают с вас, как птица, боящаяся приземлиться. Персонаж, пытающийся <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2315\" href=\"https://pf2.ru/actions/point out\">Указать</a> ваше местоположение, должен пройти чистую проверку со СЛ 14. При провале его союзники не понимают его и не уверены, где вы. При критическом провале его союзники думают, что он указал на вас в совершенно другом месте, выбранном ведущим. Аналогично, когда существо критически проваливает <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2301\" href=\"https://pf2.ru/actions/seek\">Поиск</a> вас, пока вы <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/79\" href=\"https://pf2.ru/conditions/hidden\">спрятаны</a> от него или <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/96\" href=\"https://pf2.ru/conditions/undetected\">необнаружены</a> им, оно думает, что вы находитесь в другом месте, выбранном ведущим. В любом случае вы кажетесь спрятанным для существа, которое думает, что вы в другом месте, хотя фактически вы необнаружены им для выбора цели и дальнейшего использования действия Поиск.",
+   "prereqHtml": "Изученный Оккультизм; Экспертная Скрытность",
+   "prereqText": "Изученный Оккультизм; Экспертная Скрытность",
+   "fields": {},
+   "url": "https://pf2.ru/feats/can't%20you%20see%253F",
+   "source": "Тёмный архив"
+  },
+  "Deimatic Display": {
+   "name": "Дейматическое зрелище",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Имитируя то, как животные отпугивают хищников, вы кажетесь крупнее и страшнее. Совершите одну проверку Запугивания для Деморализации и сравните её результат со СЛ Воли каждого существа с дескриптором «гриб», «животное» или «растение» в 15-футовом конусе. При этом Деморализация получает дескриптор «зрение» и подействует только на существ, которые видят вас. Вы не получаете штраф, если существа не знают ваш язык.",
+   "prereqHtml": "Изученное Запугивание",
+   "prereqText": "Изученное Запугивание",
+   "fields": {},
+   "url": "https://pf2.ru/feats/deimatic%20display",
+   "source": "Основная книга игрока"
+  },
+  "Eerie Environs": {
+   "name": "Жуткое окружение",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    },
+    {
+     "slug": "ranger",
+     "name": "Следопыт"
+    }
+   ],
+   "html": "Хотя природный мир может пугать тех, кто к нему не привык — но вы делаете его ещё страшнее. Если вы <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/79\" href=\"https://pf2.ru/conditions/hidden\">спрятаны</a> от существа, вы можете попытаться <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2395\" href=\"https://pf2.ru/actions/demoralize\">Деморализовать</a> его, не теряя состояния спрятанности — имитируя звуки странных зверей или заставляя листву угрожающе шелестеть. При этом вы не получаете штраф к проверке, если цель не понимает ваш язык.",
+   "prereqHtml": "Изученное Запугивание; Изученная Скрытность",
+   "prereqText": "Изученное Запугивание; Изученная Скрытность",
+   "fields": {},
+   "url": "https://pf2.ru/feats/eerie%20environs",
+   "source": "Тёмный архив"
+  },
+  "Eerie Traces": {
+   "name": "Жуткие следы",
+   "traits": [
+    {
+     "slug": "move",
+     "name": "Движение"
+    },
+    {
+     "slug": "druid",
+     "name": "Друид"
+    },
+    {
+     "slug": "exploration",
+     "name": "Исследование"
+    },
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "ranger",
+     "name": "Следопыт"
+    }
+   ],
+   "html": "Следы, которые вы оставляете, странны, каким-то образом обескураживают и выбивают из колеи — они могут идти назад или вести через места, куда никто не додумался бы пройти. Вы превращаете свои следы в жуткие, перемещаясь при этом на расстояние до половины вашей скорости путешествия. Вам не нужно проходить проверку Выживания, чтобы изменить следы, но любой, кто <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2408\" href=\"https://pf2.ru/actions/track\">выслеживает</a> вас, должен пройти испытание Воли против более высокой из ваших классовой СЛ или СЛ заклинаний.<br>\n<b>Успех:</b> выслеживающий не подвергается эффекту.<br>\n<b>Провал:</b> выслеживающий получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/76\" href=\"https://pf2.ru/conditions/frightened\">испуг</a> 1, пока следует за вашими следами. Это состояние не уменьшается, пока выслеживающий не перестанет следовать за вами, и возвращается, если он возобновляет преследование. Если выслеживающий вступает с вами в боевую сцену после преследования, он начинает его с испугом 1.<br>\n<b>Критический провал:</b> аналогично провалу, но ваши тревожные следы заставляют выслеживающего получить испуг 2.",
+   "prereqHtml": "Изученное Запугивание; Изученное Выживание",
+   "prereqText": "Изученное Запугивание; Изученное Выживание",
+   "fields": {},
+   "url": "https://pf2.ru/feats/eerie%20traces",
+   "source": "Тёмный архив"
+  },
+  "Ferocious Shape": {
+   "name": "Свирепый облик",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Вы научились принимать форму свирепых динозавров. Вы добавляете в список дикого облика все формы заклинания <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1489\" href=\"https://pf2.ru/spells/dinosaur form\">форма динозавра</a>. Когда вы используете дикий облик, чтобы принять форму, дающую вам определённый модификатор Атлетики, вы получаете бонус состояния +1 к проверкам Атлетики.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4713\" href=\"https://pf2.ru/feats/untamed form\">Дикий облик</a>",
+   "prereqText": "Дикий облик",
+   "fields": {},
+   "url": "https://pf2.ru/feats/ferocious%20shape",
+   "source": "Основная книга игрока"
+  },
+  "Fey Caller": {
+   "name": "Говорящий с феями",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Вы изучили некоторые трюки фей, которые они используют, чтобы применять первобытную магию для озорства и отвода глаз. Вы добавляете в свой список заклинаний иллюзорную сцену, иллюзорный облик и иллюзорный объект в качестве первобытных заклинаний.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/fey%20caller",
+   "source": "Основная книга игрока"
+  },
+  "Fiery Retort": {
+   "name": "Пламенное возмездие",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    },
+    {
+     "slug": "fire",
+     "name": "Огонь"
+    },
+    {
+     "slug": "evocation",
+     "name": "Эвокация"
+    }
+   ],
+   "html": "Игнорируя боль, вы обжигаете агрессора волной пламени. Противник, спровоцировавший это действие, получает урон огнём, равный вашему уровню.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--druidicorder\" data-key=\"druidicorder/5\" href=\"https://pf2.ru/druidicorders/flame\">Орден пламени</a>",
+   "prereqText": "Орден пламени",
+   "fields": {
+    "Частота": "1 в минуту",
+    "Условие": "стоящий рядом с вами противник попадает по вам оружием ближнего боя или безоружной атакой"
+   },
+   "url": "https://pf2.ru/feats/fiery%20retort",
+   "source": "Secrets of Magic"
+  },
+  "Floral Restoration": {
+   "name": "Растительное восстановление",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    },
+    {
+     "slug": "vitality",
+     "name": "Жизнь"
+    },
+    {
+     "slug": "healing",
+     "name": "Исцеление"
+    }
+   ],
+   "html": "Вы просите растения поблизости поделиться с вами жизненной силой, чтобы восстановить ваши магические силы и тело. Вы восстанавливаете 1 ФП и 4d8 ПЗ.<br>\nВы должны находиться в области размером минимум с 15-футовый квадрат со здоровой растительностью — травой, мхом, водорослями или иной естественной флорой. Применение этой черты не причиняет вреда природе, но не позволяет повторно использовать место для этой черты в течение 24 часов.<br>\nНа 9 уровне и каждые 2 уровня после этого увеличьте исцеление на 1d8.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--druidicorder\" data-key=\"druidicorder/9\" href=\"https://pf2.ru/druidicorders/leaf\">орден листа</a>",
+   "prereqText": "орден листа",
+   "fields": {
+    "Частота": "1 в день"
+   },
+   "url": "https://pf2.ru/feats/floral%20restoration",
+   "source": "Основная книга игрока"
+  },
+  "Forgotten Presence": {
+   "name": "Забытое присутствие",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Мир сговаривается, чтобы держать вас забытым и незамеченным — воспоминания затуманиваются, чернила стирают ваше имя в книгах, а портреты с вами трескаются и искажаются на вашем лице. Персонажи, пытающиеся <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2367\" href=\"https://pf2.ru/actions/recall knowledge\">Вспомнить информацию</a> о вас, получают ситуативный штраф –2. Добавьте <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1655\" href=\"https://pf2.ru/spells/rewrite memory\">манипуляция памятью</a> в свой список заклинаний как первобытное заклинание.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/forgotten%20presence",
+   "source": "Тёмный архив"
+  },
+  "Incredible Companion (Druid)": {
+   "name": "Невероятный зверь (друид)",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Ваш верный зверь продолжает расти и развиваться и становится ловким или лютым верным зверем, получая дополнительные возможности в зависимости от своего типа.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4725\" href=\"https://pf2.ru/feats/mature animal companion (druid)\">Взрослый верный зверь</a>",
+   "prereqText": "Взрослый верный зверь",
+   "fields": {},
+   "url": "https://pf2.ru/feats/incredible%20companion%20(druid)",
+   "source": "Основная книга игрока"
+  },
+  "Raise Menhir": {
+   "name": "Поднятие менгира",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Вы поднимаете из земли монумент друидов вроде менгира или охранного древа, создавая мощную первобытную защиту, которая блокирует все остальные типы магии. Монумент появляется в свободной клетке на земле в пределах 30 футов, которая становится пересечённой местностью. Выберите дескриптор «мистический», «оккультный» или «сакральный»; все существа в пределах 15 футов от монумента получают бонус состояния +2 к испытаниям против эффектов с этим дескриптором. Монумент существует 1 раунд, после чего рассыпается и исчезает в земле или же увядает, превращаясь в ничто, но вы можете использовать для него Поддержание вплоть до 1 минуты.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Частота": "1 в час"
+   },
+   "url": "https://pf2.ru/feats/raise%20menhir",
+   "source": "Основная книга игрока"
+  },
+  "Soaring Shape": {
+   "name": "Крылатый облик",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Крылья избавляют вас от оков земного притяжения. Вы добавляете в список дикого облика формы птицы и летучей мыши, доступные для заклинания <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1437\" href=\"https://pf2.ru/spells/aerial form\">крылатая форма</a>. Если у вас есть <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4730\" href=\"https://pf2.ru/feats/insect shape\">Облик насекомого</a>, вы дополнительно добавляете в список дикого облика форму осы. Если у вас есть <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4734\" href=\"https://pf2.ru/feats/ferocious shape\">Свирепый облик</a>, вы дополнительно добавляете в список дикого облика форму птерозавра. Когда вы используете дикий облик, чтобы принять форму, дающую вам определённый модификатор Акробатики, вы получаете бонус состояния+1 к проверкам Акробатики.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4713\" href=\"https://pf2.ru/feats/untamed form\">Дикий облик</a>",
+   "prereqText": "Дикий облик",
+   "fields": {},
+   "url": "https://pf2.ru/feats/soaring%20shape",
+   "source": "Основная книга игрока"
+  },
+  "Wind Caller": {
+   "name": "Ловец ветров",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Вы ловите ветра и возноситесь на них в небо. Вы получаете заклинание ордена <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1859\" href=\"https://pf2.ru/spells/stormwind flight\">полёт на крыльях бури</a>.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--druidicorder\" data-key=\"druidicorder/10\" href=\"https://pf2.ru/druidicorders/storm\">орден бури</a>",
+   "prereqText": "орден бури",
+   "fields": {},
+   "url": "https://pf2.ru/feats/wind%20caller",
+   "source": "Основная книга игрока"
+  },
+  "Eerie Proclamation": {
+   "name": "Жуткое провозглашение",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    },
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "manipulate",
+     "name": "Манипуляция"
+    },
+    {
+     "slug": "primal",
+     "name": "Первобытный"
+    },
+    {
+     "slug": "curse",
+     "name": "Проклятие"
+    },
+    {
+     "slug": "ranger",
+     "name": "Следопыт"
+    },
+    {
+     "slug": "auditory",
+     "name": "Слух"
+    },
+    {
+     "slug": "linguistic",
+     "name": "Язык"
+    }
+   ],
+   "html": "Вы знаете, что в мире есть места, которые просто неправильны — места, где птицы не поют и где вам всегда кажется, что за вами наблюдают. Вы можете замечать эти места и пробуждать их. Для этого вы должны указать на квадрат 10 на 10 футов, который видите, и произнести зловещее провозглашение в той или иной форме (например, «Это проклятая земля», «Это место с дурным предзнаменованием»). Следующее существо, вошедшее на отмеченную территорию, должно пройти испытание Воли против СЛ ваших заклинаний (если вы друид) или классовой СЛ (если вы следопыт).<br>\n<b>Успех:</b> цель избегает эффекта.<br>\n<b>Провал:</b> с жертвой на проклятой земле происходит что-то ужасное. Детали определяет ведущий — это может быть чисто «природный» несчастный случай (например, она наступает в старый медвежий капкан) или нечто более странное и призрачное. Цель получает состояние на 2 раунда. Бросьте 1d4 по таблице и используйте столбец провала, чтобы определить состояние.<br>\n<b>Критический провал:</b> аналогично провалу, но эффект ошеломляюще мерзок. Используйте столбец критического провала, и состояние длится 1 минуту.\n<table class=\"inner\">\n<tbody>\n<tr>\n<td><b>d4</b></td>\n<td><b>Провал</b></td>\n<td><b>Критический провал</b></td>\n</tr>\n<tr>\n<td>1</td>\n<td><a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/61\" href=\"https://pf2.ru/conditions/clumsy\">Неуклюжесть 2</a></td>\n<td>Неуклюжесть 3</td>\n</tr>\n<tr>\n<td>2</td>\n<td><a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/71\" href=\"https://pf2.ru/conditions/enfeebled\">Слабость 2</a></td>\n<td>Слабость 3</td>\n</tr>\n<tr>\n<td>3</td>\n<td><a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/94\" href=\"https://pf2.ru/conditions/stupefied\">Ошеломление 2</a></td>\n<td>Ошеломление 3</td>\n</tr>\n<tr>\n<td>4</td>\n<td><a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/65\" href=\"https://pf2.ru/conditions/dazzled\">растерянность</a></td>\n<td><a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/59\" href=\"https://pf2.ru/conditions/blinded\">слепота</a> на 1 раунд, затем растерянность</td>\n</tr>\n</tbody>\n</table>",
+   "prereqHtml": "Экспертный Оккультизм; Экспертное Выживание",
+   "prereqText": "Экспертный Оккультизм; Экспертное Выживание",
+   "fields": {
+    "Частота": "1 в час",
+    "Требования": "вы должны находиться либо на природной местности, либо на заброшенной или относительно неиспользуемой искусственной местности (например, в тёмном переулке или доме с привидениями)"
+   },
+   "url": "https://pf2.ru/feats/eerie%20proclamation",
+   "source": "Тёмный архив"
+  },
+  "Elemental Shape": {
+   "name": "Облик элементаля",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Вы понимаете основные природные стихии настолько хорошо, что можете вобрать их в себя, чтобы обратиться в живое их воплощение. Вы добавляете в список дикого облика все формы заклинания <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1510\" href=\"https://pf2.ru/spells/elemental form\">форма элементаля</a>. Пока вы в другой форме, используя дикий облик, вы получаете устойчивость 5 к огню.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4713\" href=\"https://pf2.ru/feats/untamed form\">Дикий облик</a>",
+   "prereqText": "Дикий облик",
+   "fields": {},
+   "url": "https://pf2.ru/feats/elemental%20shape",
+   "source": "Основная книга игрока"
+  },
+  "Harden Flesh": {
+   "name": "Затвердевание тела",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    },
+    {
+     "slug": "earth",
+     "name": "Земля"
+    }
+   ],
+   "html": "Вы укрепляете свою кожу минералами, полученными из земли и камня. Вы получаете устойчивость 3 к физическому урону, за исключением урона от <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2855\" href=\"https://pf2.ru/equipment/adamantine weapon\">адамантина</a>, до начала вашего следующего хода. На 12 уровне и каждые 4 уровня после этого устойчивость увеличивается на 1, до максимального значения 6 на 20 уровне.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--druidicorder\" data-key=\"druidicorder/6\" href=\"https://pf2.ru/druidicorders/stone\">Орден камня</a>",
+   "prereqText": "Орден камня",
+   "fields": {
+    "Требования": "вы стоите на земляной или каменной поверхности"
+   },
+   "url": "https://pf2.ru/feats/harden%20flesh",
+   "source": "Secrets of Magic"
+  },
+  "Healing Transformation": {
+   "name": "Целительное превращение",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    },
+    {
+     "slug": "spellshape",
+     "name": "Метамагия"
+    }
+   ],
+   "html": "Вы пользуетесь преимуществами смены формы, чтобы заживлять раны. Если вашим следующим действием будет Сотворение заклинания (но не фокуса) с дескриптором «полиморф» и только одним существом в качестве цели, это заклинание восстанавливает цели 1d6 ПЗ за каждый свой круг. Это эффект дескриптором «исцеление».",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/healing%20transformation",
+   "source": "Основная книга игрока"
+  },
+  "Overwhelming Energy": {
+   "name": "Проникающая энергия",
+   "traits": [
+    {
+     "slug": "wizard",
+     "name": "Волшебник"
+    },
+    {
+     "slug": "druid",
+     "name": "Друид"
+    },
+    {
+     "slug": "manipulate",
+     "name": "Манипуляция"
+    },
+    {
+     "slug": "spellshape",
+     "name": "Метамагия"
+    },
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "При помощи сложных жестов вы перенастраиваете первобытную энергию вашего заклинания так, что оно преодолевает устойчивость цели. Если вашим следующим действием будет Сотворение заклинания, это заклинание будет частично игнорировать устойчивость цели к звуку, кислоте, огню, холоду или электричеству. Величина игнорируемой устойчивости равна вашему уровню. Черта применяется ко всему наносимому заклинанием урону, в том числе продолжительному, а также урону, наносимому длящимися эффектами заклинания, например огненной стеной. На невосприимчивости существа черта не влияет.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/overwhelming%20energy",
+   "source": "Основная книга игрока"
+  },
+  "Plant Shape": {
+   "name": "Облик растения",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Вы принимаете форму существа-растения. Если у вас нет дикого облика, вы вместо этого можете один раз в день использовать <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1637\" href=\"https://pf2.ru/spells/plant form\">форму растения</a>, повышенную до максимального доступного вам круга ячейки заклинания друида.<br>\nЕсли у вас есть дикий облик, вы добавляете в его список все формы заклинания форма растения. Пока вы в другой форме, используя дикий облик, вы получаете устойчивость 5 к яду.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--druidicorder\" data-key=\"druidicorder/9\" href=\"https://pf2.ru/druidicorders/leaf\">орден листа</a> или <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4713\" href=\"https://pf2.ru/feats/untamed form\">Дикий облик</a>",
+   "prereqText": "орден листа или Дикий облик",
+   "fields": {},
+   "url": "https://pf2.ru/feats/plant%20shape",
+   "source": "Основная книга игрока"
+  },
+  "Primal Howl": {
+   "name": "Первобытный вой",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Ваш верный зверь может издать вой, пропитанный вашей первобытной магией. Он получает следующий особый манёвр вдобавок к любым особым манёврам, которые ему уже известны.\n<span class=\"in-box-ability\"><b>Первобытный вой</b> <span aria-label=\"Two Actions\" class=\"action-icon\" role=\"img\" title=\"Two Actions\">2</span> (<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/697\" href=\"https://pf2.ru/traits/sonic\">звук</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/676\" href=\"https://pf2.ru/traits/primal\">первобытный</a>) <b>Частота:</b> 1 в час; <b>Эффект:</b> ваш зверь воет, усиленный магией природы. Все существа в 30-футовом конусе получают 1d6 урона звуком за каждые 2 уровня вашего зверя (обычное испытание Стойкости против вашей СЛ заклинаний). При провале существа получают <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/76\" href=\"https://pf2.ru/conditions/frightened\">испуг</a> 1, а при критическом провале — испуг 2 (это дополнительный эффект с дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/590\" href=\"https://pf2.ru/traits/emotion\">эмоции</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/598\" href=\"https://pf2.ru/traits/fear\">ужас</a>, и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/647\" href=\"https://pf2.ru/traits/mental\">ментальный</a>).</span>",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4737\" href=\"https://pf2.ru/feats/incredible companion (druid)\">Невероятный зверь</a>",
+   "prereqText": "Невероятный зверь",
+   "fields": {},
+   "url": "https://pf2.ru/feats/primal%20howl",
+   "source": "Основная книга игрока"
+  },
+  "Pristine Weapon": {
+   "name": "Изначальное оружие",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Ваше растительное оружие может преодолеть устойчивость магических существ. Оно считается сделанным из серебра и холодного железа. Если вы наносите критический удар по существу с уязвимостью к серебру или холодному железу, это существо получит 1d6 продолжительного урона от кровотечения: первобытные силы замедляют восстановительные процессы.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4714\" href=\"https://pf2.ru/feats/verdant weapon\">Растительное оружие</a>",
+   "prereqText": "Растительное оружие",
+   "fields": {},
+   "url": "https://pf2.ru/feats/pristine%20weapon",
+   "source": "Основная книга игрока"
+  },
+  "Side by Side (Druid)": {
+   "name": "Бок о бок (друид)",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "В сражении вы координируете действия с верным зверем, попеременно отвлекая врагов и не давая им передышки. Когда вы и ваш верный зверь находитесь рядом с одним противником, вы оба берёте его в тиски вне зависимости от местоположения относительно него.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4708\" href=\"https://pf2.ru/feats/animal companion\">Верный зверь</a>",
+   "prereqText": "Верный зверь",
+   "fields": {
+    "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/241\" href=\"https://pf2.ru/archetypes/beastmaster\">Повелитель зверей</a>"
+   },
+   "url": "https://pf2.ru/feats/side%20by%20side%20(druid)",
+   "source": "Основная книга игрока"
+  },
+  "Thunderclap Spell": {
+   "name": "Громовое заклинание",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    },
+    {
+     "slug": "sonic",
+     "name": "Звук"
+    },
+    {
+     "slug": "spellshape",
+     "name": "Метамагия"
+    }
+   ],
+   "html": "Ваша молния раскалывает воздух, создавая грохочущую ударную волну. Если вашим следующим действием будет Сотворение заклинания без длительности с дескриптором «электричество» или наносящего урон электричеством, которое требует, чтобы существа проходили испытание, сила молнии заклинания создаёт раскат грома вдобавок к остальным эффектам. Каждое существо, провалившее испытание Реакции против заклинания, получает глухоту на 1 раунд, а также распластанность при критическом провале.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--druidicorder\" data-key=\"druidicorder/10\" href=\"https://pf2.ru/druidicorders/storm\">орден бури</a>",
+   "prereqText": "орден бури",
+   "fields": {},
+   "url": "https://pf2.ru/feats/thunderclap%20spell",
+   "source": "Основная книга игрока"
+  },
+  "Defensive Dismissal": {
+   "name": "Защитное прекращение",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Вы меняете свою форму, чтобы избежать потенциально смертельного удара. Вы Прекращаете эффект полиморфа, под которым находитесь, и результатом спровоцировавшего это ответное действие Удара становится обычный успех вместо критического успеха. Если вы больше не помещаетесь в пространстве в результате возвращения к своей обычной форме, это ответное действие не удаётся, и вы не Прекращаете эффект полиморфа.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Условие": "существо, о котором вы осведомлены, наносит критический Удар по вам",
+    "Требования": "вы находитесь под воздействием эффекта с дескриптором <span class=\"rhombus-wrap\">"
+   },
+   "url": "https://pf2.ru/feats/defensive%20dismissal",
+   "source": "Рёв дикой природы"
+  },
+  "Dragon Shape": {
+   "name": "Облик дракона",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Вы можете превращаться в самых известных миру чудовищ. Вы добавляете в список дикого облика все формы заклинания форма дракона. Пока вы в другой форме, используя дикий облик, вы получаете устойчивость 5 к дробящему урону или яду на ваш выбор.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4739\" href=\"https://pf2.ru/feats/soaring shape\">Крылатый облик</a>",
+   "prereqText": "Крылатый облик",
+   "fields": {},
+   "url": "https://pf2.ru/feats/dragon%20shape",
+   "source": "Основная книга игрока"
+  },
+  "Explosive Metamorphosis": {
+   "name": "Взрывная метаморфоза",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    },
+    {
+     "slug": "spellshape",
+     "name": "Метамагия"
+    }
+   ],
+   "html": "Вы используете дополнительную природную энергию для трансформации, создавая всплеск стихийной энергии, дополняющий ваше превращение. Если вашим следующим действием будет <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">Сотворение заклинания</a> (кроме <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2227\" href=\"https://pf2.ru/rules/cantrips?rule=2227\">фокусов</a>) с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/657\" href=\"https://pf2.ru/traits/morph\">«метаморфоза»</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/670\" href=\"https://pf2.ru/traits/polymorph\">«полиморф»</a>, выберите тип урона: <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/524\" href=\"https://pf2.ru/traits/acid\">кислота</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/555\" href=\"https://pf2.ru/traits/cold\">холод</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/586\" href=\"https://pf2.ru/traits/electricity\">электричество</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/604\" href=\"https://pf2.ru/traits/fire\">огонь</a>. Ваша трансформация создаёт 5-футовую эманацию вокруг новой формы, наносящую 1d6 урона выбранного типа за каждый круг заклинания. Каждое существо в этой области проходит обычное испытание Реакции против вашей СЛ заклинаний.<br>\nЕсли ваше действие превращения имеет дескриптор, соответствующий конкретному типу энергетического урона, вы должны выбрать этот тип. Данное действие получает дескриптор, соответствующую выбранному типу энергии.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/explosive%20metamorphosis",
+   "source": "Рёв дикой природы"
+  },
+  "Garland Spell": {
+   "name": "Проращивающее заклинание",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    },
+    {
+     "slug": "manipulate",
+     "name": "Манипуляция"
+    },
+    {
+     "slug": "spellshape",
+     "name": "Метамагия"
+    }
+   ],
+   "html": "Если вашим следующим действием будет Сотворение заклинания с дескриптором «гриб» или «растение», в 10-футовом взрыве в пределах дистанции заклинания появляются растения. Они считаются пересечённой местностью и опасной местностью, покрытой шипами или ядовитыми лианами на ваш выбор. Каждое существо, которое перемещается в одну из этих клеток или завершает в ней свой ход, получает 2d6 урона (колющий урон для шипов или урон ядом для лиан). Существо может получить этот урон только один раз за ход. Вы и ваш фамильяр невосприимчивы к этому урону.<br>\nРастения существуют 1 минуту или пока вы не примените способность повторно (смотря что раньше).<br>\nУрон увеличивается до 3d6 на 16 уровне и до 4d6 на 20 уровне.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--druidicorder\" data-key=\"druidicorder/9\" href=\"https://pf2.ru/druidicorders/leaf\">орден листа</a>",
+   "prereqText": "орден листа",
+   "fields": {},
+   "url": "https://pf2.ru/feats/garland%20spell",
+   "source": "Основная книга игрока"
+  },
+  "Green Tongue": {
+   "name": "Язык растений",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Вы чувствуете особенное родство с растительным миром. Вы (и ваш фамильяр-леший, если он есть) получаете постоянный эффект <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1681\" href=\"https://pf2.ru/spells/speak with plants\">разговора с растениями</a>. Большая часть обычных растений (не существ) узнаёт в вас последователя <a class=\"item-link quicklink item-link--druidicorder\" data-key=\"druidicorder/9\" href=\"https://pf2.ru/druidicorders/leaf\">ордена листа</a> и относится к вам дружелюбно.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4711\" href=\"https://pf2.ru/feats/plant empathy\">Понимание растений</a>",
+   "prereqText": "Понимание растений",
+   "fields": {},
+   "url": "https://pf2.ru/feats/green%20tongue",
+   "source": "Основная книга правил"
+  },
+  "Primal Focus": {
+   "name": "Первобытная сила",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Ваша связь с природой особенно сильна, и вокруг вас постоянно собираются духи природы, помогая быстрее восстановить энергию. При Фокусировке вы полностью восстанавливаете ФП.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/primal%20focus",
+   "source": "Основная книга игрока"
+  },
+  "Primal Summons": {
+   "name": "Первобытный призыв",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Когда вы призываете союзника, вы можете наделить его силой одной из первозданных стихий. Вы получаете заклинание ордена <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1854\" href=\"https://pf2.ru/spells/primal summons\">первобытный призыв</a>.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4716\" href=\"https://pf2.ru/feats/call of the wild\">Зов природы</a>",
+   "prereqText": "Зов природы",
+   "fields": {},
+   "url": "https://pf2.ru/feats/primal%20summons",
+   "source": "Основная книга игрока"
+  },
+  "Purifying Spell": {
+   "name": "Очищающее заклинание",
+   "traits": [
+    {
+     "slug": "water",
+     "name": "Вода"
+    },
+    {
+     "slug": "druid",
+     "name": "Друид"
+    },
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "spellshape",
+     "name": "Метамагия"
+    }
+   ],
+   "html": "Вы очищаете воду в теле существа, чтобы избавить его от болезни. Если вашим следующим действием будет <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">Сотворение заклинания</a> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1554\" href=\"https://pf2.ru/spells/heal\">излечение</a>, нацеленного на одно живое существо, вы можете <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/3280\" href=\"https://pf2.ru/rules/counteracting?rule=3280\">нейтрализовать</a> <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/578\" href=\"https://pf2.ru/traits/disease\">болезнь</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/669\" href=\"https://pf2.ru/traits/poison\">яд</a>, влияющий на цель, в дополнение к другим эффектам <i>исцеления</i>. Если вы это сделаете, <i>исцеление</i> получит дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/732\" href=\"https://pf2.ru/traits/water\">вода</a>.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--druidicorder\" data-key=\"druidicorder/7\" href=\"https://pf2.ru/druidicorders/wave\">Орден волны</a>",
+   "prereqText": "Орден волны",
+   "fields": {},
+   "url": "https://pf2.ru/feats/purifying%20spell",
+   "source": "Secrets of Magic"
+  },
+  "Wandering Oasis": {
+   "name": "Блуждающий оазис",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Вас окружает животворящая энергия. Вы и ваши союзники в пределах 60 футов от вас защищены от сильной жары и холода окружающей среды. Если вы умелы в Выживании на легендарном уровне, вы и эти союзники защищены от лютой жары и холода окружающей среды.",
+   "prereqHtml": "Мастерское Выживание",
+   "prereqText": "Мастерское Выживание",
+   "fields": {},
+   "url": "https://pf2.ru/feats/wandering%20oasis",
+   "source": "Основная книга игрока"
+  },
+  "Bizarre Transformation": {
+   "name": "Причудливое превращение",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    },
+    {
+     "slug": "manipulate",
+     "name": "Манипуляция"
+    },
+    {
+     "slug": "spellshape",
+     "name": "Метамагия"
+    }
+   ],
+   "html": "Формы, которые вы принимаете, не поддаются описанию — химерические виды искривлённых рогов или кислотной слюны. Если ваше следующее действие — сотворение дикого облика, вы можете изменить тип урона одной безоружной атаки, дарованной диким обликом, на один из следующих: <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/524\" href=\"https://pf2.ru/traits/acid\">кислота</a>, дробящий, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/555\" href=\"https://pf2.ru/traits/cold\">холод</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/586\" href=\"https://pf2.ru/traits/electricity\">электричество</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/604\" href=\"https://pf2.ru/traits/fire\">огонь</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/669\" href=\"https://pf2.ru/traits/poison\">яд</a>, колющий или режущий. Выбранная атака получает соответствующий дескриптор.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4713\" href=\"https://pf2.ru/feats/untamed form\">Дикий облик</a>",
+   "prereqText": "Дикий облик",
+   "fields": {},
+   "url": "https://pf2.ru/feats/bizarre%20transformation",
+   "source": "Тёмный архив"
+  },
+  "Cleansing Transformation": {
+   "name": "Очищающее превращение",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Вы научились очищать организм от токсинов вместе с трансформациями своей изменяющей форму магии. Когда вы используете Целительное превращение, ваше заклинание с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/670\" href=\"https://pf2.ru/traits/polymorph\">«полиморф»</a> может также попытаться <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/3280\" href=\"https://pf2.ru/rules/counteracting?rule=3280\">нейтрализовать</a> одну действующую <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/578\" href=\"https://pf2.ru/traits/disease\">болезнь</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/669\" href=\"https://pf2.ru/traits/poison\">яд</a>, поразившую цель. Если вам не удаётся нейтрализовать недуг, вы не можете использовать Очищающее превращение против этого конкретного недуга в течение 24 часов.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4742\" href=\"https://pf2.ru/feats/healing transformation\">Целительное превращение</a>",
+   "prereqText": "Целительное превращение",
+   "fields": {},
+   "url": "https://pf2.ru/feats/cleansing%20transformation",
+   "source": "Рёв дикой природы"
+  },
+  "Reactive Transformation": {
+   "name": "Рефлекторное превращение",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Вы рефлекторно меняете облик, столкнувшись с опасностью. Вы творите <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1861\" href=\"https://pf2.ru/spells/untamed form\">дикий облик</a> и, в зависимости оттого, что вас спровоцировало, превращаетесь в одно из существ, чья форма доступна вам благодаря одной из черт, указанных в критериях. Устойчивости и уязвимости формы применяются против спровоцировавшего урона.\n<ul>\n<li><b>Условие:</b> вы падаете с высоты 10 футов и более; <b>Эффект:</b> выберите форму от <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1437\" href=\"https://pf2.ru/spells/aerial form\">крылатой формы</a>. </li>\n<li><b>Условие:</b> вы получаете дробящий урон или урон <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/669\" href=\"https://pf2.ru/traits/poison\">ядом</a>; <b>Эффект:</b> выберите первобытную форму от формы дракона с устойчивостью к спровоцировавшему урону.  </li>\n<li><b>Условие:</b> вы получаете урон огнём; <b>Эффект:</b> выберите форму элементаля огня от <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1510\" href=\"https://pf2.ru/spells/elemental form\">формы элементаля</a>. </li>\n<li><b>Условие:</b> вы получаете урон ядом; <b>Эффект:</b> выберите форму от <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1637\" href=\"https://pf2.ru/spells/plant form\">формы растения</a>. </li>\n</ul>",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4713\" href=\"https://pf2.ru/feats/untamed form\">Дикий облик</a>; <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4749\" href=\"https://pf2.ru/feats/dragon shape\">Облик дракона</a>, <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4741\" href=\"https://pf2.ru/feats/elemental shape\">Облик элементаля</a>, <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4744\" href=\"https://pf2.ru/feats/plant shape\">Облик растения</a>, или <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4739\" href=\"https://pf2.ru/feats/soaring shape\">Крылатый облик</a>",
+   "prereqText": "Дикий облик; Облик дракона, Облик элементаля, Облик растения, или Крылатый облик",
+   "fields": {
+    "Условие": "варьируется"
+   },
+   "url": "https://pf2.ru/feats/reactive%20transformation",
+   "source": "Основная книга игрока"
+  },
+  "Sow Spell": {
+   "name": "Посеянное заклинание",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    },
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "spellshape",
+     "name": "Метамагия"
+    }
+   ],
+   "html": "Вы вкладываете заклинание в семечко. Если вашим следующим действием будет Сотворение заклинания, требующего 1 или 2 действия, это заклинание будет посеяно в клетке рядом. Вы должны принять все необходимые для заклинания решения в момент его сотворения. В течение следующих 10 минут вы можете приказать своему заклинанию прорасти, произведя свои эффекты, в качестве ответного действия, условием для которого станет перемещение существа в клетку заклинания или клетку рядом с ним. У вас может быть только одно такое заклинание одновременно, и если оно не сработает в течение 10 минут, то будет потрачено впустую. Существа могут заметить посеянное заклинание, успешно пройдя проверку Внимания против вашей СЛ заклинаний.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/sow%20spell",
+   "source": "Основная книга игрока"
+  },
+  "Specialized Companion (Druid)": {
+   "name": "Специализированный зверь (друид)",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Ваш верный зверь продолжает развиваться. Ваш верный зверь получает одну выбранную вами специализацию.<br>\n<b>Примечание:</b> вы можете взять эту черту до трёх раз, каждый раз выбирая верному зверю новую специализацию.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4737\" href=\"https://pf2.ru/feats/incredible companion (druid)\">Невероятный зверь</a>",
+   "prereqText": "Невероятный зверь",
+   "fields": {},
+   "url": "https://pf2.ru/feats/specialized%20companion%20(druid)",
+   "source": "Основная книга игрока"
+  },
+  "Timeless Nature": {
+   "name": "Неувядающая сущность",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Первобытная магия питает вас, и вы перестаёте стареть. Её дыхание в вас столь сильно, что вы получаете бонус состояния +2 к испытаниям против болезней и первобытной магии.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/timeless%20nature",
+   "source": "Основная книга игрока"
+  },
+  "Towering Transformation": {
+   "name": "Возвышающее превращение",
+   "traits": [
+    {
+     "slug": "barbarian",
+     "name": "Варвар"
+    },
+    {
+     "slug": "druid",
+     "name": "Друид"
+    },
+    {
+     "slug": "visual",
+     "name": "Зрение"
+    },
+    {
+     "slug": "mental",
+     "name": "Ментальный"
+    },
+    {
+     "slug": "fear",
+     "name": "Ужас"
+    },
+    {
+     "slug": "emotion",
+     "name": "Эмоции"
+    },
+    {
+     "slug": "rage",
+     "name": "Ярость"
+    }
+   ],
+   "html": "Физический рост вашего тела в процессе трансформации — это зрелище, которое потрясает врагов до глубины души. Каждый враг, чей <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2359\" href=\"https://pf2.ru/rules/size, space, and reach?rule=2359\">размер</a> меньше нового размера вашей формы в пределах 30 футов от вас, должен пройти испытание Воли против вашей классовой СЛ или СЛ заклинаний (что выше).<br>\n<b>Успех:</b> существо избегает эффекта.<br>\n<b>Провал:</b> существо получает состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/76\" href=\"https://pf2.ru/conditions/frightened\">испуг 1</a>.<br>\n<b>Критический провал:</b> существо получает состояние испуг 2, и вы можете отодвинуть его на расстояние до 10 футов от себя. Это <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2364\" href=\"https://pf2.ru/rules/forced movement?rule=2364\">принудительное перемещение</a>.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Условие": "ваш размер увеличился из-за действия эффекта с дескриптором <span class=\"rhombus-wrap\">"
+   },
+   "url": "https://pf2.ru/feats/towering%20transformation",
+   "source": "Рёв дикой природы"
+  },
+  "Verdant Metamorphosis": {
+   "name": "Растительная метаморфоза",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Вы превращаетесь в растительную версию себя самого. Вы получаете дескриптор «растение» и теряете все неподходящие новой форме дескрипторы (обычно для персонажей игроков это дескриптор «гуманоид»). Вы также получаете следующее действие.\n<span class=\"in-box-ability\"><b>Древесный отдых</b> <span aria-label=\"Single Action\" class=\"action-icon\" role=\"img\" title=\"Single Action\">1</span> (<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/561\" href=\"https://pf2.ru/traits/concentrate\">концентрация</a>): вы превращаетесь в дерево или другое растение (не существо). Эффект аналогичен превращению с помощью <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1618\" href=\"https://pf2.ru/spells/one with plants\">слияния с растениями</a>, но ваш КБ становится равен 30. Вы можете использовать <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2311\" href=\"https://pf2.ru/actions/dismiss\">Прекращение</a> для эффекта, чтобы превратиться обратно. Если вы отдохнёте в этой форме на естественном солнечном свету 10 минут, то восстановите ПЗ в количестве, равном половине максимума. Кроме этого, вы таким образом можете и полноценно отдохнуть, чтобы полностью восстановить ПЗ и снять все непостоянные состояния: <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/68\" href=\"https://pf2.ru/conditions/drained\">истощение</a>, <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/71\" href=\"https://pf2.ru/conditions/enfeebled\">слабость</a>, <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/61\" href=\"https://pf2.ru/conditions/clumsy\">неуклюжесть</a>, и <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/94\" href=\"https://pf2.ru/conditions/stupefied\">ошеломление</a>, а также избавиться от всех болезней и ядов с уровнем не выше 19.</span>",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--druidicorder\" data-key=\"druidicorder/9\" href=\"https://pf2.ru/druidicorders/leaf\">орден листа</a>",
+   "prereqText": "орден листа",
+   "fields": {},
+   "url": "https://pf2.ru/feats/verdant%20metamorphosis",
+   "source": "Основная книга игрока"
+  },
+  "Effortless Concentration": {
+   "name": "Непринуждённая концентрация",
+   "traits": [
+    {
+     "slug": "bard",
+     "name": "Бард"
+    },
+    {
+     "slug": "witch",
+     "name": "Ведьма"
+    },
+    {
+     "slug": "wizard",
+     "name": "Волшебник"
+    },
+    {
+     "slug": "druid",
+     "name": "Друид"
+    },
+    {
+     "slug": "necromancer",
+     "name": "Некромант"
+    },
+    {
+     "slug": "sorcerer",
+     "name": "Чародей"
+    }
+   ],
+   "html": "Вы поддерживаете свои активные заклинания почти не задумываясь. Вы немедленно получаете эффекты действия <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддержание</a> для одного из ваших активных заклинаний некроманта.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Условие": "начинается ваш ход"
+   },
+   "url": "https://pf2.ru/feats/effortless%20concentration",
+   "source": "Основная книга игрока"
+  },
+  "Impaling Briars": {
+   "name": "Острые тернии",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Вы можете заполнить область колкими растениями. Вы получаете заклинание ордена <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1857\" href=\"https://pf2.ru/spells/impaling briars\">острые тернии</a>.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--druidicorder\" data-key=\"druidicorder/9\" href=\"https://pf2.ru/druidicorders/leaf\">орден листа</a>",
+   "prereqText": "орден листа",
+   "fields": {},
+   "url": "https://pf2.ru/feats/impaling%20briars",
+   "source": "Основная книга игрока"
+  },
+  "Monstrosity Shape": {
+   "name": "Чудовищный облик",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Вы можете превращаться в могущественное волшебное существо. Вы добавляете в список дикого облика формы пещерного червя и морского змея, доступные для заклинания <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1608\" href=\"https://pf2.ru/spells/monstrosity form\">чудовищная форма</a>. Если у вас есть <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4739\" href=\"https://pf2.ru/feats/soaring shape\">Крылатый облик</a>, вы дополнительно добавляете в список дикого облика форму феникса.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4713\" href=\"https://pf2.ru/feats/untamed form\">Дикий облик</a>",
+   "prereqText": "Дикий облик",
+   "fields": {},
+   "url": "https://pf2.ru/feats/monstrosity%20shape",
+   "source": "Основная книга игрока"
+  },
+  "Too Much to Swallow": {
+   "name": "Не по зубам",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Пускай вы достаточно достаточно малы, чтобы вас можно было просто схватить, вам под силу в любой момент исправить это. Вы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">сотворяете</a> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1861\" href=\"https://pf2.ru/spells/untamed form\">дикий облик</a>. Если вы приняли новую форму, размер которой слишком велик для сдерживающего эффекта, вы автоматически освобождаетесь. В противном случае вы совершаете попытку Освобождения. Если эта способность прекращает эффект, который удерживал вас в пространстве существа, например, эффект способности <a class=\"item-link quicklink link--popup item-link--monsterability\" data-key=\"monsterability/77\" href=\"https://pf2.ru/monsterabilities/swallow whole\">Проглотить целиком</a>, вы выходите из пространства этого существа в соседнюю область, где ваша новая форма может поместиться.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4713\" href=\"https://pf2.ru/feats/untamed form\">Дикий облик</a>",
+   "prereqText": "Дикий облик",
+   "fields": {
+    "Условие": "на вас действует эффект, против которого можно использовать <span class=\"rhombus-wrap\">"
+   },
+   "url": "https://pf2.ru/feats/too%20much%20to%20swallow",
+   "source": "Рёв дикой природы"
+  },
+  "Uplifting Winds": {
+   "name": "Поднимающие ветра",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Ветер готов помочь вам держаться на высоте. Когда вы летите и творите заклинание с дескриптором «воздух» или «электричество», вы получаете бонус состояния +10 к своей скорости полёта и можете немедленно совершить Полёт на расстояние вплоть до половины своей скорости.",
+   "prereqHtml": "<a class=\"item-link quicklink item-link--druidicorder\" data-key=\"druidicorder/10\" href=\"https://pf2.ru/druidicorders/storm\">орден бури</a>",
+   "prereqText": "орден бури",
+   "fields": {},
+   "url": "https://pf2.ru/feats/uplifting%20winds",
+   "source": "Основная книга игрока"
+  },
+  "Invoke Disaster": {
+   "name": "Пробуждение бури",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Вы способны пробудить гнев природы и обрушить его на своих врагов. Вы изучаете заклинание ордена <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1858\" href=\"https://pf2.ru/spells/storm lord\">повелитель бурь</a>.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4740\" href=\"https://pf2.ru/feats/wind caller\">Ловец ветров</a>",
+   "prereqText": "Ловец ветров",
+   "fields": {},
+   "url": "https://pf2.ru/feats/invoke%20disaster",
+   "source": "Основная книга игрока"
+  },
+  "Perfect Form Control": {
+   "name": "Абсолютная власть над обликом",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Благодаря мышечной памяти и магическим способностям вы можете бесконечно долго находиться в другой форме. При использовании Власти над обликом длительность дикого облика становится неограниченной (вместо длительности в 1 час). Вы можете использовать Прекращение для этого заклинания.",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4723\" href=\"https://pf2.ru/feats/form control\">Власть над обликом</a>; Сила 4",
+   "prereqText": "Власть над обликом; Сила 4",
+   "fields": {},
+   "url": "https://pf2.ru/feats/perfect%20form%20control",
+   "source": "Основная книга игрока"
+  },
+  "Primal Aegis": {
+   "name": "Первобытная защита",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Вы окружаете себя непроницаемым слоем ограждающей первобытной энергии. Вы и ваши союзники в пределах 30 футов от вас получаете устойчивость к жизни, кислоте, огню, пустоте, холоду и электричеству, равную вашему модификатору Мудрости.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/primal%20aegis",
+   "source": "Основная книга игрока"
+  },
+  "Hierophant's Power": {
+   "name": "Могущество иерофанта",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    }
+   ],
+   "html": "Вы полностью посвятили себя природе и вобрали в себя всю её мощь. Вы получаете дополнительную ячейку заклинания 10 круга.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {},
+   "url": "https://pf2.ru/feats/hierophant's%20power",
+   "source": "Основная книга игрока"
+  },
+  "Ley Line Conduit": {
+   "name": "Проводник лей-линий",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    },
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    },
+    {
+     "slug": "manipulate",
+     "name": "Манипуляция"
+    },
+    {
+     "slug": "spellshape",
+     "name": "Метамагия"
+    }
+   ],
+   "html": "Вы можете творить заклинания без малейших усилий, черпая силу из пронизывающих мир лей-линий. Если вашим следующим действием будет Сотворение заклинания 5 круга или ниже без длительности, вы не расходуете подготовленное заклинание при сотворении.",
+   "prereqHtml": "",
+   "prereqText": "",
+   "fields": {
+    "Частота": "1 в минуту"
+   },
+   "url": "https://pf2.ru/feats/ley%20line%20conduit",
+   "source": "Основная книга игрока"
+  },
+  "True Shapeshifter": {
+   "name": "Истинный перевертыш",
+   "traits": [
+    {
+     "slug": "druid",
+     "name": "Друид"
+    },
+    {
+     "slug": "concentrate",
+     "name": "Концентрация"
+    }
+   ],
+   "html": "Вы выходите за рамки возможного. Один раз в день вы можете сотворить воплощение природы, чтобы превратиться в кайдзю, даже если оно вами не подготовлено; если у вас есть черта Облик растения, вы вместо этого можете превратиться в зелёного человека. Вы также получаете следующее занятие.\n<span class=\"in-box-ability\"><b>Истинное превращение</b> <span aria-label=\"Two Actions\" class=\"action-icon\" role=\"img\" title=\"Two Actions\">2</span> (<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/561\" href=\"https://pf2.ru/traits/concentrate\">концентрация</a>) <b>Требования:</b> вы под действием <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4713\" href=\"https://pf2.ru/feats/untamed form\">Дикого облика</a>; <b>Эффект:</b> вы перевоплощаетесь в любую другую форму из вашего списка дикого облика; в случае если у форм разная длительность, используйте меньшую для определения оставшейся длительности.</span>",
+   "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4749\" href=\"https://pf2.ru/feats/dragon shape\">Облик дракона</a>; <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4713\" href=\"https://pf2.ru/feats/untamed form\">Дикий облик</a>",
+   "prereqText": "Облик дракона; Дикий облик",
+   "fields": {},
+   "url": "https://pf2.ru/feats/true%20shapeshifter",
+   "source": "Основная книга игрока"
+  }
+ },
+ "options": {
+  "Animal": {
+   "name": "Орден зверя",
+   "html": "Вам кажется, что вы достигли большего взаимопонимания со зверями,  чем с собственным народом, и с вами всегда путешествует  ваш верный зверь.<br>\n<b>Навык Ордена:</b> Атлетика.<br>\n<b>Черта Друида:</b> <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4708\" href=\"https://pf2.ru/feats/animal companion\">Верный зверь</a>.<br>\n<b>Заклинание Ордена:</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1855\" href=\"https://pf2.ru/spells/heal animal\">Излечение животного</a>.<br>\n<b>Табу:</b> беспричинно жестоко относиться к животным или убивать их\nбез необходимости. Вы всё ещё можете обороняться от нападения\nживотных и убивать их для употребления в пищу.",
+   "url": "https://pf2.ruhttps://pf2.ru/druidicorders/animal"
+  },
+  "Flame": {
+   "name": "Орден пламени",
+   "html": "Вы чувствуете родство с пламенем и можете использовать его для сохранения и разрушения. Навык Акробатика является для вас изученным. Вы также получаете черту друида <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/2970\" href=\"https://pf2.ru/feats/fire lung\">Огненное лёгкое</a>. Вы получаете заклинание ордена <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1308\" href=\"https://pf2.ru/spells/wildfire\">Пожар</a>. Позволять неестественному огню распространяться или предотвращать возникновение естественного огня таким образом, чтобы это наносило вред окружающей среде, является анафемой для вашего ордена (это не мешает вам использовать огонь разрушительно и не заставляет вас бороться с контролируемым или естественным огнём).",
+   "url": "https://pf2.ruhttps://pf2.ru/druidicorders/flame"
+  },
+  "Leaf": {
+   "name": "Орден листа",
+   "html": "Вы восхищаетесь богатствами природы, выступая и в роли садовника,  и в роли стража диких мест. В сопровождении лешего-фамильяра вы помогаете растительности восстановиться после  стихийных бедствий или неконтролируемой экспансии цивилизации  и обращаете растения против тех, кто относится к ним  без уважения.\n<br>\n<b>Навык Ордена:</b> Дипломатия.<br>\n<b>Черта Друида:</b> <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4710\" href=\"https://pf2.ru/feats/leshy familiar\">Фамильяр-леший</a>.<br>\n<b>Заклинание Ордена:</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1856\" href=\"https://pf2.ru/spells/cornucopia\">Рог изобилия</a>.<br>\n<b>Табу:</b> беспричинно жестоко относиться к растениям и грибам или\nуничтожать их без необходимости. Вы всё ещё можете обороняться\nот нападения растений и грибов и собирать их, когда это\nнужно для выживания.",
+   "url": "https://pf2.ruhttps://pf2.ru/druidicorders/leaf"
+  },
+  "Stone": {
+   "name": "Орден камня",
+   "html": "Вы выносливы, как камень, и вы успокаиваетесь, оказавшись в обширных каменных сооружениях, как естественных, так и искусственных. Навык Ремесло является для вас изученным. Вы также получаете черту друида <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/2972\" href=\"https://pf2.ru/feats/steadying stone\">Устойчивый камень</a>. Вы получаете заклинание ордена <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1306\" href=\"https://pf2.ru/spells/crushing ground\">Дробящая земля</a>. Отравление или загрязнение земли и безрассудная добыча с целью разграбления земельных природных ресурсов являются анафемой для вашего ордена (это не мешает вам ответственно использовать землю).",
+   "url": "https://pf2.ruhttps://pf2.ru/druidicorders/stone"
+  },
+  "Storm": {
+   "name": "Орден бури",
+   "html": "Вне зависимости от того, родились ли вы во время шторма или  пережили удар молнии среди ясного неба, ныне ваше сердце  несёт в себе ярость бури, и это позволяет вам управлять разрушительными  раскатами грома и летать на крыльях штормовых  ветров.\n<br>\n<b>Навык Ордена:</b> Акробатика.<br>\n<b>Черта Друида:</b> <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4712\" href=\"https://pf2.ru/feats/storm born\">Бурерождённый</a>.<br>\n<b>Заклинание Ордена:</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1860\" href=\"https://pf2.ru/spells/tempest surge\">Грозовой разряд</a>.<br>\n<b>Табу:</b> загрязнять воздух, а также не карать тех, кто сильно загрязняет  его или вызывает изменения климата. Вы не обязаны  предпринимать какие-либо действия, если вред природе возможен  лишь потенциально, а также впустую жертвовать собой,  вступая в схватку с явно более сильным противником.",
+   "url": "https://pf2.ruhttps://pf2.ru/druidicorders/storm"
+  },
+  "Untamed": {
+   "name": "Дикий орден",
+   "html": "В вас звучит первобытный непокорный зов дикой природы.  Вы могли быть воспитаны диким зверем или же самостоятельно  отвергли фальшь городов, в одном из которых выросли. Так  или иначе, теперь вы способны менять форму и преображаться  в дикого зверя.\n<br>\n<b>Навык Ордена:</b> Запугивание.<br>\n<b>Черта Друида:</b> <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4713\" href=\"https://pf2.ru/feats/untamed form\">Дикий облик</a>.<br>\n<b>Заклинание Ордена:</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1862\" href=\"https://pf2.ru/spells/untamed shift\">Дикая метаморфоза</a>.<br>\n<b>Табу:</b> жить оседло из-за тяги к благам цивилизации. Вы всё ещё  можете покупать и использовать рукотворные товары и находиться  в городах во время приключений, но вам нельзя всецело  полагаться на подобные удобства или считать такие места своим  постоянным домом.",
+   "url": "https://pf2.ruhttps://pf2.ru/druidicorders/untamed"
+  },
+  "Wave": {
+   "name": "Орден волны",
+   "html": "Вода — источник жизни, и вы научились формировать её поток. Навык Медицина является для вас изученным. Вы также получаете черту друида <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/2971\" href=\"https://pf2.ru/feats/shore step\">Прибрежный шаг</a>. Вы получаете заклинание ордена <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1310\" href=\"https://pf2.ru/spells/rising surf\">Вздымающийся прибой</a>. Загрязнение воды или оставление безнаказанными тех, кто загрязняет водные источники, является анафемой для вашего ордена (это не заставляет вас принимать меры против потенциального загрязнения воды или жертвовать собой против явно превосходящего противника).",
+   "url": "https://pf2.ruhttps://pf2.ru/druidicorders/wave"
+  }
+ },
+ "features": {
+  "Druidic Order": {
+   "name": "Друидический орден",
+   "html": "Становясь друидом, вы присоединяетесь к одному из друидических орденов, который даёт вам классовую черту, заклинание ордена (см. ниже) и дополнительный изученный навык, связанный с ним. Вы навсегда сохраните членство в изначальном ордене, но известны случаи, когда друиды просили разрешения изучить пути и других орденов, чтобы лучше понять окружающий мир. Друиды игроков чаще остальных пользуются силами сразу нескольких друидических орденов.\n <br>\n Заклинания ордена — фокальные заклинания, для сотворения которых требуется потратить 1 ФП. Вначале ваш запас ФП равен 1. Вы восстанавливаете все ФП во время ежедневной подготовки, а также можете восстановить 1 ФП, если потратите 10 минут на занятие <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2621\" href=\"https://pf2.ru/actions/refocus\">Фокусировка</a>, чтобы пообщаться с местными духами природы или совершить какое-либо деяние во благо природы так, как принято в вашем ордене.\n <br>\n Фокальные заклинания автоматически повышаются до значения круга, равного половине вашего уровня (с округлением вверх), совсем как фокусы. Фокальные заклинания не требуют использования ячеек заклинаний, сотворить их с помощью ячеек нельзя. Определённые черты друида могут дать вам новые фокальные заклинания. Ваш максимум ФП равен числу известных вам фокальных заклинаний, но единовременно более 3 ФП у вас быть не может.\n <br>\n<b>Навык ордена:</b> вы изучаете данный навык. Если вы уже изучили его, то изучаете любой другой навык по вашему выбору.\n <br>\n<b>Черта друида:</b> вы получаете данную черту друида 1 уровня в качестве дополнительной черты.\n <br>\n<b>Заклинание ордена:</b> вы автоматически получаете данное заклинание ордена на 1 уровне.\n <br>\n<b>Табу:</b> это табу добавляется к общим табу друидов."
+  },
+  "Druid Spellcasting": {
+   "name": "Заклинания друида",
+   "html": "В вас течёт сила дикой природы. Вы заклинатель и можете творить заклинания первобытной традиции, используя занятие <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">Сотворение заклинания</a> (см. «Сотворение заклинаний»). При сотворении заклинаний как друид ваши слова силы могут быть обращением к природе или отголоском древних обетов, а направляющие магию жесты ваших рук могут быть подобны колеблющимся ветвям ивы или взмахам когтей. На 1 уровне вы каждое утро можете подготовить два заклинания 1 круга и 5 фокусов. Выбирайте их из числа обычных заклинаний из списка первобытных заклинаний либо из числа иных первобытных заклинаний, к которым у вас есть доступ и которые вы изучили с помощью <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2366\" href=\"https://pf2.ru/actions/learn a spell\">Изучения заклинания</a>.\n <br>\n Подготовленные заклинания остаются доступны, пока вы их не сотворите либо пока не будете снова подготавливать заклинания. Количество заклинаний, которые вы можете подготовить в день, называется вашими ячейками заклинаний.\n <br>\n По мере роста друида в уровне количество заклинаний, которые вы можете подготовить в день, будет увеличиваться, максимальный круг доступных для сотворения заклинаний также будет расти (см. таблицу).\n <br>\n Для определения эффективности некоторых заклинаний может потребоваться проверка атаки заклинанием или бросок врага против вашей СЛ заклинаний (как правило, испытание). Вашей ключевой характеристикой служит Мудрость, поэтому именно её модификатор используется для проверок атаки заклинанием и СЛ заклинаний.\n<p><strong>Повышение заклинаний</strong></p>\n Когда вы получите ячейки заклинаний 2 круга и выше, вы можете занять их усиленными версиями заклинаний низких кругов. При этом круг заклинания повышается до круга ячейки. Эффект многих заклинаний усиливается при повышении до определённого круга.\n<p><strong>Фокусы</strong></p>\n Фокусы — заклинания особого типа, не использующие ячейки заклинаний. Фокусы можно применять неограниченно, любое количество раз в день. Фокус всегда автоматически повышается до значения круга, равного половине вашего уровня (с округлением вверх), — как правило, это максимально доступный вам круг ячейки заклинания друида. Так, фокусы друида 1 уровня будут заклинаниями 1 круга, а фокусы друида 5 уровня — заклинаниями 3 круга."
+  },
+  "Wildsong": {
+   "name": "Дикая песнь",
+   "html": "В дополнение к полученным благодаря народу языкам вы изучаете и  <i>Дикую песнь</i> — тайный язык, известный лишь друидическим орденам. Дикая песнь — мелодичный тональный язык, похожий скорее на звуки животных, чем на речь, а его алфавит состоит из фракталов и спиралей, напоминающих морские ракушки, кристаллы снежинок или листья папоротника. Обучать Дикой песне кого-либо, кроме друидов, — табу."
+  },
+  "Voice of Nature": {
+   "name": "Зов природы",
+   "html": "Вы получаете черту друида <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4709\" href=\"https://pf2.ru/feats/animal empathy (druid)\">Понимание животных</a> или <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4711\" href=\"https://pf2.ru/feats/plant empathy\">Понимание растений</a> по своему выбору."
+  },
+  "Shield Block": {
+   "name": "Блок щитом",
+   "html": "Вы получаете общую черту <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5212\" href=\"https://pf2.ru/feats/shield block\">Блок щитом</a>, дающую вам ответное действие, которое позволяет принять часть урона на щит."
+  },
+  "Wild Willpower": {
+   "name": "Непоколебимость",
+   "html": "Вашу первобытную волю, словно величайшего зверя, невозможно укротить. Ваш уровень умения в испытаниях Воли повышается до мастерского. Когда вы получаете успех в испытании Воли, он считается для вас критическим успехом."
+  }
+ }
+}

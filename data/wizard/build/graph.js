@@ -1,4 +1,4 @@
-// Сгенерировано tools/fetch-wizard-aon.mjs — не редактируйте вручную (правьте data/wizard/manual или source и пересоберите).
+// Сгенерировано tools/build-wizard.mjs — не редактируйте вручную (правьте data/wizard/manual или source и пересоберите).
 window.CLASS_DATA = {
  "meta": {
   "classId": "wizard",

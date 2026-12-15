@@ -74,6 +74,19 @@
       }
     ]
   },
+  "pf2ru": {
+    "cards": "clericdoctrine",
+    "features": {
+      "Doctrine": "Доктрина",
+      "Deity": "Божество",
+      "Cleric Spellcasting": "Заклинания жреца",
+      "Divine Font": "Божественный источник",
+      "Sanctification": "Дескриптор",
+      "Resolute Faith": "Непоколебимость",
+      "Divine Defense": "Божественная защита",
+      "Miraculous Spell": "Чудесное заклинание"
+    }
+  },
   "themes": [
     "theme-font",
     "theme-spellshape",

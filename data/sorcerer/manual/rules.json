@@ -42,6 +42,19 @@
       ]
     }
   },
+  "pf2ru": {
+    "cards": "sorcererbloodline",
+    "features": {
+      "Bloodline": "Наследие",
+      "Sorcerer Spellcasting": "Заклинания чародея",
+      "Spell Repertoire": "Репертуар заклинаний",
+      "Sorcerous Potency": "Могущество чародея",
+      "Signature Spells": "Фирменные заклинания",
+      "Magical Fortitude": "Магическая стойкость",
+      "Majestic Will": "Непоколебимость",
+      "Bloodline Paragon": "Эталон наследия"
+    }
+  },
   "themes": [
     "theme-blood",
     "theme-evolution",

@@ -2,91 +2,79 @@
 (window.CLASS_TEXT = window.CLASS_TEXT || {})["pf2ru"] = {
  "root": {
   "name": "Оракул",
-  "html": "A divine spellcaster who draws power from a mystery, at the price of an oracular curse that grows as cursebound abilities are used. The mystery is chosen at 1st level (cards above the tree); some feats require a particular mystery.<hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=61\">Oracle Spellcasting</a></h4><p>You have an unfiltered connection to the great powers of the universe and the planes beyond, and you can let this power spill forth in the form of divine magic. You are a spellcaster, and you can cast spells of the divine tradition using the Cast a Spell activity. As an oracle, when you cast spells, your incantations may spill from your lips rapidly as you speak in tongues or intone in a voice not quite your own, and your gestures might be wild and unrestrained as religious ecstasy briefly touches your mind.</p><p>Each day, you can cast up to three 1st-rank spells. You must know spells to cast them, and you learn them via the spell repertoire class feature. The number of spells you can cast each day is called your spell slots.</p><p>As you increase in level as an oracle, your number of spells per day increases, as does the highest rank of spells you can cast, as shown on the Oracle Spells per Day table.</p><p>Some of your spells require you to attempt a spell attack to see how effective they are, or have your enemies roll against your spell DC (typically by attempting a saving throw). Since your key attribute is Charisma, your spell attack modifiers and spell DCs use your Charisma modifier.</p><p>When you get spell slots of 2nd rank and higher, you can fill those slots with stronger versions of lower-rank spells. This increases the spell's rank, heightening it to match the spell slot. You must have a spell in your spell repertoire at the rank you want to cast in order to heighten it to that rank. Many spells have specific improvements when they are <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2225371\">heightened</a> to certain ranks. The signature spells class feature lets you heighten certain spells freely.</p><p>Some of your spells are cantrips. A cantrip is a special type of spell that doesn't use spell slots. You can cast a cantrip at will, any number of times per day. A cantrip is automatically heightened to half your level rounded up— this is usually equal to the highest rank of oracle spell slot you have. For example, as a 1st-level oracle, your cantrips are 1st-rank spells, and as a 5th-level oracle, your cantrips are 3rd-rank spells.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=61\">Revelation Spells</a></h4><p>The powers of your mystery manifest in the form of revelation spells. Revelation spells are a type of <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2228\">focus spell</a>. It costs 1 Focus Point to cast a focus spell. You refill your focus pool during your daily preparations, and you can regain 1 Focus Point by spending 10 minutes using the Refocus activity to search for omens in a way befitting your mystery, like gazing into a fire, throwing bones and seeing how they fall, or meditating to hear the voices of those who came before you.</p><p>Focus spells are automatically heightened to half your level rounded up, much like cantrips. Focus spells don't require spell slots, and you can't cast them using spell slots. Certain feats give you more focus spells.</p><p>The maximum Focus Points your focus pool can hold is equal to the number of focus spells you have, but it can never be more than 3 points.</p><p>You learn a revelation spell at 1st level and start with a focus pool of 1 Focus Point. This spell is an initial revelation spell determined by your mystery. You can learn additional revelation spells through oracle feats.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=61\">Oracular Curse</a></h4><p>As an oracle, you can tap into the pure and unmitigated divine power of creation to supplement your spellcasting via cursebound abilities. These abilities grant you special benefits, but the backlash of letting this power into your mortal body manifests as an oracular curse. The more cursebound abilities you use, the more your curse worsens, but you might gain divine benefits even as it tightens its grip on your soul.</p><p>Your oracular curse is expressed using the cursebound condition, a unique condition that affects only oracles. Immediately after the first time you use a cursebound ability, you become cursebound 1, and if you use a cursebound ability while you are already cursebound, you increase the value of your cursebound condition by 1 after the ability resolves. At lower levels, you can tolerate only a modest amount of divine power, and your cursebound condition can't increase beyond cursebound 2; as you grow in levels, you can open yourself to even more power and your cursebound condition can progress to 3 and finally 4. Once saturated in divine power, your soul can't absorb any more, and so you can't use a cursebound ability if you are already at your maximum cursebound condition.</p><p>Your oracular curse lists the specific effects of being cursebound, which are cumulative as your curse progresses. You remain cursebound until you Refocus, which reduces your cursebound condition by 1 in addition to restoring a Focus Point. As your curse is a direct result of divine power, you cannot mitigate, reduce, or remove the effects of your curse or any ability with the cursebound trait by any means other than Refocusing. For example, if a cursebound effect makes creatures <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=62\">concealed</a> from you, you can't negate that concealed condition through a magic item or spell, such as <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1709\"><i>sure strike</i></a> (though you would still benefit from the other effects of that item or spell). Likewise, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1467\"><i>cleanse affliction</i></a> and similar abilities don't affect your curse at all.</p><p>At 1st level, you gain a cursebound oracle feat determined by your mystery, and you can learn additional cursebound abilities through oracle feats.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=61\">Mysterious Resolve</a></h4><p>The power of your mystery blazing in your soul makes it harder for other powers to grip your mind. Your proficiency rank for Will saves increases to master. When you roll a success on a Will save, you get a critical success instead.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=61\">Divine Access</a></h4><p>Your mystery offers you strange access to spells typically reserved for more conventional worshippers. Choose one deity who grants one of your mystery’s granted domains. Add up to three cleric spells of your choice granted by that deity to your spell list, and to your spell repertoire as soon as you can cast spells of the appropriate rank.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=61\">Major Curse</a></h4><p>You’ve learned to better tolerate the conflicting powers wreaking havoc on your body. The maximum cursebound value you can have increases from cursebound 2 to cursebound 3.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=61\">Oracular Senses</a></h4><p>You have always been able to sense a bit more than others. Your proficiency rank for Perception increases to expert.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=61\">Extreme Curse</a></h4><p>You have mastered a precarious balance between the conflicting divine powers of your mystery, allowing you to tolerate a perilous degree of divine curse. The maximum cursebound value you can have increases from cursebound 3 to cursebound 4.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=61\">Greater Mysterious Resolve</a></h4><p>Your time spent in contemplation of the mysteries of creation has given you a powerful mind and soul. Your proficiency rank for Will saves increases to legendary. When you roll a success on a Will save, you get a critical success instead. When you roll a critical failure on a Will save, you get a failure instead. When you fail a Will save against a damaging effect, you take half damage.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=61\">Oracular Clarity</a></h4><p>You now fully grasp the nature of the divine power behind your mystery, allowing you to work magic akin to miracles. Add two common 10th-rank divine spells to your repertoire. You gain a single 10th-rank spell slot you can use to cast one of those two spells using oracle spellcasting. You don’t gain more 10th-rank spells as you level up, unlike other spell slots, and you can’t use 10th-rank slots with abilities that give you more spell slots or that let you cast spells without expending spell slots. You can take the Oracular Providence feat to gain a second slot.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=61",
-  "note": "Описание есть только в оригинале Archives of Nethys."
+  "html": "<h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/oracle\">Заклинания оракула</a></h4>Вы напрямую связаны с могущественными силами Вселенной и внешних планов и способны пропускать их мощь через себя, претворяя её в сакральную магию. Вы заклинатель и можете творить заклинания сакральной традиции, используя занятие Сотворение заклинания. Когда вы творите заклинания как оракул, ваш разум ненадолго охватывает религиозный экстаз, и с ваших с губ стремительно сыплются мантры на незнакомых языках, которые порою и вовсе произносит чей-то чужой голос, в то время как ваши руки бесконтрольно свершают какие- то\nбезумные жесты.<br>\nКаждый день вы можете сотворить до трёх известных вам заклинаний 1 круга. Заклинания изучаются при помощи классовой особенности репертуар заклинаний. Количество ежедневно доступных вам для сотворения заклинаний называется вашими ячейками заклинаний.<br>\nПо мере роста оракула в уровнях ваше количество заклинаний в день будет увеличиваться, максимальный круг доступных для сотворения заклинаний также будет расти.<br>\nДля определения эффективности некоторых заклинаний может потребоваться проверка атаки заклинанием или бросок врага против вашей СЛ заклинаний (как правило, испытание). Вашей ключевой характеристикой служит Харизма, поэтому именно её модификатор используется для проверок атаки заклинанием и СЛ заклинаний.\n<p><strong>Повышение заклинаний</strong></p>\nКогда вы получите ячейки заклинаний 2 круга и выше, вы сможете занять их усиленными версиями заклинаний низких кругов. При этом круг заклинания повышается до круга ячейки. Для повышения заклинания в вашем репертуаре должен быть его вариант нужного вам круга. Эффект многих заклинаний усиливается при повышении до определённого.<br>\nКлассовая особенность фирменные заклинания позволяет вам свободно повышать определённые заклинания.\n<p><strong>Фокусы</strong></p>\nФокусы — заклинания особого типа, не использующие ячейки заклинаний. Фокусы можно применять неограниченно, любое количество раз в день. Фокус всегда автоматически повышается до значения круга, равного половине вашего уровня (с округлением вверх), — как правило, это максимально доступный вам круг ячейки заклинания оракула. Так, фокусы оракула 1 уровня будут заклинаниями 1 круга, а фокусы оракула 5 уровня — заклинаниями 3 круга.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/oracle\">Заклинания откровения</a></h4>Сила вашей тайны проявляется через заклинания откровения — <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2228\" href=\"https://pf2.ru/rules/focus spells?rule=2228\">фокальные заклинания</a>, для сотворения которых требуется потратить 1 ФП. Вначале ваш запас ФП равен 1. Вы восстанавливаете все ФП во время ежедневной подготовки, а также можете восстановить 1 ФП, если потратите 10 минут на занятие Фокусировка, чтобы узреть знамения подобающим вашей тайне способом — глядя в огонь, бросая кости и изучая, как они упадут, или медитируя, желая услышать голоса ваших предшественников.<br>\nФокальные заклинания автоматически повышаются до значения круга, равного половине вашего уровня (с округлением вверх).  Фокальные заклинания не требуют использования ячеек заклинаний, сотворить их с помощью ячеек  нельзя. Определённые черты могут дать вам новые фокальные  заклинания.  Ваш максимум ФП\nравен числу известных вам фокальных заклинаний, но единовременно более 3 ФП у вас быть не может. <br>\nНа 1 уровне вы узнаёте одно заклинание откровения, которое\nзависит от выбранной вами тайны. Новые заклинания откровения вы можете выучить при помощи определённых черт оракула.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/oracle\">Проклятие оракула</a></h4>Желая сотворить заклинание с дескриптором «оковы проклятия», оракулы обращаются к чистой и неукротимой сакральной\nмощи мироздания. Такие заклинания дают вам особые преимущества, однако за то, что вы пускаете в своё смертное тело подобную мощь, вы расплачиваетесь проклятием оракула. Чем больше\nвы используете способностей с дескриптором «оковы проклятия», тем сильнее проявляется ваше проклятие — но даже когда\nего оковы сомкнутся на вашей душе, вы всё ещё будете способны обращаться к сакральным силам.<br>\nПроклятие оракула воплощается в виде уникального состояния  оков проклятия, которое бывает только у оракулов. При первом использовании способности с дескриптором «оковы проклятия» вы получаете оковы проклятия 1. Если вы используете  способность с дескриптором «оковы проклятия», уже обладая  состоянием оковы проклятия, то значение состояния повышается на 1 сразу после применения эффектов способности. На низких уровнях вы способны вынести лишь небольшую толику сакральной мощи, и значение вашего состояния оков проклятия  не может превышать 2. Однако по мере получения опыта и роста вашего уровня вы научитесь впитывать всё больше энергии,  и максимальное значение оков проклятия вырастет сначала до 3,  а затем до 4. У вашей души есть пределы того, сколько сакральных сил она способна провести через себя, поэтому вы не можете использовать способности с дескриптором «оковы проклятия», если вы уже достигли максимального значения состояния  оков проклятия.<br>\nВ описании вашего проклятия оракула указаны конкретные  эффекты оков проклятия, которые копятся по мере роста значения состояния. Оковы проклятия сохраняются до тех пор, пока  вы не совершите Фокусировку — в вашем случае она не только  восстанавливает 1 ФП, но и снижает значение состояния оков  проклятия на 1. Поскольку ваше проклятие — прямое проявление сакральной мощи, вы не можете смягчить, снизить или  убрать эффекты вашего проклятия оракула иными способами,  кроме Фокусировки. Например, если ваше проклятие делает  врагов <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/62\" href=\"https://pf2.ru/conditions/concealed\">плохо видимыми</a> для вас, вы не можете отменить это состояние магическим предметом или заклинанием вроде <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1709\" href=\"https://pf2.ru/spells/sure strike\">верного удара</a> (хотя вы всё ещё получите прочие преимущества этого  предмета или заклинания). <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1467\" href=\"https://pf2.ru/spells/cleanse affliction\">Избавление от недуга</a> и аналогичные  способности также никак не влияют на ваше проклятие оракула.<br>\nНа 1 уровне вы получаете черту оракула с дескриптором «оковы проклятия», которая зависит от вашей тайны. В будущем вы  сможете изучить дополнительные способности с дескриптором  «оковы проклятия», выбирая соответствующие черты оракула.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/oracle\">Непоколебимость</a></h4>Мощь избранной вами тайны, пылающая в вашей душе, мешает  другим завладеть вашим разумом. Ваш уровень умения в испытаниях Воли повышается до мастерского. Если вы получаете успех  в испытании Воли, он считается для вас критическим успехом.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/oracle\">Доступ к божественности</a></h4>Тайна непостижимым образом даровала вам возможность творить заклинания, которые обычно доступны лишь тем, кто истово верует. Выберите одно божество, которое даёт домен, связанный с вашей тайной. Добавьте в ваш список заклинаний 3 или менее заклинания жреца по вашему выбору из числа заклинаний\nэтого божества. Вы можете выбирать их, когда добавляете заклинания в репертуар заклинаний или заменяете их.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/oracle\">Значительное проклятие</a></h4>Вы научились лучше уравновешивать конфликтующие силы, раздирающие ваше тело на части. Ваше максимальное значение состояния оков проклятия повышается до 3.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/oracle\">Эксперт Внимания</a></h4>Вы всегда были чувствительнее окружающих. Ваш уровень умения во Внимании повышается до экспертного.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/oracle\">Невыносимое проклятие</a></h4>Вы научились поддерживать нестойкий баланс между конфликтующими божественными силами вашей тайны, что позволяет\nвам выдерживать даже наихудшие проявления вашего проклятия. Ваше максимальное значение состояния оков проклятия\nповышается до 4.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/oracle\">Улучшенная непоколебимость</a></h4>Время, проведённое в размышлениях над тайнами мироздания,  укрепило ваш разум и вашу душу. Ваш уровень умения в испытаниях Воли повышается до легендарного. Если вы получаете успех   в испытании Воли, он считается для вас критическим успехом.  Когда вы получаете критический провал в испытании Воли, он  считается для вас обычным провалом. Когда вы получаете провал  (но не критический провал) в испытании Воли против наносящего урон эффекта, получаемый вами урон уменьшается вдвое.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/oracle\">Ясность оракула</a></h4>Вы наконец-то полностью осознали природу сакральных сил,  питающих вашу тайну, что позволяет вам творить поистине  чудо действенную магию. Добавьте в свой репертуар два обычных сакральных заклинания 10 круга. Вы получаете одну ячейку 10 круга, которую можете потратить на сотворение одного  из этих заклинаний в качестве заклинания оракула. Повышая уровень, вы не получаете дополнительных ячеек 10 круга  и не можете использовать ячейки 10 круга в сочетании со способностями, дающими дополнительные ячейки заклинаний  или позволяющими творить заклинания без затрат ячеек. Вы  можете взять черту Прозрение оракула, чтобы получить вторую такую ячейку.\n        </div>\n      </div>\n      <div class=\"non-print\">\n      </div>\n    </div>\n    <div class=\"tab-content\"",
+  "url": "https://2e.aonprd.com/Classes.aspx?ID=61"
  },
  "group-mystery": {
   "name": "Таинство",
-  "html": "<p>An oracle wields divine power, but not from a single divine being. This power could come from a potent concept or ideal, the attention of multiple divine entities whose areas of concern all touch on that subject, or a direct and dangerous conduit to raw divine power. This is the oracle's mystery, a source of divine magic not beholden to any deity.</p><p>Choose the mystery that empowers your magic. Your mystery grants you additional spells, and special focus spells called revelation spells. Your mystery also gives you a unique cursebound ability that lets you draw upon the divine, as well as dictating the effects of the oracular curse that falls upon you when you touch too much of this power.</p><p>The list of oracle mysteries can be found <a href=\"https://2e.aonprd.com/Mysteries.aspx\">here</a></p><p>The powers of your mystery manifest in the form of revelation spells. Revelation spells are a type of <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2228\">focus spell</a>. It costs 1 Focus Point to cast a focus spell. You refill your focus pool during your daily preparations, and you can regain 1 Focus Point by spending 10 minutes using the Refocus activity to search for omens in a way befitting your mystery, like gazing into a fire, throwing bones and seeing how they fall, or meditating to hear the voices of those who came before you.</p><p>Focus spells are automatically heightened to half your level rounded up, much like cantrips. Focus spells don't require spell slots, and you can't cast them using spell slots. Certain feats give you more focus spells.</p><p>The maximum Focus Points your focus pool can hold is equal to the number of focus spells you have, but it can never be more than 3 points.</p><p>You learn a revelation spell at 1st level and start with a focus pool of 1 Focus Point. This spell is an initial revelation spell determined by your mystery. You can learn additional revelation spells through oracle feats.</p><p>As an oracle, you can tap into the pure and unmitigated divine power of creation to supplement your spellcasting via cursebound abilities. These abilities grant you special benefits, but the backlash of letting this power into your mortal body manifests as an oracular curse. The more cursebound abilities you use, the more your curse worsens, but you might gain divine benefits even as it tightens its grip on your soul.</p><p>Your oracular curse is expressed using the cursebound condition, a unique condition that affects only oracles. Immediately after the first time you use a cursebound ability, you become cursebound 1, and if you use a cursebound ability while you are already cursebound, you increase the value of your cursebound condition by 1 after the ability resolves. At lower levels, you can tolerate only a modest amount of divine power, and your cursebound condition can't increase beyond cursebound 2; as you grow in levels, you can open yourself to even more power and your cursebound condition can progress to 3 and finally 4. Once saturated in divine power, your soul can't absorb any more, and so you can't use a cursebound ability if you are already at your maximum cursebound condition.</p><p>Your oracular curse lists the specific effects of being cursebound, which are cumulative as your curse progresses. You remain cursebound until you Refocus, which reduces your cursebound condition by 1 in addition to restoring a Focus Point. As your curse is a direct result of divine power, you cannot mitigate, reduce, or remove the effects of your curse or any ability with the cursebound trait by any means other than Refocusing. For example, if a cursebound effect makes creatures <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=62\">concealed</a> from you, you can't negate that concealed condition through a magic item or spell, such as <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1709\"><i>sure strike</i></a> (though you would still benefit from the other effects of that item or spell). Likewise, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1467\"><i>cleanse affliction</i></a> and similar abilities don't affect your curse at all.</p><p>At 1st level, you gain a cursebound oracle feat determined by your mystery, and you can learn additional cursebound abilities through oracle feats.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=61"
+  "html": "Оракул распоряжается сакральными силами, но исходят они\nне от одного конкретного божества. Эти способности могут проистекать из мощной идеи или идеала, от внимания многих божеств, чьи области интересов касаются какой-то тайны, также оракул может иметь прямую и крайне опасную связь с чистой священной мощью. Это тайна оракула, источник сакральной магии, не связанный с конкретным божеством.<br>\nВыберите тайну, которая станет источником вашей магии. Она наделит вас дополнительными заклинаниями, а также особыми фокальными заклинаниями, которые зовутся заклинаниями откровения. От выбранной вами тайны зависит то, как будет работать ваша уникальная способность «оковы проклятия», которая позволяет черпать силы из сакрального источника, а также эффекты проклятия оракула, которое обрушится\nна вас, если вы злоупотребите этой силой.",
+  "url": "https://pf2.ru/classes/oracle"
  },
  "mystery-ancestors": {
-  "name": "Ancestors",
-  "html": "<p>_<a href=\"https://2e.aonprd.com/pathfinder-society\"><b>PFS Note</b></a> Any deities or character options which grant the <i>dreaming potential</i> spell instead grant <i>illusory scene</i>._</p><p>The voices of generations past speak to you, and you hear their words. You might resent the constant interruption, or you might revere the spirits of those who came before. Perhaps you hail from a culture with strong ancestral traditions, such as the Shoanti Skoan-Quah (Skull Clan), a traditional <a href=\"https://2e.aonprd.com/Ancestries.aspx?ID=59\">dwarven</a> community that worships <a href=\"https://2e.aonprd.com/Deities.aspx?ID=294\">Torag’s</a> family pantheon, or a group that reveres <a href=\"https://2e.aonprd.com/Deities.aspx?ID=282\">Erastil</a> or <a href=\"https://2e.aonprd.com/Deities.aspx?ID=290\">Pharasma</a>. You might commune with powerful <a href=\"https://2e.aonprd.com/Traits.aspx?ID=679\">psychopomps</a> who shepherd souls to the afterlife, with the <a href=\"https://2e.aonprd.com/Planes.aspx?ID=39\">River of Souls</a> itself, or with those spirits who have become trapped outside of the great cycle of spiritual rebirth. You learn from their whispers and the fragments of their memories, but opening your mind to their knowledge and experience also allows them to meddle in your worldly affairs.</p><p><b>Mystery Skill</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=47\">Society</a></p><p><b>Granted Spells</b></p><ul><li><b>Cantrip</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1549\">Guidance</a></li><li><b>1st</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1566\">Ill Omen</a></li><li><b>2nd</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1543\">Ghostly Carrier</a></li><li><b>5th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1504\">Dreaming Potential</a></li></ul><p><b>Initial Revelation Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2066\">Ancestral Touch</a></p><p><b>Advanced Revelation Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2067\">Ancestral Defense</a></p><p><b>Greater Revelation Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2068\">Ancestral Form</a></p><p><b>Related Domains</b> <a href=\"https://2e.aonprd.com/Domains.aspx?ID=70\">Death</a>, <a href=\"https://2e.aonprd.com/Domains.aspx?ID=45\">Duty</a>, <a href=\"https://2e.aonprd.com/Domains.aspx?ID=74\">Family</a>, <a href=\"https://2e.aonprd.com/Domains.aspx?ID=51\">Soul</a></p><p><b>Oracle Feat</b> <a href=\"https://2e.aonprd.com/Feats.aspx?ID=6057\">Whispers of Weakness</a></p><p>The ancestral spirits you commune with haunt you and meddle with your belongings and actions, either out of a wellintentioned (but ultimately detrimental) attempt to assist you, as punishment for your audacity in circumventing the traditional means of achieving divine power, for their own amusement, or a mixture of the above. When you have the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=800\">cursebound</a> condition, you are <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=61\">clumsy</a> with a value equal to your cursebound value as the spirits of your ancestors temporarily possess you and vie for control in your mind, hindering your movements.</p>",
-  "url": "https://2e.aonprd.com/Mysteries.aspx?ID=12",
-  "source": "Player Core 2",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Предки",
+  "html": "Голоса предков шепчут вам, и вы внимаете их словам. Вы можете  негодовать, что они постоянно лезут в вашу жизнь, или почитать  души тех, кто был до вас. Возможно, в вашей культуре принято строго придерживаться традиций, как, например, в шоантийском Скоан-Куах (клане Черепа), в <a class=\"item-link quicklink item-link--ancestry\" data-key=\"ancestry/59\" href=\"https://pf2.ru/ancestries/dwarf\">дварфийской</a> общине, почитающей семейный пантеон <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/294\" href=\"https://pf2.ru/deities/torag\">Торага</a>, или в сообществе,  где поклоняются <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/282\" href=\"https://pf2.ru/deities/erastil\">Эрастилу</a> или <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/290\" href=\"https://pf2.ru/deities/pharasma\">Фаразме</a>. Вы можете общаться  с могущественными <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/679\" href=\"https://pf2.ru/traits/psychopomp\">Психопомпами</a>, сопровождающими души  в посмертие, с самой Рекой Душ или же с теми духами, которые  оказались вне великого цикла духовного перерождения. Вы прислушиваетесь к их шёпоту и видите фрагменты их воспоминаний,  но, открывая разум, чтобы впитать их знания и опыт, также невольно позволяете им вмешиваться в земные дела.\n<h2 class=\"h2-header\">Дарованные заклинания</h2>\n<p class=\"subclass-feature-description\">Фокус: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1549\" href=\"https://pf2.ru/spells/guidance\">наставление</a>; 1 круг <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1566\" href=\"https://pf2.ru/spells/ill omen\">дурное знамение</a>; 2 круг <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1543\" href=\"https://pf2.ru/spells/ghostly carrier\">призрачная фигура</a>; 5 круг <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1504\" href=\"https://pf2.ru/spells/dreaming potential\">спящий потенциал</a>.</p>\n<h2 class=\"h2-header\">Заклинания откровения</h2>\n<p class=\"subclass-feature-description\">начальное: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2066\" href=\"https://pf2.ru/spells/ancestral touch\">прикосновение предков</a>; продвинутое: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2067\" href=\"https://pf2.ru/spells/ancestral defense\">защита предков</a>; великое: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2068\" href=\"https://pf2.ru/spells/ancestral form\">форма предков</a>.</p>\n<h2 class=\"h2-header\">Связанные домены</h2>\n<p class=\"subclass-feature-description\"><a class=\"item-link quicklink item-link--domain\" data-key=\"domain/70\" href=\"https://pf2.ru/domains/death\">смерть</a>, <a class=\"item-link quicklink item-link--domain\" data-key=\"domain/108\" href=\"https://pf2.ru/domains/duty\">долг</a>, <a class=\"item-link quicklink item-link--domain\" data-key=\"domain/74\" href=\"https://pf2.ru/domains/family\">семья</a>, <a class=\"item-link quicklink item-link--domain\" data-key=\"domain/118\" href=\"https://pf2.ru/domains/soul\">душа</a>.</p>\n<h2 class=\"h2-header\">Навык тайны</h2>\n<p class=\"subclass-feature-description\">Общество. </p>\n<h2 class=\"h2-header\">Черты Оракула</h2>\n<p class=\"subclass-feature-description\"><a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6057\" href=\"https://pf2.ru/feats/whispers of weakness\">Нашёптанная уязвимость</a>.</p>\n<h2 class=\"h2-header\">ПРОКЛЯТИЕ ВМЕШАТЕЛЬСТВА ПРЕДКОВ</h2>\n<span class=\"trait\"><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/566\" href=\"https://pf2.ru/traits/curse\">Проклятие</a></span>\n<span class=\"trait\"><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/579\" href=\"https://pf2.ru/traits/divine\">Сакральный</a></span>\n<span class=\"trait\"><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/817\" href=\"https://pf2.ru/traits/oracle\">Оракул</a></span>\n<span class=\"trait\"><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/737\" href=\"https://pf2.ru/traits/spirit\">Дух</a>.</span>\n<b>Источник:</b> <a class=\"item-link quicklink item-link--source\" data-key=\"source/227\" href=\"https://pf2.ru/sources/player core 2\">Основная книга игрока 2</a>.<br>\nДухи предков, с которыми вы общаетесь, преследуют вас, вмешиваются в ваши дела и трогают ваши вещи. Они могут делать  это из желания помочь (хотя в итоге вредят), в качестве наказания за пренебрежение традиционными способами обретения сакральных сил, ради собственного развлечения или по нескольким  причинам сразу. Когда вы находитесь в состоянии <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/800\" href=\"https://pf2.ru/traits/cursebound\">оков проклятия</a>,  духи предков вселяются в вас и начинают бороться за контроль  над вашим разумом, мешая вам двигаться. Вы получаете <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/61\" href=\"https://pf2.ru/conditions/clumsy\">неуклюжесть</a>, значение которой равно вашему значению оков проклятия.",
+  "url": "https://pf2.ruhttps://pf2.ru/oraclemysteries/ancestors",
+  "source": "Player Core 2"
  },
  "mystery-ash": {
-  "name": "Ash",
-  "html": "<p>You see all things in the world as fleeting and temporary, waiting to be purified into their base essence: the ash left behind after a burning fire. While you understand fire as a necessary part of this process, you see it mostly as a tool to achieve final purity, not the true goal. You have much in common with oracles with the <a href=\"https://2e.aonprd.com/Mysteries.aspx?ID=16\">flames</a> mystery, but you may consider them to be shortsighted, or at best, simply lacking in understanding of the truths that their burning fires impart.</p><p>You might see ash as the only true representation of the impermanent nature of life and its pointless existence. Alternatively, you may see the benefit ash can have on soils and farmlands as part of a larger cycle of death and rebirth. Perhaps you see the <a href=\"https://2e.aonprd.com/Monsters.aspx?ID=3137\">phoenix</a>, with its life cycle of being reduced to ash and reborn, as a sacred creature that has achieved a higher state of being and is worthy of imitation, or perhaps you see it as a tragic creature that can never reach the goal of perfection. If you follow a deity, you might follow gods of fire like <a href=\"https://2e.aonprd.com/Deities.aspx?ID=292\">Sarenrae</a>, those who burn impurities to ash such as <a href=\"https://2e.aonprd.com/Deities.aspx?ID=33\">Brigh</a> or <a href=\"https://2e.aonprd.com/Deities.aspx?ID=294\">Torag</a>, or those who strive to burn all things to ash, such as the archdevil <a href=\"https://2e.aonprd.com/Deities.aspx?ID=70\">Moloch</a> or the demon lord Flauros.</p><p><b>Mystery Skill</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=44\">Occultism</a></p><p><b>Granted Spells</b></p><ul><li><b>Cantrip</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1565\">Ignition</a></li><li><b>1st</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1457\">Breathe Fire</a></li><li><b>2nd</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1606\">Mist</a></li><li><b>6th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1492\">Disintegrate</a></li></ul><p><b>Initial Revelation Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1242\">Ashen Wind</a></p><p><b>Advanced Revelation Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1243\">Incendiary Ashes</a></p><p><b>Greater Revelation Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1241\">Ash Form</a></p><p><b>Related Domains</b> <a href=\"https://2e.aonprd.com/Domains.aspx?ID=71\">Destruction</a>, <a href=\"https://2e.aonprd.com/Domains.aspx?ID=107\">Dust</a>, <a href=\"https://2e.aonprd.com/Domains.aspx?ID=76\">Fire</a>, <a href=\"https://2e.aonprd.com/Domains.aspx?ID=114\">Nothingness</a></p><p><b>Oracle Feat</b> <a href=\"https://2e.aonprd.com/Feats.aspx?ID=6057\">Whispers of Weakness</a></p><p>Your body is slowly being consumed by the fires of your internal power, purifying you with each passing day. You are occasionally wracked with dry, wheezing coughs, and wherever you go you leave behind a fine trace of ash that falls from your body.</p><p><b>Cursebound 1</b> You gain <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2317\">weakness</a> 2 to fire damage. Any <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2312\">immunity or resistance</a> you have to <a href=\"https://2e.aonprd.com/Traits.aspx?ID=604\">fire</a> is suppressed.</p><p><b>Cursebound 2</b> Swirling ash imposes a -2 circumstance penalty to ranged attack rolls you make.</p><p><b>Cursebound 3</b> Your weakness to fire damage is equal to 5 + your level.</p><p><b>Cursebound 4</b> You take a –10-foot status penalty to all your Speeds as your limbs begin to crumble like ash.</p>",
-  "url": "https://2e.aonprd.com/Mysteries.aspx?ID=20",
-  "source": "Divine Mysteries",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Пепел",
+  "html": "<b>Источник:</b> <a class=\"item-link quicklink item-link--source\" data-key=\"source/234\" href=\"https://pf2.ru/sources/divine mysteries\">Сакральные таинства</a>.<br/>\nВы видите всё в мире мимолетным и временным, ожидающим, когда его очистят до состояния пепла, оставшегося после горящего костра. Хотя вы понимаете огонь как необходимую часть этого процесса, вы рассматриваете его в основном как инструмент для достижения окончательной чистоты, а не как истинную цель. Вы можете иметь много общего с оракулами тайны <a class=\"item-link quicklink item-link--oraclemystery\" data-key=\"oraclemystery/16\" href=\"https://pf2.ru/oraclemysteries/flames\">пламени</a>, но считать их не дальновидными, а в лучшем случае, просто не имеющими представления об истинах, которые передают их горящие огни.<br/>\nВозможно, вы считаете, что пепел - это единственное истинное представление о непостоянстве жизни и ее бессмысленности. В качестве альтернативы, вы можете увидеть пользу, которую пепел может принести почвам и сельскохозяйственным угодьям, как часть более масштабного цикла смерти и возрождения. Возможно, вы видите <a class=\"item-link quicklink item-link--monster\" data-key=\"monster/3137\" href=\"https://pf2.ru/monsters/phoenix\">Феникса</a>, с его жизненным циклом превращения в пепел и возрождения заново, как священное существо, достигшее высшего состояния бытия и достойное подражания, или, возможно, вы видите в нём трагическое существо, которое никогда не сможет достичь цели совершенства. Если вы поклоняетесь божеству, вы можете следовать за богами огня, такими как <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/292\" href=\"https://pf2.ru/deities/sarenrae\">Саренрэй</a>, те, кто сжигает примеси до состояния пепла, такие как <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/333\" href=\"https://pf2.ru/deities/brigh\">Брай</a> или <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/294\" href=\"https://pf2.ru/deities/torag\">Тораг</a>, или те, кто стремится сжечь всё дотла, такие как архидьявол  <i>Молот (Пепельный бык)</i> или повелитель демонов Флаурос.\n<h2 class=\"h2-header\">Дарованные заклинания</h2>\n<b>Фокус:</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1565\" href=\"https://pf2.ru/spells/ignition\">поджигание</a>; <b>1 круг</b> — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1457\" href=\"https://pf2.ru/spells/breathe fire\">огненное дыхание</a>; <b>2 круг</b> — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1606\" href=\"https://pf2.ru/spells/mist\">непроглядный туман</a>; <b>6 круг</b> — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1492\" href=\"https://pf2.ru/spells/disintegrate\">дезинтеграция</a>.\n<h2 class=\"h2-header\">Заклинания откровения</h2>\n<b>Начальное:</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2423\" href=\"https://pf2.ru/spells/ashen wind\">пепельный ветер</a>. <b>Продвинутое</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2424\" href=\"https://pf2.ru/spells/incendiary ashes\">воспламеняющий пепел</a>. <b>Великое</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2425\" href=\"https://pf2.ru/spells/ash form\">пепельная форма</a>.\n<h2 class=\"h2-header\">Связанные домены</h2>\n<a class=\"item-link quicklink item-link--domain\" data-key=\"domain/71\" href=\"https://pf2.ru/domains/destruction\">разрушение</a>, <a class=\"item-link quicklink item-link--domain\" data-key=\"domain/107\" href=\"https://pf2.ru/domains/dust\">пыль</a>, <a class=\"item-link quicklink item-link--domain\" data-key=\"domain/76\" href=\"https://pf2.ru/domains/fire\">огонь</a>, <a class=\"item-link quicklink item-link--domain\" data-key=\"domain/114\" href=\"https://pf2.ru/domains/nothingness\">небытиё</a>.\n<h2 class=\"h2-header\">Навык тайны</h2>\nОккультизм.\n<h2 class=\"h2-header\">Черты Оракула</h2>\n<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6057\" href=\"https://pf2.ru/feats/whispers of weakness\">Нашёптанная уязвимость</a>.\n<h2 class=\"h2-header\">Проклятие Ползучего пепла</h2>\n<div class=\"item-traits--text\">\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/566\" href=\"https://pf2.ru/traits/curse\" itemid=\"566\" itemtype=\"traits\">проклятие</a></span>\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/579\" href=\"https://pf2.ru/traits/divine\" itemid=\"579\" itemtype=\"traits\">сакральный</a></span>\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/604\" href=\"https://pf2.ru/traits/fire\" itemid=\"604\" itemtype=\"traits\">огонь</a></span>\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/817\" href=\"https://pf2.ru/traits/oracle\" itemid=\"817\" itemtype=\"traits\">оракул</a></span>\n</div>\n<b>Источник:</b> <a class=\"item-link quicklink item-link--source\" data-key=\"source/234\" href=\"https://pf2.ru/sources/divine mysteries\">Сакральные таинства</a>.<br/>\nОгонь вашей внутренней силы медленно сжигает ваше тело, очищая вас с каждым днем. Время от времени вас мучает сухой, свистящий кашель, и, куда бы вы ни пошли, вы оставляете за собой тонкий след пепла, который осыпается с вашего тела.\n<span class=\"in-box-ability\"><b>Оковы проклятия 1:</b> вы получаете <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2317\" href=\"https://pf2.ru/rules/weakness?rule=2317\">уязвимость</a> 2 к урону огнем. Остальные <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2312\" href=\"https://pf2.ru/rules/immunity, weakness, and resistance?rule=2312\">невосприимчивости и устойчивости</a> к <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/604\" href=\"https://pf2.ru/traits/fire\">огню</a> которые у вас есть, подавляются.</span>\n<span class=\"in-box-ability\"><b>Оковы проклятия 2:</b> вихрящийся пепел накладывает ситуативный штраф -2 к вашим броскам дисстанционных атак.</span>\n<span class=\"in-box-ability\"><b>Оковы проклятия 3:</b> ваша <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2317\" href=\"https://pf2.ru/rules/weakness?rule=2317\">уязвимость</a> к урону от <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/604\" href=\"https://pf2.ru/traits/fire\">огня</a> равна 5 + ваш уровень.</span>\n<span class=\"in-box-ability\"><b>Оковы проклятия 4:</b> вы получаете штраф состояния -10-футов на все скорости, так как ваши конечности рассыпаются в пепел.</span>",
+  "url": "https://pf2.ruhttps://pf2.ru/oraclemysteries/ash",
+  "source": "Divine Mysteries"
  },
  "mystery-battle": {
-  "name": "Battle",
-  "html": "<p>Warlike forces fill you with physical might and tactical knowledge, aiming to have you uphold the glory of combat, fight to improve the world, prepare against the necessity of conflict, or endure the inevitability of war. You might draw upon deities such as <a href=\"https://2e.aonprd.com/Deities.aspx?ID=283\">Gorum</a>, <a href=\"https://2e.aonprd.com/Deities.aspx?ID=285\">Iomedae</a>, <a href=\"https://2e.aonprd.com/Deities.aspx?ID=291\">Rovagug</a>, the <a href=\"https://2e.aonprd.com/Deities.aspx?ID=136\">Horseman of War Szuriel</a>, the <a href=\"https://2e.aonprd.com/Deities.aspx?ID=169\">Queen of the Night Eiseth</a>, the <a href=\"https://2e.aonprd.com/Deities.aspx?ID=190\">Vudrani god Diomazul</a>, and others, or you might find power in the unending conflict between the armies of <a href=\"https://2e.aonprd.com/Planes.aspx?ID=41\">Heaven</a> and <a href=\"https://2e.aonprd.com/Planes.aspx?ID=42\">Hell</a>, <a href=\"https://2e.aonprd.com/Planes.aspx?Category=1\">the Elemental Planes</a>, <a href=\"https://2e.aonprd.com/DeityCategories.aspx?ID=13\">the Outer Gods</a>, or even the collective spirits of those who fought in wars over the ages.</p><p><b>Mystery Skill</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=36\">Athletics</a></p><p><b>Granted Spells</b></p><ul><li><b>Cantrip</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1671\">Shield</a></li><li><b>1st</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1709\">Sure Strike</a></li><li><b>2nd</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1717\">Telekinetic Maneuver</a></li><li><b>4th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1758\">Weapon Storm</a></li></ul><p><b>Initial Revelation Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2069\">Weapon Trance</a></p><p><b>Advanced Revelation Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2070\">Battlefield Persistence</a></p><p><b>Greater Revelation Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2071\">Revel in Retribution</a></p><p><b>Related Domains</b> <a href=\"https://2e.aonprd.com/Domains.aspx?ID=71\">Destruction</a>, <a href=\"https://2e.aonprd.com/Domains.aspx?ID=83\">Might</a>, <a href=\"https://2e.aonprd.com/Domains.aspx?ID=90\">Protection</a>, <a href=\"https://2e.aonprd.com/Domains.aspx?ID=100\">Zeal</a></p><p><b>Oracle Feat</b> <a href=\"https://2e.aonprd.com/Feats.aspx?ID=6056\">Oracular Warning</a></p><p>You thrive in the thick of battle, but your mystery’s sheer focus on the physical and material leaves your soul weak against the tricks of spellcraft. You smell faintly of steel and blood no matter how you try to remove or mask the scent, you appear more imposing and muscular than you actually are, and you hear the faint clash and clamor of battle in the distance at all times.</p><p><b>Cursebound 1</b> Spells have an easier time wounding you. You gain <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2317\">weakness</a> 2 to any damage dealt by a spell. Any <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2313\">immunity</a> or <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2318\">resistance</a> you have to spells is suppressed. This applies only to spells, not other magical abilities.</p><p><b>Cursebound 2</b> You take a –1 status penalty to saving throws against spells.</p><p><b>Cursebound 3</b> Your weakness to spells is equal to your level.</p><p><b>Cursebound 4</b> Your status penalty to saving throws against spells increases to –2.</p>",
-  "url": "https://2e.aonprd.com/Mysteries.aspx?ID=13",
-  "source": "Player Core 2",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Битва",
+  "html": "Воинственные силы наполняют вас физической мощью и тактическими знаниями, чтобы вы славно сражались, боролись  за перемены в мире, готовились к грядущим боям или же несли  на себе бремя неотвратимости войны. Вы можете черпать силы  у таких божеств, как <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/283\" href=\"https://pf2.ru/deities/gorum\">Горум</a>, <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/285\" href=\"https://pf2.ru/deities/iomedae\">Иомедэй</a>, <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/291\" href=\"https://pf2.ru/deities/rovagug\">Ровагуг</a>, Всадница Войны <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/392\" href=\"https://pf2.ru/deities/szuriel\">Зуриэль</a>, Королева Ночи <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/590\" href=\"https://pf2.ru/deities/eiseth\">Эйсет</a>, вудранский бог <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/614\" href=\"https://pf2.ru/deities/diomazul\">Диомазул</a>,  и многих других, либо вас может наделять мощью нескончаемая  битва между армиями <a class=\"item-link quicklink item-link--plane\" data-key=\"plane/41\" href=\"https://pf2.ru/planes/heaven\">Небес</a> и <a class=\"item-link quicklink item-link--plane\" data-key=\"plane/42\" href=\"https://pf2.ru/planes/hell\">Преисподней</a>,  Стихийные планы, <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/613\" href=\"https://pf2.ru/deities/dhalavei\">Внешние боги</a> или даже слившиеся воедино души тех, кто сражался в войнах до вашего рождения.\n<h2 class=\"h2-header\">Дарованные заклинания</h2>\n<p class=\"subclass-feature-description\">Фокус: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1671\" href=\"https://pf2.ru/spells/shield\">щит</a>; 1 круг <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1709\" href=\"https://pf2.ru/spells/sure strike\">верный удар</a>; 2 круг <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1717\" href=\"https://pf2.ru/spells/telekinetic maneuver\">телекинетический манёвр</a>; 4 круг <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1758\" href=\"https://pf2.ru/spells/weapon storm\">буря клинков</a>.</p>\n<h2 class=\"h2-header\">Заклинания откровения</h2>\n<p class=\"subclass-feature-description\">начальное: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2069\" href=\"https://pf2.ru/spells/weapon trance\">оружейный транс</a>; продвинутое: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2070\" href=\"https://pf2.ru/spells/battlefield persistence\">боевое упорство</a>; великое: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2071\" href=\"https://pf2.ru/spells/revel in retribution\">наслаждение возмездием</a>.</p>\n<h2 class=\"h2-header\">Связанные домены</h2>\n<p class=\"subclass-feature-description\"><a class=\"item-link quicklink item-link--domain\" data-key=\"domain/71\" href=\"https://pf2.ru/domains/destruction\">разрушение</a>, <a class=\"item-link quicklink item-link--domain\" data-key=\"domain/83\" href=\"https://pf2.ru/domains/might\">мощь</a>, <a class=\"item-link quicklink item-link--domain\" data-key=\"domain/90\" href=\"https://pf2.ru/domains/protection\">защита</a>, <a class=\"item-link quicklink item-link--domain\" data-key=\"domain/100\" href=\"https://pf2.ru/domains/zeal\">рвение</a>.</p>\n<h2 class=\"h2-header\">Навык тайны</h2>\n<p class=\"subclass-feature-description\">Атлетика. </p>\n<h2 class=\"h2-header\">Черты Оракула</h2>\n<p class=\"subclass-feature-description\"><a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6056\" href=\"https://pf2.ru/feats/oracular warning\">Предостережение оракула</a>.</p>\n<h2 class=\"h2-header\">ПРОКЛЯТИЕ СМЕРТНОГО ВОИТЕЛЯ</h2>\n<span class=\"trait\"><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/566\" href=\"https://pf2.ru/traits/curse\">Проклятие</a></span>\n<span class=\"trait\"><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/579\" href=\"https://pf2.ru/traits/divine\">Сакральный</a></span>\n<span class=\"trait\"><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/817\" href=\"https://pf2.ru/traits/oracle\">Оракул</a>.</span>\n<b>Источник:</b> <a class=\"item-link quicklink item-link--source\" data-key=\"source/227\" href=\"https://pf2.ru/sources/player core 2\">Основная книга игрока 2</a>.<br>\nВы наслаждаетесь пылом сражения, однако из-за того, что ваша\nтайна так сосредоточена на физическом и материальном, вы уязвимы для заклинаний. Вы слегка пахнете сталью и кровью и не можете избавиться от этого запаха, с виду вы более мускулисты, чем\nна самом деле, и вы постоянно слышите негромкие отдалённые\nзвуки битвы.\n<span class=\"in-box-ability\"><b>Оковы проклятия 1:</b> вас легче ранить заклинаниями, чем прочих существ. Вы получаете <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2317\" href=\"https://pf2.ru/rules/weakness?rule=2317\">уязвимость 2</a> к любому наносимому заклинаниями урону. Все ваши <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2313\" href=\"https://pf2.ru/rules/immunity?rule=2313\">невосприимчивости</a> и <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2318\" href=\"https://pf2.ru/rules/resistance?rule=2318\">устойчивости</a> против заклинаний подавляются. Это влияет только на заклинания, а не прочие магические способности.</span>\n<span class=\"in-box-ability\"><b>Оковы проклятия 2:</b> вы получаете штраф состояния –1 к испытаниям против заклинаний.</span>\n<span class=\"in-box-ability\"><b>Оковы проклятия 3:</b> вы получаете уязвимость к урону от заклинаний, равную вашему уровню.</span>\n<span class=\"in-box-ability\"><b>Оковы проклятия 4:</b> ваш штраф состояния к испытаниям против\nзаклинаний увеличивается до –2.</span>",
+  "url": "https://pf2.ruhttps://pf2.ru/oraclemysteries/battle",
+  "source": "Player Core 2"
  },
  "mystery-blight": {
-  "name": "Blight",
-  "html": "<p>A spring bud will wither, a mighty oak will crash to the forest floor, and a callow youth will grow into maturity, then decline into old age. You know none of these things are cause for alarm or sadness. Decay is an essential part of nature’s cycle, as the old pass away to make room for, or to nourish, the new. After all, the flower must fall for the seed to grow, and the toppled tree not only makes room for new saplings to flourish, but also forms a home for many types of flora, fauna, and fungi. Disease, poison, and rot—these are all tools to dispose of creatures that have come to the end of their usefulness that rest in your hands. You might wield them to bring an end to lingering suffering or to spread contagion over once-thriving lands. Well-meaning doctors, persistent healers, or zealous adventurers may try to stand in your way, but blight will spread in the end.</p><p>If you follow a deity, you might work toward the sinister ends of Rider of Disease <a href=\"https://2e.aonprd.com/Deities.aspx?ID=134\">Apollyon</a>, the demon lord <a href=\"https://2e.aonprd.com/Deities.aspx?ID=74\">Cyth- V’sug</a>, or the parasitic <a href=\"https://2e.aonprd.com/Deities.aspx?ID=36\">Ghlaunder</a>. You might find allies among followers of <a href=\"https://2e.aonprd.com/Deities.aspx?ID=38\">Groetus</a> or the cults of the <a href=\"https://2e.aonprd.com/DeityCategories.aspx?ID=13\">Outer Gods</a>. If you see your calling as part of the cycle of existence, you might venerate <a href=\"https://2e.aonprd.com/DeityCategories.aspx?ID=12\">monitor demigods</a> such as <a href=\"https://2e.aonprd.com/Deities.aspx?ID=142\">Mother Vulture</a> or commune with nature.</p><p><b>Mystery Skill</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=43\">Nature</a></p><p><b>Granted Spells</b></p><ul><li><b>Cantrip</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1461\">Caustic Blast</a></li><li><b>1st</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2011\">Noxious Vapors</a></li><li><b>2nd</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1993\">Fungal Infestation</a></li><li><b>5th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1722\">Toxic Cloud</a></li></ul><p><b>Initial Revelation Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2426\">Ulcerous Canker</a></p><p><b>Advanced Revelation Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2427\">Purging Toxins</a></p><p><b>Greater Revelation Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2428\">Accelerated Decomposition</a></p><p><b>Related Domains</b> <a href=\"https://2e.aonprd.com/Domains.aspx?ID=70\">Death</a>, <a href=\"https://2e.aonprd.com/Domains.aspx?ID=104\">Decay</a>, <a href=\"https://2e.aonprd.com/Domains.aspx?ID=105\">Disorientation</a>, <a href=\"https://2e.aonprd.com/Domains.aspx?ID=115\">Plague</a></p><p><b>Oracle Feat</b> <a href=\"https://2e.aonprd.com/Feats.aspx?ID=6057\">Whispers of Weakness</a></p><p>Your magic is a constant reminder that all creatures will eventually submit to the ravages of time and the environment. You are suffused with an aura of decay. Leaves wilt and insects fall out of the sky as you pass, silverware tarnishes in your hands, and the dregs of wine turn to vinegar in your goblet.</p><p><b>Cursebound 1</b> You gain <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2317\">weakness</a> 2 to <a href=\"https://2e.aonprd.com/Traits.aspx?ID=524\">acid</a> and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=669\">poison</a> damage.</p><p><b>Cursebound 2</b> You take a –1 status penalty to saving throws against <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2767\">diseases</a> and poisons. In addition, anyone attempting to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2397\">Treat your Disease</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2398\">Poison</a>, or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2399\">Wounds</a> takes a –1 status penalty to the associated skill check.</p><p><b>Cursebound 3</b> Your weakness to acid and poison damage increases to twice your level.</p><p><b>Cursebound 4</b> Your status penalty to saving throws against diseases and poisons and the status penalty for anyone attempting to Treat your Disease, Poison, or Wounds increases to –2.</p>",
-  "url": "https://2e.aonprd.com/Mysteries.aspx?ID=21",
-  "source": "Divine Mysteries",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Увядание",
+  "html": "<b>Источник:</b> <a class=\"item-link quicklink item-link--source\" data-key=\"source/234\" href=\"https://pf2.ru/sources/divine mysteries\">Сакральные таинства</a>.<br/>\nВесенняя почка завянет, могучий дуб рухнет на лесную подстилку, а неопытный юноша достигнет зрелости, а затем склонится к старости. Вы знаете, что ничто из этого не является поводом для тревоги или печали. Увядание - неотъемлемая часть природного цикла, поскольку старое уходит, освобождая место для нового или питая его. В конце концов, цветок должен опасть, чтобы проросло семя, а поваленное дерево не только освобождает место для роста новых саженцев, но и служит домом для многих видов растений, животных и грибов. Болезни, яды и гниль — всё это инструменты для уничтожения существ, которые пришли в негодность и находятся в ваших руках. Вы можете использовать их, чтобы положить конец затяжным страданиям или распространить заразу по некогда процветавшим землям. Благонамеренные врачи, настойчивые целители или рьяные искатели приключений могут попытаться встать у вас на пути, но в конце концов болезнь распространится по всему миру. <br/>\nЕсли вы поклоняетесь божеству, вы можете стремиться к зловещим целям Всадника болезней <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/390\" href=\"https://pf2.ru/deities/apollyon\">Аполлиона</a>, лорду демонов <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/428\" href=\"https://pf2.ru/deities/cyth-v’sug\">Цит-В'сугу</a>, или паразиту <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/343\" href=\"https://pf2.ru/deities/ghlaunder\">Глаундеру</a>. Вы можете найти союзников среди последователей <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/345\" href=\"https://pf2.ru/deities/groetus\">Гротуса</a> или культов Внешних Богов. Если вы рассматриваете своё призвание как часть цикла существования, вы можете почитать таких полубогов-наблюдателей, как <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/542\" href=\"https://pf2.ru/deities/mother vulture\">Мать-Стервятница</a> или общаться с природой.\n<h2 class=\"h2-header\">Дарованные заклинания</h2>\n<b>Фокус:</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1461\" href=\"https://pf2.ru/spells/caustic blast\">всплеск кислоты</a>; <b>1 круг</b> — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2011\" href=\"https://pf2.ru/spells/noxious vapors\">ядовитые испарения</a>; <b>2 круг</b> — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1993\" href=\"https://pf2.ru/spells/fungal infestation\">грибковое заражение</a>; <b>5 круг</b> — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1722\" href=\"https://pf2.ru/spells/toxic cloud\">токсичное облако</a>.\n<h2 class=\"h2-header\">Заклинания откровения</h2>\n<b>Начальное:</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2426\" href=\"https://pf2.ru/spells/ulcerous canker\">язвенный нарыв</a>. <b>Продвинутое</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2427\" href=\"https://pf2.ru/spells/purging toxins\">очистка от токсинов</a>. <b>Великое</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2428\" href=\"https://pf2.ru/spells/accelerated decomposition\">ускоренное разложение</a>.\n<h2 class=\"h2-header\">Связанные домены</h2>\n<a class=\"item-link quicklink item-link--domain\" data-key=\"domain/70\" href=\"https://pf2.ru/domains/death\">смерть</a>, <a class=\"item-link quicklink item-link--domain\" data-key=\"domain/104\" href=\"https://pf2.ru/domains/decay\">разложение</a>, <a class=\"item-link quicklink item-link--domain\" data-key=\"domain/105\" href=\"https://pf2.ru/domains/disorientation\">смятение</a>, <a class=\"item-link quicklink item-link--domain\" data-key=\"domain/115\" href=\"https://pf2.ru/domains/plague\">чума</a>.\n<h2 class=\"h2-header\">Навык тайны</h2>\nПрирода.\n<h2 class=\"h2-header\">Черты Оракула</h2>\n<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6057\" href=\"https://pf2.ru/feats/whispers of weakness\">Нашёптанная уязвимость</a>.\n<h2 class=\"h2-header\">Проклятие Неизбежного Гниения</h2>\n<div class=\"item-traits--text\">\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/524\" href=\"https://pf2.ru/traits/acid\" itemid=\"524\" itemtype=\"traits\">кислота</a></span>\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/566\" href=\"https://pf2.ru/traits/curse\" itemid=\"566\" itemtype=\"traits\">проклятие</a></span>\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/579\" href=\"https://pf2.ru/traits/divine\" itemid=\"579\" itemtype=\"traits\">сакральный</a></span>\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/817\" href=\"https://pf2.ru/traits/oracle\" itemid=\"817\" itemtype=\"traits\">оракул</a></span>\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/669\" href=\"https://pf2.ru/traits/poison\" itemid=\"669\" itemtype=\"traits\">яд</a></span>\n</div>\n<b>Источник:</b> <a class=\"item-link quicklink item-link--source\" data-key=\"source/234\" href=\"https://pf2.ru/sources/divine mysteries\">Сакральные таинства</a>.<br/>\nВаша магия - постоянное напоминание о том, что все живые существа рано или поздно подчинятся разрушительному воздействию времени и окружающей среды. Вас окутывает аура разложения. Листья увядают, насекомые падают с неба, когда вы проходите мимо, столовое серебро тускнеет в ваших руках, а остатки вина в вашем бокале превращаются в уксус.\n<span class=\"in-box-ability\"><b>Оковы проклятия 1:</b> вы получаете <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2317\" href=\"https://pf2.ru/rules/weakness?rule=2317\">уязвимость</a> 2 к урону от <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/524\" href=\"https://pf2.ru/traits/acid\">кислоты</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/669\" href=\"https://pf2.ru/traits/poison\">яда</a>. </span>\n<span class=\"in-box-ability\"><b>Оковы проклятия 2:</b> вы получаете штраф состояния –1 на испытания против <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2767\" href=\"https://pf2.ru/rules/diseases?rule=2767\">болезней</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/669\" href=\"https://pf2.ru/traits/poison\">ядов</a>. Кроме того, любой кто пытается применить к вам <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2397\" href=\"https://pf2.ru/actions/treat disease\">Лечение болезни</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2398\" href=\"https://pf2.ru/actions/treat poison\">Лечение отравления</a>, или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2399\" href=\"https://pf2.ru/actions/treat wounds\">Лечение ранений</a> получает штраф состояния –1 к соответствующей проверке навыка. </span>\n<span class=\"in-box-ability\"><b>Оковы проклятия 3:</b> ваша <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2317\" href=\"https://pf2.ru/rules/weakness?rule=2317\">уязвимость</a> к урону <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/524\" href=\"https://pf2.ru/traits/acid\">кислотой</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/669\" href=\"https://pf2.ru/traits/poison\">ядом</a> равна вашему удвоенному уровню. </span>\n<span class=\"in-box-ability\"><b>Оковы проклятия 4:</b> ваш штраф состояния к испытаниям против <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2767\" href=\"https://pf2.ru/rules/diseases?rule=2767\">болезней</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/669\" href=\"https://pf2.ru/traits/poison\">ядов</a>, а так же для любого кто пытается к вам применить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2397\" href=\"https://pf2.ru/actions/treat disease\">Лечение болезни</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2398\" href=\"https://pf2.ru/actions/treat poison\">Лечение отравления</a>, или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2399\" href=\"https://pf2.ru/actions/treat wounds\">Лечение ранений</a> увеличивается до -2.</span>",
+  "url": "https://pf2.ruhttps://pf2.ru/oraclemysteries/blight",
+  "source": "Divine Mysteries"
  },
  "mystery-bones": {
-  "name": "Bones",
-  "html": "<p>Your mystery imparts an understanding of death and undeath in all their macabre complexity. You might have had a brush with death yourself—maybe even dying and returning to life—or carry the touch of undeath in your blood. If you commune with deities, you might speak with guardians of death like <a href=\"https://2e.aonprd.com/Deities.aspx?ID=290\">Pharasma</a> and the <a href=\"https://2e.aonprd.com/MonsterFamilies.aspx?ID=458\">psychopomp ushers</a> (the most powerful among creatures that guide souls through the afterlife); a bringer of death like the <a href=\"https://2e.aonprd.com/Deities.aspx?ID=29\">Mantis God Achaekek</a> or the <a href=\"https://2e.aonprd.com/Deities.aspx?ID=135\">Horseman of the Apocalypse Charon</a>; or a herald of undeath such as <a href=\"https://2e.aonprd.com/Deities.aspx?ID=295\">Urgathoa</a>.</p><p><b>Mystery Skill</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=42\">Medicine</a></p><p><b>Granted Spells</b></p><ul><li><b>Cantrip</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1745\">Void Warp</a></li><li><b>1st</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1548\">Grim Tendrils</a></li><li><b>2nd</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1523\">False Vitality</a></li><li><b>3rd</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1544\">Ghostly Weapon</a></li></ul><p><b>Initial Revelation Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2072\">Soul Siphon</a></p><p><b>Advanced Revelation Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2073\">Armor of Bones</a></p><p><b>Greater Revelation Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2074\">Claim Undead</a></p><p><b>Related Domains</b> <a href=\"https://2e.aonprd.com/Domains.aspx?ID=70\">Death</a>, <a href=\"https://2e.aonprd.com/Domains.aspx?ID=42\">Decay</a>, <a href=\"https://2e.aonprd.com/Domains.aspx?ID=97\">Undeath</a>, <a href=\"https://2e.aonprd.com/Domains.aspx?ID=55\">Vigil</a></p><p><b>Oracle Feat</b> <a href=\"https://2e.aonprd.com/Feats.aspx?ID=6055\">Nudge the Scales</a></p><p>Your body is slowly decaying even though you are alive, and using your powers furthers this unnatural living death. You carry a touch of the grave about you, manifesting as bloodless pallor, a faint smell of earth, or deathly cold skin.</p><p><b>Cursebound 1</b> You gain weakness 2 to <a href=\"https://2e.aonprd.com/Traits.aspx?ID=509\">vitality</a> and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=510\">void</a> damage. You can be targeted by and are hurt by both vitality and void damage even if one or the other normally has no effect on you (such as being targeted and damaged by heal even if you aren't undead). Any <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2313\">immunity</a> or <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2318\">resistance</a> you have to vitality or void is suppressed.</p><p><b>Cursebound 2</b> You take a –1 status penalty to Fortitude saves.</p><p><b>Cursebound 3</b> Your weakness to vitality and void damage is equal to 5 + your level.</p><p><b>Cursebound 4</b> Your status penalty to Fortitude saving throws increases to –2.</p>",
-  "url": "https://2e.aonprd.com/Mysteries.aspx?ID=14",
-  "source": "Player Core 2",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Кости",
+  "html": "Вы научились понимать суть смерти и нежити во всём их жутком  многообразии. Возможно, вы сами столкнулись со смертью (например, умерли и ожили), или же кровь нежити течёт по вашим  венам. Если вы обращаетесь за советом к богам, то, возможно,  вам отвечают стражи смерти, такие как <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/290\" href=\"https://pf2.ru/deities/pharasma\">Фаразма</a> и <a class=\"item-link quicklink item-link--monsterfamily\" data-key=\"monsterfamily/458\" href=\"https://pf2.ru/monsterfamilies/psychopomp\">психопомпы</a> проводники, или же несущие смерть божества, например богбогомол <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/325\" href=\"https://pf2.ru/deities/achaekek\">Ачакек</a> или Всадник Смерти <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/391\" href=\"https://pf2.ru/deities/charon\">Харон</a>. Это может быть  и провозвестница нежити <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/295\" href=\"https://pf2.ru/deities/urgathoa\">Ургатоа</a>.\n<h2 class=\"h2-header\">Дарованные заклинания</h2>\n<p class=\"subclass-feature-description\">Фокус: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1745\" href=\"https://pf2.ru/spells/void warp\">пустотное искажение</a>; 1 круг <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1548\" href=\"https://pf2.ru/spells/grim tendrils\">тёмные нити</a>; 2 круг <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1523\" href=\"https://pf2.ru/spells/false vitality\">ложная жизнь</a>; 3 круг <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1544\" href=\"https://pf2.ru/spells/ghostly weapon\">оружие против призраков</a>.</p>\n<h2 class=\"h2-header\">Заклинания откровения</h2>\n<p class=\"subclass-feature-description\">начальное: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2072\" href=\"https://pf2.ru/spells/soul siphon\">вытягивание души</a>; продвинутое: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2073\" href=\"https://pf2.ru/spells/armor of bones\">костяной доспех</a>; великое: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2074\" href=\"https://pf2.ru/spells/claim undead\">подчинение нежити</a>.</p>\n<h2 class=\"h2-header\">Связанные домены</h2>\n<p class=\"subclass-feature-description\"><a class=\"item-link quicklink item-link--domain\" data-key=\"domain/70\" href=\"https://pf2.ru/domains/death\">смерть</a>, <a class=\"item-link quicklink item-link--domain\" data-key=\"domain/104\" href=\"https://pf2.ru/domains/decay\">разложение</a>, <a class=\"item-link quicklink item-link--domain\" data-key=\"domain/97\" href=\"https://pf2.ru/domains/undeath\">нежить</a>, <a class=\"item-link quicklink item-link--domain\" data-key=\"domain/123\" href=\"https://pf2.ru/domains/vigil\">бдение</a>.</p>\n<h2 class=\"h2-header\">Навык тайны</h2>\n<p class=\"subclass-feature-description\">Медицина. </p>\n<h2 class=\"h2-header\">Черты Оракула</h2>\n<p class=\"subclass-feature-description\"><a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6055\" href=\"https://pf2.ru/feats/nudge the scales\">Сдвиг весов</a>.</p>\n<h2 class=\"h2-header\">ПРОКЛЯТИЕ СМЕРТИ ПРИ ЖИЗНИ</h2>\n<span class=\"trait\"><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/566\" href=\"https://pf2.ru/traits/curse\">Проклятие</a></span>\n<span class=\"trait\"><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/579\" href=\"https://pf2.ru/traits/divine\">Сакральный</a></span>\n<span class=\"trait\"><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/817\" href=\"https://pf2.ru/traits/oracle\">Оракул</a></span>\n<span class=\"trait\"><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/509\" href=\"https://pf2.ru/traits/vitality\">Жизнь</a></span>\n<span class=\"trait\"><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/510\" href=\"https://pf2.ru/traits/void\">Пустота</a>.</span>\n<b>Источник:</b> <a class=\"item-link quicklink item-link--source\" data-key=\"source/227\" href=\"https://pf2.ru/sources/player core 2\">Основная книга игрока 2</a>.<br>\nВаше тело медленно разлагается, хотя вы всё ещё живы, и чем\nбольше вы пользуетесь силами своей тайны, тем хуже становится ваше состояние. Вы бледны, будто в ваших венах нет ни капли\nкрови, пахнете землёй или обладаете мертвенно-холодной кожей.\n<span class=\"in-box-ability\"><b>Оковы проклятия 1:</b> вы получаете <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2317\" href=\"https://pf2.ru/rules/weakness?rule=2317\">уязвимость 2</a> к урону жизнью и к урону пустотой. Вы способны получить как урон жизнью, так и урон пустотой, даже если обычно они на вас не действуют, и можете быть выбраны целью соответствующих эффектов (например, вам можно нанести урон излечением, хотя вы и не являетесь нежитью). Все ваши <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2313\" href=\"https://pf2.ru/rules/immunity?rule=2313\">невосприимчивости</a> и <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2318\" href=\"https://pf2.ru/rules/resistance?rule=2318\">устойчивости</a> против жизни и пустоты подавляются.</span>\n<span class=\"in-box-ability\"><b>Оковы проклятия 2:</b> вы получаете штраф состояния –1 к испытаниям Стойкости.</span>\n<span class=\"in-box-ability\"><b>Оковы проклятия 3:</b> ваша <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2317\" href=\"https://pf2.ru/rules/weakness?rule=2317\">уязвимость</a> к урону жизнью и к урону пустотой становится равна 5 + ваш уровень.</span>\nОковы проклятия 4: ваш штраф состояния к испытаниям Стойкости увеличивается до –2.",
+  "url": "https://pf2.ruhttps://pf2.ru/oraclemysteries/bones",
+  "source": "Player Core 2"
  },
  "mystery-cosmos": {
-  "name": "Cosmos",
-  "html": "<p>Celestial bodies great and small exert influence on you, giving you sublime cosmic power. Perhaps you see the glittering stars as a divine blessing, or perhaps you feel drawn to the infinitely dark spaces between. You might uphold deities like <a href=\"https://2e.aonprd.com/Deities.aspx?ID=281\">Desna</a>, <a href=\"https://2e.aonprd.com/Deities.aspx?ID=292\">Sarenrae</a>, or the deific lovers <a href=\"https://2e.aonprd.com/Deities.aspx?ID=315\">Shizuru</a> and <a href=\"https://2e.aonprd.com/Deities.aspx?ID=317\">Tsukiyo</a> who represent the sun and the moon— or you might draw power from dark entities from beyond the stars, like certain <a href=\"https://2e.aonprd.com/DeityCategories.aspx?ID=13\">Outer Gods</a>, or destructive gods of the night like <a href=\"https://2e.aonprd.com/Deities.aspx?ID=296\">Zon-Kuthon</a> or the rat goddess <a href=\"https://2e.aonprd.com/Deities.aspx?ID=312\">Lao Shu Po</a>.</p><p><b>Mystery Skill</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=43\">Nature</a></p><p><b>Granted Spells</b></p><ul><li><b>Cantrip</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1585\">Light</a></li><li><b>1st</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1500\">Dizzying Colors</a></li><li><b>2nd</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1480\">Darkness</a></li><li><b>5th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1609\">Moon Frenzy</a></li></ul><p><b>Initial Revelation Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2075\">Spray of Stars</a></p><p><b>Advanced Revelation Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2076\">Interstellar Void</a></p><p><b>Greater Revelation Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2077\">Moonlight Bridge</a></p><p><b>Related Domains</b> <a href=\"https://2e.aonprd.com/Domains.aspx?ID=69\">Darkness</a>, <a href=\"https://2e.aonprd.com/Domains.aspx?ID=84\">Moon</a>, <a href=\"https://2e.aonprd.com/Domains.aspx?ID=52\">Star</a>, <a href=\"https://2e.aonprd.com/Domains.aspx?ID=114\">Nothingness</a></p><p><b>Oracle Feat</b> <a href=\"https://2e.aonprd.com/Feats.aspx?ID=6056\">Oracular Warning</a></p><p>Your body is drawn toward the heavens, making you lighter and less substantial than you should be. Your eyes glow with starry light, and your hair and clothing float and drift around you. When you have the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=800\">cursebound</a> condition, you are <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=71\">enfeebled</a> with a value equal to your cursebound value, and you take a status penalty to saves and DCs against all forms of <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2364\">forced movement</a> equal to your cursebound value.</p>",
-  "url": "https://2e.aonprd.com/Mysteries.aspx?ID=15",
-  "source": "Player Core 2",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Космос",
+  "html": "Малые и великие небесные тела воздействуют на вас, наделяя величественной силой космоса. Возможно, вы ищете  божественного благословения в мерцании звёзд или же вас  тянет к бесконечным тёмным просторам меж них. Вы можете  почитать таких божеств, как <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/281\" href=\"https://pf2.ru/deities/desna\">Дезна</a> и <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/292\" href=\"https://pf2.ru/deities/sarenrae\">Саренрэй</a> или как <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/315\" href=\"https://pf2.ru/deities/shizuru\">Сидзурю</a>  и <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/317\" href=\"https://pf2.ru/deities/tsukiyo\">Тсукийо</a>, которые олицетворяют солнце и луну, либо черпать  силу у тёмных сущностей из глубокого космоса вроде некоторых  <i>Внешних богов</i>. Также вас могут влечь сулящие разрушения  боги ночи, такие как <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/296\" href=\"https://pf2.ru/deities/zon-kuthon\">Зон-Кутон</a> или богиня-крыса <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/312\" href=\"https://pf2.ru/deities/lao shu po (old rat woman)\">Лао Шу По</a>.\n<h2 class=\"h2-header\">Дарованные заклинания</h2>\n<p class=\"subclass-feature-description\">Фокус: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1585\" href=\"https://pf2.ru/spells/light\">свет</a>; 1 круг <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1500\" href=\"https://pf2.ru/spells/dizzying colors\">цветные брызги</a>; 2 круг <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1480\" href=\"https://pf2.ru/spells/darkness\">тьма</a>; 5 круг <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1609\" href=\"https://pf2.ru/spells/moon frenzy\">лунное бешенство</a>.</p>\n<h2 class=\"h2-header\">Заклинания откровения</h2>\n<p class=\"subclass-feature-description\">начальное: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2075\" href=\"https://pf2.ru/spells/spray of stars\">звёздная россыпь</a>; продвинутое: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2076\" href=\"https://pf2.ru/spells/interstellar void\">межзвёздная пустота</a>; великое: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2077\" href=\"https://pf2.ru/spells/moonlight bridge\">лунный мост</a>.</p>\n<h2 class=\"h2-header\">Связанные домены</h2>\n<p class=\"subclass-feature-description\"><a class=\"item-link quicklink item-link--domain\" data-key=\"domain/69\" href=\"https://pf2.ru/domains/darkness\">тьма</a>, <a class=\"item-link quicklink item-link--domain\" data-key=\"domain/84\" href=\"https://pf2.ru/domains/moon\">луна</a>, <a class=\"item-link quicklink item-link--domain\" data-key=\"domain/114\" href=\"https://pf2.ru/domains/nothingness\">небытиё</a>, <a class=\"item-link quicklink item-link--domain\" data-key=\"domain/119\" href=\"https://pf2.ru/domains/star\">звёзды</a>.</p>\n<h2 class=\"h2-header\">Навык тайны</h2>\n<p class=\"subclass-feature-description\">Природа. </p>\n<h2 class=\"h2-header\">Черты Оракула</h2>\n<p class=\"subclass-feature-description\"><a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6056\" href=\"https://pf2.ru/feats/oracular warning\">Предостережение оракула</a>.</p>\n<h2 class=\"h2-header\">ПРОКЛЯТИЕ ЗОВА НЕБА</h2>\n<span class=\"trait\"><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/566\" href=\"https://pf2.ru/traits/curse\">Проклятие</a></span>\n<span class=\"trait\"><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/579\" href=\"https://pf2.ru/traits/divine\">Сакральный</a></span>\n<span class=\"trait\"><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/817\" href=\"https://pf2.ru/traits/oracle\">Оракул</a>.</span>\n<b>Источник:</b> <a class=\"item-link quicklink item-link--source\" data-key=\"source/227\" href=\"https://pf2.ru/sources/player core 2\">Основная книга игрока 2</a>.<br>\nВаше лёгкое тело, словно бы менее осязаемое, чем у других, буквально влечёт к небесам. В ваших глазах горит звёздный свет,  а одежда и волосы плывут по воздуху вокруг вас. Когда вы находитесь в состоянии <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/800\" href=\"https://pf2.ru/traits/cursebound\">оков проклятия</a>, вы получаете <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/71\" href=\"https://pf2.ru/conditions/enfeebled\">слабость</a>, значение  которой равно вашему значению оков проклятия, а также штраф  состояния к испытаниям и СЛ против всех видов <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2364\" href=\"https://pf2.ru/rules/forced movement?rule=2364\">недобровольного перемещения</a>, равный вашему значению оков проклятия.",
+  "url": "https://pf2.ruhttps://pf2.ru/oraclemysteries/cosmos",
+  "source": "Player Core 2"
  },
  "mystery-flames": {
-  "name": "Flames",
-  "html": "<p>Fire lives at the center of the world, the center of the sun, and the center of civilization. You might revere this elemental force, siphon power from the <a href=\"https://2e.aonprd.com/Planes.aspx?ID=31\">Elemental Plane of Fire</a>, or venerate a collection of deities such as <a href=\"https://2e.aonprd.com/Deities.aspx?ID=278\">Asmodeus</a>, <a href=\"https://2e.aonprd.com/Deities.aspx?ID=292\">Sarenrae</a>, the Tian goddess of disasters and volcanoes <a href=\"https://2e.aonprd.com/Deities.aspx?ID=311\">Lady Nanbyo</a>, or the elemental lord of fire <a href=\"https://2e.aonprd.com/Deities.aspx?ID=108\">Ymeri</a>.</p><p><b>Mystery Skill</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=34\">Acrobatics</a></p><p><b>Granted Spells</b></p><ul><li><b>Cantrip</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1565\">Ignition</a></li><li><b>1st</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1457\">Breathe Fire</a></li><li><b>2nd</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1450\">Blazing Bolt</a></li><li><b>3rd</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1530\">Fireball</a></li></ul><p><b>Initial Revelation Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2078\">Incendiary Aura</a></p><p><b>Advanced Revelation Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2079\">Whirling Flames</a></p><p><b>Greater Revelation Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2080\">Flaming Fusillade</a></p><p><b>Related Domains</b> <a href=\"https://2e.aonprd.com/Domains.aspx?ID=44\">Dust</a>, <a href=\"https://2e.aonprd.com/Domains.aspx?ID=76\">Fire</a>, <a href=\"https://2e.aonprd.com/Domains.aspx?ID=52\">Star</a>, <a href=\"https://2e.aonprd.com/Domains.aspx?ID=92\">Sun</a></p><p><b>Oracle Feat</b> <a href=\"https://2e.aonprd.com/Feats.aspx?ID=6053\">Foretell Harm</a></p><p>Fires flare noticeably (though not dangerously) in your presence, you occasionally smoke slightly, and your body is almost painfully hot to the touch. When you have the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=800\">cursebound</a> condition, you catch fire, taking <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent fire damage</a> equal to your cursebound value, and any <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2313\">immunity</a> or <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2318\">resistance</a> you have to fire is suppressed. The flames shed <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2401\">light</a> like a <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2760\">torch</a>, and if you enter an environment where they could not burn (such as underwater), you simply seethe with flameless heat. The flames subside when you begin <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2621\">Refocusing</a> to assuage your curse or if you fall <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=95\">unconscious</a>, but they resume if your Refocus activity is interrupted or when you return to consciousness.</p>",
-  "url": "https://2e.aonprd.com/Mysteries.aspx?ID=16",
-  "source": "Player Core 2",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Пламя",
+  "html": "Пламя разжигает ядро мира, оно распаляет солнце и оно же пылает в сердце цивилизации. Вы можете поклоняться ему, черпать  силу со <a class=\"item-link quicklink item-link--plane\" data-key=\"plane/31\" href=\"https://pf2.ru/planes/plane of fire\">Стихийного плана Огня</a> или почитать таких божеств, как  <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/278\" href=\"https://pf2.ru/deities/asmodeus\">Асмодей</a>, <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/292\" href=\"https://pf2.ru/deities/sarenrae\">Саренрэй</a>, <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/311\" href=\"https://pf2.ru/deities/lady nanbyo (the widow of suffering)\">Леди Нанбьё (тяньская богиня катастроф  и вулканов)</a> и Повелительница Огня <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/697\" href=\"https://pf2.ru/deities/ymeri\">Имери</a>.\n<h2 class=\"h2-header\">Дарованные заклинания</h2>\n<p class=\"subclass-feature-description\">Фокус: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1565\" href=\"https://pf2.ru/spells/ignition\">поджигание</a>; 1 круг <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1457\" href=\"https://pf2.ru/spells/breathe fire\">огненное дыхание</a>; 2 круг <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1450\" href=\"https://pf2.ru/spells/blazing bolt\">всполох пламени</a>; 3 круг <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1530\" href=\"https://pf2.ru/spells/fireball\">огненный шар</a>.</p>\n<h2 class=\"h2-header\">Заклинания откровения</h2>\n<p class=\"subclass-feature-description\">начальное: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2078\" href=\"https://pf2.ru/spells/incendiary aura\">воспламеняющая аура</a>; продвинутое: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2079\" href=\"https://pf2.ru/spells/whirling flames\">пламенный вихрь</a>; великое: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2080\" href=\"https://pf2.ru/spells/flaming fusillade\">шквальный огонь</a>.</p>\n<h2 class=\"h2-header\">Связанные домены</h2>\n<p class=\"subclass-feature-description\"><a class=\"item-link quicklink item-link--domain\" data-key=\"domain/107\" href=\"https://pf2.ru/domains/dust\">пыль</a>, <a class=\"item-link quicklink item-link--domain\" data-key=\"domain/76\" href=\"https://pf2.ru/domains/fire\">огонь</a>, <a class=\"item-link quicklink item-link--domain\" data-key=\"domain/119\" href=\"https://pf2.ru/domains/star\">звёзды</a>, <a class=\"item-link quicklink item-link--domain\" data-key=\"domain/92\" href=\"https://pf2.ru/domains/sun\">солнце</a>.</p>\n<h2 class=\"h2-header\">Навык тайны</h2>\n<p class=\"subclass-feature-description\">Акробатика. </p>\n<h2 class=\"h2-header\">Черты Оракула</h2>\n<p class=\"subclass-feature-description\"><a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6053\" href=\"https://pf2.ru/feats/foretell harm\">Предвидение вреда</a>.</p>\n<h2 class=\"h2-header\">ПРОКЛЯТИЕ ВСЕПОГЛОЩАЮЩЕГО ПЛАМЕНИ</h2>\n<span class=\"trait\"><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/566\" href=\"https://pf2.ru/traits/curse\">Проклятие</a></span>\n<span class=\"trait\"><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/579\" href=\"https://pf2.ru/traits/divine\">Сакральный</a></span>\n<span class=\"trait\"><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/604\" href=\"https://pf2.ru/traits/fire\">Огонь</a></span>\n<span class=\"trait\"><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/817\" href=\"https://pf2.ru/traits/oracle\">Оракул</a>.</span>\n<b>Источник:</b> <a class=\"item-link quicklink item-link--source\" data-key=\"source/227\" href=\"https://pf2.ru/sources/player core 2\">Основная книга игрока 2</a>.<br>\nВ вашем присутствии пламя начинает пылать ярче (но не становится опасней), ваше тело становится почти обжигающим на ощупь,  и от него иногда поднимаются струйки дыма. Когда вы находитесь  в состоянии <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/800\" href=\"https://pf2.ru/traits/cursebound\">оков проклятия</a>, вы загораетесь и получаете <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительный урон огнём</a>, равный вашему значению оков проклятия, а все  ваши невосприимчивости и устойчивости против огня подавляются.  Пламя испускает <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2401\" href=\"https://pf2.ru/rules/light?rule=2401\">свет</a> подобно <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2760\" href=\"https://pf2.ru/equipment/torch\">факелу</a>. Если вы оказываетесь в среде, где горение невозможно (например, под водой), вы продолжаете  перегреваться даже несмотря на то, что вы не охвачены пламенем. Едва вы начинаете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2621\" href=\"https://pf2.ru/actions/refocus\">Фокусировку</a>, чтобы ослабить проклятие,  или <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/95\" href=\"https://pf2.ru/conditions/unconscious\">теряете сознание</a>, пламя гаснет, однако оно вспыхивает вновь,  если вы прерываете Фокусировку или если вы приходите в себя.",
+  "url": "https://pf2.ruhttps://pf2.ru/oraclemysteries/flames",
+  "source": "Player Core 2"
  },
  "mystery-life": {
-  "name": "Life",
-  "html": "<p>The never-ending flow of life force within living beings is palpable to you. You might uphold the sanctity of life, or perhaps you seek to undermine it. You might draw power from the collective vitality of the world’s living creatures, hold some connection to <a href=\"https://2e.aonprd.com/Planes.aspx?ID=27\">Creation’s Forge</a>, or revere a collection of deities including <a href=\"https://2e.aonprd.com/Deities.aspx?ID=286\">Irori</a>, <a href=\"https://2e.aonprd.com/Deities.aspx?ID=290\">Pharasma</a>, <a href=\"https://2e.aonprd.com/Deities.aspx?ID=292\">Sarenrae</a>, and the god of medicine <a href=\"https://2e.aonprd.com/Deities.aspx?ID=314\">Qi Zhong</a>.</p><p><b>Mystery Skill</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=42\">Medicine</a></p><p><b>Granted Spells</b></p><ul><li><b>Cantrip</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1744\">Vitality Lash</a></li><li><b>1st</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1678\">Soothe</a></li><li><b>2nd</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1523\">False Vitality</a></li><li><b>5th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1998\">Grisly Growths</a></li></ul><p><b>Initial Revelation Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2081\">Life Link</a></p><p><b>Advanced Revelation Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2082\">Delay Affliction</a></p><p><b>Greater Revelation Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2083\">Life-Giving Form</a></p><p><b>Related Domains</b> <a href=\"https://2e.aonprd.com/Domains.aspx?ID=70\">Death</a>, <a href=\"https://2e.aonprd.com/Domains.aspx?ID=78\">Healing</a>, <a href=\"https://2e.aonprd.com/Domains.aspx?ID=87\">Pain</a>, <a href=\"https://2e.aonprd.com/Domains.aspx?ID=51\">Soul</a></p><p><b>Oracle Feat</b> <a href=\"https://2e.aonprd.com/Feats.aspx?ID=6055\">Nudge the Scales</a></p><p>Life energy flows outward from you and connects you to all living things, but you expend your vital essence to do so. Your presence comforts the ill and injured, causes scars to fade slightly, spurs new growth in plants, and otherwise infuses your surroundings with vitality. As your life force seeps outward, it becomes more difficult to keep your body functioning. Magical effects that restore Hit Points to you take a status penalty equal to your level (minimum 1) times your <a href=\"https://2e.aonprd.com/Traits.aspx?ID=800\">cursebound</a> value to the number of HP you recover.</p>",
-  "url": "https://2e.aonprd.com/Mysteries.aspx?ID=17",
-  "source": "Player Core 2",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Жизнь",
+  "html": "Вы буквально осязаете струящийся сквозь существ нескончаемый поток энергии жизни. Вы можете почитать святость жизни  или искать способ её разрушить. Вы можете черпать мощь из всеобщих жизненных сил, пронизывающих мир, из связи с <a class=\"item-link quicklink item-link--plane\" data-key=\"plane/27\" href=\"https://pf2.ru/planes/creation's forge\">Кузней  Творения</a> или почитать таких божеств, как <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/286\" href=\"https://pf2.ru/deities/irori\">Ирори</a>, <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/290\" href=\"https://pf2.ru/deities/pharasma\">Фаразма</a>, <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/292\" href=\"https://pf2.ru/deities/sarenrae\">Саренрэй</a>, и бог медицины <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/314\" href=\"https://pf2.ru/deities/qi zhong (master of medicine)\">Ци Чжунь</a>.\n<h2 class=\"h2-header\">Дарованные заклинания</h2>\n<p class=\"subclass-feature-description\">Фокус: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1744\" href=\"https://pf2.ru/spells/vitality lash\">жизнетворный удар</a>; 1 круг <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1678\" href=\"https://pf2.ru/spells/soothe\">умиротворение</a>; 2 круг <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1523\" href=\"https://pf2.ru/spells/false vitality\">ложная жизнь</a>; 5 круг <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1998\" href=\"https://pf2.ru/spells/grisly growths\">жуткое разрастание</a>.</p>\n<h2 class=\"h2-header\">Заклинания откровения</h2>\n<p class=\"subclass-feature-description\">начальное: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2081\" href=\"https://pf2.ru/spells/life link\">единая жизнь</a>; продвинутое: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2082\" href=\"https://pf2.ru/spells/delay affliction\">приостановка недуга</a>; великое: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2083\" href=\"https://pf2.ru/spells/life-giving form\">животворящая форма</a>.</p>\n<h2 class=\"h2-header\">Связанные домены</h2>\n<p class=\"subclass-feature-description\"><a class=\"item-link quicklink item-link--domain\" data-key=\"domain/70\" href=\"https://pf2.ru/domains/death\">смерть</a>, <a class=\"item-link quicklink item-link--domain\" data-key=\"domain/78\" href=\"https://pf2.ru/domains/healing\">лечение</a>, <a class=\"item-link quicklink item-link--domain\" data-key=\"domain/87\" href=\"https://pf2.ru/domains/pain\">боль</a>, <a class=\"item-link quicklink item-link--domain\" data-key=\"domain/118\" href=\"https://pf2.ru/domains/soul\">душа</a>.</p>\n<h2 class=\"h2-header\">Навык тайны</h2>\n<p class=\"subclass-feature-description\">Медицина. </p>\n<h2 class=\"h2-header\">Черты Оракула</h2>\n<p class=\"subclass-feature-description\"><a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6055\" href=\"https://pf2.ru/feats/nudge the scales\">Сдвиг весов</a>.</p>\n<h2 class=\"h2-header\">ПРОКЛЯТИЕ ИЗЛИЯНИЯ ЖИЗНИ</h2>\n<span class=\"trait\"><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/566\" href=\"https://pf2.ru/traits/curse\">Проклятие</a></span>\n<span class=\"trait\"><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/579\" href=\"https://pf2.ru/traits/divine\">Сакральный</a></span>\n<span class=\"trait\"><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/817\" href=\"https://pf2.ru/traits/oracle\">Оракул</a>.</span>\n<b>Источник:</b> <a class=\"item-link quicklink item-link--source\" data-key=\"source/227\" href=\"https://pf2.ru/sources/player core 2\">Основная книга игрока 2</a>.<br>\nЭнергия жизни изливается из вас, соединяя со всем, что живо,  однако ради этого вы жертвуете собственным здоровьем. Ваше  присутствие успокаивает хворых и раненых, сглаживает очертания шрамов, побуждает растения к росту и наполняет всё, что вас  окружает, жизнью — но за из-за этого вам сложнее поддерживать  жизненные силы вашего собственного тела. Магические эффекты, восстанавливающие вам здоровье, получают штраф состояния  к количеству восстанавливаемых ПЗ, равный вашему уровню (минимум 1), умноженному на значение оков проклятия.",
+  "url": "https://pf2.ruhttps://pf2.ru/oraclemysteries/life",
+  "source": "Player Core 2"
  },
  "mystery-lore": {
-  "name": "Lore",
-  "html": "<p>Knowledge and information come freely to you. You might use this lore to gain power or perhaps to understand the divine mysteries of the multiverse. You might have a conduit to the fabled Akashic Record, maintain a subtle telepathic connection to the collective subconscious of all living creatures, or follow in the footsteps of deities such as <a href=\"https://2e.aonprd.com/Deities.aspx?ID=277\">Abadar</a>, <a href=\"https://2e.aonprd.com/Deities.aspx?ID=286\">Irori</a>, <a href=\"https://2e.aonprd.com/Deities.aspx?ID=288\">Nethys</a>, Irori’s scholarly nephew <a href=\"https://2e.aonprd.com/Deities.aspx?ID=39\">Gruhastha</a>, the fey triune goddess of fate <a href=\"https://2e.aonprd.com/Deities.aspx?ID=97\">Magdh</a>, or the aeon god figure known as <a href=\"https://2e.aonprd.com/Deities.aspx?ID=141\">the Monad</a>.</p><p><b>Mystery Skill</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=44\">Occultism</a> and one <a href=\"https://2e.aonprd.com/Skills.aspx?ID=41\">Lore</a> skill of your choice.</p><p><b>Granted Spells</b></p><ul><li><b>Cantrip</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1646\">Read Aura</a></li><li><b>1st</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1603\">Mindlink</a></li><li><b>3rd</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1563\">Hypercognition</a></li><li><b>6th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1614\">Never Mind</a></li></ul><p><b>Initial Revelation Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2084\">Brain Drain</a></p><p><b>Advanced Revelation Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2085\">Access Lore</a></p><p><b>Greater Revelation Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2086\">Dread Secret</a></p><p><b>Related Domains</b> <a href=\"https://2e.aonprd.com/Domains.aspx?ID=80\">Knowledge</a>, <a href=\"https://2e.aonprd.com/Domains.aspx?ID=82\">Magic</a>, <a href=\"https://2e.aonprd.com/Domains.aspx?ID=91\">Secrecy</a>, <a href=\"https://2e.aonprd.com/Domains.aspx?ID=95\">Truth</a></p><p><b>Oracle Feat</b> <a href=\"https://2e.aonprd.com/Feats.aspx?ID=6057\">Whispers of Weakness</a></p><p>You have a link to true divine knowledge, but your mortal mind struggles to process and act on what you know. Loose materials around you, such as dust, grains of rice, and droplets of water, slowly shift to form strange runes or faint, indecipherable writing, and you sometimes speak unintelligible truths or statements in unknown languages without realizing it. You take a status penalty to <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2298\">Perception</a> checks and Will saving throws equal to your <a href=\"https://2e.aonprd.com/Traits.aspx?ID=800\">cursebound</a> value due to the torrential distractions of unasked-for knowledge flooding your mind. If you are cursebound 4, you additionally can’t speak, use <a href=\"https://2e.aonprd.com/Traits.aspx?ID=642\">linguistic</a> effects, or otherwise communicate with your allies. You can still cast spells, but you’re <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=94\">stupefied</a> 1.</p>",
-  "url": "https://2e.aonprd.com/Mysteries.aspx?ID=18",
-  "source": "Player Core 2",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Премудрость",
+  "html": "Знания и сведения находят вас сами. Вы можете использовать  их ради достижения силы или же ради того, чтобы понять тайны мультивселенной. Быть может, вы как-то связаны с мифическими Хрониками Акаши, или ваш разум поддерживает телепатическое соединение с коллективным бессознательным всех  живущих существ, или же вы идёте по следам <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/277\" href=\"https://pf2.ru/deities/abadar\">Абадара</a>, <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/286\" href=\"https://pf2.ru/deities/irori\">Ирори</a>, <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/288\" href=\"https://pf2.ru/deities/nethys\">Нефис</a>,  его учёного племянника <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/346\" href=\"https://pf2.ru/deities/gruhastha\">Грухасты</a>, фейской триединой  богини судьбы <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/457\" href=\"https://pf2.ru/deities/magdh\">Магд</a> или <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/541\" href=\"https://pf2.ru/deities/monad\">Монады</a>, объекта поклонения вечных.\n<h2 class=\"h2-header\">Дарованные заклинания</h2>\n<p class=\"subclass-feature-description\">Фокус: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1646\" href=\"https://pf2.ru/spells/read aura\">чтение ауры</a>; 1 круг <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1603\" href=\"https://pf2.ru/spells/mindlink\">связь разумов</a>; 3 круг <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1563\" href=\"https://pf2.ru/spells/hypercognition\">гиперпознание</a>; 6 круг <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1614\" href=\"https://pf2.ru/spells/never mind\">слабоумие</a>.</p>\n<h2 class=\"h2-header\">Заклинания откровения</h2>\n<p class=\"subclass-feature-description\">начальное: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2084\" href=\"https://pf2.ru/spells/brain drain\">выжимка разума</a>; продвинутое: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2085\" href=\"https://pf2.ru/spells/access lore\">доступ к знанию</a>; великое: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2086\" href=\"https://pf2.ru/spells/dread secret\">страшная тайна</a>.</p>\n<h2 class=\"h2-header\">Связанные домены</h2>\n<p class=\"subclass-feature-description\"><a class=\"item-link quicklink item-link--domain\" data-key=\"domain/80\" href=\"https://pf2.ru/domains/knowledge\">знание</a>, <a class=\"item-link quicklink item-link--domain\" data-key=\"domain/82\" href=\"https://pf2.ru/domains/magic\">магия</a>, <a class=\"item-link quicklink item-link--domain\" data-key=\"domain/91\" href=\"https://pf2.ru/domains/secrecy\">тайна</a>, <a class=\"item-link quicklink item-link--domain\" data-key=\"domain/95\" href=\"https://pf2.ru/domains/truth\">истина</a>.</p>\n<h2 class=\"h2-header\">Навык тайны</h2>\n<p class=\"subclass-feature-description\">Оккультизм и одно Знание на ваш выбор.</p>\n<h2 class=\"h2-header\">Черты Оракула</h2>\n<p class=\"subclass-feature-description\"><a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6057\" href=\"https://pf2.ru/feats/whispers of weakness\">Нашёптанная уязвимость</a>.</p>\n<h2 class=\"h2-header\">ПРОКЛЯТИЕ ПОТОКА ЗНАНИЙ</h2>\n<span class=\"trait\"><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/566\" href=\"https://pf2.ru/traits/curse\">Проклятие</a></span>\n<span class=\"trait\"><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/579\" href=\"https://pf2.ru/traits/divine\">Сакральный</a></span>\n<span class=\"trait\"><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/817\" href=\"https://pf2.ru/traits/oracle\">Оракул</a>.</span>\n<b>Источник:</b> <a class=\"item-link quicklink item-link--source\" data-key=\"source/227\" href=\"https://pf2.ru/sources/player core 2\">Основная книга игрока 2</a>.<br>\nВы обладаете связью с поистине божественными знаниями, но  смертный разум не справляется с ними. Пыль, рисовые зёрнышки,  капли воды и прочие мелкие частицы вокруг вас медленно складываются в странные руны или едва различимые письмена, значение  которых от вас ускользает. Порой вы озвучиваете неясные истины или произносите что-то на незнакомых языках, даже не осознавая этого. Вы получаете штраф состояния к проверкам <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2298\" href=\"https://pf2.ru/rules/perception?rule=2298\">Внимания</a> и испытаниям Воли, равный вашему значению <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/800\" href=\"https://pf2.ru/traits/cursebound\">оков проклятия</a>,  поскольку ваш разум переполняется нескончаемым потоком непрошеных знаний. Достигнув оков проклятия 4, вы лишаетесь возможности говорить, использовать эффекты с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/642\" href=\"https://pf2.ru/traits/linguistic\">«язык»</a>  и иными способами общаться с союзниками. Это не мешает вам  творить заклинания, однако вы получаете <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/94\" href=\"https://pf2.ru/conditions/stupefied\">ошеломление 1</a>.",
+  "url": "https://pf2.ruhttps://pf2.ru/oraclemysteries/lore",
+  "source": "Player Core 2"
  },
  "mystery-tempest": {
-  "name": "Tempest",
-  "html": "<p>The fury of the wind and waves pounds in your heart, whether your power flows from natural storms, a conduit to the elemental Planes of <a href=\"https://2e.aonprd.com/Planes.aspx?ID=29\">Air</a> and <a href=\"https://2e.aonprd.com/Planes.aspx?ID=32\">Water</a>, or through reverence of deities such as <a href=\"https://2e.aonprd.com/Deities.aspx?ID=284\">Gozreh</a>, the tengu god of storms <a href=\"https://2e.aonprd.com/Deities.aspx?ID=307\">Hei Feng</a>, the <a href=\"https://2e.aonprd.com/Deities.aspx?ID=32\">pirate queen Besmara</a>, or the <a href=\"https://2e.aonprd.com/DeityCategories.aspx?ID=8\">elemental lords</a> of <a href=\"https://2e.aonprd.com/Deities.aspx?ID=103\">air</a> and <a href=\"https://2e.aonprd.com/Deities.aspx?ID=105\">water</a>.</p><p><b>Mystery Skill</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=43\">Nature</a></p><p><b>Granted Spells</b></p><ul><li><b>Cantrip</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1509\">Electric Arc</a></li><li><b>1st</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1721\">Thunderstrike</a></li><li><b>4th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1562\">Hydraulic Torrent</a></li><li><b>6th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1462\">Chain Lightning</a></li></ul><p><b>Initial Revelation Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2087\">Tempest Touch</a></p><p><b>Advanced Revelation Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2088\">Thunderburst</a></p><p><b>Greater Revelation Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2089\">Tempest Form</a></p><p><b>Related Domains</b> <a href=\"https://2e.aonprd.com/Domains.aspx?ID=65\">Air</a>, <a href=\"https://2e.aonprd.com/Domains.aspx?ID=41\">Cold</a>, <a href=\"https://2e.aonprd.com/Domains.aspx?ID=47\">Lightning</a>, <a href=\"https://2e.aonprd.com/Domains.aspx?ID=98\">Water</a></p><p><b>Oracle Feat</b> <a href=\"https://2e.aonprd.com/Feats.aspx?ID=6053\">Foretell Harm</a></p><p>The weather seems to always oppose you in ways large and small. Even when you are calm and at rest, your hair and clothing are inconveniently blown about by gentle winds, you are slightly damp from the faintest drizzle, and your touch often comes with a static shock. When you have the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=800\">cursebound</a> condition, you are opposed by the elements, with the following effects.</p><p><b>Cursebound 1</b> Lightning is drawn to you. You gain <a href=\"https://2e.aonprd.com/Traits.aspx?ID=586\">electricity</a> <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2317\">weakness</a> 2 and electricity spells or effects that have additional effects for a creature wearing or holding metal treat you as though you were wearing metal. Any <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2313\">immunity</a> or <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2318\">resistance</a> you have to such spells and effects is suppressed.</p><p><b>Cursebound 2</b> Blowing winds impose a -2 circumstance penalty to ranged attack rolls you make.</p><p><b>Cursebound 3</b> Your weakness to electricity is equal to 5 + your level.</p><p><b>Cursebound 4</b> The raging winds push you back, imposing a -10- foot status penalty to all your Speeds.</p>",
-  "url": "https://2e.aonprd.com/Mysteries.aspx?ID=19",
-  "source": "Player Core 2",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Буря",
+  "html": "В вашем сердце завывают разъярённые ветра и бушуют неистовые волны. Ваши силы могут происходить от природных бурь,  от связи со Стихийными планами <a class=\"item-link quicklink item-link--plane\" data-key=\"plane/32\" href=\"https://pf2.ru/planes/plane of water\">Воды</a> или <a class=\"item-link quicklink item-link--plane\" data-key=\"plane/29\" href=\"https://pf2.ru/planes/plane of air\">Воздуха</a> либо же  быть плодом вашего поклонения таким божествам, как <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/284\" href=\"https://pf2.ru/deities/gozreh\">Гозрей</a>,  бог бурь тэнгу <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/307\" href=\"https://pf2.ru/deities/hei feng\">Хэй Фэнь</a>, покровительница пиратов <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/332\" href=\"https://pf2.ru/deities/besmara\">Бесмара</a> и Повелители Воды и Воздуха.\n<h2 class=\"h2-header\">Дарованные заклинания</h2>\n<p class=\"subclass-feature-description\">Фокус: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1509\" href=\"https://pf2.ru/spells/electric arc\">электрическая дуга</a>; 1 круг <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1721\" href=\"https://pf2.ru/spells/thunderstrike\">раскат грома</a>; 4 круг <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1562\" href=\"https://pf2.ru/spells/hydraulic torrent\">гидравлический поток</a>; 6 круг <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1462\" href=\"https://pf2.ru/spells/chain lightning\">цепь молний</a>.</p>\n<h2 class=\"h2-header\">Заклинания откровения</h2>\n<p class=\"subclass-feature-description\">начальное: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2087\" href=\"https://pf2.ru/spells/tempest touch\">касание бури</a>; продвинутое: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2088\" href=\"https://pf2.ru/spells/thunderburst\">громовой раскат</a>; великое: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2089\" href=\"https://pf2.ru/spells/tempest form\">форма бури</a>.</p>\n<h2 class=\"h2-header\">Связанные домены</h2>\n<p class=\"subclass-feature-description\"><a class=\"item-link quicklink item-link--domain\" data-key=\"domain/65\" href=\"https://pf2.ru/domains/air\">воздух</a>, <a class=\"item-link quicklink item-link--domain\" data-key=\"domain/103\" href=\"https://pf2.ru/domains/cold\">холод</a>, <a class=\"item-link quicklink item-link--domain\" data-key=\"domain/111\" href=\"https://pf2.ru/domains/lightning\">молния</a>, <a class=\"item-link quicklink item-link--domain\" data-key=\"domain/98\" href=\"https://pf2.ru/domains/water\">вода</a>.</p>\n<h2 class=\"h2-header\">Навык тайны</h2>\n<p class=\"subclass-feature-description\">Природа. </p>\n<h2 class=\"h2-header\">Черты Оракула</h2>\n<p class=\"subclass-feature-description\"><a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6053\" href=\"https://pf2.ru/feats/foretell harm\">Предвидение вреда</a>.</p>\n<h2 class=\"h2-header\">ПРОКЛЯТИЕ ВСТРЕЧНОГО ВЕТРА</h2>\n<span class=\"trait\"><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/566\" href=\"https://pf2.ru/traits/curse\">Проклятие</a></span>\n<span class=\"trait\"><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/579\" href=\"https://pf2.ru/traits/divine\">Сакральный</a></span>\n<span class=\"trait\"><a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/817\" href=\"https://pf2.ru/traits/oracle\">Оракул</a>.</span>\n<b>Источник:</b> <a class=\"item-link quicklink item-link--source\" data-key=\"source/227\" href=\"https://pf2.ru/sources/player core 2\">Основная книга игрока 2</a>.<br>\nСоздаётся впечатление, будто погода всегда против вас, как в мелочах, так и по-крупному. Даже когда вы спокойно отдыхаете, ваши  волосы и ваша одежда развеваются, словно под лёгким ветром.  Сами вы выглядите слегка промокшим, словно недавно попали  под мелкий дождь, а когда вы чего-то касаетесь, то и дело пробегают искры статического электричества. Когда вы находитесь в состоянии <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/800\" href=\"https://pf2.ru/traits/cursebound\">оков проклятия</a>, противостояние стихий выливается в описанные ниже эффекты.\n<span class=\"in-box-ability\"><b>Оковы проклятия 1:</b> вы притягиваете молнии. Вы получаете <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2317\" href=\"https://pf2.ru/rules/weakness?rule=2317\">уязвимость 2</a> к электричеству. Кроме того, для заклинаний и эффектов  с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/586\" href=\"https://pf2.ru/traits/electricity\">«электричество»</a>, обладающих особыми эффектами против существ, которые держат или носят что-то металлическое, вы всегда считаетесь таковым. Все ваши <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2313\" href=\"https://pf2.ru/rules/immunity?rule=2313\">невосприимчивости</a> и <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2318\" href=\"https://pf2.ru/rules/resistance?rule=2318\">устойчивости</a> против таких заклинаний и эффектов  подавляются.</span>\n<span class=\"in-box-ability\"><b>Оковы проклятия 2:</b> из-за сильного ветра вы получаете штраф состояния –2 к проверкам дистанционных атак.</span>\n<span class=\"in-box-ability\"><b>Оковы проклятия 3:</b> ваша уязвимость к электричеству становится  равной 5 + ваш уровень.</span>\n<span class=\"in-box-ability\"><b>Оковы проклятия 4:</b> ураганный ветер отталкивает вас назад, и вы  получаете штраф состояния –10 футов ко всем скоростям.</span>",
+  "url": "https://pf2.ruhttps://pf2.ru/oraclemysteries/tempest",
+  "source": "Player Core 2"
  },
  "mystery-time": {
-  "name": "Time",
-  "html": "<p>While initially unmoored by moments, the countless march of milliseconds builds up to drift you further and further out of sync with your natural timeline, often in contradictory directions. You might view this as a blessing, perhaps as a sign you're somehow beyond mortality or you can't be contained within reality's limitations, or you might view it as a cruel curse that causes your life to slip by adrift even as you gain power over time. Many oracles of time are without faith and either come to rely upon their own instincts to survive or turn to strange rituals and forbidden magic in attempts to break free of time's grasp. Those oracles who worship deities most often venerate Pharasma, goddess of fate who sees all possible futures for all who ever lived, or Alseta, goddess of transitions and the passage through time.</p><p><b>Mystery Skill</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=44\">Occultism</a></p><p><b>Granted Spells</b></p><ul><li><b>Cantrip</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2611\">Time Sense</a></li><li><b>1st</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1986\">Déjà Vu</a></li><li><b>3rd</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2610\">Time Pocket</a></li><li><b>7th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2371\">Time Beacon</a></li></ul><p><b>Initial Revelation Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2429\">Temporal Distortion</a></p><p><b>Advanced Revelation Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2430\">Time Skip</a></p><p><b>Greater Revelation Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2431\">Manifold Lives</a></p><p><b>Related Domains</b> <a href=\"https://2e.aonprd.com/Domains.aspx?ID=102\">Change</a>, <a href=\"https://2e.aonprd.com/Domains.aspx?ID=75\">Fate</a>, <a href=\"https://2e.aonprd.com/Domains.aspx?ID=114\">Nothingness</a>, <a href=\"https://2e.aonprd.com/Domains.aspx?ID=121\">Time</a></p><p><b>Oracle Feat</b> <a href=\"https://2e.aonprd.com/Feats.aspx?ID=8526\">Trance of Celerity</a></p><p>Time passes differently for you than for everyone else. You experience fluxes that might manifest as minor day-to-day changes in your apparent age, such as a gray lock of hair or a disappearing wrinkle, or as occasional ghostly temporal afterimages that slightly trail your movement. As you become more affected by your curse, time's passage becomes more disjointed for you, making it difficult for you to react to the quick actions of others. You take a status penalty to your AC against attacks made against you from reactions or free actions and a status penalty to saving throws against effects that would make you <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=73\">fatigued</a> or <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=92\">slowed</a> equal to your cursebound value.</p>",
-  "url": "https://2e.aonprd.com/Mysteries.aspx?ID=23",
-  "source": "Dark Archive (Remastered)",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Время",
+  "html": "Хотя поначалу отдельные мгновения словно выпадают из привычного течения времени, бесчисленная череда миллисекунд постепенно всё сильнее отдаляет вас от естественного хода вашей жизни, причём нередко в противоречивых направлениях. Вы можете считать это благословением — возможно, знаком того, что вы каким-то образом вышли за пределы смертности или не подвластны ограничениям реальности. А можете воспринимать это как жестокое проклятие, из-за которого ваша жизнь проходит мимо, пока вы обретаете всё большую власть над временем. Многие оракулы времени не исповедуют никакой веры и либо полагаются на собственные инстинкты, чтобы выжить, либо обращаются к странным ритуалам и запретной магии, пытаясь вырваться из власти времени. Те же оракулы, которые поклоняются божествам, чаще всего почитают Фаразму, богиню судьбы, которой ведомы все возможные варианты будущего каждого из когда-либо живших существ, или Алсету, богиню переходов и течения времени.\n<h2 class=\"h2-header\">Дарованные заклинания</h2>\nфокус: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2611\" href=\"https://pf2.ru/spells/time sense\">чувство времени</a>; 1 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1986\" href=\"https://pf2.ru/spells/déjà vu\">дежавю</a>; 3 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2610\" href=\"https://pf2.ru/spells/time pocket\">временной карман</a>; 7 круг: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2609\" href=\"https://pf2.ru/spells/time beacon\">маяк времени</a>.\n<h2 class=\"h2-header\">Заклинания откровения</h2>\nначальное: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2613\" href=\"https://pf2.ru/spells/temporal distortion\">временное искажение</a>; продвинутое: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2614\" href=\"https://pf2.ru/spells/time skip\">пропустить время</a>; высшее: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2615\" href=\"https://pf2.ru/spells/manifold lives\">множество жизней</a>.\n<h2 class=\"h2-header\">Связанные домены</h2>\n<a class=\"item-link quicklink item-link--domain\" data-key=\"domain/102\" href=\"https://pf2.ru/domains/change\">изменения</a>, <a class=\"item-link quicklink item-link--domain\" data-key=\"domain/75\" href=\"https://pf2.ru/domains/fate\">судьба</a>, <a class=\"item-link quicklink item-link--domain\" data-key=\"domain/114\" href=\"https://pf2.ru/domains/nothingness\">небытие</a>, <a class=\"item-link quicklink item-link--domain\" data-key=\"domain/121\" href=\"https://pf2.ru/domains/time\">время</a>.\n<h2 class=\"h2-header\">Навык тайны</h2>\nОккультизм.\n<h2 class=\"h2-header\">Черты оракула</h2>\n<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/8526\" href=\"https://pf2.ru/feats/trance of celerity\">Транс стремительности</a>.\n<h2 class=\"h2-header\">Проклятие бурных мгновений</h2>\n<b>Источник:</b> <a class=\"item-link quicklink item-link--source\" data-key=\"source/293\" href=\"https://pf2.ru/sources/dark archive (remastered)\">Тёмный архив</a>.<br>\nДля вас время течёт иначе, чем для всех остальных. Вы испытываете временные колебания, которые могут проявляться в виде небольших повседневных изменений вашей внешности и возраста — например, у вас может появиться седая прядь или исчезнуть морщина, — либо в виде периодически возникающих призрачных временных остаточных образов, которые слегка запаздывают за вашими движениями. По мере того как проклятие всё сильнее влияет на вас, течение времени становится всё более прерывистым, из-за чего вам трудно реагировать на быстрые действия других существ. Вы получаете штраф состояния к КБ против атак, совершаемых против вас в результате ответных или свободных действий, а также штраф состояния к испытаниям против эффектов, которые должны были бы дать вам состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/73\" href=\"https://pf2.ru/conditions/fatigued\">утомление</a> или <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/92\" href=\"https://pf2.ru/conditions/slowed\">замедление</a>. Величина обоих штрафов равна значению вашего состояния проклятости.",
+  "url": "https://pf2.ruhttps://pf2.ru/oraclemysteries/time",
+  "source": "Dark Archive (Remastered)"
  },
  "theme-curse": {
   "name": "Проклятие",
@@ -105,109 +93,105 @@
   "html": "Shaping spells: widened, reached, steady, consecrated and quickened casting."
  },
  "feat-6053": {
-  "name": "Foretell Harm",
-  "html": "<p>Your magic echoes ominously as you glimpse injury in the target's future. At the beginning of your target's next turn, it takes damage equal to twice the triggering spell's rank as a seemingly random and minor misfortune finds it. The damage and type of misfortune is of a type matching the spell; for instance, if you dealt fire damage, a flame might spontaneous ignite on them or they might burn a hand on their torch. The target is then temporarily immune to Foretell Harm for 24 hours.</p>",
+  "name": "Предвидение вреда",
+  "html": "Ваша магия отдаётся зловещим эхом — вы провидите травму, которую цель получит в будущем. В начале следующего хода с целью    внезапно происходит какая-то небольшая неприятность, и она получает урон, равный удвоенному кругу спровоцировавшего заклинания. И сама неприятность, и тип наносимого ею урона соответствуют    сотворённому вами заклинанию: например, если оно наносит урон    огнём, цель может неожиданно загореться или обжечься о собственный факел. Цель становится временно невосприимчива к Предсказанию повреждения на 24 часа.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "Your previous action was to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2734\">Cast</a> a non-cantrip Spell that dealt damage",
-   "Frequency": "once per round"
+   "Частота": "1 в раунд",
+   "Требования": "вашим последним действием было <span class=\"rhombus-wrap\">"
   },
   "traits": [
    {
     "slug": "cursebound",
-    "name": "Cursebound"
+    "name": "Оковы проклятия"
    },
    {
     "slug": "divine",
-    "name": "Divine"
+    "name": "Сакральный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6053",
-  "source": "Player Core 2 pg. 138",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/foretell%20harm",
+  "source": "Основная книга игрока 2"
  },
  "feat-6054": {
-  "name": "Glean Lore",
-  "html": "<p>You tap into the collected lore of the divine, accessing a variety of potentially useful information. Attempt a <a href=\"https://2e.aonprd.com/Skills.aspx?ID=46\">Religion</a> check to understand the information you gain. The GM sets the DC (similar to the DC to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2367\">Recall Knowledge</a>), potentially adjusting the DC of the check for topics far removed from your mystery.</p><p><b>Critical Success</b> You comprehend the lore accurately or gain a useful clue from the divine about your situation.</p><p><b>Success</b> You learn two pieces of information about the topic, one true and one erroneous, but you don’t know which is which.</p><p><b>Failure</b> You recall incorrect information or gain an erroneous or misleading clue.</p><p><b>Critical Failure</b> You recall two pieces of incorrect information or gain two erroneous or misleading clues.</p>",
+  "name": "Проблеск познания",
+  "html": "Вы прикасаетесь ко всеобщему источнику сакральных познаний, тем самым получая доступ к потенциально полезным сведениям.   Совершите проверку Религии, чтобы попытаться осознать их суть.   Ведущий назначает СЛ (аналогично СЛ попытки <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2367\" href=\"https://pf2.ru/actions/recall knowledge\">Вспомнить информацию</a>), потенциально внося поправку, если тема не соответствует вашей тайне.\n<br>\n<b>Критический успех:</b> вы правильно осознаёте смысл ниспосланного знания или получаете полезную подсказку относительно ситуации.\n<br>\n<b>Успех:</b> вы узнаёте два факта, связанные с выбранной темой (один истинный и один ложный), но не знаете, что из них что.\n<br>\n<b>Провал:</b> вы вспоминаете ложную информацию или получаете ошибочную либо вводящую в заблуждение подсказку.\n<br>\n<b>Критический провал:</b> вы вспоминаете два ложных факта или получаете две ошибочных либо вводящих в заблуждение   подсказки.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "divine",
-    "name": "Divine"
+    "name": "Сакральный"
    },
    {
     "slug": "secret",
-    "name": "Secret"
+    "name": "Тайна"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6054",
-  "source": "Player Core 2 pg. 138",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/glean%20lore",
+  "source": "Основная книга игрока 2"
  },
  "feat-6055": {
-  "name": "Nudge the Scales",
-  "html": "<p>You lay a finger on the scales of life and death to heal a creature, regardless of whether it's living or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=722\">undead</a>. You restore Hit Points equal to 2 + double your level to one creature within 30 feet. In addition, you can mediate during your daily preparations to place yourself on one side of the scales. Choose life or death. If you align yourself with life, you can be targeted and healed by vitality healing effects, as normal for most living creatures; if you align yourself with death, you gain the <a href=\"https://2e.aonprd.com/MonsterAbilities.aspx?ID=83\">void healing</a> ability, and can instead be targeted and healed by <a href=\"https://2e.aonprd.com/Traits.aspx?ID=510\">void</a> effects and other effects that restore Hit Points to undead creatures.</p>",
+  "name": "Сдвиг весов",
+  "html": "Вы притрагиваетесь к чаше весов, что отмеривают жизнь и смерть существа, и тем самым исцеляете его. Вы восстанавливаете ПЗ\n в количестве, равном 2 + удвоенное значение вашего уровня, одному существу в пределах 30 футов. Этот эффект работает как на живых существ, так и на <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/722\" href=\"https://pf2.ru/traits/undead\">нежить</a>. <br>\nКроме того, при медитации во время ежедневной подготовки вы можете занять место на одной из чаш. Выберите жизнь или смерть. Выбрав жизнь, вы будете восстанавливать ПЗ от эффектов с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/623\" href=\"https://pf2.ru/traits/healing\">«исцеление»</a>, которые обладают дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/509\" href=\"https://pf2.ru/traits/vitality\">«жизнь»</a>, как большинство живых существ. Выбрав смерть, вы получите способность <a class=\"item-link quicklink link--popup item-link--monsterability\" data-key=\"monsterability/83\" href=\"https://pf2.ru/monsterabilities/void healing\">«пустотное исцеление»</a> и будете восстанавливать ПЗ от эффектов с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/623\" href=\"https://pf2.ru/traits/healing\">«исцеление»</a>, которые обладают дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/510\" href=\"https://pf2.ru/traits/void\">«пустота»</a>, и также от всех прочих эффектов, которые восстанавливают ПЗ нежити (и сможете быть выбраны целью подобных эффектов).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "cursebound",
-    "name": "Cursebound"
-   },
-   {
-    "slug": "divine",
-    "name": "Divine"
+    "slug": "spirit",
+    "name": "Дух"
    },
    {
     "slug": "healing",
-    "name": "Healing"
-   },
-   {
-    "slug": "spirit",
-    "name": "Spirit"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6055",
-  "source": "Player Core 2 pg. 138",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-6056": {
-  "name": "Oracular Warning",
-  "html": "<p>You have a premonition about impending danger that you use to warn your allies. Each ally within 20 feet gains a +2 status bonus to their initiative roll and gains temporary Hit Points equal to half your level, which last for 1 minute. If you are <a href=\"https://2e.aonprd.com/Traits.aspx?ID=800\">cursebound</a> 2 when you use Oracular Warning, the bonus increases to +3, and if you are cursebound 3, the bonus increases to +4.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {
-   "Trigger": "You are about to roll for initiative."
-  },
-  "traits": [
-   {
-    "slug": "auditory",
-    "name": "Auditory"
+    "name": "Исцеление"
    },
    {
     "slug": "cursebound",
-    "name": "Cursebound"
+    "name": "Оковы проклятия"
    },
    {
     "slug": "divine",
-    "name": "Divine"
+    "name": "Сакральный"
+   }
+  ],
+  "url": "https://pf2.ru/feats/nudge%20the%20scales",
+  "source": "Основная книга игрока 2"
+ },
+ "feat-6056": {
+  "name": "Предостережение оракула",
+  "html": "Вы предчувствуете приближение угрозы и предупреждаете союзников. Каждый союзник в пределах 20 футов получает бонус состояния +2 к проверке инициативы и временные ПЗ в количестве, равном половине вашего уровня, которые сохраняются 1 минуту. Если на момент использования Предупреждения оракула у вас были <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/800\" href=\"https://pf2.ru/traits/cursebound\">оковы проклятия</a> 2, бонус увеличивается до +3, а если оковы проклятия 3, бонус увеличивается до +4.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {
+   "Условие": "вы совершаете проверку инициативы"
+  },
+  "traits": [
+   {
+    "slug": "mental",
+    "name": "Ментальный"
+   },
+   {
+    "slug": "cursebound",
+    "name": "Оковы проклятия"
+   },
+   {
+    "slug": "divine",
+    "name": "Сакральный"
+   },
+   {
+    "slug": "auditory",
+    "name": "Слух"
    },
    {
     "slug": "emotion",
-    "name": "Emotion"
-   },
-   {
-    "slug": "mental",
-    "name": "Mental"
+    "name": "Эмоции"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6056",
-  "source": "Player Core 2 pg. 138",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/oracular%20warning",
+  "source": "Основная книга игрока 2"
  },
  "feat-4577": {
   "name": "Дальнее заклинание",
@@ -217,8 +201,24 @@
   "fields": {},
   "traits": [
    {
+    "slug": "bard",
+    "name": "Бард"
+   },
+   {
     "slug": "witch",
     "name": "Ведьма"
+   },
+   {
+    "slug": "wizard",
+    "name": "Волшебник"
+   },
+   {
+    "slug": "druid",
+    "name": "Друид"
+   },
+   {
+    "slug": "cleric",
+    "name": "Жрец"
    },
    {
     "slug": "concentrate",
@@ -237,44 +237,42 @@
   "source": "Основная книга игрока"
  },
  "feat-8526": {
-  "name": "Trance of Celerity",
-  "html": "<p>Your feet move faster, almost out of your conscious control. You gain a +5-foot status bonus to your Speeds for 1 minute.</p><p>If you become cursebound 2 at any point during this duration, the bonus increases to a +10-foot status bonus. If you become cursebound 3 at any point during this duration, this bonus increases to +15-foot status bonus instead. Finally, if you become cursebound 4 at any point during this duration, this bonus increases to a +20-foot status bonus.</p>",
+  "name": "Транс стремительности",
+  "html": "Ваши ноги движутся быстрее, почти вне вашего сознательного контроля. Вы получаете бонус состояния +5 футов к своим скоростям на 1 минуту.<br>\nЕсли вы получаете оковы проклятия 2 в любой момент в течение длительности Транса стремительности, бонус увеличивается до бонуса состояния +10 футов. Если вы получаете оковы проклятия 3, этот бонус увеличивается до бонуса состояния +15 футов. Наконец, если вы получаете оковы проклятия 4 бонус увеличивается до бонуса состояния +20 футов.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "cursebound",
-    "name": "Cursebound"
+    "name": "Оковы проклятия"
    },
    {
     "slug": "divine",
-    "name": "Divine"
+    "name": "Сакральный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8526",
-  "source": "Dark Archive (Remastered) pg. 189",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/trance%20of%20celerity",
+  "source": "Тёмный архив"
  },
  "feat-6057": {
-  "name": "Whispers of Weakness",
-  "html": "<p>Voices whisper to you how to best lay a creature low. You target one creature within 60 feet; if it has any weaknesses, you learn them, as well as which of its saving throw modifiers is lowest. You also come to understand its movements, gaining a +2 status bonus to your next attack roll (or skill check made as part of an attack action) against that foe before the end of your turn. The target is then temporarily immune for 1 day.</p>",
+  "name": "Нашёптанная уязвимость",
+  "html": "Призрачные голоса нашёптывают вам, как будет проще поразить вашу цель. Выберите целью одно существо в пределах 60 футов; если оно обладает уязвимостями, вы узнаёте о них, а также выясняете, какой из трёх модификаторов испытаний у существа наименьший. Кроме того, вы начинаете лучше понимать, как существо движется, и получаете бонус состояния +2 к следующей проверке атаки (или проверке навыка, совершаемой в качестве части действия с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/540\" href=\"https://pf2.ru/traits/attack\">«атака»</a>) по этому врагу до конца вашего хода. Цель становится временно невосприимчива к этой способности на 1 день.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "cursebound",
-    "name": "Cursebound"
+    "name": "Оковы проклятия"
    },
    {
     "slug": "divine",
-    "name": "Divine"
+    "name": "Сакральный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6057",
-  "source": "Player Core 2 pg. 138",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/whispers%20of%20weakness",
+  "source": "Основная книга игрока 2"
  },
  "feat-4715": {
   "name": "Обширное заклинание",
@@ -283,6 +281,18 @@
   "prereqHtml": "",
   "fields": {},
   "traits": [
+   {
+    "slug": "witch",
+    "name": "Ведьма"
+   },
+   {
+    "slug": "wizard",
+    "name": "Волшебник"
+   },
+   {
+    "slug": "druid",
+    "name": "Друид"
+   },
    {
     "slug": "manipulate",
     "name": "Манипуляция"
@@ -307,8 +317,20 @@
   "fields": {},
   "traits": [
    {
+    "slug": "bard",
+    "name": "Бард"
+   },
+   {
     "slug": "witch",
     "name": "Ведьма"
+   },
+   {
+    "slug": "wizard",
+    "name": "Волшебник"
+   },
+   {
+    "slug": "cleric",
+    "name": "Жрец"
    },
    {
     "slug": "sorcerer",
@@ -319,53 +341,50 @@
   "source": "Основная книга игрока"
  },
  "feat-6058": {
-  "name": "Divine Aegis",
-  "html": "<p>A barrier offers protection against other magic but leaves you exposed to divine energy. Until the beginning of your next turn, you gain a +1 circumstance bonus to saving throws against nondivine magical effects, but you also take a –1 circumstance penalty to saves against <a href=\"https://2e.aonprd.com/Traits.aspx?ID=579\">divine</a> effects.</p>",
+  "name": "Сакральная защита",
+  "html": "Вы создаёте барьер, который защищает вас от всей прочей магии, но при этом оставляет уязвимым к сакральным эффектам. До начала вашего следующего хода вы получаете ситуативный бонус +1 к испытаниям против магических эффектов без дескриптора <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/579\" href=\"https://pf2.ru/traits/divine\">«сакральный»</a> и ситуативный штраф −1 к испытаниям против эффектов с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/579\" href=\"https://pf2.ru/traits/divine\">«сакральный»</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You attempt a saving throw against a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=644\">magical</a> effect, but you haven’t rolled yet."
+   "Условие": "вы проходите испытание против <span class=\"rhombus-wrap\">"
   },
   "traits": [
    {
     "slug": "divine",
-    "name": "Divine"
+    "name": "Сакральный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6058",
-  "source": "Player Core 2 pg. 138",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/divine%20aegis",
+  "source": "Основная книга игрока 2"
  },
  "feat-6059": {
-  "name": "Domain Acumen",
-  "html": "<p>Every oracle's mystery touches on a divine domain of the deities that fuel it; you can access that power. Choose one of the domains associated with your mystery for which you don't already have an initial domain spell. You gain an initial domain spell from that domain, which you cast as a revelation spell.</p><p><b>Special</b> You can select this feat multiple times, selecting a different domain each time and gaining its domain spell as a revelation spell.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=6074\">Domain Fluency</a></p>",
+  "name": "Связь с доменом",
+  "html": "Каждая тайна оракула связана с сакральным доменом божеств, чья мощь наполняет её, и вы можете коснуться этой силы. Выберите один из связанных с вашей тайной доменов, начальное заклинание домена которого вы ещё не изучили. Вы получаете начальное заклинание домена для этого домена, которое можете сотворить как заклинание откровения.\n<br>\n<b>Примечание:</b> эту черту можно брать несколько раз. Каждый раз вы выбираете другой домен и получаете заклинание домена как заклинание откровения.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6059",
-  "source": "Player Core 2 pg. 138",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/domain%20acumen",
+  "source": "Основная книга игрока 2"
  },
  "feat-6060": {
-  "name": "Meddling Futures",
-  "html": "<p>You open yourself to the guidance of whatever spirits or powers deign to help you. Roll 1d4 to see what type of spirit is drawn to you. Your next action must be the type of action the spirit prefers, but you also gain the listed benefit for the action as the spirit guides you. If you attempt to use a different action, you must succeed at a DC 6 flat check or the action is lost. <b>1 Warrior</b> You must attempt a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strike</a>. You gain a +1 status bonus to your attack roll and a +2 status bonus to damage, or a +6 status bonus to damage if you are at least <a href=\"https://2e.aonprd.com/Traits.aspx?ID=800\">cursebound</a> 3. <b>2 Adept</b> You must attempt a Perception check or a skill action. You gain a +1 status bonus to the check, or a +2 status bonus if you are cursebound 3. <b>3 Sage</b> You must attempt to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2734\">Cast a Spell</a>. You gain a status bonus to the spell's damage or healing equal to the spell's rank, or equal to the spell's rank + 3 if you are at least cursebound 3. <b>4 Wanderer</b> You must attempt a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2305\">Stride</a> action, or a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2312\">Fly</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2374\">Climb</a>, or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2310\">Burrow</a> action if you have the relevant speed. You gain a +10- foot status bonus to your Speed for the action, or a +20-foot status bonus if you are at least cursebound 3.</p>",
+  "name": "Изменение будущего",
+  "html": "Вы готовы принять наставления любых духов и любых сил, что желают вам помочь. Бросьте 1d4 и определите, какого рода дух вам явится. Ваше следующее действие должно соответствовать предпочтениям духа, однако при этом вы также получаете указанное преимущество за счёт его наставлений. Вы можете попытаться предпринять иное действие, однако при этом вы должны совершить чистую проверку со СЛ 6 — при провале действие будет потеряно.\n<br>\n<b>1 Воитель:</b> вы должны совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a>. Вы получаете бонус состояния +1 к проверке атаки и бонус состояния +2 к урону (или бонус состояния +6 к урону, если у вас оковы проклятия 3 и выше).\n<br>\n<b>2 Умелец:</b> вы должны совершить проверку Внимания или действие навыка. Вы получаете бонус состояния +1 к этой проверке (или бонус состояния +2, если у вас <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/800\" href=\"https://pf2.ru/traits/cursebound\">оковы проклятия</a> 3 и выше).\n<br>\n<b>3 Мудрец:</b> вы должны <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">Сотворить заклинание</a>. Вы получаете бонус состояния к урону заклинания или к предоставляемому им исцелению, равный кругу заклинания (или кругу заклинания + 3, если у вас оковы проклятия 3 и выше).\n<br>\n<b>4 Странник:</b> вы должны совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2305\" href=\"https://pf2.ru/actions/stride\">Перемещение</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2374\" href=\"https://pf2.ru/actions/climb\">Лазание</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2312\" href=\"https://pf2.ru/actions/fly\">Полёт</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2310\" href=\"https://pf2.ru/actions/burrow\">Рытьё</a>, если у вас есть соответствующая скорость. На это перемещение вы получаете бонус состояния +10 футов к скорости (или +20 футов, если у вас оковы проклятия 3 и выше).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "cursebound",
-    "name": "Cursebound"
+    "name": "Оковы проклятия"
    },
    {
     "slug": "divine",
-    "name": "Divine"
+    "name": "Сакральный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6060",
-  "source": "Player Core 2 pg. 139",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/meddling%20futures",
+  "source": "Основная книга игрока 2"
  },
  "feat-5028": {
   "name": "Зачарование ударов",
@@ -376,29 +395,37 @@
    "Частота": "1 в ход",
    "Требования": "вашим последним действием было Сотворение заклинания (но не фокуса)"
   },
-  "traits": [],
+  "traits": [
+   {
+    "slug": "wizard",
+    "name": "Волшебник"
+   },
+   {
+    "slug": "sorcerer",
+    "name": "Чародей"
+   }
+  ],
   "url": "https://pf2.ru/feats/bespell%20strikes",
   "source": "Основная книга игрока"
  },
  "feat-6061": {
-  "name": "Knowledge of Shapes",
-  "html": "<p>Inspiration lets you surpass your preconceptions of your spells' limits. You use <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4577\">Reach Spell</a> or <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4715\">Widen Spell</a> as a free action.</p>",
-  "prereqText": "Reach Spell or Widen Spell",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4577\">Reach Spell</a> or <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4715\">Widen Spell</a>",
+  "name": "Знание форм",
+  "html": "Ваше вдохновение позволяет вам выходить за пределы привычных представлений о возможностях заклинаний. Вы используете <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4577\" href=\"https://pf2.ru/feats/reach spell\">Дальнее заклинание</a> или <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4715\" href=\"https://pf2.ru/feats/widen spell\">Обширное заклинание</a> в качестве свободного действия.",
+  "prereqText": "Дальнее заклинание или Обширное заклинание",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4577\" href=\"https://pf2.ru/feats/reach spell\">Дальнее заклинание</a> или <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4715\" href=\"https://pf2.ru/feats/widen spell\">Обширное заклинание</a>",
   "fields": {},
   "traits": [
    {
-    "slug": "cursebound",
-    "name": "Cursebound"
+    "slug": "spellshape",
+    "name": "Метамагия"
    },
    {
-    "slug": "spellshape",
-    "name": "Spellshape"
+    "slug": "cursebound",
+    "name": "Оковы проклятия"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6061",
-  "source": "Player Core 2 pg. 139",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/knowledge%20of%20shapes",
+  "source": "Основная книга игрока 2"
  },
  "feat-3631": {
   "name": "Prayer-Touched Weapon",
@@ -425,44 +452,38 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-8478": {
-  "name": "Sacral Lord",
-  "html": "<p>By right of ritual or sheer stubbornness, you have claimed rulership of the land. Claim a defined territory, such as a small section of forest or river, or a district of a larger city. Within its borders, you can cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1485\"><i>detect magic</i></a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1549\"><i>guidance</i></a>, and <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1673\"><i>sigil</i></a> as innate divine cantrips, and you gain a +1 circumstance bonus to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2392\">Make an Impression</a> on creatures that have the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=551\">celestial</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=600\">fiend</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=599\">fey</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=655\">monitor</a>, or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=737\">spirit</a> traits.</p><p><b>Special</b> You and your land are linked. Changes to one mirror themselves on the other—if you're depressed, gray rain and clammy mist might set in. These effects have no immediate mechanical impact, but they might give clues about problems afflicting the land.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=8479\">Sacral Monarch</a></p>",
-  "prereqText": "Trained in Occultism or Trained in Religion",
-  "prereqHtml": "Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=44\">Occultism</a> or Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=46\">Religion</a>",
+  "name": "Сакральный владыка",
+  "html": "По праву ритуала или чистого упрямства вы заявили о своём владычестве над землёй. Заявите права на определённую территорию, например небольшой участок леса или реки, или район большого города. В её границах вы можете Сотворять <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1485\" href=\"https://pf2.ru/spells/detect magic\">обнаружение магии</a>, <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1549\" href=\"https://pf2.ru/spells/guidance\">наставление</a> и <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1673\" href=\"https://pf2.ru/spells/sigil\">метку</a> как врождённые сакральные фокусы, и вы получаете ситуативный бонус +1 к <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2392\" href=\"https://pf2.ru/actions/make an impression\">Улучшению впечатления</a> на существ с дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/551\" href=\"https://pf2.ru/traits/celestial\">небожитель</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/600\" href=\"https://pf2.ru/traits/fiend\">бестия</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/599\" href=\"https://pf2.ru/traits/fey\">фея</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/655\" href=\"https://pf2.ru/traits/monitor\">наблюдатель</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/737\" href=\"https://pf2.ru/traits/spirit\">дух</a>.<br>\n<b>Примечание:</b> вы и ваша земля связаны. Изменения в одном отражаются на другом — если вы подавлены, могут установиться серый дождь и промозглый туман. Эти эффекты не имеют непосредственного механического влияния, но могут дать подсказки о проблемах, терзающих землю.",
+  "prereqText": "Изученный Оккультизм или изученная Религия",
+  "prereqHtml": "Изученный Оккультизм или изученная Религия",
   "fields": {},
   "traits": [
    {
-    "slug": "rare",
-    "name": "Rare"
-   },
-   {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Поборник"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8478",
-  "source": "Dark Archive (Remastered) pg. 177",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/sacral%20lord",
+  "source": "Тёмный архив"
  },
  "feat-6062": {
-  "name": "Thousand Visions",
-  "html": "<p>You open your senses to numerous visions of the immediate future. The visions grant you subtle details of your immediate surroundings within 30 feet. Within this range, you don't need to succeed at a flat check to target a concealed creature, you're not <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> to creatures that are <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=79\">hidden</a> from you (unless you're off-guard to them for reasons other than the hidden condition), and you need only a successful DC 5 flat check to target a hidden creature. Beyond 30 feet, the visions become overwhelmed with too many possible futures, making all of your senses imprecise beyond this range. The visions persist for 1 minute.</p>",
+  "name": "Тысяча видений",
+  "html": "Вы открываете свой внутренний взор, улавливая множество видений ближайшего будущего. Всё окружение в радиусе 30 футов предстаёт вам в мельчайших подробностях. В пределах этой дистанции вам не нужно проходить чистую проверку, чтобы выбрать целью плохо видимое существо, <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/79\" href=\"https://pf2.ru/conditions/hidden\">спрятанные</a> от вас существа не могут <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнуть вас врасплох</a> (если только вы не застигнуты врасплох по каким-то другим причинам) и вам достаточно пре успеть в чистой проверке со СЛ 5, чтобы выбрать целью спрятанное от вас существо. <br>\nЗа пределами 30 футов видений становится слишком много, поэтому вне этого радиуса все ваши чувства работают как вспомогательные. Видения длятся 1 минуту.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "cursebound",
-    "name": "Cursebound"
+    "name": "Оковы проклятия"
    },
    {
     "slug": "prediction",
-    "name": "Prediction"
+    "name": "Предсказание"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6062",
-  "source": "Player Core 2 pg. 139",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/thousand%20visions",
+  "source": "Основная книга игрока 2"
  },
  "feat-3483": {
   "name": "Неугасимая убеждённость",
@@ -478,6 +499,14 @@
     "name": "Аура"
    },
    {
+    "slug": "wizard",
+    "name": "Волшебник"
+   },
+   {
+    "slug": "cleric",
+    "name": "Жрец"
+   },
+   {
     "slug": "necromancy",
     "name": "Некромантия"
    }
@@ -486,15 +515,14 @@
   "source": "Книга мёртвых"
  },
  "feat-6063": {
-  "name": "Advanced Revelation",
-  "html": "<p>Divine power reveals greater mysteries to you. You learn the advanced revelation spell associated with your mystery.</p>",
-  "prereqText": "initial revelation spell",
-  "prereqHtml": "initial revelation spell",
+  "name": "Продвинутое откровение",
+  "html": "Сакральные силы открывают вам всё больше своих секретов. Вы получаете продвинутое заклинание откровения, связанное с вашей тайной.",
+  "prereqText": "начальное заклинание откровения",
+  "prereqHtml": "начальное заклинание откровения",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6063",
-  "source": "Player Core 2 pg. 140",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/advanced%20revelation",
+  "source": "Основная книга игрока 2"
  },
  "feat-3632": {
   "name": "Detonating Spell",
@@ -539,31 +567,31 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-6064": {
-  "name": "Gifted Power",
-  "html": "<p>Your mystery grants you additional magic. You have an extra spell slot of your highest rank, which you can use only to cast one of your mystery's granted spells, heightened to this rank.</p><p><b>Special</b> If you have the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=579\">divine</a> access class feature or <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1504\">Mysterious Repertoire</a> feat, you can cast spells that you learned from those abilities using the additional spell slot from Gifted Power.</p>",
+  "name": "Дар могущества",
+  "html": "Тайна дарует вам больше магических сил. У вас появляется дополнительная ячейка заклинания максимального доступного вам круга, из которой вы можете творить только дарованные заклинания вашей тайны, повышенные до этого круга.\n<br>\n<b>Примечание:</b> если у вас есть классовая особенность доступ к божественности или черта <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6079\" href=\"https://pf2.ru/feats/mysterious repertoire\">Таинственный ритуал</a>, вы можете использовать дополнительную ячейку Дара могущества, чтобы творить заклинания, которые выучили благодаря этим способностям.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6064",
-  "source": "Player Core 2 pg. 140",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/gifted%20power",
+  "source": "Основная книга игрока 2"
  },
  "feat-6065": {
-  "name": "Spiritual Sense",
-  "html": "<p>You have a vague connection to the Ethereal Plane that enables you to notice spirits. While you're exploring but not <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2630\">Searching</a>, the GM rolls a secret check for you to find haunts that usually require Searching, as well as spirits, creatures on the Ethereal Plane, and beings made entirely of spiritual essence such as <a href=\"https://2e.aonprd.com/Traits.aspx?ID=551\">celestials</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=600\">fiends</a>, and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=655\">monitors</a>. You can also potentially notice <a href=\"https://2e.aonprd.com/Traits.aspx?ID=593\">ethereal</a> creatures and spirits inside solid objects, provided they are within 30 feet of you. This applies while Searching, while <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2301\">Seeking</a>, and on the automatic secret check you gain while exploring even if you aren't Searching. You can still notice spirits only on a successful check, and you can't see them if they're more than 5 feet inside an object. When you notice a creature with this sense, you also learn its location, making it <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=79\">hidden</a> to you if it had been <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=96\">undetected.</a></p>",
+  "name": "Духовное чутьё",
+  "html": "-->\nВы наделены слабой связью с Эфирным планом, что позволяет вам замечать духов. Во время исследования, когда вы не совершаете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2630\" href=\"https://pf2.ru/actions/search\">Обыск</a>, ведущий совершает за вас тайную проверку для обнаружения видений, обычно требующих Обыск, а также духов, существ   на Эфирном плане и существ, полностью состоящих из духовной сущности, — <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/600\" href=\"https://pf2.ru/traits/fiend\">бестий</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/655\" href=\"https://pf2.ru/traits/monitor\">наблюдателей</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/551\" href=\"https://pf2.ru/traits/celestial\">небожителей</a>.  <br>\n Вы также можете заметить <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/593\" href=\"https://pf2.ru/traits/ethereal\">эфирных</a> существ и духов в твёрдых объектах, если они в пределах 30 футов от вас. Это происходит   при Обыске, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2301\" href=\"https://pf2.ru/actions/seek\">Поиске</a> и при автоматической тайной проверке при исследовании, когда вы не совершаете Обыск.   Вы замечаете духов только при успешной проверке и не можете видеть их, если они на глубине более 5 футов внутри объекта. Когда вы замечаете существо с помощью этой способности, вы также узнаёте его местонахождение. Таким образом, существо считается для вас <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/79\" href=\"https://pf2.ru/conditions/hidden\">спрятанным</a>, если до этого было <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/96\" href=\"https://pf2.ru/conditions/undetected\">необнаруженным</a>.",
   "prereqText": "",
   "prereqHtml": "",
-  "fields": {},
+  "fields": {
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/171\" href=\"https://pf2.ru/archetypes/exorcist\">Exorcist</a>"
+  },
   "traits": [
    {
     "slug": "divine",
-    "name": "Divine"
+    "name": "Сакральный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6065",
-  "source": "Player Core 2 pg. 140",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/spiritual%20sense",
+  "source": "Основная книга игрока 2"
  },
  "feat-4602": {
   "name": "Невозмутимый заклинатель",
@@ -573,8 +601,24 @@
   "fields": {},
   "traits": [
    {
+    "slug": "bard",
+    "name": "Бард"
+   },
+   {
     "slug": "witch",
     "name": "Ведьма"
+   },
+   {
+    "slug": "wizard",
+    "name": "Волшебник"
+   },
+   {
+    "slug": "druid",
+    "name": "Друид"
+   },
+   {
+    "slug": "cleric",
+    "name": "Жрец"
    },
    {
     "slug": "necromancer",
@@ -629,83 +673,83 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-6066": {
-  "name": "Debilitating Dichotomy",
-  "html": "<p>You reveal a glimpse of the impossible conflicts between the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=579\">divine</a> anathema behind your <a href=\"https://2e.aonprd.com/Traits.aspx?ID=566\">curse</a>, forcing you to reckon with another's conflicts as well. You and one creature within 30 feet each take 9d6 mental damage with a basic Will save, and the target is stunned 1 if it critically fails its save. You get a degree of success one better than you rolled for your saving throw. At 10th level, and every 2 levels thereafter, the damage increases by 3d6.</p>",
+  "name": "Калечащая двойственность",
+  "html": "Вы даёте цели мельком осознать невозможные противоречия божественного запрета, стоящего за вашим проклятием, но тем самым открываете для себя и противоречия в её бытии. И вы, и цель получаете 9d6 ментального урона (обычное испытание Воли); при критическом провале цель получает шок 1. Степень успешности вашего испытания улучшается на одну ступень. На 10 уровне и каждые 2 последующих уровня урон увеличивается    на 3d6.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
-   },
-   {
-    "slug": "cursebound",
-    "name": "Cursebound"
-   },
-   {
-    "slug": "divine",
-    "name": "Divine"
+    "name": "Концентрация"
    },
    {
     "slug": "mental",
-    "name": "Mental"
+    "name": "Ментальный"
+   },
+   {
+    "slug": "cursebound",
+    "name": "Оковы проклятия"
+   },
+   {
+    "slug": "divine",
+    "name": "Сакральный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6066",
-  "source": "Player Core 2 pg. 140",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/debilitating%20dichotomy",
+  "source": "Основная книга игрока 2"
  },
  "feat-6067": {
-  "name": "Read Disaster",
-  "html": "<p>You spend 10 minutes and open yourself to the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=579\">divine</a> mysteries of the world, peering into the most sinister portents of the future. You gain the effects of <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1445\"><i>augury</i></a>, except you learn only about the dangers ahead; any results of “good” are instead “nothing,” and results of “mixed” are instead “bad.” If you are legendary in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=46\">Religion</a>, you take only 1 minute to <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1496\">Read Disaster</a>.</p>",
+  "name": "Предвидение катастрофы",
+  "html": "Вы тратите 10 минут, чтобы раскрыть свою душу перед сакральными тайнами мира, и вглядываетесь в самые зловещие предзнаменования. Вы получаете эффекты <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1445\" href=\"https://pf2.ru/spells/augury\">гадания</a>, однако узнаёте только об опасностях, которые встретятся на пути. Вместо результата «Благо» вы получаете «Ничто», а вместо результата «Благо    и горе» — «Горе». Если вы умелы в Религии на легендарном уровне, вам требуется лишь 1 минута для использования этой черты.",
   "prereqText": "",
   "prereqHtml": "",
-  "fields": {},
+  "fields": {
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/348\" href=\"https://pf2.ru/archetypes/time mage\">Хрономант</a>"
+  },
   "traits": [
    {
     "slug": "exploration",
-    "name": "Exploration"
+    "name": "Исследование"
    },
    {
     "slug": "prediction",
-    "name": "Prediction"
+    "name": "Предсказание"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6067",
-  "source": "Player Core 2 pg. 141",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/read%20disaster",
+  "source": "Основная книга игрока 2"
  },
  "feat-6068": {
-  "name": "Surging Might",
-  "html": "<p>You focus the power of your spell to overcome enemies' resistances. If the next action you use is to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2734\">Cast a Spell</a>, the spell ignores an amount of the target's resistance equal to your level against the following types of damage: <a href=\"https://2e.aonprd.com/Traits.aspx?ID=737\">spirit</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=509\">vitality</a>, and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=510\">void</a>. This applies to all damage the spell deals, including <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent damage</a> and damage caused by an ongoing effect of the spell. This doesn't cause the spell to ignore immunities, only resistances.</p>",
+  "name": "Бушующая мощь",
+  "html": "-->\nВы фокусируете сакральную мощь вашего заклинания, чтобы оно преодолело устойчивость ваших врагов. Если вашим следующим действием будет <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">Сотворение заклинания</a>, оно игнорирует устойчивость цели в количестве, равном вашему уровню, к следующим типам урона: <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/737\" href=\"https://pf2.ru/traits/spirit\">дух</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/509\" href=\"https://pf2.ru/traits/vitality\">жизнь</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/510\" href=\"https://pf2.ru/traits/void\">пустота</a>. Это касается всего наносимого заклинанием урона, в том числе <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительного урона</a> и урона от длящихся эффектов заклинания. Заклинание не игнорирует невосприимчивость, только устойчивость.",
   "prereqText": "",
   "prereqHtml": "",
-  "fields": {},
+  "fields": {
+   "Архетип": "<i>Wellspring Mage</i>"
+  },
   "traits": [
    {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Манипуляция"
    },
    {
     "slug": "spellshape",
-    "name": "Spellshape"
+    "name": "Метамагия"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6068",
-  "source": "Player Core 2 pg. 141",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/surging%20might",
+  "source": "Основная книга игрока 2"
  },
  "feat-6069": {
-  "name": "Water Walker",
-  "html": "<p>When in the throes of your curse, your steps take on a supernatural buoyancy. When you are <a href=\"https://2e.aonprd.com/Traits.aspx?ID=800\">cursebound</a> 1, you can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2305\">Stride</a> across liquids that don't support your weight, but you must end your movement on a surface that can support you or you fall into the liquid as normal. When you are cursebound 2 or worse, you gain the effects of <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1756\"><i>water walk</i></a>.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=6078\">Lighter than Air</a></p>",
+  "name": "Прогулки по воде",
+  "html": "Под гнётом проклятия ваши шаги приобретают сверхъестественную лёгкость. Когда у вас [trait/800|оковы проклятия]] 1, вы можете совершать <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2305\" href=\"https://pf2.ru/actions/stride\">Перемещение</a> по поверхностям жидкостей, которые обычно не выдержали бы ваш вес; этот эффект действует только во время движения, и если вы завершаете движение на нетвёрдой поверхности, вы проваливаетесь. Когда у вас оковы проклятия 2 или более, вы получаете эффект заклинания <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1756\" href=\"https://pf2.ru/spells/water walk\">хождение по воде</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6069",
-  "source": "Player Core 2 pg. 141",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/water%20walker",
+  "source": "Основная книга игрока 2"
  },
  "feat-3637": {
   "name": "Consecrate Spell",
@@ -742,24 +786,23 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-8527": {
-  "name": "On Borrowed Time",
-  "html": "<p>You accelerate a foe's personal timestream, which causes them to experience time at a faster rate, putting a terrible strain on their mind and body. A creature you target within 30 feet takes 3d6 <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent mental damage</a> with a basic Will save. At the end of the subject's turn, they take this persistent damage after all other persistent damage. Before they roll their flat check to end the persistent damage, an additional round passes for them; this affects the duration of all beneficial effects, negative effects, afflictions, conditions, and other persistent damage. The subject attempts saving throws, flat checks, and any other rolls and takes damage as if the time had passed. They don't take the persistent mental damage from On Borrowed Time more than once per round.</p><p>If you are cursebound 2 when you use On Borrowed Time, the persistent damage increases to 4d6. If you are cursebound 3 when you use On Borrowed Time, the persistent damage increases to 5d6.</p>",
-  "prereqText": "time mystery",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Mysteries.aspx?ID=23\">time mystery</a>",
+  "name": "На одолженном времени",
+  "html": "Вы ускоряете личный поток времени врага, из-за чего он переживает время быстрее, что накладывает ужасное напряжение на его разум и тело. Существо, выбранное вами целью в пределах 30 футов, получает 3d6 <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительного ментального урона</a> с обычным испытанием Воли. В конце хода цели она получает этот продолжительный урон после всего остального продолжительного урона. Прежде чем она бросит свою чистую проверку, чтобы окончить продолжительный урон, для неё проходит дополнительный раунд; это влияет на длительность всех полезных эффектов, негативных эффектов, недугов, состояний и другого продолжительного урона. Цель совершает испытания, чистые проверки и любые другие броски и получает урон, как если бы время прошло. Она не получает продолжительный ментальный урон от <i>На одолженном времени</i> более 1 в раунд.<br>\nЕсли вы получаете оковы проклятия 2, когда используете <i>На одолженном времени</i>, продолжительный урон увеличивается до 4d6. Если вы получаете оковы проклятия 3, когда используете <i>На одолженном времени</i>, продолжительный урон увеличивается до 5d6.",
+  "prereqText": "Время",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--oraclemystery\" data-key=\"oraclemystery/23\" href=\"https://pf2.ru/oraclemysteries/time\">Время</a>",
   "fields": {},
   "traits": [
    {
     "slug": "cursebound",
-    "name": "Cursebound"
+    "name": "Оковы проклятия"
    },
    {
     "slug": "divine",
-    "name": "Divine"
+    "name": "Сакральный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8527",
-  "source": "Dark Archive (Remastered) pg. 189",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/on%20borrowed%20time",
+  "source": "Тёмный архив"
  },
  "feat-4614": {
   "name": "Быстрое заклинание",
@@ -772,12 +815,28 @@
   },
   "traits": [
    {
+    "slug": "bard",
+    "name": "Бард"
+   },
+   {
+    "slug": "witch",
+    "name": "Ведьма"
+   },
+   {
+    "slug": "wizard",
+    "name": "Волшебник"
+   },
+   {
     "slug": "concentrate",
     "name": "Концентрация"
    },
    {
     "slug": "spellshape",
     "name": "Метамагия"
+   },
+   {
+    "slug": "necromancer",
+    "name": "Некромант"
    },
    {
     "slug": "sorcerer",
@@ -788,148 +847,141 @@
   "source": "Основная книга игрока"
  },
  "feat-6070": {
-  "name": "Roll the Bones of Fate",
-  "html": "<p>You roll a handful of bones to learn (or perhaps influence) the future course of events. Roll 1d4 and use the corresponding result below. Whenever you Roll the Bones of Fate, any effects from a previous usage immediately end. <b>1 Good</b> You or an ally within 30 feet can roll twice on your next attack roll or skill check, taking the higher result. This is a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=612\">fortune</a> effect. <b>2 Bad</b> One creature you are observing within 30 feet must succeed at a Will save against your spell DC; on a failure, the target must roll twice on their next attack roll or skill check that takes at least one action to perform, taking the lower result. This is a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=654\">misfortune</a> effect. <b>3 Mixed</b> You gain the benefits of rolling both a 1 and a 2. <b>4 Cursed Possibilities</b> Your attempts to meddle in the forces of prophecy bring dire consequences for all. Every creature within 30 feet of you when you perform the augury rolls twice on their next attack roll or skill check that takes at least one action to perform; if the highest number rolled is odd, they take the lower result, and if the highest number rolled is even, they take the higher result. If they took the lower result, this effect has the misfortune trait for them, and if they took the higher result, it has the fortune trait.</p>",
-  "prereqText": "bones mystery or lore mystery",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Mysteries.aspx?ID=14\">bones mystery</a> or <a href=\"https://2e.aonprd.com/Mysteries.aspx?ID=18\">lore mystery</a>",
+  "name": "Бросок костей судьбы",
+  "html": "Вы подкидываете пригоршню косточек, желая предвидеть грядущие события (а в идеале — ещё и повлиять на них). Бросьте 1d4 и используйте соответствующий из описанных далее результатов. <br>\nПри каждом новом Броске костей судьбы все эффекты предыдущего применения этой способности немедленно прекращаются.\n<br>\n<b>1 Благо:</b> вы или ваш союзник в пределах 30 футов при следующей проверке атаки или навыка можете сделать бросок дважды и выбрать лучший результат. Этот эффект обладает дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/612\" href=\"https://pf2.ru/traits/fortune\">«удача»</a>.\n<br>\n<b>2 Горе:</b> одно существо, которое вы видите в пределах 30 футов, проходит испытание Воли против СЛ ваших заклинаний. В случае провала при следующей проверке атаки или навыка цель должна сделать бросок дважды и выбрать худший результат.\nЭтот эффект обладает дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/654\" href=\"https://pf2.ru/traits/misfortune\">«неудача»</a>.\n<br>\n<b>3 Благо и горе:</b> вы одновременно получаете преимущества выпадения 1 и 2.\n<br>\n<b>4 Спутанные судьбы:</b> ваши попытки взаимодействовать с пророческими силами навлекают неприятности на всех окружающих.\nВсе существа, находившиеся в пределах 30 футов от вас в момент кидания костей, при следующей проверке атаки или навыка, для которой требуется потратить хотя бы одно действие, делают бросок дважды. Если больший результат нечётный, существо использует меньший результат; если больший результат чётный, оно использует больший результат. Если используется меньший результат, этот эффект обладает дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/654\" href=\"https://pf2.ru/traits/misfortune\">«неудача»</a>, а если больший — <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/612\" href=\"https://pf2.ru/traits/fortune\">«удача»</a>.",
+  "prereqText": "кости или премудрость",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--oraclemystery\" data-key=\"oraclemystery/14\" href=\"https://pf2.ru/oraclemysteries/bones\">кости</a> или <a class=\"item-link quicklink item-link--oraclemystery\" data-key=\"oraclemystery/18\" href=\"https://pf2.ru/oraclemysteries/lore\">премудрость</a>",
   "fields": {
-   "Frequency": "once per 10 minutes"
+   "Частота": "1 в 10 минут"
   },
   "traits": [
    {
     "slug": "cursebound",
-    "name": "Cursebound"
-   },
-   {
-    "slug": "divine",
-    "name": "Divine"
+    "name": "Оковы проклятия"
    },
    {
     "slug": "prediction",
-    "name": "Prediction"
+    "name": "Предсказание"
+   },
+   {
+    "slug": "divine",
+    "name": "Сакральный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6070",
-  "source": "Player Core 2 pg. 141",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/roll%20the%20bones%20of%20fate",
+  "source": "Основная книга игрока 2"
  },
  "feat-6071": {
-  "name": "The Dead Walk",
-  "html": "<p>You beseech warrior spirits to come forth and aid you. Two ghostly warriors manifest within a 30-foot emanation of you and each attempt a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strike</a> against an adjacent enemy, using your spell attack modifier. The warriors' Strikes each deal 4d6 <a href=\"https://2e.aonprd.com/Traits.aspx?ID=737\">spirit</a> damage and the warriors can flank with one another and with you and your allies. If you are <a href=\"https://2e.aonprd.com/Traits.aspx?ID=800\">cursebound</a> 2 when you use The Dead Walk, you instead summon three warriors, and if you are cursebound 3, you instead summon four warriors. The warriors disappear at the start of your next turn.</p>",
-  "prereqText": "ancestors mystery or battle mystery",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Mysteries.aspx?ID=12\">ancestors mystery</a> or <a href=\"https://2e.aonprd.com/Mysteries.aspx?ID=13\">battle mystery</a>",
+  "name": "Восставшие мертвецы",
+  "html": "Вы призываете себе на помощь духи воинов. В исходящей от вас 30-футовой эманации появляются два призрачных воителя; каждый из них совершает <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> по ближайшему врагу, используя ваш модификатор атаки заклинанием. Удары воителей наносят 4d6 урона <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/737\" href=\"https://pf2.ru/traits/spirit\">духом</a>. Воители могут брать противника в тиски как друг с другом, так и с вами или вашими союзниками. Если в момент использования Восставших мертвецов у вас были оковы проклятия 2, вы призываете троих воителей, а если оковы проклятия 3 — четверых. Воители исчезают в начале вашего следующего хода.",
+  "prereqText": "предки или битва",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--oraclemystery\" data-key=\"oraclemystery/12\" href=\"https://pf2.ru/oraclemysteries/ancestors\">предки</a> или <a class=\"item-link quicklink item-link--oraclemystery\" data-key=\"oraclemystery/13\" href=\"https://pf2.ru/oraclemysteries/battle\">битва</a>",
   "fields": {},
   "traits": [
    {
     "slug": "cursebound",
-    "name": "Cursebound"
+    "name": "Оковы проклятия"
    },
    {
     "slug": "divine",
-    "name": "Divine"
+    "name": "Сакральный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6071",
-  "source": "Player Core 2 pg. 141",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/the%20dead%20walk",
+  "source": "Основная книга игрока 2"
  },
  "feat-6072": {
-  "name": "Trial by Skyfire",
-  "html": "<p>Your lips murmur as you portend a great disaster, one you hope you survive. A rain of blazing bolts begins to fall from the heavens in a 10-foot emanation, centered on you, that deals 2d6 fire damage to all creatures in the emanation at the end of each of your turns (basic Reflex save); you can't exclude yourself from the emanation. The skyfire persists for 1 minute; while you can't <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2311\">Dismiss</a> it, you can suppress the effect for 1 round with a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2317\">Sustain</a> action. The rain of fire is suppressed if you fall <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=95\">unconscious</a>. If you become <a href=\"https://2e.aonprd.com/Traits.aspx?ID=800\">cursebound</a> 3 or 4 at any point during Trial by Skyfire's duration, the emanation increases to 15 feet and the damage increases to 4d6.</p>",
-  "prereqText": "cosmos mystery or flame mystery",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Mysteries.aspx?ID=15\">cosmos mystery</a> or <a href=\"https://2e.aonprd.com/Mysteries.aspx?ID=16\">flame mystery</a>",
+  "name": "Испытание небесным огнём",
+  "html": "С ваших губ срывается пророчество о великой катастрофе, однако сами вы всё же надеетесь её пережить. С небес обрушивается град пламени, нанося по 2d6 урона огнём всем существам в 10-футовой эманации вокруг вас в конце каждого вашего хода (обычное испытание Реакции); вы не можете исключить себя из области действия этого эффекта. Небесный огонь льётся на протяжении 1 минуты; вы не можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2311\" href=\"https://pf2.ru/actions/dismiss\">Прекратить</a> его, но можете подавить эффект на 1 раунд при помощи <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддержания</a>. Если вы <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/95\" href=\"https://pf2.ru/conditions/unconscious\">теряете сознание</a>, действие способности также приостанавливается. Если вы получаете <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/800\" href=\"https://pf2.ru/traits/cursebound\">оковы проклятия</a> 3 или 4, пока длится Испытание небесным огнём, радиус эманации увеличивается до 15 футов, а урон — до 4d6.",
+  "prereqText": "космос или пламя",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--oraclemystery\" data-key=\"oraclemystery/15\" href=\"https://pf2.ru/oraclemysteries/cosmos\">космос</a> или <a class=\"item-link quicklink item-link--oraclemystery\" data-key=\"oraclemystery/16\" href=\"https://pf2.ru/oraclemysteries/flames\">пламя</a>",
   "fields": {},
   "traits": [
-   {
-    "slug": "cursebound",
-    "name": "Cursebound"
-   },
-   {
-    "slug": "divine",
-    "name": "Divine"
-   },
    {
     "slug": "fire",
-    "name": "Fire"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6072",
-  "source": "Player Core 2 pg. 141",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-6073": {
-  "name": "Waters of Creation",
-  "html": "<p>Water is the source of life, and you draw upon this primordial force to heal your allies' wounds. A gentle ring ripples out from you in a 15-foot emanation, restoring 5d6 Hit Points to creatures in the area. At 12th level and every two levels thereafter, the amount restored increases by 1d6. If you are <a href=\"https://2e.aonprd.com/Traits.aspx?ID=800\">cursebound</a> 3 when you use Waters of Creation, the amount healed increases to d8s.</p>",
-  "prereqText": "life mystery or tempest mystery",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Mysteries.aspx?ID=17\">life mystery</a> or <a href=\"https://2e.aonprd.com/Mysteries.aspx?ID=19\">tempest mystery</a>",
-  "fields": {},
-  "traits": [
+    "name": "Огонь"
+   },
    {
     "slug": "cursebound",
-    "name": "Cursebound"
+    "name": "Оковы проклятия"
    },
    {
     "slug": "divine",
-    "name": "Divine"
-   },
+    "name": "Сакральный"
+   }
+  ],
+  "url": "https://pf2.ru/feats/trial%20by%20skyfire",
+  "source": "Основная книга игрока 2"
+ },
+ "feat-6073": {
+  "name": "Воды творения",
+  "html": "Вода — источник жизни, и вы обращаетесь к её первозданной силе, чтобы исцелить раны союзников. В 15-футовой эманации вокруг вас по воде расходятся плавные круги, восстанавливая всем существам    в области по 5d6 ПЗ. На 12 уровне и далее каждые 2 уровня число восстановленных ПЗ повышается на 1d6. Если в момент применения Вод творения у вас были <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/800\" href=\"https://pf2.ru/traits/cursebound\">оковы проклятия</a> 3, размер кости   для восстанавливаемых ПЗ увеличивается до d8.",
+  "prereqText": "жизнь или буря",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--oraclemystery\" data-key=\"oraclemystery/17\" href=\"https://pf2.ru/oraclemysteries/life\">жизнь</a> или <a class=\"item-link quicklink item-link--oraclemystery\" data-key=\"oraclemystery/19\" href=\"https://pf2.ru/oraclemysteries/tempest\">буря</a>",
+  "fields": {},
+  "traits": [
    {
-    "slug": "healing",
-    "name": "Healing"
+    "slug": "water",
+    "name": "Вода"
    },
    {
     "slug": "vitality",
-    "name": "Vitality"
+    "name": "Жизнь"
    },
    {
-    "slug": "water",
-    "name": "Water"
+    "slug": "healing",
+    "name": "Исцеление"
+   },
+   {
+    "slug": "cursebound",
+    "name": "Оковы проклятия"
+   },
+   {
+    "slug": "divine",
+    "name": "Сакральный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6073",
-  "source": "Player Core 2 pg. 141",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/waters%20of%20creation",
+  "source": "Основная книга игрока 2"
  },
  "feat-6074": {
-  "name": "Domain Fluency",
-  "html": "<p>You command a deep understanding of the domains related to your mystery. Choose one of the domains associated with your mystery for which you have an initial domain spell. You gain an advanced domain spell from that domain, which you cast as a revelation spell.</p>",
-  "prereqText": "Domain Acumen",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=6059\">Domain Acumen</a>",
+  "name": "Постижение домена",
+  "html": "Вы глубже постигаете божественные домены, связанные с вашей тайной. Выберите один из доменов, связанных с вашей тайной, начальное заклинание домена которого у вас уже есть. Вы получаете продвинутое заклинание домена для этого домена, которое можете творить как заклинание откровения.",
+  "prereqText": "Связь с доменом",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6059\" href=\"https://pf2.ru/feats/domain acumen\">Связь с доменом</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6074",
-  "source": "Player Core 2 pg. 141",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/domain%20fluency",
+  "source": "Основная книга игрока 2"
  },
  "feat-6075": {
-  "name": "Epiphany at the Crossroads",
-  "html": "<p>The crossroads between life and death is a place that can reveal many secrets. You gain the effects of an <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1445\"><i>augury</i></a> spell in a strange, near-death vision. Empowered by the realization, you then lose the <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=69\">dying</a> condition (becoming <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=99\">wounded</a> 1 or increasing your wounded value by 1, as normal), regain a number of Hit Points equal to twice your level, and can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2303\">Stand</a>.</p>",
+  "name": "Откровение на пороге",
+  "html": "На границе меж жизнью и смертью открывается немало тайн. Вы получаете эффект заклинания <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1445\" href=\"https://pf2.ru/spells/augury\">гадание</a> в виде странного видения, явившегося вам на пороге смерти. Вдохновившись откровением, вы теряете состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/69\" href=\"https://pf2.ru/conditions/dying\">при смерти</a> (и получаете <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/99\" href=\"https://pf2.ru/conditions/wounded\">ранение 1</a> или повышаете значение ранения на 1, как обычно), восстанавливаете   ПЗ в количестве, равном удвоенному значению вашего уровня,   и можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2303\" href=\"https://pf2.ru/actions/stand\">Встать</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=95\">unconscious</a>. and have the <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=69\">dying condition</a>.",
-   "Trigger": "Your turn begins.",
-   "Frequency": "once per day"
+   "Частота": "1 в день",
+   "Условие": "начинается ваш ход",
+   "Требования": "вы <span class=\"rhombus-wrap\">"
   },
   "traits": [
    {
     "slug": "divine",
-    "name": "Divine"
+    "name": "Сакральный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6075",
-  "source": "Player Core 2 pg. 142",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/epiphany%20at%20the%20crossroads",
+  "source": "Основная книга игрока 2"
  },
  "feat-6076": {
-  "name": "Greater Revelation",
-  "html": "<p>You unlock deeper revelations hidden within your mystery. You gain your mystery’s greater revelation spell.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=6088\">Paradoxical Mystery</a></p>",
-  "prereqText": "initial revelation spell",
-  "prereqHtml": "initial revelation spell",
+  "name": "Великое откровение",
+  "html": "Вы постигаете глубинные откровения избранной тайны. Вы получаете великое заклинание откровения, связанное с вашей тайной.",
+  "prereqText": "начальное заклинание откровения",
+  "prereqHtml": "начальное заклинание откровения",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6076",
-  "source": "Player Core 2 pg. 142",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/greater%20revelation",
+  "source": "Основная книга игрока 2"
  },
  "feat-5044": {
   "name": "Магическое чутьё",
@@ -940,6 +992,10 @@
    "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/179\" href=\"https://pf2.ru/archetypes/lich\">Lich</a>"
   },
   "traits": [
+   {
+    "slug": "wizard",
+    "name": "Волшебник"
+   },
    {
     "slug": "arcane",
     "name": "Мистический"
@@ -966,6 +1022,14 @@
   },
   "traits": [
    {
+    "slug": "wizard",
+    "name": "Волшебник"
+   },
+   {
+    "slug": "cleric",
+    "name": "Жрец"
+   },
+   {
     "slug": "necromancy",
     "name": "Некромантия"
    }
@@ -974,49 +1038,46 @@
   "source": "Книга мёртвых"
  },
  "feat-6077": {
-  "name": "Forestall Curse",
-  "html": "<p>You've learned to hold back your <a href=\"https://2e.aonprd.com/Traits.aspx?ID=566\">curse</a>. If the next action you use is a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=800\">cursebound</a> ability, your cursebound value doesn't increase.</p>",
+  "name": "Отсрочка проклятия",
+  "html": "Вы научились сдерживать ваше проклятие. Если вашим следующим действием будет использование способности с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/800\" href=\"https://pf2.ru/traits/cursebound\">«оковы проклятия»</a>, ваше значение оков проклятия не повышается.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Frequency": "once per day"
+   "Частота": "1 в день"
   },
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6077",
-  "source": "Player Core 2 pg. 142",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/forestall%20curse",
+  "source": "Основная книга игрока 2"
  },
  "feat-6078": {
-  "name": "Lighter than Air",
-  "html": "<p>Your mysterious steps become even lighter, transcending the mortal world altogether. When you have the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=800\">cursebound</a> condition, you gain the effects of <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1534\"><i>fly</i></a>. If you are cursebound 3 or greater, you gain a +10-foot status bonus to your fly Speed.</p>",
-  "prereqText": "Water Walker",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=6069\">Water Walker</a>",
+  "name": "Легче воздуха",
+  "html": "Ваши таинственные шаги становятся ещё легче, словно они уже не имеют отношения к миру смертных. Находясь в состоянии <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/800\" href=\"https://pf2.ru/traits/cursebound\">оков проклятия</a>, вы получаете эффект заклинания <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1534\" href=\"https://pf2.ru/spells/fly\">полёт</a>. Если у вас оковы проклятия 3 или выше, вы получаете бонус состояния +10 футов к скорости полёта.",
+  "prereqText": "Прогулки по воде",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6069\" href=\"https://pf2.ru/feats/water walker\">Прогулки по воде</a>",
   "fields": {},
   "traits": [
    {
     "slug": "divine",
-    "name": "Divine"
+    "name": "Сакральный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6078",
-  "source": "Player Core 2 pg. 142",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/lighter%20than%20air",
+  "source": "Основная книга игрока 2"
  },
  "feat-6079": {
-  "name": "Mysterious Repertoire",
-  "html": "<p>Your mystery holds unknowable depths of magic not always associated with the divine. You can have one spell in your spell repertoire not on the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=579\">divine</a> spell list, in addition to spells you've added to your spell list from abilities like divine access. You cast that spell as a divine spell. You can swap which spell you add and from which tradition as you could any other oracle spell, but you can't use this feat to have more than one spell from another tradition in your spell repertoire at the same time.</p>",
+  "name": "Таинственный ритуал",
+  "html": "Магия вашей тайны непознаваема, глубока и не всегда связана с сакральными сферами. Вы можете добавить в ваш репертуар заклинаний одно заклинание не из списка сакральных заклинаний в дополнение к тем заклинаниям, которые уже получили от таких черт, как Доступ к божественности. Вы творите его как сакральное заклинание. Вы можете заменить добавляемое заклинание и традицию, из которой вы его добавляете, аналогично прочим заклинаниям оракула, однако эта черта не позволяет вам одновременно иметь больше одного заклинания другой традиции в вашем репертуаре заклинаний.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6079",
-  "source": "Player Core 2 pg. 142",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/mysterious%20repertoire",
+  "source": "Основная книга игрока 2"
  },
  "feat-3643": {
   "name": "Purifying Breeze",
@@ -1046,31 +1107,29 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-6080": {
-  "name": "Revelation's Focus",
-  "html": "<p>The further extents of your mystery provide an endless wellspring of magic. When you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2621\">Refocus</a>, you regain all your Focus Points instead of 1.</p>",
+  "name": "Тайная фокусировка",
+  "html": "Углубляясь в свою тайну, вы обнаружили бесконечный источник магии. При <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2621\" href=\"https://pf2.ru/actions/refocus\">Фокусировке</a> вы полностью восстанавливаете ФП.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6080",
-  "source": "Player Core 2 pg. 143",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/revelation's%20focus",
+  "source": "Основная книга игрока 2"
  },
  "feat-8479": {
-  "name": "Sacral Monarch",
-  "html": "<p>You have come into your full powers and are truly a monarch of your realm, by your own definition at least. While in your territory, you can cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1448\"><i>banishment</i></a> and <a href=\"https://2e.aonprd.com/Spells.aspx?ID=930\"><i>inevitable disaster</i></a> as innate divine spells, each once per day.</p>",
-  "prereqText": "Sacral Lord; Master in Occultism or Master in Religion",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=8478\">Sacral Lord</a>; Master in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=44\">Occultism</a> or Master in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=46\">Religion</a>",
+  "name": "Сакральный монарх",
+  "html": "Вы обрели свою полную мощь и являетесь истинным монархом своего владения, по крайней мере по вашему собственному определению. Находясь на своей территории, вы можете Сотворять <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1448\" href=\"https://pf2.ru/spells/banishment\">изгнание</a> и <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2747\" href=\"https://pf2.ru/spells/inevitable disaster\">неотвратимую катастрофу</a> как врождённые сакральные заклинания, каждое 1 в день.",
+  "prereqText": "Сакральный владыка; Мастерский Оккультизм или Мастерская Религия",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/8478\" href=\"https://pf2.ru/feats/sacral lord\">Сакральный владыка</a>; Мастерский Оккультизм или Мастерская Религия",
   "fields": {},
   "traits": [
    {
     "slug": "champion",
-    "name": "Champion"
+    "name": "Поборник"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8479",
-  "source": "Dark Archive (Remastered) pg. 177",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/sacral%20monarch",
+  "source": "Тёмный архив"
  },
  "feat-3485": {
   "name": "Могильная сублимация",
@@ -1082,6 +1141,14 @@
    "Требования": "у вас есть как минимум один прислужник-нежить (<span class=\"rhombus-wrap\">"
   },
   "traits": [
+   {
+    "slug": "wizard",
+    "name": "Волшебник"
+   },
+   {
+    "slug": "cleric",
+    "name": "Жрец"
+   },
    {
     "slug": "concentrate",
     "name": "Концентрация"
@@ -1099,131 +1166,123 @@
   "source": "Книга мёртвых"
  },
  "feat-6081": {
-  "name": "Conduit of Void and Vitality",
-  "html": "<p>You use the unstable energy of your <a href=\"https://2e.aonprd.com/Traits.aspx?ID=566\">curse</a> to manipulate the most basic of divine magic. You cast a 3-action <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1554\"><i>heal</i></a> or <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1552\"><i>harm</i></a> spell, expending the slot as normal. If the spell restores Hit Points to one or more creatures, then one creature healed by this spell regains a number of additional Hit Points equal to 1d8 × your <a href=\"https://2e.aonprd.com/Traits.aspx?ID=800\">cursebound</a> value; if the spell damages one or more creatures, then one creature harmed by this spell takes additional damage equal to 1d8 × your cursebound value.</p>",
-  "prereqText": "any oracle mystery",
-  "prereqHtml": "any oracle mystery",
+  "name": "Проводник жизни и пустоты",
+  "html": "Используя нестабильную энергию вашего <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/566\" href=\"https://pf2.ru/traits/curse\">проклятия</a>, вы способны манипулировать самой основой сакральной магии. Вы сотворяете заклинание <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1554\" href=\"https://pf2.ru/spells/heal\">излечение</a> или <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1552\" href=\"https://pf2.ru/spells/harm\">повреждение</a> за 3 действия, тратя ячейку как обычно. Если заклинание восстанавливает ПЗ одному или нескольким существам, то одно из исцелённых существ восстанавливает дополнительные ПЗ в количестве, равном 1d8 × ваше значение <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/800\" href=\"https://pf2.ru/traits/cursebound\">оков проклятия</a>. Если заклинание наносит урон одному или нескольким существам, то одно из поражённых заклинанием существ получает дополнительный урон, равный 1d8 × ваше значение оков проклятия.",
+  "prereqText": "любая тайна оракула",
+  "prereqHtml": "любая тайна оракула",
   "fields": {
-   "Requirements": "You have <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1554\"><i>heal</i></a> or <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1552\"><i>harm</i></a> as a signature spell and an available spell slot to cast it with."
+   "Требования": "у вас есть фирменное заклинание <span class=\"rhombus-wrap\">"
   },
   "traits": [
    {
     "slug": "cursebound",
-    "name": "Cursebound"
+    "name": "Оковы проклятия"
    },
    {
     "slug": "divine",
-    "name": "Divine"
+    "name": "Сакральный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6081",
-  "source": "Player Core 2 pg. 143",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/conduit%20of%20void%20and%20vitality",
+  "source": "Основная книга игрока 2"
  },
  "feat-6082": {
-  "name": "Diverse Mystery",
-  "html": "<p>You have broadened your understanding of the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=579\">divine</a> and can tap into the wonders of a different mystery. Select one revelation spell from a mystery other than your own. You can choose only an initial revelation spell or an advanced revelation spell. This spell gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=800\">cursebound</a> trait for you, and when you cast it, you gain the cursebound 1 effects of its mystery in addition to your normal curse effects. Any ability that lets you use a cursebound ability without increasing the severity of your curse also prevents you from gaining this additional curse effect. You can't cast your chosen revelation spell if any of the following conditions are true: its mystery's curse effects directly conflict with or negate the effects of your own mystery's curse, the curse would have no effect on you (for example, removing an ability from your original mystery that you lack), or if either of these criteria would be met once you finish <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2734\">Casting the Spell.</a></p>",
+  "name": "Многоликая тайна",
+  "html": "Вы расширили ваше понимание сакрального и научились черпать силы из другой тайны. Выберите одно заклинание откровения другой тайны (начальное или продвинутое). <br>\nДля вас это заклинание получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/800\" href=\"https://pf2.ru/traits/cursebound\">«оковы проклятия»</a>, и когда вы творите его, в дополнение к обычным эффектам вашего проклятия вы получаете эффект <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/800\" href=\"https://pf2.ru/traits/cursebound\">оков проклятия</a> 1 соответствующей тайны. Способности, которые позволяют вам сотворить заклинание откровения без повышения значения оков проклятия, также предотвращают получение и этого дополнительного эффекта. <br>\nВы не можете сотворить выбранное заклинание откровения\n в следующих случаях: эффекты его проклятия напрямую конфликтуют с эффектами вашего проклятия или отменяют их; проклятие не может подействовать на вас (например, удалит способность вашей тайны, которую вы не получили). Также его нельзя сотворить, если один из этих критериев будет выполнен, когда вы закончите <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">Сотворение заклинания</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6082",
-  "source": "Player Core 2 pg. 143",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/diverse%20mystery",
+  "source": "Основная книга игрока 2"
  },
  "feat-6083": {
-  "name": "Portentous Spell",
-  "html": "<p>Your spellcasting is rife with strange lights, mild fumes, and other captivating effects that befuddle your foes. If the next action you use is to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2734\">Cast a Spell</a>, any creature that attempts to use a reaction triggered by your Cast a Spell activity takes a –2 circumstance penalty to attack rolls and skill checks rolled as part of the reaction. In addition, if the spell includes a spell attack or requires a saving throw, creatures you hit or that fail their saves are <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=72\">fascinated</a> with you until the start of your next turn.</p>",
+  "name": "Пророческое заклинание",
+  "html": "Творя заклинания, вы призываете странные огни, таинственную дымку и иные эффекты, сбивающие ваших врагов с толку. Если вашим следующим действием будет <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">Сотворение заклинания</a>, любое существо, которое попытается использовать ответное действие, спровоцированное этим сотворением, получает ситуативный штраф −2 к проверкам атак и навыков, совершённым в качестве части этого ответного действия. Кроме того, если заклинание включает проверку атаки заклинанием или требует пройти испытание, то существа, по которым вы попали или которые провалили испытание, оказываются <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/72\" href=\"https://pf2.ru/conditions/fascinated\">заворожены</a> вами до начала вашего следующего хода.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
+    "slug": "visual",
+    "name": "Зрение"
+   },
+   {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Манипуляция"
    },
    {
     "slug": "mental",
-    "name": "Mental"
+    "name": "Ментальный"
    },
    {
     "slug": "spellshape",
-    "name": "Spellshape"
-   },
-   {
-    "slug": "visual",
-    "name": "Visual"
+    "name": "Метамагия"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6083",
-  "source": "Player Core 2 pg. 143",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/portentous%20spell",
+  "source": "Основная книга игрока 2"
  },
  "feat-6084": {
-  "name": "Blaze of Revelation",
-  "html": "<p>Your mind and body can, for a short time and with great peril, surpass the final limits of your curse. For 1 minute, you shed torrential flames, become surrounded by spirits, or otherwise overflow with <a href=\"https://2e.aonprd.com/Traits.aspx?ID=579\">divine</a> power in a way that suits your mystery. On each of your turns during that time, you can cast one revelation spell without spending Focus Points. At the end of the minute, the durations of any revelation spells you cast during that time end, and you must attempt a DC 40 Fortitude save.</p><p><b>Critical Success</b> You aren’t otherwise affected.</p><p><b>Success</b> You are <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=68\">drained</a> 2 and can't reduce or remove this condition until your next preparations.</p><p><b>Failure</b> You are drained 4 and can't reduce or remove this condition until your next preparations.</p><p><b>Critical Failure</b> You die.</p>",
+  "name": "Вспышка откровения",
+  "html": "На короткое время ваше тело и разум могут противостоять разрушительному влиянию высших стадий вашего проклятия. В течение 1 минуты вас окружают потоки пламени, кружащие духи или иные проявления избытка сакральной мощи, подобающие вашей тайне.\nВ каждый ваш ход в это время вы можете сотворить одно заклинание откровения вашей тайны без затрат ФП. В конце этой минуты длительность всех заклинаний откровения, сотворённых в это время, заканчивается, а вы должны пройти испытание Стойкости со СЛ 40.\n<br>\n<b>Критический успех:</b> вы не получаете дополнительных эффектов.\n<br>\n<b>Успех:</b> вы получаете <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/68\" href=\"https://pf2.ru/conditions/drained\">истощение 2</a> и не можете снизить значение этого состояния или избавиться от него до следующей вашей ежедневной подготовки.\n<br>\n<b>Провал:</b> вы получаете истощение 4 и не можете снизить значение этого состояния или избавиться от него до следующей вашей ежедневной подготовки.\n<br>\n<b>Критический провал:</b> вы умираете.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are cursebound 4."
+   "Требования": "у вас оковы проклятия 4"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6084",
-  "source": "Player Core 2 pg. 143",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/blaze%20of%20revelation",
+  "source": "Основная книга игрока 2"
  },
  "feat-6085": {
-  "name": "Divine Effusion",
-  "html": "<p>The power of your mystery surges through you like a font of <a href=\"https://2e.aonprd.com/Traits.aspx?ID=579\">divine</a> energy, even when your own magic dwindles. Twice per day, you can cast a spell after you've run out of spell slots of the appropriate spell rank; the two spells you cast with this feat must be of different spell ranks.</p>",
+  "name": "Божественное излияние",
+  "html": "Сила вашей тайны переполняет вас, словно неиссякаемый источник сакральной энергии, даже когда ваша собственная магия угасает. Дважды в день вы можете сотворить заклинание после того, как у вас кончились ячейки заклинаний нужного круга. Два заклинания, сотворённые благодаря этой черте, должны принадлежать к разным кругам.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6085",
-  "source": "Player Core 2 pg. 143",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/divine%20effusion",
+  "source": "Основная книга игрока 2"
  },
  "feat-6086": {
-  "name": "Mystery Conduit",
-  "html": "<p>The power of your mystery enables you access to myriad magic. If your next action is to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2734\">Cast a Spell</a> of 5th rank or lower that has no duration, you do not expend a spell slot.</p>",
+  "name": "Проводник тайны",
+  "html": "Сила вашей тайны даёт вам доступ к бесконечным запасам магии. Если вашим следующим действием будет <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">Сотворение заклинания</a> 5 круга или ниже, у которого нет длительности, вы не тратите   на него ячейку.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "cursebound",
-    "name": "Cursebound"
+    "slug": "spellshape",
+    "name": "Метамагия"
    },
    {
-    "slug": "spellshape",
-    "name": "Spellshape"
+    "slug": "cursebound",
+    "name": "Оковы проклятия"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6086",
-  "source": "Player Core 2 pg. 143",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/mystery%20conduit",
+  "source": "Основная книга игрока 2"
  },
  "feat-6087": {
-  "name": "Oracular Providence",
-  "html": "<p>Your mystery grants you access to deep reserves of truly miraculous <a href=\"https://2e.aonprd.com/Traits.aspx?ID=579\">divine</a> power. You gain an additional 10th-rank spell slot.</p>",
-  "prereqText": "oracular clarity",
-  "prereqHtml": "oracular clarity",
+  "name": "Прозрение оракула",
+  "html": "Ваша тайна даёт вам доступ к резервам чудотворной божественной силы. Вы получаете дополнительную ячейку заклинания 10 круга.",
+  "prereqText": "ясность оракула",
+  "prereqHtml": "ясность оракула",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6087",
-  "source": "Player Core 2 pg. 143",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/oracular%20providence",
+  "source": "Основная книга игрока 2"
  },
  "feat-6088": {
-  "name": "Paradoxical Mystery",
-  "html": "<p>The truest depths of your <a href=\"https://2e.aonprd.com/Traits.aspx?ID=579\">divine</a> mystery are fathomless and contradictory, granting you changing powers that even you can barely begin to fathom. Each day during your daily preparations, choose one basic or advanced domain spell from any domain from <i>Player Core</i>, one of the domains granted by your mystery, another domain to which you have access, or any initial or advanced revelation spell from another mystery. You gain that spell as a revelation spell until your next daily preparations.</p>",
-  "prereqText": "Greater Revelation",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=6076\">Greater Revelation</a>",
+  "name": "Тайна-парадокс",
+  "html": "Глубочайшие секреты вашей сакральной тайны непостижимы и противоречивы, что дарует вам изменчивые силы, которые едва возможно постичь. Каждый день во время вашей ежедневной подготовки вы выбираете одно начальное или продвинутое заклинание домена для любого домена из «Основной книги игрока», домена, который даёт ваша тайна, либо другого домена, к которому у вас есть доступ, или любое начальное или продвинутое заклинание откровения другой тайны. Вы получаете это заклинание в качестве заклинания откровения до следующей вашей ежедневной подготовки.",
+  "prereqText": "Великое откровение",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/6076\" href=\"https://pf2.ru/feats/greater revelation\">Великое откровение</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=6088",
-  "source": "Player Core 2 pg. 143",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/paradoxical%20mystery",
+  "source": "Основная книга игрока 2"
  },
  "feat-2753": {
   "name": "Scapegoat Parallel Self",
