@@ -1079,24 +1079,42 @@ input[type=search]:focus { outline: none; border-color: var(--bronze-hi); box-sh
 }
 .card-source { margin-top: 2px; font-size: var(--fs-xs); font-style: italic; color: var(--c-text-2); }
 .card-sub { margin-top: var(--sp-1); font-size: var(--fs-md); font-style: italic; color: var(--c-text-2); }
-.act { font-family: system-ui, sans-serif; color: var(--c-accent); font-size: 0.85em; letter-spacing: -0.1em; }
-.card-title .act { font-size: 0.7em; vertical-align: 2px; margin-left: var(--sp-1); }
+/* глифы действий Paizo: картинка — маска, цвет — акцент; ширина по пропорциям значка.
+   Картинки встроены (data:) из images/actions/*.png: маску из файла браузер не грузит при открытии index.html с диска */
+.acts { white-space: nowrap; color: var(--c-text); }
+.act {
+    display: inline-block;
+    height: 0.95em;
+    vertical-align: -0.12em;
+    background: currentColor;
+    -webkit-mask: var(--act-img) center / contain no-repeat;
+    mask: var(--act-img) center / contain no-repeat;
+}
+.desc .act { color: var(--c-text); }
+.act-1 { --act-img: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADUAAAA1CAYAAADh5qNwAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAKYSURBVGhD7ZrpbRRBEIWLw5gQwMBPy0LEYUCYQyID5BwcAOIU/8yRBwRABNj8si3kXGyr0NSqeby+pmt7ZhGf9CRrt496U9U1MyuL/GfBpUGlPBaRcxE5EZF1/HLZlASqY64MKmFnMGRSY9dw0BwoMa88BUOzN5YjZsh0LCJXcVICq5DSC+rOE2KCqdbYZJQaCo2t4SJzIldyMU2asVQ912YIdRTpqKk9XYht8JwEOUaTZOwyftBQcjHFMmbELuxocMHWkotJjYUXUP9OGW0iNPWMBOMpvUFfD/arBjNQwiMSiLcmafcPSCDe0lLs9khlNd/LmJ2pMVVVTHiQH5JAvKWl2HTGkE0R+Zq5SviKsQypMZdS3AoWPcAvgR4Zaz5jd8mih0HGWOa2yRxvVWUsDJIZMv0cWi0zpfQwpvexonavQapShkxqLHW17pM53iq+j5UYMmkpsudBo8cZyxqrMWTKNY8e9zFqTEvuHhlcqh+4INDjjGlX/OO1Re9DOKhWmjE9Y7Hm0StjC76TAWP0IlyU8I3M8dYC/dX0lAyo0btwwYGwibwmc7z1OdjvN1o6Y41pwClekjne+oKbGnrQao29wUWAt2SOt/7KEKJPwqXGcoY+kDneyhoySs5YruRmkSEkZSyXoVkaMrR5/ILFXuEgQLsgBuCt0YaM0Fiu5HoY+oSbjkVLcRc/BHoY+oibLpMehppLrob3JABvuZVcCf9chvZIAN5qzpC+MqTeYpENEoSnmg0ZsXehGMsy1rXkGDdJUC3q2rZTeGUs+vowFbdIkDWanSHjBgm2RPu40NyoNTabM5TjDgmeaWUMGbeJiVCTt+2xaLs/I4ZWLkMIdkW3J4Wp0VLUjNWUXOqxLfyfitqnoNXkAiBWhmHTttSVAAAAAElFTkSuQmCC"); aspect-ratio: 53 / 53; }
+.act-2 { --act-img: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFIAAAA1CAYAAADS3bx5AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAANZSURBVHhe7ZvJqtZAEIVrozgtFJxxBkFQUBfiQwjO8yxOT+LKvfMAbsR5ehrBN1B8AicK7Evu8aS7k65U+sd8cDZ/uro7J9XVSW6uyMRMcVFEfovIYzwwkc+FvyYGPcIGE2nOgIlBY2TmShE5gT/OApiJKM/MXN0Y9woerJlTxDgmj8xcR8a9io1q5DiZeExDmrmWjBdUtZldTQx6gh0ZoDURx0FdxqAaOEom2kWWNXMN6b9NVZl5jEywjyzM7GJiUBUb0GEysRKV1Mz1pL9cjWrmATIhCz3EgTLYQPrpqlE2oKFMDOqyzDeS+L7Sx1lX9OrhJKyVs8wtMhHlvgHdIJOw1gMcFLhFYizkbqZHZqbMvEtiLORu5jUyCWullvlQZl7CgUrYJSLP8EfgOpmEtVIb0H0SYyF9AVPMzkaHH/Eg4FEzU5l5h8RYqCgzd5MOP2EjwGOZp57NhzKzV83cRzoKqiEzU2ZWUTNZJqJSZnrUzLGWeVZm5pgYlDLTIzNTZt4jMRaKPpvvJQEpvcFOgBoy03WZ7yENc/UeOwM8zEzdGulNPcZYaN4y75OJqJSZN0mMtZ7ioMBQNXOOz+RgH+1vdkr4QmKstQMHbfCctLfQHItF5Dtp0EWpd3kfSIy19E19G1rLsb2FjuBAC0TkG2mYI92dY4xt4kvS3kIHcaDAoh6ZqRtJDK2dGGOtmIkvSHsLHcKBkKUdMjNl4jsSYy3962Ubr0h7C8XGnMeSDDP1mTrGWxJjrdgJjW5iQJf5V9KRKpWJQxX2pmIn9Jq0t9A/G0suzMzU7uyxnE/ioA2G2lhiFy4L3c2Dmanl7GHiWRy0wVAmmn0OuDDjinjc4uhXbm0MZWIs+83xuMXRD7TaGMrE2IUzx2N3ji2t26S9hVxNHDsTlVUi8pPElUg/2XZjqDcpTaXqckC/hbQy0zUTFcvvbZhyTQysEJFfpJ8uOoedelHyGV1MqeXcRomZsTrsgnVmds1EZFmPZT5aJiKbyOT6yCorNDN/kP6Z3GtiilIzrW98c8yszsTAZjLZHMXeJ5awPGLmeWxcG1vJpGOyzkSEZWbseb0qthHDmKxqYoqmmafxYO1sIcY15X1Caqb+B8ZM0mZm6S3Of8n2yUQ7Qs2cTJyI8wc8sW5cBWczQwAAAABJRU5ErkJggg=="); aspect-ratio: 82 / 53; }
+.act-3 { --act-img: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGwAAAA1CAYAAACk5w7yAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAQnSURBVHhe7ZxXqhRBFIbLnB4Nb+bsNtyDmDAruAvBBYjvoggiYs5hDyKiCIoK5oy6A+XgPVIc/4p9qqpl6oOfCzN9qnr6m6pO09eYTkewzhjzyxjz0xgzR77ZGRdrp2RxfnRp42WNkGVLmy8XrsAWY8wG+WLnDy5ZHJoe58miguy0+u7SBHIadIWkzZXFBbBldWmCWFm1pO0BfXImXlqqLE4pabtBXzKbZFEhpskXWpMri6MtzTeyZDbKYmWeGmM+GWNmyDdawedZQ6MlbR9oO5RS0+Mzqw+SNl0uUBv6oPLDD8lQaQdAm7HRlvYc9NF0pGnL4uRKOwjaSo2WtBegbU4TaevBimgmVdoh0EZuhkp7CdqUqT49rgIroZ1YaYdB7dDkSnsF2nKlurTVYCW0EyPtK6jTSIo02vCvQRuhVJe2HKyEdkKXsWYZY76BOo3EHPLT/ugtqI0NSat6nlZLmu+CMUkrNdJC0k6AmtSoSltgjLkbmJpWgJXQTkja7IbSnoCa1HzUkEayvk81SH9997JWgpXQTmifVlJaaJ+mIe3DEGn0bWZZnLFI8+3TSNpnUKeRkLTHoCY1NNKSD0SQLA59g8cubWZDaY9ATWpIWvTJtT0NukLSfFPTWKTRB5d1GglJewhqUhMljTZASBaHpNFGcVHrQIS+YC7oA9N+QdZpJHRr5gGoSQ2tu3N6pBETK4sTklbriojv6JF24qWkhY4ei0mjfVKqLA6dtNJ5kItaV0RC0t6DOo2Epsf7oCY1/0jLlcX5Ephva0nz7dOId6BOI3Qx3IfGgQhJ+4t8MydH7QYBR0CNdo7JTi1IJkmVNRpZKjuzWAiWz8l5u9GbYIGUXLEbA2wHNdqhqzEuaLpsIWsRWD4nF2TDxA2wYEwuy4YENWTdkZ1atJK1BCyfk4uyYZvroMCXMYysVrKWyc4stGTBkSW5BgpRuiyM1jR4STbsIyTtqiwQtJZV8gCjhqzQ9oW4pIVG1jZQo53bslMLugBQShbd+3PRVBZDxSmNTaqsxWD5nIS2bxQsLTSytoIV0I7v0L3LstgrXxC0lkWX1ui5M1mjEbrz4OM4qEkN7X6q0VpWq5FlQ+dKsjY2EyWLKPWLKbo9lAJdOpJthELnvdUYgyxiyO/pXaHbQjmcA225UlXWZrAC2omRxewH9bmhx32HcBa0KUPXbquT80vX2KTIYjSk0W0gDc6AtjlNZDElpN2TnSSQ82wYZ+jIkpwGfTSVxWhKyxlZkpSnLzn0UGIJTll93JJvtkRDmoYsJub5Zo7WNOjiZODqTDOGSNOUxewC/choT4P/HW/ARgmlhCxmB+iPQw/SdxKllZTFIGml9ln/LTHSashi7PtzXZYDn7Qhh+659H8OFgF6MrGFrE4k9GtV+xe3NafBTiYsrcvqTB6/AdUEYylj4q4zAAAAAElFTkSuQmCC"); aspect-ratio: 108 / 53; }
+.act-4 { --act-img: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADUAAAA1CAYAAADh5qNwAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAALHSURBVGhD7ZrJqhRBEEXDAQdcqAvnEXWhoCKinyD6AyrOv+H0DaLgAOK49Hfc6tYJJxR1oYIS0CHB9WZGZnV1dZZ44MKjKm9WnZfV2fXgifynMytE5JuI/BKRjXhyjCwXka8TIcsmHDQmVOgLCI1abFlGaJRiS0TkM5Fg2YzlFtEVKhUahZh+hj6Rmy5Jk4/i0kDomIjsI8d9mtruVegjuUnLUTd2FGK6KeSEjmChQGyun7GaFUKaFItWKCdk7CU9nw1YmCUq9J7cRI2Q0YSYCn0gF/c5h6WA6FFcj4U+WSQi78hFWS5gOSASm8muuFhE3pKL5XIeJwkYVGxhByHLWZwsYBAxFXpDJq/JaZw0YD+Zw2eqzWOBiLwmk3bJGZw8IBLr9K6oKxQJPRSRx+R4KrUrFj2Ka7GQQ3e56JF75MbXiJ10vRIisaJHUVfoFSn7eCFDVw3HpXIKywFTi70kJR8mZOg5HJ9K7aMYvXmsw4Lxggz2yQkZNWInsBwQbR5rsBAJPcNChuekn8pxLAdEK/aHp+Qky2VfSqBjsBelhmukT+c6RE6mkhPrIrQFJ8lwnfR9rmDhMBmUyiUsT47huChbcZIMN0jfJ/nLrhG76Hr6M56Pst31I6IVSgoZB0kpFZXpIjTICiEHSLmv7MCLZehNyIi+E7qkRugm6ftUCxl9itU8crdI36ezkBG9d5VkG06aYeZCRvQtnkuN0G3S92FfJVPRZcVqhO6Qvk9vK4TsIRdLpeYzFK3QzISMErEaobmtEJIT+ykiq7CQoBkhYze5CcuPArG7pOfz18vpUOwiN+PFVmJhwj0yvgkhIxJbDeMfkHFNCRmRmK3YfXLe5yrMO3d2kpu0fBeRJ+S4z+CbQik5sVyaFTL0jz+86VyaFzJKxUYjZOjfTijh09ymUEpqxXp/2x4afQ8c9SOXQv8n4p8SGpzflpeQQCsZfWMAAAAASUVORK5CYII="); aspect-ratio: 53 / 53; }
+.act-5 { --act-img: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADUAAAA1CAYAAADh5qNwAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAKlSURBVGhD7ZlLyE1RGIafXAsTE5RigBi4lJREpBRRpAxEMhS5JpHBH1MDKaUMJAyECCGlELkklyIlI7lEchtQKNFXa3B6fWffzl7nX3/tp57JOev71nvO2WftvdeGhoaGhobyjAF2AleBH8DfCv4BrgM7gIk6QbeYABwGfjsB6/IIMF4njsEK4KUTIKZvgOUapA7md3Bo1eU3YJ4Gq8Iw4L4zQW9q/72BGrQos52Gqv16T4HLwCngGHAauAI8j/yfm6WB89jiNDHtW1ofFooyzAwrpNVrz05cqxO1Y5MU3gGW6KAOWQ08cEJWcaM2V1a2DD4PjNIBNTMWuOsELWvb1XFEGPAJmKRvRmZGWN00bBkt/3+8BU7oi13mmhO2qC+0mWGLQwrsdgIXdbE2SwlbKTVwEd1fKyXs3KehizhSG6WGBi7iOm2SGtud0Hme1CYpoqHzvKcNUsSuLTV4ls+0QYoccIJneUMbpMhmJ3iW+7VBipRdLBZogxQ55ATPsk9QZk/EvoBeYwOwV190GO4Ez3KQNugGU4H3IcAifdPhqBO8nV2/IO8PnJEQedgNpAZv50Mtjo3dbmuIVzrI4aNT5/lVC2MyBfjghDDzziU3nRrPL8AQLY7BAOCsE6DVrO2tW854T7t86qfFMSh69vew+6Cih9w+LY7BtBKBvAvOXc44z9fAOC2uGzsvnHMmz7Knpd42I385Y9TvwLKWumi028XN0+rsRk5f93wMLNSJYzA97A1qgLp8BGwFhurEMRgMXHRCVPUz8AQ4Hvbn7Wqjq2xzQnVi2QcMUZgD7AFuOwGr+FMnSAE73pcCB8NzKA1dxAvaNEVGA2vCgzfbl9cP4blKm/QFJoeV7FLGM+Pkd1SLMDfcINrDPPtQ73RAQ0NDQ0NV/gGnIuSWzyai+QAAAABJRU5ErkJggg=="); aspect-ratio: 53 / 53; }
+/* в заголовке карточки и подсказки глиф стоит перед названием: сразу видно, сколько действий */
+.card-title .acts, .tip-title .acts { margin-right: 0.35em; font-size: 0.9em; }
 
 /* дескрипторы — плоские метки */
 .traits { display: flex; flex-wrap: wrap; gap: var(--sp-1); margin-top: var(--sp-3); }
+/* метки признаков как на AoN: прямоугольные, капсом; редкость — заливкой (необычное — оранжевым, редкое — синим) */
 .trait {
-    padding: 1px var(--sp-2);
-    font-size: var(--fs-xs);
-    font-weight: 600;
-    letter-spacing: var(--ls-caps);
+    padding: 2px 6px 1px;
+    font: 700 11px / 1.3 var(--font-body);
+    letter-spacing: 0.06em;
     text-transform: uppercase;
     color: var(--c-text);
     background: var(--c-bg-deep);
-    border: 1px solid var(--c-border);
-    border-radius: var(--r-xs);
+    border: 1px solid var(--c-border-hi);
+    border-radius: 2px;
 }
-.trait-uncommon { border-color: var(--c-uncommon); color: var(--c-text); background: var(--c-bg-deep); box-shadow: inset 3px 0 0 var(--c-uncommon); }
-.trait-rare { border-color: var(--c-rare); box-shadow: inset 3px 0 0 var(--c-rare); }
+.trait-uncommon { background: var(--c-uncommon); border-color: var(--c-uncommon); color: #fff; }
+.trait-rare { background: var(--c-rare); border-color: var(--c-rare); color: #fff; }
+.trait-unique { background: #6a2b8c; border-color: #6a2b8c; color: #fff; }
 
 /* блок «Метка: значение» */
 .card-meta {

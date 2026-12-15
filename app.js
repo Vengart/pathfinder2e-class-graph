@@ -314,8 +314,12 @@ function load() {
 
 const ALLOWED_TAGS = new Set(['B', 'STRONG', 'I', 'EM', 'BR', 'HR', 'UL', 'OL', 'LI', 'P', 'SPAN', 'A', 'H4', 'TABLE', 'THEAD', 'TBODY', 'TR', 'TD', 'TH', 'SUP', 'SUB', 'DIV']);
 const SOURCE_NAME = META.sourceName || 'pf2.ru';
-const ACTION_GLYPH = { 1: '◆', 2: '◆◆', 3: '◆◆◆', 4: '◇', 5: '⟲' };
+// Глифы действий — значки из книг Paizo (images/actions/*.png, рисуются маской цветом текста, style.css .act-*)
 const ACTION_NAME = { 1: 'одно действие', 2: 'два действия', 3: 'три действия', 4: 'свободное действие', 5: 'ответное действие' };
+const ACTION_WORDS = { 'single action': 1, 'one action': 1, 'two actions': 2, 'three actions': 3, 'free action': 4, reaction: 5 };
+/** Код действия (1–5) из «1», «Two Actions» и т.п.; не распознано — null. */
+const actionCode = (k) => { k = String(k).trim(); return ACTION_NAME[k] ? k : ACTION_WORDS[k.toLowerCase()] || null; };
+const actionGlyph = (k) => `<span class="act act-${k}" role="img" aria-label="${ACTION_NAME[k]}" title="${ACTION_NAME[k]}"></span>`;
 
 function sanitize(html) {
     const doc = new DOMParser().parseFromString(`<div>${html || ''}</div>`, 'text/html');
@@ -338,10 +342,14 @@ function sanitize(html) {
                 child.setAttribute('rel', 'noopener noreferrer');
             }
             if (/action-icon/.test(cls)) {
-                const k = child.textContent.trim();
-                child.className = 'act';
-                child.title = ACTION_NAME[k] || '';
-                child.textContent = ACTION_GLYPH[k] || k;
+                const k = actionCode(child.textContent);
+                if (k) {
+                    child.className = `act act-${k}`;
+                    child.setAttribute('role', 'img');
+                    child.setAttribute('aria-label', ACTION_NAME[k]);
+                    child.title = ACTION_NAME[k];
+                    child.textContent = '';
+                }
             }
             if (/sub-ability/.test(cls)) child.className = 'sub-ability';
             walk(child);
@@ -354,9 +362,11 @@ function sanitize(html) {
 
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
+/** Глифы действий черты: «1», «2/3» (одно из), «Single Action to Three Actions» (от и до). */
 function actionsHtml(a) {
     if (!a) return '';
-    return a.split('/').map((k) => `<span class="act" title="${ACTION_NAME[k] || ''}">${ACTION_GLYPH[k] || esc(k)}</span>`).join(' / ');
+    const glyphs = (part) => part.split('/').map((k) => (actionCode(k) ? actionGlyph(actionCode(k)) : esc(k))).join(' / ');
+    return `<span class="acts">${a.split(/\s+to\s+/i).map(glyphs).join(' – ')}</span>`;
 }
 
 const RARITY_LABEL = { common: '', uncommon: 'Необычный', rare: 'Редкий', unique: 'Уникальный' };
@@ -453,7 +463,7 @@ function cardHtml(n, full) {
 
     return `
         <header class="card-head">
-            <h3 class="card-title">${esc(n.name)} ${actionsHtml(n.actions)}</h3>
+            <h3 class="card-title">${actionsHtml(n.actions)}${esc(n.name)}</h3>
             ${n.source ? `<div class="card-source">${esc(n.source)}</div>` : ''}
             <div class="card-sub">${esc(cardSubtitle(n))}</div>
             ${full && otherNames(n).length ? `<div class="card-alt">${otherNames(n).map(([l, v]) => `<span><b>${esc(l)}:</b> ${esc(v)}</span>`).join('')}</div>` : ''}
@@ -495,7 +505,7 @@ function tipHtml(n) {
         else status = '<p class="tip-status st-avail">Можно взять</p>';
     }
     const line = n.kind === 'hub' ? '' : plainText(n.html);
-    return `<div class="tip-title">${esc(n.name)} ${actionsHtml(n.actions)}</div>
+    return `<div class="tip-title">${actionsHtml(n.actions)}${esc(n.name)}</div>
         <div class="tip-sub">${sub}</div>
         ${status}
         ${line ? `<p class="tip-desc">${esc(line)}</p>` : ''}`;
