@@ -2,42 +2,37 @@
 (window.CLASS_TEXT = window.CLASS_TEXT || {})["pf2ru"] = {
  "root": {
   "name": "Командир",
-  "html": "A battlefield tactician who leads squadmates under a commander's banner. Tactics from the folio are the cards above the tree: five at 1st level, seven at 7th, nine at 15th and eleven at 19th; Tactical Expansion adds two more. Expert tactics open at 7th level, master at 15th, legendary at 19th.<hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=66\">Commander's Banner</a></h4><p>A commander needs a battle standard to help guide their allies on the field. You start play with a custom banner that you can use to signal allies when using tactics (see below) or to deploy specific abilities. Your banner can be affixed to a weapon or shield you are wielding, attached to a simple pole or handle and held in one hand, or worn affixed to a pole alongside your backpack. Your banner might be a literal flag or pennant, a decorated fan, a personalized totem, or some other highly visible item of negligible or light Bulk. Your banner requires customization and influences your allies’ morale, so you can have only one banner at a time designated as your commander’s banner; designating a new banner or standard as your commander’s banner takes 1 minute.</p><p>As long as your banner is visible and in your possession, it provides an aura that gives you and all allies in a 30-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2387\">emanation</a> a +1 status bonus to Will saves and DCs against fear effects. You can pause or resume this effect as part of any action you would typically use to stow or retrieve your banner. If your banner is destroyed or stolen, allies currently benefiting from its bonuses become <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=76\">frightened</a> 1. This effect has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=542\">aura</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=590\">emotion</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=647\">mental</a>, and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=727\">visual</a> traits.</p><p>Some abilities allow you to place your banner in a specialized manner, such as the Commander’s Companion and Plant Banner feats. As long as you have placed your banner in this way, any banner abilities originate from your banner’s space instead of your own, and you gain the same basic benefits as when it is in your possession. An unattended banner has the base Hardness and Hit Points of a standard item of its type (usually <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=1773\">cloth</a>, thin <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=1774\">leather</a>, or thin wood; the rules for materials appears <a href=\"https://2e.aonprd.com/Rules.aspx?ID=3188\">here</a>) or the Hardness and Hit Points of the object it is affixed to, whichever is greater.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=66\">Drilled Reactions</a></h4><p>Your time spent training your allies allows them to respond quickly and instinctively to your commands. Once per round when you use a tactic, you can grant one ally of your choice benefiting from that tactic an extra reaction. This reaction has to be used for that tactic and is lost if not used.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=66\">Warfare Expertise</a></h4><p>Your knowledge of war and strategy grows and guides your decisions in battle. You gain expert proficiency in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=41\">Warfare Lore</a>. You can use Warfare Lore to Recall Knowledge about most creatures regardless of type, but typically only to determine whether they can be reasoned with, their most notable offensive abilities, and whether one of their saving throws is particularly weak. In addition, as long as you are observing at least one opponent when initiative is rolled, you can use Warfare Lore for your initiative roll.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=66\">Expert Tactician</a></h4><p>Your time spent leading and training others on battlefield tactics has improved your combat acumen. Your proficiency rank for your commander class DC increases to expert, and you add two new tactics to your folio; these can be any mobility or offensive tactics you don’t already know, or you can choose from expert tactics you have access to. The total number of tactics you can have prepared increases to four. In addition, your proficiency rank in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=41\">Warfare Lore</a> increases to master.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=66\">Commanding Will</a></h4><p>You know that if you break, so too will those who follow you, and so you have cultivated a will that bends to no outside force. Your proficiency rank for Will saves increases to master. When you roll a success on a Will save, you get a critical success instead.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=66\">Battlefield Intuition</a></h4><p>Your experience across a wide array of battlefields gives you a preternatural ability to predict and avoid damaging effects. Your proficiency rank for Reflex saves increases to master. When you roll a success on a Reflex save, you get a critical success instead.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=66\">Master Tactician</a></h4><p>You are among the greatest tacticians to have ever led forces on the field of battle. Your proficiency rank for commander class DC increases to master, and you add two new tactics to your folio; these can be any mobility or offensive tactics you don’t already have in your folio, or you can choose from expert tactics or master tactics you have access to. The total number of tactics you can have prepared increases to five. In addition, you gain legendary proficiency in Warfare Lore.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=66\">Legendary Tactician</a></h4><p>You are an unrivaled legend in your use of battlefield tactics. Your proficiency rank for your commander class DC increases to legendary, and you add two new tactics to your folio; these can be any mobility or offensive tactics you don’t already have in your folio, or you can choose from expert tactics, master tactics, or legendary tactics you have access to. The total number of tactics you can have prepared increases to six.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=66",
-  "note": "Описание есть только в оригинале Archives of Nethys."
+  "html": "<h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/commander\">Командорское знамя</a></h4>Командору нужно боевое знамя, чтобы направлять своих союзников на поле боя. Вы начинаете играть с уникальным знаменем,\nкоторое вы можете использовать для подачи сигналов своим союзникам, когда вы используете тактики (подробнее об этом\nниже) или для использования особых способностей. Ваше знамя можно прикрепить к оружию или щиту, которые вы используете,\nвы можете держать его в одной руке, прикрепить его к простому шесту или к своему рюкзаку на спине. Ваше знамя может быть\nбуквально флагом или вымпелом, украшенным веером, персонализированным тотемом или любым другим хорошо видимым предметом\nс пренебрежимо малым или лёгким весом. Знамя требует особой подготовки и влияет на боевой дух ваших союзников, из-за\nэтого в один момент у вас может быть только одно знамя, которое является командорским. Вы можете заменить своё\nкомандорское знамя на другое знамя или символ за 1 минуту.\n<br>\nПока ваше знамя видимо и под вашим контролем, оно создаёт 30-футовую <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2387\" href=\"https://pf2.ru/rules/emanation?rule=2387\">эманацию</a>, которая даёт +1 бонус\nсостояния к испытаниям Воли и СЛ против эффектов страха. Вы можете подавить или возобновить этот эффект как часть любого\nдействия, которое обычно используется для того, чтобы убрать или поднять ваше знамя. Если ваше знамя уничтожено или\nукрадено, то союзники, которые в этот момент получали преимущества от вашего знамени, получают испуг 1. Эффект знамени\nимеет дескрипторы <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/542\" href=\"https://pf2.ru/traits/aura\">аура</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/590\" href=\"https://pf2.ru/traits/emotion\">эмоция</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/647\" href=\"https://pf2.ru/traits/mental\">ментальный</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/727\" href=\"https://pf2.ru/traits/visual\">зрение</a>.\n<br>\nНекоторые способности позволяют установить знамя в специальной манере, например черты «Командорский компаньон» и\n«Установить знамя». Пока знамя установлено таким образом, любые его способности распространяются с места, на котором оно\nустановлено, а не от вас. Вы получаете те же бонусы, которые получали бы, если бы знамя было под вашим контролем.\nНеприкреплённое знамя имеет базовую Твёрдость и ПЗ как у предмета, из которого оно сделано (обычно это\n<a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/1773\" href=\"https://pf2.ru/equipment/cloth (wool cloth, 1 bulk)\">ткань (шерстяная ткань, 1 вес)</a>, тонкая <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/1774\" href=\"https://pf2.ru/equipment/leather\">кожа</a>, тонкое дерево; правила по\n<a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/3188\" href=\"https://pf2.ru/rules/materials?rule=3188\">материалам</a>) или же Твёрдость и ПЗ предмета, к которому знамя прикреплено, смотря что больше.\n<a class=\"anchor\" id=\"тактики\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/commander\">Отработанные реакции</a></h4>Время, потраченное на тренировку ваших союзников, позволяет им быстро и инстинктивно реагировать на ваши команды. Один\nраз за раунд, когда вы используете свою тактику, вы можете дать одному своему союзнику дополнительную реакцию. Эта\nреакция должна быть использована для этой тактики и теряется, если не была использована.\n<a class=\"anchor\" id=\"блок-щитом\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/commander\">Экспертное военное дело</a></h4>Ваши знания войны и стратегии растут и помогают вам принимать решения в бою. Вы получаете экспертность в навыке\nЗнание (военное дело). Вы можете использовать Знание (военное дело) для действия <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2367\" href=\"https://pf2.ru/actions/recall knowledge\">Вспомнить информацию</a> о большинстве существ независимо от типа, но обычно это можно использовать только чтобы определить, можно\nли с ним договориться, каковы его самые заметные атакующие способности и какой у него наименьший модификатор испытания.\nКроме того, пока вы можете наблюдать хотя бы одного противника во время броска инициативы, вы можете использовать Знание\n(военное дело) для броска инициативы.\n<a class=\"anchor\" id=\"черты-народа\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/commander\">Эксперт тактики</a></h4>Ваш опыт в использовании тактик на поле боя и обучении им своих союзников позволил вам улучшить вашу боевую хватку. Ваш\nуровень умения в классовой СЛ командора повышается до экспертного, и вы добавляете две новые тактики в свой фолиант; это\nможет быть любая наступательная или маневрирующая тактика, которую вы не знаете, или вы можете выбрать из доступных вам\nэкспертных тактик. Общее количество тактик, которые вы можете подготовить, увеличивается до четырёх. В дополнение, ваш\nуровень умения в навыке Знание (военное дело) повышается до мастерского.\n<a class=\"anchor\" id=\"привычное-оружие\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/commander\">Командорская воля</a></h4>Вы знаете, что если сломается ваша воля, то за ней сломается и воля ваших последователей, поэтому вы развили свою, и\nныне её не одолеть внешним силам. Ваш уровень умения в испытаниях Воли повышается до мастерского. Когда вы получаете\nуспех в испытании Воли, он считается для вас критическим успехом.\n<a class=\"anchor\" id=\"мастер-внимания\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/commander\">Полевая интуиция</a></h4>Ваш опыт ведения войны на множестве полей сражений даёт вам сверхъестественную способность предугадывать разрушительные\nэффекты и избегать их. Ваш уровень умения в испытаниях Реакции повышается до мастерского. Когда вы получаете успех в\nиспытании Реакции, он считается для вас критическим успехом.\n<a class=\"anchor\" id=\"улучшенное-привычное-оружие\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/commander\">Мастер тактики</a></h4>Вы среди величайших стратегов, которые когда-либо сражались на полях сражений. Ваш уровень умения в классовой СЛ\nкомандора повышается до мастерского, и вы добавляете две новые тактики в свой фолиант; это может быть любая\nнаступательная или маневрирующая тактика, которую вы не знаете, или вы можете выбрать из доступных вам мастерских\nтактик. Общее количество тактик, которые вы можете подготовить, увеличивается до пяти. В дополнение, вы получаете\nлегендарный уровень умения в навыке Знание (военное дело).\n<a class=\"anchor\" id=\"мастер-брони\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/commander\">Легенда тактики</a></h4>Вы — непревзойдённая легенда в области боевых тактик. Ваш уровень умения в классовой СЛ командора повышается до\nлегендарного, и вы добавляете две новые тактики в свой фолиант; это может быть любая наступательная или маневрирующая\nтактика, которую вы не знаете, или вы можете выбрать из доступных вам легендарных тактик. Общее количество тактик,\nкоторые вы можете подготовить, увеличивается до шести.\n        </div>\n      </div>\n      <div class=\"non-print\">\n        <br />\n        <i>Перевод выполнил: SaisBomb123@mail.ru</i>\n      </div>\n    </div>\n    <div class=\"tab-content\"",
+  "url": "https://2e.aonprd.com/Classes.aspx?ID=66"
  },
  "group-tactic": {
   "name": "Тактики",
-  "html": "<p>By studying and practicing the strategic arts of war, you can guide your allies to victory. You begin play with a folio containing five tactics from the <a href=\"https://2e.aonprd.com/Tactics.aspx\">list</a>. These are combat techniques and coordinated maneuvers you can instruct your allies in, enabling them to respond to your signals in combat. As you increase in level, you gain the ability to learn more potent tactics. When you gain the expert tactician class feature, you gain the ability to add expert tactics to your folio; when you gain the master tactician class feature, you can add master tactics to your folio; and when you gain the legendary tactician class feature, you can add legendary tactics to your folio.</p><p>Each day during your daily preparations, you prepare three tactics from your folio and drill in them alongside your allies, enabling you to use these tactics until your next daily preparations. When you drill, you can instruct a total number of allies equal to 2 + your Intelligence modifier, enabling these allies to respond to your tactics in combat. These allies are your squadmates. A squadmate always has the option not to respond to your tactical signal if they do not wish to. You count as one of your squadmates for the purposes of participating in or benefiting from a tactic (though you do not count against your own maximum number of squadmates). The tactics trait is explained in more detail in the key terms sidebar on this page.</p><p>You can change which tactics you have prepared from those in your folio by spending 10 minutes to drill, replacing all previously prepared tactics and squadmates. This does not prevent your allies from performing their own activities during this time frame. Some tactics have a limited usage, such as the Valkyrie’s Charge tactic, which can be used once per day. These tactics can never exceed their indicated use limit even if you replace them with a different tactic and then prepare them again later that same day, but you can replace a tactic whose limited use has been expended with another tactic you know any time you are able to change your prepared tactics.</p><p>You add additional tactics to your folio and increase the number of tactics you can prepare when you gain the expert tactician, master tactician, and legendary tactician class features. You can also add tactics to your folio with the Tactical Expansion feat, though this does not change the number you can have prepared. Because tactics folios use shorthand and signals unique to each commander, there is typically no benefit to using (or stealing) another commander’s folio, though you can train with another commander to retrain one tactic in your folio to another that they know.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=66"
+  "html": "Благодаря обучению и практике в военном деле вы можете направлять своих союзников к победе. Вы начинаете играть с\nфолиантом из 5 тактик, которые вы выбираете из списка. Это боевые техники и скоординированные манёвры, которым вы\nобучаете своих союзников, позволяя им отвечать на ваши сигналы во время сражения. С повышением уровня вы получаете\nвозможность добавить в свой фолиант больше тактик. Когда вы получаете классовую особенность «эксперт тактики», вы также\nполучаете возможность добавить в фолиант экспертные тактики; когда получаете «мастер тактики» — мастерские тактики;\nкогда получаете «легенда тактики» — легендарные тактики.\n<a class=\"anchor\" id=\"подготовка-и-смена-тактик\">\n</a>\n<p><strong>Подготовка и смена тактик</strong></p>\nКаждый день во время ежедневной подготовки вы готовите три тактики из своего фолианта и отрабатываете их вместе со\nсвоими союзниками, позволяя использовать эти тактики до следующей вашей ежедневной подготовки. Когда вы отрабатываете,\nвы можете проинструктировать количество союзников, равное 2 + ваш модификатор Интеллекта, позволяя этим союзникам\nреагировать на ваши тактики в сражении. Эти союзники — ваши товарищи по команде. Товарищ по команде имеет право\nотказаться реагировать на ваш сигнал, если он не желает этого делать. Вы считаетесь своим товарищем по команде для\nопределения участия и получения бонусов от тактики (однако вы не идёте в расчёт вашего максимального количества\nподготовленных товарищей по команде). Дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/858\" href=\"https://pf2.ru/traits/tactic\">тактика</a> подробно объяснён в ключевых понятиях выше.\n<br>\nВы можете изменить подготовленные тактики на те, что содержатся в вашем фолианте. На отработку тратится 10 минут, и вы\nзаменяете все ранее подготовленные тактики и товарищей по команде. Это не мешает вашим союзникам совершать свои\nсобственные занятие в это время. Некоторые тактики имеют ограниченное использование, например\n<i>\n    Натиск валькирии\n</i>\n, которая может быть использована 1 раз в день. Эти тактики не могут превышать указанный лимит использований, даже если\nвы замените их на другую тактику, а позже вернёте обратно, но вы можете заменить тактику, лимит которой был исчерпан, на\nлюбую другую тактику, которую вы знаете, в любое время.\n<a class=\"anchor\" id=\"получение-новых-тактик\">\n</a>\n<p><strong>Получение новых тактик</strong></p>\nВы добавляете дополнительные тактики в свой фолиант и увеличиваете количество тактик, которое можете подготовить, когда\nполучаете следующие классовые особенности: эксперт тактики, мастер тактики, легенда тактики. Вы также можете добавить\nтактики в фолиант с помощью черты <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7802\" href=\"https://pf2.ru/feats/tactical expansion\">Расширение тактик</a>, но это не меняет количество тактик, которые вы можете\nподготовить. Так как тактики из фолианта содержат уникальные для каждого командора знаки и сигналы, вы не получаете\nбонусов за использование фолианта другого командора, однако вы можете тренироваться вместе с другим командором, чтобы\nпереподготовить одну тактику из вашего фолианта в другую, которую знает этот командор.\n<a class=\"anchor\" id=\"отработанные-реакции\">\n</a>",
+  "url": "https://pf2.ru/classes/commander"
  },
  "tactic-alley-oop": {
-  "name": "Alley-oop",
-  "html": "<p>Your team excels at sharing resources and delivering them exactly where they need to be. Signal a squadmate within the aura of your banner who is holding or wearing a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=564\">consumable</a> that can be activated as a single action. That squadmate can toss their consumable to any other squadmate within the aura of your banner as a free action, and the receiving squadmate can catch and activate the consumable as a reaction. If the receiving squadmate chooses not to catch the consumable or if they don’t have a free hand to catch it with, it lands on the ground in their space.</p><hr><p><b>Special</b> If the consumable is a piece of activated ammunition and the receiving squadmate is wielding a compatible weapon that takes 1 or fewer actions to reload, they can load the ammunition into their weapon as part of the reaction used to catch and activate it. The ammunition remains activated until the end of their next turn.</p>",
-  "url": "https://2e.aonprd.com/Tactics.aspx?ID=15",
-  "source": "Battlecry!",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Передача на лету",
+  "html": "<b>Примечание:</b> если одноразовый предмет является активированным боеприпасом, а принимающий соратник использует подходящее оружие, перезарядка которого требует 1 действие или меньше, он может зарядить этот боеприпас в своё оружие как часть ответного действия, используемого для ловли и активации. Боеприпас остаётся активированным до конца его следующего хода.",
+  "url": "https://pf2.ruhttps://pf2.ru/commandertactics/alley-oop",
+  "source": "Battlecry!"
  },
  "tactic-bloody-guillotine": {
-  "name": "Bloody Guillotine",
-  "html": "<p>Your squad performs a brutal combination attack that levels an enemy and attempts to put them down permanently. Choose and signal up to three squadmates within the aura of your commander’s banner. Each squadmate can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2305\">Stride</a> up to half their Speed directly toward a single enemy you designate as a free action. Any who end their movement adjacent to the designated target can attempt to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2382\">Trip</a> or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strike</a> it as a reaction. The first time a <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=88\">prone</a> enemy is successfully dealt damage by a Strike from this tactic, they must immediately attempt a Fortitude save against your class DC or die; this is a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=571\">death</a> and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=631\">incapacitation</a> effect. All enemies who witness a creature slain by Bloody Guillotine must succeed at a Will save against your class DC or become <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=91\">sickened</a> 1 for 1 round (sickened 2 for 1 round on a critical failure); this is an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=590\">emotion</a> and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=647\">mental</a> effect.</p>",
-  "url": "https://2e.aonprd.com/Tactics.aspx?ID=27",
-  "source": "Battlecry!",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Кровавая гильотина",
+  "html": "<b>Частота:</b> 1 в день.\n<hr>\nВаша команда выполняет жестокую комбинированную атаку, которая сбивает врага с ног и пытается раз и навсегда покончить с ним. Выберите до трёх товарищей по команде в пределах ауры знамени вашего командора и подайте сигнал. Каждый товарищ по команде может совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2305\" href=\"https://pf2.ru/actions/stride\">Перемещение</a> на расстояние вплоть до половины своей Скорости прямо к одному врагу, которого вы назначаете, как свободное действие. Любой, кто заканчивает своё движение рядом с назначенной целью, может попытаться <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2382\" href=\"https://pf2.ru/actions/trip\">Сбить с ног</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Ударить</a> её как ответное действие. В первый раз, когда <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/88\" href=\"https://pf2.ru/conditions/prone\">распластанному</a> врагу успешно наносится урон от <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удара</a> по этой тактике, он должен немедленно пройти испытание Стойкости против вашей классовой СЛ или умереть; это эффект с дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/571\" href=\"https://pf2.ru/traits/death\">смерть</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/631\" href=\"https://pf2.ru/traits/incapacitation\">устранение</a>. Все враги, ставшие свидетелями убийства существа «Кровавой гильотиной», должны преуспеть в испытании Воли против вашей классовой СЛ, иначе они получат <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/91\" href=\"https://pf2.ru/conditions/sickened\">тошноту 1</a> на 1 раунд (<a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/91\" href=\"https://pf2.ru/conditions/sickened\">тошноту 2</a> на 1 раундпри критическом провале); это эффект с дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/590\" href=\"https://pf2.ru/traits/emotion\">эмоции</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/647\" href=\"https://pf2.ru/traits/mental\">ментальный</a>.",
+  "url": "https://pf2.ruhttps://pf2.ru/commandertactics/bloody%20guillotine",
+  "source": "Battlecry!"
  },
  "tactic-buckle-cut-blitz": {
-  "name": "Buckle-cut blitz",
-  "html": "<p>Your squad dashes past enemies, slicing their boot laces and breaking their belt buckles. Signal up to two squadmates within the aura of your commander’s banner; these squadmates can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2305\">Stride</a> up to their Speed as a reaction. Each enemy they are adjacent to at any point during this movement must attempt a Reflex save against your class DC or become <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=61\">clumsy</a> 1 for 1 round (clumsy 2 on a critical failure).</p>",
-  "url": "https://2e.aonprd.com/Tactics.aspx?ID=16",
-  "source": "Battlecry!",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Рассекающий натиск",
+  "html": "<b>Источник:</b> <a class=\"item-link quicklink item-link--source\" data-key=\"source/268\" href=\"https://pf2.ru/sources/battlecry!\">Боевой клич!</a>.\n<hr>\nВаша команда проносится мимо врагов, перерезая шнурки на их сапогах и ломая пряжки ремней. Подайте сигнал двум  соратникам или менее в пределах ауры вашего знамени командора; эти соратники могут совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2305\" href=\"https://pf2.ru/actions/stride\">Перемещение</a> на расстояние вплоть до своей скорости как ответное действие. Каждый враг, рядом с которым они находятся в любой момент этого движения, должен совершить испытание Реакции против вашей классовой СЛ или получить <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/61\" href=\"https://pf2.ru/conditions/clumsy\">неуклюжесть 1</a> на 1 раунд (<a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/61\" href=\"https://pf2.ru/conditions/clumsy\">неуклюжесть 2</a> при критическом провале).",
+  "url": "https://pf2.ruhttps://pf2.ru/commandertactics/buckle-cut%20blitz",
+  "source": "Battlecry!"
  },
  "tactic-coordinating-maneuvers": {
-  "name": "Coordinating Maneuvers",
-  "html": "<p>Your team works to slip enemies into a disadvantageous position. Signal one squadmate within the aura of your banner; that squadmate can immediately <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2304\">Step</a> as a free action. If they end this movement next to an opponent, they can attempt to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2379\">Reposition</a> that target as a reaction.</p>",
-  "url": "https://2e.aonprd.com/Tactics.aspx?ID=7",
-  "source": "Battlecry!",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Согласованные манёвры",
+  "html": "<b>Источник:</b> <a class=\"item-link quicklink item-link--source\" data-key=\"source/268\" href=\"https://pf2.ru/sources/battlecry!\">Боевой клич!</a>.\n<hr>\nВаша команда работает над тем, чтобы заманить врагов в невыгодное положение. Подайте сигнал одному соратнику в пределах ауры вашего знамени; этот соратник может немедленно совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2304\" href=\"https://pf2.ru/actions/step\">Шаг</a> как свободное действие. Если он заканчивает это движение рядом с противником, он может попытаться совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2379\" href=\"https://pf2.ru/actions/reposition\">Перестановку</a> этой цели как ответное действие.",
+  "url": "https://pf2.ruhttps://pf2.ru/commandertactics/coordinating%20maneuvers",
+  "source": "Battlecry!"
  },
  "tactic-corpse-crenellation": {
   "name": "Corpse Crenellation",
@@ -47,46 +42,40 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "tactic-cry-havoc": {
-  "name": "Cry Havoc!",
-  "html": "<p>Your squad rallies with a resounding clangor that drowns out all other sounds of war. Choose an enemy you are observing and signal all squadmates within the aura of your commander’s banner. All squadmates can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2305\">Stride</a> up to twice their Speed directly toward the target as a reaction, yelling and trampling. When any squadmate enters a square adjacent to any enemy, that enemy must attempt a basic Fortitude save against your class DC or take 2d6 bludgeoning damage and 2d6 sonic damage, plus an additional 2d6 bludgeoning and 2d6 sonic damage for every squadmate participating in Cry Havoc! (enemies who critically fail are <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=66\">deafened</a> for 1 round). Regardless of the outcome, the enemy is then temporarily immune to any further damage from Cry Havoc! for 24 hours.</p><p>Squadmates can use Cry Havoc! while <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2310\">Burrowing</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2374\">Climbing</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2312\">Flying</a>, or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2381\">Swimming</a> instead of Striding if they have the corresponding movement type.</p>",
-  "url": "https://2e.aonprd.com/Tactics.aspx?ID=28",
-  "source": "Battlecry!",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Клич разгром!",
+  "html": "<b>Частота:</b> 1 в день.\n<hr>\nВаш отряд движется с оглушительным грохотом, заглушающим все остальные звуки войны. Выберите врага, за которым вы наблюдаете, и подайте сигнал всем товарищам по команде в пределах ауры знамени вашего командора. Все товарищи по команде могут совершить  <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2305\" href=\"https://pf2.ru/actions/stride\">Перемещение</a> на расстояние вплоть до их удвоенной Скорости прямо к цели как ответное действие, с криками и топотом. Когда любой товарищ по команде входит в клетку рядом с любым врагом, этот враг должен пройти простое испытание Стойкости против вашей классовой СЛ или получить 2d6 дробящего урона и 2d6 урона звуком, плюс дополнительные 2d6 дробящего и 2d6 урона звуком за каждого товарища по команде, участвующего в «Кличе Разгром!» (враги, критически провалившие испытание, получают <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/66\" href=\"https://pf2.ru/conditions/deafened\">глухоту</a> на 1 раунд). Независимо от результата, враг становится иммунным к любому дальнейшему урону от «Клича Разгром!» на 24 часа.<br>\nТоварищи по команде во время «Клича Разгром!» вместо <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2305\" href=\"https://pf2.ru/actions/stride\">Перемещения</a> могут использовать <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2310\" href=\"https://pf2.ru/actions/burrow\">Рытьё</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2374\" href=\"https://pf2.ru/actions/climb\">Лазание</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2312\" href=\"https://pf2.ru/actions/fly\">Полёт</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2381\" href=\"https://pf2.ru/actions/swim\">Плавание</a> если у них есть соответствующий тип движения.",
+  "url": "https://pf2.ruhttps://pf2.ru/commandertactics/cry%20havoc!",
+  "source": "Battlecry!"
  },
  "tactic-defensive-retreat": {
-  "name": "Defensive Retreat",
-  "html": "<p>You call for a careful retreat. Signal all squadmates within the aura of your banner; each can immediately <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2304\">Step</a> up to three times as a free action. Each Step must take them farther away from at least one hostile creature they are observing and can only take them closer to a hostile creature if doing so is the only way for them to move toward safety (such as if they’re surrounded).</p>",
-  "url": "https://2e.aonprd.com/Tactics.aspx?ID=1",
-  "source": "Battlecry!",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Защитное отступление",
+  "html": "<b>Источник:</b> <a class=\"item-link quicklink item-link--source\" data-key=\"source/268\" href=\"https://pf2.ru/sources/battlecry!\">Боевой клич!</a>.\n<hr>\nВы призываете к осторожному отступлению. Подайте сигнал всем соратникам в пределах ауры вашего знамени; каждый из них может немедленно совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2304\" href=\"https://pf2.ru/actions/step\">Шаг</a> вплоть до трёх раз как свободное действие. Каждый Шаг должен отдалять их как минимум от одного враждебного существа, которое они наблюдают, и может приближать их к враждебному существу только в том случае, если это единственный способ для них двигаться к безопасности (например, если они окружены).",
+  "url": "https://pf2.ruhttps://pf2.ru/commandertactics/defensive%20retreat",
+  "source": "Battlecry!"
  },
  "tactic-demoralizing-charge": {
-  "name": "Demoralizing Charge",
-  "html": "<p>Your team’s coordinated assault strikes fear into your enemies’ hearts. Signal up to two squadmates within the aura of your commander’s banner; as a free action, those squadmates can immediately <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2305\">Stride</a> toward an enemy they are observing. If they end this movement adjacent to an enemy, they can attempt to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strike</a> that enemy as a reaction. For each of these Strikes that are successful, the target enemy must succeed at a Will save against your class DC or become <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=76\">frightened</a> 1 (frightened 2 on a critical failure); this is an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=590\">emotion</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=598\">fear</a>, and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=647\">mental</a> effect. If both Strikes target the same enemy, that enemy attempts the save only once after the final attack and takes a –1 circumstance penalty to their Will save to resist this effect (this penalty increases to –2 if both Strikes are successful or to –3 if both Strikes are successful and either is a critical hit.)</p>",
-  "url": "https://2e.aonprd.com/Tactics.aspx?ID=17",
-  "source": "Battlecry!",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Деморализующий натиск",
+  "html": "<b>Источник:</b> <a class=\"item-link quicklink item-link--source\" data-key=\"source/268\" href=\"https://pf2.ru/sources/battlecry!\">Боевой клич!</a>.\n<hr>\nСкоординированная атака вашей команды вселяет страх в сердца врагов. Подайте сигнал двум соратникам или менее в пределах ауры вашего знамени командора; как свободное действие эти соратники могут немедленно совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2305\" href=\"https://pf2.ru/actions/stride\">Перемещение</a> к врагу, которого наблюдают. Если они заканчивают это движение рядом с врагом, они могут попытаться совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> по этому врагу как ответное действие. За каждый успешный Удар враг-цель должен преуспеть в испытании Воли против вашей классовой СЛ или получить состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/76\" href=\"https://pf2.ru/conditions/frightened\">испуг 1</a> (<a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/76\" href=\"https://pf2.ru/conditions/frightened\">испуг 2</a> при критическом провале); это эффект с дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/590\" href=\"https://pf2.ru/traits/emotion\">эмоции</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/598\" href=\"https://pf2.ru/traits/fear\">ужас</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/647\" href=\"https://pf2.ru/traits/mental\">ментальный</a>. Если целью обоих Ударов является один враг, он совершает испытание только один раз после финальной атаки и получает ситуативный штраф –1 к испытанию Воли для сопротивления этому эффекту (этот штраф увеличивается до –2, если оба Удара успешны, или до –3, если оба Удара успешны и хотя бы один из них является критическим попаданием).",
+  "url": "https://pf2.ruhttps://pf2.ru/commandertactics/demoralizing%20charge",
+  "source": "Battlecry!"
  },
  "tactic-double-team": {
-  "name": "Double Team",
-  "html": "<p>Your team works together to set an enemy up for a vicious attack. Signal one squadmate who has an opponent within their reach. That ally can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2380\">Shove</a> or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2379\">Reposition</a> an opponent as a free action. If their maneuver is successful and the target ends their movement adjacent to a different squadmate, the second squadmate can attempt a melee Strike against that target as a reaction.</p>",
-  "url": "https://2e.aonprd.com/Tactics.aspx?ID=8",
-  "source": "Battlecry!",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Сдвоенная атака",
+  "html": "<b>Источник:</b> <a class=\"item-link quicklink item-link--source\" data-key=\"source/268\" href=\"https://pf2.ru/sources/battlecry!\">Боевой клич!</a>.\n<hr>\nВаша команда работает вместе, чтобы организовать яростную атаку на врага. Подайте сигнал одному соратнику у которого есть противник в пределах его зоны досягаемости. Этот соратник может совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2380\" href=\"https://pf2.ru/actions/shove\">Толчок</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2379\" href=\"https://pf2.ru/actions/reposition\">Перестановку</a> противника как свободное действие. Если его действие успешно и цель заканчивает своё движение рядом с другим соратником, этот второй соратник может совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> в ближнем бою по этой цели как ответное действие.",
+  "url": "https://pf2.ruhttps://pf2.ru/commandertactics/double%20team",
+  "source": "Battlecry!"
  },
  "tactic-end-it": {
-  "name": "End it!",
-  "html": "<p>At your proclamation that victory is already at hand, your allies march forward with an authoritative stomp, scattering your enemies in terror. Signal all squadmates within the aura of your banner; you and each ally can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2304\">Step</a> as a free action directly toward a hostile creature. Any hostile creatures within 10 feet of a squadmate after this movement must attempt a Will save against your class DC; on a failure they become <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=74\">fleeing</a> for 1 round, and on a critical failure they become fleeing for 1 round and <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=76\">frightened</a> 2. This is an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=590\">emotion</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=598\">fear</a>, and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=647\">mental</a> effect.</p>",
-  "url": "https://2e.aonprd.com/Tactics.aspx?ID=9",
-  "source": "Battlecry!",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Закончить бой!",
+  "html": "<b>Требования:</b> вы и ваши союзники в настоящее время численно превосходите врагов на поле боя, и вы или соратник снизили врага до 0 ПЗ с начала вашего предыдущего хода.\n<hr>\nКогда вы провозглашаете, что победа уже близка, ваши союзники выступают вперёд с властным топотом, насылая на врагов ужас. Подайте сигнал всем соратникам в пределах ауры вашего знамени; вы и каждый союзник можете совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2304\" href=\"https://pf2.ru/actions/step\">Шаг</a> как свободное действие прямо к враждебному существу. Любые враждебные существа в пределах 10 футов от соратника после этого движения должны пройти испытание Воли против вашей СЛ класса; при провале они впадают в <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/74\" href=\"https://pf2.ru/conditions/fleeing\">панику</a> на 1 раунд, а при критическом провале впадают в <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/74\" href=\"https://pf2.ru/conditions/fleeing\">панику</a> на 1 раунд и <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/76\" href=\"https://pf2.ru/conditions/frightened\">испуганы 2</a>. Это эффект с дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/590\" href=\"https://pf2.ru/traits/emotion\">эмоция</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/598\" href=\"https://pf2.ru/traits/fear\">ужас</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/647\" href=\"https://pf2.ru/traits/mental\">ментальный</a>.",
+  "url": "https://pf2.ruhttps://pf2.ru/commandertactics/end%20it!",
+  "source": "Battlecry!"
  },
  "tactic-executioners-volley": {
-  "name": "Executioner's Volley",
-  "html": "<p>You command your squadmates to act as a lethal firing squad. You and each squadmate within the aura of your commander’s banner can attempt a ranged Strike as a reaction against a single target you choose; combine the damage from all attacks for the purpose of resistances and weaknesses. If the designated target is a living creature, these attacks gain the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=571\">death</a> trait. If the designated target dies as a result of this tactic, all other enemies within the affected area of your commander’s banner must succeed at a Will save against your class DC or be <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=76\">frightened</a> 2; this is an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=590\">emotion</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=598\">fear</a>, and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=647\">mental</a> effect.</p><hr><p><b>Special</b> If one of your squadmates knows or has prepared a cantrip with a range of 30 feet or more that deals damage and requires 2 or fewer actions to cast, they can cast it targeting the designated enemy instead of taking the other actions normally granted by this tactic, gaining all other listed benefits.</p>",
-  "url": "https://2e.aonprd.com/Tactics.aspx?ID=29",
-  "source": "Battlecry!",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Залп палача",
+  "html": "<b>Частота:</b> 1 в день.\n<hr>\nВы приказываете товарищам по команде действовать как смертоносный расстрельный взвод. Вы и каждый товарищ по команде в пределах ауры знамени вашего командора могут совершить дальнобойный <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> как ответное действие по одной цели на ваш выбор; объедините урон от всех атак для определения <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2893\" href=\"https://pf2.ru/rules/immunities, weaknesses, and resistances?rule=2893\">уязвимости и устойчивости</a> цели. Если назначенная цель является живым существом, эти атаки получают дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/571\" href=\"https://pf2.ru/traits/death\">смерть</a>.  Если назначенная цель умирает в результате этой тактики, все остальные враги в пределах области действия знамени вашего командора должны преуспеть в испытании Воли против вашей классовой СЛ, иначе они получают <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/76\" href=\"https://pf2.ru/conditions/frightened\">испуг 2</a>; это эффект с дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/590\" href=\"https://pf2.ru/traits/emotion\">эмоции</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/598\" href=\"https://pf2.ru/traits/fear\">ужас</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/647\" href=\"https://pf2.ru/traits/mental\">ментальный</a>. <br>\n<b>Примечание:</b> если один из ваших товарищей по команде знает или подготовил фокус с дальностью 30 футов или более, наносящий урон и требующий для сотворения 2 действия или меньше, он может сотворить его, нацелив на назначенного врага, вместо выполнения других действий, обычно предоставляемых этой тактикой, получая все остальные перечисленные преимущества.",
+  "url": "https://pf2.ruhttps://pf2.ru/commandertactics/executioner&#39;s%20volley",
+  "source": "Battlecry!"
  },
  "tactic-for-talmandor-for-freedom": {
   "name": "For Talmandor! For Freedom!",
@@ -96,102 +85,88 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "tactic-gather-to-me": {
-  "name": "Gather to Me!",
-  "html": "<p>You signal your team to move into position together. Signal all squadmates; each can immediately Stride as a reaction, though each must end their movement inside your banner’s aura, or as close to your banner’s aura as their movement Speed allows.</p><p>Squadmates can use Gather to Me! while <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2310\">Burrowing</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2374\">Climbing</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2312\">Flying</a>, or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2381\">Swimming</a> instead of Striding if they have the corresponding movement type.</p>",
-  "url": "https://2e.aonprd.com/Tactics.aspx?ID=2",
-  "source": "Battlecry!",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Ко мне!",
+  "html": "Соратники могут использовать Ко мне! чтобы совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2310\" href=\"https://pf2.ru/actions/burrow\">Рытьё</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2374\" href=\"https://pf2.ru/actions/climb\">Лазание</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2312\" href=\"https://pf2.ru/actions/fly\">Полёт</a>, или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2381\" href=\"https://pf2.ru/actions/swim\">Плавание</a>, вместо Перемещения если у них есть соответствующий тип движения.",
+  "url": "https://pf2.ruhttps://pf2.ru/commandertactics/gather%20to%20me!",
+  "source": "Battlecry!"
  },
  "tactic-insta-ballista": {
-  "name": "Insta-Ballista",
-  "html": "<p>Your squad quickly assembles a special impromptu ballista and fires it to lethal effect. Signal all squadmates you previously chose to participate in this tactic (see Special); these squadmates must be within the aura of your commander’s banner. They can all Stride as a free action to assemble into a close formation; as long as all the chosen squadmates end their movement no more than 10 feet away from any of the other chosen squadmates. They quickly assemble an impromptu ballista and fire it at an enemy of your choice within 200 feet.</p><p>This is a ranged Strike using your proficiency bonus with martial weapons and gets an item bonus to the attack roll you make with it equal to the number of assisting squadmates (maximum +4). It deals 10d12 piercing damage. Once the attack is completed, the pieces of the impromptu ballista fall apart.</p><hr><p><b>Special</b> You must choose all squadmates who will participate in this tactic at the time you prepare it. Those squadmates must carry the pieces of your impromptu ballista, which can be made out of easily scavenged materials; these pieces are 8 Bulk in total and can be divided in 1 Bulk increments among any number of the chosen squadmates.</p>",
-  "url": "https://2e.aonprd.com/Tactics.aspx?ID=30",
-  "source": "Battlecry!",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Мгновенная баллиста",
+  "html": "<b>Частота:</b> 1 в день.\n<hr>\nВаша команда быстро собирает специальную импровизированную баллисту и стреляет из неё со смертельным эффектом. Подайте сигнал всем товарищам по команде, которых вы ранее выбрали для участия в этой тактике (см. Примечание); эти товарищи по команде должны находиться в пределах ауры знамени вашего командора. Все они могут совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2305\" href=\"https://pf2.ru/actions/stride\">Перемещение</a> как свободное действие, чтобы построиться в плотный строй;  при условии, что все выбранные товарищи по команде заканчивают своё движение не дальше чем в 10 футах от любого другого выбранного товарища по команде. Они быстро собирают импровизированную баллисту и стреляют во врага на ваш выбор в пределах 200 футов.<br>\nЭто дальнобойный <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> с использованием вашего бонуса владения особым оружием, который получает бонус предмета к проверке атаки, равный количеству помогающих товарищей по команде (максимум +4). Он наносит 10d12 колющего урона. После завершения атаки импровизированная баллиста разваливается. <br>\n<b>Примечание:</b> вы должны выбрать всех товарищей по команде, которые будут участвовать в этой тактике, в момент её подготовки. Эти товарищи по команде должны нести части вашей импровизированной баллисты, которые могут быть изготовлены из легко добываемых материалов; эти части имеют общий Вес 8 и могут быть разделены с шагом 1 Вес между любым количеством выбранных товарищей по команде.",
+  "url": "https://pf2.ruhttps://pf2.ru/commandertactics/insta-ballista",
+  "source": "Battlecry!"
  },
  "tactic-mirrored-wall": {
-  "name": "Mirrored Wall",
-  "html": "<p>Your squadmates have polished their shields to a reflective sheen and now position them to reflect a blinding light into your enemy’s eyes. All of your squadmates can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2316\">Raise a Shield</a> or cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1671\"><i>shield</i></a> as a reaction. Then, signal a squadmate within the aura of your commander’s banner who currently has a shield raised (including spellcasting allies with an active casting of the shield cantrip), and choose an enemy within 60 feet. The formation bounces light off the raised shield and into the enemy’s eyes; the target must succeed at a Fortitude saving throw against your class DC or become <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=59\">blinded</a> for 1 round (on a critical failure, the creature remains <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=65\">dazzled</a> for 3 rounds after the blindness ends).</p><p>You can signal additional allies with raised shields to participate in this tactic; the target takes a circumstance penalty on this save equal to the number of additional participating squadmates (to a maximum –4 circumstance penalty to the target’s save).</p>",
-  "url": "https://2e.aonprd.com/Tactics.aspx?ID=22",
-  "source": "Battlecry!",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Зеркальная стена",
+  "html": "<b>Требования:</b> как минимум один из ваших товарищей по команде находится в ярком свете или имеет доступ к источнику сфокусированного света, например, <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2730\" href=\"https://pf2.ru/equipment/lantern\">фонарь</a>.<br>\n<b>Частота:</b> 1 в 10 минут.\n<hr>\nВаши товарищи по команде отполировали свои щиты до зеркального блеска и теперь располагают их так, чтобы отразить ослепляющий свет в глаза врага. Все ваши товарищи по команде могут <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2316\" href=\"https://pf2.ru/actions/raise a shield\">Поднять щит</a> или Сотворить фокус <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1671\" href=\"https://pf2.ru/spells/shield\">щит</a> как ответное действие. Затем подайте сигнал товарищу по команде в пределах ауры знамени вашего командора, у которого в данный момент поднят щит (включая союзников-заклинателей с активным сотворением заговора щит), и выберите врага в пределах 60 футов. Построение отражает свет от поднятого щита прямо в глаза врага; цель должна преуспеть в испытании Стойкости против вашей классовой СЛ, иначе она становится <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/59\" href=\"https://pf2.ru/conditions/blinded\">слепотой</a> на 1 раунд (при критическом провале существо остаётся <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/65\" href=\"https://pf2.ru/conditions/dazzled\">растерянной</a> на 3 раунда после окончания слепоты). <br>\nВы можете подать сигнал дополнительным союзникам с поднятыми щитами для участия в этой тактике; цель получает ситуативный штраф к этому испытанию, равный количеству дополнительных участвующих товарищей по команде (максимум ситуативный штраф –4 к испытанию цели).",
+  "url": "https://pf2.ruhttps://pf2.ru/commandertactics/mirrored%20wall",
+  "source": "Battlecry!"
  },
  "tactic-mountaineering-training": {
-  "name": "Mountaineering Training",
-  "html": "<p>Your instructions make it easier for you and your allies to scale dangerous surfaces. Signal all squadmates; until the end of your next turn, you and each ally gain a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2349\">climb Speed</a> of 20 feet.</p><hr><p><b>Special</b> If you have this tactic prepared, you can use <a href=\"https://2e.aonprd.com/Skills.aspx?ID=41\">Warfare Lore</a> in place of <a href=\"https://2e.aonprd.com/Skills.aspx?ID=36\">Athletics</a> for checks you make to Climb.</p>",
-  "url": "https://2e.aonprd.com/Tactics.aspx?ID=3",
-  "source": "Battlecry!",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Горная подготовка",
+  "html": "<b>Примечание:</b> если у вас подготовлена эта тактика, вы можете использовать Знание (военное дело) вместо Атлетики для проверок <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2374\" href=\"https://pf2.ru/actions/climb\">Лазания</a>.",
+  "url": "https://pf2.ruhttps://pf2.ru/commandertactics/mountaineering%20training",
+  "source": "Battlecry!"
  },
  "tactic-naval-training": {
-  "name": "Naval Training",
-  "html": "<p>Your instructions make it easier for you and your allies to swim through dangerous waters. Signal all squadmates; until the end of your next turn, you and each ally gain a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2351\">swim Speed</a> of 20 feet.</p><hr><p><b>Special</b> If you have this tactic prepared, you can use <a href=\"https://2e.aonprd.com/Skills.aspx?ID=41\">Warfare Lore</a> in place of <a href=\"https://2e.aonprd.com/Skills.aspx?ID=36\">Athletics</a> for checks you make to Swim.</p>",
-  "url": "https://2e.aonprd.com/Tactics.aspx?ID=4",
-  "source": "Battlecry!",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Морская подготовка",
+  "html": "<b>Примечание:</b> если у вас подготовлена эта тактика, вы можете использовать Знание (военное дело) вместо Атлетики для проверок <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2381\" href=\"https://pf2.ru/actions/swim\">Плавания</a>.",
+  "url": "https://pf2.ruhttps://pf2.ru/commandertactics/naval%20training",
+  "source": "Battlecry!"
  },
  "tactic-passage-of-lines": {
-  "name": "Passage of Lines",
-  "html": "<p>You command your allies to regroup, allowing endangered units to fall back while rested units press the advantage. Signal all squadmates within the aura of your commander’s banner; each can swap positions with another willing ally adjacent to them. An ally can’t swap into a space it can’t fit into, and if one of the allies occupies more squares than the other, the smaller ally can move into any part of the larger ally’s space as long as the two remain adjacent after the swap.</p>",
-  "url": "https://2e.aonprd.com/Tactics.aspx?ID=5",
-  "source": "Battlecry!",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Смена позиций",
+  "html": "<b>Источник:</b> <a class=\"item-link quicklink item-link--source\" data-key=\"source/268\" href=\"https://pf2.ru/sources/battlecry!\">Боевой клич!</a>.\n<hr>\nВы приказываете союзникам перегруппироваться, позволяя находящимся под угрозой подразделениям отступить, пока отдохнувшие подразделения оказывают давление. Подайте сигнал всем соратникам в пределах ауры знамени вашего командора; каждый из них может поменяться местами с другим согласным союзником, находящимся рядом с ним. Союзник не может таким образом сместиться в пространство, в которое не помещается, и если один из союзников занимает больше клеток, чем другой, меньший союзник может переместиться в любую часть пространства большего союзника, если после смены они остаются рядом.",
+  "url": "https://pf2.ruhttps://pf2.ru/commandertactics/passage%20of%20lines",
+  "source": "Battlecry!"
  },
  "tactic-pincer-attack": {
-  "name": "Pincer Attack",
-  "html": "<p>You call for an aggressive formation designed for exploiting enemies’ vulnerabilities. Signal all squadmates; each can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2304\">Step</a> as a reaction. If any of your allies ends this movement adjacent to an opponent, that opponent is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> to melee attacks from you and all other squadmates who responded to Pincer Attack until the start of your next turn.</p>",
-  "url": "https://2e.aonprd.com/Tactics.aspx?ID=10",
-  "source": "Battlecry!",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Взять в клещи!",
+  "html": "<b>Источник:</b> <a class=\"item-link quicklink item-link--source\" data-key=\"source/268\" href=\"https://pf2.ru/sources/battlecry!\">Боевой клич!</a>.\n<hr>\nВы призываете к агрессивному построению, предназначенному для использования уязвимостей врагов. Подайте сигнал всем соратникам; каждый из них может совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2304\" href=\"https://pf2.ru/actions/step\">Шаг</a> как ответное действие. Если кто-либо из ваших союзников заканчивает это движение рядом с противником, этот противник считается <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнутым врасплох</a>  для атак в ближнем бою от вас и всех остальных соратников, которые ответили на Взять в клещи!, до начала вашего следующего хода.",
+  "url": "https://pf2.ruhttps://pf2.ru/commandertactics/pincer%20attack",
+  "source": "Battlecry!"
  },
  "tactic-piranha-assault": {
-  "name": "Piranha Assault",
-  "html": "<p>You know that a thousand small bites can fell a large foe just as surely a single well-placed hit. Designate a creature within the aura of your commander’s banner and signal all squadmates; for 1 minute, each time they attack that creature and deal damage to it of a type the creature resists, they ignore an amount of that creature’s resistance equal to your level.</p>",
-  "url": "https://2e.aonprd.com/Tactics.aspx?ID=23",
-  "source": "Battlecry!",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Атака пираньи",
+  "html": "<b>Частота:</b> 1 в 10 минут.\n<hr>\nВы знаете, что тысяча маленьких укусов может сразить крупного врага так же верно, как и один точный удар. Выберите существо в пределах ауры знамени вашего командора и подайте сигнал всем товарищам по команде; в течение 1 минуты каждый раз, когда они атакуют это существо и наносят ему тип урон, к которому у него существо имеется <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2318\" href=\"https://pf2.ru/rules/resistance?rule=2318\">устойчивость</a>, они считают <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2318\" href=\"https://pf2.ru/rules/resistance?rule=2318\">устойчивость</a> этого существа меньше на величину равную вашему уровню.",
+  "url": "https://pf2.ruhttps://pf2.ru/commandertactics/piranha%20assault",
+  "source": "Battlecry!"
  },
  "tactic-pop-drop-and-lock": {
-  "name": "Pop, Drop, and Lock",
-  "html": "<p>You command your squadmates to perform a devastating coordinated takedown. Signal up to three squadmates within the aura of your commander’s banner who all have the same enemy within their reach; the squadmates can attempt to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strike</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2382\">Trip</a>, or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2376\">Grapple</a> the opponent as a reaction. Each squadmate can only attempt one specific action granted by this tactic, the actions can be attempted in any order and a specific action can only be attempted once as part of this tactic.</p>",
-  "url": "https://2e.aonprd.com/Tactics.aspx?ID=24",
-  "source": "Battlecry!",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Ударь, повали, захвати",
+  "html": "<b>Частота:</b> 1 в 10 минут.\n<hr>\nВы приказываете товарищам по команде выполнить сокрушительную скоординированную атаку. Выберите до трёх товарищей в пределах ауры знамени вашего командора, у которых один и тот же враг находится в пределах досягаемости и подайте сигнал; по команде они могут попытаться совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2382\" href=\"https://pf2.ru/actions/trip\">Сбивание с ног</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2376\" href=\"https://pf2.ru/actions/grapple\">Захват</a> противника как ответное действие. Каждый товарищ по команде может попытаться выполнить только одно конкретное действие, предоставляемое этой тактикой; действия могут выполняться в любом порядке, и конкретное действие может быть выполнено только один раз в рамках этой тактики.",
+  "url": "https://pf2.ruhttps://pf2.ru/commandertactics/pop,%20drop,%20and%20lock",
+  "source": "Battlecry!"
  },
  "tactic-protective-screen": {
-  "name": "Protective Screen",
-  "html": "<p>You’ve trained your allies in a technique designed to protect war mages. Signal one squadmate; as a reaction, that squadmate Strides directly toward any other squadmate who is within the aura of your banner. If the first squadmate ends their movement adjacent to another squadmate, the second squadmate does not trigger reactions when casting spells or making ranged attacks until the end of their next turn or until they are no longer adjacent to the first squadmate, whichever comes first. If the first squadmate ends their movement adjacent to more than one other squadmate, the first squadmate must choose which of the adjacent squadmates gains this benefit.</p>",
-  "url": "https://2e.aonprd.com/Tactics.aspx?ID=6",
-  "source": "Battlecry!",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Защитное прикрытие",
+  "html": "<b>Источник:</b> <a class=\"item-link quicklink item-link--source\" data-key=\"source/268\" href=\"https://pf2.ru/sources/battlecry!\">Боевой клич!</a>.\n<hr>\nВы обучили своих союзников технике, предназначенной для защиты боевых магов. Подайте сигнал одному соратнику; в качестве ответного действия этот товарищ по команде <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2305\" href=\"https://pf2.ru/actions/stride\">Перемещаются</a> прямо к любому другому соратнику, который находится в пределах ауры вашего знамени. Если первый соратник заканчивает своё движение рядом с другим соратником, второй соратник не провоцирует ответных действий при сотворении заклинаний или совершении дистанционных атак до конца своего следующего хода или до тех пор, пока он не перестанет находиться рядом с первым соратником — смотря что произойдёт раньше. Если первый соратник заканчивает своё движение рядом с более чем одним другим соратником, он должен выбрать, кто из соседних соратников получает преимущество данной тактики.",
+  "url": "https://pf2.ruhttps://pf2.ru/commandertactics/protective%20screen",
+  "source": "Battlecry!"
  },
  "tactic-ready-aim-fire": {
-  "name": "Ready, Aim, Fire!",
-  "html": "<p>You signal a volley of ranged attacks from your allies. Choose an enemy and signal up to three squadmates within the aura of your commander’s banner; your squadmates can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2297\">Interact</a> to reload as a free action and attempt a ranged <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strike</a> against the enemy as a reaction.</p><hr><p><b>Special</b> If one of your squadmates knows or has prepared a cantrip with a range of 30 feet or more that deals damage and requires 2 or fewer actions to cast, they can cast it targeting the enemy instead of taking the other actions normally granted by this tactic.</p>",
-  "url": "https://2e.aonprd.com/Tactics.aspx?ID=25",
-  "source": "Battlecry!",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Готовьсь, цельсь, пли!",
+  "html": "<b>Частота:</b> 1 в 10 минут.\n<hr>\nВы подаёте сигнал к залпу дальнобойных атак ваших союзников. Выберите врага и до трёх товарищей по команде в пределах ауры знамени вашего командора и подайте сигнал; ваши товарищи по команде могут совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2297\" href=\"https://pf2.ru/actions/interact\">Взаимодействие</a> для перезарядки как свободное действие и попытаться совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> по врагу как ответное действие. <br>\n<b>Примечание:</b> если один из ваших товарищей по команде знает или подготовил фокус с дальностью 30 футов или более, наносящий урон и требующий для сотворения 2 действия или меньше, он может сотворить его, нацелив на врага, вместо выполнения других действий, обычно предоставляемых этой тактикой.",
+  "url": "https://pf2.ruhttps://pf2.ru/commandertactics/ready,%20aim,%20fire!",
+  "source": "Battlecry!"
  },
  "tactic-reload": {
-  "name": "Reload!",
-  "html": "<p>Your drill instruction kicks in, and your allies rapidly reload their weapons to prepare for the next volley. Signal all squadmates; each can immediately <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2297\">Interact</a> to <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2196\">reload</a> as a reaction.</p><hr><p><b>Special</b> When leading a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=1622\">siege weapon</a> crew, you can use this tactic to command your squadmates to Load a siege weapon instead.</p>",
-  "url": "https://2e.aonprd.com/Tactics.aspx?ID=11",
-  "source": "Battlecry!",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Перезарядка!",
+  "html": "<b>Примечание:</b> командуя расчётом <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/1622\" href=\"https://pf2.ru/rules/siege weapons?rule=1622\">осадного орудия</a>  вы можете использовать эту тактику, чтобы приказать соратникам Зарядить осадное орудие.",
+  "url": "https://pf2.ruhttps://pf2.ru/commandertactics/reload!",
+  "source": "Battlecry!"
  },
  "tactic-roaring-charge": {
-  "name": "Roaring Charge",
-  "html": "<p>You and your squad surge forward with a mighty roar. Signal all squadmates within the aura of your commander’s banner. As a reaction, these squadmates can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2305\">Stride</a> up to twice their Speed directly toward any enemy they are observing. Any creature within 10 feet of a squadmate once all movement from this tactic has been completed must attempt a Will save against your class DC with the following results. This is an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=590\">emotion</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=598\">fear</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=631\">incapacitation</a>, and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=647\">mental</a> effect.</p><p><b>Critical Success</b> No effect.</p><p><b>Success</b> The target is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=76\">frightened</a> 1.</p><p><b>Failure</b> The target is frightened 2.</p><p><b>Critical Failure</b> The target is frightened 3 and <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=74\">fleeing</a> for 1 round.</p>",
-  "url": "https://2e.aonprd.com/Tactics.aspx?ID=26",
-  "source": "Battlecry!",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Громогласный натиск",
+  "html": "<b>Частота:</b> раз в 10 минут.\n<hr>\nВы и ваша команда устремляетесь вперёд с могучим рёвом. Подайте сигнал всем товарищам по команде в пределах ауры знамени вашего командора. Как ответное действие эти товарищи по команде могут совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2305\" href=\"https://pf2.ru/actions/stride\">Перемещение</a> на расстояние вплоть до их удвоенной Скорости прямо к любому врагу, за которым они наблюдают. Любое существо в пределах 10 футов от товарища по команде после завершения всех перемещений от этой тактики должно совершить испытание Воли против вашей классовой СЛ со следующими результатами. Это эффект с дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/590\" href=\"https://pf2.ru/traits/emotion\">эмоции</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/598\" href=\"https://pf2.ru/traits/fear\">ужас</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/631\" href=\"https://pf2.ru/traits/incapacitation\">устранение</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/647\" href=\"https://pf2.ru/traits/mental\">ментальный</a>. <br>\n<b>Критический успех:</b> нет эффекта.<br>\n<b>Успех:</b> цель получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/76\" href=\"https://pf2.ru/conditions/frightened\">испуг 1</a>.<br>\n<b>Провал:</b> цель получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/76\" href=\"https://pf2.ru/conditions/frightened\">испуг 2</a>.<br>\n<b>Критический провал:</b> цель получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/76\" href=\"https://pf2.ru/conditions/frightened\">испуг 3</a> и <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/74\" href=\"https://pf2.ru/conditions/fleeing\">панику</a> на 1 раунд.",
+  "url": "https://pf2.ruhttps://pf2.ru/commandertactics/roaring%20charge",
+  "source": "Battlecry!"
  },
  "tactic-sanguine-revitalization": {
-  "name": "Sanguine Revitalization",
-  "html": "<p>Your squad is rejuvenated by the arterial spray of your enemies. Choose a creature within the aura of your commander’s banner and signal all squadmates within the aura who are wielding a piercing or slashing melee weapon, or who have a piercing or slashing melee unarmed attack. Those allies can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2305\">Stride</a> up to half their Speed as a free action. If they end this movement within reach of the designated target, they can Strike the target with the required weapon or unarmed attack as a reaction.</p><p>Once all Strikes are completed, if the target took damage and is not immune to <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=86\">bleed damage</a>, it must succeed at a Fortitude saving throw against your class DC or take 10 points of persistent bleed damage. The target takes a circumstance penalty on their save equal to the number of successful Strikes made as part of this tactic (up to a maximum –4 circumstance penalty). Your squadmates are energized by the display of your enemy’s imminent defeat; each squadmate in a 20-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2387\">emanation</a> is healed for 10d6 Hit Points.</p>",
-  "url": "https://2e.aonprd.com/Tactics.aspx?ID=31",
-  "source": "Battlecry!",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Кровавое возрождение",
+  "html": "<b>Частота:</b> 1 в день.\n<hr>\nВаша команда исцеляется от фонтанирующей крови ваших врагов. Выберите существо в пределах ауры знамени вашего командора и подайте сигнал всем товарищам по команде в пределах ауры, которые используют колющее или режущее оружие ближнего боя или обладают колющей или режущей безоружной атакой ближнего боя. Эти союзники могут совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2305\" href=\"https://pf2.ru/actions/stride\">Перемещение</a> на расстояние вплоть до половины своей Скорости как свободное действие. Если они заканчивают это движение в пределах досягаемости назначенной цели, они могут совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> по цели требуемым оружием или безоружной атакой как ответное действие.<br>\nПосле завершения всех Ударов, если цель получила урон и не является иммунной к <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительному урону</a>, она должна преуспеть в испытании Стойкости против вашей классовой СЛ, иначе она получает 10 единиц продолжительного урона кровотечением. Цель получает ситуативный штраф к своему испытанию, равный количеству успешных Ударов, совершённых в рамках этой тактики (максимум ситуативный штраф –4). Ваши товарищи по команде заряжаются энергией от зрелища неминуемого поражения врага; каждый товарищ по команде в <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2387\" href=\"https://pf2.ru/rules/emanation?rule=2387\">эманации</a> 20 футов восстанавливает 10d6 ПЗ.",
+  "url": "https://pf2.ruhttps://pf2.ru/commandertactics/sanguine%20revitalization",
+  "source": "Battlecry!"
  },
  "tactic-seek-and-destroy": {
   "name": "Seek and Destroy",
@@ -208,60 +183,52 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "tactic-shields-up": {
-  "name": "Shields Up!",
-  "html": "<p>You signal your allies to ready their defenses. Signal all squadmates within the aura of your commander’s banner; each can immediately <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2316\">Raise a Shield</a> as a reaction. Squadmates who are wielding a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=667\">parry</a> weapon can instead position that weapon defensively as a reaction.</p><hr><p><b>Special</b> If one of your squadmates knows or has prepared the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1671\"><i>shield</i></a> cantrip, they can cast it as a reaction instead of taking the actions normally granted by this tactic.</p>",
-  "url": "https://2e.aonprd.com/Tactics.aspx?ID=12",
-  "source": "Battlecry!",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Поднять щиты!",
+  "html": "<b>Примечание:</b> если один из ваших соратников знает или подготовил фокус <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1671\" href=\"https://pf2.ru/spells/shield\">щит</a>, он может Сотворить его как ответное действие вместо действий, обычно предоставляемых этой тактикой.",
+  "url": "https://pf2.ruhttps://pf2.ru/commandertactics/shields%20up!",
+  "source": "Battlecry!"
  },
  "tactic-slip-and-sizzle": {
-  "name": "Slip and Sizzle",
-  "html": "<p>Your team executes a brutal technique designed to knock down an opponent and blast them with magical devastation. Signal up to two squadmates within the aura of your commander’s banner; one of these squadmates must be adjacent to an opponent and the other must be capable of casting a spell that deals damage. The first squadmate can attempt to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2382\">Trip</a> the adjacent opponent as a reaction. If this Trip is successful, the second squadmate can cast a ranged spell that deals damage and takes 2 or fewer actions to cast. This spell is cast as a reaction and must either target the tripped opponent or include the tripped opponent in the spell’s area.</p><p>If the second squadmate cast a spell using slots or Focus Points as part of this tactic, they are <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=92\">slowed</a> 1 until the end of their next turn and do not gain a reaction when they regain actions at the start of their next turn.</p>",
-  "url": "https://2e.aonprd.com/Tactics.aspx?ID=18",
-  "source": "Battlecry!",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Подсечь и опалить",
+  "html": "Если второй соратник сотворил заклинание, используя ячейки заклинаний или <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2228\" href=\"https://pf2.ru/rules/focus spells?rule=2228\">ФП</a>, как часть этой тактики, он получает состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/92\" href=\"https://pf2.ru/conditions/slowed\">замедление 1</a> до конца своего следующего хода и не восстанавливает ответное действие, когда восстанавливает действия в начале своего следующего хода.",
+  "url": "https://pf2.ruhttps://pf2.ru/commandertactics/slip%20and%20sizzle",
+  "source": "Battlecry!"
  },
  "tactic-strike-hard": {
-  "name": "Strike Hard!",
-  "html": "<p>You command an ally to attack. Signal a squadmate within the aura of your commander’s banner. That ally immediately attempts a Strike as a reaction.</p>",
-  "url": "https://2e.aonprd.com/Tactics.aspx?ID=13",
-  "source": "Battlecry!",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Бей сильнее!",
+  "html": "<b>Источник:</b> <a class=\"item-link quicklink item-link--source\" data-key=\"source/268\" href=\"https://pf2.ru/sources/battlecry!\">Боевой клич!</a>.\n<hr>\nВы приказываете союзнику атаковать. Подайте сигнал соратнику в пределах ауры вашего знамени командора. Этот союзник немедленно совершает <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> как ответное действие.",
+  "url": "https://pf2.ruhttps://pf2.ru/commandertactics/strike%20hard!",
+  "source": "Battlecry!"
  },
  "tactic-stupefying-raid": {
-  "name": "Stupefying Raid",
-  "html": "<p>Your team dashes about in a series of maneuvers that leave the enemy befuddled. Signal up to two squadmates within the aura of your commander’s banner; these squadmates can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2305\">Stride</a> up to their Speed as a reaction. Each enemy they are adjacent to at any point during this movement must attempt a Will save against your class DC or become <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=94\">stupefied</a> 1 for 1 round (stupefied 2 on a critical failure); this is a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=647\">mental</a> effect.</p>",
-  "url": "https://2e.aonprd.com/Tactics.aspx?ID=19",
-  "source": "Battlecry!",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Ошеломляющий рейд",
+  "html": "<b>Источник:</b> <a class=\"item-link quicklink item-link--source\" data-key=\"source/268\" href=\"https://pf2.ru/sources/battlecry!\">Боевой клич!</a>.\n<hr>\nВаша команда совершает серию манёвров, оставляя врага в замешательстве. Подайте сигнал двум или менее соратникам в пределах ауры вашего знамени командора; эти соратники могут совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2305\" href=\"https://pf2.ru/actions/stride\">Перемещение</a> на расстояние вплоть до своей скорости как ответное действие. Каждый враг, рядом с которым они находятся в любой момент этого движения, должен пройти испытание Воли против вашей классовой СЛ или получить <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/94\" href=\"https://pf2.ru/conditions/stupefied\">ошеломление 1</a> на 1 раунд (<a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/94\" href=\"https://pf2.ru/conditions/stupefied\">ошеломление 2</a> при критическом провале); это эффект с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/647\" href=\"https://pf2.ru/traits/mental\">ментальный</a>.",
+  "url": "https://pf2.ruhttps://pf2.ru/commandertactics/stupefying%20raid",
+  "source": "Battlecry!"
  },
  "tactic-tactical-takedown": {
-  "name": "Tactical Takedown",
-  "html": "<p>You direct a coordinated maneuver that sends an enemy tumbling down. Signal up to two squadmates within the aura of your commander’s banner. Each of those allies can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2305\">Stride</a> up to half their Speed as a reaction. If they both end this movement adjacent to an enemy, that enemy must succeed at a Reflex save against your class DC or fall <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=88\">prone</a>.</p>",
-  "url": "https://2e.aonprd.com/Tactics.aspx?ID=14",
-  "source": "Battlecry!",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Тактический нокдаун",
+  "html": "<b>Источник:</b> <a class=\"item-link quicklink item-link--source\" data-key=\"source/268\" href=\"https://pf2.ru/sources/battlecry!\">Боевой клич!</a>.\n<hr>\nВы направляете скоординированный манёвр, который опрокидывает врага. Подайте сигнал двум или менее соратникам в пределах ауры вашего знамени командора. Каждый из этих союзников может совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2305\" href=\"https://pf2.ru/actions/stride\">Перемещение</a> на расстояние до половины своей скорости как ответное действие. Если они оба заканчивают это движение рядом с врагом, этот враг должен преуспеть в испытании Реакции против вашей классовой СЛ, иначе он падает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/88\" href=\"https://pf2.ru/conditions/prone\">распластанным</a>.",
+  "url": "https://pf2.ruhttps://pf2.ru/commandertactics/tactical%20takedown",
+  "source": "Battlecry!"
  },
  "tactic-take-the-high-ground": {
-  "name": "Take the High Ground",
-  "html": "<p>Your ally leaps to secure the high ground with a little help from the squad. Signal a squadmate within the aura of your commander’s banner; as a free action, that squadmate can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2305\">Stride</a> directly toward any other squadmate you are both observing. If the first squadmate ends this movement adjacent to another squadmate, the first squadmate can immediately <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2298\">Leap</a> up to 25 feet horizontally or 15 feet vertically as a reaction, boosted by the other squadmate. This distance increases to 40 feet horizontally or 25 feet vertically if you have legendary proficiency in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=41\">Warfare Lore</a>.</p>",
-  "url": "https://2e.aonprd.com/Tactics.aspx?ID=20",
-  "source": "Battlecry!",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Занять высоту",
+  "html": "<b>Источник:</b> <a class=\"item-link quicklink item-link--source\" data-key=\"source/268\" href=\"https://pf2.ru/sources/battlecry!\">Боевой клич!</a>.\n<hr>\nВаш союзник совершает прыжок чтобы занять высоту, с небольшой помощью от команды. Подайте сигнал соратнику  в пределах ауры вашего знамени командора; как свободное действие этот товарищ по команде может <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2305\" href=\"https://pf2.ru/actions/stride\">Переместиться</a> прямо к любому другому соратнику, которого вы оба наблюдаете. Если первый соратник заканчивает это движение рядом с другим соратником, первый соратник может немедленно совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2298\" href=\"https://pf2.ru/actions/leap\">Прыжок</a> на 25 футов по горизонтали или 15 футов по вертикали как ответное действие, усиленный другим соратником. Это расстояние увеличиваются до 40 футов по горизонтали или 25 футов по вертикали, если вы владете Знанием (военное дело) на легендарном уровне.",
+  "url": "https://pf2.ruhttps://pf2.ru/commandertactics/take%20the%20high%20ground",
+  "source": "Battlecry!"
  },
  "tactic-the-bigger-they-are": {
-  "name": "The Bigger They Are",
-  "html": "<p>Regardless of your individual strengths, collectively your squad has the power to move mountains and topple giants. Signal a squadmate within the aura of your commander’s banner. That squadmate can attempt to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2379\">Reposition</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2380\">Shove</a>, or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2382\">Trip</a> a target within their reach. Each other squadmate who is adjacent to the original squadmate or the target can attempt to assist with the maneuver as a reaction. For each squadmate who assists in this way, the original squadmate increases the maximum size of creature they can target (for example, if a total of two squadmates participated in this maneuver, the initial squadmate could target a creature up to two sizes larger than them.) The original squadmate gains a circumstance bonus on their check to Reposition, Shove, or Trip equal to the number of additional squadmates who assisted in the maneuver (maximum +4).</p>",
-  "url": "https://2e.aonprd.com/Tactics.aspx?ID=21",
-  "source": "Battlecry!",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Чем больше шкаф",
+  "html": "<b>Источник:</b> <a class=\"item-link quicklink item-link--source\" data-key=\"source/268\" href=\"https://pf2.ru/sources/battlecry!\">Боевой клич!</a>.\n<hr>\nНезависимо от ваших индивидуальных сил, ваша команда в совокупности способна сдвигать горы и опрокидывать великанов. Подайте сигнал товарищу по команде в пределах ауры знамени вашего командора. Этот товарищ по команде может попытаться совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2379\" href=\"https://pf2.ru/actions/reposition\">Перестановку</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2380\" href=\"https://pf2.ru/actions/shove\">Толчок</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2382\" href=\"https://pf2.ru/actions/trip\">Сбивание с ног</a>  цели в пределах своей досягаемости. Каждый другой товарищ по команде, который находится рядом с исходным товарищем по команде или целью, может попытаться помочь в этом манёвре как ответное действие. а каждого товарища по команде, помогающего таким образом, исходный товарищ по команде увеличивает максимальный размер существа, которого он может выбрать целью (например, если всего два товарища по команде участвовали в этом манёвре, исходный товарищ по команде может выбрать целью существо до двух размеров больше него). Исходный товарищ по команде получает ситуативный бонус к своей проверке Перестановки, Толчка или Сбивания с ног, равный количеству дополнительных товарищей по команде, помогавших в манёвре (максимум +4).",
+  "url": "https://pf2.ruhttps://pf2.ru/commandertactics/the%20bigger%20they%20are",
+  "source": "Battlecry!"
  },
  "tactic-valkyries-charge": {
-  "name": "Valkyrie's Charge",
-  "html": "<p>You and your allies defy death and defeat to make a glorious final charge. You restore 80 Hit Points to each squadmate within the aura of your commander’s banner; this effect has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=623\">healing</a> trait. If an affected ally was unconscious due to their Hit Points being reduced to 0, they can immediately <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2303\">Stand</a> and pick up any dropped weapons as a free action. Then, each affected squadmate can, as a free action, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2305\">Stride</a> up to twice their Speed directly toward an enemy they are observing; if they end this movement with an enemy within their reach, they can attempt to Strike that enemy as a reaction.</p><p>Squadmates can use Valkyrie’s Charge while <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2310\">Burrowing</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2374\">Climbing</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2312\">Flying</a>, or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2381\">Swimming</a> instead of Striding if they have the corresponding movement type.</p>",
-  "url": "https://2e.aonprd.com/Tactics.aspx?ID=32",
-  "source": "Battlecry!",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Натиск валькирии",
+  "html": "<b>Частота:</b> 1 в день.\n<hr>\nВы и ваши союзники бросаете вызов смерти и поражению, чтобы совершить славный последний натиск. Вы восстанавливаете 80 ПЗ каждому товарищу по команде в пределах ауры знамени вашего командора; этот эффект имеет дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/623\" href=\"https://pf2.ru/traits/healing\">исцеление</a>. Если затронутый союзник был без сознания из-за снижения ПЗ до 0, он может немедленно совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2303\" href=\"https://pf2.ru/actions/stand\">Вставание</a> и подобрать любое выпавшее оружие как свободное действие. Затем каждый затронутый товарищ по команде может как свободное действие совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2305\" href=\"https://pf2.ru/actions/stride\">Перемещение</a> на расстояние до удвоенной их Скорости прямо к врагу, за которым они наблюдают; если они заканчивают это движение с врагом в пределах своей досягаемости, они могут попытаться совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> по этому врагу как ответное действие.<br>\nТоварищи по команде во время «Натиск валькирии» вместо <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2305\" href=\"https://pf2.ru/actions/stride\">Перемещения</a> могут использовать <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2310\" href=\"https://pf2.ru/actions/burrow\">Рытьё</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2374\" href=\"https://pf2.ru/actions/climb\">Лазание</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2312\" href=\"https://pf2.ru/actions/fly\">Полёт</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2381\" href=\"https://pf2.ru/actions/swim\">Плавание</a> если у них есть соответствующий тип движения.",
+  "url": "https://pf2.ruhttps://pf2.ru/commandertactics/valkyrie&#39;s%20charge",
+  "source": "Battlecry!"
  },
  "tactic-wait-for-it": {
   "name": "Wait for It...",
@@ -287,15 +254,14 @@
   "html": "The commander's animal companion and battle steeds."
  },
  "feat-7792": {
-  "name": "Armor Regiment Training",
-  "html": "<p>You've trained for grueling marches in full battle kit. You treat heavy armor as being 1 Bulk lighter than it actually is, and you can rest normally while wearing armor of any type. In exploration mode, you and your allies use your normal Speeds without including your armors' Speed penalties to determine your <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2581\">travel Speed</a>.</p>",
+  "name": "Тренировка в броне",
+  "html": "Вы тренировались для изнурительных маршей в полном боевом снаряжении. Вы считаете вес тяжёлой брони считается на 1 меньше, чем она есть на самом деле, и вы можете нормально <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2601\" href=\"https://pf2.ru/rules/resting?rule=2601\">отдыхать</a>, будучи одеты в броню любого типа. В исследовательском режиме вы и ваши союзники используете ваши обычные Скорости без учёта штрафов к Скорости от вашей брони для определения вашей скорости путешествия.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7792",
-  "source": "Battlecry! pg. 30",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/armor%20regiment%20training",
+  "source": "Боевой клич!"
  },
  "feat-4768": {
   "name": "Проверка боем",
@@ -305,247 +271,236 @@
   "fields": {
    "Архетип": "<i>Butterfly Blade</i>"
   },
-  "traits": [],
+  "traits": [
+   {
+    "slug": "fighter",
+    "name": "Воин"
+   }
+  ],
   "url": "https://pf2.ru/feats/combat%20assessment",
   "source": "Основная книга игрока"
  },
  "feat-7793": {
-  "name": "Commander's Companion",
-  "html": "<p>You gain the service of a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2113\">young animal companion</a>. You can affix your banner to your companion's saddle, barding, or a simple harness, determining the effects of your commander's banner and other abilities that use your banner from your companion's space, even if you are not currently riding your companion. A companion granted by this feat always counts as one of your squadmates and does not count against your maximum number of squadmates.</p><p><b>Special</b> When you use <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2400\">Command an Animal</a> to command the companion granted by this feat, it gains a reaction it can  only use in response to your tactics. This reaction is lost if it  is not used by the end of your turn.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=7808\">Battle-Tested Companion</a></p>",
+  "name": "Верный зверь командора",
+  "html": "Вы получаете услуги молодого <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2113\" href=\"https://pf2.ru/rules/animal companions?rule=2113\">верного зверя</a>. Вы можете прикрепить ваше знамя к седлу, броне для животного или простой упряжи вашего верного зверя, определяя эффекты вашего знамени командора и других способностей, использующих ваше знамя, из пространства вашего верного зверя, даже если вы в данный момент не едете на нём верхом. Верный зверь, полученный с помощью этой черты, всегда считается одним из ваших товарищей по команде и не учитывается в вашем максимальном количестве товарищей по команде.<br>\n<b>Особое условие:</b> когда вы используете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2400\" href=\"https://pf2.ru/actions/command an animal\">Команда животному</a>, чтобы приказать верному зверю, полученному с помощью этой черты, он получает ответное действие, которое может использовать только в ответ на ваши тактики. Это ответное действие теряется, если оно не использовано до конца вашего хода.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7793",
-  "source": "Battlecry! pg. 30",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/commander's%20companion",
+  "source": "Боевой клич!"
  },
  "feat-7794": {
-  "name": "Deceptive Tactics",
-  "html": "<p>Your training has taught you that the art of war is the art of deception. You can use your <a href=\"https://2e.aonprd.com/Skills.aspx?ID=41\">Warfare Lore</a> modifier in place of your <a href=\"https://2e.aonprd.com/Skills.aspx?ID=38\">Deception</a> modifier for Deception checks to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2387\">Create a Diversion</a> or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2390\">Feint</a>, and can use your proficiency rank in Warfare Lore instead of your proficiency rank in Deception to meet the prerequisites of feats that modify the Create a Diversion or Feint actions (such as <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5176\">Lengthy Diversion</a>). You gain the Lengthy Diversion feat.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=7824\">Confusing Commands</a></p>",
+  "name": "Обманная тактика",
+  "html": "Ваше обучение научило вас, что искусство войны — это искусство обмана. Вы можете использовать ваш модификатор Знания (военное дело) вместо модификатора Обмана для проверок Обмана для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2387\" href=\"https://pf2.ru/actions/create a diversion\">Отвлекающего манёвра</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2390\" href=\"https://pf2.ru/actions/feint\">Финта</a>, а также использовать ваш уровень умения Знанием (военное дело) вместо уровня умения Обманом для выполнения требований черт, которые изменяют действия «Отвлекающий манёвр» или «Финт» (например, черта <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5176\" href=\"https://pf2.ru/feats/lengthy diversion\">Длительное отвлечение</a>). Вы получаете черту <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5176\" href=\"https://pf2.ru/feats/lengthy diversion\">Длительное отвлечение</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You can prepare at least three tactics."
+   "Требования": "вы можете подготовить как минимум три тактики"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7794",
-  "source": "Battlecry! pg. 30",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/deceptive%20tactics",
+  "source": "Боевой клич!"
  },
  "feat-7795": {
-  "name": "Officer's Medical Training",
-  "html": "<p>You received formal training in battlefield triage and wound treatment. You are trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=42\">Medicine</a> and can use your Intelligence modifier in place of your Wisdom modifier for Medicine checks. If you are already trained in Medicine, you instead become trained in another skill of your choosing. You gain the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5125\">Battle Medicine</a> feat.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=7822\">Desperate Resuscitation</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=7806\">Shielded Recovery</a></p>",
+  "name": "Медицинская подготовка офицера",
+  "html": "Вы получили официальное обучение методам сортировки пострадавших на поле боя и обработке их ран. Навык Медицина становится для вас изученным, и вы можете использовать модификатор Интеллекта вместо модификатора Мудрости для проверок Медицины. Если Медицина у вас уже изучена, вы вместо этого изучаете другой навык на ваш выбор. Вы получаете черту <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5125\" href=\"https://pf2.ru/feats/battle medicine\">Медицина в бою</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You can prepare at least three tactics."
+   "Требования": "вы можете подготовить как минимум три тактики"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7795",
-  "source": "Battlecry! pg. 30",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/officer's%20medical%20training",
+  "source": "Боевой клич!"
  },
  "feat-7796": {
-  "name": "Plant Banner",
-  "html": "<p>You plant your banner to inspire your allies to hold the line. Plant your banner in a corner of your square. Each ally within a 30-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2385\">burst</a> centered on your banner immediately gains 4 <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2321\">temporary Hit Points</a>, plus an additional 4 temporary Hit Points at 4th level and every 4 levels thereafter. These temporary Hit  Points last for 1 round; each time an ally starts their turn within the burst, their temporary Hit Points are renewed for another  round. While your banner is planted, you must signal your tactics abilities using only auditory signals. If your banner is  attached to a weapon, you cannot wield that weapon while your banner is planted. While your banner is planted, any effects that normally happen in an emanation around your banner instead happen in a burst that is 10 feet larger (so a 30-foot emanation  becomes a 40-foot burst). The weapon or pole your banner is  attached to gains an amount of additional Hardness equal to your level + your Intelligence modifier.</p><p>You can use this action again while adjacent to your banner to retrieve it. An enemy adjacent to the square you planted your banner in can remove your banner as an Interact action, ending  this effect and preventing you and your allies from gaining any of your banner's other benefits until you have successfully retrieved it.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=7809\">Claim the Field</a></p>",
+  "name": "Установить знамя",
+  "html": "Вы устанавливаете своё знамя, чтобы вдохновить союзников держать оборону. Установите своё знамя в углу вашей клетки. Каждый союзник в пределах 30-футового <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2385\" href=\"https://pf2.ru/rules/burst?rule=2385\">взрыва</a> с центром на вашем знамени немедленно получает 4 <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2321\" href=\"https://pf2.ru/rules/temporary hit points?rule=2321\">временных ПЗ</a>, плюс дополнительные 4 временных ПЗ на 4 уровне и каждые 4 уровня после этого. Эти временные ПЗ действуют 1 раунд; каждый раз, когда союзник начинает свой ход в пределах взрыва, его временные ПЗ обновляются ещё на один раунд. Пока ваше знамя установлено, вы должны подавать сигналы для ваших тактических способностей, используя только <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/541\" href=\"https://pf2.ru/traits/auditory\">слуховые</a> сигналы. Если ваше знамя прикреплено к оружию, вы не можете использовать это оружие, пока знамя установлено. Пока ваше знамя установлено, любые эффекты, которые обычно происходят в эманации вокруг вашего знамени, вместо этого происходят во взрыве, который на 10 футов больше (так, 30-футовая <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2387\" href=\"https://pf2.ru/rules/emanation?rule=2387\">эманация</a> становится 40-футовым <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2385\" href=\"https://pf2.ru/rules/burst?rule=2385\">взрывом</a>). Оружие или древко, к которому прикреплено ваше знамя, получает дополнительную твёрдость, равную вашему уровню + ваш модификатор Интеллекта.<br>\nВы можете снова использовать это действие, находясь рядом с вашим знаменем, чтобы забрать его. Враг, рядом с клеткой, в которой вы установили знамя, может убрать ваше знамя действием <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2297\" href=\"https://pf2.ru/actions/interact\">Взаимодействие</a>, завершая этот эффект и не позволяя вам и вашим союзникам получать какие-либо другие преимущества от вашего знамени, пока вы не заберёте его обратно.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Манипуляция"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7796",
-  "source": "Battlecry! pg. 30",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/plant%20banner",
+  "source": "Боевой клич!"
  },
  "feat-7797": {
-  "name": "Adaptive Stratagem",
-  "html": "<p>Your constant training and strong bond with your allies allow you to change tactics on the fly. Replace one of your prepared expert, mobility, or offensive tactics with another tactic in your folio.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=7821\">Contact with the Enemy</a></p>",
+  "name": "Гибкая стратагема",
+  "html": "Ваши постоянные тренировки и прочная связь с союзниками позволяют вам менять тактику на ходу. Замените одну из ваших подготовленных экспертных, маневрирующих или наступательных тактик на другую тактику из вашего фолианта.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You roll initiative."
+   "Условие": "вы совершаете проверку инициативы"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7797",
-  "source": "Battlecry! pg. 30",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/adaptive%20stratagem",
+  "source": "Боевой клич!"
  },
  "feat-7798": {
-  "name": "Defensive Swap",
-  "html": "<p>You and your allies work together selflessly to protect each other from harm. You and the required ally immediately swap  positions with each other, and whichever of you was not the target of the triggering attack becomes the target instead.</p>",
+  "name": "Защитная перестановка",
+  "html": "Вы и ваши союзники самоотверженно работаете вместе, чтобы защитить друг друга от вреда. Вы и союзник немедленно меняетесь позициями друг с другом, и тот из вас, кто не был целью спровоцировавшей атаки, становится целью вместо изначальной.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You or an adjacent willing ally are the target of an attack."
+   "Условие": "вы или стоящий рядом согласный союзник становитесь целью атаки"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7798",
-  "source": "Battlecry! pg. 30",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/defensive%20swap",
+  "source": "Боевой клич!"
  },
  "feat-7799": {
-  "name": "Guiding Shot",
-  "html": "<p>Your ranged attack helps guide your allies into striking your enemy's weak point. Attempt a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strike</a> with the required weapon. If the Strike hits, the next creature other than you to attack the same target before the start of your next turn gains  a +1 circumstance bonus to their roll, or a +2 circumstance bonus if your Strike was a critical hit.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=7819\">Fortunate Blow</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=7818\">Targeting Strike</a></p>",
+  "name": "Направляющий выстрел",
+  "html": "Ваша дистанционная атака помогает союзникам найти слабое место врага. Совершите <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> из требуемого оружия. Если он попадает, следующее существо, кроме вас, которое атакует ту же цель до начала вашего следующего хода, получает ситуативный бонус +1 к проверке атаки (или ситуативный бонус +2, если ваш Удар был критическим успехом).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding a ranged weapon."
+   "Требования": "вы используете дистанционное оружие"
   },
   "traits": [
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7799",
-  "source": "Battlecry! pg. 30",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/guiding%20shot",
+  "source": "Боевой клич!"
  },
  "feat-7800": {
-  "name": "Rapid Assessment",
-  "html": "<p>You quickly evaluate your enemies. Attempt a check to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2367\">Recall Knowledge</a> against one creature you are observing.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=7814\">Unrivaled Analysis</a></p>",
+  "name": "Быстрая оценка",
+  "html": "Вы быстро оцениваете своих врагов. Совершите проверку <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2367\" href=\"https://pf2.ru/actions/recall knowledge\">Вспомнить информацию</a> против одного существа которое вы <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/84\" href=\"https://pf2.ru/conditions/observed\">видите</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You roll initiative."
+   "Условие": "вы совершаете проверку инициативы"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7800",
-  "source": "Battlecry! pg. 31",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/rapid%20assessment",
+  "source": "Боевой клич!"
  },
  "feat-7801": {
-  "name": "Set-up Strike",
-  "html": "<p>Your attack makes it difficult for your enemy to defend themselves against your allies' attacks. Attempt a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strike</a> against an enemy. If the Strike is successful, the target is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off guard</a> against the next attack that one of your allies attempts against it before the start of your next turn.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=7819\">Fortunate Blow</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=7818\">Targeting Strike</a></p>",
+  "name": "Отвлекающий удар",
+  "html": "Ваша атака затрудняет защиту врага от атак ваших союзников. Совершите  <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> по врагу. Если Удар успешен, цель становится <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнут врасплох</a> против следующей атаки, которую один из ваших союзников совершит против неё до начала вашего следующего хода.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7801",
-  "source": "Battlecry! pg. 31",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/set-up%20strike",
+  "source": "Боевой клич!"
  },
  "feat-7802": {
-  "name": "Tactical Expansion",
-  "html": "<p>Your folio is filled with tactics and techniques you’ve devised based on study and experience. Add two additional <a href=\"https://2e.aonprd.com/Tactics.aspx\">tactics</a> you qualify for to your folio.</p><p><b>Special</b> You can take this feat multiple times, adding two new tactics to your folio each time.</p>",
+  "name": "Расширение тактик",
+  "html": "Ваш фолиант заполнен тактиками и приёмами, которые вы разработали на основе изучения и опыта. Добавьте две дополнительные тактики, для которых вы соответствуете требованиям, в ваш фолиант.\n<br>\n<b>Примечание:</b> эту черту можно брать несколько раз, каждый раз добавляя две новые тактики в ваш фолиант.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7802",
-  "source": "Battlecry! pg. 31",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/tactical%20expansion",
+  "source": "Боевой клич!"
  },
  "feat-7803": {
-  "name": "Banner Twirl",
-  "html": "<p>You spin your banner in an elaborate pattern that your enemies find inscrutable. You and any ally adjacent to you have <a href=\"https://2e.aonprd.com/Rules.aspx?ID=424\">concealment</a> from ranged attacks until the start of your next turn</p>",
+  "name": "Вращение знамени",
+  "html": "Вы вращаете своё знамя в замысловатом узоре, непонятным для ваших врагов. Вы и любой союзник рядом с вами становитесь плохо видимыми для дистанционных атак до начала вашего следующего хода.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
-   {
-    "slug": "brandish",
-    "name": "Brandish"
-   },
    {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Манипуляция"
+   },
+   {
+    "slug": "brandish",
+    "name": "Размахивание"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7803",
-  "source": "Battlecry! pg. 31",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/banner%20twirl",
+  "source": "Боевой клич!"
  },
  "feat-7804": {
-  "name": "Banner's Inspiration",
-  "html": "<p>You wave your banner, inspiring allies to throw off the shackles of fear. Each ally currently benefiting from your commander's banner reduces their <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=76\">frightened</a> condition by 1 and can immediately attempt a new saving throw against any one mental effect currently affecting them. Regardless of the result, any ally that attempts this save is temporarily immune to Banner's Inspiration for 10 minutes.</p>",
+  "name": "Вдохновение знаменем",
+  "html": "Bы размахиваете своим знаменем, вдохновляя союзников сбросить оковы страха. Каждый союзник, получающий преимущества от вашего знамени командора, снижает величину состояния <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/76\" href=\"https://pf2.ru/conditions/frightened\">испуг</a> на 1 и может немедленно пройти новое испытание против любого действующего на него ментального эффекта. Независимо от результата союзник, попытавшийся вновь пройти испытание, становится иммунен к Вдохновение знаменем на 10 минут.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "brandish",
-    "name": "Brandish"
-   },
-   {
-    "slug": "emotion",
-    "name": "Emotion"
-   },
-   {
-    "slug": "flourish",
-    "name": "Flourish"
+    "slug": "visual",
+    "name": "Зрение"
    },
    {
     "slug": "mental",
-    "name": "Mental"
+    "name": "Ментальный"
    },
    {
-    "slug": "visual",
-    "name": "Visual"
+    "slug": "brandish",
+    "name": "Размахивание"
+   },
+   {
+    "slug": "flourish",
+    "name": "Усилие"
+   },
+   {
+    "slug": "emotion",
+    "name": "Эмоции"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7804",
-  "source": "Battlecry! pg. 31",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/banner's%20inspiration",
+  "source": "Боевой клич!"
  },
  "feat-7805": {
-  "name": "Observational Analysis",
-  "html": "<p>You are able to rapidly discern relevant details about your opponents in the heat of combat. When you use <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4768\">Combat Assessment</a> against a target that you or an ally has targeted with a Strike or spell since the start of your last turn, you get a +2 circumstance bonus to the <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2367\">Recall Knowledge</a> check (+4 if the Strike from Combat Assessment is a critical hit.)</p>",
-  "prereqText": "Combat Assessment",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4768\">Combat Assessment</a>",
+  "name": "Наблюдательный анализ",
+  "html": "Вы способны быстро различать важные детали о противниках в пылу боя. Когда вы используете <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4768\" href=\"https://pf2.ru/feats/combat assessment\">Проверка боем</a> против цели, которую вы или союзник атаковали <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Ударом</a> или заклинанием с начала вашего последнего хода, вы получаете ситуативный бонус +2 к проверке <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2367\" href=\"https://pf2.ru/actions/recall knowledge\">Вспомнить информацию</a> (+4, если Удар от Проверки боем был критическим попаданием).",
+  "prereqText": "Проверка боем",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4768\" href=\"https://pf2.ru/feats/combat assessment\">Проверка боем</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7805",
-  "source": "Battlecry! pg. 31",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/observational%20analysis",
+  "source": "Боевой клич!"
  },
  "feat-7806": {
-  "name": "Shielded Recovery",
-  "html": "<p>You can bandage wounds with the same hand you use to hold  your shield. You can use the same hand you are using to wield  a shield to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2399\">Treat Wounds</a> or use <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5125\">Battle Medicine</a>, and you are considered to have a hand free for other uses of Medicine as  long as the only thing you are holding or wielding in that hand is a shield. When you use Battle Medicine on an ally while  wielding a shield, they gain a +1 circumstance bonus to AC and Reflex saves that lasts until the start of your next turn or until they are no longer adjacent to you, whichever comes first.</p>",
-  "prereqText": "Officer's Medical Training",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=7795\">Officer's Medical Training</a>",
+  "name": "Восстановление под щитом",
+  "html": "Вы можете перевязывать раны той же рукой, которой держите щит. Вы можете использовать ту же руку, которую используете для удержания щита, чтобы применить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2399\" href=\"https://pf2.ru/actions/treat wounds\">Лечение ранений</a> или <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5125\" href=\"https://pf2.ru/feats/battle medicine\">Медицину в бою</a>, и вы считаетесь имеющим свободную руку для других применений Медицины, если единственное, что вы держите или используете в этой руке, — это щит. Когда вы используете Медицину в бою на союзнике, держа щит, он получает ситуативный бонус +1 к КБ и испытаниям Реакции, который длится до начала вашего следующего хода или пока он не перестанет находиться рядом с вами — смотря что наступит раньше.",
+  "prereqText": "Медицинская подготовка офицера",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7795\" href=\"https://pf2.ru/feats/officer's medical training\">Медицинская подготовка офицера</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7806",
-  "source": "Battlecry! pg. 31",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/shielded%20recovery",
+  "source": "Боевой клич!"
  },
  "feat-7807": {
-  "name": "Unsteadying Strike",
-  "html": "<p>Your attack makes your opponent more susceptible to follow-up maneuvers from your allies. Make a melee Strike against an enemy within your reach. If the Strike is successful, the enemy takes a –2 circumstance penalty to their Fortitude DC to resist being <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2376\">Grappled</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2379\">Repositioned</a>, or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2380\">Shoved</a> and a –2 circumstance penalty to their Reflex DC to resist being <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2383\">Disarmed</a>. Both penalties last until the start of your next turn.</p>",
+  "name": "Дестабилизирующий удар",
+  "html": "Ваша атака делает противника более уязвимым для последующих манёвров союзников. Совершите <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> ближнего боя по врагу в пределах вашей досягаемости. Если Удар успешен, враг получает ситуативный штраф –2 к своей СЛ Стойкость для сопротивления <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2376\" href=\"https://pf2.ru/actions/grapple\">Захвату</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2379\" href=\"https://pf2.ru/actions/reposition\">Перестановке</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2380\" href=\"https://pf2.ru/actions/shove\">Толчку</a> а также ситуативный штраф –2 к своей СЛ Реакции для сопротивления <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2383\" href=\"https://pf2.ru/actions/disarm\">Разоружению</a>. Оба штрафа действуют до начала вашего следующего хода.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7807",
-  "source": "Battlecry! pg. 31",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/unsteadying%20strike",
+  "source": "Боевой клич!"
  },
  "feat-7808": {
-  "name": "Battle-Tested Companion",
-  "html": "<p>Your companion is a tried and tested ally of unshakable reliability. The companion you gained with Commander's  Companion is now a <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4879\">mature animal companion</a>. While your banner is affixed to this companion, the banner's aura is 10 feet greater than it normally is (typically this means the banner's 30-foot aura becomes a 40-foot aura).</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=7815\">Battle-Hardened Companion</a></p>",
-  "prereqText": "Commander's Companion",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=7793\">Commander's Companion</a>",
+  "name": "Испытанный верный зверь",
+  "html": "Ваш верный зверь — проверенный и надёжный союзник, на которого можно положиться. Верный зверь, полученный вами с помощью черты <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7793\" href=\"https://pf2.ru/feats/commander's companion\">Верный зверь командора</a>, становится взрослым верным зверем. Пока ваше знамя прикреплено к этому верному зверю, аура знамени становится на 10 футов больше, чем обычно (обычно это означает, что 30-футовая аура знамени становится 40-футовой).",
+  "prereqText": "Верный зверь командора",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7793\" href=\"https://pf2.ru/feats/commander's companion\">Верный зверь командора</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7808",
-  "source": "Battlecry! pg. 31",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/battle-tested%20companion",
+  "source": "Боевой клич!"
  },
  "feat-9512": {
   "name": "Chiardmar Steed",
@@ -578,28 +533,26 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-7809": {
-  "name": "Claim the Field",
-  "html": "<p>You hurl your banner forward with precision, claiming the battlefield for yourself and your allies. You Plant the Banner, but you can place it at any corner within the required weapon's first range increment, rather than the corner of your square. The calculated confidence of this brash maneuver unnerves your enemies; any enemy who attempts to damage or remove your banner while it is planted in this way must succeed at a Will save against your class DC or the attempt fails. On a critical failure, the enemy is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=74\">fleeing</a> for 1 round. This is an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=631\">incapacitation</a> and mental effect.</p>",
-  "prereqText": "Plant Banner",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=7796\">Plant Banner</a>",
+  "name": "Господство на поле боя",
+  "html": "Вы с точностью бросаете своё знамя вперёд, заявляя права на поле боя для себя и своих союзников. Вы <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7796\" href=\"https://pf2.ru/feats/plant banner\">Устанавливаете знамя</a>, но можете разместить его в любом углу в пределах первого шага дистанции требуемого оружия, а не в углу вашей клетки. Рассчитанная уверенность этого дерзкого манёвра обескураживает ваших врагов; любой враг, который пытается повредить или убрать ваше знамя, пока оно установлено таким образом, должен преуспеть в испытании Воли против вашей классовой СЛ, иначе попытка проваливается. При критическом провале враг впадает в <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/74\" href=\"https://pf2.ru/conditions/fleeing\">панику</a> на 1 раунд. Это эффект с дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/631\" href=\"https://pf2.ru/traits/incapacitation\">устранение</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/647\" href=\"https://pf2.ru/traits/mental\">ментальный</a>.",
+  "prereqText": "Установить знамя",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7796\" href=\"https://pf2.ru/feats/plant banner\">Установить знамя</a>",
   "fields": {
-   "Requirements": "Your banner is attached to a thrown weapon."
+   "Требования": "ваше знамя прикреплено к метательному оружию"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7809",
-  "source": "Battlecry! pg. 31",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/claim%20the%20field",
+  "source": "Боевой клич!"
  },
  "feat-7810": {
-  "name": "Efficient Preparation",
-  "html": "<p>You’ve developed techniques for drilling your allies on multiple tactics in a succinct and efficient manner. Increase the number of tactics you can have prepared by 1.</p>",
+  "name": "Эффективная подготовка",
+  "html": "Вы разработали методики для обучения союзников нескольким тактикам в сжатой и эффективной форме. Увеличьте количество тактик, которые вы можете подготовить, на 1.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7810",
-  "source": "Battlecry! pg. 31",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/efficient%20preparation",
+  "source": "Боевой клич!"
  },
  "feat-9513": {
   "name": "Nidarrmar Steed",
@@ -642,6 +595,10 @@
   },
   "traits": [
    {
+    "slug": "barbarian",
+    "name": "Варвар"
+   },
+   {
     "slug": "guardian",
     "name": "Защитник"
    },
@@ -671,9 +628,7 @@
   "prereqText": "[ Поборник ] божественный союзник (щит); [ Поборник ] добро; [ Воин ] Блок щитом",
   "prereqHtml": "[ <a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/58\" href=\"https://pf2.ru/classes/champion?tab=details\">Поборник</a> ] <a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/58\" href=\"https://pf2.ru/classes/champion?tab=details\">божественный союзник (щит)</a>; [ <a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/58\" href=\"https://pf2.ru/classes/champion?tab=details\">Поборник</a> ] <a class=\"item-link quicklink item-link--championtenet\" data-key=\"championtenet/1\" href=\"https://pf2.ru/championtenets/good\">добро</a>; [ <a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/35\" href=\"https://pf2.ru/classes/fighter?tab=details\">Воин</a> ] <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5212\" href=\"https://pf2.ru/feats/shield block\">Блок щитом</a>",
   "fields": {
-   "Источник": "<a class=\"item-link quicklink item-link--source\" data-key=\"source/216\" href=\"https://pf2.ru/sources/player core\">Основная книга игрока</a>",
-   "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/240\" href=\"https://pf2.ru/archetypes/bastion\">Бастион</a>,  <i>Knight Vigilant</i>",
-   "Критерии": "[Поборник] божественный союзник (щит); [Поборник] <a class=\"item-link quicklink item-link--championtenet\" data-key=\"championtenet/1\" href=\"https://pf2.ru/championtenets/good\">добро</a>; [Воин] <span class=\"rhombus-wrap\">"
+   "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/240\" href=\"https://pf2.ru/archetypes/bastion\">Бастион</a>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/27\" href=\"https://pf2.ru/archetypes/knight vigilant\">Knight Vigilant</a>"
   },
   "traits": [
    {
@@ -689,175 +644,165 @@
   "source": "Основная книга игрока"
  },
  "feat-7811": {
-  "name": "Defiant Banner",
-  "html": "<p>You vigorously wave your banner to remind yourself and your allies that you can and must endure. You and all allies within the  aura of your commander's banner when you use this action gain <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2318\">resistance</a> to bludgeoning, piercing, and slashing damage equal to your Intelligence modifier until the start of your next turn.</p>",
+  "name": "Непокорное знамя",
+  "html": "Вы энергично размахиваете своим знаменем, чтобы напомнить себе и союзникам, что вы можете и должны выстоять. Вы и все союзники в пределах ауры вашего знамени, когда вы используете это действие, получаете <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2318\" href=\"https://pf2.ru/rules/resistance?rule=2318\">устойчивость</a> к дробящему, колющему и режущему урону, равное вашему модификатору Интеллекта, до начала вашего следующего хода.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
+    "slug": "visual",
+    "name": "Зрение"
+   },
+   {
+    "slug": "manipulate",
+    "name": "Манипуляция"
+   },
+   {
     "slug": "brandish",
-    "name": "Brandish"
+    "name": "Размахивание"
    },
    {
     "slug": "flourish",
-    "name": "Flourish"
-   },
-   {
-    "slug": "manipulate",
-    "name": "Manipulate"
-   },
-   {
-    "slug": "visual",
-    "name": "Visual"
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7811",
-  "source": "Battlecry! pg. 32",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/defiant%20banner",
+  "source": "Боевой клич!"
  },
  "feat-7812": {
-  "name": "Officer's Education",
-  "html": "<p>You know that a broad knowledge base is critical for a competent commander. You become trained in two skills you are not already trained in, become an expert in one skill you are currently trained in, learn one common language you do not already know, and gain any one general feat that you meet the prerequisites for.</p><p><b>Special</b> You can take this feat twice, gaining its benefits each time.</p>",
+  "name": "Офицерское образование",
+  "html": "Вы знаете, что широкая база знаний критически важна для компетентного командора. Вы изучаете два навыка, которые вами ещё не были изучены, становитесь экспертом в одном навыке, который изучен вами на данный момент, изучаете один обычный язык, которого вы ещё не знаете, и получаете любую одну общую черту, для которой вы соответствуете требованиям.<br>\n<b>Примечание:</b> вы можете взять эту черту дважды, получая её преимущества каждый раз.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7812",
-  "source": "Battlecry! pg. 32",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/officer's%20education",
+  "source": "Боевой клич!"
  },
  "feat-7813": {
-  "name": "Rallying Banner",
-  "html": "<p>Your banner waves high, reminding your allies that the fight can still be won. You restore 4d6 Hit Points to each ally within the <a href=\"https://2e.aonprd.com/MonsterAbilities.aspx?ID=53\">aura</a> of your commander's banner. This healing increases by an additional 1d6 at 10th level and every 2 levels thereafter. Since this healing relies on drawing from your allies' morale and adrenaline, the healing it grants is halved when used outside of combat.</p>",
+  "name": "Воодушевляющее знамя",
+  "html": "Ваше знамя высоко развевается, напоминая союзникам, что битву ещё можно выиграть. Вы восстанавливаете 4d6 ПЗ каждому союзнику в пределах <a class=\"item-link quicklink link--popup item-link--monsterability\" data-key=\"monsterability/53\" href=\"https://pf2.ru/monsterabilities/aura\">ауры</a> знамени вашего командора. Это исцеление увеличивается на дополнительные 1d6 на 10 уровне и каждые 2 уровня после этого. Поскольку это исцеление зависит от морального духа и адреналина союзников, его действие уменьшается вдвое при использовании вне боя.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Frequency": "once per 10 minutes"
+   "Частота": "1 в 10 минут"
   },
   "traits": [
    {
-    "slug": "brandish",
-    "name": "Brandish"
-   },
-   {
-    "slug": "emotion",
-    "name": "Emotion"
+    "slug": "visual",
+    "name": "Зрение"
    },
    {
     "slug": "healing",
-    "name": "Healing"
+    "name": "Исцеление"
    },
    {
     "slug": "mental",
-    "name": "Mental"
+    "name": "Ментальный"
    },
    {
-    "slug": "visual",
-    "name": "Visual"
+    "slug": "brandish",
+    "name": "Размахивание"
+   },
+   {
+    "slug": "emotion",
+    "name": "Эмоции"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7813",
-  "source": "Battlecry! pg. 32",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/rallying%20banner",
+  "source": "Боевой клич!"
  },
  "feat-7814": {
-  "name": "Unrivaled Analysis",
-  "html": "<p>Your experience allows you to derive even more information about your opponents from a mere glance. When you use Rapid Assessment, you can attempt up to four checks to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2367\">Recall Knowledge</a> about creatures you are observing.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=7820\">Perfected Evaluations</a></p>",
-  "prereqText": "Rapid Assessment",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=7800\">Rapid Assessment</a>",
+  "name": "Непревзойденный анализ",
+  "html": "Ваш опыт позволяет вам извлекать ещё больше информации о противниках с одного лишь взгляда. Когда вы используете <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7800\" href=\"https://pf2.ru/feats/rapid assessment\">Быструю оценку</a> вы можете совершить до четырёх проверок <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2367\" href=\"https://pf2.ru/actions/recall knowledge\">Вспомнить информацию</a> о существах, за которыми наблюдаете.",
+  "prereqText": "Быстрая оценка",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7800\" href=\"https://pf2.ru/feats/rapid assessment\">Быстрая оценка</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7814",
-  "source": "Battlecry! pg. 32",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/unrivaled%20analysis",
+  "source": "Боевой клич!"
  },
  "feat-7815": {
-  "name": "Battle-Hardened Companion",
-  "html": "<p>Accompanying you across countless battlefields has allowed your companion to unleash its full potential. The companion you gained with Commander's Companion is now a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2118\">nimble</a> or <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2119\">savage animal companion</a>. Your animal companion is more readily responsive to your  will. During an encounter, even if you don't use the <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2400\">Command an Animal</a> action, your animal companion can still use 1 action that round on your turn to Stride or Strike. If it does, it also gains a reaction it can use to respond to your tactics, but that's all the actions it gets that round—you can't Command it later.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=7825\">Peerless Mascot Companion</a></p>",
-  "prereqText": "Battle-Tested Companion",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=7808\">Battle-Tested Companion</a>",
+  "name": "Закалённый верный зверь",
+  "html": "Сопровождение вас через бесчисленные поля сражений позволило вашему верному зверю раскрыть свой полный потенциал. Верный зверь, полученный вами с помощью черты <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7793\" href=\"https://pf2.ru/feats/commander's companion\">Верный зверь командора</a>, становится ловким или лютым верным зверем. <br>\nВаш верный зверь с большей готовностью откликается на вашу волю. Во время боевых сцен, даже если вы не совершали действие <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2400\" href=\"https://pf2.ru/actions/command an animal\">Команда животному</a>, ваш верный зверь может использовать 1 действие в ваш ход для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2305\" href=\"https://pf2.ru/actions/stride\">Перемещения</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удара</a>. Если он это делает, он также получает ответное действие, которое может использовать для вашей тактики, но это все действия, которые он получает в этом раунде — вы больше не сможете отдать ему Команду, до начала следующего раунда.",
+  "prereqText": "Испытанный верный зверь",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7808\" href=\"https://pf2.ru/feats/battle-tested companion\">Испытанный верный зверь</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7815",
-  "source": "Battlecry! pg. 32",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/battle-hardened%20companion",
+  "source": "Боевой клич!"
  },
  "feat-7816": {
-  "name": "Drilled Reflexes",
-  "html": "<p>You leave a lasting impression on your squadmates that makes them particularly adept at following your commands. When you use your drilled reactions ability, you can give an extra reaction to up to two allies instead of only one.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=7828\">Practiced Reflexes</a></p>",
+  "name": "Отточенные рефлексы",
+  "html": "Вы производите неизгладимое впечатление на своих товарищей по команде, что делает их особенно искусными в выполнении ваших приказов. Когда вы используете свою способность <i>Отработанные реакции</i>, вы можете предоставить дополнительное ответное действие двум союзникам вместо одного.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7816",
-  "source": "Battlecry! pg. 33",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/drilled%20reflexes",
+  "source": "Боевой клич!"
  },
  "feat-7817": {
-  "name": "Standard-Bearer's Sacrifice",
-  "html": "<p>Seeing an enemy take aim at your ally, you bravely flourish your banner to redirect their attention to you. The triggering  opponent must attempt a Will save against your class DC. <b>Success</b> The opponent completes its attack against your ally. <b>Failure</b> The opponent targets you with the triggering  attack instead. <b>Critical Failure</b> As failure, and you gain a +2 circumstance bonus to your AC against the triggering attack.</p>",
+  "name": "Жертва знаменосца",
+  "html": "Увидев, что враг прицелился в вашего союзника, вы храбро размахиваете знаменем, чтобы перенаправить его внимание на себя. Спровоцировавший противник должен совершить испытание Воли против вашей классовой СЛ.<br>\n<b>Успех:</b> противник завершает свою атаку против вашего союзника.<br>\n<b>Провал:</b> противник вместо этого нацеливает спровоцировавшую атаку на вас.<br>\n<b>Критический провал:</b> как при провале, и вы получаете ситуативный бонус +2 к вашему КБ против спровоцировавшей атаки.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are holding or wielding your banner.",
-   "Trigger": "An opponent targets an ally with a ranged attack, you are observing both of them, and you are also in range of the attack."
+   "Условие": "противник нацеливает дистанционную атаку на союзника, вы видите их обоих и также находитесь в пределах досягаемости атаки",
+   "Требования": "вы держите или используете своё знамя"
   },
   "traits": [
    {
-    "slug": "brandish",
-    "name": "Brandish"
+    "slug": "visual",
+    "name": "Зрение"
    },
    {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Манипуляция"
    },
    {
-    "slug": "visual",
-    "name": "Visual"
+    "slug": "brandish",
+    "name": "Размахивание"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7817",
-  "source": "Battlecry! pg. 33",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/standard-bearer's%20sacrifice",
+  "source": "Боевой клич!"
  },
  "feat-7818": {
-  "name": "Targeting Strike",
-  "html": "<p>Your attack creates an opening in your target's defenses for your allies to capitalize on. When you successfully damage an  opponent with either Guiding Shot or Set-Up Strike, the next creature other than you to attack the same target before the  start of your next turn deals an amount of additional precision damage equal to your Intelligence modifier.</p>",
-  "prereqText": "Guiding Shot or Set-up Strike",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=7799\">Guiding Shot</a> or <a href=\"https://2e.aonprd.com/Feats.aspx?ID=7801\">Set-up Strike</a>",
+  "name": "Прицельный удар",
+  "html": "Ваша атака создаёт брешь в защите цели, которой могут воспользоваться союзники. Когда вы успешно наносите урон противнику с помощью <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7799\" href=\"https://pf2.ru/feats/guiding shot\">Направляющий выстрел</a> или <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7801\" href=\"https://pf2.ru/feats/set-up strike\">Отвлекающий удар</a>, следующее существо, кроме вас, которое атакует ту же цель до начала вашего следующего хода, наносит дополнительный урон за точность, равный вашему модификатору Интеллекта.",
+  "prereqText": "Направляющий выстрел или Отвлекающий удар",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7799\" href=\"https://pf2.ru/feats/guiding shot\">Направляющий выстрел</a> или <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7801\" href=\"https://pf2.ru/feats/set-up strike\">Отвлекающий удар</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7818",
-  "source": "Battlecry! pg. 33",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/targeting%20strike",
+  "source": "Боевой клич!"
  },
  "feat-7819": {
-  "name": "Fortunate Blow",
-  "html": "<p>You set an enemy up for a devastating follow-through from your allies. When you successfully damage an opponent with either Guiding Shot or Set-Up Strike, the next creature other than you to attack the same target before the start of your next turn rolls twice on their attack roll and takes the higher result.</p>",
-  "prereqText": "Guiding Shot or Set-up Strike",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=7799\">Guiding Shot</a> or <a href=\"https://2e.aonprd.com/Feats.aspx?ID=7801\">Set-up Strike</a>",
+  "name": "Удачный удар",
+  "html": "Вы создаёте для врага возможность для сокрушительного добивающего удара от ваших союзников. Когда вы успешно наносите урон противнику с помощью <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7799\" href=\"https://pf2.ru/feats/guiding shot\">Направляющий выстрел</a> или <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7801\" href=\"https://pf2.ru/feats/set-up strike\">Отвлекающий удар</a>, следующее существо, кроме вас, которое атакует ту же цель до начала вашего следующего хода, дважды бросает проверку атаки и использует лучший результат.",
+  "prereqText": "Направляющий выстрел или Отвлекающий удар",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7799\" href=\"https://pf2.ru/feats/guiding shot\">Направляющий выстрел</a> или <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7801\" href=\"https://pf2.ru/feats/set-up strike\">Отвлекающий удар</a>",
   "fields": {},
   "traits": [
    {
     "slug": "fortune",
-    "name": "Fortune"
+    "name": "Удача"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7819",
-  "source": "Battlecry! pg. 33",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/fortunate%20blow",
+  "source": "Боевой клич!"
  },
  "feat-7820": {
-  "name": "Perfected Evaluations",
-  "html": "<p>You instantly assess the strengths and weaknesses of the enemy forces. When you use <a href=\"https://2e.aonprd.com/Feats.aspx?ID=7800\">Rapid Assessment</a>, you can attempt up to six <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2367\">Recall Knowledge</a> checks against enemies you are observing.</p>",
-  "prereqText": "Unrivaled Analysis",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=7814\">Unrivaled Analysis</a>",
+  "name": "Безупречная оценка",
+  "html": "Вы мгновенно оцениваете сильные и слабые стороны вражеских сил. Когда вы используете <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7800\" href=\"https://pf2.ru/feats/rapid assessment\">Быструю оценку</a>, вы можете совершить до шести проверок <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2367\" href=\"https://pf2.ru/actions/recall knowledge\">Вспомнить информацию</a> против врагов, которых вы видите.",
+  "prereqText": "Непревзойденный анализ",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7814\" href=\"https://pf2.ru/feats/unrivaled analysis\">Непревзойденный анализ</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7820",
-  "source": "Battlecry! pg. 34",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/perfected%20evaluations",
+  "source": "Боевой клич!"
  },
  "feat-4972": {
   "name": "Рефлекторное вмешательство",
@@ -867,194 +812,189 @@
   "fields": {
    "Условие": "противник рядом с вами начинает ответное действие"
   },
-  "traits": [],
+  "traits": [
+   {
+    "slug": "rogue",
+    "name": "Плут"
+   }
+  ],
   "url": "https://pf2.ru/feats/reactive%20interference",
   "source": "Основная книга игрока"
  },
  "feat-7821": {
-  "name": "Contact with the Enemy",
-  "html": "<p>You know that even the best-laid plans rarely survive contact with the enemy, and you have prepared your allies to adapt with a wide array of contingencies. When you use Adaptive Stratagem, you can replace any master tactics or legendary tactics you have prepared with any other tactics in your folio.</p>",
-  "prereqText": "Adaptive Stratagem",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=7797\">Adaptive Stratagem</a>",
+  "name": "Контакт с противником",
+  "html": "Вы знаете, что даже самые лучшие планы редко переживают контакт с противником, и вы подготовили союзников к адаптации с помощью широкого спектра запасных вариантов. Когда вы используете <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7797\" href=\"https://pf2.ru/feats/adaptive stratagem\">Гибкая стратагема</a>, вы можете заменить любые подготовленные вами мастерские или легендарные тактики на любые другие тактики из вашего фолианта.",
+  "prereqText": "Гибкая стратагема",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7797\" href=\"https://pf2.ru/feats/adaptive stratagem\">Гибкая стратагема</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7821",
-  "source": "Battlecry! pg. 34",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/contact%20with%20the%20enemy",
+  "source": "Боевой клич!"
  },
  "feat-7822": {
-  "name": "Desperate Resuscitation",
-  "html": "<p>You can use your training in combat medicine to revive the recently deceased. Attempt a DC 40 <a href=\"https://2e.aonprd.com/Skills.aspx?ID=42\">Medicine</a> check to revive a dead creature that has been dead for no more than 3 rounds. If you succeed, the target returns to life with the effects of raise dead, except it still has the <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=99\">wounded</a> condition it had before dying, increased by 1 (or wounded 1 if it wasn't wounded before dying). Whether you succeed or fail, the target is temporarily immune to Desperate Resuscitation for 1 day.</p>",
-  "prereqText": "Officer's Medical Training; Master in Medicine",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=7795\">Officer's Medical Training</a>; Master in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=42\">Medicine</a>",
+  "name": "Отчаянная реанимация",
+  "html": "Вы можете использовать свою подготовку в боевой медицине, чтобы оживить недавно умершего. Попытайтесь совершить проверку Медицины со СЛ 40, чтобы оживить мёртвое существо, которое мертво не более 3 раундов. В случае успеха цель возвращается к жизни с эффектами <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1645\" href=\"https://pf2.ru/spells/raise dead\">возвращение к жизни</a>, за исключением того, что она всё ещё имеет состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/99\" href=\"https://pf2.ru/conditions/wounded\">ранен</a> которое у неё было перед смертью, увеличивается на 1 (или ранен 1, если она не была ранена перед смертью). Независимо от того, преуспели вы или потерпели неудачу, цель получает временный иммунитет к Отчаянной реанимации на 1 день.",
+  "prereqText": "Медицинская подготовка офицера; Мастерская Медицина",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7795\" href=\"https://pf2.ru/feats/officer's medical training\">Медицинская подготовка офицера</a>; Мастерская Медицина",
   "fields": {
-   "Requirements": "You are holding a <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2727\">healer's toolkit</a> or are wearing one and have a free hand; the target's body is mostly intact; the target was not killed by a death effect."
+   "Требования": "вы держите <span class=\"rhombus-wrap\">"
   },
   "traits": [
    {
     "slug": "healing",
-    "name": "Healing"
+    "name": "Исцеление"
    },
    {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Манипуляция"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7822",
-  "source": "Battlecry! pg. 34",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/desperate%20resuscitation",
+  "source": "Боевой клич!"
  },
  "feat-7823": {
-  "name": "Quickening Banner",
-  "html": "<p>The sight of your banner urges your allies to strike now. Each ally within the aura of your commander's banner is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=89\">quickened</a>  for 1 round and can use this extra action to Strike or Stride.</p>",
+  "name": "Ускоряющее знамя",
+  "html": "Вид вашего знамени побуждает союзников атаковать немедленно. Каждый союзник в пределах <a class=\"item-link quicklink link--popup item-link--monsterability\" data-key=\"monsterability/53\" href=\"https://pf2.ru/monsterabilities/aura\">ауры</a> вашего знамени получает состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/89\" href=\"https://pf2.ru/conditions/quickened\">ускорен</a> на 1 раунд и может использовать это дополнительное действие для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удара</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2305\" href=\"https://pf2.ru/actions/stride\">Перемещения</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Frequency": "once per 10 minutes"
+   "Частота": "1 в 10 минут"
   },
   "traits": [
    {
-    "slug": "brandish",
-    "name": "Brandish"
+    "slug": "visual",
+    "name": "Зрение"
    },
    {
-    "slug": "visual",
-    "name": "Visual"
+    "slug": "brandish",
+    "name": "Размахивание"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7823",
-  "source": "Battlecry! pg. 34",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/quickening%20banner",
+  "source": "Боевой клич!"
  },
  "feat-7824": {
-  "name": "Confusing Commands",
-  "html": "<p>You shout out bewildering but authoritative commands while imitating the voices, linguistic quirks, and speech patterns of your opponents. Each enemy within the aura of your commander's banner must succeed at a Will save against your class DC or  become <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=63\">confused</a> for 1 round (2 rounds on a critical failure). Targets who succeed at their saving throw are temporarily immune to Confusing Commands for 1 day.</p>",
-  "prereqText": "Deceptive Tactics",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=7794\">Deceptive Tactics</a>",
+  "name": "Запутывающие приказы",
+  "html": "Вы выкрикиваете сбивающие с толку, но авторитетные команды, имитируя голоса, лингвистические и речевые особенности ваших противников. Каждый враг в пределах <a class=\"item-link quicklink link--popup item-link--monsterability\" data-key=\"monsterability/53\" href=\"https://pf2.ru/monsterabilities/aura\">ауры</a> вашего знамени должен преуспеть в испытании Воли против вашей классовой СЛ, иначе получит состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/63\" href=\"https://pf2.ru/conditions/confused\">замешательство</a> на 1 раунд (на 2 раунда при критическом провале).<br>\nЦели, преуспевшие в испытании, получают временный иммунитет к Запутывающим приказам на 1 день.",
+  "prereqText": "Обманная тактика",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7794\" href=\"https://pf2.ru/feats/deceptive tactics\">Обманная тактика</a>",
   "fields": {},
   "traits": [
    {
-    "slug": "auditory",
-    "name": "Auditory"
+    "slug": "mental",
+    "name": "Ментальный"
    },
    {
-    "slug": "mental",
-    "name": "Mental"
+    "slug": "auditory",
+    "name": "Слух"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7824",
-  "source": "Battlecry! pg. 34",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/confusing%20commands",
+  "source": "Боевой клич!"
  },
  "feat-7825": {
-  "name": "Peerless Mascot Companion",
-  "html": "<p>As veterans of countless battles, you and your companion share an indomitable strength. The companion you gained with  <a href=\"https://2e.aonprd.com/Feats.aspx?ID=7793\">Commander's Companion</a> is now a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2120\">specialized animal companion</a>. You can select one of the usual specializations or the peerless mascot specialization. A commander's companion with the peerless mascot specialization gains the following benefits. <ul><li>It gains a 30-foot aura that grants the same benefits as your banner, effectively acting as a second banner. If you  have your actual banner affixed to your companion, the aura is a single 60-foot aura (this includes the increased aura benefit from <a href=\"https://2e.aonprd.com/Feats.aspx?ID=7808\">Battle-Tested Companion</a>). If you later gain the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=7829\">Glorious Banner</a> feat, your banner has a 100-foot aura while it is affixed to your peerless mascot companion.  </li><li>It gains the beast trait.  </li><li>Its Intelligence modifier increases by 2 and its Wisdom modifier increases by 1.  </li><li>It is an expert in Warfare Lore.  It can speak one language that you also speak (chosen at the time you gain this feat).  </li><li>Its maximum Hit Points increase by 20, increasing to 25 at 18th level, and 30 at 20th level. </li><li> Its mastery of all kinds of battlefields grants it a climb Speed and swim Speed equal to its land Speed; if it already had a Speed that was greater than its land Speed, then it has a climb Speed, swim Speed, and land Speed that are all equal to the highest Speed it has.</li></ul></p>",
-  "prereqText": "Battle-Hardened Companion",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=7815\">Battle-Hardened Companion</a>",
+  "name": "Непревзойдённый спутник-талисман",
+  "html": "Как ветераны бесчисленных битв, вы и ваш спутник разделяете несокрушимую силу. Спутник, полученный вами с помощью черты <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7793\" href=\"https://pf2.ru/feats/commander's companion\">Спутник командующего</a> теперь становится специализированным верным зверем. Вы можете выбрать одну из обычных специализаций либо специализацию непревзойдённого талисмана. Спутники со специализацией <i>непревзойдённого талисмана</i> получают следующие преимущества.\n<ul>\n<li>\nОн получает ауру 30 футов, которая даёт те же преимущества, что и ваше знамя, фактически действуя как второе знамя. Если ваше настоящее знамя прикреплено к вашему спутнику, аура представляет собой единую ауру 60 футов (это включает увеличенный бонус ауры от черты <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7808\" href=\"https://pf2.ru/feats/battle-tested companion\">Испытанный спутник</a>). Если позже вы получите черту <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7829\" href=\"https://pf2.ru/feats/glorious banner\">Величественное знамя</a>, ваше знамя имеет ауру 100 футов, пока оно прикреплено к вашему спутнику-талисману. </li>\n<li>\nОн получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/547\" href=\"https://pf2.ru/traits/beast\">зверь</a>. </li>\n<li>\nМодификатор Интеллекта спутника увеличивается на 2, модификатор Мудрости — на 1. </li>\n<li>\nОн становится экспертом в Знании (военное дело). Он может говорить на одном языке, на котором говорите и вы (выбирается в момент получения этой черты). </li>\n<li>\nМаксимальное значение ПЗ скакуна увеличивается на 20, на 18 уровне до 25, на 20 уровне до 30. </li>\n<li>\n Его мастерство на всех видах полей битв даёт ему скорость лазания и скорость плавания, равные его скорости передвижения по земле; если у него уже была скорость, превышающая его скорость по земле, то он имеет скорость лазания, скорость плавания и скорость по земле, все равные его самой высокой скорости.</li>\n</ul>",
+  "prereqText": "Закалённый спутник",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7815\" href=\"https://pf2.ru/feats/battle-hardened companion\">Закалённый спутник</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7825",
-  "source": "Battlecry! pg. 35",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/peerless%20mascot%20companion",
+  "source": "Боевой клич!"
  },
  "feat-7826": {
-  "name": "Demand Surrender",
-  "html": "<p>Confident in your victory, you command your opponent's  surrender. Choose one opponent you are observing. You command  that opponent to surrender in a strong voice. They must attempt a  Will save against your class DC, with the following results. <b>Critical Success</b> The creature is unaffected. <b>Success</b> The creature cannot take any hostile actions that include you as a target for 1 round. <b>Failure</b> As success, and the target is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=74\">fleeing</a> for 1 round. <b>Critical Failure</b> The creature drops any weapons or items it is holding, lies <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=88\">prone</a> on the ground, and does not take any hostile actions against you or your allies for 1 minute, or until you or one of your allies attacks it.</p>",
+  "name": "Требование капитуляции",
+  "html": "Уверенные в своей победе, вы приказываете противнику сдаться. Выберите одного противника, которого видите. Вы громким голосом приказываете этому противнику сдаться. Он должен совершить испытание Воли против вашей классовой СЛ со следующими результатами. <br>\n<b>Критический успех:</b> существо избегает эффекта.<br>\n<b>Успех:</b> существо не может совершать <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2251\" href=\"https://pf2.ru/rules/hostile actions?rule=2251\">враждебные действия</a>, которые включают вас в качестве цели, в течение 1 раунда.<br>\n<b>Провал:</b> как при успехе, и цель в падает в <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/74\" href=\"https://pf2.ru/conditions/fleeing\">панику</a> на 1 раунд.<br>\n<b>Критический провал:</b> существо роняет все оружие и предметы, которые держит, ложится <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/88\" href=\"https://pf2.ru/conditions/prone\">распластанным</a> на землю и не совершает <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2251\" href=\"https://pf2.ru/rules/hostile actions?rule=2251\">враждебных действий</a> против вас или ваших союзников в течение 1 минуты или пока вы или один из ваших союзников не атакует его.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You and your allies currently outnumber enemies on the battlefield, and you or an ally has either <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=90\">restrained</a> an opponent or reduced an opponent to 0 Hit Points since the start of your last turn."
+   "Требования": "вы и ваши союзники в настоящее время превосходите врагов на поле боя, и вы или союзник либо <span class=\"rhombus-wrap\">"
   },
   "traits": [
    {
+    "slug": "mental",
+    "name": "Ментальный"
+   },
+   {
     "slug": "auditory",
-    "name": "Auditory"
+    "name": "Слух"
    },
    {
     "slug": "incapacitation",
-    "name": "Incapacitation"
-   },
-   {
-    "slug": "mental",
-    "name": "Mental"
+    "name": "Устранение"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7826",
-  "source": "Battlecry! pg. 35",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/demand%20surrender",
+  "source": "Боевой клич!"
  },
  "feat-7827": {
-  "name": "Mercenary Reversal",
-  "html": "<p>Even though the fight seems to be surging against you and your compatriots, you know that a key ally can always turn the tide. Choose a target you are currently observing. You assail it with a list of reasons why it should join you and why its defeat if it does not is surely inevitable. The target attempts a Will save against your class DC with the following results. <b>Critical Success</b> The target is uninterested in joining you and is temporarily immune to further uses of this ability for 24 hours. <b>Success</b> The target is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=93\">stunned</a> 1 as it is forced to consider the merits of your offer. <b>Failure</b> The target swaps sides and joins you for the duration of the battle. It gains the <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=64\">controlled</a> condition, but it can attempt a Will save whenever it takes damage or whenever you direct it to take an action that goes against  its nature. On a success, the effect ends and it rejoins its  former allies. <b>Critical Failure</b> As a failure, but the target is so impressed by your leadership that it thanks you for the privilege of fighting alongside you; if it is still alive at the end of combat, it turns over any coins, wealth or other monetary possessions it has as tribute.</p>",
+  "name": "Переманивание наёмника",
+  "html": "Даже когда битва, кажется, оборачивается против вас и ваших товарищей, вы знаете, что ключевой союзник всегда может переломить ход событий. Выберите цель, которою вы видите. Вы обрушиваете на неё список причин, почему она должна присоединиться к вам и почему её поражение в противном случае неизбежно. Цель совершает испытание Воли против вашей классовой СЛ со следующими результатами. <br>\n<b>Критический успех:</b> цель не заинтересована в присоединении к вам и получает временный иммунитет к дальнейшему использованию этой способности на 24 часа.<br>\n<b>Успех:</b> цель получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/93\" href=\"https://pf2.ru/conditions/stunned\">шок 1</a>, так как вынуждена обдумывать достоинства вашего предложения.<br>\n<b>Провал:</b> цель переходит на вашу сторону и присоединяется к вам на время битвы. Она получает состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/64\" href=\"https://pf2.ru/conditions/controlled\">контролируемое</a>, но может совершить испытание Воли каждый раз, когда получает урон или когда вы приказываете ей совершить действие, противоречащее её природе. В случае успеха эффект оканчивается, и она воссоединяется со своими бывшими союзниками.<br>\n<b>Критический провал:</b> как при провале, но цель настолько впечатлёна вашим лидерством, что благодарит вас за честь сражаться рядом с вами; если она всё ещё жива в конце боя, она передаёт вам все свои монеты, богатства и другие денежные ценности в качестве дани.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You and your allies are currently outnumbered by enemies on the battlefield."
+   "Требования": "вы и ваши союзники в настоящее время уступаете врагам в численности на поле боя"
   },
   "traits": [
    {
-    "slug": "auditory",
-    "name": "Auditory"
-   },
-   {
     "slug": "concentrate",
-    "name": "Concentrate"
-   },
-   {
-    "slug": "incapacitation",
-    "name": "Incapacitation"
+    "name": "Концентрация"
    },
    {
     "slug": "mental",
-    "name": "Mental"
+    "name": "Ментальный"
+   },
+   {
+    "slug": "auditory",
+    "name": "Слух"
+   },
+   {
+    "slug": "incapacitation",
+    "name": "Устранение"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7827",
-  "source": "Battlecry! pg. 35",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/mercenary%20reversal",
+  "source": "Боевой клич!"
  },
  "feat-7828": {
-  "name": "Practiced Reflexes",
-  "html": "<p>You snap out a quick series of signals or commands that urge your allies to act with alacrity. When you use your drilled reactions ability, you can give an extra reaction to up to four allies.</p>",
-  "prereqText": "Drilled Reflexes",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=7816\">Drilled Reflexes</a>",
+  "name": "Отработанные рефлексы",
+  "html": "Вы быстро подаёте серию сигналов или команд, которые побуждают союзников действовать с проворством. Когда вы используете свою способность <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7816\" href=\"https://pf2.ru/feats/drilled reflexes\">Отточенные рефлексы</a>, вы можете предоставить дополнительное ответное действие до четырём союзникам.",
+  "prereqText": "Отточенные рефлексы",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7816\" href=\"https://pf2.ru/feats/drilled reflexes\">Отточенные рефлексы</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7828",
-  "source": "Battlecry! pg. 35",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/practiced%20reflexes",
+  "source": "Боевой клич!"
  },
  "feat-7829": {
-  "name": "Glorious Banner",
-  "html": "<p>Your banner is an awesome sight to behold. Your commander's banner now affects a 60-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2387\">emanation</a> (or an 80-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2385\">burst</a> if you are using Plant Banner); the status bonus to Will saves and DCs against <a href=\"https://2e.aonprd.com/Traits.aspx?ID=598\">fear</a> effects granted to your allies increases  to +2; and you and affected allies gain a +1 status bonus to AC, Fortitude saves, and Reflex saves. Enemies within the aura of your commander's banner take a –2 status penalty to Will saves as long as they can see your banner.</p>",
+  "name": "Величественное знамя",
+  "html": "<a class=\"item-link quicklink link--popup item-link--monsterability\" data-key=\"monsterability/53\" href=\"https://pf2.ru/monsterabilities/aura\">Аура</a> вашего знамени командора теперь действует в <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2387\" href=\"https://pf2.ru/rules/emanation?rule=2387\">эманации</a> 60 футов (или во <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2385\" href=\"https://pf2.ru/rules/burst?rule=2385\">взрыве</a> 80 футов, если вы используете <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7796\" href=\"https://pf2.ru/feats/plant banner\">Установить знамя</a>); бонус состояния к испытаниям Воли и СЛ против эффектов <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/598\" href=\"https://pf2.ru/traits/fear\">ужаса</a>, предоставляемый вашим союзникам, увеличивается до +2; и вы и затронутые союзники получаете бонус состояния +1 к КБ, испытаниям Стойкости и испытаниям Реакции. Враги в пределах ауры вашего знамени командора получают штраф состояния –2 к испытаниям Воли, пока могут видеть ваше знамя.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7829",
-  "source": "Battlecry! pg. 35",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/glorious%20banner",
+  "source": "Боевой клич!"
  },
  "feat-7830": {
-  "name": "Pennant of Victory",
-  "html": "<p>You wave your banner in victory, signaling to your allies that the fight is won. You and all allies within the aura of your  commander's banner gain a +4 status bonus to attack and damage rolls, a +10-foot status bonus to all your Speeds, and  40 <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2321\">temporary Hit Points</a>. These benefits last until the start of your next turn.</p>",
+  "name": "Стяг победы",
+  "html": "Вы размахиваете своим знаменем в знак победы, сигнализируя союзникам, что битва выиграна. Вы и все союзники в пределах <a class=\"item-link quicklink link--popup item-link--monsterability\" data-key=\"monsterability/53\" href=\"https://pf2.ru/monsterabilities/aura\">ауры</a> знамени вашего командора получаете бонус состояния +4 к проверкам атаки и броскам урона, бонус состояния +10 футов ко всем вашим Скоростям и 40 <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2321\" href=\"https://pf2.ru/rules/temporary hit points?rule=2321\">временные ПЗ</a>. Эти преимущества действуют до начала вашего следующего хода.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Frequency": "once per 10 minutes"
+   "Частота": "1 в 10 минут"
   },
   "traits": [
    {
-    "slug": "brandish",
-    "name": "Brandish"
+    "slug": "visual",
+    "name": "Зрение"
    },
    {
-    "slug": "visual",
-    "name": "Visual"
+    "slug": "brandish",
+    "name": "Размахивание"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7830",
-  "source": "Battlecry! pg. 35",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/pennant%20of%20victory",
+  "source": "Боевой клич!"
  }
 };

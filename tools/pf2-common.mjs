@@ -56,7 +56,13 @@ export async function get(url, cacheFile) {
         try { return await fs.readFile(cacheFile, 'utf8'); } catch { /* нет в кеше */ }
     }
     for (let attempt = 0; attempt < 20; attempt++) {
-        const res = await request(url);
+        let res;
+        try { res = await request(url); } catch (e) {
+            // обрыв соединения, таймаут — повторяем через паузу
+            process.stdout.write(` [${e.code || e.message}, повтор через 10 с] `);
+            await sleep(10000);
+            continue;
+        }
         if (res.ok) {
             const text = res.text;
             if (cacheFile) {

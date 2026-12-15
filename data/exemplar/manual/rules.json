@@ -83,6 +83,28 @@
       }
     ]
   },
+  "pf2ru": {
+    "cards": [
+      "exemplarikon",
+      "exemplarepithet"
+    ],
+    "cardAlias": {
+      "Skin Hard As Horn": "skin-hard-as-iron"
+    },
+    "features": {
+      "Divine Spark and Ikons": "Божественная искра и иконы",
+      "Spark Transcendence": "Трансцендентность искры",
+      "Humble Strikes": "Смиренные удары",
+      "Root Epithet": "Изначальный эпитет",
+      "Dominion Epithet": "Властный эпитет",
+      "Sovereignty Epithet": "Суверенный эпитет",
+      "Spirit Striking": "Духовный удар",
+      "Unassailable Soul": "Неприступная душа",
+      "Divine Premonition": "Сакральное предчувствие",
+      "Mortality Reforged": "Перековка смертного тела",
+      "Deific Mastery": "Божественное мастерство"
+    }
+  },
   "themes": [
     "theme-spark",
     "theme-ikon",

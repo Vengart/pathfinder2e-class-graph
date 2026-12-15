@@ -47,6 +47,20 @@
       }
     ]
   },
+  "pf2ru": {
+    "cards": "commandertactic",
+    "features": {
+      "Commander's Banner": "Командорское знамя",
+      "Tactics": "Тактики",
+      "Drilled Reactions": "Отработанные реакции",
+      "Warfare Expertise": "Экспертное военное дело",
+      "Expert Tactician": "Эксперт тактики",
+      "Commanding Will": "Командорская воля",
+      "Battlefield Intuition": "Полевая интуиция",
+      "Master Tactician": "Мастер тактики",
+      "Legendary Tactician": "Легенда тактики"
+    }
+  },
   "themes": [
     "theme-banner",
     "theme-analysis",

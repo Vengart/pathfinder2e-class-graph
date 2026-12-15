@@ -182,6 +182,14 @@
   "fields": {},
   "traits": [
    {
+    "slug": "witch",
+    "name": "Ведьма"
+   },
+   {
+    "slug": "wizard",
+    "name": "Волшебник"
+   },
+   {
     "slug": "concentrate",
     "name": "Концентрация"
    },

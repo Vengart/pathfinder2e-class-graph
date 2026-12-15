@@ -2,241 +2,209 @@
 (window.CLASS_TEXT = window.CLASS_TEXT || {})["pf2ru"] = {
  "root": {
   "name": "Экземпляр",
-  "html": "A mortal touched by a divine spark that moves between their ikons. Ikons are chosen at 1st level (three, a fourth with Additional Ikon); epithets come at 3rd (root), 7th (dominion) and 15th level (sovereignty).<hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=65\">Spark Transcendence</a></h4><p>While your spark dwells within an ikon, you get that ikon's immanence effect continually. However, you can also Spark Transcendence in a mighty deed, channeling your divinity through the ikon—though when you Spark Transcendence, the force of the act temporarily casts your divine spark out of the ikon. Each ikon's transcendence action appears in its stat block, and the transcendence trait is described in the Key Terms sidebar.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=65\">Humble Strikes</a></h4><p>Even the most unassuming weapons can accomplish great deeds. When you are wielding a simple weapon, increase the damage die size of that weapon by one step.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=65\">Spirit Striking</a></h4><p>Your divine power can't be contained, escaping in flits and embers as you wreak violence. You deal 2 additional spirit damage with weapons and unarmed attacks in which you are an expert. This damage increases to 3 if you're a master, and 4 if you're legendary.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=65\">Unassailable Soul</a></h4><p>A firm knowledge of (or foolish pride in) yourself and your ability girds your mind against doubt and intrusion. Your proficiency rank for Will saves increases to master. When you roll a success at a Will save, you get a critical success instead.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=65\">Divine Premonition</a></h4><p>A sense of the flow of fate allows you to respond to danger with uncanny alacrity. Your proficiency rank for Reflex saves increases to expert.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=65\">Mortality Reforged</a></h4><p>Inner fire has burned away the frailty of a mortal body. Your proficiency rank for Fortitude saves increases to master. When you roll a success on a Fortitude save, you get a critical success instead.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=65\">Deific Mastery</a></h4><p>You have achieved full mastery over your divine spark as its power flows through your body and ikons. Your proficiency rank for your exemplar class DC increases to master.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=65",
-  "note": "Описание есть только в оригинале Archives of Nethys."
+  "html": "<h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/exemplar\">Трансцендентность искры</a></h4>Пока ваша искра находится внутри иконы, на вас постоянно воздействует эффект имманентности этой иконы. Однако, вы способны во вспышке могущества пробудить Трансцендентность искры, направляя свою божественность сквозь икону. После пробуждения сила трансцендентности изгоняет вашу божественную искру из иконы. Эффекты действия трансцендентности для каждой иконы перечислены в соответствующих описаниях. Описание дескриптора <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/842\" href=\"https://pf2.ru/traits/transcendence\">«трансцендентность»</a> содержится в разделе Ключевые понятия.\n<a class=\"anchor\" id=\"расширение-имманентности-и-трансцендентности\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/exemplar\">Смиренные удары</a></h4>Даже самое непритязательное оружие может вершить великие дела. Когда вы используете простое оружие, увеличьте размер кости урона этого оружия на одну категорию.\n<a class=\"anchor\" id=\"блок-щитом\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/exemplar\">Духовный удар</a></h4>Ваша божественная сила стала неудержимой, и теперь она прорывается наружу, принимая внешнюю форму исходящих от вас струек пламени и тлеющих искр, в то время, когда вы прибегаете к насилию. Ваши безоружные атаки и атаки оружием, в которых вы умелы на экспертном уровне, дополнительно наносят 2 урона духом. Дополнительный урон увеличивается до 3, если вы мастер, и до 4 при легендарном уровне умения.\n<a class=\"anchor\" id=\"неприступная-душа\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/exemplar\">Неприступная душа</a></h4>Твёрдое знание (или глупая гордость) себя и своих способностей ограждает ваш разум от сомнений и вторжений в него. Ваш уровень умения в испытаниях Воли повышается до мастерского. Когда вы получаете успех в испытании Воли, он считается для вас критическим успехом.\n<a class=\"anchor\" id=\"сакральное-предчувствие\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/exemplar\">Сакральное предчувствие</a></h4>Способность чувствовать потоки судьбы позволяет вам реагировать на опасность с необычайной быстротой. Ваш уровень умения в испытаниях Реакции повышается до экспертного.\n<a class=\"anchor\" id=\"эксперт-в-божественности\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/exemplar\">Перековка смертного тела</a></h4>Внутренний огонь сжёг хрупкость вашего смертного тела. Ваш уровень умения в испытаниях Стойкости повышается до мастерского. Когда вы получаете успех в испытании Стойкости, он считается для вас критическим успехом.\n<a class=\"anchor\" id=\"суверенный-эпитет\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/exemplar\">Божественное мастерство</a></h4>Вы достигли полного мастерства в использовании сил своей божественной искры. Ваш уровень умения в классовой СЛ экземплара повышается до мастерского.\n<a class=\"anchor\" id=\"мастер-внимания\">\n</a>",
+  "url": "https://2e.aonprd.com/Classes.aspx?ID=65"
  },
  "group-ikon": {
   "name": "Иконы",
-  "html": "<p>Within your soul is a tiny spark of divine power that belongs not to a deity, but is something you've claimed all your own. You can focus this divine power through special items known as ikons. Ikons are items or bodily features intrinsically linked to you—sacred vessels forged from your divinity that are capable of conducting its power. Select three <a href=\"https://2e.aonprd.com/Ikons.aspx\">ikons</a>.</p><p>By placing your divine spark into one of your ikons, you empower that ikon to accomplish deeds beyond what it could in mortal hands. Each ikon has both a passive immanence effect and an active transcendence effect. Both of these effects require your divine spark to be in the item. You can place your spark into an ikon by using the Shift Immanence action.</p><p>While your spark dwells within an ikon, you get that ikon's immanence effect continually. However, you can also Spark Transcendence in a mighty deed, channeling your divinity through the ikon—though when you Spark Transcendence, the force of the act temporarily casts your divine spark out of the ikon. Each ikon's transcendence action appears in its stat block, and the transcendence trait is described in the Key Terms sidebar.</p><p>Each ikon has one immanence and one transcendence ability when acquired, but you can imbue your ikons with additional abilities through higher-level exemplar class features and feats. These abilities have the ikon trait.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=65"
+  "html": "Внутри вашей души есть крошечная искра сакральной силы, которая не принадлежит какому-либо божеству, и является чем-то, что вы воспринимаете как часть своего \"Я\". Вы можете сосредоточить эту сакральную силу с помощью специальных предметов, называемых иконами. Иконы — это предметы или телесные особенности, неразрывно связанные с вами — священные сосуды, выкованные из самой сущности вашей божественности, способные проводить её силу. Выберите три иконы из соответствующего списка.\n<br>\nПомещая свою божественную искру в одну из ваших икон, вы наделяете эту икону возможностью совершать деяния, выходящие за рамки того, что она могла бы совершить в руках смертных. Каждая икона имеет как пассивный эффект имманентности, так и активный эффект трансцендентности. Оба эти эффекта требуют, чтобы ваша божественная искра находилась в предмете. Вы можете поместить свою искру в икону, используя действие Сдвиг имманентности.\n<p><strong>Иконы</strong></p>\nБудучи экземпларом вы выбираете три иконы на первом уровне. Как правило, вам следует выбрать одну оружейную икону. Телесные иконы связаны с физическими особенностями вашего тела и поэтому не могут быть украдены, разоружены, рассеяны или иным образом отняты. Оружейные и носимые иконы привязаны к предметам силы. Когда вы выбираете одну из них, то получаете немагический предмет 0 уровня, который соответствует вашим пожеланиям и описанию выбранной иконы. Судьба обязательно сведёт вас с этими предметами. Например, в своём путешествии вы можете встретить воткнутое в дерево копьё, которое никому не под силу извлечь кроме вас, или вы можете проснуться, держа в руках блестящий пояс, который видели во сне. <br>\nВаши иконы могут быть дополнены начертанными рунами, улучшены или иным образом изменены по тем же правилам, что и предметы их типа. На телесной или носимой иконе могут быть начертаны руны, эффекты которых будут применяться к вашим безоружным атакам, как если бы это были повязки могучих ударов. Однако только одна из ваших икон может иметь подобного типа руны, и ни одна икона не может содержать руны доспехов и оружия одновременно.\nЕсли вы получаете новый предмет, который можно использовать в качестве иконы, вы можете сделать его новой иконой взамен старой, потратив 1 день свободного времени, насыщая новый предмет своей божественной энергией. Вы можете использовать этот процесс, чтобы превратить существующий магический предмет, например, <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/3069\" href=\"https://pf2.ru/equipment/cloak of illusions\">плащ иллюзий</a> или <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2870\" href=\"https://pf2.ru/equipment/searing blade\">пылающий клинок</a>, в свою икону. Если предмет ещё не был сакральным, он становится таковым на время, пока является вашей иконой. Его дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/534\" href=\"https://pf2.ru/traits/arcane\">«мистический»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/662\" href=\"https://pf2.ru/traits/occult\">«оккультный»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/676\" href=\"https://pf2.ru/traits/primal\">«первобытный»</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/644\" href=\"https://pf2.ru/traits/magical\">«магический»</a> заменяется дескриптором «сакральный». <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/3230\" href=\"https://pf2.ru/rules/artifacts?rule=3230\">Артефакты</a>, <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/3235\" href=\"https://pf2.ru/rules/intelligent items?rule=3235\">разумные предметы</a> и другие подобные могущественные предметы могут сопротивляться вашим попыткам наделить их вашей божественностью с непредсказуемыми результатами, определяемыми ведущим.\n<a class=\"anchor\" id=\"трансцендентность-искры\">\n</a>",
+  "url": "https://pf2.ru/classes/exemplar"
  },
  "ikon-bands-of-imprisonment": {
-  "name": "Bands Of Imprisonment",
-  "html": "<p>These weighted bands don’t enhance your power—rather, they keep your strength in check, honing your discipline.</p><p><b>Immanence</b> The <i>bands of imprisonment tighten</i>, keeping your mind sharp. You gain a +1 status bonus to Will saving throws and <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2318\">resistance</a> to <a href=\"https://2e.aonprd.com/Traits.aspx?ID=647\">mental</a> damage equal to half your level.</p><p><b>Transcendence</b> <span class=\"action-icon\">2</span> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=842\">Transcendence</a>)Break Free;     <b>Effect</b> You can attempt to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2296\">Escape</a> with a +2 status bonus on your check, then <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2305\">Stride</a> up to twice your Speed in a straight line, and finally make a melee Strike. If you don’t need to Escape or you can’t move or choose not to, you still take the other actions listed.</p>",
-  "url": "https://2e.aonprd.com/Ikons.aspx?ID=1",
-  "source": "War of Immortals",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Ленты заточения",
+  "html": "<b>Использование:</b> носимые браслеты, наручи или венец (чаще всего — повязка).\n<hr>\nЭти утяжелители не увеличивают вашу силу — скорее, контролируют её, оттачивая вашу дисциплину.\n<h2 class=\"h2-header\">Имманентность</h2>\n<i>Ленты заточения</i> затягиваются на теле, поддерживая остроту вашего ума. Вы получаете бонус состояния +1 к испытаниям Воли и <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2318\" href=\"https://pf2.ru/rules/resistance?rule=2318\">устойчивость</a> к <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/647\" href=\"https://pf2.ru/traits/mental\">ментальному</a> урону, равную половине вашего уровня.\n<h2 class=\"h2-header\">Трансцендентность</h2>\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-3009-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-3009-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-3009-level-ru\"></span>\n    </div>\n    <div id=\"action-3009-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-3009-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-3009-text-ru\"> loading...</div>\n</div>\n</div>",
+  "url": "https://pf2.ruhttps://pf2.ru/exemplarikons/bands%20of%20imprisonment",
+  "source": "War of Immortals"
  },
  "ikon-barrows-edge": {
-  "name": "Barrow's Edge",
-  "html": "<p>This blade subtly rattles in its scabbard, as if it wants to be unsheathed so it can consume violence.</p><p><b>Immanence</b> The <i>barrow’s edge</i> deals 1 additional <a href=\"https://2e.aonprd.com/Traits.aspx?ID=737\">spirit</a> damage per weapon damage die to a creature it Strikes. If the creature is below half its maximum Hit Points, the weapon deals 3 additional spirit damage per weapon damage dice instead. <i>Barrow’s edge</i> rattles more strongly when an enemy below half its maximum Hit Points is within the weapon’s reach to let you know a foe is verging closer to death.</p><p><b>Transcendence</b> <span class=\"action-icon\">1</span> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=623\">Healing</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=842\">Transcendence</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=509\">Vitality</a>)Drink of my Foes;    <b>Requirements</b> Your last action was a successful Strike with the <i>barrow’s edge</i>; <b>Effect</b> Your blade glows as it absorbs your foe’s vitality. You regain Hit Points equal to half the damage dealt.</p>",
-  "url": "https://2e.aonprd.com/Ikons.aspx?ID=2",
-  "source": "War of Immortals",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Могильное лезвие",
+  "html": "<b>Использование:</b> оружие ближнего боя, наносящее режущий или колющий урон.\n<hr>\nЛезвие этого оружия издаёт тихий звон, будучи вложенным в ножны, словно давая понять, что оно жаждет высвободиться, дабы вершить насилие.\n<h2 class=\"h2-header\">Имманентность</h2>\n<i>Могильное лезвие</i> дополнительно наносит 1 урона <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/737\" href=\"https://pf2.ru/traits/spirit\">духом</a> за каждую кость урона оружия существу, по которому им нанесён <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a>. Если у существа меньше половины от его максимального количества ПЗ, оружие вместо обычного эффекта дополнительно наносит ему 3 урона духом за каждую кость урона оружия. <i>Могильное лезвие</i> звенит сильнее, когда враг с малым количеством ПЗ находится в пределах досягаемости оружия, давая вам знать о его близости к смерти.\n<h2 class=\"h2-header\">Трансцендентность</h2>\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-3010-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-3010-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-3010-level-ru\"></span>\n    </div>\n    <div id=\"action-3010-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-3010-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-3010-text-ru\"> loading...</div>\n</div>\n</div>",
+  "url": "https://pf2.ruhttps://pf2.ru/exemplarikons/barrow&#39;s%20edge",
+  "source": "War of Immortals"
  },
  "ikon-eye-catching-spot": {
-  "name": "Eye-Catching Spot",
-  "html": "<p>A fetching beauty spot under an eye or a smile as warm as the sun distracts foes and captures hearts alike.</p><p><b>Immanence</b> Your beauty becomes supernaturally enhanced, distracting foes and imposing a –1 circumstance penalty to melee attack rolls against you.</p><p><b>Transcendence</b> <span class=\"action-icon\">2</span> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=561\">Concentrate</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=590\">Emotion</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=647\">Mental</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=842\">Transcendence</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=727\">Visual</a>)Captivating Charm;     <b>Effect</b> You focus your attention on a creature within 30 feet, overwhelming its senses. The creature must succeed at a Will save against your class DC or be <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=72\">fascinated</a> by you until the start of your next turn. The condition ends if you use a <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=80\">hostile</a> action against the target, but not if you use a hostile action against its allies.</p>",
-  "url": "https://2e.aonprd.com/Ikons.aspx?ID=4",
-  "source": "War of Immortals",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Привлекательная родинка",
+  "html": "<b>Источник:</b> <a class=\"item-link quicklink item-link--source\" data-key=\"source/232\" href=\"https://pf2.ru/sources/war of immortals\">Война бессмертных</a>.<br/>\n<b>Использование:</b> находится на лице.\n<hr/>\nПривлекательная родинка под глазом или тёплая, как солнце, улыбка отвлекают врагов и покоряют сердца.\n<h2 class=\"h2-header\">Имманентность</h2>\n<div class=\"item-traits--text\"><span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/647\" href=\"https://pf2.ru/traits/mental\" itemid=\"647\" itemtype=\"traits\">Ментальный</a></span>\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/727\" href=\"https://pf2.ru/traits/visual\" itemid=\"727\" itemtype=\"traits\">Зрение</a></span>\n</div>\nВаша красота становится сверхъестественной, отвлекая врагов и налагая ситуативный штраф -1 к проверкам атак ближнего боя против вас.\n<h2 class=\"h2-header\">Трансцендентность</h2>\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-3012-ru-item-box\">\n<div class=\"item-header\">\n<span class=\"item-header-name\" id=\"action-3012-name-ru\"></span>\n<span class=\"item-header-level\" id=\"action-3012-level-ru\"></span>\n</div>\n<div id=\"action-3012-is-not-translated\"></div>\n<div class=\"item-traits\" id=\"action-3012-traits-ru\"></div>\n<div class=\"item-box-in\" id=\"action-3012-text-ru\"> loading...</div>\n</div>\n</div>",
+  "url": "https://pf2.ruhttps://pf2.ru/exemplarikons/eye-catching%20spot",
+  "source": "War of Immortals"
  },
  "ikon-fetching-bangles": {
-  "name": "Fetching Bangles",
-  "html": "<p>These lovely armbands sparkle and gleam, reflecting your own incredible magnetism.</p><p><b>Immanence</b> Others find it hard to leave your captivating presence. An aura surrounds you in a 10-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2387\">emanation</a>. An enemy in the aura that attempts to move away from you must succeed at a Will save against your class DC or its <a href=\"https://2e.aonprd.com/Traits.aspx?ID=658\">move</a> action is disrupted.</p><p><b>Transcendence</b> <span class=\"action-icon\">1</span> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=647\">Mental</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=737\">Spirit</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=842\">Transcendence</a>)Embrace of Destiny;     <b>Effect</b> Choose an enemy within 20 feet of you. It must succeed at a Will save against your class DC or be pulled directly toward you into a square adjacent to you.</p>",
-  "url": "https://2e.aonprd.com/Ikons.aspx?ID=3",
-  "source": "War of Immortals",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Чарующие браслеты",
+  "html": "<b>Источник:</b> <a class=\"item-link quicklink item-link--source\" data-key=\"source/232\" href=\"https://pf2.ru/sources/war of immortals\">Война бессмертных</a>.<br/>\n<b>Использование:</b> носимые браслеты.\n<hr/>\nЭти очаровательные повязки сверкают и переливаются, отражая ваш невероятный магнетизм.\n<h2 class=\"h2-header\">Имманентность</h2>\n<div class=\"item-traits--text\"><span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/542\" href=\"https://pf2.ru/traits/aura\" itemid=\"542\" itemtype=\"traits\">Аура</a></span>\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/647\" href=\"https://pf2.ru/traits/mental\" itemid=\"647\" itemtype=\"traits\">Ментальный</a></span>\n</div>\nОкружающим сложно игнорировать ваше пленительное присутствие. Особая аура окружает вас в 10-футовой <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2387\" href=\"https://pf2.ru/rules/emanation?rule=2387\">эманации</a>. Враг, оказавшийся в ауре и пытающийся отдалиться от вас, должен преуспеть в испытании Воли против вашей классовой СЛ, иначе его действие с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/658\" href=\"https://pf2.ru/traits/move\">«движение»</a> будет прервано.\n<h2 class=\"h2-header\">Трансцендентность</h2>\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-3011-ru-item-box\">\n<div class=\"item-header\">\n<span class=\"item-header-name\" id=\"action-3011-name-ru\"></span>\n<span class=\"item-header-level\" id=\"action-3011-level-ru\"></span>\n</div>\n<div id=\"action-3011-is-not-translated\"></div>\n<div class=\"item-traits\" id=\"action-3011-traits-ru\"></div>\n<div class=\"item-box-in\" id=\"action-3011-text-ru\"> loading...</div>\n</div>\n</div>",
+  "url": "https://pf2.ruhttps://pf2.ru/exemplarikons/fetching%20bangles",
+  "source": "War of Immortals"
  },
  "ikon-gaze-sharp-as-steel": {
-  "name": "Gaze Sharp As Steel",
-  "html": "<p>Your eyes glint with an almost-tangible sharpness, letting you spot the tiniest swallow on the horizon or the swiftest arrow in flight.</p><p><b>Immanence</b> Your vision sharpens and allows you to sense an enemy’s attack almost as soon as it begins, granting you a +1 status bonus to <a href=\"https://2e.aonprd.com/Rules.aspx?ID=3303\">Perception</a> checks and a +2 status bonus to your AC against ranged attacks.</p><p><b>Transcendence</b> <span class=\"action-icon\">1</span> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=561\">Concentrate</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=674\">Prediction</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=842\">Transcendence</a>)A Moment Unending;     <b>Effect</b> You take in every movement around you, affording you unparalleled accuracy. Your next successful <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strike</a> against an enemy before the end of your next turn deals an additional 1d6 precision damage. This damage increases to 2d6 at 10th level and 3d6 at 18th level.</p>",
-  "url": "https://2e.aonprd.com/Ikons.aspx?ID=5",
-  "source": "War of Immortals",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Взор, острый, как сталь",
+  "html": "<b>Использование:</b> заложен в глазах.\n<hr>\nОстрота вашего взгляда столь велика, что кажется осязаемой. Вам не составляет труда заметить то, что едва уловимо для других, будь то самая маленькая ласточка на горизонте или самая быстролетящая стрела.\n<h2 class=\"h2-header\">Имманентность</h2>\nВаше зрение обостряется и позволяет вам заметить атаку противника практически сразу же после её начала, что даёт вам бонус состояния +1 к проверкам Внимания и бонус состояния +2 к вашему КБ против дистанционных атак.\n<h2 class=\"h2-header\">Трансцендентность</h2>\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-3013-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-3013-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-3013-level-ru\"></span>\n    </div>\n    <div id=\"action-3013-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-3013-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-3013-text-ru\"> loading...</div>\n</div>\n</div>",
+  "url": "https://pf2.ruhttps://pf2.ru/exemplarikons/gaze%20sharp%20as%20steel",
+  "source": "War of Immortals"
  },
  "ikon-gleaming-blade": {
-  "name": "Gleaming Blade",
-  "html": "<p>This blade glitters with such sharpness it seems to cut the very air in front of it.</p><p><b>Immanence</b> Strikes with the <i>gleaming blade</i> deal 2 additional <a href=\"https://2e.aonprd.com/Traits.aspx?ID=737\">spirit</a> damage per weapon damage die.</p><p><b>Transcendence</b> <span class=\"action-icon\">2</span> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=737\">Spirit</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=842\">Transcendence</a>)Flowing Spirit Strike;     <b>Effect</b> Make two Strikes with the gleaming blade, each against the same target and using your current multiple attack penalty. If the gleaming blade doesn’t have the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=526\">agile</a> trait, the second Strike takes a –2 penalty. If both attacks hit, you combine their damage, which is all dealt as spirit damage. You add any precision damage only once. Combine the damage from both Strikes and apply <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2312\">resistances and weaknesses</a> only once. This counts as two attacks when calculating your multiple attack penalty.</p>",
-  "url": "https://2e.aonprd.com/Ikons.aspx?ID=6",
-  "source": "War of Immortals",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Сияющий клинок",
+  "html": "<b>Использование:</b> оружие, относящееся к группе <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/15\" href=\"https://pf2.ru/weapongroups/sword\">Мечи</a> или <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/9\" href=\"https://pf2.ru/weapongroups/knife\">Ножи</a>, а также безоружные атаки ближнего боя, наносящие режущий урон.\n<hr>\nСияние этого клинка кажется столь острым, будто само способно прорезать путь перед клинком.\n<h2 class=\"h2-header\">Имманентность</h2>\n<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удары</a> <i>сияющим клинком</i> дополнительно наносят 2 урона <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/737\" href=\"https://pf2.ru/traits/spirit\">духом</a> за каждую кость урона.\n<h2 class=\"h2-header\">Трансцендентность</h2>\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-3014-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-3014-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-3014-level-ru\"></span>\n    </div>\n    <div id=\"action-3014-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-3014-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-3014-text-ru\"> loading...</div>\n</div>\n</div>",
+  "url": "https://pf2.ruhttps://pf2.ru/exemplarikons/gleaming%20blade",
+  "source": "War of Immortals"
  },
  "ikon-hands-of-the-wildling": {
-  "name": "Hands Of The Wildling",
-  "html": "<p>Tattooed fists, savage claws, or even powerful gauntlets—you swing each with the fury of an animal from the woods.</p><p><b>Immanence</b> <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strikes</a> with your hands of the wildling deal an additional 1 <a href=\"https://2e.aonprd.com/Traits.aspx?ID=737\">spirit</a> <a href=\"https://2e.aonprd.com/Traits.aspx?ID=699\">splash</a> damage per weapon damage die. You are <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2312\">immune</a> to this splash damage.</p><p><b>Transcendence</b> <span class=\"action-icon\">2</span> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=737\">Spirit</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=842\">Transcendence</a>)Feral Swing;     <b>Effect</b> You lash out with both arms, rending all before you. Each creature in a 15-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2386\">cone</a> must succeed at a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2297\">basic</a> Reflex save against your class DC or take spirit damage equal to your normal Strike damage with your hands of the wildling. You can choose to swing with abandon, which imposes a –2 circumstance bonus to enemies’ saving throws, but causes you to become <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> until the start of your next turn.</p>",
-  "url": "https://2e.aonprd.com/Ikons.aspx?ID=7",
-  "source": "War of Immortals",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Руки дикаря",
+  "html": "<b>Использование:</b> <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/613\" href=\"https://pf2.ru/traits/free-hand\">наручное</a> оружие ближнего боя или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">безоружный</a> Удар ближнего боя.\n<hr>\nБудь то кулаки, покрытые татуировками, звериные когти или тяжёлые рукавицы, вы наносите ими размашистые удары с яростью зверя из диких лесов.\n<h2 class=\"h2-header\">Имманентность</h2>\n<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Ударами</a> руками дикаря вы наносите дополнительно 1 урон духом <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/699\" href=\"https://pf2.ru/traits/splash\">брызгами</a> за каждую кость урона оружием. Вы <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2312\" href=\"https://pf2.ru/rules/immunity, weakness, and resistance?rule=2312\">невосприимчивы</a> к этому урону брызгами.\n<h2 class=\"h2-header\">Трансцендентность</h2>\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-3015-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-3015-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-3015-level-ru\"></span>\n    </div>\n    <div id=\"action-3015-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-3015-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-3015-text-ru\"> loading...</div>\n</div>\n</div>",
+  "url": "https://pf2.ruhttps://pf2.ru/exemplarikons/hands%20of%20the%20wildling",
+  "source": "War of Immortals"
  },
  "ikon-horn-of-plenty": {
-  "name": "Horn Of Plenty",
-  "html": "<p>Whether a bag, gourd, wallet, cornucopia, or similar food receptacle, this ikon recalls the harvest and hearth. The receptacle can store up to 1 Bulk of potions and elixirs, but no other items. The receptacle can’t be opened except by the ikon’s immanence and transcendence abilities.</p><p>Each day during your <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2575\">daily preparations</a>, the ikon produces one temporary <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3308\">elixir of life</a>. You can choose to have it make a different <a href=\"https://2e.aonprd.com/Traits.aspx?ID=589\">elixir</a> or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=672\">potion</a> you know the formula for. The level of any elixir or potion created by the horn must be your level or lower. The number of elixirs the horn creates increases to two at 8th level and three at 16th level, and you can choose each item individually. These temporary items vanish the next time you make your daily preparations, and any remaining effects of the temporary items end. A temporary elixir or potion has no value.</p><p><b>Immanence</b> The <i>horn of plenty</i> shimmers, allowing access to the stored consumables inside. You can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2297\">Interact</a> to draw a consumable and drink it in a single action while your divine spark rests within the horn. Other creatures can’t access the contents unless you allow them to.</p><p><b>Transcendence</b> <span class=\"action-icon\">1</span> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=842\">Transcendence</a>)Feed the Masses;     <b>Effect</b> The <i>horn of plenty</i> allows you to transfer the effects of potions and elixirs to your allies. You Interact to draw a consumable from the horn and then Interact to drink it. Rather than nourishing yourself, the item’s effects are transferred to a willing ally within 60 feet, as if they had consumed it themself. If the consumable restores Hit Points, you can choose to divide the amount it restores between you and the ally freely (after rolling dice to determine the amount).</p>",
-  "url": "https://2e.aonprd.com/Ikons.aspx?ID=8",
-  "source": "War of Immortals",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Рог изобилия",
+  "html": "<b>Использование:</b> кошель, сумка или аналогичный контейнер весом 1, который можно носить на теле.\n<hr>\nБудь то сумка, горшок, рог для питья или иная подобная ёмкость для еды, эта икона навевает мысли о богатом урожае и тёплом очаге. Эта ёмкость может хранить зелья и эликсиры общим весом до 1, но в ней нельзя переносить другие предметы. Ёмкость не может быть открыта, кроме как с помощью имманентных и трансцендентных способностей иконы.<br>\nКаждый день во время ежедневной подготовки икона производит один временный  <i>эликсир жизни</i>. По вашему выбору, икона может создать другой <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/589\" href=\"https://pf2.ru/traits/elixir\">эликсир</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/672\" href=\"https://pf2.ru/traits/potion\">зелье</a>, формулу которого вы знаете. Уровень любого эликсира или зелья, созданного рогом изобилия, не должен превышать ваш уровень. Количество эликсиров, созданных рогом, увеличивается до двух на 8 уровне и до трёх на 16 уровне, и вы можете выбрать каким будет каждый предмет по отдельности. Эти временные предметы исчезнут при следующих ежедневных приготовлениях, и любые действующие эффекты от них закончатся. Созданный таким образом временный эликсир или зелье не имеют никакой ценности.\n<h2 class=\"h2-header\">Имманентность</h2>\n<i>Рог изобилия</i> мерцает, раскрывая доступ к хранящимся внутри него одноразовым предметам. Пока ваша божественная искра покоится внутри рога, вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2297\" href=\"https://pf2.ru/actions/interact\">Взаимодействием</a> вытянуть одноразовый предмет и выпить его одним действием. Другие существа не смогут получить доступ к содержимому рога, если вы им этого не позволите.\n<h2 class=\"h2-header\">Трансцендентность</h2>\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-3016-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-3016-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-3016-level-ru\"></span>\n    </div>\n    <div id=\"action-3016-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-3016-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-3016-text-ru\"> loading...</div>\n</div>\n</div>",
+  "url": "https://pf2.ruhttps://pf2.ru/exemplarikons/horn%20of%20plenty",
+  "source": "War of Immortals"
  },
  "ikon-mirrored-aegis": {
-  "name": "Mirrored Aegis",
-  "html": "<p>This shield is polished so brightly it can reflect even <a href=\"https://2e.aonprd.com/Traits.aspx?ID=737\">spiritual</a> and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=593\">ethereal</a> attacks.</p><p><b>Immanence</b> The <i>mirrored aegis</i> emits an aura in a 15-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2387\">emanation</a> that protects you and all allies in the aura from harm, granting a +1 status bonus to AC. If the <i>mirrored aegis</i> houses your divine spark for 10 uninterrupted minutes, it is restored to full Hit Points.</p><p><b>Transcendence</b> <span class=\"action-icon\">1</span> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=610\">Force</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=842\">Transcendence</a>)Raise the Walls;     <b>Effect</b> You <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2316\">Raise</a> the <i>mirrored aegis</i>, which summons ethereal shields that surround you and one ally of your choice within 15 feet in a tortoise shield formation. You and the ally gain a +1 status bonus to AC, Reflex saves, and any save against a force, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=737\">spirit</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=509\">vitality</a>, or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=510\">void</a> effect for 1 minute.</p>",
-  "url": "https://2e.aonprd.com/Ikons.aspx?ID=9",
-  "source": "War of Immortals",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Зеркальная эгида",
+  "html": "<b>Источник:</b> <a class=\"item-link quicklink item-link--source\" data-key=\"source/232\" href=\"https://pf2.ru/sources/war of immortals\">Война бессмертных</a>.<br/>\n<b>Использование:</b> любой <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/12\" href=\"https://pf2.ru/weapongroups/shield\">Щит</a>.\n<hr/>\nЭтот щит отполирован столь тщательно, что может отражать даже атаки с дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/737\" href=\"https://pf2.ru/traits/spirit\">«дух»</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/593\" href=\"https://pf2.ru/traits/ethereal\">«эфирный»</a>.\n<h2 class=\"h2-header\">Имманентность</h2>\n<div class=\"item-traits--text\"><span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/542\" href=\"https://pf2.ru/traits/aura\" itemid=\"542\" itemtype=\"traits\">Аура</a></span>\n</div>\n<i>Зеркальная эгида</i> испускает ауру в 15-футовой <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2387\" href=\"https://pf2.ru/rules/emanation?rule=2387\">эманации</a>, которая защищает вас и всех союзников в ауре, давая бонус состояния +1 к КБ. Если <i>зеркальная эгида</i> вмещает вашу божественную искру непрерывно в течение 10 минут, её ПЗ полностью восстанавливаются.\n<h2 class=\"h2-header\">Трансцендентность</h2>\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-3017-ru-item-box\">\n<div class=\"item-header\">\n<span class=\"item-header-name\" id=\"action-3017-name-ru\"></span>\n<span class=\"item-header-level\" id=\"action-3017-level-ru\"></span>\n</div>\n<div id=\"action-3017-is-not-translated\"></div>\n<div class=\"item-traits\" id=\"action-3017-traits-ru\"></div>\n<div class=\"item-box-in\" id=\"action-3017-text-ru\"> loading...</div>\n</div>\n</div>",
+  "url": "https://pf2.ruhttps://pf2.ru/exemplarikons/mirrored%20aegis",
+  "source": "War of Immortals"
  },
  "ikon-mortal-harvest": {
-  "name": "Mortal Harvest",
-  "html": "<p>This weapon, once used for felling trees or crops, now harvests lives instead.</p><p><b>Immanence</b> The mortal harvest deals 1 <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=86\">persistent spirit damage</a> per weapon damage die to creatures it <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2895\">Strikes</a>.</p><p><b>Transcendence</b> <span class=\"action-icon\">1</span> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=842\">Transcendence</a>)Reap the Field;    <b>Requirements</b> Your previous action was a successful Strike with the <i>mortal harvest</i>; <b>Effect</b> Time seems to lag as you blur across the battlefield, deciding the fate of many in a moment. <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2305\">Stride</a> up to half your Speed and make another melee Strike with the mortal harvest against a different creature. This Strike uses the same multiple attack penalty as your previous Strike, but counts toward your multiple attack penalty as normal.</p>",
-  "url": "https://2e.aonprd.com/Ikons.aspx?ID=10",
-  "source": "War of Immortals",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Cмертельная жатва",
+  "html": "<b>Использование:</b> <a class=\"item-link quicklink link--popup item-link--weapon\" data-key=\"weapon/364\" href=\"https://pf2.ru/weapons/sickle\">серп</a> или любое оружие из групп <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/1\" href=\"https://pf2.ru/weapongroups/axe\">топоры</a>, <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/7\" href=\"https://pf2.ru/weapongroups/flail\">цепы</a> или <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/11\" href=\"https://pf2.ru/weapongroups/polearm\">древковое</a>.\n<hr>\nЭто оружие, которое когда-то использовалось для валки деревьев или сбора урожая, теперь уносит жизни.\n<h2 class=\"h2-header\">Имманентность</h2>\n<i>Смертельная жатва</i> наносит 1 <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительного урон духом</a> за каждую кость урона оружия существу, по которому им нанесён <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2895\" href=\"https://pf2.ru/rules/strikes?rule=2895\">Удар</a>.\n<h2 class=\"h2-header\">Трансцендентность</h2>\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-3018-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-3018-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-3018-level-ru\"></span>\n    </div>\n    <div id=\"action-3018-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-3018-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-3018-text-ru\"> loading...</div>\n</div>\n</div>",
+  "url": "https://pf2.ruhttps://pf2.ru/exemplarikons/mortal%20harvest",
+  "source": "War of Immortals"
  },
  "ikon-noble-branch": {
-  "name": "Noble Branch",
-  "html": "<p>This humble stick-like weapon has an elegant simplicity to it, affording you reliable strikes over flashy maneuvers.</p><p><b>Immanence</b> The <i>noble branch</i> deals 2 additional <a href=\"https://2e.aonprd.com/Traits.aspx?ID=737\">spirit</a> damage per weapon damage die to creatures it Strikes.</p><p><b>Transcendence</b> <span class=\"action-icon\">1</span> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=737\">Spirit</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=842\">Transcendence</a>)Strike, Breathe, Rend;    <b>Requirements</b> Your last action this turn was a successful Strike with the <i>noble branch</i>; <b>Effect</b> You channel a rending pulse of energy down your weapon in the moment of contact. The target of the Strike takes spirit damage equal to the <i>noble branch’s</i> weapon damage dice. This includes any extra dice from <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2829\">striking</a> runes, but not from special abilities, <a href=\"https://2e.aonprd.com/Rules.aspx?ID=3168\">property runes</a>, or the like.</p>",
-  "url": "https://2e.aonprd.com/Ikons.aspx?ID=11",
-  "source": "War of Immortals",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Благородная ветвь",
+  "html": "<b>Использование:</b> <a class=\"item-link quicklink link--popup item-link--weapon\" data-key=\"weapon/367\" href=\"https://pf2.ru/weapons/staff\">Посох</a>, <a class=\"item-link quicklink link--popup item-link--weapon\" data-key=\"weapon/372\" href=\"https://pf2.ru/weapons/bo staff\">бо</a>,  <i>боевая палка</i>, <a class=\"item-link quicklink link--popup item-link--weapon\" data-key=\"weapon/412\" href=\"https://pf2.ru/weapons/khakkara\">хаккара</a> или любое оружие из групп <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/14\" href=\"https://pf2.ru/weapongroups/spear\">Копья</a> или <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/11\" href=\"https://pf2.ru/weapongroups/polearm\">Древковое</a>.\n<hr>\nЭто скромное оружие, похожее на палку, отличается элегантной простотой и позволяет наносить надёжные удары вместо эффектных манёвров.\n<h2 class=\"h2-header\">Имманентность</h2>\n<i>Благородная ветвь</i> дополнительно наносит 2 урона <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/737\" href=\"https://pf2.ru/traits/spirit\">духом</a> за каждую кость урона оружия существу, по которому им нанесён <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2895\" href=\"https://pf2.ru/rules/strikes?rule=2895\">Удар</a>.\n<h2 class=\"h2-header\">Трансцендентность</h2>\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-3019-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-3019-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-3019-level-ru\"></span>\n    </div>\n    <div id=\"action-3019-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-3019-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-3019-text-ru\"> loading...</div>\n</div>\n</div>",
+  "url": "https://pf2.ruhttps://pf2.ru/exemplarikons/noble%20branch",
+  "source": "War of Immortals"
  },
  "ikon-pelt-of-the-beast": {
-  "name": "Pelt Of The Beast",
-  "html": "<p>This animal hide, whether worn about the shoulders or waist, is all you need to survive even the harshest elements. When you make your <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2575\">daily preparations</a>, choose <a href=\"https://2e.aonprd.com/Traits.aspx?ID=555\">cold</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=586\">electricity</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=604\">fire</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=669\">poison</a>, or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=697\">sonic</a> damage. The pelt attunes to that damage type.</p><p><b>Immanence</b> You gain <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2318\">resistance</a> equal to half your level to the damage type the pelt is attuned to. You also treat <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2820\">environmental cold and heat effects</a> as one step less severe.</p><p><b>Transcendence</b> <span class=\"action-icon\">1</span> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=542\">Aura</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=645\">Manipulate</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=842\">Transcendence</a>)Survive the Wilds;     <b>Effect</b> You wrap the pelt around yourself. You can choose to change the damage type the pelt is attuned to. The pelt shines gold, drawing the offending energies into itself. Until the start of your next turn, this shine creates an aura in a 15-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2387\">emanation</a>. You and all allies in the emanation gain a +2 circumstance bonus to AC and saving throws against effects with that trait.</p>",
-  "url": "https://2e.aonprd.com/Ikons.aspx?ID=12",
-  "source": "War of Immortals",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Шкура зверя",
+  "html": "<b>Использование:</b> носимый плащ или пояс.\n<hr>\nЭта шкура животного, которую можно носить на плечах или на талии, — единственное, что нужно вам для выживания в самых суровых условиях. Во время ежедневной подготовки, выберите один из типов урона: <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/555\" href=\"https://pf2.ru/traits/cold\">холод</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/586\" href=\"https://pf2.ru/traits/electricity\">электричество</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/604\" href=\"https://pf2.ru/traits/fire\">огонь</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/669\" href=\"https://pf2.ru/traits/poison\">яд</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/697\" href=\"https://pf2.ru/traits/sonic\">звук</a>. Шкура приспосабливается к нему.\n<h2 class=\"h2-header\">Имманентность</h2>\nВы получаете <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2318\" href=\"https://pf2.ru/rules/resistance?rule=2318\">устойчивость</a> равную половине вашего уровня к типу урона, к которому приспособлена шкура. Кроме того, вы считаете эффекты холода и жары окружающей среды на одну ступень менее суровыми.\n<h2 class=\"h2-header\">Трансцендентность</h2>\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-3020-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-3020-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-3020-level-ru\"></span>\n    </div>\n    <div id=\"action-3020-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-3020-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-3020-text-ru\"> loading...</div>\n</div>\n</div>",
+  "url": "https://pf2.ruhttps://pf2.ru/exemplarikons/pelt%20of%20the%20beast",
+  "source": "War of Immortals"
  },
  "ikon-scar-of-the-survivor": {
-  "name": "Scar Of The Survivor",
-  "html": "<p>A scar on your body commemorates a time someone tried to end your story and failed—a testament to your resilience and fortitude.</p><p><b>Immanence</b> Divine energy spreads outward from your scar, reinforcing your flesh. You gain the benefits of the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5140\">Diehard</a> feat and a +1 status bonus to Fortitude saving throws.</p><p><b>Transcendence</b> <span class=\"action-icon\">1</span> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=561\">Concentrate</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=623\">Healing</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=842\">Transcendence</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=509\">Vitality</a>)No Scar but This;     <b>Effect</b> Your wounds knit shut with hardly a scratch. You regain 1d8 Hit Points. At 3rd level and every 2 levels thereafter, the healing increases by 1d8.</p>",
-  "url": "https://2e.aonprd.com/Ikons.aspx?ID=13",
-  "source": "War of Immortals",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Шрам выжившего",
+  "html": "<b>Использование:</b> связано с кожей.\n<hr>\nШрам на вашем теле — свидетельство вашей стойкости и силы духа перед лицом того, кто пытался положить конец вашей истории.\n<h2 class=\"h2-header\">Имманентность</h2>\nБожественная энергия распространяется от вашего шрама, укрепляя плоть. Вы получаете преимущества черты <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5140\" href=\"https://pf2.ru/feats/diehard\">Крепкий орешек</a> и бонус состояния +1 к испытаниям Стойкости.\n<h2 class=\"h2-header\">Трансцендентность</h2>\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-3021-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-3021-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-3021-level-ru\"></span>\n    </div>\n    <div id=\"action-3021-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-3021-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-3021-text-ru\"> loading...</div>\n</div>\n</div>",
+  "url": "https://pf2.ruhttps://pf2.ru/exemplarikons/scar%20of%20the%20survivor",
+  "source": "War of Immortals"
  },
  "ikon-shadow-sheath": {
-  "name": "Shadow Sheath",
-  "html": "<p>With an infinite array of <a href=\"https://2e.aonprd.com/WeaponGroups.aspx?ID=6\">darts</a>, <a href=\"https://2e.aonprd.com/Weapons.aspx?ID=243\">throwing knives</a>, or similar weapons, you never need worry about being unarmed. You can spend 1 minute to load a weapon meeting the <i>shadow sheath’s</i> usage requirements into the sheath, which is hidden somewhere on your person. As long as the <i>shadow sheath</i> is on your person, you can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2297\">Interact</a> to draw an exact copy of the weapon from thin air. These copies retain the runes and abilities of the hidden weapon, though if you use any limited-use abilities (such as <a href=\"https://2e.aonprd.com/Traits.aspx?ID=709\">talismans</a> or Activations with a frequency limit), they count against the weapon’s normal usages. A copy disappears shortly after leaving your hand (or being used for a thrown <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strike</a>).</p><p><b>Immanence</b> You can Interact to draw a weapon from the shadow sheath as a free action. Your Strikes with a weapon produced from the shadow sheath deal 2 additional <a href=\"https://2e.aonprd.com/Traits.aspx?ID=737\">spirit</a> damage per weapon damage die, which increases to 3 per die if the target is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a>.</p><p><b>Transcendence</b> <span class=\"action-icon\">1</span> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=737\">Spirit</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=842\">Transcendence</a>)Liar’s Hidden Blade;    <b>Requirements</b> Your previous action was an unsuccessful Strike with the weapon from the <i>shadow sheath</i>; <b>Effect</b> The shadow weapon you threw fades, the distraction covering your true intention all along—a second strike in hidden in the blind spot of the first! Interact to draw another weapon from the shadow sheath, then Strike with it at the same multiple attack penalty as the unsuccessful attack. The opponent is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> to this attack. This Strike counts toward your multiple attack penalty as normal. After the Strike resolves, you can Interact to draw another weapon from the <i>shadow sheath</i>.</p>",
-  "url": "https://2e.aonprd.com/Ikons.aspx?ID=14",
-  "source": "War of Immortals",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Теневые ножны",
+  "html": "<b>Использование:</b> кобура или ножны, предназначенные для одноручного <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/711\" href=\"https://pf2.ru/traits/thrown\">Метательного</a> оружия с весом не больше лёгкого.\n<hr>\nС бесконечным запасом <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/6\" href=\"https://pf2.ru/weapongroups/dart\">Дротиков</a>,  <i>Метательных ножей</i> или иных подобных вещей вам никогда не придётся беспокоиться о том, что вы безоружны. Вы можете потратить 1 минуту, чтобы поместить оружие, соответствующее требованиям использования <i>теневых ножен</i>, в ножны, которые спрятаны где-то на вас. Пока <i>теневые ножны</i> находятся на вас, вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2297\" href=\"https://pf2.ru/actions/interact\">Взаимодействием</a> вытащить точную копию оружия, словно из воздуха. Эти копии сохраняют руны и способности скрытого оружия. Но в тоже время, если вы используете какие-либо способности, для которых предусмотрено ограничение по количеству использований (например, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/709\" href=\"https://pf2.ru/traits/talisman\">Талисманы</a> или Активации с ограничением частоты применения), они расходуются также, как и при использовании обычного оружия. Копия исчезает вскоре после того, как покидает вашу руку, или после использования для совершения метательного <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удара</a>).\n<h2 class=\"h2-header\">Имманентность</h2>\nВы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2297\" href=\"https://pf2.ru/actions/interact\">Взаимодействием</a> вытащить оружие из теневых ножен в качестве свободного действия. Ваши <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удары</a> оружием, извлечённым из теневых ножен, дополнительно наносят 2 урона <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/737\" href=\"https://pf2.ru/traits/spirit\">духом</a> за каждую кость урона оружия. Урон увеличивается до 3 за кость, если цель <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнута врасплох</a>.\n<h2 class=\"h2-header\">Трансцендентность</h2>\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-3022-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-3022-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-3022-level-ru\"></span>\n    </div>\n    <div id=\"action-3022-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-3022-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-3022-text-ru\"> loading...</div>\n</div>\n</div>",
+  "url": "https://pf2.ruhttps://pf2.ru/exemplarikons/shadow%20sheath",
+  "source": "War of Immortals"
  },
  "ikon-skin-hard-as-horn": {
-  "name": "Skin Hard As Horn",
-  "html": "<p>Tempered in your spirit, your very skin is as a suit of armor, though a single location on your body remains unprotected, a curse and a challenge within your legend. During your <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2575\">daily preparations</a>, you can strike your skin lightly with an object that deals bludgeoning, slashing or piecing damage to habituate your skin against this type of injury, attuning the ikon to that damage type.</p><p><b>Immanence</b> When your skin houses your divine spark, you gain <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2318\">resistance</a> to the attuned damage type equal to half your level. This resistance doesn’t apply against critical hits, which successfully find your unprotected spot.</p><p><b>Transcendence</b> <span class=\"action-icon\">1</span> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=842\">Transcendence</a>)Crash against Me;     <b>Effect</b> Your skin becomes virtually unbreakable. Until the start of your next turn, you have resistance equal to your level to the chosen damage type. During this time, if a creature attacking you using a weapon dealing the same damage type as your resistance misses you or hits you but deals no damage due to your resistance, the weapon clangs wildly off your skin. This painful reverberation makes the attacking enemy <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> and gives it a –2 circumstance penalty to attacks with that weapon until the start of the enemy’s next turn.</p>",
-  "url": "https://2e.aonprd.com/Ikons.aspx?ID=15",
-  "source": "War of Immortals",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Кожа, твердая, как железо",
+  "html": "<b>Использование:</b> связано с кожей.\n<hr>\nЗакалённая силой духа, ваша кожа подобна доспехам. Тем не менее, на вашем теле остаётся одно незащищённое место, оставленное проклятием или особыми событиями в вашей жизни. Во время ежедневной подготовки вы можете слегка ударить по своей коже предметом, который наносит дробящий, рубящий или колющий урон, чтобы приучить свою кожу к таким повреждениям, настроив икону на этот тип урона.\n<h2 class=\"h2-header\">Имманентность</h2>\nКогда ваша кожа вмещает божественную искру, вы получаете <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2318\" href=\"https://pf2.ru/rules/resistance?rule=2318\">устойчивость</a> к типу урона, на который была настроена кожа, равную половине вашего уровня. Эта устойчивость не применяется к критическим попаданиям, которые считаются поразившими незащищённое место.\n<h2 class=\"h2-header\">Трансцендентность</h2>\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-3023-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-3023-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-3023-level-ru\"></span>\n    </div>\n    <div id=\"action-3023-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-3023-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-3023-text-ru\"> loading...</div>\n</div>\n</div>",
+  "url": "https://pf2.ruhttps://pf2.ru/exemplarikons/skin%20hard%20as%20iron",
+  "source": "War of Immortals"
  },
  "ikon-skybearers-belt": {
-  "name": "Skybearer's Belt",
-  "html": "<p>This girdle wraps around your waist, magnifying your strength to the point you feel you could carry the sky itself.</p><p><b>Immanence</b> Strength flows forth. You can attempt to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2383\">Disarm</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2376\">Grapple</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2380\">Shove</a>, or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2382\">Trip</a> creatures up to two sizes larger than you, and you gain a +1 circumstance bonus to checks for these actions and to your saving throws to resist these actions.</p><p><b>Transcendence</b> <span class=\"action-icon\">2</span> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=842\">Transcendence</a>)Bear Allies’ Burdens;     <b>Effect</b> You move with a speed belying your strength, carrying your allies as easily as straw dolls. You <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2305\">Stride</a>. At any point you are adjacent to a willing ally during the Stride, you can pick that ally up, and you can deposit them into a space adjacent to you at any other point during your movement. You ignore the ally’s Bulk while carrying them during your Stride. You can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2374\">Climb</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2312\">Fly</a>, or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2381\">Swim</a> instead of Striding if you have the corresponding movement type.</p>",
-  "url": "https://2e.aonprd.com/Ikons.aspx?ID=16",
-  "source": "War of Immortals",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Пояс небодержца",
+  "html": "<b>Использование:</b> носимый пояс.\n<hr>\nКогда вы носите этот пояс то чувствуете, как ваша сила становится столь велика, что вы можете нести само небо.\n<h2 class=\"h2-header\">Имманентность</h2>\nСила направляет вас. Вы можете пройти проверки для совершения <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2383\" href=\"https://pf2.ru/actions/disarm\">Разоружения</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2376\" href=\"https://pf2.ru/actions/grapple\">Захвата</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2380\" href=\"https://pf2.ru/actions/shove\">Толчка</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2382\" href=\"https://pf2.ru/actions/trip\">Сбивания с ног</a> против существ, чей размер на одну или две категории больше вашего. Вы получаете ситуативный бонус +1 к проверкам этих действий и к результатам ваших испытаний против них.\n<h2 class=\"h2-header\">Трансцендентность</h2>\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-3024-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-3024-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-3024-level-ru\"></span>\n    </div>\n    <div id=\"action-3024-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-3024-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-3024-text-ru\"> loading...</div>\n</div>\n</div>",
+  "url": "https://pf2.ruhttps://pf2.ru/exemplarikons/skybearer&#39;s%20belt",
+  "source": "War of Immortals"
  },
  "ikon-starshot": {
-  "name": "Starshot",
-  "html": "<p>You might be the only one capable of stringing this bow or pulling this trigger; either way, the ikon’s shots are packed with explosive power, striking like falling stars.</p><p><b>Immanence</b> Strikes with the <i>starshot</i> deal an additional 1 <a href=\"https://2e.aonprd.com/Traits.aspx?ID=737\">spirit</a> <a href=\"https://2e.aonprd.com/Traits.aspx?ID=699\">splash</a> damage per weapon damage die.</p><p><b>Transcendence</b> <span class=\"action-icon\">2</span> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=737\">Spirit</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=842\">Transcendence</a>)Giant-Felling Comet;     <b>Effect</b> You shoot the <i>starshot</i>, causing a detonation in a 5-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2385\">burst</a> within 60 feet. Each creature in the area must succeed at a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2297\">basic</a> Reflex save against your class DC or take spirit damage equal to your normal Strike damage with the starshot. Creatures larger than you take a –2 circumstance penalty to their saving throws. This shot requires any ammunition that would normally be required for the weapon.</p>",
-  "url": "https://2e.aonprd.com/Ikons.aspx?ID=17",
-  "source": "War of Immortals",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Звёздный выстрел",
+  "html": "<b>Использование:</b> дистанционное оружие.\n<hr>\nВозможно, вы единственный, кто способен натянуть тетиву этого лука или нажать на курок. Выстрелы этой иконы наполнены взрывной силой, разящей словно падающие звёзды.\n<h2 class=\"h2-header\">Имманентность</h2>\n<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удары</a> <i>звёздного выстрела</i> наносят дополнительный 1 урон духом <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/699\" href=\"https://pf2.ru/traits/splash\">брызгами</a> за каждую кость урона оружия.\n<h2 class=\"h2-header\">Трансцендентность</h2>\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-3025-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-3025-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-3025-level-ru\"></span>\n    </div>\n    <div id=\"action-3025-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-3025-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-3025-text-ru\"> loading...</div>\n</div>\n</div>",
+  "url": "https://pf2.ruhttps://pf2.ru/exemplarikons/starshot",
+  "source": "War of Immortals"
  },
  "ikon-thousand-league-sandals": {
-  "name": "Thousand-League Sandals",
-  "html": "<p>Threadbare but trustworthy, your sandals have carried you this far, and they’ll carry you much further still.</p><p><b>Immanence</b> Your sandals ease your travels on the path ahead, granting you a +10-foot status bonus to your <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2894\">Speed</a>.</p><p><b>Transcendence</b> <span class=\"action-icon\">1</span> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=842\">Transcendence</a>)Marathon Dash;     <b>Effect</b> Your feet carry you so quickly they leave a slipstream that speeds your allies on. You <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2305\">Stride</a>. Each ally within 10 feet of you at the start of your movement can Stride as a reaction.</p>",
-  "url": "https://2e.aonprd.com/Ikons.aspx?ID=18",
-  "source": "War of Immortals",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Тысячемильные сандалии",
+  "html": "<b>Использование:</b> носимая обувь.\n<hr>\nИзношенные, но всё ещё надёжные, эти сандалии прослужили в ваших странствиях до сих пор и прослужат ещё дольше.\n<h2 class=\"h2-header\">Имманентность</h2>\nВаши сандалии облегчают ваше путешествие по проложенным путям, давая вам бонус состояния +10 футов к вашей <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2894\" href=\"https://pf2.ru/rules/speed?rule=2894\">скорости</a>.\n<h2 class=\"h2-header\">Трансцендентность</h2>\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-3026-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-3026-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-3026-level-ru\"></span>\n    </div>\n    <div id=\"action-3026-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-3026-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-3026-text-ru\"> loading...</div>\n</div>\n</div>",
+  "url": "https://pf2.ruhttps://pf2.ru/exemplarikons/thousand-league%20sandals",
+  "source": "War of Immortals"
  },
  "ikon-titans-breaker": {
-  "name": "Titan's Breaker",
-  "html": "<p>You wield a weapon whose blows shatter mountains with ease.</p><p><b>Immanence</b> The <i>titan’s breaker</i> deals 2 additional <a href=\"https://2e.aonprd.com/Traits.aspx?ID=737\">spirit</a> damage per weapon damage die to creatures it Strikes. <a href=\"https://2e.aonprd.com/Traits.aspx?ID=563\">Constructs</a> and <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2363\">objects</a> are not immune to this spirit damage, and this spirit damage automatically bypasses an amount of their Hardness equal to your level.</p><p><b>Transcendence</b> <span class=\"action-icon\">2</span> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=737\">Spirit</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=842\">Transcendence</a>)Fracture Mountains;     <b>Effect</b> Your spirit is so dense it takes on tangible force. Make a melee Strike with the <i>titan’s breaker</i>. This counts as two attacks when calculating your multiple attack penalty. If this Strike hits, your additional spirit damage from the ikon’s immanence increases to 4 plus an extra die of weapon damage. If you’re at least 10th level, it’s increased to 6 spirit damage and two extra dice, and if you’re at least 18th level, it’s increased to 8 spirit damage and three extra dice.</p>",
-  "url": "https://2e.aonprd.com/Ikons.aspx?ID=19",
-  "source": "War of Immortals",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Крушитель титанов",
+  "html": "<b>Использование:</b> любое оружие ближнего боя из группы <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/5\" href=\"https://pf2.ru/weapongroups/club\">Дубины</a>, <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/8\" href=\"https://pf2.ru/weapongroups/hammer\">Молоты</a> или <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/1\" href=\"https://pf2.ru/weapongroups/axe\">Топоры</a>, либо любые ваши <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">безоружные</a> <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2895\" href=\"https://pf2.ru/rules/strikes?rule=2895\">Удары</a> наносящие дробящий урон.\n<hr>\nВы владеете оружием, удары которого с лёгкостью сокрушают горы.\n<h2 class=\"h2-header\">Имманентность</h2>\n<i>Крушитель титанов</i> дополнительно наносит 2 урона <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/737\" href=\"https://pf2.ru/traits/spirit\">духом</a> за каждую кость урона оружия существу, по которому им нанесён <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2895\" href=\"https://pf2.ru/rules/strikes?rule=2895\">Удар</a>. <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/563\" href=\"https://pf2.ru/traits/construct\">Конструкции</a> и объекты не имеют невосприимчивости к этому урону духом, и он автоматически обходит часть их Твёрдости, равную вашему уровню.\n<h2 class=\"h2-header\">Трансцендентность</h2>\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-3027-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-3027-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-3027-level-ru\"></span>\n    </div>\n    <div id=\"action-3027-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-3027-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-3027-text-ru\"> loading...</div>\n</div>\n</div>",
+  "url": "https://pf2.ruhttps://pf2.ru/exemplarikons/titan&#39;s%20breaker",
+  "source": "War of Immortals"
  },
  "ikon-unfailing-bow": {
-  "name": "Unfailing Bow",
-  "html": "<p>The shots fired by this weapon seem guided by divine accuracy, finding the swiftest targets.</p><p><b>Immanence</b> The <i>unfailing bow</i> deals 1 additional <a href=\"https://2e.aonprd.com/Traits.aspx?ID=737\">spirit</a> damage per weapon damage die to creatures it <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strikes</a>, or 1d4 additional spirit damage per weapon die on a critical hit.</p><p><b>Transcendence</b> <span class=\"action-icon\">1</span> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=842\">Transcendence</a>)Arrow Splits Arrow;    <b>Requirements</b> Your previous action was to Strike with the <i>unfailing bow</i>; <b>Effect</b> You repeat your motions exactly, your attack landing in the same location as your previous shot. You make a Strike against the same target. The result of your d20 roll is the same as the result of the required shot, though any penalties (such as your multiple attack penalty) apply normally to this shot and you don’t automatically adjust the degree of success if the initial roll was a natural 1 or 20.</p>",
-  "url": "https://2e.aonprd.com/Ikons.aspx?ID=20",
-  "source": "War of Immortals",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Безотказный лук",
+  "html": "<b>Использование:</b> дистанционное оружие.\n<hr>\nВыстрелы из этого оружия, кажется, обладают божественной точностью и достигают самых неуловимых целей.\n<h2 class=\"h2-header\">Имманентность</h2>\n<i>Безотказный лук</i> дополнительно наносит 1 урон <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/737\" href=\"https://pf2.ru/traits/spirit\">духом</a> за кость урона оружия существу, по которому им нанесён <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2895\" href=\"https://pf2.ru/rules/strikes?rule=2895\">Удар</a>, или дополнительно 1d4 урона духом за кость урона оружия при критическом попадании.\n<h2 class=\"h2-header\">Трансцендентность</h2>\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-3028-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-3028-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-3028-level-ru\"></span>\n    </div>\n    <div id=\"action-3028-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-3028-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-3028-text-ru\"> loading...</div>\n</div>\n</div>",
+  "url": "https://pf2.ruhttps://pf2.ru/exemplarikons/unfailing%20bow",
+  "source": "War of Immortals"
  },
  "ikon-victors-wreath": {
-  "name": "Victor's Wreath",
-  "html": "<p>This symbol of victory—whether a laurel worn around the head or a medal that hangs from your neck—reminds you and your allies that victory is the only acceptable outcome.</p><p><b>Immanence</b> You inspire your allies to greater glory. You and all your allies in a 15-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2387\">emanation</a> gain a +1 status bonus to attack rolls.</p><p><b>Transcendence</b> <span class=\"action-icon\">1</span> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=561\">Concentrate</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=590\">Emotion</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=647\">Mental</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=842\">Transcendence</a>)One Moment till Glory;     <b>Effect</b> You rally your allies, carrying them from the brink of disaster to the verge of victory. Each ally in your aura can immediately attempt a new saving throw with a +2 status bonus against one ongoing negative effect or condition currently affecting it that required a save. Use the result of the new save to determine the outcome of the effect, unless the new save would have a worse result than the original save, in which case nothing happens. Each ally can gain this benefit against a given effect only once.</p>",
-  "url": "https://2e.aonprd.com/Ikons.aspx?ID=21",
-  "source": "War of Immortals",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Венец победителя",
+  "html": "<b>Источник:</b> <a class=\"item-link quicklink item-link--source\" data-key=\"source/232\" href=\"https://pf2.ru/sources/war of immortals\">Война бессмертных</a>.<br/>\n<b>Использование:</b> носимый венец или пояс (обычно — ленточный).\n<hr/>\nЭтот символ победы — будь то лавровый венок на голове или медаль на шее — напоминает вам и вашим союзникам, что победа — единственный достойный результат.\n<h2 class=\"h2-header\">Имманентность</h2>\n<div class=\"item-traits--text\"><span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/542\" href=\"https://pf2.ru/traits/aura\" itemid=\"542\" itemtype=\"traits\">Аура</a></span>\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/590\" href=\"https://pf2.ru/traits/emotion\" itemid=\"590\" itemtype=\"traits\">Эмоции</a></span>\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/647\" href=\"https://pf2.ru/traits/mental\" itemid=\"647\" itemtype=\"traits\">Ментальный</a></span>\n</div>\nВы вдохновляете своих союзников на большую славу. Вы и все ваши союзники в 15-футовой <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2387\" href=\"https://pf2.ru/rules/emanation?rule=2387\">эманации</a> получаете бонус состояния +1 к проверкам атак.\n<h2 class=\"h2-header\">Трансцендентность</h2>\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-3029-ru-item-box\">\n<div class=\"item-header\">\n<span class=\"item-header-name\" id=\"action-3029-name-ru\"></span>\n<span class=\"item-header-level\" id=\"action-3029-level-ru\"></span>\n</div>\n<div id=\"action-3029-is-not-translated\"></div>\n<div class=\"item-traits\" id=\"action-3029-traits-ru\"></div>\n<div class=\"item-box-in\" id=\"action-3029-text-ru\"> loading...</div>\n</div>\n</div>",
+  "url": "https://pf2.ruhttps://pf2.ru/exemplarikons/victor&#39;s%20wreath",
+  "source": "War of Immortals"
  },
  "group-root-epithet": {
   "name": "Корневой эпитет",
-  "html": "<p>As your story unfolds, your personality and deeds begin to shape the potential of your divine spark. You come to bear an epithet—a word or phrase that seems to always stick in the mind of those describing you. Your epithets grant you additional abilities, especially when your divine spark is brought to the surface.</p><p>You first gain a root epithet to describe an aspect of your personality. This grants you a skill, as well as a special effect that occurs when you Spark Transcendence. If you are already trained in the granted skill, you become trained in a different skill of your choice, as normal. An effect that occurs after you Spark Transcendence happens immediately after your transcendence action is completely resolved. Choose one <a href=\"https://2e.aonprd.com/Epithets.aspx?Type=Root\">Root Epithet.</a></p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=65"
+  "html": "По мере того, как разворачивается ваша история, ваша личность и поступки начинают формировать потенциал вашей божественной искры. Как личность, вы начинаете носить эпитет — слово или фразу, которая, кажется, навсегда застревает в сознании тех, кто вас описывает. Ваши эпитеты наделяют вас дополнительными способностями, особенно когда ваша божественная искра проявляет себя.\n<br>\nСначала вы получаете Изначальный эпитет, описывающий аспект вашей личности. Это придаёт вам новый навык, а также особый эффект, происходящий в момент, когда вы используете Трансцендентность искры. Если вы уже изучили указанный в описании эпитета навык, вы изучаете другой навык на ваш выбор, как обычно. Эффект, который происходит после того, как вы используете Трансцендентность искры, происходит сразу после того, как ваше действие трансцендентности полностью выполнено. Выберите один Изначальный эпитет.\n<a class=\"anchor\" id=\"повышения-навыков\">\n</a>",
+  "url": "https://pf2.ru/classes/exemplar"
  },
  "epithet-the-brave": {
-  "name": "The Brave",
-  "html": "<p>Your deeds show fearlessness: when a beast surfaces, you're there to fight it; when someone's lost in the dark, you're first to the rescue. You're trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=36\">Athletics</a>. After you Spark Transcendence, your body carries you forward, allowing you to Stride up to half your Speed in a straight line toward one enemy of your choice as a free action. Once you have used this ability on a given enemy, you can't use it against that enemy again for 10 minutes.</p>",
-  "url": "https://2e.aonprd.com/Epithets.aspx?ID=1",
-  "source": "War of Immortals",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Храбрый",
+  "html": "Ваши поступки демонстрируют бесстрашие: когда появляется чудовище — вы первыми бросаетесь в бой; когда кто-то теряется во тьме — вы спешите на помощь. Вы изучаете навык Атлетика. После использовании Трансцендентности искры, ваше тело само устремляется вперёд: вы можете совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2305\" href=\"https://pf2.ru/actions/stride\">Перемещение</a> на расстояние до половины вашей скорости по прямой линии к одному выбранному противнику в качестве свободного действия. После применения этой способности к определённому противнику вы не можете использовать её повторно против него в течение 10 минут.",
+  "url": "https://pf2.ruhttps://pf2.ru/exemplarepithets/the%20brave",
+  "source": "War of Immortals"
  },
  "epithet-the-cunning": {
-  "name": "The Cunning",
-  "html": "<p>Why race a hare across a meadow, or a salmon up a waterfall? Why face a titan in a test of strength? Wouldn't it be better to best your foes with a bit of creativity? After all, the stories that echo throughout history are always those where wits and trickery, rather than raw talent or power, win the day. You are trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=38\">Deception</a>. After you Spark Transcendence, you can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2387\">Create a Diversion</a> or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2390\">Feint</a> as a free action.</p>",
-  "url": "https://2e.aonprd.com/Epithets.aspx?ID=2",
-  "source": "War of Immortals",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Хитроумный",
+  "html": "Зачем гнать зайца по лугу или лосося по водопаду? Зачем сталкиваться с титаном в состязании силы? Не лучше ли было бы превзойти своих врагов, проявив немного изобретательности? В конце концов, события, которые эхом отражаются в истории, это те, где побеждают ум и хитрость, а не грубая сила или талант. Навык Обман считается для вас изученным. После использования Трансцендентности искры, вы можете совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2387\" href=\"https://pf2.ru/actions/create a diversion\">Отвлекающий манёвр</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2390\" href=\"https://pf2.ru/actions/feint\">Финт</a> в качестве свободного действия.",
+  "url": "https://pf2.ruhttps://pf2.ru/exemplarepithets/the%20cunning",
+  "source": "War of Immortals"
  },
  "epithet-the-deft": {
-  "name": "The Deft",
-  "html": "<p>Speed, subtlety, and precision. Your feet rush as fast as a gale, but your fingers touch as lightly as a breeze. You are trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=50\">Thievery</a>. After you Spark Transcendence, you can attempt to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2410\">Steal</a> or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2409\">Palm an Object</a>. When you Spark Transcendence, you can Interact as a free action to reload or draw a weapon ikon, either directly before or directly after your transcendence action. The weapon ikon must be a ranged weapon with the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=254\">reload</a> trait or a one-handed melee weapon with the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=711\">thrown</a> trait.</p>",
-  "url": "https://2e.aonprd.com/Epithets.aspx?ID=3",
-  "source": "War of Immortals",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Проворный",
+  "html": "Скорость, аккуратность и точность. Ваши ноги мчатся со скоростью ветра, но касание пальцев ощущается лишь как ветерок. Навык Воровство является для вас изученным. Пробудив Трансцендентность искры, вы можете совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2410\" href=\"https://pf2.ru/actions/steal\">Кражу</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2409\" href=\"https://pf2.ru/actions/palm an object\">Незаметное подбирание</a>. Когда вы используете действие Трансцендентности, вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2297\" href=\"https://pf2.ru/actions/interact\">Взаимодействием</a> в качестве свободного действия перезарядить или вытащить оружейную икону экземплара либо непосредственно до, либо сразу после <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/842\" href=\"https://pf2.ru/traits/transcendence\">трансцендентного</a> действия. Оружейная икона должна быть дистанционным оружием с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/254\" href=\"https://pf2.ru/traits/reload\">«перезарядка»</a> или одноручным оружием ближнего боя с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/711\" href=\"https://pf2.ru/traits/thrown\">«метательное»</a>.",
+  "url": "https://pf2.ruhttps://pf2.ru/exemplarepithets/the%20deft",
+  "source": "War of Immortals"
  },
  "epithet-the-mournful": {
-  "name": "The Mournful",
-  "html": "<p>To be a hero is to endure countless hardships and stand where others have fallen, shouldering dreams and destinies in their stead. Though this weight may reach your eyes, you bear this burden so that those under you can live smiling. You are trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=39\">Diplomacy</a>. After you Spark Transcendence, your act resonates with bittersweet poignancy, making one enemy of your choice within 30 feet who witnessed the act <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=65\">dazzled</a> as tears or memories dance in their eyes. This is an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=590\">emotion</a> and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=647\">mental</a> effect. The enemy remains dazzled until the start of your next turn, and then they are temporarily immune for 10 minutes.</p>",
-  "url": "https://2e.aonprd.com/Epithets.aspx?ID=5",
-  "source": "War of Immortals",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Скорбящий",
+  "html": "Быть героем — значит переносить бесчисленные трудности и стоять там, где пали другие, взваливая на свои плечи чужие мечты и судьбы. Хотя этот груз невыносимо тяжёл, вы несёте своё бремя, чтобы защитить улыбки тех, кто слабее вас. Навык Дипломатия является для вас изученным. После того, как вы активируете эффекты Трансцендентности искры, ваш поступок резонирует с внутренним \"Я\" окружающих, делая одного врага по вашему выбору в пределах 30 футов, который был свидетелем поступка, <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/65\" href=\"https://pf2.ru/conditions/dazzled\">растерянным</a>, поскольку слезы или воспоминания застилают его глаза. Это эффект с дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/590\" href=\"https://pf2.ru/traits/emotion\">«эмоции»</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/647\" href=\"https://pf2.ru/traits/mental\">«ментальный»</a>. Враг остаётся растерянным до начала вашего следующего хода, а затем он становится временно невосприимчивым к этому эффекту на 10 минут.",
+  "url": "https://pf2.ruhttps://pf2.ru/exemplarepithets/the%20mournful",
+  "source": "War of Immortals"
  },
  "epithet-the-proud": {
-  "name": "The Proud",
-  "html": "<p>Whether out of overconfidence, a desire to protect your comrades, or the unslakable thirst for glory, you invite challengers to strike you down. You are trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=40\">Intimidation</a>. After you Spark Transcendence, you can boast to one enemy within 30 feet to draw its attention; this effect has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=541\">auditory</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=590\">emotion</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=647\">mental</a>, and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=642\">linguistic</a> traits. Until the start of your next turn, the target takes a –1 status penalty to attack rolls, damage rolls, and skill checks against creatures other than you, and it gains a +1 status bonus to these rolls when targeting you.</p>",
-  "url": "https://2e.aonprd.com/Epithets.aspx?ID=4",
-  "source": "War of Immortals",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Гордый",
+  "html": "Будь то из-за самоуверенности, желания защитить товарищей или неутолимой жажды славы, вы сами призываете соперников сразиться с вами. Навык Запугивание является для вас изученным. После использования Трансцендентности искры, вы можете начать провоцировать одного врага в пределах 30 футов, чтобы привлечь его внимание. Этот эффект имеет дескрипторы <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/541\" href=\"https://pf2.ru/traits/auditory\">«слух»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/590\" href=\"https://pf2.ru/traits/emotion\">«эмоции»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/647\" href=\"https://pf2.ru/traits/mental\">«ментальный»</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/642\" href=\"https://pf2.ru/traits/linguistic\">«язык»</a>. До начала вашего следующего хода цель получает штраф состояния -1 к проверкам атаки, броскам урона и проверкам навыков против всех существ кроме вас, а также получает бонус состояния +1 к этим проверкам, когда выбирает вас целью.",
+  "url": "https://pf2.ruhttps://pf2.ru/exemplarepithets/the%20proud",
+  "source": "War of Immortals"
  },
  "epithet-the-radiant": {
-  "name": "The Radiant",
-  "html": "<p>Leaders must live bigger lives than any other, shining so brightly that they attract followers, inspire troops, and change the course of kingdoms. You are trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=39\">Diplomacy</a>. After you Spark Transcendence, you inspire an ally within 30 feet to push on, restoring Hit Points equal to 2 + double your level; this is a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=647\">mental</a> and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=590\">emotion</a> effect. The ally is then temporarily immune for 10 minutes.</p>",
-  "url": "https://2e.aonprd.com/Epithets.aspx?ID=6",
-  "source": "War of Immortals",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Блистательный",
+  "html": "Лидеры должны жить более яркой жизнью, чем кто-либо другой, своим сиянием привлекая последователей, вдохновляя войска и меняя ход истории королевств. Навык Дипломатия является для вас изученным. После активации Трансцендентности искры, вы вдохновляете союзника в радиусе 30 футов на новые свершения, восстанавливая ПЗ, равные 2 + удвоенное значение вашего уровня; это эффект с дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/647\" href=\"https://pf2.ru/traits/mental\">«ментальный»</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/590\" href=\"https://pf2.ru/traits/emotion\">«эмоции»</a>. После этого союзник становится временно невосприимчивым к эффекту на 10 минут.",
+  "url": "https://pf2.ruhttps://pf2.ru/exemplarepithets/the%20radiant",
+  "source": "War of Immortals"
  },
  "group-dominion-epithet": {
   "name": "Эпитет владычества",
-  "html": "<p>Your divinity has grown in power along with your deeds, allowing you to begin claiming dominion over aspects of creation. Choose one <a href=\"https://2e.aonprd.com/Epithets.aspx?Type=Dominion\">Dominion Epithet</a>. Each one grants a critical specialization ability you can use instead of any others you might have access to, and an ability you can use when you Spark Transcendence. You can benefit from no more than one epithet ability each time you Spark Transcendence. Some epithets grant additional benefits, such as feats.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=65"
+  "html": "Ваша божественность росла в силе вместе с вашими деяниями, позволив вам претендовать на господство над аспектами творения. Выберите один Властный эпитет. Каждый такой эпитет предоставляет вам собственные способности <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2203\" href=\"https://pf2.ru/rules/critical specialization?rule=2203\">критических эффектов</a>, которые вы можете использовать вместо любых других критических эффектов, к которым у вас может быть доступ. Также Властный эпитет даёт вам способность, которую вы можете использовать, когда вы применяете Трансцендентность искры. Вы можете получать перимущества не более чем от одной способности эпитета каждый раз, когда применяете Трансцендентность искры. Некоторые эпитеты предоставляют дополнительные преимущества, например, черты.\n<a class=\"anchor\" id=\"духовный-удар\">\n</a>",
+  "url": "https://pf2.ru/classes/exemplar"
  },
  "epithet-born-of-the-bones-of-the-earth": {
-  "name": "Born of the Bones of the Earth",
-  "html": "<p>Your dominion is over stone and soil, the pillars holding up the stage of history's great legends. You gain the Energized Spark feat (page 35) for your choice of earth or fire. When you critically succeed on a Strike and the target of the critical hit is standing on a surface of earth or stone, the target is driven down and mired in the ground. The target is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=81\">immobilized</a> and must succeed at an <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2296\">Escape</a> attempt against your class DC to end the immobilization. The creature doesn't become stuck if it is <a href=\"https://2e.aonprd.com/Traits.aspx?ID=632\">incorporeal</a>, is liquid (like a <a href=\"https://2e.aonprd.com/MonsterFamilies.aspx?ID=412\">water elemental</a> or some <a href=\"https://2e.aonprd.com/Traits.aspx?ID=665\">oozes</a>), has a burrow speed, or could otherwise escape without effort.</p><p>When you Spark Transcendence while standing on a surface of earth or stone, you can choose to shatter the surface in a 10-foot emanation, making it <a href=\"https://2e.aonprd.com/Rules.aspx?ID=453\">difficult terrain</a>. You are not affected by this difficult terrain.</p>",
-  "url": "https://2e.aonprd.com/Epithets.aspx?ID=7",
-  "source": "War of Immortals",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Рождённый из костей земли",
+  "html": "Вы властвуете над камнем и почвой, колоннами, поддерживающими сцену великих легенд истории. Вы получаете черту <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7154\" href=\"https://pf2.ru/feats/energized spark\">Заряженная искра</a> и должны выбрать землю или огонь. Когда вы критически преуспеваете в нанесении <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удара</a>, а поражённая цель стоит на поверхности из земли или камня, цель падает вниз и увязает в земле. Цель удара становится <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/81\" href=\"https://pf2.ru/conditions/immobilized\">Неподвижной</a> и должна преуспеть в проверке <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2296\" href=\"https://pf2.ru/actions/escape\">Освобождения</a> против вашей классовой СЛ, чтобы прекратить это состояние. Существо не застревает в земле, если оно <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/632\" href=\"https://pf2.ru/traits/incorporeal\">бестелесное</a>, жидкое (например, <a class=\"item-link quicklink item-link--monsterfamily\" data-key=\"monsterfamily/412\" href=\"https://pf2.ru/monsterfamilies/elemental, water\">элементаль воды</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/665\" href=\"https://pf2.ru/traits/ooze\">жижа</a>), имеет скорость рытья или может иным образом выбраться без усилий.<br>\nКогда вы используете Трансцендентность искры, стоя на поверхности из земли или камня, вы можете разбить поверхность в 10-футовой эманации, сделав её пересечённой местностью. На вас эта пересечённая местность не влияет.",
+  "url": "https://pf2.ruhttps://pf2.ru/exemplarepithets/born%20of%20the%20bones%20of%20the%20earth",
+  "source": "War of Immortals"
  },
  "epithet-dancer-in-the-seasons": {
-  "name": "Dancer in the Seasons",
-  "html": "<p>You flourish in spring and idle in summer, give in fall and take in winter. You gain the Energized Spark feat for your choice of cold, fire, void, or wood. When you critically succeed on a Strike, you can Step as a free action in a whirl of leaves, snow, blossoms, or shimmering heat. The season changes, rotating each time you use this ability.</p><p>When you Spark Transcendence, you gain temporary Hit Points equal to half your level as you are reinvigorated by the changing of the seasons; these temporary Hit Points last until the start of your next turn.</p>",
-  "url": "https://2e.aonprd.com/Epithets.aspx?ID=8",
-  "source": "War of Immortals",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Танцующий во временах года",
+  "html": "Вы расцветаете весной и проводите лето в наслаждении, теряете силы осенью и проводите зиму на грани анабиоза. Вы получаете черту <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7154\" href=\"https://pf2.ru/feats/energized spark\">Заряженная искра</a> и должны выбрать холод, огонь, пустоту или дерево. Когда вы критически преуспеваете в нанесении <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удара</a>, вы можете совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2304\" href=\"https://pf2.ru/actions/step\">Шаг</a> как свободное действие, исчезнув в вихре листьев, снега, цветов или мерцающего тепла. Сезон сменяется на следующий каждый раз, когда вы используете эту способность.<br>\nКогда вы используете Трансцендентность искры, то получаете временные ПЗ, равные половине вашего уровня, поскольку вы восстанавливаетесь благодаря смене сезонов; эти временные ПЗ сохраняются до начала вашего следующего хода.",
+  "url": "https://pf2.ruhttps://pf2.ru/exemplarepithets/dancer%20in%20the%20seasons",
+  "source": "War of Immortals"
  },
  "epithet-of-verse-unbroken": {
-  "name": "Of Verse Unbroken",
-  "html": "<p>Though you are a warrior, you respect the power of song, oratory, and other arts, knowing it is these forces that make fights worth fighting. You gain the Energized Spark feat for your choice of sonic or vitality. When you critically succeed on a Strike, haunting melodies play around the target, making them <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=94\">stupefied 1</a> unless they succeed on a Will save against your class DC.</p><p>When you Spark Transcendence, your divine spark releases a sublime song that harmonizes with your allies. Until the start of your next turn, any of your allies that starts their turn within 30 feet of you can hum to Sustain one of their effects that can be sustained. This is a free action triggered by the ally's turn beginning. Your song then ends, and that ally can't benefit from this ability again for 10 minutes. This is an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=541\">auditory</a> and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=647\">mental</a> effect.</p>",
-  "url": "https://2e.aonprd.com/Epithets.aspx?ID=9",
-  "source": "War of Immortals",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Несломленной вирши",
+  "html": "Хотя вы воин, вы уважаете силу песни, ораторского и других искусств, зная, что именно это делает битвы стоящими. Вы получаете черту <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7154\" href=\"https://pf2.ru/feats/energized spark\">Заряженная искра</a> и должны выбрать звук или жизнь. Когда вы критически преуспеваете в нанесении <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удара</a>, словно из ниоткуда вокруг цели начинают играть мелодии, преследуя её и делая цель <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/94\" href=\"https://pf2.ru/conditions/stupefied\">ошеломлённой 1</a>. Цель избегает эффекта, если преуспевает в испытании Воли против вашей классовой СЛ.<br>\nКогда вы используете Трансцендентность искры, божественная искра создаёт звуки возвышенной песни, которая гармонирует с вашими союзниками. До начала вашего следующего хода любой из ваших союзников, начинающий свой ход в пределах 30 футов от вас, может начать напевать эту песню, чтобы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддержать</a> один из собственных эффектов, который может быть поддержан. Это свободное действие, выполняемое в начале хода союзника. Когда ваша песня заканчивается, этот союзник не может снова воспользоваться этой способностью в течение 10 минут. Это эффект с дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/541\" href=\"https://pf2.ru/traits/auditory\">«слух»</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/647\" href=\"https://pf2.ru/traits/mental\">«ментальный»</a>.",
+  "url": "https://pf2.ruhttps://pf2.ru/exemplarepithets/of%20verse%20unbroken",
+  "source": "War of Immortals"
  },
  "epithet-peerless-under-heaven": {
-  "name": "Peerless under Heaven",
-  "html": "<p>For as long as there have been gods, they have made war, and you aim to stand atop the pile when the fighting's over. When you critically succeed on a Strike, divine skill at arms guides your weapon, granting you the <a href=\"https://2e.aonprd.com/Rules.aspx?ID=235\">critical specialization effect</a> for the weapon group. If you already had access to the critical specialization effect for this weapon, your weapon gains the additional critical specialization effect of the <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2841\"><i>grievous</i></a> rune.</p><p>After you Spark Transcendence, your impeccable battle form strikes fear. An enemy of your choice within 30 feet must succeed at a Will save against your class DC or be <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=76\">frightened 1</a>. That creature is then temporarily immune to this effect for 10 minutes. This is an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=590\">emotion</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=598\"><i>fear</i></a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=647\">mental</a>, and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=727\">visual</a> effect.</p>",
-  "url": "https://2e.aonprd.com/Epithets.aspx?ID=10",
-  "source": "War of Immortals",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Несравненный под небесами",
+  "html": "С тех пор, как существуют боги, они ведут войну. Вы же стремитесь остаться единственным победителем в этой битве. Когда вы критически преуспеваете в нанесении <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удара</a>, божественное мастерство направляет ваше оружие, предоставляя вам <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2203\" href=\"https://pf2.ru/rules/critical specialization?rule=2203\">критические эффекты</a> его группы. Если у вас уже был доступ к критическому эффекту для этого оружия, оно получает дополнительный критический эффект <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2841\" href=\"https://pf2.ru/equipment/grievous\">увечащей</a> руны.<br>\nПосле того, как вы используете Трансцендентность искры, ваша безупречная боевая форма вселяет страх. Враг в пределах 30 футов по вашему выбору должен преуспеть в испытании Воли против вашей классовой СЛ, иначе получает состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/76\" href=\"https://pf2.ru/conditions/frightened\">Испуг 1</a>. После этого цель становится временно невосприимчива к этому эффекту на 10 минут. Это эффект с дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/590\" href=\"https://pf2.ru/traits/emotion\">«эмоции»</a>, <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1524\" href=\"https://pf2.ru/spells/fear\">«ужас»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/647\" href=\"https://pf2.ru/traits/mental\">«ментальный»</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/727\" href=\"https://pf2.ru/traits/visual\">«зрение»</a>.",
+  "url": "https://pf2.ruhttps://pf2.ru/exemplarepithets/peerless%20under%20heaven",
+  "source": "War of Immortals"
  },
  "epithet-plunderer-of-the-hives-riches": {
   "name": "Plunderer of the Hive’s Riches",
@@ -246,11 +214,10 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "epithet-restless-as-the-tides": {
-  "name": "Restless as the Tides",
-  "html": "<p>Your dominion is over the ocean, the great source and ultimate taker of lives. You gain the Energized Spark feat for your choice of water or cold. When you critically succeed on a Strike, water blasts the target and those nearby. This deals bludgeoning splash damage equal to the number of weapon damage dice to the target and all creatures within 10 feet of it. This effect has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=732\">water</a> trait.</p><p>When you Spark Transcendence, you can Step, your body carried along by a surging tide. If your transcendence affected an enemy, you can instead move that enemy 5 feet in a direction of your choice unless it succeeds at a Fortitude save against your class DC. If you move an enemy who started out adjacent to you, you can Step into the space it vacated.</p>",
-  "url": "https://2e.aonprd.com/Epithets.aspx?ID=11",
-  "source": "War of Immortals",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Беспокойный подобно волнам",
+  "html": "Вы властвуете над океаном — великим источником и главным поглотителем жизней. Вы получаете черту <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7154\" href=\"https://pf2.ru/feats/energized spark\">Заряженная искра</a> и должны выбрать воду или холод. Когда вы критически преуспеваете в нанесении <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удара</a>, вода поражает цель и тех, кто находится рядом. Это наносит дробящий урон <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/699\" href=\"https://pf2.ru/traits/splash\">брызгами</a>, равный количеству костей урона оружия, цели и всем существам в радиусе 10 футов от неё. Этот эффект имеет дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/732\" href=\"https://pf2.ru/traits/water\">«вода»</a>.<br>\nКогда вы используете Трансцендентность искры, вы можете совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2304\" href=\"https://pf2.ru/actions/step\">Шаг</a> за счёт приливных сил, увлекающих ваше тело. Если ваша трансцендентность повлияла на врага, вы можете вместо этого переместить поражённого врага на 5 футов в направлении по вашему выбору с испытанием Стойкости против вашей классовой СЛ. Если вы перемещаете врага, который изначально был рядом с вами, вы можете Шагнуть в освободившееся пространство.",
+  "url": "https://pf2.ruhttps://pf2.ru/exemplarepithets/restless%20as%20the%20tides",
+  "source": "War of Immortals"
  },
  "epithet-trespasser-in-deaths-realm": {
   "name": "Trespasser in Death’s Realm",
@@ -260,44 +227,39 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "epithet-whose-cry-is-thunder": {
-  "name": "Whose Cry is Thunder",
-  "html": "<p>The sky overhead is yours to command as lightning strikes your soul. You gain the Energized Spark feat for your choice of electricity or sonic. When you critically succeed on a Strike, a thunderclap booms! The target must make a Fortitude saving throw against your class DC. On a failure, they are knocked <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=88\">prone</a> and <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=66\">deafened</a> for 1 minute. This is a sonic effect.</p><p>When you Spark Transcendence, you can choose to become electrically charged until the start of your next turn. Any creature that touches you or damages you with an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=719\">unarmed</a> attack or non-<a href=\"https://2e.aonprd.com/Traits.aspx?ID=684\">reach</a> melee weapon while you're charged takes 1d6 electricity damage as lightning courses back to them.</p>",
-  "url": "https://2e.aonprd.com/Epithets.aspx?ID=12",
-  "source": "War of Immortals",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Чей крик подобен грому",
+  "html": "Небо над головой принадлежит вам, и молнии пронизывают вашу душу. Вы получаете черту <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7154\" href=\"https://pf2.ru/feats/energized spark\">Заряженная искра</a> и должны выбрать электричество или звук. Когда вы критически преуспеваете в нанесении <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удара</a>, раздаётся раскат грома. Цель должна пройти испытание Стойкости против вашей классовой СЛ. При провале цель получает состояния <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/88\" href=\"https://pf2.ru/conditions/prone\">распластанность</a> и <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/66\" href=\"https://pf2.ru/conditions/deafened\">глухота</a> на 1 минуту. Это эффект с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/697\" href=\"https://pf2.ru/traits/sonic\">«звук»</a>.<br>\nКогда вы используете Трансцендентность искры, вы можете по желанию зарядиться электричеством до начала вашего следующего хода. Пока вы заряжены, любое существо, которое касается вас или наносит вам урон <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">безоружной</a> атакой или оружием ближнего боя без дескриптора <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/684\" href=\"https://pf2.ru/traits/reach\">«длинное»</a>, получает 1d6 урона электричеством, так как заряд бьёт его.",
+  "url": "https://pf2.ruhttps://pf2.ru/exemplarepithets/whose%20cry%20is%20thunder",
+  "source": "War of Immortals"
  },
  "group-sovereignty-epithet": {
   "name": "Эпитет суверенитета",
-  "html": "<p>The litany of heroic deeds left in your wake has caused your divine spark to blaze bright enough that it now illuminates your legacy. Choose one <a href=\"https://2e.aonprd.com/Epithets.aspx?Type=Sovereignty\">Sovereignty Epithet</a>, which grants you an ability you can use when you Spark Transcendence. You can benefit from no more than one epithet ability each time you Spark Transcendence.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=65"
+  "html": "Литания героических деяний совершенных вами, заставила божественную искру вспыхнуть достаточно ярко, чтобы теперь она освещала ваше наследие. Выберите один Суверенный эпитет, дающий вам способность, которую вы можете применить, когда используете Трансцендентность искры. Вы можете воспользоваться не более чем одной способностью эпитета каждый раз, когда используете Трансцендентность искры.\n<a class=\"anchor\" id=\"божественное-мастерство\">\n</a>",
+  "url": "https://pf2.ru/classes/exemplar"
  },
  "epithet-healer-of-the-world": {
-  "name": "Healer of the World",
-  "html": "<p>Your legacy is written in the lives you save. In your presence, coughs cease and aches abate, as a soft glow fills any living being in your presence. Magic flowing from one hand stitches wounds, and vigor ebbs from the other. After you Spark Transcendence, choose any number of willing or <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=95\">unconscious</a> creatures in a 30-foot emanation. Each of these creatures that's <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=69\">dying</a> loses the dying condition and remains unconscious at 0 Hit Points, and each one that isn't dying gains 10 temporary Hit Points that last until the start of your next turn. This is a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=623\">healing</a> <a href=\"https://2e.aonprd.com/Traits.aspx?ID=509\">vitality</a> effect.</p>",
-  "url": "https://2e.aonprd.com/Epithets.aspx?ID=13",
-  "source": "War of Immortals",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Исцелитель мира",
+  "html": "Ваше наследие останется в спасённых вами жизнях. Кашель прекращается, а боль утихает, поскольку мягкое свечение наполняет любое живое существо в вашем присутствии. Магия, исходящая из одной руки, заживляет раны, в то время как другая ободряет и наполняет силами. После того, как вы используете Трансцендентность искры, выберите любое количество согласных или находящихся <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/95\" href=\"https://pf2.ru/conditions/unconscious\">без сознания</a> существ в 30-футовой эманации. Каждое из этих существ, находящееся <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/69\" href=\"https://pf2.ru/conditions/dying\">при смерти</a>, теряет это состояние и остаётся без сознания с 0 ПЗ, а остальные цели в области получают по 10 временных ПЗ, которые действуют до начала вашего следующего хода. Это эффект с дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/623\" href=\"https://pf2.ru/traits/healing\">«исцеление»</a>  и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/509\" href=\"https://pf2.ru/traits/vitality\">«жизнь»</a>.",
+  "url": "https://pf2.ruhttps://pf2.ru/exemplarepithets/healer%20of%20the%20world",
+  "source": "War of Immortals"
  },
  "epithet-teacher-of-heroes": {
-  "name": "Teacher of Heroes",
-  "html": "<p>Those who make great names for themselves as heroes are called upon to train those who follow them, and such is your destiny—to be remembered not through your own deeds but through the progeny who you hope will one day surpass you. After you Spark Transcendence, you can attempt to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2367\">Recall Knowledge</a> about one enemy you can see as a free action and instantly transmit any knowledge you gain as a result to every ally within 60 feet. The first piece of knowledge you gain when Recalling Knowledge in this way is always the enemy's immunities. If the enemy has no immunities, you learn its greatest resistance; if it also possesses no resistances, you learn its greatest weakness; if it possesses none of the above, you learn its lowest saving throw.</p>",
-  "url": "https://2e.aonprd.com/Epithets.aspx?ID=14",
-  "source": "War of Immortals",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Наставник героев",
+  "html": "Те, кто прославил себя героическими поступками, призваны стать наставниками для своих последователей. Такова и ваша судьба — оставить память о себе не по собственным делам, а по делам последователей, которые, как вы надеетесь, однажды превзойдут вас. После использования Трансцендентности искры, вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2367\" href=\"https://pf2.ru/actions/recall knowledge\">Вспомнить информацию</a> об одном враге, которого видите, в качестве свободного действия и мгновенно передать любые знания, полученные от этого действия, каждому союзнику в радиусе 60 футов. Первое знание, которое вы получаете, когда Вспоминаете информацию таким образом, — это <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2893\" href=\"https://pf2.ru/rules/immunities, weaknesses, and resistances?rule=2893\">невосприимчивости</a> врага. Если у врага нет невосприимчивостей, вы узнаете его устойчивость с наибольшим значением. Если он не обладает устойчивостями, вы узнаете его самую серьёзную уязвимость. Если враг не обладает ничем из вышеперечисленного, вы узнаете его самый низкий модификатор испытаний.",
+  "url": "https://pf2.ruhttps://pf2.ru/exemplarepithets/teacher%20of%20heroes",
+  "source": "War of Immortals"
  },
  "epithet-the-last-ruler": {
-  "name": "The Last Ruler",
-  "html": "<p>Whether your destiny is monarch or god, the spirit of all rulers past and future grants you an unrivaled commanding presence. After you Spark Transcendence, you can exude an air of authority until the start of your next turn. If any enemy fails at an attack roll against you during this time, you can attempt an <a href=\"https://2e.aonprd.com/Skills.aspx?ID=40\">Intimidation</a> check to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2395\">Demoralize</a> that enemy as a free action as you rebuke it for its foolish attempt to stand against your authority.</p>",
-  "url": "https://2e.aonprd.com/Epithets.aspx?ID=15",
-  "source": "War of Immortals",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Последний правитель",
+  "html": "Независимо от того, монарх вы или бог, дух всех правителей прошлого и будущего наделяет вас непревзойдённым властным влиянием. После того, как вы используете Трансцендентность искры, вы можете источать ауру власти до начала следующего хода. Если какой-либо враг провалит проверку атаки против вас во время действия ауры, вы можете пройти проверку Запугивания для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2395\" href=\"https://pf2.ru/actions/demoralize\">Деморализации</a> этого врага в качестве свободного действия, упрекая его за глупую попытку противостоять вашей власти.",
+  "url": "https://pf2.ruhttps://pf2.ru/exemplarepithets/the%20last%20ruler",
+  "source": "War of Immortals"
  },
  "epithet-thief-of-moonlight": {
-  "name": "Thief of Moonlight",
-  "html": "<p>Though your tales are not sung out loud, they still live on as cautionary tales, whispers, tall tales, and half-believed rumors. You walk hidden behind stars, capable of taking anything; the lights of the heavens are not safe from your avarice. After you Spark Transcendence, as a free action you can attempt a check to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2409\">Palm an Object</a> or to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2410\">Steal</a> an item from an enemy within 30 feet. The relocated objects simply disappear and reappear in your hand.</p>",
-  "url": "https://2e.aonprd.com/Epithets.aspx?ID=16",
-  "source": "War of Immortals",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Похититель лунного света",
+  "html": "Хотя истории о вас не становятся основой рассказов об эпических свершениях, они все ещё живут как предостережения, небылицы и полуправдоподобные слухи. Вы скрываетесь среди звёздной ночи и в вашей власти забрать себе всё, что угодно. Кажется, что даже огни небесных светил не защищены от вашей алчности. После использования Трансцендентности искры, в качестве свободного действия вы можете пройти проверку для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2409\" href=\"https://pf2.ru/actions/palm an object\">Незаметного подбирания</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2410\" href=\"https://pf2.ru/actions/steal\">Кражи</a> предмета у врага в пределах 30 футов. Перемещённые предметы просто исчезают и появляются в вашей руке.",
+  "url": "https://pf2.ruhttps://pf2.ru/exemplarepithets/thief%20of%20moonlight",
+  "source": "War of Immortals"
  },
  "theme-spark": {
   "name": "Божественная искра",
@@ -312,102 +274,102 @@
   "html": "Ikon feats from 10th level on: the deeds of a demigod."
  },
  "feat-7154": {
-  "name": "Energized Spark",
-  "html": "<p>The energy of your spirit manifests as crackling lightning, the chill of winter, or the power of an element. Choose one of the following traits: <a href=\"https://2e.aonprd.com/Traits.aspx?ID=527\">air</a> (slashing), <a href=\"https://2e.aonprd.com/Traits.aspx?ID=555\">cold</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=585\">earth</a> (bludgeoning), <a href=\"https://2e.aonprd.com/Traits.aspx?ID=586\">electricity</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=604\">fire</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=505\">metal</a> (slashing), <a href=\"https://2e.aonprd.com/Traits.aspx?ID=669\">poison</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=697\">sonic</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=509\">vitality</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=510\">void</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=732\">water</a> (bludgeoning), or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=508\">wood</a> (piercing). You can choose for any <a href=\"https://2e.aonprd.com/Traits.aspx?ID=737\">spirit</a> damage dealt by your exemplar abilities to instead gain the trait and deal the corresponding damage type.</p><p><b>Special</b> You can select this feat multiple times, choosing a different damage type each time.</p>",
+  "name": "Заряженная искра",
+  "html": "Энергия вашего духа проявляется в виде потрескивающей молнии, зимнего холода или силы стихии. Выберите один из следующих дескрипторов: <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/527\" href=\"https://pf2.ru/traits/air\">«воздух»</a> (режущий), <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/555\" href=\"https://pf2.ru/traits/cold\">«холод»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/585\" href=\"https://pf2.ru/traits/earth\">«земля»</a> (дробящий), <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/586\" href=\"https://pf2.ru/traits/electricity\">«электричество»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/604\" href=\"https://pf2.ru/traits/fire\">«огонь»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/505\" href=\"https://pf2.ru/traits/metal\">«металл»</a> (режущий), <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/669\" href=\"https://pf2.ru/traits/poison\">«яд»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/697\" href=\"https://pf2.ru/traits/sonic\">«звук»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/509\" href=\"https://pf2.ru/traits/vitality\">«жизнь»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/510\" href=\"https://pf2.ru/traits/void\">«пустота»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/732\" href=\"https://pf2.ru/traits/water\">«вода»</a> (дробящий) или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/508\" href=\"https://pf2.ru/traits/wood\">«дерево»</a> (колющий). Для любой способности экземплара наносящей урон <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/737\" href=\"https://pf2.ru/traits/spirit\">духом</a>, вы можете вместо этого выбрать один из типов урона, указанный в описании этой черты, при этом способность получает выбранный дескриптор.<br>\n<b>Примечание:</b> эту черту можно брать несколько раз. Каждый раз вы выбираете новый дескриптор и тип урона.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7154",
-  "source": "War of Immortals pg. 35",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/energized%20spark",
+  "source": "Война Бессмертных"
  },
  "feat-7155": {
-  "name": "Sanctified Soul",
-  "html": "<p>You’ve drawn a line in the sand in the cosmic struggle between good and evil and chosen a side. You gain either the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=517\">holy</a> trait or the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=521\">unholy</a> trait. All your exemplar abilities that deal <a href=\"https://2e.aonprd.com/Traits.aspx?ID=737\">spirit</a> damage gain the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=519\">sanctified</a> trait, allowing you to apply your holy or unholy trait to them to better affect your chosen enemies</p>",
+  "name": "Освящённая душа",
+  "html": "Вы приняли решение и выбрали сторону в космическом противостоянии между добром и злом. Вы получаете дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/517\" href=\"https://pf2.ru/traits/holy\">«cвященный»</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/521\" href=\"https://pf2.ru/traits/unholy\">«нечестивый»</a>. Все ваши способности экземплара, наносящие урон <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/737\" href=\"https://pf2.ru/traits/spirit\">духом</a>, получают дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/519\" href=\"https://pf2.ru/traits/sanctified\">«освящённый»</a>, позволяющий вам применять к ним ваш дескриптор «cвященный» или «нечестивый», чтобы сильнее воздействовать на ваших избранных врагов.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7155",
-  "source": "War of Immortals pg. 35",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/sanctified%20soul",
+  "source": "Война Бессмертных"
  },
  "feat-7156": {
-  "name": "Twin Stars",
-  "html": "<p>Your divine spark embodies a primordial duality, and your ikon splits itself accordingly into two corresponding halves. You can use an <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2297\">Interact</a> action to split the imbued ikon into two copies of itself, which both gain the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=717\">twin</a> trait; these copies are identical except for one mirrored feature, such as a sun motif on one and a moon motif on another. You can use this ability again to fuse the two halves back into their original form. As these are both manifestations of the same object, your divine spark empowers the two halves as if they were a single ikon.</p>",
+  "name": "Звёзды-близнецы",
+  "html": "Ваша божественная искра воплощает изначальную двойственность, и ваша икона вслед за ней разделяется на две схожие половины. Вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2297\" href=\"https://pf2.ru/actions/interact\">Взаимодействием</a> разделить наделённую искрой икону на две её копии, каждая из которых получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/717\" href=\"https://pf2.ru/traits/twin\">«парное»</a>. Эти копии идентичны, за исключением одной зеркальной особенности, такой как гравировка в виде солнца на одной и луны на другой стороне. Вы можете снова использовать эту способность, чтобы объединить две половины обратно в их изначальную форму. Поскольку обе они являются проявлениями одного и того же объекта, ваша божественная искра усиливает обе половины, как если бы они были одной иконой.",
   "prereqText": "",
   "prereqHtml": "",
-  "fields": {},
+  "fields": {
+   "Использование": "применяется к одноручной оружейной иконе"
+  },
   "traits": [
    {
     "slug": "ikon",
-    "name": "Ikon"
+    "name": "Икона"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7156",
-  "source": "War of Immortals pg. 35",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/twin%20stars",
+  "source": "Война Бессмертных"
  },
  "feat-7157": {
-  "name": "Vow of Mortal Defiance",
-  "html": "<p>Having seen the wreckage left by the gods and their servitors as they play in their great war of good and evil, you’ve come to the only reasonable conclusion: they all must be cut from their silken thrones. You swear a vow to defeat one creature within 60 feet that has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=517\">holy</a> or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=521\">unholy</a> trait. The first time each round that you deal damage to that creature, you deal an additional 1d6 <a href=\"https://2e.aonprd.com/Traits.aspx?ID=737\">spirit</a> damage. You can’t use Vow of Mortal Defiance again until you or the target is defeated, flees, or the encounter ends.</p><p><b>Special</b> If you take this feat, you can’t become sanctified with the holy or unholy trait. Retraining out of this feat typically requires a major change of philosophy.</p>",
-  "prereqText": "You are not sanctified with the holy or unholy trait.",
-  "prereqHtml": "You are not <a href=\"https://2e.aonprd.com/Traits.aspx?ID=519\">sanctified</a> with the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=517\">holy</a> or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=521\">unholy</a> trait.",
+  "name": "Обет смертной непокорности",
+  "html": "Увидев разрушения, оставленные богами и их слугами, играющими в свою борьбу добра и зла вы пришли к единственному разумному выводу: все они должны быть сброшены со своих тронов. Вы клянётесь победить одно существо в пределах 60 футов, которое имеет дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/517\" href=\"https://pf2.ru/traits/holy\">«священный»</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/521\" href=\"https://pf2.ru/traits/unholy\">«нечестивый»</a>. В первый раз в каждом раунде, когда вы наносите урон этому существу, вы дополнительно наносите 1d6 урона <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/737\" href=\"https://pf2.ru/traits/spirit\">духом</a>. Вы не можете использовать Обет смертной непокорности снова, пока вы или цель не будете побеждены, или пока один из вас не сбежит или пока сцена не закончится.\n<br>\n<b>Примечание:</b> если вы возьмёте эту черту, вы не можете получить священное или нечестивое освящение. Переподготовка данной черты обычно требует значительных изменений философии.",
+  "prereqText": "У вас нет священного или нечестивого освящения",
+  "prereqHtml": "У вас нет священного или нечестивого освящения",
   "fields": {},
   "traits": [
    {
-    "slug": "auditory",
-    "name": "Auditory"
-   },
-   {
     "slug": "concentrate",
-    "name": "Concentrate"
-   },
-   {
-    "slug": "linguistic",
-    "name": "Linguistic"
+    "name": "Концентрация"
    },
    {
     "slug": "mental",
-    "name": "Mental"
+    "name": "Ментальный"
+   },
+   {
+    "slug": "auditory",
+    "name": "Слух"
+   },
+   {
+    "slug": "linguistic",
+    "name": "Язык"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7157",
-  "source": "War of Immortals pg. 35",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/vow%20of%20mortal%20defiance",
+  "source": "Война Бессмертных"
  },
  "feat-7158": {
-  "name": "Hurl at the Horizon",
-  "html": "<p>Your weapon flies from your hand as if propelled under its own power. The imbued ikon gains the following ability.</p><p><b>Immanence</b> Your weapon gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=711\">thrown</a> 15 feet trait, or increases its thrown distance by 10 feet if it already has the thrown trait.</p>",
+  "name": "Метнуть за горизонт",
+  "html": "Ваше оружие вылетает из руки так, словно им движет собственная сила. Наделённая этой чертой икона получает следующую способность.<br>\n<b>Имманентность:</b> ваше оружие получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/711\" href=\"https://pf2.ru/traits/thrown\">«метательное»</a> 15 футов или увеличивает дальность метания на 10 футов, если у него уже есть этот дескриптор.",
   "prereqText": "",
   "prereqHtml": "",
-  "fields": {},
+  "fields": {
+   "Использование": "применяется к метательной оружейной иконе или оружейной иконе ближнего боя"
+  },
   "traits": [
    {
     "slug": "ikon",
-    "name": "Ikon"
+    "name": "Икона"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7158",
-  "source": "War of Immortals pg. 35",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/hurl%20at%20the%20horizon",
+  "source": "Война Бессмертных"
  },
  "feat-7159": {
-  "name": "Leap the Falls",
-  "html": "<p>Reinforcing your legs with divine energy, you can leap the battlefield as powerfully as a salmon clearing a waterfall. The imbued ikon gains the following ability.</p><p><b>Immanence</b> You gain the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5189\">Powerful Leap</a> and <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5196\">Quick Jump</a> skill feats, allowing you to jump further and faster, even if you do not meet the prerequisites for them.</p>",
+  "name": "Перепрыгнуть водопад",
+  "html": "Укрепив свои ноги божественной энергией, вы сможете прыгать по полю боя так же мощно, как лосось, преодолевающий водопад. Наделённая этой чертой икона получает следующую способность.<br>\n<b>Имманентность:</b> вы получаете черты <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5189\" href=\"https://pf2.ru/feats/powerful leap\">Могучий прыжок</a> и <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5196\" href=\"https://pf2.ru/feats/quick jump\">Быстрый прыжок</a>, позволяющие вам прыгать дальше и быстрее, даже если вы не соответствуете критериям для них.",
   "prereqText": "",
   "prereqHtml": "",
-  "fields": {},
+  "fields": {
+   "Использование": "применяется к телесной иконе"
+  },
   "traits": [
    {
     "slug": "ikon",
-    "name": "Ikon"
+    "name": "Икона"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7159",
-  "source": "War of Immortals pg. 35",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/leap%20the%20falls",
+  "source": "Война Бессмертных"
  },
  "feat-4783": {
   "name": "Молниеносная смена",
@@ -417,6 +379,10 @@
   "fields": {},
   "traits": [
    {
+    "slug": "fighter",
+    "name": "Воин"
+   },
+   {
     "slug": "flourish",
     "name": "Усилие"
    }
@@ -425,24 +391,25 @@
   "source": "Основная книга игрока"
  },
  "feat-7160": {
-  "name": "Red-Gold Mortality",
-  "html": "<p>By channeling your divinity into a creature along with a strike, you can disrupt their ability to recover. The imbued ikon gains the following ability.</p><p><b>Immanence</b> When you successfully damage an enemy with the ikon, a marking appears around the wound, painted in the red of mortal blood and the gold of divine ichor. When the target would regain Hit Points, such as from a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=623\">healing</a> effect or an ability like <a href=\"https://2e.aonprd.com/MonsterAbilities.aspx?ID=62\">fast healing</a> or <a href=\"https://2e.aonprd.com/MonsterAbilities.aspx?ID=72\">regeneration</a>, it must attempt a Will save against your class DC to determine the effects, and then the marking fades. The marking otherwise fades after 1 minute.</p><p><b>Success</b> The creature regains the full number of Hit Points that would be healed.</p><p><b>Failure</b> The creature regains only half the number of Hit Points as the contradictory energies swirl within it.</p><p><b>Critical Failure</b> The creature doesn’t regain any Hit Points.</p>",
+  "name": "Смертность красного золота",
+  "html": "Направляя свою божественность в существо вместе с ударом, вы можете нарушить его способность к восстановлению. Наделённая этой чертой икона получает следующую способность.<br>\n<b>Имманентность:</b> когда вы успешно наносите урон врагу с помощью иконы, вокруг раны появляется отметка, окрашенная в красный цвет смертной крови и золотой цвет божественного ихора. Когда цель должна восстановить ПЗ, например, благодаря эффекту <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/623\" href=\"https://pf2.ru/traits/healing\">исцеления</a> или таких способностей как <a class=\"item-link quicklink link--popup item-link--monsterability\" data-key=\"monsterability/62\" href=\"https://pf2.ru/monsterabilities/fast healing\">Быстрое исцеление</a> или <a class=\"item-link quicklink link--popup item-link--monsterability\" data-key=\"monsterability/72\" href=\"https://pf2.ru/monsterabilities/regeneration\">Регенерация</a>, она должна пройти испытание Воли против вашей классовой СЛ, чтобы определить воздействующие на неё эффекты. После этого отметка исчезает. В ином случае отметка исчезает самостоятельно через 1 минуту.<br>\n<b>Успех:</b> существо восстанавливает полное количество ПЗ, на которое должно было быть исцелено.<br>\n<b>Провал:</b> существо восстанавливает лишь половину тех ПЗ, которые должны были быть исцелены, поскольку цели мешают исцелиться противоестевенные энергии, бушующие в ней.<br>\n<b>Критический провал:</b> существо не восстанавливает ПЗ.",
   "prereqText": "",
   "prereqHtml": "",
-  "fields": {},
+  "fields": {
+   "Использование": "применяется к оружейной иконе"
+  },
   "traits": [
    {
     "slug": "ikon",
-    "name": "Ikon"
+    "name": "Икона"
    },
    {
     "slug": "void",
-    "name": "Void"
+    "name": "Пустота"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7160",
-  "source": "War of Immortals pg. 35",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/red-gold%20mortality",
+  "source": "Война Бессмертных"
  },
  "feat-8008": {
   "name": "Follow the Threads of Fate",
@@ -469,52 +436,48 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-7161": {
-  "name": "Only the Worthy",
-  "html": "<p>You can designate your ikons as movable by only your own hand, leaving them fixed in place as surely as if they were lodged in stone. Whenever you Release an ikon, you can spend an action to command it to remain motionless. While motionless, the ikon can be moved only if 8,000 pounds of pressure are applied to it or if a creature uses <a href=\"https://2e.aonprd.com/Skills.aspx?ID=36\">Athletics</a> to Force Open the ikon with a DC equal to your class DC. You can Release your ikon over an adjacent prone enemy to hold them down with the ikon’s motionlessness—while so Released, you can’t use the ikon, but the enemy must succeed at the Athletics check to Stand or to move. The ikon automatically flies back to your hand when the effect is broken or if you spend an Interact action to hold out a hand and draw it back.</p>",
+  "name": "Только достойные",
+  "html": "Вы можете наделить свои иконы свойством, из-за которого они могут быть перемещены лишь вами, оставаясь зафиксированными на месте так же надёжно, как если бы они были замурованы в камне. Всякий раз, когда вы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2300\" href=\"https://pf2.ru/actions/release\">Отпускаете</a> икону, вы можете потратить действие, чтобы приказать ей оставаться неподвижной. Пока она неподвижна, икону можно переместить, только если на неё приложено давление в 8000 фунтов или если существо проходит проверку Атлетики для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2375\" href=\"https://pf2.ru/actions/force open\">Ломания</a> удерживающей икону силы против вашей классовой СЛ. Вы можете Отпустить свою икону над находящимся рядом <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/88\" href=\"https://pf2.ru/conditions/prone\">распластанным</a> противником, чтобы удерживать его неподвижным. Пока икона остаётся <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2300\" href=\"https://pf2.ru/actions/release\">Отпущеной</a>, вы не можете её использовать. Обездвиженный иконой противник должен преуспеть в проверке Атлетики, чтобы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2303\" href=\"https://pf2.ru/actions/stand\">Встать</a> или двигаться. Икона автоматически возвращается в вашу руку, когда эффект прерывается или если вы используете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2297\" href=\"https://pf2.ru/actions/interact\">Взаимодействие</a>, чтобы вытянуть руку и притянуть её.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "ikon",
-    "name": "Ikon"
+    "name": "Икона"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7161",
-  "source": "War of Immortals pg. 36",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/only%20the%20worthy",
+  "source": "Война Бессмертных"
  },
  "feat-7162": {
-  "name": "Steel on Steel",
-  "html": "<p>The ring of divinely empowered steel assails your enemies. <b>Transcendence—Ringing Challenge</b> <span class=\"action-icon\">2</span> (sonic, spirit, transcendence) You clang your ikon against a weapon, shield, or the ground, emitting a shock wave that deals 1d4 spirit damage and 1d4 sonic damage to all creatures in a 30-foot cone or 15-foot emanation (basic Fortitude save). A creature that critically fails its saving throw is deafened for 1 minute.</p><p>At 6th level and every 2 levels thereafter, the damage increases by 1d4 spirit damage and 1d4 sonic damage.</p>",
+  "name": "Сталь по стали",
+  "html": "Звон божественной стали атакует ваших врагов.\n<span class=\"in-box-ability\"><b>Трансцендентность—Звонкий вызов:</b> <span aria-label=\"Two Actions\" class=\"action-icon\" role=\"img\" title=\"Two Actions\">2</span> (<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/737\" href=\"https://pf2.ru/traits/spirit\">дух</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/697\" href=\"https://pf2.ru/traits/sonic\">звук</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/842\" href=\"https://pf2.ru/traits/transcendence\">трансцендентность</a>) вы ударяете иконой об оружие, щит или землю, вызывая ударную волну, которая наносит 1d4 урона духом и 1d4 урона звуком всем существам в 30-футовом конусе или 15-футовой эманации с обычным испытанием Стойкости. Существо, которое критически проваливает испытание, получает состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/66\" href=\"https://pf2.ru/conditions/deafened\">глухота</a> на 1 минуту.</span>\nНа 6 и каждые последующие 2  уровня урон увеличивается на 1d4 урона духом и 1d4 урона звуком.",
   "prereqText": "",
   "prereqHtml": "",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "ikon",
-    "name": "Ikon"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7162",
-  "source": "War of Immortals pg. 36",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "fields": {
+   "Использование": "применяется к оружейной иконе ближнего боя или к носимой иконе из <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/3189\" href=\"https://pf2.ru/rules/material statistics?rule=3189\">металла</a>, <span class=\"rhombus-wrap\">"
+  },
+  "traits": [],
+  "url": "https://pf2.ru/feats/steel%20on%20steel",
+  "source": "Война Бессмертных"
  },
  "feat-7163": {
-  "name": "Through the Needle's Eye",
-  "html": "<p>Your weapon strikes with the perfection your will demands. <b>Transcendence—Blinding of the Needle</b> <span class=\"action-icon\">2</span> (transcendence) You aim your weapon in a superficial cut above your opponent’s eye. Make a Strike with the imbued ikon. If that Strike is successful, the target must succeed at a Fortitude save against your class DC or become <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=59\">blinded</a> for 1 round or until it uses an Interact action to clear the blood from its vision.</p>",
+  "name": "Сквозь игольное ушко",
+  "html": "Ваша оружие поражает цели с совершенством, которого требует ваша воля.\n<span class=\"in-box-ability\"><b>Трансцендентность—Ослепление с точностью иглы:</b> <span aria-label=\"Two Actions\" class=\"action-icon\" role=\"img\" title=\"Two Actions\">2</span> (<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/842\" href=\"https://pf2.ru/traits/transcendence\">трансцендентность</a>) вы направляете своё оружие, нанося поверхностный порез по глазам противника. Нанесите <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a>, используя соответствующую икону. Если этот Удар успешен, цель должна преуспеть в испытании Стойкости против вашей классовой СЛ, иначе получит состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/59\" href=\"https://pf2.ru/conditions/blinded\">слепота</a> на 1 раунд или пока не использует действие <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2297\" href=\"https://pf2.ru/actions/interact\">Взаимодействие</a>, чтобы очистить свои глаза от крови.</span>",
   "prereqText": "",
   "prereqHtml": "",
-  "fields": {},
+  "fields": {
+   "Использование": "применяется к оружейной иконе"
+  },
   "traits": [
    {
     "slug": "ikon",
-    "name": "Ikon"
+    "name": "Икона"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7163",
-  "source": "War of Immortals pg. 36",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/through%20the%20needle's%20eye",
+  "source": "Война Бессмертных"
  },
  "feat-8009": {
   "name": "Topple the Titans",
@@ -536,50 +499,51 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-7164": {
-  "name": "Binding Serpents Celestial Arrow",
-  "html": "<p>As you prepare to shoot your weapon, you invoke divine serpents that bind your enemies. The imbued ikon gains the following ability.</p><p><b>Transcendence—Coiling Serpents</b> <span class=\"action-icon\">2</span> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=842\">transcendence</a>) Make a ranged <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strike</a> with your ikon. If the Strike hits, the target must succeed at a Reflex save against your class DC or the arrow transforms into a multitude of ethereal snakes that coil around the target, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=81\">immobilizing</a> it until it succeeds at an <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2296\">Escape</a> attempt against your class DC.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "ikon",
-    "name": "Ikon"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7164",
-  "source": "War of Immortals pg. 36",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-7165": {
-  "name": "Flow of War",
-  "html": "<p>Divine battle instincts take over your body, letting you move and lash out with instinctive speed. You become <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=89\">quickened</a> until the end of your turn and can use the extra action only to Strike or Stride.</p>",
+  "name": "Небесная стрела связующих змей",
+  "html": "Когда вы готовитесь выстрелить из своего оружия, вы призываете божественных змей, связывающих ваших врагов. Наполненная этой силой икона получает следующую способность.\n<span class=\"in-box-ability\"><b>Трансцендентность—Извивающиеся змеи:</b> <span aria-label=\"Two Actions\" class=\"action-icon\" role=\"img\" title=\"Two Actions\">2</span> (<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/842\" href=\"https://pf2.ru/traits/transcendence\">трансцендентность</a>) совершите дистанционный <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> своей иконой. Если Удар попадает в цель, то она должна преуспеть в испытании Реакции против вашей классовой СЛ, иначе стрела превратится во множество эфирных змей, которые обвиваются вокруг цели делая её <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/81\" href=\"https://pf2.ru/conditions/immobilized\">неподвижной</a>, пока она не преуспеет в <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2296\" href=\"https://pf2.ru/actions/escape\">Освобождении</a> против вашей классовой СЛ.</span>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "Your turn begins.",
-   "Frequency": "once per hour"
+   "Использование": "применяется к дистанционной оружейной иконе или оружейной иконе ближнего боя с дескриптором <span class=\"rhombus-wrap\">"
   },
-  "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7165",
-  "source": "War of Immortals pg. 37",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-7166": {
-  "name": "Motionless Cutter",
-  "html": "<p>Your weapon is so sharp even an insect alighting upon its still blade would be severed. Your weapon ikon gains the following ability.</p><p><b>Transcendence—Sever Four Dragonfly Wings</b> <span class=\"action-icon\">3</span> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=842\">transcendence</a>) Make a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strike</a> that deals slashing damage with your weapon ikon. If that Strike is successful, you can immediately make an additional Strike against a different target within your reach. You can continue making Strikes in this manner, each against a different target, until you have made a total of four Strikes or you miss with a Strike, whichever comes first. Each attack counts toward your multiple attack penalty, but you do not increase your penalty until you have made all your attacks.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
   "traits": [
    {
     "slug": "ikon",
-    "name": "Ikon"
+    "name": "Икона"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7166",
-  "source": "War of Immortals pg. 37",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/binding%20serpents%20celestial%20arrow",
+  "source": "Война Бессмертных"
+ },
+ "feat-7165": {
+  "name": "Поток войны",
+  "html": "Божественные боевые инстинкты овладевают вашим телом, позволяя двигаться и нападать с молниеносной скоростью. Вы становитесь <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/89\" href=\"https://pf2.ru/conditions/quickened\">Ускоренным</a> до конца вашего хода, но можете использовать дополнительное действие только для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удара</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2305\" href=\"https://pf2.ru/actions/stride\">Перемещения</a>.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {
+   "Частота": "1 в час",
+   "Условие": "начинается ваш ход"
+  },
+  "traits": [],
+  "url": "https://pf2.ru/feats/flow%20of%20war",
+  "source": "Война Бессмертных"
+ },
+ "feat-7166": {
+  "name": "Неподвижный резчик",
+  "html": "Ваше оружие настолько остро, что даже насекомое, севшее на его неподвижный клинок, будет разрезано. Ваша оружейная икона получает следующую способность.\n<span class=\"in-box-ability\"><b>Трансцендентность—Рассечь Четыре Крыла Стрекозы:</b> <span aria-label=\"Three Actions\" class=\"action-icon\" role=\"img\" title=\"Three Actions\">3</span> (<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/842\" href=\"https://pf2.ru/traits/transcendence\">трансцендентность</a>) совершите <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a>, который наносит режущий урон с помощью вашей оружейной иконы. Если этот Удар успешен, вы можете немедленно совершить дополнительный Удар по другой цели в пределах вашей досягаемости. Вы можете продолжать наносить Удары таким образом, каждый по другой цели, пока не совершите в общей сложности четыре Удара или не промахнётесь Ударом, в зависимости от того, что произойдёт раньше. Каждая атака учитывается при определении штрафа за последовательные атаки, но его значение не увеличивается, пока вы не совершите все атаки.</span>",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {
+   "Использование": "применяется к оружейной иконе ближнего боя, наносящей режущий урон"
+  },
+  "traits": [
+   {
+    "slug": "ikon",
+    "name": "Икона"
+   }
+  ],
+  "url": "https://pf2.ru/feats/motionless%20cutter",
+  "source": "Война Бессмертных"
  },
  "feat-5832": {
   "name": "Внеочередная атака",
@@ -591,6 +555,10 @@
    "Условие": "существо в вашей зоне досягаемости использует действие с дескриптором <span class=\"rhombus-wrap\">"
   },
   "traits": [
+   {
+    "slug": "barbarian",
+    "name": "Варвар"
+   },
    {
     "slug": "guardian",
     "name": "Защитник"
@@ -656,15 +624,14 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-7167": {
-  "name": "Additional Ikon",
-  "html": "<p>Your story has grown rich enough that three ikons can’t contain its full complexity. You gain a fourth ikon, which can be of any type.</p>",
+  "name": "Дополнительная икона",
+  "html": "Ваша история стала настолько богатой, что три иконы не могут в полной мере её запечатлеть. Вы получаете четвёртую икону, которая может быть иконой любого типа.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7167",
-  "source": "War of Immortals pg. 37",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/additional%20ikon",
+  "source": "Война Бессмертных"
  },
  "feat-8012": {
   "name": "As a Thousand Soldiers",
@@ -697,26 +664,25 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-7168": {
-  "name": "Battle Hymn to the Lost",
-  "html": "<p>Your movements in combat are an artistic dirge to those spirits who could not fight to see another day. You make a Strike. Regardless of whether the Strike succeeds, spirits of warriors who died gloriously in battle surge out to attack with you. They appear in a 30-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2386\">cone</a> if you make a melee Strike or in a 10-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2387\">emanation</a> around your target if you made a ranged Strike. Each enemy in the area takes 2d10 damage with a basic Reflex save against your class DC; you choose whether the damage is bludgeoning, piercing, or slashing. At 12th level and every 4 levels thereafter, the damage increases by 1d10.</p><p>As they join the battle, the spirits call your fallen allies back to the fight. Any of your allies in the area who are dying regain Hit Points equal to the damage you rolled. This is a divine, healing, vitality effect.</p>",
-  "prereqText": "of verse unbroken or peerless under heaven",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Epithets.aspx?ID=9\">of verse unbroken</a> or <a href=\"https://2e.aonprd.com/Epithets.aspx?ID=10\">peerless under heaven</a>",
+  "name": "Боевой гимн погибшим",
+  "html": "Ваши движения в бою — это художественная панихида по тем духам, которые не смогли сражаться, чтобы увидеть завтрашний день. Вы наносите <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a>. Независимо от того, успешен он или нет, духи воинов, которые славно погибли в битве, устремляются в атаку вместе с вами. Они появляются в 30-футовом <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2386\" href=\"https://pf2.ru/rules/cone?rule=2386\">конусе</a>, если вы совершаете Удар ближнего боя, или в 10-футовой <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2387\" href=\"https://pf2.ru/rules/emanation?rule=2387\">эманации</a> вокруг вашей цели, если вы совершаете дистанционный Удар. Каждый враг в области получает 2d10 урона с обычным испытанием Реакции против вашей классовой СЛ. Вы выбираете тип урона из дробящего, колющего или режущего. На 12 уровне и каждые 4 уровня после этого урон увеличивается на 1d10.<br>\nКогда духи присоединяются к битве, они призывают ваших павших товарищей обратно в бой. Любой из ваших союзников в области эффекта, находящийся <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/69\" href=\"https://pf2.ru/conditions/dying\">при смерти</a>, восстанавливает ПЗ, равные урону, который вы наносите по области. Это эффект с дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/579\" href=\"https://pf2.ru/traits/divine\">«сакральный»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/623\" href=\"https://pf2.ru/traits/healing\">«исцеление»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/509\" href=\"https://pf2.ru/traits/vitality\">«жизнь»</a>.",
+  "prereqText": "эпитет несломленной вирши или несравненный под небесами",
+  "prereqHtml": "эпитет <a class=\"item-link quicklink item-link--exemplarepithet\" data-key=\"exemplarepithet/9\" href=\"https://pf2.ru/exemplarepithets/of verse unbroken\">несломленной вирши</a> или <a class=\"item-link quicklink item-link--exemplarepithet\" data-key=\"exemplarepithet/10\" href=\"https://pf2.ru/exemplarepithets/peerless under heaven\">несравненный под небесами</a>",
   "fields": {
-   "Frequency": "once per hour"
+   "Частота": "1 в час"
   },
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "divine",
-    "name": "Divine"
+    "name": "Сакральный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7168",
-  "source": "War of Immortals pg. 37",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/battle%20hymn%20to%20the%20lost",
+  "source": "Война Бессмертных"
  },
  "feat-8013": {
   "name": "Forward Gaze into Life",
@@ -753,479 +719,484 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-7169": {
-  "name": "Raise Island",
-  "html": "<p>You churn the sea and fish up stone so your enemies together can receive their punishment. Each enemy in a 30-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2387\">emanation</a> must succeed at a Fortitude save against your class DC or be swept up to 15 feet to another location of your choice within the affected area and become <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> until the start of your next turn. Then, if you’re on a surface, a pillar of earth rises underneath you and lasts for 1 minute. The pillar is 10 feet tall, and its surface includes your space and a 5-foot emanation around you. After the pillar rises, you can attempt a melee Strike against one enemy in reach.</p>",
-  "prereqText": "born of the bones of the earth or restless as the tides",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Epithets.aspx?ID=7\">born of the bones of the earth</a> or <a href=\"https://2e.aonprd.com/Epithets.aspx?ID=11\">restless as the tides</a>",
+  "name": "Поднять остров",
+  "html": "Вы вспениваете море и вздымаете камень, чтобы покарать ваших врагов. Каждый враг в 30-футовой <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2387\" href=\"https://pf2.ru/rules/emanation?rule=2387\">эманации</a> должен преуспеть в испытании Стойкости против вашей классовой СЛ, иначе  будет отнесён на 15 футов в место по вашему выбору в пределах поражённой области, а также станет <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнутым врасплох</a> до начала вашего следующего хода. Затем, если вы находитесь на поверхности, под вами поднимается столб земли, который существует в течение 1 минуты. Столб имеет высоту 10 футов, и его площадь включает ваше пространство и 5-футовую эманацию вокруг вас. После того, как столб поднимется, вы можете совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> ближнего боя по одному врагу в пределах досягаемости.",
+  "prereqText": "эпитет рождённый из костей земли или беспокойный подобно волнам",
+  "prereqHtml": "эпитет <a class=\"item-link quicklink item-link--exemplarepithet\" data-key=\"exemplarepithet/7\" href=\"https://pf2.ru/exemplarepithets/born of the bones of the earth\">рождённый из костей земли</a> или <a class=\"item-link quicklink item-link--exemplarepithet\" data-key=\"exemplarepithet/11\" href=\"https://pf2.ru/exemplarepithets/restless as the tides\">беспокойный подобно волнам</a>",
   "fields": {
-   "Frequency": "once per hour"
+   "Частота": "1 в час"
   },
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "divine",
-    "name": "Divine"
+    "name": "Сакральный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7169",
-  "source": "War of Immortals pg. 37",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/raise%20island",
+  "source": "Война Бессмертных"
  },
  "feat-7170": {
-  "name": "Rejoice in Solstice Storm",
-  "html": "<p>You hold your arms out, and the fury of the seasons comes to your jubilant embrace. A storm spirals out from you, dealing 5d8 damage (see below) to each creature in a 30-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2387\">emanation</a>, with a basic Reflex save against your class DC. At 10th level and every 2 levels thereafter, the damage increases by 1d8. The emanation is quartered into four non-overlapping cones, each of a different season, which must be arranged clockwise from spring, to summer, to fall, to winter. Each cone has different traits, damage type, and a different effect to a creature that critically fails its saving throw; a creature large enough to be in multiple seasons can choose which it is affected by. <ul><li><b>Spring</b> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=586\">electricity</a>) Spring lightning deals electricity damage. Creatures who critically fail are left numb, becoming <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=61\">clumsy</a> 2 until the end of their next turn.</li><li><b>Summer</b> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=732\">water</a>) A summer monsoon deals bludgeoning damage. Creatures who critically fail are knocked <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=88\">prone</a> by hurricane winds.</li><li><b>Fall</b> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=590\">emotion</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=647\">mental</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=508\">wood</a>) Falling leaves deal slashing damage. Creatures who critically fail are gripped by melancholy, becoming <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> until the end of their next turn.</li><li><b>Winter</b> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=555\">cold</a>) A blizzard deals cold damage. Creatures who critically fail are <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=94\">stupefied</a> 2 until the end of their next turn as the cold numbs their senses.</li></ul></p>",
-  "prereqText": "whose cry is thunder or dancer in the seasons",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Epithets.aspx?ID=12\">whose cry is thunder</a> or <a href=\"https://2e.aonprd.com/Epithets.aspx?ID=8\">dancer in the seasons</a>",
+  "name": "Возрадоваться буре солнцестояния",
+  "html": "Вы поднимаете руки, и сама ярость смены сезонов приходит в ваши ликующие объятия. Из вас вырывается шторм, нанося 5d8 урона (см. ниже) каждому существу в 30-футовой <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2387\" href=\"https://pf2.ru/rules/emanation?rule=2387\">эманации</a> с обычным испытанием Реакции против вашей классовой СЛ. На 10 уровне и каждые 2 уровня после этого урон увеличивается на 1d8. Эманация разделена на четыре неперекрывающихся конуса, каждый из которых относится к разным сезонам, которые должны быть расположены по часовой стрелке по схеме весна - лето - осень - зима. Каждый конус имеет разные дескрипторы, тип урона и разный эффект для существа, которое критически проваливает своё испытание. Существо, достаточно большое, чтобы находиться в области нескольких сезонов, может само выбрать, какой из них на него повлияет.<br>\n• <b>Весна</b> (<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/586\" href=\"https://pf2.ru/traits/electricity\">электричество</a>): весенняя молния наносит урон электричеством. Существа, которые критически провалили испытание цепенеют, становясь <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/61\" href=\"https://pf2.ru/conditions/clumsy\">неуклюжими 2</a> до конца своего следующего хода.<br>\n• <b>Лето</b> (<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/732\" href=\"https://pf2.ru/traits/water\">вода</a>): летний муссон наносит дробящий урон. Существа, которые критически провалили испытание, падают <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/88\" href=\"https://pf2.ru/conditions/prone\">распластанными</a> под ураганными ветрами.<br>\n• <b>Осень</b> (<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/508\" href=\"https://pf2.ru/traits/wood\">дерево</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/647\" href=\"https://pf2.ru/traits/mental\">ментальный</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/590\" href=\"https://pf2.ru/traits/emotion\">эмоции</a>): падающие листья наносят режущий урон. Существа, которые критически провалили испытание, охвачены меланхолией, становясь <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнутыми врасплох</a> до конца своего следующего хода.<br>\n• <b>Зима</b> (<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/555\" href=\"https://pf2.ru/traits/cold\">холод</a>): метель наносит урон холодом. Существа, которые критически провалили испытание, <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/94\" href=\"https://pf2.ru/conditions/stupefied\">ошеломлены 2</a> до конца своего следующего хода, поскольку холод притупляет их чувства.",
+  "prereqText": "эпитет чей крик подобен грому или танцующий во временах года",
+  "prereqHtml": "эпитет <a class=\"item-link quicklink item-link--exemplarepithet\" data-key=\"exemplarepithet/12\" href=\"https://pf2.ru/exemplarepithets/whose cry is thunder\">чей крик подобен грому</a> или <a class=\"item-link quicklink item-link--exemplarepithet\" data-key=\"exemplarepithet/8\" href=\"https://pf2.ru/exemplarepithets/dancer in the seasons\">танцующий во временах года</a>",
   "fields": {
-   "Frequency": "once per hour"
+   "Частота": "1 в час"
   },
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
-   },
-   {
-    "slug": "divine",
-    "name": "Divine"
+    "name": "Концентрация"
    },
    {
     "slug": "manipulate",
-    "name": "Manipulate"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7170",
-  "source": "War of Immortals pg. 37",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-7171": {
-  "name": "Breath of Vital Ash",
-  "html": "<p>Reddish ash stains your ikon, impossible to clean off. Every time you exhale, a tinge of red and a scent of spiced smoke float upon your breath. The imbued ikon gains the following ability.</p><p><b>Transcendence—Mark the Center</b><span class=\"action-icon\">1</span> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=842\">transcendence</a>) You hold a hand to your lips and exhale, releasing enchanted red ash in a 15-foot cone. The ash clings to the vital areas of each enemy in the area for 1 minute. When a creature marked by the ash is hit and dealt damage by a Strike, it takes an additional 4d6 precision or vitality damage, then its mark ends. The damage type is whichever is worse for the creature, as determined by the GM. At 13th level and every 3 levels thereafter, the damage increases by 1d6.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "ikon",
-    "name": "Ikon"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7171",
-  "source": "War of Immortals pg. 38",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-7172": {
-  "name": "Exult in Violence",
-  "html": "<p>You let out a war cry as your blow lands true, and judgment descends on an enemy. A pillar of light deals 4d6 spirit damage with a basic Reflex save against your class DC to a different enemy selected at random within 30 feet of the target struck. This damage increases to 7d6 if you are 12th level and 10d6 if you are 17th level.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {
-   "Requirements": "You critically hit an enemy this turn."
-  },
-  "traits": [
-   {
-    "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Манипуляция"
    },
    {
     "slug": "divine",
-    "name": "Divine"
+    "name": "Сакральный"
+   }
+  ],
+  "url": "https://pf2.ru/feats/rejoice%20in%20solstice%20storm",
+  "source": "Война Бессмертных"
+ },
+ "feat-7171": {
+  "name": "Дыхание жизненного пепла",
+  "html": "Красноватый несмываемый пепел покрывает вашу икону. Каждый раз, когда вы выдыхаете, оттенки красного и аромат пряного дыма витают рядом с вами. Наполненная силой икона получает следующую способность.\n<span class=\"in-box-ability\"><b>Трансцендентность—Отметить уязвимость:</b> <span aria-label=\"Single Action\" class=\"action-icon\" role=\"img\" title=\"Single Action\">1</span> (<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/842\" href=\"https://pf2.ru/traits/transcendence\">трансцендентность</a>) вы подносите руку к губам и после глубокого вдоха выдыхаете полной грудью, выпуская зачарованный красный пепел в 15-футовом конусе. Пепел прилипает к жизненно важным органам каждого врага в области на 1 минуту. Когда существо, отмеченное пеплом, получает <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> и урон от него, ему наносится дополнительно 4d6 урона за точность или урона жизнью. Затем существо перестаёт быть отмеченным. Тип урона определяет ведущий, и это всегда тот тип, который хуже переносит существо. На 13 уровне и каждые 3 уровня после этого урон увеличивается на 1d6.</span>",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {
+   "Использование": "применяется к нательной иконе"
+  },
+  "traits": [
+   {
+    "slug": "ikon",
+    "name": "Икона"
+   }
+  ],
+  "url": "https://pf2.ru/feats/breath%20of%20vital%20ash",
+  "source": "Война Бессмертных"
+ },
+ "feat-7172": {
+  "name": "Ликовать в насилии",
+  "html": "Вы издаёте боевой клич, когда ваш удар достигает цели, и правосудие нисходит на врага. Столб света наносит 4d6 урона духом с обычным испытанием Реакции против вашей классовой СЛ другому врагу, выбранному случайным образом в пределах 30 футов от поражённой цели. Этот урон увеличивается до 7d6, если вы достигли 12 уровня, и до 10d6 на 17 уровне.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {
+   "Требования": "вы попали по врагу критическим ударом в этот ход"
+  },
+  "traits": [
+   {
+    "slug": "spirit",
+    "name": "Дух"
+   },
+   {
+    "slug": "concentrate",
+    "name": "Концентрация"
+   },
+   {
+    "slug": "divine",
+    "name": "Сакральный"
    },
    {
     "slug": "light",
-    "name": "Light"
-   },
-   {
-    "slug": "spirit",
-    "name": "Spirit"
+    "name": "Свет"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7172",
-  "source": "War of Immortals pg. 38",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/exult%20in%20violence",
+  "source": "Война Бессмертных"
  },
  "feat-7173": {
-  "name": "Fish from the Falls' Edge",
-  "html": "<p>Seeing your ally fall, you let out a cry, sending your divine spark to them temporarily to keep them from tumbling down the River of Souls. You prevent the triggering creature from dying and restore 5d8 Hit Points to them. The ally is invigorated by the touch of your divine power, gaining a +1 status bonus to their saving throws and AC for 1 round. Your divine spark remains with your ally, preventing you from gaining any of your ikons’ immanence effects until the start of your next turn, when it returns to an ikon of your choice.</p>",
+  "name": "Выловить с края водопада",
+  "html": "Увидев, что ваш союзник на грани смерти, вы издаёте крик, временно посылая ему свою божественную искру, чтобы та удержала его от падения в Реку Душ. Вы не даёте существу, спровоцировавшему это ответное действие, умереть и восстанавливаете ему 5d8 ПЗ. Союзник воодушевляется прикосновением вашей божественной силы, получая бонус состояния +1 к своим испытаниям и КБ на 1 раунд. Ваша божественная искра остаётся с вашим союзником, не давая вам получить какие-либо эффекты имманентности икон до начала вашего следующего хода, когда она вернётся в икону по вашему выбору.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "Your divine spark is empowering one of your ikons.",
-   "Trigger": "A living creature within 30 feet would die.",
-   "Frequency": "once per day"
+   "Частота": "1 в день",
+   "Условие": "живое существо в пределах 30 футов должно умереть",
+   "Требования": "божественная искра находится в одной из ваших икон"
   },
   "traits": [
    {
-    "slug": "divine",
-    "name": "Divine"
+    "slug": "vitality",
+    "name": "Жизнь"
    },
    {
     "slug": "healing",
-    "name": "Healing"
+    "name": "Исцеление"
    },
    {
-    "slug": "vitality",
-    "name": "Vitality"
+    "slug": "divine",
+    "name": "Сакральный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7173",
-  "source": "War of Immortals pg. 38",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/fish%20from%20the%20fall's%20edge",
+  "source": "Война Бессмертных"
  },
  "feat-7174": {
-  "name": "Journey Of the Sky Chariot",
-  "html": "<p>Small wings, flaming wheels, or another signifier of flight sprout from your ikon as it gains the power to lift you from the ground. Your ikon gains the following effects.</p><p><b>Immanence</b> Your ikon keeps you hovering even without conscious effort. You can remain in the air at the end of this turn, even if you didn’t use a Fly action. <b>Transcendence—Race the Skies</b> <span class=\"action-icon\">1</span> (concentrate, transcendence) You take your place among the heavens. For 1 minute, you gain a fly Speed equal to your Speed or 20 feet, whichever is greater.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "ikon",
-    "name": "Ikon"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7174",
-  "source": "War of Immortals pg. 38",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-7175": {
-  "name": "Mated Birds in Paired Flight",
-  "html": "<p>Your ikons bond like a pair of one-winged birds. This feat can be imbued in either a single ikon with multiple copies, such as one produced by the shadow sheath or with the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=7156\">Twin Stars</a> feat, or two separate ikons (bypassing the normal limit per ikon feat).</p><p><b>Immanence</b> As long as you hold one ikon, the other will return to find its partner. Both ikons gain the <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2845\">returning</a> rune. <b>Transcendence—Rejoin in Flight</b> <span class=\"action-icon\">2</span> (transcendence) You throw your weapon ikons to either side of a creature, and they seek each other out, converging on the target. Make two thrown Strikes against a target within the first range increment of both your weapon ikons. This counts as two attacks toward your multiple attack penalty, but the penalty doesn’t increase until after you’ve made both attacks. The target is flanked for both attacks (typically making it off guard against both attacks). If both Strikes hit, the target also takes an additional die of weapon damage. The weapons then return to your hand.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "ikon",
-    "name": "Ikon"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7175",
-  "source": "War of Immortals pg. 39",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-7176": {
-  "name": "Compliant Gold",
-  "html": "<p>You can command your weapon to shrink or grow, for convenience or power. Even when your ikon is not empowered, you can shrink it to a miniature size (with negligible Bulk) and keep it tucked behind an ear, in your hair, or in a similar discreet location. You can shrink your weapon or regrow it to its normal size as part of drawing it, putting it away, swapping it, or picking it up.</p><p><b>Immanence</b> Your ikon gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=684\">reach</a> trait. If it already had the reach trait, it instead increases your reach by an additional 10 feet, instead of the usual additional 5 feet. <b>Transcendence—Topple the Pillar of Heaven</b> <span class=\"action-icon\">2</span> (transcendence) Your ikon extends to an impossible length, striking all in its way. You deal 6d8 damage to all creatures in a 60-foot line, with a basic Reflex save against your class DC. The damage type matches that of your weapon. At 14th level and every two levels thereafter, the damage increases by 1d8.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "ikon",
-    "name": "Ikon"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7176",
-  "source": "War of Immortals pg. 39",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-7177": {
-  "name": "Extract Vow of Nonviolence",
-  "html": "<p>You entice or threaten a weapon, making it swear not to harm you. Attempt a <a href=\"https://2e.aonprd.com/Skills.aspx?ID=39\">Diplomacy</a> check to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2393\">Request</a> or an <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2393\">Intimidation</a> check to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2395\">Demoralize</a> against one weapon within 60 feet—even though most weapons are inanimate and mindless, your words somehow still can affect it as if it were living and you shared a language. The DC for this check is the Will DC of the creature wielding the weapon or a moderate DC for the weapon's level if it's unattended. If the weapon is an intelligent item, use its Will DC. Regardless of the result of the save, the weapon is then temporarily immune to Extract Vow of Nonviolence for 1 day.</p><p><b>Special</b> When you gain this feat, choose cold iron, duskwood, dawnsilver, or silver. For some reason—perhaps because you underestimate this material, or because you think it a friend—you are forever unable to use Extract Vow of Nonviolence on objects composed of the chosen material.</p><p><b>Critical Success</b> The object swears not to hurt you. You gain <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2318\">resistance</a> to all damage dealt by that specific weapon as the weapon attempts to mitigate harm to you. The resistance is equal to half your level and lasts for 10 minutes.</p><p><b>Success</b> As critical success, but the remaining duration decreases by 1 minute each time the weapon hits you (even if it deals no damage).</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "auditory",
-    "name": "Auditory"
-   },
-   {
-    "slug": "concentrate",
-    "name": "Concentrate"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7177",
-  "source": "War of Immortals pg. 39",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-7178": {
-  "name": "Rapid Spark",
-  "html": "<p>Your spark shifts to where it needs to be. You Shift Immanence.</p>",
+  "name": "Путешествие небесной колесницы",
+  "html": "Маленькие крылья, пылающие колеса или другие символы полёта вырастают из вашей иконы, когда она получает силу, чтобы поднять вас над землёй. Ваша икона получает следующие эффекты.<br>\n<b>Имманентность:</b> ваша икона удерживает вас в воздухе даже без сознательных усилий. Вы можете оставаться в воздухе в конце этого хода, даже если вы не использовали действие <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2312\" href=\"https://pf2.ru/actions/fly\">Полёт</a>.\n<span class=\"in-box-ability\"><b>Трансцендентность—Гонка в небесах:</b> <span aria-label=\"Single Action\" class=\"action-icon\" role=\"img\" title=\"Single Action\">1</span> (<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/561\" href=\"https://pf2.ru/traits/concentrate\">концентрация</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/842\" href=\"https://pf2.ru/traits/transcendence\">трансцендентность</a>) ваша сила позволяет вам занять своё место среди небес. На 1 минуту вы получаете скорость полёта, равную вашей скорости или 20 футов, в зависимости от того, что больше.</span>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "Your turn begins.",
-   "Frequency": "once per day"
+   "Использование": "применяется к телесной или носимой иконе"
   },
-  "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7178",
-  "source": "War of Immortals pg. 39",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "traits": [
+   {
+    "slug": "ikon",
+    "name": "Икона"
+   }
+  ],
+  "url": "https://pf2.ru/feats/journey%20of%20the%20sky%20chariot",
+  "source": "Война Бессмертных"
  },
- "feat-7179": {
-  "name": "Warped by Rage",
-  "html": "<p>Rage courses through your body, transforming you into a beast of battle. The imbued ikon gains the following abilities.</p><p><b>Immanence</b> You’re affected by a 4th-rank <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1514\"><i>enlarge</i></a> spell. You can choose to forgo this effect when your body ikon becomes empowered</p><p><b>Transcendence—Spasm of the Berserker</b> <span class=\"action-icon\">1</span> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=842\">transcendence</a>) Your body warps beyond recognition into a powerful, one eyed form. You’re affected by a 4th-rank enlarge spell and a 6th-rank <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1609\"><i>moon frenzy</i></a> spell, which both last until the end of your next turn. You can’t attempt to end the moon frenzy early.</p><p>If this ikon becomes empowered again, you can extend Spasm of the Berserker’s duration until the end of your next turn. While you’re already affected by Spasm of the Berserker, the transcend action becomes a free action to extend its duration until the end of your next turn.</p>",
+ "feat-7175": {
+  "name": "Парные птицы в парном полёте",
+  "html": "Ваши иконы связаны, как пара однокрылых птиц. Эта черта может быть воплощена либо в одной иконе с несколькими копиями, например, созданной <a class=\"item-link quicklink item-link--exemplarikon\" data-key=\"exemplarikon/14\" href=\"https://pf2.ru/exemplarikons/shadow sheath\">теневыми ножнами</a>, или чертой <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7156\" href=\"https://pf2.ru/feats/twin stars\">Звёзды-близнецы</a>, либо в двух отдельных иконах (игнорируя обычное ограничение на количество черт, влияющих на одну икону).<br>\n<b>Имманентность:</b> пока вы держите одну икону, другая вернётся, чтобы найти своего партнёра. Обе иконы получают <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2845\" href=\"https://pf2.ru/equipment/returning\">возвращающаяся</a> руну.\n<span class=\"in-box-ability\"><b>Трансцендентность—Воссоединиться в полёте:</b> <span aria-label=\"Two Actions\" class=\"action-icon\" role=\"img\" title=\"Two Actions\">2</span> (<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/842\" href=\"https://pf2.ru/traits/transcendence\">трансцендентность</a>) вы метаете свои оружейные иконы по обе стороны от существа, и они ищут друг друга, сходясь на цели. Сделайте два метательных <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удара</a> по цели в пределах первого шага дистанции обеих ваших оружейных икон. Это считается за две атаки при определении штрафа за последовательные атаки, но его значение не увеличивается, пока не совершёны оба Удара. Цель оказывается <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2375\" href=\"https://pf2.ru/rules/flanking?rule=2375\">взятой в тиски</a> (обычно это делает её <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнутой врасплох</a> против обеих атак). Если оба Удара попадают, цель также получает урон в размере дополнительной кости урона оружия. Затем оружейные иконы возвращаются в ваши руки.</span>",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {
+   "Использование": "применяется к одной или двум оружейным иконам, каждая из которых имеет дескриптор <span class=\"rhombus-wrap\">"
+  },
+  "traits": [
+   {
+    "slug": "ikon",
+    "name": "Икона"
+   }
+  ],
+  "url": "https://pf2.ru/feats/mated%20birds%20in%20paired%20flight",
+  "source": "Война Бессмертных"
+ },
+ "feat-7176": {
+  "name": "Послушное золото",
+  "html": "Вы можете приказать своему оружию уменьшиться или увеличиться, чтобы сделать его удобнее или придать большее усилие удару. Даже если ваша икона не усилена искрой, вы можете уменьшить её до миниатюрного размера (с <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2155\" href=\"https://pf2.ru/rules/bulk values?rule=2155\">незначительным весом</a>) и держать её за ухом, в волосах или в другом незаметном месте. Вы можете уменьшить своё оружие или увеличить его до нормального размера, когда вытаскиваете, убираете, меняете или поднимаете его.<br>\n<b>Имманентность:</b> ваша икона получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/684\" href=\"https://pf2.ru/traits/reach\">«длинное»</a>. Если у неё уже был этот дескриптор, вместо этого она увеличивает вашу досягаемость на 10 футов вместо обычных дополнительных 5 футов.\n<span class=\"in-box-ability\"><b>Трансцендентность—Свергнуть столп небесный:</b> <span aria-label=\"Two Actions\" class=\"action-icon\" role=\"img\" title=\"Two Actions\">2</span> (<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/842\" href=\"https://pf2.ru/traits/transcendence\">трансцендентность</a>) ваше оружие-икона простирается до невозможной длины, поражая всё на своём пути. Вы наносите 6d8 урона всем существам в 60-футовой линии с обычным испытанием Реакции против вашей классовой СЛ. Тип урона соответствует типу урона вашего оружия. На 14 уровне и каждые два уровня после этого урон увеличивается на 1d8.</span>",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {
+   "Использование": "применяется к оружейной иконе ближнего боя"
+  },
+  "traits": [
+   {
+    "slug": "ikon",
+    "name": "Икона"
+   }
+  ],
+  "url": "https://pf2.ru/feats/compliant%20gold",
+  "source": "Война Бессмертных"
+ },
+ "feat-7177": {
+  "name": "Призвать к обету против насилия",
+  "html": "Вы обольщаете оружие или угрожаете ему, заставляя его поклясться не причинять вам вреда. Пройдите проверку Дипломатии для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2393\" href=\"https://pf2.ru/actions/request\">Просьбы</a> или проверку Запугивания для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2395\" href=\"https://pf2.ru/actions/demoralize\">Деморализации</a> против одного оружия в радиусе 60 футов — хотя большинство оружий неодушевлено и бездумно, ваши слова каким-то образом все ещё могут повлиять на него, как если бы оно было живым, и вы говорили на одном языке. СЛ для этой проверки — это СЛ Воли существа, владеющего оружием, или <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2630\" href=\"https://pf2.ru/rules/adjusting difficulty?rule=2630\">обычная</a> СЛ для уровня оружия, если оно в данный момент безхозно. Если оружие является разумным предметом, используйте его СЛ Воли. Независимо от результата испытания, оружие временно невосприимчиво к <i>Призыву к обету против насилия</i> на 1 день.<br>\n<b>Критический успех:</b> объект клянётся не причинять вам вреда. Вы получаете <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2318\" href=\"https://pf2.ru/rules/resistance?rule=2318\">устойчивость</a> ко всему урону, наносимому этим конкретным оружием, поскольку оружие пытается смягчить наносимый вам вред. Устойчивость равна половине вашего уровня и длится 10 минут.<br>\n<b>Успех:</b> аналогичен критическому успеху, но оставшаяся длительность эффекта уменьшается на 1 минуту каждый раз, когда оружие попадает по вам (даже если не наносит урона).<br>\n<b>Примечание:</b> когда вы получите эту черту, выберите <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2916\" href=\"https://pf2.ru/equipment/cold iron\">холодное железо</a>, <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2918\" href=\"https://pf2.ru/equipment/duskwood\">сумеречное дерево</a>, <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2917\" href=\"https://pf2.ru/equipment/dawnsilver\">рассветное серебро</a> или <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2920\" href=\"https://pf2.ru/equipment/silver\">серебро</a>. По какой-то причине — возможно, потому что вы недооцениваете этот материал или потому что считаете его близким к вам — вы никогда не сможете использовать <i>Призыв к обету против насилия</i> на объектах, состоящих из выбранного материала.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
+    "slug": "concentrate",
+    "name": "Концентрация"
+   },
+   {
+    "slug": "auditory",
+    "name": "Слух"
+   }
+  ],
+  "url": "https://pf2.ru/feats/extract%20vow%20of%20nonviolence",
+  "source": "Война Бессмертных"
+ },
+ "feat-7178": {
+  "name": "Быстрая искра",
+  "html": "Ваша искра перемещается туда, где она нужна в этот момент. Вы совершаете действие <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/3030\" href=\"https://pf2.ru/actions/shift immanence\">Сдвиг имманентности</a>.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {
+   "Частота": "1 в день",
+   "Условие": "начинается ваш ход"
+  },
+  "traits": [],
+  "url": "https://pf2.ru/feats/rapid%20spark",
+  "source": "Война Бессмертных"
+ },
+ "feat-7179": {
+  "name": "Искажённый яростью",
+  "html": "Ярость проходит через ваше тело, превращая вас в настоящего зверя в битве. Наполненная силой икона получает следующие способности.<br>\n<b>Имманентность:</b> на вас действует заклинание <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1514\" href=\"https://pf2.ru/spells/enlarge\">увеличение</a> 4 круга. Вы можете воздержаться от этого эффекта, когда ваша телесная икона будет усилена.\n<span class=\"in-box-ability\"><b>Трансцендентность—Спазм берсерка:</b> <span aria-label=\"Single Action\" class=\"action-icon\" role=\"img\" title=\"Single Action\">1</span> (<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/842\" href=\"https://pf2.ru/traits/transcendence\">трансцендентность</a>) ваше тело деформируется до неузнаваемости в могучую одноглазую форму. На вас действует заклинание <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1514\" href=\"https://pf2.ru/spells/enlarge\">увеличение</a> 4 круга и заклинание <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1609\" href=\"https://pf2.ru/spells/moon frenzy\">лунное бешенство</a> 6 круга. Оба заклинания действуют до конца вашего следующего хода. Вы не можете пытаться прервать лунное бешенство до окончания его действия.</span>\nЕсли эта икона снова станет усиленной, вы сможете продлить действие Спазма берсерка до конца вашего следующего хода. Пока вы уже находитесь под действием Спазма берсерка, действие трансцендентности становится свободным действием, давая возможность продлить его эффект до конца вашего следующего хода.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {
+   "Использование": "применяется к телесной или носимой иконе"
+  },
+  "traits": [
+   {
     "slug": "ikon",
-    "name": "Ikon"
+    "name": "Икона"
    },
    {
     "slug": "morph",
-    "name": "Morph"
+    "name": "Метаморфоза"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7179",
-  "source": "War of Immortals pg. 39",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/warped%20by%20rage",
+  "source": "Война Бессмертных"
  },
  "feat-7180": {
-  "name": "Complete the Hero's Journey",
-  "html": "<p>As your divine spark travels through each of your ikons in turn, it gains power, culminating its journey when it enters your third ikon. You Spark Transcendence of your final ikon, but instead of its normal effect, the item casts the 3-action version of <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1552\"><i>harm</i></a> or <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1554\"><i>heal</i></a> heightened to half your level rounded up.</p>",
+  "name": "Завершить путь героя",
+  "html": "По мере того, как ваша божественная искра проходит через каждую из ваших икон одна за одной, искра набирает силу, завершая своё перемещения, когда она входит в третью икону. Вы активируете Трансцендентность искры вашей последней иконы, но вместо своего обычного эффекта предмет <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">сотворяет</a> версию за активность в 3 действия заклинание <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1552\" href=\"https://pf2.ru/spells/harm\">повреждение</a> или <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1554\" href=\"https://pf2.ru/spells/heal\">излечение</a>, усиленное до половины вашего уровня, округлённого вверх.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You have Sparked Transcendence of at least two different ikons in the last 10 minutes, and your divine spark currently dwells in a third ikon.",
-   "Frequency": "once per 10 minutes"
+   "Частота": "1 в 10 минут",
+   "Требования": "за последние 10 минут вы активировали Трансцендентность искры как минимум двух разных икон, и в настоящее время ваша божественная искра находится в третьей иконе"
   },
   "traits": [
    {
     "slug": "healing",
-    "name": "Healing"
+    "name": "Исцеление"
    },
    {
     "slug": "transcendence",
-    "name": "Transcendence"
+    "name": "Трансцендентность"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7180",
-  "source": "War of Immortals pg. 39",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/complete%20the%20hero's%20journey",
+  "source": "Война Бессмертных"
  },
  "feat-7181": {
-  "name": "Destined Victory",
-  "html": "<p>You demand a battle against your chosen enemy. The imbued ikon gains the following abilities.</p><p><b>Immanence</b> Whenever an enemy successfully Strikes you with a melee weapon, you gain a +2 status bonus to your AC against the next attack from that enemy before the start of your next turn. <b>Transcendence—Only You and I</b> <span class=\"action-icon\">1</span> (concentrate, transcendence) You draw your foe into a fated conflict—one you know you’ll win. Choose an enemy within your reach. Until the end of your next turn, that enemy gains a +2 circumstance bonus to attack rolls it makes against you, but it must attempt a Will save against your class DC whenever it tries to move away from you, Strike a target other than you, or Cast a Spell that doesn’t include you as a target. On a failure, the action or actions related to the failed attempt is disrupted. Whenever the enemy misses you with a Strike while this effect is active, you heal 1d8+5 Hit Points.</p>",
+  "name": "Предначертанная победа",
+  "html": "Вы требуете дуэли против выбранного вами врага. Наполненная силой икона получает следующие способности.<br>\n<b>Имманентность:</b> всякий раз, когда враг успешно наносит вам <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> оружием ближнего боя, вы получаете бонус состояния +2 к вашему КБ против следующей атаки этого врага до начала вашего следующего хода.\n<span class=\"in-box-ability\"><b>Трансцендентность—Только ты и я:</b> <span aria-label=\"Single Action\" class=\"action-icon\" role=\"img\" title=\"Single Action\">1</span> (<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/561\" href=\"https://pf2.ru/traits/concentrate\">концентрация</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/842\" href=\"https://pf2.ru/traits/transcendence\">трансцендентность</a>) вы втягиваете своего врага в роковой конфликт — тот, из которого вы точно выйдете победителем. Выберите врага в пределах вашей досягаемости. До конца вашего следующего хода этот враг получает ситуативный бонус +2 к проверкам атак, которые он совершает против вас, но он должен проходить испытание Воли против вашей классовой СЛ всякий раз, когда он пытается отойти от вас, совершить Удар по цели, отличной от вас или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">Сотворить заклинание</a>, которое не включает вас в качестве цели. В случае провала действие или действия, связанные с неудавшейся попыткой, прерываются. Всякий раз, когда враг промахивается по вам Ударом, пока этот эффект активен, вы исцеляетесь на 1d8+5 ПЗ.</span>",
   "prereqText": "",
   "prereqHtml": "",
-  "fields": {},
+  "fields": {
+   "Частота": "за последние 10 минут вы активировали Трансцендентность искры как минимум двух разных икон, и в настоящее время ваша божественная искра находится в третьей иконе",
+   "Использование": "применяется к носимой иконе"
+  },
   "traits": [
    {
     "slug": "ikon",
-    "name": "Ikon"
+    "name": "Икона"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7181",
-  "source": "War of Immortals pg. 40",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/destined%20victory",
+  "source": "Война Бессмертных"
  },
  "feat-7182": {
-  "name": "Infinite Blades Celestial Arrow",
-  "html": "<p>Each shot you launch multiplies itself with spiritual blades, rings, and other missiles that shower upon your foes. Your weapon ikon gains the following abilities.</p><p><b>Immanence</b> Whenever you successfully Strike an enemy with your weapon ikon, up to two enemies adjacent to the target take spirit damage equal to your weapon ikon’s damage dice as they are struck by duplicated missiles. <b>Transcendence—Heaven Rains an Ending</b> <span class=\"action-icon\">3</span> (transcendence) You shoot an arrow that multiplies into a dense cloud of weapons. Make one ranged Strike with a –2 penalty against each enemy you are aware of within a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2386\">cone</a> as long as your weapon’s first range increment. Roll the damage only once for all targets, and all the Strike’s damage is spirit damage instead of its normal type. Each attack counts toward your multiple attack penalty, the penalty doesn’t increase until you have made all your attacks.</p>",
+  "name": "Небесная стрела бесконечных клинков",
+  "html": "Каждый выпушенный вами снаряд множится в полёте, образуя поток из духовных клинков, режущих колец и схожих предметов, который обрушиваются на ваших врагов. Ваша оружейная икона получает следующие способности.<br>\n<b>Имманентность:</b> всякий раз, когда вы успешно поражаете врага своим оружейной иконой, до двух врагов, находящихся рядом с целью, получают урон духом, равный костям урона вашей оружейной иконы, поскольку они поражаются дубликатами снарядов.\n<span class=\"in-box-ability\"><b>Трансцендентность—В конце небеса проливаются дождём:</b> <span aria-label=\"Three Actions\" class=\"action-icon\" role=\"img\" title=\"Three Actions\">3</span> (<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/842\" href=\"https://pf2.ru/traits/transcendence\">трансцендентность</a>) вы стреляете снарядом, который разделяется, образуя плотное облако из своих копий. Совершите один дистанционный <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> со штрафом -2 против каждого врага, о котором вы знаете в пределах <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2386\" href=\"https://pf2.ru/rules/cone?rule=2386\">конуса</a> с размером в футах равного первому шагу дистанции вашего оружия. Расчитайте урон только один раз для всех целей. Весь урон от этого Удара считается уроном духом. Каждая атака учитывается при определении штрафа за последовательные атаки, но его значение не увеличивается, пока вы не совершите все атаки.</span>\n<b>Разъяснение:</b> в описании этой способности указан наносимый «урон духом, равный костям урона вашей оружейной иконы». Чтобы рассчитать этот урон, вы <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2302\" href=\"https://pf2.ru/rules/step 1: roll damage dice?rule=2302\">бросаете кости урона</a> оружия, но не добавляете модификатор характеристики и никаких других бонусов. Такой способ расчёта отличается от используемого в способностях, которые учитывают «количество костей урона оружия». Например, оружейная икона с костями урона 2d6 нанесёт 2d6 урона духом, но способность, дающая бонус, равный количеству костей урона, даст бонус +2.",
   "prereqText": "",
   "prereqHtml": "",
-  "fields": {},
+  "fields": {
+   "Использование": "применяется к дистанционной оружейной иконе"
+  },
   "traits": [
    {
     "slug": "ikon",
-    "name": "Ikon"
+    "name": "Икона"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7182",
-  "source": "War of Immortals pg. 40",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/infinite%20blades%20celestial%20arrow",
+  "source": "Война Бессмертных"
  },
  "feat-7183": {
-  "name": "Crown of Rule",
-  "html": "<p>This badge of office proclaims your sovereignty. The imbued ikon gains the following ability.</p><p><b>Transcendence—Heavy is the Crown</b> <span class=\"action-icon\">2</span> (concentrate, mental, spirit, transcendence) The weight of authority falls heavily upon you, as well as nearby creatures. All enemies in a 15 foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2385\">burst</a> within 60 feet take spirit damage equal to your level with a basic Will save against your class DC. Any enemy that fails its save must immediately kneel, dropping prone as a free action.</p>",
+  "name": "Корона правления",
+  "html": "Этот знак власти провозглашает ваше величие. Ваша икона получает следующую способность.\n<span class=\"in-box-ability\"><b>Tрансцендентность—Бремя власти:</b> <span aria-label=\"Two Actions\" class=\"action-icon\" role=\"img\" title=\"Two Actions\">2</span> (<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/737\" href=\"https://pf2.ru/traits/spirit\">дух</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/561\" href=\"https://pf2.ru/traits/concentrate\">концентрация</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/647\" href=\"https://pf2.ru/traits/mental\">ментальный</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/842\" href=\"https://pf2.ru/traits/transcendence\">трансцендентность</a>) бремя власти тяжким грузом ложится на вас и ближайших существ. Все враги в пределах 15-футового <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2385\" href=\"https://pf2.ru/rules/burst?rule=2385\">взрыва</a> в радиусе 60 футов получают урон духом, равный вашему уровню и проходят обычное испытание Воли против вашей классовой СЛ. Враг, проваливший испытание, немедленно падает на колени в качестве свободного действия, становясь <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2295\" href=\"https://pf2.ru/actions/drop prone\">распластанным</a>.</span>",
   "prereqText": "",
   "prereqHtml": "",
-  "fields": {},
+  "fields": {
+   "Использование": "применяется к носимой или телесной иконе"
+  },
   "traits": [
    {
     "slug": "ikon",
-    "name": "Ikon"
+    "name": "Икона"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7183",
-  "source": "War of Immortals pg. 40",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/crown%20of%20rule",
+  "source": "Война Бессмертных"
  },
  "feat-7184": {
-  "name": "Gift of the Immortal Herb",
-  "html": "<p>Your blood turns a divine gold, shining in moments its spilled and begetting new life. The imbued ikon gains the following effects.</p><p><b>Immanence</b> If your divine spark remains in your body ikon for 10 continuous minutes, you regrow one damaged or ruined limb or organ. <b>Transcendence—Shed the Mortal Skin</b> <span class=\"action-icon\">1</span> (healing, light, transcendence, vitality) Like the serpent, that most ancient of immortals, you shed your skin, revealing a glowing divine form. If you are currently taking persistent fire or acid damage, you immediately end the effect. Until the beginning of your next turn, you shed bright light in a 20 foot radius (and dim light for the next 20 feet) like a torch. The next time you are dealt damage by an enemy before the beginning of your next turn, you shed glowing ichor in a square adjacent to you, and where it hits the earth, a glowing, thorned herb grows. A creature other than you can pluck and consume the herb with an Interact action to regain a number of Hit Points equal to half of the damage you were dealt by the attack that sprouted the herb.</p>",
+  "name": "Дар бессмертной травы",
+  "html": "Ваша кровь обретает божественный золотой оттенок, сияя в моменты пролития и порождая новую жизнь. Ваша икона получает следующие способности.<br>\n<b>Имманентность:</b> если ваша божественная искра остаётся в телесной иконе непрерывно в течение 10 минут, вы восстанавливаете одну повреждённую или утраченную конечность либо орган.\n<span class=\"in-box-ability\"><b>Трансцендентность—Сбросить смертную кожу:</b> <span aria-label=\"Single Action\" class=\"action-icon\" role=\"img\" title=\"Single Action\">1</span> (<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/509\" href=\"https://pf2.ru/traits/vitality\">жизнь</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/623\" href=\"https://pf2.ru/traits/healing\">исцеление</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/640\" href=\"https://pf2.ru/traits/light\">свет</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/842\" href=\"https://pf2.ru/traits/transcendence\">трансцендентность</a>) подобно змею — древнейшему из бессмертных — вы сбрасываете кожу, обнажая сияющую божественную форму. Если вы в данный момент получаете <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительный урон</a> огнём или кислотой, эффект немедленно прекращается. До начала вашего следующего хода вы излучаете яркий свет в радиусе 20 футов и тусклый свет в следующих 20 футах, как факел. Если до начала вашего следующего хода враг нанесёт вам урон, вы источаете сияющий ихор, который, падая на землю в соседней клетке, порождает светящийся пучок травы. Любое существо (кроме вас) может сорвать и съесть траву, совершив <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2297\" href=\"https://pf2.ru/actions/interact\">Взаимодействие</a>, чтобы восстановить ПЗ в количестве, равном половине урона, который вызвал её появление.</span>",
   "prereqText": "",
   "prereqHtml": "",
-  "fields": {},
+  "fields": {
+   "Использование": "применяется к телесной иконе"
+  },
   "traits": [
    {
-    "slug": "healing",
-    "name": "Healing"
+    "slug": "vitality",
+    "name": "Жизнь"
    },
    {
     "slug": "ikon",
-    "name": "Ikon"
+    "name": "Икона"
+   },
+   {
+    "slug": "healing",
+    "name": "Исцеление"
    },
    {
     "slug": "light",
-    "name": "Light"
-   },
-   {
-    "slug": "vitality",
-    "name": "Vitality"
+    "name": "Свет"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7184",
-  "source": "War of Immortals pg. 41",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/gift%20of%20the%20immortal%20herb",
+  "source": "Война Бессмертных"
  },
  "feat-7185": {
-  "name": "Mark of The Sage",
-  "html": "<p>Your ikon gains a pin, stripe, or similar marking showing you as a master of your craft. The imbued ikon gains the following ability.</p><p><b>Transcendence—A Challenge for Heroes</b> <span class=\"action-icon\">2</span> (concentrate, mental, spirit, transcendence) You declare an enemy within 60 feet to be a heroic test. For 1 minute, that enemy deals an additional 10 spirit damage to you with each successful Strike or spell it targets you with. Whenever that enemy deals spirit damage to you, each ally who has the enemy in melee reach can attempt a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2256\">Reactive Strike</a> against it, even if the ally doesn’t normally have that reaction. If an ally successfully slays the enemy with a Reactive Strike due to this effect, that ally immediately gains temporary Hit Points equal to your level, which persist for 1 minute.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "ikon",
-    "name": "Ikon"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7185",
-  "source": "War of Immortals pg. 41",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-7186": {
-  "name": "Shroud of Ghosts",
-  "html": "<p>Your ikon is connected to the world of the spirits, allowing you to partially fade into their realm. The imbued ikon gains the following ability.</p><p><b>Transcendence—Skirt the Underworld</b> <span class=\"action-icon\">2</span> (concentrate, illusion, incapacitation, transcendence) You skirt into the world of the dead, becoming <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=83\">invisible</a> for 1 round, then Fly up to your Speed. Each enemy adjacent to you at any point during this movement must succeed at a Fortitude save against your class DC or become <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=59\">blinded</a> for 1 minute (or permanently on a critical failure). For each creature blinded by this effect, the duration of the granted invisibility extends by 1 round. Undead and other creatures with strong ties to the world of the dead, such as psychopomps, are immune to this effect.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "ikon",
-    "name": "Ikon"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7186",
-  "source": "War of Immortals pg. 41",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-7187": {
-  "name": "Strike Rivers, Seize Winds",
-  "html": "<p>Through sheer physical force, you can wrestle a river, lasso the winds, punch a hole to the molten center of the planet, or create other environmental disturbances via nothing but your own strength. You can create each of the following spell effects at the listed rank, but you can’t create effects more than once per hour and you can’t perform a given effect more than once per day: <b>4th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1562\"><i>hydraulic torrent</i></a>, <b>5th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1473\"><i>control water</i></a>, <b>6th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1559\"><i>howling blizzard</i></a>, <b>7th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1746\"><i>volcanic eruption</i></a>, <b>8th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1643\"><i>punishing winds</i></a>.</p><p>Creating the effects requires the same type and number of actions as Casting the Spell, and they use the higher of your class DC or spell DC when appropriate. Because you are creating these effects with your godly might rather than Casting a Spell, they can’t be dispelled or counteracted.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=7194\">Remake the World</a></p>",
+  "name": "Символ мудреца",
+  "html": "Вашу икону украшает деталь вроде булавки, ленты или другого символа, свидетельствующего о вашем мастерстве. Ваша икона получает следующую способность.\n<span class=\"in-box-ability\"><b>Трансцендентность—Испытание для героев:</b> <span aria-label=\"Two Actions\" class=\"action-icon\" role=\"img\" title=\"Two Actions\">2</span> (<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/737\" href=\"https://pf2.ru/traits/spirit\">дух</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/561\" href=\"https://pf2.ru/traits/concentrate\">концентрация</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/647\" href=\"https://pf2.ru/traits/mental\">ментальный</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/842\" href=\"https://pf2.ru/traits/transcendence\">трансцендентность</a>) вы провозглашаете, что борьба с врагом, которого вы можете выбрать в пределах 60 футов от вас, является достойным испытанием. На 1 минуту этот враг наносит вам дополнительные 10 урона духом при каждом успешном <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Ударе</a> или заклинании, направленном на вас. Каждый раз, когда этот враг наносит вам урон духом, союзники, находящиеся в области досягаемости для его ближнего боя, могут совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2256\" href=\"https://pf2.ru/actions/reactive strike\">Внеочередную атаку</a> по нему, даже если обычно у них нет такого ответного действия. Если союзник успешно убивает врага этой внеочередной атакой, он немедленно получает временные ПЗ, равные вашему уровню, которые сохраняются на 1 минуту.</span>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Frequency": "once per hour"
+   "Использование": "применяется к носимой иконе"
   },
-  "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7187",
-  "source": "War of Immortals pg. 41",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-7188": {
-  "name": "Branched Tree Of Pain",
-  "html": "<p>The blade of your ikon takes one or more notches, capable of dealing mortal pain to your foes.</p><p><b>Immanence</b> When you Strike with the ikon, you critically succeed if you roll a 19 on the die as long as that result would be a success. This has no effect on a 19 if the result would be a failure.</p><p><b>Transcendence</b>—Plant Thirty Barbs <span class=\"action-icon\">1</span> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=571\">death</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=842\">transcendence</a>) You snap off a fragment of your ikon within your opponent’s body, which threatens to burst into numerous barbs. Make a Strike with your ikon. If successful, barbs fill the target, dealing two die of weapon damage the first time the creature uses a move action on each of its turns; the barbs are made out of the same material as your weapon ikon and bypass resistances and such accordingly (for instance, a cold iron spear would create cold iron barbs). The barbs last for 1d4 rounds. If the target dies while the barbs are still in their body, the barbs burst forth in a forest of thorns covering the creature’s space, which are greater difficult terrain and deal piercing damage equal to half your level for each square that is moved into.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
   "traits": [
    {
     "slug": "ikon",
-    "name": "Ikon"
+    "name": "Икона"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7188",
-  "source": "War of Immortals pg. 41",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/mark%20of%20the%20sage",
+  "source": "Война Бессмертных"
  },
- "feat-7189": {
-  "name": "Eternity-Incinerating Blaze",
-  "html": "<p>The blaze of your divine spark is hot enough that it burns in not just the present, but the past and future as well. Whenever you score a critical hit with the imbued ikon, the target becomes doomed 1 or increases its doomed condition by 1. If the target’s maximum dying value is reduced to 0 by this ability, it immediately dies in a flash of spiritual fire that reduces its body to ash. This effect applies even when the ikon is not empowered. The ikon also gains the following transcendence ability.</p><p><b>Transcendence—Burn out of Time</b> <span class=\"action-icon\">2</span> (spirit, transcendence, void) An impossible amount of energy blazes in a sphere above you before compressing itself into your weapon. Strike one creature. The Strike deals an additional 3d8 spirit damage and 3d8 void damage. If the creature is reduced to 0 Hit Points, it’s immediately killed and reduced to ash, not in the present, but in the recent past, erasing the consequences of their recent actions. If a creature died within the last round as a result of the incinerated target’s actions, that creature is returned to life with 5d8 Hit Points at the location that it died as its death is retroactively undone.</p>",
+ "feat-7186": {
+  "name": "Призрачный саван",
+  "html": "Ваша икон связана с миром духов, позволяя вам отчасти переходить в их реальность. Ваша икона получает следующую способность.\n<span class=\"in-box-ability\"><b>Трансцендентность—Грань между мирами:</b> <span aria-label=\"Two Actions\" class=\"action-icon\" role=\"img\" title=\"Two Actions\">2</span> (<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/629\" href=\"https://pf2.ru/traits/illusion\">иллюзия</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/561\" href=\"https://pf2.ru/traits/concentrate\">концентрация</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/842\" href=\"https://pf2.ru/traits/transcendence\">трансцендентность</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/631\" href=\"https://pf2.ru/traits/incapacitation\">устранение</a>) вы скользите по краю мира мёртвых, становясь <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/83\" href=\"https://pf2.ru/conditions/invisible\">невидимым</a> на 1 раунд, после чего можете совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2312\" href=\"https://pf2.ru/actions/fly\">полёт</a> на расстояние до своей скорости. Каждый противник, находящийся рядом в любой момент этого перемещения, должен преуспеть в испытании Стойкости против вашей классовой СЛ, иначе станет <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/59\" href=\"https://pf2.ru/conditions/blinded\">слепым</a> на 1 минуту (или навсегда при критическом провале). За каждое ослеплённое существо длительность невидимости увеличивается на 1 раунд. <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/722\" href=\"https://pf2.ru/traits/undead\">Нежить</a> и другие существа с сильной связью с миром мёртвых (например, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/679\" href=\"https://pf2.ru/traits/psychopomp\">психопомпы</a>) невосприимчивы к этому эффекту.</span>",
   "prereqText": "",
   "prereqHtml": "",
-  "fields": {},
+  "fields": {
+   "Использование": "применяется к носимой иконе"
+  },
   "traits": [
    {
     "slug": "ikon",
-    "name": "Ikon"
+    "name": "Икона"
+   }
+  ],
+  "url": "https://pf2.ru/feats/shroud%20of%20ghosts",
+  "source": "Война Бессмертных"
+ },
+ "feat-7187": {
+  "name": "Поражай реки, захватывай ветра",
+  "html": "Используя лишь одну физическую силу, вы можете побороть реку, скрутить ветер, пробить дыру в расплавленном центре планеты или иным способом нанести существенный ущерб, используя только свою собственную силу. Вы можете создать каждый из следующих эффектов заклинаний указанных кругов, но вы не можете создавать эффекты чаще чем 1 раз в час, и вы не можете создавать один и тот же эффект более 1 раза в день: <b>4</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1562\" href=\"https://pf2.ru/spells/hydraulic torrent\">гидравлический поток</a>, <b>5</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1473\" href=\"https://pf2.ru/spells/control water\">власть над водой</a>, <b>6</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1559\" href=\"https://pf2.ru/spells/howling blizzard\">воющая вьюга</a>, <b>7</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1746\" href=\"https://pf2.ru/spells/volcanic eruption\">извержение вулкана</a>, <b>8</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1643\" href=\"https://pf2.ru/spells/punishing winds\">кружащие ветра</a>.<br>\nСоздание эффектов требует того же типа и количества действий, что и <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">сотворение заклинания</a>, и они используют значение вашей классовой СЛ или СЛ заклинаний (что выше). Поскольку вы создаёте эти эффекты своей божественной мощью, а не сотворением заклинания, их нельзя рассеять или нейтрализовать.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {
+   "Частота": "1 в час"
+  },
+  "traits": [],
+  "url": "https://pf2.ru/feats/strike%20rivers,%20seize%20winds",
+  "source": "Война Бессмертных"
+ },
+ "feat-7188": {
+  "name": "Разветвленное дерево боли",
+  "html": "На лезвии вашей иконы появляется одна или несколько зазубрин, способных причинить смертельную боль вашим врагам.<br>\n<b>Имманентность:</b> когда вы наносите <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> иконой, вы критически преуспеваете, если на кости выпадает 19, при условии, что этот результат будет успехом. Этот эффект не оказывает влияния, если проверка атаки была изначально провалена.\n<span class=\"in-box-ability\"><b>Трансцендентность—Посадить тридцать колючек:</b> <span aria-label=\"Single Action\" class=\"action-icon\" role=\"img\" title=\"Single Action\">1</span> (<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/571\" href=\"https://pf2.ru/traits/death\">смерть</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/842\" href=\"https://pf2.ru/traits/transcendence\">трансцендентность</a>) вы оставляете крохотный фрагмент своей иконы в теле противника, который грозит разрастись во множество шипов. Нанесите <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> своей иконой. В случае успеха шипы заполняют цель, нанося две кости урона оружием в первый раз, когда существо использует действие <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/658\" href=\"https://pf2.ru/traits/move\">движения</a> на каждом из своих ходов; шипы сделаны из того же материала, что и ваша оружейная икона, и обходят устойчивости и создают другие соответствующие материалу эффекты (например, копьё из холодного железа создаст шипы из холодного железа). Шипы сохраняются в течение 1d4 раундов. Если цель умирает, пока шипы все ещё находятся в её теле, они вырываются наружу плотным кустом, занимающим пространство существа, создавая сильно пересечённую местность, и наносят колющий урон, равный половине вашего уровня за каждую клетку, в которой образована местность.</span>",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {
+   "Использование": "применяется к оружейной иконе, наносящей колющий или режущий урон"
+  },
+  "traits": [
+   {
+    "slug": "ikon",
+    "name": "Икона"
+   }
+  ],
+  "url": "https://pf2.ru/feats/branced%20tree%20of%20pain",
+  "source": "Война Бессмертных"
+ },
+ "feat-7189": {
+  "name": "Испепеляющее вечность пламя",
+  "html": "Пламя вашей божественной искры достаточно горячо, чтобы пылать не только в настоящем, но и в прошлом и будущем. Всякий раз, когда вы наносите критический удар с помощью оружейной иконы, цель становится <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/67\" href=\"https://pf2.ru/conditions/doomed\">обречённой 1</a> или увеличивает свою обречённость на 1. Если максимальное значение состояния <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/69\" href=\"https://pf2.ru/conditions/dying\">при смерти</a> цели уменьшается до 0 этой способностью, она немедленно умирает во вспышке духовного огня, который превращает её тело в пепел. Этот эффект применяется даже тогда, когда икона не усилена искрой. Икона также получает следующую способность трансцендентности.\n<span class=\"in-box-ability\"><b>Трансцендентность—Выгорание времени:</b> <span aria-label=\"Two Actions\" class=\"action-icon\" role=\"img\" title=\"Two Actions\">2</span> (<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/737\" href=\"https://pf2.ru/traits/spirit\">дух</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/510\" href=\"https://pf2.ru/traits/void\">пустота</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/842\" href=\"https://pf2.ru/traits/transcendence\">трансцендентность</a>) невероятное количество энергии вспыхивает в сфере над вами, прежде чем устремиться в ваше оружие. Совершите <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> по одному существу. Удар наносит дополнительно 3d8 урона духом и 3d8 урона пустотой. Если у существа остаётся 0 ПЗ, оно немедленно погибает и превращается в пепел, не в настоящем, а в недавнем прошлом, стирая последствия его недавних действий. Если другое существо умерло в последнем раунде в результате действий сожжённой цели, это существо возвращается к жизни с 5d8 ПЗ в том месте, где оно умерло, поскольку его смерть отменяется в прошлом.</span>",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {
+   "Использование": "применяется к оружейной иконе"
+  },
+  "traits": [
+   {
+    "slug": "ikon",
+    "name": "Икона"
    },
    {
     "slug": "void",
-    "name": "Void"
+    "name": "Пустота"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7189",
-  "source": "War of Immortals pg. 42",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/eternity-incinerating%20blaze",
+  "source": "Война Бессмертных"
  },
  "feat-7190": {
-  "name": "Seven-Colored Cosmic Bridge",
-  "html": "<p>Your divine spark shines in a riot of shimmering colors, capable of carrying you through the world as fast as light itself. The imbued ikon gains the following abilities.</p><p><b>Immanence</b> (light, teleportation) Your weapon scatters rainbow-colored light across nearby surroundings, each a possible destination. When you successfully Strike an enemy, you can choose to teleport to an unoccupied location within 10 feet as a free action. <b>Transcendence—Fleeting Arc through Heaven and Earth</b> (light, spirit, teleportation, transcendence) <span class=\"action-icon\">3</span> You swing your weapon in a wide arc, releasing a blazing rainbow that deals 9d6 spirit damage and 9d6 damage of the same type as your weapon to all enemies in a 60-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2386\">cone</a>, with a basic Fortitude save against your class DC. As the rainbow ripples out, you use it as a bridge to teleport to any location within the effect’s area.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "ikon",
-    "name": "Ikon"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7190",
-  "source": "War of Immortals pg. 42",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-7191": {
-  "name": "Sunwrecker",
-  "html": "<p>Your weapon has the might of legends, capable of shooting or striking any light out of the sky. The imbued ikon gains the following abilities.</p><p><b>Immanence</b> (darkness) On a successful critical hit with the weapon, the weapon casts 2nd-rank darkness centered on the target of the attack. <b>Transcendence—Break the Sun’s Legs</b> (cold, concentrate, darkness, transcendence) <span class=\"action-icon\">2</span> You make a slashing motion over the brightest source of light, whether it’s a torch or the sun in the sky. A gash appears over the light source, visible to all, and devours the light. The entire area within a 120 foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2385\">burst</a> around you is affected by a 9th-rank darkness spell for 1 minute. The stolen light is channeled to your eyes, granting you greater <a href=\"https://2e.aonprd.com/MonsterAbilities.aspx?ID=59\">darkvision</a> for the duration of the effect.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "ikon",
-    "name": "Ikon"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7191",
-  "source": "War of Immortals pg. 42",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-7192": {
-  "name": "Cutting Without Blade",
-  "html": "<p>While tales of your divine ikons have spread far and wide, you’ve realized that, as they are all manifestations of your soul, the object itself is unnecessary. Your ikons disintegrate into golden light. Any ikon feats you’ve taken now apply to any applicable ikon you have, not just one, and you can immediately retrain any ikon feats you selected more than once.</p><p>Each day during your daily preparations, you can select one ikon feat of 16th level or lower and gain it temporarily for that day. You can place your divine spark into any object in your possession, even a nonthreatening object like a single strand of grass, to transform it into a fully functional copy of your ikon made out of pure divine radiance. You can do this as a free action immediately before or after Striking with or otherwise using the ikon.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7192",
-  "source": "War of Immortals pg. 43",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-7193": {
-  "name": "Reach for Immortality",
-  "html": "<p>Your divine spark is now a bonfire in your soul, bringing you to the very cusp of undying immortality. You cease aging. When you would die for any reason, you can Spark Transcendence as a free action that can be taken at any time, regardless of your current condition. You reach for your divine spark and seize it in your hand to survive at 0 Hit Points, purging yourself of any negative conditions. Invigorated by this return to life, you then heal yourself for half of your total Hit Points, Stand, instantly summon any held ikons to your hand, and Shift your Immanence to any of your ikons.</p>",
+  "name": "Семицветный вселенский мост",
+  "html": "Ваша божественная искра сияет в буйстве мерцающих цветов, способных нести вас по миру так же быстро, как сам свет. Ваша икона получает следующие способности.<br>\n<b>Имманентность:</b> (<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/640\" href=\"https://pf2.ru/traits/light\">свет</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/710\" href=\"https://pf2.ru/traits/teleportation\">телепортация</a>): ваше оружие рассеивает радужный свет по близлежащим окрестностям, каждое из которых является возможным пунктом назначения. Когда вы успешно наносите <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> врагу, вы можете совершить телепортацию в незанятое место в пределах 10 футов в качестве свободного действия.<br>\n<b>Трансцендентность—Дуга, летящая сквозь небеса и землю:</b> (<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/737\" href=\"https://pf2.ru/traits/spirit\">дух</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/640\" href=\"https://pf2.ru/traits/light\">свет</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/710\" href=\"https://pf2.ru/traits/teleportation\">телепортация</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/842\" href=\"https://pf2.ru/traits/transcendence\">трансцендентность</a>): <span aria-label=\"Three Actions\" class=\"action-icon\" role=\"img\" title=\"Three Actions\">3</span>\nвы совершаете взмах своим оружием по широкой дуге, выпуская пылающую радугу, которая наносит 9d6 урона духом и 9d6 урона того же типа, что и ваше оружие, всем врагам в 60-футовом <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2386\" href=\"https://pf2.ru/rules/cone?rule=2386\">конусе</a> с обычным испытанием Стойкости против вашей классовой СЛ. Когда радуга распространится, вы можете использовать её как мост для телепортации в любое место в пределах области эффекта.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Frequency": "once per day"
+   "Использование": "применяется к оружейной иконе ближнего боя"
+  },
+  "traits": [
+   {
+    "slug": "ikon",
+    "name": "Икона"
+   }
+  ],
+  "url": "https://pf2.ru/feats/seven-colored%20cosmic%20bridge",
+  "source": "Война Бессмертных"
+ },
+ "feat-7191": {
+  "name": "Солнцелом",
+  "html": "Ваше оружие обладает легендарной мощью и способно сразить любой небесный свет. Ваша икона получает следующие способности.<br>\n<b>Имманентность:</b> (<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/569\" href=\"https://pf2.ru/traits/darkness\">тьма</a>): при успешном критическом попадании оружием, оно <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">Сотворяет</a> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1480\" href=\"https://pf2.ru/spells/darkness\">тьма</a> 2 круга, с центром на цели атаки.<br>\n<b>Трансцендентность—Преклонить само солнце:</b> (<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/561\" href=\"https://pf2.ru/traits/concentrate\">концентрация</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/842\" href=\"https://pf2.ru/traits/transcendence\">трансцендентность</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/569\" href=\"https://pf2.ru/traits/darkness\">тьма</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/555\" href=\"https://pf2.ru/traits/cold\">холод</a>): <span aria-label=\"Two Actions\" class=\"action-icon\" role=\"img\" title=\"Two Actions\">2</span>\nВы делаете режущий взмах в сторону самого яркого источника света, будь то факел или солнце в небе. Над источником света появляется рана, видимая всем, и она поглощает свет. Вся область в 120 футовом <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2385\" href=\"https://pf2.ru/rules/burst?rule=2385\">взрыве</a> вокруг вас на 1 минуту попадает под действие заклинания <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1480\" href=\"https://pf2.ru/spells/darkness\">тьма</a> 9 круга. Поглощённый свет направляется в ваши глаза, предоставляя вам <a class=\"item-link quicklink link--popup item-link--monsterability\" data-key=\"monsterability/59\" href=\"https://pf2.ru/monsterabilities/darkvision\">острое ночное зрение</a> на время действия эффекта.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {
+   "Использование": "применяется в любой оружейной иконе"
+  },
+  "traits": [
+   {
+    "slug": "ikon",
+    "name": "Икона"
+   }
+  ],
+  "url": "https://pf2.ru/feats/sunwrecker",
+  "source": "Война Бессмертных"
+ },
+ "feat-7192": {
+  "name": "Резать без клинка",
+  "html": "За время, в течение которого рассказы о ваших божественных иконах распространились далеко и широко, вы поняли, что, поскольку все они являются проявлениями вашей души, вы не нуждаетесь в самом объекте. Ваши иконы распадаются в золотом свечении. Любые черты <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/840\" href=\"https://pf2.ru/traits/ikon\">икон</a>, которые вы выбрали, теперь применяются к любой подходящей под требования черт иконе, которая у вас есть, а не только к конкретной, и вы можете немедленно пройти <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2447\" href=\"https://pf2.ru/rules/retraining?rule=2447\">переподготовку</a> и получить любые допустимые черты вместо тех, которые взяли более одного раза.<br>\nКаждый день во время ваших ежедневных приготовлений вы можете выбрать одну черту иконы 16 уровня или ниже и получить её временно на этот день. Вы можете поместить свою божественную искру в любой объект, которым вы владеете, даже в неопасный, такой как пучок травы, чтобы превратить его в полностью функциональную копию вашей иконы, сделанную из чистого божественного сияния. Вы можете сделать это свободным действием непосредственно перед или после <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удара</a> или иного использования иконы.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {},
+  "traits": [],
+  "url": "https://pf2.ru/feats/cuting%20without%20blade",
+  "source": "Война Бессмертных"
+ },
+ "feat-7193": {
+  "name": "Дотянуться до бессмертия",
+  "html": "Ваша божественная искра теперь стала стойким пламенем в вашей душе, подводя вас к самому порогу бессмертия. Вы прекращаете стареть. Когда вы умираете по любой причине, вы можете активировать Трансцендентность искры в качестве свободного действия, которое можно выполнить в любое время, независимо от вашего текущего состояния. Вы тянетесь к своей божественной искре и хватаетесь за неё, чтобы выжить при достижении 0 ПЗ, очищая себя от любых негативных состояний. Воодушевлённый этим возвращением к жизни, вы исцеляете себя на половину своих ПЗ, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2303\" href=\"https://pf2.ru/actions/stand\">встаёте</a>, мгновенно призываете любые удерживаемые иконы в свою руку и совершаете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/3030\" href=\"https://pf2.ru/actions/shift immanence\">Сдвиг имманентности</a> для любой из своих икон.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {
+   "Частота": "1 в день"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7193",
-  "source": "War of Immortals pg. 43",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/reach%20for%20immortality",
+  "source": "Война Бессмертных"
  },
  "feat-7194": {
-  "name": "Remake the World",
-  "html": "<p>For the briefest of moments, you can reach into the realm of true gods, gaining the power to shape reality to your will. Once per day, you can create the effects of a <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=2\">divine</a> spell of 8th level or lower. The spell must be common or one to which you otherwise have access, and it costs as many actions as it would typically take to cast. Use your class DC in place of any necessary spell DC and your class DC –10 in place of any necessary counteract modifier or spell attack modifier. Because you are creating these effects with your godly might rather than Casting a Spell, they can’t be dispelled or counteracted, like Strike Rivers, Seize Winds.</p>",
-  "prereqText": "Strike Rivers, Seize Winds",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=7187\">Strike Rivers, Seize Winds</a>",
+  "name": "Создать мир заново",
+  "html": "На кратчайшие мгновения вы можете достичь царства истинных богов, обретя силу формировать реальность по своей воле. Один раз в день вы можете создавать эффекты <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/579\" href=\"https://pf2.ru/traits/divine\">сакрального</a> заклинания 8 круга или ниже. Заклинание должно быть <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/557\" href=\"https://pf2.ru/traits/common\">обычным</a> или таким, к которому у вас есть доступ. Это стоит столько же действий, сколько обычно требуется для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">сотворения</a> выбранного заклинания. Используйте свою классовую СЛ вместо любой необходимой СЛ заклинания и значение своей классовой СЛ –10 вместо любого необходимого модификатора <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/3280\" href=\"https://pf2.ru/rules/counteracting?rule=3280\">нейтрализации</a> или модификатора атаки заклинанием. Поскольку вы создаёте эти эффекты своей божественной мощью, а не <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">сотворяете заклинание</a>, их нельзя рассеять или нейтрализовать, как и эффекты черты Поражай реки, захватывай ветра.",
+  "prereqText": "Поражай реки, захватывай ветра",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/7187\" href=\"https://pf2.ru/feats/strike rivers, seize winds\">Поражай реки, захватывай ветра</a>",
   "fields": {},
   "traits": [
    {
     "slug": "divine",
-    "name": "Divine"
+    "name": "Сакральный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7194",
-  "source": "War of Immortals pg. 43",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/remake%20the%20world",
+  "source": "Война Бессмертных"
  }
 };

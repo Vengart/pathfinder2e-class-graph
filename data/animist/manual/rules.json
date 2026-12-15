@@ -48,6 +48,24 @@
       }
     ]
   },
+  "pf2ru": {
+    "cards": [
+      "animistpractice",
+      "animistapparition"
+    ],
+    "features": {
+      "Animistic Practice": "Практика анимиста",
+      "Apparition Attunement": "Синергия с сущностью",
+      "Animist Spellcasting": "Заклинания Анимиста",
+      "Apparition Spellcasting": "Заклинания Сущности",
+      "Vessel Spells": "Заклинание сосуда",
+      "Third Apparition": "Третья Сущность",
+      "Expert Protections": "Эксперт Защиты",
+      "Master of Mind and Spirit": "Мастер Разума и Духа",
+      "Fourth Apparition": "четвёртая Сущность",
+      "Supreme Incarnation": "Высшее воплощение"
+    }
+  },
   "themes": [
     "theme-apparition",
     "theme-wandering",

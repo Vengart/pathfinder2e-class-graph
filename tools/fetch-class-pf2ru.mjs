@@ -50,7 +50,7 @@ function featureSections(page, own = new Set()) {
     if (tail >= 0) details = details.slice(0, tail);
     const heads = [...details.matchAll(/<h([23])[^>]*>([\s\S]*?)<\/h\1>/g)].map((m) => ({
         level: Number(m[1]), at: m.index, end: m.index + m[0].length,
-        title: m[2].replace(/<[^>]+>/g, ' ').replace(/Уровень\s+\d+/, '').replace(/\s+/g, ' ').trim(),
+        title: m[2].replace(/<[^>]+>/g, ' ').replace(/уровень\s+\d+/i, '').replace(/\s+/g, ' ').trim(),
     }));
     const out = {};
     heads.forEach((h, i) => {
@@ -116,10 +116,13 @@ async function fetchClass(cls) {
     // ---------- карточки подкласса ----------
     const options = {};
     const noOption = [];
-    if (cfg.cards && aon.subclass) {
-        const norm = (s) => s.replace(/&#39;|'/g, '').toLowerCase().replace(/[^a-z]/g, '');
-        const cards = parseItemCards(page, cfg.cards);
-        for (const o of aon.subclass.options) {
+    // подкласс и наборы карточек из своих категорий AoN (сущности анимиста, иконы и эпитеты экземпляра, тактики командира)
+    const aonOptions = [...new Map([...(aon.subclass?.options || []), ...Object.values(aon.cardSets || {}).flat()]
+        .map((o) => [o.name, o])).values()];
+    if (cfg.cards && aonOptions.length) {
+        const norm = (s) => s.replace(/&#39;|'|’/g, '').toLowerCase().replace(/[^a-z]/g, '');
+        const cards = [cfg.cards].flat().flatMap((prefix) => parseItemCards(page, prefix));
+        for (const o of aonOptions) {
             const want = norm(cfg.cardAlias?.[o.name] || o.slug || slugify(o.name));
             const card = cards.find((c) => norm(c.slug) === want);
             if (card) options[o.name] = { name: card.name, html: card.html, url: card.url ? BASE + card.url : '' };
@@ -142,7 +145,7 @@ async function fetchClass(cls) {
         feats, options, features,
     });
     console.log(`  ${cls}: черт ${Object.keys(feats).length}/${aon.feats.length}` +
-        (aon.subclass ? `, карточек ${Object.keys(options).length}/${aon.subclass.options.length}` : '') +
+        (aonOptions.length ? `, карточек ${Object.keys(options).length}/${aonOptions.length}` : '') +
         `, особенностей ${Object.keys(features).length}/${Object.keys(cfg.features || {}).length}`);
     if (missing.length) console.log(`    нет на pf2.ru (${missing.length}): ${missing.join(', ')}`);
     if (untranslated.length) console.log(`    не переведены на pf2.ru (${untranslated.length}): ${untranslated.join(', ')}`);

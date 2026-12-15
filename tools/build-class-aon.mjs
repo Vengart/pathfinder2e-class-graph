@@ -340,7 +340,8 @@ async function translations(cls, graph, labels, slug, rules, raw) {
                     if (n.kind === 'feat') ownRu.feats++; else ownRu.options++;
                     continue;
                 }
-                const o = n.kind === 'option' && n.group === rules.aon.subclass?.group && ru.options?.[n.nameEn];
+                // карточки подкласса и наборов из категорий AoN (по английскому названию)
+                const o = n.kind === 'option' && ru.options?.[n.nameEn];
                 if (o) { out[lang][n.id] = { name: o.name, html: o.html, url: o.url }; ownRu.options++; continue; }
             }
             const hit = others.map((o) => ({ cls: o.cls, c: o.texts[lang]?.[n.id] })).find((x) => x.c && !x.c.note);

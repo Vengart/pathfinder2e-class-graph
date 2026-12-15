@@ -33,6 +33,18 @@
       "Guardian Mastery"
     ]
   },
+  "pf2ru": {
+    "features": {
+      "Guardian's Armor": "Броня защитника",
+      "Taunt": "Провокация",
+      "Guardian's Techniques": "Приёмы защитника",
+      "Tough to Kill": "Трудноубиваемый",
+      "Reaction Time": "Время реакции",
+      "Battle Hardened": "Боевая закалка",
+      "Unyielding Resolve": "Несгибаемая решимость",
+      "Guardian Mastery": "Мастер защитник"
+    }
+  },
   "themes": [
     "theme-taunt",
     "theme-intercept",
