@@ -46,6 +46,11 @@
       "Double Spellstrike": "Двойной зачарованный удар"
     }
   },
+  "docFoundry": {
+    "feats": {
+      "Vermilion Threads": "Vermillion Threads"
+    }
+  },
   "themes": [
     "theme-spellstrike",
     "theme-cascade",

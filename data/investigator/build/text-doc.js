@@ -2,28 +2,26 @@
 (window.CLASS_TEXT = window.CLASS_TEXT || {})["doc"] = {
  "root": {
   "name": "Сыщик",
-  "html": "A detective who pursues leads and devises stratagems, striking with Intelligence instead of brawn. The methodology is chosen at 1st level (cards above the tree); some feats require a particular methodology.<hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=59\">On the Case</a></h4><p>As an investigator, you think of your adventures as cases  waiting to be solved. You gain one activity and one reaction you can use to investigate cases: Pursue a Lead and Clue In.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=59\">Devise a Stratagem</a></h4><p>You can play out a battle in your head, using brains rather than brawn to execute an attack.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=59\">Strategic Strike</a></h4><p>When you strike carefully and with forethought, you deal a telling blow. When making a Strike that adds your Intelligence modifier to your attack roll due to Devising a Stratagem, you deal an additional 1d6 precision damage. As your investigator level increases, so too does the deadliness of your strategic strike. Increase the number of dice by one at 5th, 9th, 13th, and 17th levels.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=59\">Keen Recollection</a></h4><p>You can recall pertinent facts on topics that aren’t your specialty. Your proficiency bonus to untrained skill checks to Recall Knowledge is equal to your level instead of +0.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=59\">Skillful Lessons</a></h4><p>At 3rd level and every odd-numbered level thereafter, you gain a skill feat. This feat must be for an Intelligence-, Wisdom-, or Charisma-based skill, or for the skill you gained from your methodology.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=59\">Vigilant Senses</a></h4><p>Through your adventures, you’ve developed keen awareness and attention to detail. Your proficiency rank in Perception increases to master.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=59\">Deductive Improvisation</a></h4><p>You use your skills at deduction to perform whatever task is necessary to solve the case. You can attempt any check that requires you to be trained in a skill, even if you’re untrained in it; you can attempt any check that requires you to have expert proficiency in a skill so long as you’re trained in it; and you can attempt any check that requires you to have master proficiency in a skill as long as you have expert proficiency in it.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=59\">Incredible Senses</a></h4><p>You notice things that are almost impossible for an ordinary person to detect. Your proficiency rank for Perception increases to legendary.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=59\">Master Detective</a></h4><p>As a master detective, you can solve any case and find all the clues available. Your reputation precedes you, and even the most skilled criminals and deceivers fear you. Your proficiency rank for your investigator class DC increases to master.</p><p>In addition, if you enter a new location that includes another clue toward answering the question at the heart of one of your active investigations, the GM informs you of the existence of the clue and its type: an object, person, spell effect, or the like. When you find the clue, the GM informs you that you've done so.</p><p>If there is more than one clue in the location, the GM chooses one to inform you about. When you find any of the clues in that location, the GM informs you that you've done so, even if it wasn't the clue they'd chosen or there are other clues you haven't found.</p>",
+  "html": "<h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Заниматься расследованием</a></h4><p>Как сыщик, вы думаете о своих приключениях как о делах, которые ждут, когда их раскроют. Вы получаете одну активность и одну реакцию, которые вы используете, чтобы расследовать дела: <i>Расследовать дело</i> и <i>Подсказать</i>.</p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Придумать стратагему</a></h4><p>Для совершения атаки, вы можете разыграть битву в своей голове, используя мозги, а не мускулы. Вы получаете действие <i>Придумать стратагему</i>.</p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Стратегический удар</a></h4><p>Когда вы нападаете осторожно и предусмотрительно, то наносите ощутимый удар. Когда с помощью <i>Придумать стратагему</i> вы совершаете <i>Удар</i>, добавляющий к броску атаки ваш модификатор Интеллекта, то наносите дополнительные 1d6 точного урона.</p><p>С повышением вашего уровня сыщика, увеличивается и смертоносность вашего стратегического удара. Увеличьте количество костей на 1 на 5-м, 9-м, 13-м и 17-м уровнях.</p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Острое воспоминание</a></h4><p>Вы можете вспомнить факты, касающиеся тем не являющихся вашей специальностью. Ваш бонус мастерства для <i>Вспомнить информацию</i> в нетренированных навыках равен вашему уровню, вместо +0.</p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Уроки умения</a></h4><p>На 3-м уровне и на каждом нечетном уровне после него, вы получаете способность навыка. Эта способность должна быть для навыка, основанного на Интеллекте, Мудрости или Харизме, или для навыка, который вы получили от своей методики.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=59\">Vigilant Senses</a></h4><p>Through your adventures, you’ve developed keen awareness and attention to detail. Your proficiency rank in Perception increases to master.</p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Дедуктивная импровизация</a></h4><p>Вы используете свои навыки дедукции для выполнения любой задачи, необходимой для раскрытия дела.</p><p>Вы можете совершать любую проверку, которая требует от вас быть обученным навыку, даже если вы нетренированы в нём; если вы обучены навыку, то можете делать любую проверку, которая требует быть экспертом этого навыка; если вы являетесь экспертом навыка, то можете делать любую проверку, которая требует быть мастером этого навыка.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=59\">Incredible Senses</a></h4><p>You notice things that are almost impossible for an ordinary person to detect. Your proficiency rank for Perception increases to legendary.</p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Мастер-детектив</a></h4><p>Как мастер-детектив, вы можете решить любое дело и найти все доступные улики. Ваша репутация опережает вас, и даже самые сноровистые преступники и лжецы боятся вас. Ваше мастерство КС класса сыщика улучшается до мастера.</p><p>Если вы входите в новую локацию, где есть другие зацепки для раскрытия ответа на главный вопрос вашего расследования, Мастер информирует вас о существовании улики и ее вида: объект, личность, эффект заклинания и т.п. Когда вы находите зацепку, Мастер говорит вам что это она и есть.</p><p>Если в этой локации более одной зацепки, Мастер выбирает одну, о которой информирует вас. Когда вы находите любую из улик в этой локации, Мастер информирует вас, что вы нашли улику, даже если это была не та улика, которую он выбрал и даже если там есть другие улики, которые вы не обнаружили.</p>",
   "url": "https://2e.aonprd.com/Classes.aspx?ID=59",
-  "note": "Описание есть только в оригинале Archives of Nethys."
+  "note": "Части особенностей нет в переводе Дока и Юры — они показаны оригиналом Archives of Nethys."
  },
  "group-method": {
   "name": "Методология",
-  "html": "<p>Your studies have made you savvy in a broad spectrum of areas, but one particular investigative process drew your intense—even obsessive—interest. Choose a methodology.</p><p>Methodologies can be found <a href=\"https://2e.aonprd.com/Methodologies.aspx\">here</a>.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=59"
+  "html": "<p>Ваши исследования сделали вас подкованным во многих областях, но одна из них особенно привлекла ваш пристальный интерес. Выберите методику. Представлены следующие методики:</p><ul><li><i>Алхимические науки</i></li><li><i>Эмпиризм</i></li><li><i>Судебная медицина</i></li><li><i>Допрос</i></li></ul>",
+  "url": "https://pf2e.ru"
  },
  "method-alchemical-sciences": {
-  "name": "Alchemical Sciences",
-  "html": "<p>Your methodology emphasizes chemical and alchemical analysis, collecting information from unusual particles and fluids found on the scene. You possess enough alchemical know-how to whip up a few tinctures to help you with your cases.</p><p>You’re trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=37\">Crafting</a> and gain the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5117\">Alchemical Crafting</a> skill feat. You start with a standard <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2724\">formula book</a>, which contains the <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2214\">formulas</a> for two common 1st-level alchemical items of your choice (these must be <a href=\"https://2e.aonprd.com/Equipment.aspx?Category=6&amp;Subcategory=8\">elixirs</a> or <a href=\"https://2e.aonprd.com/Equipment.aspx?Category=6&amp;Subcategory=10\">tools</a>), in addition to the formulas gained from Alchemical Crafting. Each time you gain a level, you learn the formula for one common alchemical elixir or alchemical tool of any level of item you can create.</p><p>During your daily preparations, you can create a number of versatile vials equal to your Intelligence modifier. Statistics for versatile vials appear in the <a href=\"https://2e.aonprd.com/Classes.aspx?ID=56\">alchemist</a> class.</p><p>You gain the Quick Tincture action, which you can use to turn one of these vials into an elixir or alchemical tool for which you know the formula. If you have the ability to create versatile vials from more than one source (such as the <a href=\"https://2e.aonprd.com/Archetypes.aspx?ID=228\">alchemist multiclass archetype</a>), you can use any of your versatile vials for any ability you have that requires them.</p>",
+  "name": "Методика алхимических наук",
+  "html": "<p>Ваша методика делает упор на химический и алхимический анализ, сбор информации из найденных на месте происшествия необычных частиц и жидкостей. У вас достаточно алхимических ноу-хау, чтобы приготовить несколько настоек, которые помогут вам в ваших делах.</p><p>Вы обучены Ремеслу и получаете способность навыка <i>Алхимическое ремесло</i>. Дополнительно, вы бесплатно получаете стандартную <i>Книгу формул</i> и изучаете формулы 2 дополнительных обычных алхимических предметов 1-го уровня на свой выбор (они должны быть эликсирами или инструментами) в дополнение к формулам от \"Алхимического ремесла\". Каждый раз, когда вы получаете уровень, вы изучаете формулу 1 обычного алхимического эликсира или алхимического инструмента любого уровня предметов, которые вы можете создать.</p><p>Во время своих ежедневных приготовлений, вы можете создавать <i>универсальные склянки</i>, в количестве равном вашему модификатору Интеллекта.</p><p>Вы получаете действие <i>Быстрая настойка</i>, которое можете использовать, чтобы превратить одну из этих склянок в эликсир или алхимический инструмент, формулу которого знаете. Если вы можете создавать универсальные склянки из более чем одного источника (например, от архетипа <i>алхимика</i>, вы можете использовать любые свои универсальные склянки для любой особенности, для которой они нужны.</p>",
   "url": "https://2e.aonprd.com/Methodologies.aspx?ID=5",
-  "source": "Player Core 2",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2"
  },
  "method-empiricism": {
-  "name": "Empiricism",
-  "html": "<p>Everything comes down to data. Calculating statistics, running numbers, and using inductive reasoning allows you to determine the most likely outcome of any scenario, and anything out of place draws your keen attention.</p><p>You are trained in one Intelligence-based skill of your choice. You gain the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5938\">That’s Odd</a> investigator feat, and you gain the Expeditious Inspection free action.</p><p><strong>Investigator Feat</strong> <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5938\">That's Odd</a></p>",
+  "name": "Методика эмпиризма",
+  "html": "<p>Все сводится к данным. Вычисление статистики, текущих чисел и использование индуктивных рассуждений позволяют определить наиболее вероятный исход любого сценария, и ваше пристальное внимание привлекает все, что неуместно.</p><p>Вы обучены 1 навыку на основе Интеллекта на свой выбор. Вы получаете способность сыщика <i>Это странно</i> и свободное действие <i>Оперативное обследование</i>.</p>",
   "url": "https://2e.aonprd.com/Methodologies.aspx?ID=6",
-  "source": "Player Core 2",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2"
  },
  "method-esoterica": {
   "name": "Esoterica",
@@ -33,18 +31,16 @@
   "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
  },
  "method-forensic-medicine": {
-  "name": "Forensic Medicine",
-  "html": "<p>You’ve learned that in most cases, especially murders, criminals tend to leave more evidence of the crime on the body than they’d like to believe. Information from bruising, bone fractures, blood spatters, and even the life cycle of carrion insects can provide valuable clues that help reconstruct the scene.</p><p>You’re trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=42\">Medicine</a> and gain the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=6483\">Forensic Acumen</a> and <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5125\">Battle Medicine</a> skill feats. When you use Battle Medicine, on a success the target recovers additional Hit Points equal to your level, and the target becomes temporarily immune for only 1 hour, not 1 day.</p>",
+  "name": "Методика судебной медицины",
+  "html": "<p>Вы знаете, что в большинстве случаев, особенно в убийствах, преступники обычно оставляют на теле больше следов преступления, чем им бы хотелось. Информация о синяках, переломах костей, брызгах крови и даже жизненном цикле насекомых-падальщиков может дать ценные подсказки, которые помогут восстановить картину преступления.</p><p>Вы обучены Медицине, а также получаете способности навыка <i>Судебно-медицинская проницательность</i> и <i>Боевая медицина</i>. Когда вы используете <em>\"Боевую медицину\"</em>, то в случае успеха цель восстанавливает дополнительные ОЗ, равные вашему уровню, и цель становится временно иммунной только на 1 час, а не на 1 день.</p>",
   "url": "https://2e.aonprd.com/Methodologies.aspx?ID=7",
-  "source": "Player Core 2",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2"
  },
  "method-interrogation": {
-  "name": "Interrogation",
-  "html": "<p>People can’t help but trust you, whether through your inherent likableness or your firm insistence on sticking to the truth. You have a way about you that gets others talking, and you’ve developed interrogative techniques to help you get to the truth of your investigations.</p><p>You are trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=39\">Diplomacy</a>. You gain the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5184\">No Cause for Alarm</a> skill feat. You can also Pursue a Lead at the same time you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2392\">Make an Impression</a>, as long as you ask a question related to the creature with which you’re conversing or a topic of your conversation. You also gain the Pointed Question action.</p>",
+  "name": "Методика допроса",
+  "html": "<p>Люди не могут не доверять вам, будь то из-за вашего врожденного умения вызывать симпатию или твердого настойчивого стремления придерживаться истины. У вас есть способ заставить других говорить, и вы разработали методы допроса, которые помогают вам добраться до истины ваших расследований.</p><p>Вы обучены Дипломатии. Вы получаете способность навыка <i>Не надо пугаться</i>. Еще вы можете <i>Расследовать дело</i> пока <i>Производите впечатление</i>, если вы задаете вопрос, касающийся существа, с которым общаетесь, или о предмете вашего разговора. Еще вы получаете действие <i>Наводящий вопрос</i>.</p>",
   "url": "https://2e.aonprd.com/Methodologies.aspx?ID=8",
-  "source": "Player Core 2",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2"
  },
  "theme-stratagem": {
   "name": "Стратагемы",
@@ -67,63 +63,58 @@
   "html": "Rare feats of the Greenwatch: tracking and defying the fey."
  },
  "feat-5934": {
-  "name": "Eliminate Red Herrings",
-  "html": "<p>You have a keen sense for avoiding spurious lines of inquiry. When you roll a critical failure on a skill check to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2367\">Recall Knowledge</a> related to a question about one of your active investigations, you get a failure instead.</p>",
+  "name": "Никаких ложных следов",
+  "html": "<p>У вас обостренное чутьё, позволяющее избегать надуманных нитей расследования. Когда вы получаете критический провал при проверке навыка, чтобы <i>Вспомнить информацию</i>, связанную с вопросом об одном из ваших активных расследований, результат считается обычным провалом.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5934",
-  "source": "Player Core 2 pg. 106",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2 pg. 106"
  },
  "feat-5935": {
-  "name": "Flexible Studies",
-  "html": "<p>You've collected a cross-section of information on various disciplines you can refer to when preparing for various tasks. During your daily preparations, you can cram on a certain subject to become temporarily trained in one skill of your choice. This proficiency lasts until you prepare again. As this proficiency is temporary, you can't use it as a prerequisite for a permanent character option like a skill increase or a feat.</p>",
+  "name": "Гибкое обучение",
+  "html": "<p>Вы собрали обширную информацию по различным дисциплинам, к которой вы можете обращаться при подготовке к различным задачам. Во время своих ежедневных приготовлений вы можете углубиться в определённую тему, чтобы временно стать обученным одному навыку на свой выбор. Этот ранг мастерства длится пока вы снова не приготовитесь. Так как этот ранг мастерства временный, вы не можете использовать его для соответствия предварительным условиям для постоянной опции персонажа, такой как улучшение навыка или способность.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5935",
-  "source": "Player Core 2 pg. 106",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2 pg. 106"
  },
  "feat-5936": {
-  "name": "Known Weaknesses",
-  "html": "<p>Whenever you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2813\">Devise a Stratagem</a>, you can also attempt a check to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2367\">Recall Knowledge</a> as part of that action before rolling the d20. If you critically succeed at the Recall Knowledge check, you notice a weakness and can convey the information to allies to grant each of them a +1 circumstance bonus to their next attack roll against the subject, as long as their attack is made before the beginning of your next turn. If you choose an attack stratagem, this bonus applies to that attack roll too.</p>",
+  "name": "Известная слабость",
+  "html": "<p>Когда вы используете <i>Придумать стратагему</i>, то как часть этого действия также можете совершить проверку, чтобы <i>Вспомнить информацию</i>. Если вы критически успешно сделали проверку, чтобы \"Вспомнить информацию\", то замечаете слабость и можете сообщить эту информацию своим союзникам, чтобы предоставить каждому их них бонус обстоятельства +1 к следующему броску атаки по субъекту, если их следующая атака сделана до начала вашего следующего хода. Если вы выбираете стратагему атаки, этот бонус также применяется к этому броску атаки.</p><p><i>Эффект: Известная слабость</i></p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5936",
-  "source": "Player Core 2 pg. 106",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2 pg. 106"
  },
  "feat-5937": {
-  "name": "Takedown Expert",
-  "html": "<p>You've mastered combat practices that let you get up close and bring down perpetrators alive. You can use your Intelligence modifier on attack rolls for an attack stratagem if you're using a weapon of the <a href=\"https://2e.aonprd.com/WeaponGroups.aspx?ID=5\">club</a> group in one hand (like a <a href=\"https://2e.aonprd.com/Weapons.aspx?ID=357\">club</a> or <a href=\"https://2e.aonprd.com/Weapons.aspx?ID=367\">staff</a>), in addition to the usual weapons, and those Strikes qualify for your strategic strike. Additionally, you can make any of your Strikes <a href=\"https://2e.aonprd.com/Traits.aspx?ID=661\">nonlethal</a> without taking the normal –2 penalty.</p>",
+  "name": "Эксперт по захвату живьём",
+  "html": "<p>Вы овладели боевыми приемами, которые позволяют вам подобраться поближе и взять преступников живыми. Вы можете использовать свой модификатор Интеллекта для бросков атаки при <i>Придумывании стратагемы</i>, используя оружие группы \"дубинка\" в одной руке (такое как <i>Дубинка</i> или <i>Посох</i>) в дополнение к обычным оружиям, и эти <i>Удары</i> учитываются для <i>Стратегического удара</i>. Дополнительно, вы можете делать любой из своих \"Ударов\" несмертельным, не получая обычного штрафа −2.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5937",
-  "source": "Player Core 2 pg. 107",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2 pg. 107"
  },
  "feat-5938": {
-  "name": "That's Odd",
-  "html": "<p>When you enter a new location, such as a room or corridor, you immediately notice one thing out of the ordinary. The GM determines what it is, or whether there's nothing reasonable to pick up, skipping obvious clues that can be easily noticed without a check or specifically looking for them. You learn only that an area or object is suspicious, but not why it's suspicious. For example, if you entered a study with a large bloodstain on the ground, the bloodstain is so obviously suspicious it's evident to you already, so the GM might note that there's something suspicious about the desk drawer instead. You would then need to investigate the drawer further to find out what specifically is out of the ordinary. If you wish, you can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2811\">Pursue a Lead</a> concerning this detail even if you have Pursed a Lead less than 10 minutes ago.</p><p>That's Odd doesn't reveal whether creatures are suspicious. You don't typically get any benefit when you leave and come back to a place, though if a major change has happened there and time has passed, the GM might determine that you do.</p>",
+  "name": "Это странно",
+  "html": "<p>Когда вы входите в новую локацию, такую как комната или коридор, вы сразу же замечаете одну из ряда вон выходящую вещь. Мастер определяет, что это такое, или что здесь нет ничего подходящего, что можно было бы приметить, пропуская очевидные подсказки, которые можно легко заметить без проверки или поиска конкретно их. Вы узнаёте только что эта область или объект подозрительные, но не почему они являются такими. Например, если вы входите в кабинет с большой лужей крови на полу, то это слишком очевидная улика, поэтому вместо этого Мастер может подметить, что есть что-то подозрительное, связанное с ящиком стола. Вам затем потребуется подробнее изучить ящик, чтобы понять, что в нём такого необычного. Если вы пожелаете, вы можете начать <i>Расследовать дело</i> по такой детали, даже если вы уже <em>\"Расследовали дело\"</em> менее 10 минут назад.</p><p><em>\"Это странно\"</em> не раскрывает, является ли существо подозрительным. Вы обычно не получаете никакого преимущества, когда покидаете место и потом возвращаетесь, однако, если прошло время и здесь произошли значительные изменения, то Мастер может решить, что вы получаете это преимущество.</p><hr><p data-visibility=\"owner\"><em><strong>Заметка:</strong> Мастера должны давать персонажу подсказку со способностью <em>\"Это странно\"</em> всякий раз, когда персонаж входит в комнату с чем-то спрятанным, особенно в отношении скрытых проходов (например, царапин возле книжного шкафа, который на самом деле является дверью), существ или опасностей (например, капель на полу от незамеченного грибка, растущего на стропилах) или ценностей (например, скомканного ковра над секретным отделением в полу, содержащим мешок с монетами). Мастеру не нужно предоставлять подсказки для комнат, которые не имеют существенных секретных или спрятанных особенностей. Эти подсказки должны указывать только на то, что персонаж должен исследовать данную часть комнаты, а не позволять им автоматически обнаруживать спрятанный элемент или предоставлять какую-либо дополнительную информацию, помимо сигнализации о его присутствии.</em></p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5938",
-  "source": "Player Core 2 pg. 107",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2 pg. 107"
  },
  "feat-4919": {
-  "name": "Trap Finder",
-  "html": "<p>You have an intuitive sense that alerts you to the presence of traps. You gain a +1 circumstance bonus to Perception checks to find traps, to AC against attacks made by traps, and to saves against traps. Even if you aren’t Searching, you get a check to find traps that normally require you to be Searching. You still need to meet any other requirements to find the trap.</p><p>You can disable traps that require a proficiency rank of master in Thievery. If you have master proficiency in Thievery, you can disable traps that require a proficiency rank of legendary instead, and your circumstance bonuses against traps increase to +2.</p>",
+  "name": "Искатель ловушек",
+  "html": "<p>У вас есть интуитивное чутьё, которое предупреждает вас об опасности и наличии ловушек. Вы получаете бонус обстоятельства +1 к проверкам Восприятия, чтобы искать ловушки, к КБ против атак от ловушек, и к спасброскам против ловушек. Даже если вы не <i>Ищете</i>, вы получаете проверку обнаружения ловушек, которые обычно требуют активного поиска. Вам всё ещё необходимо удовлетворять любым другим требованиям для поиска ловушки.</p><p>Вы можете обезвреживать ловушки, которые требуют быть мастером Воровства. Если вы являетесь мастером Воровства, то можете обезвреживать ловушки, которые требуют ранга легенды, и ваш бонус обстоятельства против ловушек повышается до +2.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -134,12 +125,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4919",
-  "source": "Player Core pg. 169",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 169"
  },
  "feat-5240": {
-  "name": "Undead Spotter",
-  "html": "<p>Your studies of the undead have taught you telltale signs of a disguised undead creature. When you Pursue a Lead that involves a corpse or creature within your reach, you can touch that corpse or creature to immediately determine if it is undead. You gain a +1 circumstance bonus to Recall Knowledge checks about undead creatures and to determine if a creature is undead.</p>",
+  "name": "Наблюдатель за нежитью",
+  "html": "<p>Изучая нежить, вы научились определять признаки замаскированной нежити. Когда вы выполняете <i>Расследовать дело</i>, связанное с трупом или существом в вашей досягаемости, вы можете коснуться этого трупа или существа, чтобы немедленно определить, является ли оно нежитью. Вы также получаете бонус обстоятельства +1 к проверкам <i>Вспомнить информацию</i> о существах нежити и на определение того, является ли существо нежитью.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -150,76 +140,68 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5240",
-  "source": "Wake the Dead #4 pg. 28",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Wake the Dead #4 pg. 28"
  },
  "feat-5939": {
-  "name": "Underworld Investigator",
-  "html": "<p>Your work as an investigator makes you familiar with the criminal element. You might be a criminal yourself, or you might have gained an understanding of how they operate from the outside. You become trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=41\">Underworld Lore</a>, and you gain your Pursue a Lead investigation bonus to <a href=\"https://2e.aonprd.com/Skills.aspx?ID=50\">Thievery</a> checks to investigate a case (such as checks to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2410\">Steal</a> a clue from a suspect or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2412\">Pick a Lock</a> to open a safe with damning documents).</p>",
+  "name": "Криминальный сыщик",
+  "html": "<p>Ваша работа в сыщиком знакомит вас с криминальным элементом. Вы сами можете быть преступником, или вы могли извне получить представление о том, как они действуют. Вы становитесь обучены Знаниям преступного мира (Underworld) и получаете бонус обстоятельства от <i>Расследования дела</i> к проверкам Воровства для расследования темы вашей зацепки (например, к проверкам, чтобы <i>Украсть</i> улику у подозреваемого или <i>Вскрыть замок</i> для открытия сейфа с изобличающими документами).</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5939",
-  "source": "Player Core 2 pg. 107",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2 pg. 107"
  },
  "feat-5940": {
-  "name": "Athletic Strategist",
-  "html": "<p>You know how to calculatedly manipulate joints and body weight. In addition to using an attack stratagem's roll substitution for a Strike, you can use it to modify a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2383\">Disarm</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2376\">Grapple</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2379\">Reposition</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2380\">Shove</a>, or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2382\">Trip</a> attempt, substituting your <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2813\">Devise a Stratagem</a> roll for the <a href=\"https://2e.aonprd.com/Skills.aspx?ID=36\">Athletics</a> check. You must apply the substitution to the first eligible attack you make, whether it's a Strike or one of the Athletics actions.</p><p>You can also use your Intelligence modifier instead of Strength for the Athletics check when you substitute your Devise a Stratagem roll, unless you're using a weapon for the maneuver and the weapon doesn't fit the restrictions for using Intelligence with a stratagem.</p>",
-  "prereqText": "Trained in Athletics",
-  "prereqHtml": "Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=36\">Athletics</a>",
+  "name": "Атлетичный стратег",
+  "html": "<p>Вы умеете расчётливо управлять суставами и массой тела. В дополнение к использованию замены броска от стратагемы атаки для \"Удара\", вы можете использовать её, чтобы изменить попытку <i>Захвата</i>, <i>Опрокидывания</i>, <i>Перестановки</i>, <i>Разоружения</i> или <i>Толчка</i>, заменив проверку Атлетики на результат броска от <i>Придуманной стратагемы</i>. Вы должны применить замену к первой подходящей совершаемой атаке, будь то <i>Удар</i> или одно из действий Атлетики.</p><p>Еще вы можете использовать свой модификатор Интеллекта вместо Силы для проверки Атлетики, когда подменяете бросок <em>\"Придуманной стратагемой\"</em>, если только вы не используете для приёма оружие и оно не подходит по ограничениям использования Интеллекта со стратагемой.</p>",
+  "prereqText": "Обучен Атлетике",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5940",
-  "source": "Player Core 2 pg. 107",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2 pg. 107"
  },
  "feat-5941": {
-  "name": "Certain Strategem",
-  "html": "<p>You know exactly where to strike a foe to target their weak spots. When you make a Strike that you're adding your Intelligence modifier to due to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2813\">Devising a Stratagem</a> and miss, you deal half of your strategic strike damage to the target. This damage type is that of the weapon or unarmed attack you used for the Strike.</p>",
+  "name": "Уверенная стратагема",
+  "html": "<p>Вы точно знаете, куда нужно ударить противника, чтобы задеть его слабые места. Когда вы совершаете \"Удар\", к которому вы добавляете свой модификатор Интеллекта из-за <i>Придумывания стратагемы</i> и промахиваетесь, вы наносите цели половину своего урона <i>Стратегического удара</i>. Тип урона соответствует типу урона оружия или безоружной атаки, которую вы использовали для \"Удара\".</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5941",
-  "source": "Player Core 2 pg. 107",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2 pg. 107"
  },
  "feat-5942": {
-  "name": "Exploit Blunder",
-  "html": "<p>By watching your foes closely, you can make the most out of their mistakes. You Step.</p>",
+  "name": "Воспользоваться ошибкой",
+  "html": "<p>Внимательно наблюдая за своими противниками, вы можете извлекать максимальную выгоду из их ошибок. Вы делаете <i>Шаг</i>.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "A creature you Devised a Stratagem against on your most recent turn fails or critically fails a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strike</a> against you."
+   "Триггер": "Существо, против которого вы <i>Придумали стратагему</i> в свой последний ход, проваливает или критически проваливает \"Удар\" по вам"
   },
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5942",
-  "source": "Player Core 2 pg. 107",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2 pg. 107"
  },
  "feat-5943": {
-  "name": "Person of Interest",
-  "html": "<p>Sometimes, you need to follow the leads as they come in the middle of an investigation. Choose a creature that you can see who isn't, to your knowledge, tied to any of your current investigations. For the next minute, you can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2813\">Devise a Stratagem</a> against that creature as a free action.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=5960\">Suspect of Opportunity</a></p>",
+  "name": "Интересующее лицо",
+  "html": "<p>Иногда приходится следовать зацепкам, которые появляются посреди расследования. Выберите существо, которое вы можете видеть и которое, насколько вам известно, не связано ни с одним из ваших текущих расследований. В течение следующей минуты вы можете <i>Придумывать стратагему</i> против этого существа в свободным действием.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Frequency": "once per 10 minutes"
+   "Частота": "Раз в 10 минут"
   },
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5943",
-  "source": "Player Core 2 pg. 107",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2 pg. 107"
  },
  "feat-9007": {
-  "name": "Personalized Poisoning",
-  "html": "<p>You developed techniques for discovering a target’s weaknesses to poisons using your forensic knowledge. When you study a location that a creature spends a lot of time in, such as a bedroom or office, you learn medical conditions, reactions, or sensitivities that make them susceptible to poisons. Subsequently, whenever you craft an <a href=\"https://2e.aonprd.com/Rules.aspx?ID=3185\">alchemical poison</a>, you can tailor it to a creature you have studied in this way, giving that creature a –2 circumstance penalty to Fortitude saves against the poison and giving other creatures a +2 circumstance bonus to Fortitude saves against it.</p>",
-  "prereqText": "alchemical sciences methodology",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Methodologies.aspx?ID=5\">alchemical sciences methodology</a>",
-  "fields": {
-   "Access": "member of the Red Mantis assassins"
-  },
+  "name": "Индивидуальное отравление",
+  "html": "<p>Вы разработали методы определения уязвимости цели к ядам, используя свои знания в области криминалистики. Когда вы изучаете место, где существо проводит много времени, например спальню или кабинет, вы изучаете медицинские условия, реакции или чувствительность, делающие цель восприимчивой к ядам. Впоследствии, всякий раз когда вы создаете алхимический яд, вы можете адаптировать его к существу, которое вы изучили таким образом, давая штраф обстоятельства –2 к спасброскам Стойкости против этого яда, а другим существам бонус обстоятельства +2 к спасброскам Стойкости против этого яда.</p>",
+  "prereqText": "Методика алхимических наук",
+  "prereqHtml": "",
+  "fields": {},
   "traits": [
    {
     "slug": "uncommon",
@@ -227,58 +209,53 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9007",
-  "source": "High Seas pg. 65",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "High Seas pg. 65"
  },
  "feat-5944": {
-  "name": "Shared Stratagem",
-  "html": "<p>The plans you make include your allies as well as yourself. When you hit a creature with an attack on which you substituted your attack roll due to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2813\">Devising a Stratagem</a>, designate one ally. The creature you hit is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> to that ally on the next attack that ally makes against that creature before the start of your next turn.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=5970\">Didactic Strike</a></p>",
+  "name": "Общая стратагема",
+  "html": "<p>Придумываемые вами планы также включают в себя ваших союзников. Когда вы попадаете по существу атакой, для которой подменили свой бросок атаки использовав <i>Придумать стратагему</i>, выберите одного союзника. Для следующей атаки выбранного союзника по этому существу, совершенной до начала вашего следующего хода, оно становится <i>Застигнуто врасплох</i>.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5944",
-  "source": "Player Core 2 pg. 107",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2 pg. 107"
  },
  "feat-5945": {
-  "name": "Solid Lead",
-  "html": "<p>Sometimes your case splinters into smaller mysteries, but you never lose sight of the big picture. Once per day when you give up on the subject of a lead due to using <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2811\">Pursue a Lead</a> again, you can designate the lead you stopped pursuing as your solid lead for the day. Even though you stopped following the solid lead, you can change back to your solid lead any number of times by using a single action, which has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=561\">concentrate</a> trait. Doing so ends one of your current leads as normal.</p><p>During your next daily preparations, you can maintain your solid lead or you can remove it; removing it allows you to designate a new solid lead later that day.</p>",
+  "name": "Надёжная зацепка",
+  "html": "<p>Иногда ваше дело расщепляется на маленькие тайны, но вы никогда не теряете общей картины. Раз в день, когда вы отказываетесь от субъекта дела из-за повторного использования <i>Расследовать дело</i>, вы можете обозначить ту зацепку, от которой отказались, как надежную зацепку на этот день. Даже если вы перестали расследовать надёжную зацепку, вы всё равно можете вернуться к ней сколько угодно раз, используя одиночное действие (<span class=\"action-icon\">1</span>) с признаком концентрация. Когда вы так делаете, это, как обычно, завершает одно из ваших текущих дел.</p><p>Во время своих следующих ежедневных приготовлений вы можете оставить свою надежную зацепку или убрать её; если вы её убираете, то можете в этот день обозначить новую надежную зацепку.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5945",
-  "source": "Player Core 2 pg. 108",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2 pg. 108"
  },
  "feat-5946": {
-  "name": "Alchemical Discoveries",
-  "html": "<p>You've devoted extra time in the lab to improve your knowledge of alchemy. You learn the formulas for two <a href=\"https://2e.aonprd.com/Traits.aspx?ID=528\">alchemical items</a> each time you level up instead of one; these must still be <a href=\"https://2e.aonprd.com/Equipment.aspx?Category=6&amp;Subcategory=8\">elixirs</a> or <a href=\"https://2e.aonprd.com/Equipment.aspx?Category=6&amp;Subcategory=10\">tools</a>. The number of versatile vials you can create each day increases by one if you're an expert in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=37\">Crafting</a>, two if you're a master, or three if you're legendary.</p>",
-  "prereqText": "alchemical sciences methodology",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Methodologies.aspx?ID=5\">alchemical sciences methodology</a>",
+  "name": "Алхимические открытия",
+  "html": "<p>Вы посвятили дополнительное время в лаборатории на улучшение своих знаний по алхимии. Когда получаете уровень, вы узнаёте формулы 2 алхимических предметов вместо 1; это всё ещё должны быть эликсиры или инструменты. Количество универсальных склянок, которые вы можете создать каждый день, увеличивается на 1, если вы являетесь экспертом Ремесла, на 2 для ранга мастера, или на 3 для ранга легенды.</p>",
+  "prereqText": "Методика алхимических наук",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5946",
-  "source": "Player Core 2 pg. 108",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2 pg. 108"
  },
  "feat-5947": {
-  "name": "Detective's Readiness",
-  "html": "<p>When you're on a case, you stay watchful and resolute to avoid tricks your suspect might pull. You gain your investigation bonus from <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2811\">Pursue a Lead</a> on saving throws (and their DCs, as normal) against creatures or effects that are related to the question at the heart of an open investigation, and you can use <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2812\">Clue In</a> to assist an ally's saving throw against that creature or effect.</p>",
+  "name": "Готовность детектива",
+  "html": "<p>Когда вы ведёте дело, вы остаётесь бдительными и решительными, чтобы избежать трюков, которые может выкинуть ваш подозреваемый. Вы получаете свой бонус расследования от <i>Расследования дела</i> к спасброскам (и их КС, как обычно) против существ и эффектов, связанных с главным вопросом открытого расследования, и можете использовать <i>Подсказать</i>, чтобы помочь союзнику со спасброском против этого существа или эффекта.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5947",
-  "source": "Player Core 2 pg. 108",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2 pg. 108"
  },
  "feat-4053": {
-  "name": "Greenwatch Initiate",
-  "html": "<p>You've received the basic training developed for all Greenwatch recruits. You become an expert in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=16\">Survival</a> and gain the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=780\">Experienced Tracker</a> and <a href=\"https://2e.aonprd.com/Feats.aspx?ID=849\">Survey Wildlife</a> skill feats.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4054\">Defy Fey</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4055\">Fey Tracker</a></p>",
-  "prereqText": "Trained in Survival",
-  "prereqHtml": "Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=16\">Survival</a>",
+  "name": "Посвящение Зеленой Стражи",
+  "html": "<p>Вы прошли базовую подготовку для рекрутов Зеленой Стражи. Вы становитесь экспертом Выживания и получаете способности навыков <i>Опытный следопыт</i> и <i>Изучение дикой природы</i>.</p>",
+  "prereqText": "Обучен Выживанию",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
@@ -295,57 +272,52 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4053",
-  "source": "Impossible Lands pg. 129",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Lands pg. 129"
  },
  "feat-5948": {
-  "name": "Lie Detector",
-  "html": "<p>You're adept at noticing the tells of a liar—sweat, flushing, a quavering voice, a quickening pulse. You gain a +1 circumstance bonus to Perception checks to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2302\">Sense Motive</a> and to Perception DCs against attempts to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2389\">Lie</a> to you. When you determine someone is lying to you, you can use their deceit to your advantage to gain a +1 circumstance bonus to the next <a href=\"https://2e.aonprd.com/Skills.aspx?ID=38\">Deception</a>, <a href=\"https://2e.aonprd.com/Skills.aspx?ID=39\">Diplomacy</a>, <a href=\"https://2e.aonprd.com/Skills.aspx?ID=40\">Intimidation</a>, or <a href=\"https://2e.aonprd.com/Skills.aspx?ID=45\">Performance</a> check you attempt against that creature within the next minute.</p><p>If you would gain your <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2811\">Pursue a Lead</a> investigation bonus to any of the above checks, that bonus increases by 1 instead of you gaining the +1 bonus listed.</p>",
-  "prereqText": "empiricism or interrogation methodology",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Methodologies.aspx?ID=6\">empiricism</a> or <a href=\"https://2e.aonprd.com/Methodologies.aspx?ID=8\">interrogation</a> methodology",
+  "name": "Детектор лжи",
+  "html": "<p>Вы умеете подмечать признаки лжеца — пот, румянец, дрожащий голос, учащённый пульс. Вы получаете бонус обстоятельства +1 к проверкам Восприятия, чтобы <i>Понять намерение</i> и КС Восприятия против попыток <i>Лгать</i> вам. Когда вы определяете, что кто-то лжёт вам, вы можете использовать его обман в своих интересах, чтобы получить бонус обстоятельства +1 к следующей проверке Обмана, Дипломатии, Запугивания или Выступления, которую вы делаете против этого существа в течение следующей минуты.</p><p>Если для любой из перечисленных проверок вы получите бонус от <i>Расследования дела</i>, вместо получения указанного бонуса +1 вы увеличиваете бонус от <em>\"Расследования дела\"</em> на 1.</p>",
+  "prereqText": "Методика эмпиризма или допроса",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5948",
-  "source": "Player Core 2 pg. 108",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2 pg. 108"
  },
  "feat-5949": {
-  "name": "Ongoing Investigation",
-  "html": "<p>You're always investigating what's around you, even as you perform other activities. You can move at full Speed while  using the <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2627\">Investigate</a> exploration activity, and you can use another exploration activity while Investigating.</p>",
+  "name": "Идущее расследование",
+  "html": "<p>Вы всегда расследуете то, что вас окружает, даже когда вы выполняете другие активности. Вы можете двигаться с полной Скоростью, когда используете активность исследования <i>Исследовать</i> и можете дополнительно использовать другую активность исследования.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5949",
-  "source": "Player Core 2 pg. 108",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2 pg. 108"
  },
  "feat-5950": {
-  "name": "Scalpel's Point",
-  "html": "<p>Your stratagems benefit from your precise knowledge of anatomy. When you critically hit with an attack on which you substituted your attack roll due to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2813\">Devising a Stratagem</a>, if your attack dealt piercing or slashing damage, you also deal 1d6 <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent bleed damage</a> to your target.</p>",
-  "prereqText": "forensic medicine methodology",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Methodologies.aspx?ID=7\">forensic medicine methodology</a>",
+  "name": "Место надреза",
+  "html": "<p>Ваши стратагемы получают преимущество от ваших точных знаний анатомии. Когда вы критически попадаете атакой, для которой подменили бросок с помощью <i>Придумать стратагему</i>, то, если атака наносит колющий или рубящий урон, вы также наносите цели 1d6 продолжительного урона кровотечением.</p>",
+  "prereqText": "Методика судебной медицины",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5950",
-  "source": "Player Core 2 pg. 109",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2 pg. 109"
  },
  "feat-5951": {
-  "name": "Strategic Assessment",
-  "html": "<p>You learn your foes' strengths and weaknesses by watching them move. When you hit a creature with a Strike on which you substituted your attack roll due to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2813\">Devising a Stratagem</a>, the GM chooses one of the following pieces of information about the enemy to tell you. <ul><li>Which of the enemy's weaknesses is highest</li><li>Which of the enemy's resistances is highest</li><li>Which of the enemy's saving throws is lowest</li><li>One immunity the enemy has</li></ul> The GM can choose deliberately or at random, but they can't choose information that doesn't apply (such as choosing an immunity for an enemy that has no immunities). This applies only the first time you hit a given creature.</p>",
+  "name": "Стратегическая оценка",
+  "html": "<p>Вы изучаете сильные и слабые стороны врагов, наблюдая за тем, как они двигаются. Когда вы попадаете \"Ударом\" для которого подменили бросок атаки с помощью <i>Придумать стратагему</i>, Мастер выбирает один из следующих фрагментов информации о цели и сообщает вам.</p><ul><li>Какая из слабостей врага наибольшая</li><li>Какое из сопротивлений врага наибольшее</li><li>Какой из модификаторов спасбросков врага наименьший</li><li>Один имеющийся у цели иммунитет</li></ul><p>Мастер может выбрать случайно или сознательно, но не может выбрать неприменимую информацию (например выбрать иммунитет для врага без иммунитетов). Это применяется только когда вы первый раз попадаете по этому существу.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5951",
-  "source": "Player Core 2 pg. 109",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2 pg. 109"
  },
  "feat-5241": {
-  "name": "Strategic Repose",
-  "html": "<p>You've trained extensively in fighting the undead and have learned to infuse a small amount of positive energy into your weapon. When you deal precision damage with strategic strike, you may choose for that damage to be positive damage instead.</p>",
-  "prereqText": "",
+  "name": "Стратегическая упокоение",
+  "html": "<p>Вы много тренировались в борьбе с нежитью и научились вливать в свое оружие небольшое количество жизненной энергии. Когда вы наносите точный урон <i>Стратегическим ударом</i>, вы можете выбрать, что вместо этого урона будет нанесен урон жизненностью.</p>",
+  "prereqText": "Обучен Религии",
   "prereqHtml": "",
   "fields": {},
   "traits": [
@@ -359,12 +331,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5241",
-  "source": "Wake the Dead #4 pg. 28",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Wake the Dead #4 pg. 28"
  },
  "feat-5952": {
-  "name": "Connect the Dots",
-  "html": "<p>Ephemeral connections between people, places, and concepts are invisible to most, but seeing them is your stock and trade. Choose an ally and a non-allied creature. You must be able to see both of them. You briefly study the way they both move and attempt a Perception check against the higher of the non-allied creature's <a href=\"https://2e.aonprd.com/Skills.aspx?ID=38\">Deception</a> DC or Will DC. Both targets are then temporarily immune to Connect the Dots for 10 minutes.</p><p><b>Critical Success</b> You spot a way for your ally to take advantage of the other target's flaws and let them know about it. Your ally gains your <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2811\">Pursue a Lead</a> investigation bonus as a circumstance bonus to all its Strikes or skill checks against the creature until the start of your next turn.</p><p><b>Success</b> As critical success, but your ally gains the bonus only for their next Strike or skill check against the creature.</p><p><b>Failure</b> You fail to make a connection.</p><p><b>Critical Failure</b> You misconstrue a vital piece of information, which temporarily disconcerts you. You are <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=94\">stupefied 1</a> until the end of your next turn.</p>",
+  "name": "Связать концы",
+  "html": "<p>Эфемерные связи между людьми, местами и концепциями невидимы для большинства, но видеть их — это ваше дело. Выберите союзника и существо, не являющееся союзником. Вы должны быть способны видеть обе цели. Вы кратко обдумываете, как они двигаются, и совершаете проверку Восприятия против наивысшего из КС Обмана или КС Воли не являющегося союзником существа. После этого цели становятся временно иммунны к способности <em>\"Связать концы\"</em> на 10 минут.</p><hr><p><strong>Критический успех:</strong> Вы подмечаете возможность для союзника использовать слабость другой цели и осведомляете его об этом. Союзник получает ваш бонус <i>Расследования дела</i> в качестве бонуса обстоятельства ко всем своим \"Ударам\" и проверкам навыков против выбранного существа до начала вашего следующего хода.</p><p><strong>Успех:</strong> Как критический успех, но союзник получает бонус только для следующего \"Удара\" или проверки навыка против существа.</p><p><i>Эффект: Связать концы</i></p><p><strong>Провал:</strong> У вас не получается связать концы.</p><p><strong>Критический провал:</strong> Вы неверно истолковываете важную часть информации, что сбивает вас с толку. Вы становитесь <i>Одурманены 1</i> до конца своего следующего хода.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -383,17 +354,14 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5952",
-  "source": "Player Core 2 pg. 109",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2 pg. 109"
  },
  "feat-9008": {
-  "name": "Deadly Casework",
-  "html": "<p>You treat a well-planned assassination with the diligence that you would bring to any investigation. You can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2811\">Pursue a Lead</a> and open an <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2578\">investigation</a> regarding a target you want to assassinate. This investigation doesn’t count against the number of active investigations you can have at a time, but you can only have one assassination investigation.</p><p>Your Skill Stratagem bonus increases by 1 when investigating details about your assassination target.</p>",
-  "prereqText": "member of the Red Mantis assassins",
-  "prereqHtml": "member of the Red Mantis assassins",
-  "fields": {
-   "Access": "member of the Red Mantis assassins"
-  },
+  "name": "Смертельное расследование",
+  "html": "<p>Вы относитесь к хорошо спланированному убийству с таким же усердием, с каким подходите к любому расследованию. Вы можете <i>Расследовать дело</i> и начать расследование в отношение цели, которую хотите убить. Это расследование не учитывается при подсчете количества активных расследований, которые вы можете вести одновременно, но у вас может быть только одно смертельное расследование.</p><p>Ваш бонус \"Стратагемы навыка\" увеличивается на 1 при изучении подробностей о вашей цели убийства.</p>",
+  "prereqText": "Член ассасинов Красного Богомола",
+  "prereqHtml": "",
+  "fields": {},
   "traits": [
    {
     "slug": "uncommon",
@@ -401,14 +369,13 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9008",
-  "source": "High Seas pg. 65",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "High Seas pg. 65"
  },
  "feat-4054": {
-  "name": "Defy Fey",
-  "html": "<p>You are keen to the wiles of the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=69\">fey</a> and can usually shake off their magic. Whenever you fail, but don't critically fail, a save against a spell with a duration of at least 1 round cast by a fey creature, you can attempt a second save against the original DC at the start of your next turn to end any lingering effects the spell might have. This can end <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent damage</a> caused by a spell but can't reverse any effects that have been resolved already (such as damage dealt when the spell was cast).</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4058\">Greenwatcher</a></p>",
-  "prereqText": "Greenwatch Initiate",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4053\">Greenwatch Initiate</a>",
+  "name": "Вызов феям",
+  "html": "<p>Вы хорошо разбираетесь в уловках фей и обычно можете избавиться от эффектов их магии. Когда вы получаете провал (но не критический провал) при спасброске против заклинания продолжительностью не менее 1 раунда, сотворенного существом с признаком фея, вы можете совершить новый спасбросок против изначального КС в начале вашего следующего хода, чтобы закончить любые продолжительные эффекты, которые может иметь заклинание. Эта способность может окончить продолжительный урон, вызванный заклинанием, но не может отменить никакие эффекты, которые уже произошли (например, урон нанесенный при сотворении заклинания).</p>",
+  "prereqText": "Посвящение Зеленой Стражи",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
@@ -425,14 +392,13 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4054",
-  "source": "Impossible Lands pg. 129",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Lands pg. 129"
  },
  "feat-4055": {
-  "name": "Fey Tracker",
-  "html": "<p>You are exceptionally skilled at noticing the subtle techniques fey use to avoid notice. You gain a +2 circumstance bonus to <a href=\"https://2e.aonprd.com/Skills.aspx?ID=16\">Survival</a> checks to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=66\">Track</a> <a href=\"https://2e.aonprd.com/Traits.aspx?ID=69\">fey</a> creatures, to Perception checks to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=84\">Seek</a> for hidden fey, and to your Perception DC to resist a fey creature's attempt to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=45\">Create a Diversion</a>.</p>",
-  "prereqText": "Greenwatch Initiate",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4053\">Greenwatch Initiate</a>",
+  "name": "Фейский следопыт",
+  "html": "<p>Вы невероятно искусны в обнаружении хитрых уловок, которые феи используют, чтобы скрываться. Вы получаете бонус обстоятельства +2 к проверкам Выживания, чтобы <i>Выслеживать</i> фей, к проверкам Восприятия, чтобы <i>Искать</i> <i>Спрятанных</i> фей, и вашему КС Восприятия, чтобы противостоять попыткам фей <i>Отвлечь внимание</i>.</p>",
+  "prereqText": "Посвящение Зеленой Стражи",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
@@ -449,27 +415,25 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4055",
-  "source": "Impossible Lands pg. 129",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Lands pg. 129"
  },
  "feat-5953": {
-  "name": "Predictive Purchase",
-  "html": "<p>You have just the thing for the situation. You gain the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5191\">Prescient Planner</a> and <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5190\">Prescient Consumable</a> feats. When using Prescient Planner, you can pull out the item as a 2-action activity to remove your backpack (or a similar container) and draw the item, rather than taking 1 minute.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=5971\">Implausible Purchase</a></p>",
+  "name": "Предусмотрительная покупка (Сыщик)",
+  "html": "<p>Вы каким-то образом умудряетесь иметь именно то, что нужно в данной ситуации. Вы получаете способности <i>Дальновидный планировщик</i> и <i>Предусмотрительный расходник</i>.</p><p>Когда используете <em>\"Дальновидного планировщика\"</em>, то можете снять рюкзак (или подобный контейнер) и достать предмет активностью в 2 действия (<span class=\"action-icon\">2</span>), вместо 1 минуты.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5953",
-  "source": "Player Core 2 pg. 109",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2 pg. 109"
  },
  "feat-5242": {
-  "name": "Read the Dust",
-  "html": "<p>You watch the creature or hazard as it collapses, careful for any sign it may return. You immediately learn if the creature or hazard has an ability that will restore it, like rejuvenation or a haunt's reset. If it can return, you also learn the time span before its return and how to prevent that return in broad terms, such as “lay its body to rest” or “destroy its armor.” If this requires any people or objects that aren't already present, you also learn the direction towards each missing piece from the dust's movement.</p>",
+  "name": "Читать прах",
+  "html": "<p>Вы наблюдаете за существом или опасностью, пока оно разрушается, внимательно следя за признаками того, что оно может вернуться. Вы сразу же узнаёте, есть ли существа или опасности способность, позволяющая ему вернуться, например восстановление или перезарядка призрака.</p><p>Если существо может вернуться, вы также узнаете, сколько времени пройдёт до его возвращения и как предотвратить это возвращение в общих чертах, например \"захоронить его тело\" или \"уничтожить его доспех\". Если для этого требуются личности или объекты, которых ещё нет, вы также узнаете по направлению движения праха путь к каждой отсутствующей части.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "An undead creature is reduce to zero Hit Points or a haunt is disabled withing 60 feet of you"
+   "Триггер": "в радиусе 60 футов от вас у существа-нежити снижается количество ОЗ до 0 или отключается призрак"
   },
   "traits": [
    {
@@ -478,25 +442,23 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5242",
-  "source": "Wake the Dead #4 pg. 28",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Wake the Dead #4 pg. 28"
  },
  "feat-5954": {
-  "name": "Thorough Research",
-  "html": "<p>You have comprehensive knowledge in your fields of interest. When you succeed at a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2367\">Recall Knowledge</a> check, you gain additional information or context. When you critically succeed at a check to Recall Knowledge, you get additional information or context or can ask an additional follow-up question (the GM chooses which).</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=5975\">Just the Facts</a></p>",
+  "name": "Тщательное исследование",
+  "html": "<p>Вы обладаете обширными знаниями в интересующих вас областях. Когда вы успешно совершаете проверку, чтобы <i>Вспомнить информацию</i>, вы узнаёте дополнительную информацию или контекст. Когда вы критически успешно совершаете проверку, чтобы \"Вспомнить информацию\", то (на усмотрение Мастера) можете получить дополнительную информацию или контекст, либо задать последующий вопрос.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5954",
-  "source": "Player Core 2 pg. 109",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2 pg. 109"
  },
  "feat-4809": {
-  "name": "Blind-Fight",
-  "html": "<p>Your battle instincts make you more aware of concealed and invisible opponents. You don’t need to succeed at a flat check to target concealed creatures. You’re not off-guard to creatures that are hidden from you (unless you’re off-guard to them for reasons other than the hidden condition), and you need only a successful DC 5 flat check to target a hidden creature.</p><p>While you’re adjacent to an undetected creature of your level or lower, it is instead only hidden from you</p>",
-  "prereqText": "master in Perception",
-  "prereqHtml": "master in Perception",
+  "name": "Бой вслепую",
+  "html": "<p><strong>Воин, Плут, Сыщик:</strong> Ваши боевые инстинкты делают вас более осведомлёнными о <i>Скрытых</i> и <i>Невидимых</i> противниках.</p><p><strong>Рейнджер:</strong> Ваши усиленные чувства позволяют вам инстинктивно обнаруживать невидимых противников.</p><hr><p>Вам не надо делать чистую проверку, чтобы целиться в существ с состоянием <i>Скрыт</i>. Вы не <i>Застигнуты врасплох</i> для существ, которые имеют для вас состояние <i>Спрятан</i> (если только вы не застигнуты врасплох для них по другим причинам, нежели только состояние спрятан), а чтобы целиться в существо с состоянием спрятан, вам нужно лишь преуспеть в Чистой проверке.</p><p>Пока вы находитесь рядом с <i>Необнаруженным</i> существом вашего уровня или ниже, то для вас оно всего лишь спрятано.</p>",
+  "prereqText": "Мастер Восприятия",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
@@ -513,38 +475,35 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4809",
-  "source": "Player Core pg. 145",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 145"
  },
  "feat-5955": {
-  "name": "Clue Them All In",
-  "html": "<p>You can clue in all your allies at once. When you use the <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2812\">Clue In</a> reaction, any of your allies who are attempting the same check to investigate one of your active investigations receive the circumstance bonus from Clue In. If you use this ability during an encounter, they must attempt their check within 1 round of when you Clued them In.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=5972\">Lead Investigator</a></p>",
+  "name": "Подсказка для всех",
+  "html": "<p>Вы можете подсказывать сразу всем союзникам. Когда вы используете реакцию <i>Подсказать</i>, любой из ваших союзников, который совершает ту же самую проверку по расследованию зацепки, получает бонус обстоятельства от <em>\"Подсказки\"</em>. Если вы используете это умение во время столкновения, союзник должен совершить свою проверку в течение 1 раунда с момента, как вы ему <em>\"Подсказали\"</em>.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5955",
-  "source": "Player Core 2 pg. 109",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2 pg. 109"
  },
  "feat-5956": {
-  "name": "Defensive Stratagem",
-  "html": "<p>By scrutinizing a foe, you learn how to better avoid its attacks. When you use <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2813\">Devise a Stratagem</a>, you can choose a defensive stratagem instead of an attack or skill stratagem after you roll a d20.</p><p><b>Defensive Stratagem</b> You can't attempt to Strike the target until the start of your next turn. You gain a +1 circumstance bonus to all your defenses against effects caused by the target until the start of your next turn.</p>",
+  "name": "Защитная стратагема",
+  "html": "<p>Внимательно изучая противника, вы узнаёте, как лучше избегать его атак. Когда вы используете <i>Придумать стратагему</i>, вы можете выбрать стратагему защиты вместо стратагемы атаки или стратагемы навыка после броска d20.</p><p><strong>Стратагема защиты:</strong> Вы не можете совершать \"Удары\" по цели до начала вашего следующего хода. Вы получаете бонус обстоятельства +1 ко всем своим защитам от эффектов, вызванных целью, до начала вашего следующего хода.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5956",
-  "source": "Player Core 2 pg. 109",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2 pg. 109"
  },
  "feat-4056": {
-  "name": "Greenwatch Veteran",
-  "html": "<p>Your time spent tracking your target allows you to quickly identify its weaknesses and relay them to your allies. Attempt a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=26\">Recall Knowledge</a> check against the creature you were Tracking. On a success, you always know the creature's greatest weakness and highest resistance or immunity, in addition to any other information the check would typically provide. You immediately use a quick series of hand gestures to signal this information to any allies who can see you.</p>",
+  "name": "Ветеран Зелёной Стражи",
+  "html": "<p>Время, потраченное на выслеживание цели, позволяет вам быстро определить её слабости и сообщить о них своим союзникам. Совершите проверку <i>Вспомнить информацию</i> против существа, которое вы \"Выслеживали\". При успехе вы всегда узнаёте сильнейшую слабость существа и самое высокое сопротивление или иммунитет, в дополнение к любой другой информации, которую обычно раскрывает проверка. Вы немедленно используете серию быстрых жестов руками, чтобы передать эту информацию всем союзникам, которые могут вас видеть.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "Your turn starts, and you're in combat against a creature you spent at least 10 minutes <a href=\"https://2e.aonprd.com/Actions.aspx?ID=66\">Tracking</a>."
+   "Триггер": "Начинается ваш ход и вы находитесь в бою против существа, которое вы <i>Выслеживали</i> хотя бы 10 минут"
   },
   "traits": [
    {
@@ -561,16 +520,15 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4056",
-  "source": "Impossible Lands pg. 129",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Lands pg. 129"
  },
  "feat-4057": {
-  "name": "Unseen Passage",
-  "html": "<p>You have mastered a magical technique for moving through dangerous woodlands unseen. You can cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=215\"><i>pass without trace</i></a> as an innate primal spell heightened to a spell level equal to half your level rounded up.</p>",
+  "name": "Незримый проход",
+  "html": "<p>Вы освоили магическую технику незаметного перемещения по опасным лесам. Вы можете сотворять <i>Исчезающие следы</i> как врождённое природное заклинание, усиленное до ранга заклинания, равного половине вашего уровня, округленного до большего целого.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Frequency": "once per day"
+   "Частота": "Раз в день"
   },
   "traits": [
    {
@@ -587,16 +545,15 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4057",
-  "source": "Impossible Lands pg. 129",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Lands pg. 129"
  },
  "feat-5957": {
-  "name": "Whodunnit?",
-  "html": "<p>You carefully consider your case and narrow down some of the details. When you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2811\">Pursue a Lead</a> and learn there's a larger mystery, you can ask two questions related to your investigation when you open it. The GM must answer truthfully with “yes” or “no,” though if the answer would be misleading or have no practical application to your investigation, the GM can answer “immaterial.” You can't use Whodunnit? more than once for the same lead, even across different days.</p><p>Your questions must come from the following list, applying to the detail that spurred your investigation. <ul><li>Was this clue left by a [creature trait]? (Choose a creature trait such as <a href=\"https://2e.aonprd.com/Traits.aspx?ID=628\">humanoid</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=722\">undead</a>, or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=584\">dwarf</a>; this trait must be accurate as of the time the clue was left.)</li><li>Was this clue left within the last hour?</li><li>Was this clue left within the last day?</li><li>Was the creature that left this clue in a heightened emotional state when it left the clue?</li><li>Did anyone attempt to conceal this clue?</li></ul></p>",
+  "name": "Кто это сделал?",
+  "html": "<p>Вы тщательно обдумываете свое дело и сужаете некоторые детали. Когда вы <i>Расследуете дело</i> и узнаёте о более глубокой тайне, вы можете задать Мастеру 2 вопроса, касающихся вашего расследования, когда вы его открываете. Мастер должен ответить честно \"да\" или \"нет\", однако, если ответ будет вводить в заблуждение или не иметь практического применения к вашему расследованию, то Мастер может ответить \"несущественно\". Вы не можете использовать <em>\"Кто это сделал?\"</em> более 1 раза на одну и ту же зацепку, даже спустя дни.</p><p>Ваши вопросы берутся из следующего списка, применяясь либо к детали, с которой началось ваше расследование:</p><ul><li>Улика оставлена [признак существа]? (Выберите признак существа, такой как гуманоид, нежить или дварф; этот признак должен быть точным на момент оставления улики)</li><li>Улика оставлена в течение прошедшего часа?</li><li>Улика оставлена в течение прошедшего дня?</li><li>Существо оставившее улику было в приподнятом настроении когда оставило улику?</li><li>Пытался ли кто-то скрыть эту улику?</li></ul>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Frequency": "once per day"
+   "Частота": "Раз в день"
   },
   "traits": [
    {
@@ -605,14 +562,13 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5957",
-  "source": "Player Core 2 pg. 109",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2 pg. 109"
  },
  "feat-4058": {
-  "name": "Greenwatcher",
-  "html": "<p>Your experience fighting against and alongside fey creatures is nearly unrivaled. Any weapon you wield or unarmed attack you make against a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=69\">fey</a> creature is treated as <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=375\">cold iron</a>. Whenever you critically fail a save against a spell cast by a fey creature, it's instead treated as a normal failure. Whenever you critically succeed on a Strike against a fey creature, the target is immediately subject to the effects of a <a href=\"https://2e.aonprd.com/Spells.aspx?ID=107\"><i>faerie fire</i></a> spell. For the purposes of <a href=\"https://2e.aonprd.com/Rules.aspx?ID=371\">counteracting</a> this effect, it's an innate 2nd-level primal spell.</p>",
-  "prereqText": "Defy Fey",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4054\">Defy Fey</a>",
+  "name": "Зелёный Страж",
+  "html": "<p>В том, что касается опыта борьбы против фей и вместе с ними, вам практически нет равных. Любое оружие, которым вы владеете, или любая безоружная атака, которую вы совершаете против существа с признаком фея, считаются <i>Холодным железом</i>. Всякий раз, когда вы критически проваливаете спасбросок против заклинания, сотворенного феей, результат считается обычным провалом. Всякий раз, когда вы критически попадаете <i>Ударом</i> по фее, цель немедленно подвергается эффектам заклинания <i>Фейское сияние [Legacy]</i>. Для <i>Противодействия</i> этому эффекту, он считается врождённым природным заклинанием 2-го ранга.</p>",
+  "prereqText": "Вызов феям",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
@@ -629,16 +585,15 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4058",
-  "source": "Impossible Lands pg. 129",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Lands pg. 129"
  },
  "feat-5958": {
-  "name": "Just One More Thing",
-  "html": "<p>After your attempt to influence someone goes poorly, you add another bit of information or ask a pointed question, possibly salvaging your previous attempt. Reroll the failed check and use the new result. If the target of the failed check is involved with one of your active investigations, double your investigation bonus from <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2811\">Pursue a Lead</a> on the rerolled check. That creature is temporarily immune to Just One More Thing for 1 day.</p><p>You can also use this action if you failed, but didn't critically fail, at a check to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2389\">Lie</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2391\">Gather Information</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2392\">Make an Impression</a>, or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2394\">Coerce</a>. In this case, rather than spending 1 action, adding Just One More Thing takes you half the amount of time you initially spent on the check, to a minimum of 1 more round.</p>",
+  "name": "Ещё кое что",
+  "html": "<p>После того, как ваша попытка повлиять на кого-то прошла неудачно, вы добавляете еще немного информации или задаете острый вопрос, возможно, спасая свою предыдущую попытку. Перебросьте провалившуюся проверку и используйте новый результат. Если цель провалившейся проверки является субъектом вашего следствия, то удвойте свой бонус от <i>Расследования дела</i> для переброса проверки. После этого существо временно иммунно к <em>\"Еще кое что\"</em> на 1 день.</p><p>Еще вы можете использовать это действие если провалили, но не критически провалили проверку, чтобы <i>Лгать</i>, <i>Собрать информацию</i>, <i>Произвести впечатление</i> или <i>Принуждать</i>. В этом случае, вместо того, чтобы тратить 1 действие, добавление <em>\"Еще кое что\"</em> занимает у вас половину времени изначальной проверки, до минимального 1 дополнительного раунда.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "Your most recent action was to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2395\">Demoralize</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2390\">Feint</a>, or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2393\">Request</a>, and you failed but didn’t critically fail."
+   "Требования": "Ваше прошлое действие было <i>Деморализовать</i>, <i>Финт</i> или <i>Просьба</i> и вы провалили, но не критически провалили его"
   },
   "traits": [
    {
@@ -647,51 +602,48 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5958",
-  "source": "Player Core 2 pg. 110",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2 pg. 110"
  },
  "feat-5959": {
-  "name": "Ongoing Strategy",
-  "html": "<p>You're constantly studying small aspects of everyone's movements, even if you don't have a stratagem in place ahead of time. On any Strike for which you didn't <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2813\">Devise a Stratagem</a>, you still deal precision damage equal to your number of strategic strike damage dice so long as the weapon or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=719\">unarmed</a> attack you used is one that would have let you use your Intelligence modifier had you Devised a Stratagem.</p>",
-  "prereqText": "strategic strike",
-  "prereqHtml": "strategic strike",
+  "name": "Текущая стратегия",
+  "html": "<p>Вы постоянно изучаете мелкие аспекты движений всех вокруг, даже если у вас нет заранее продуманной стратагемы. Для любого <i>Удара</i> к которому вы не использовали <i>Придумать стратагему</i>, вы все равно добавляете точный урон, равный количеству костей урона <i>Стратегического удара</i>, если использованное оружие или безоружная атака позволяет вам использовать ваш модификатор Интеллекта с <em>\"Придуманной стратагемой\"</em>.</p>",
+  "prereqText": "Стратегический удар",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5959",
-  "source": "Player Core 2 pg. 110",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2 pg. 110"
  },
  "feat-5960": {
-  "name": "Suspect of Opportunity",
-  "html": "<p>Sometimes something intrudes upon your case unexpectedly, such as an ambush sent to bring your investigation to a close. You use Person of Interest against the triggering creature. This doesn't allow you to use Person of Interest more frequently than normal.</p>",
-  "prereqText": "Person of Interest",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=5943\">Person of Interest</a>",
+  "name": "Возможный подозреваемый",
+  "html": "<p>Иногда что-то неожиданно вмешивается в ваше дело, например засада, посланная, чтобы остановить ваше расследование. Вы научились отделять свою главную зацепку и следовать новой в вашем нынешнем затруднительном положении. Вы используете способность <i>Интересующее лицо</i> против спровоцировавшего существа. Это не позволяет вам использовать способность <em>\"Интересующее лицо\"</em> чаще, чем обычно.</p>",
+  "prereqText": "Интересующее лицо",
+  "prereqHtml": "",
   "fields": {
-   "Trigger": "A creature who isn’t, to your knowledge, tied to any of your active investigations takes a hostile action against you in combat."
+   "Частота": "Раз в час",
+   "Триггер": "Существо, которое, насколько вам известно, не связано ни с одним из ваих активных расследований, предпринимает против вас враждебное действие в бою"
   },
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5960",
-  "source": "Player Core 2 pg. 110",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2 pg. 110"
  },
  "feat-5961": {
-  "name": "Empiricist's Eye",
-  "html": "<p>Sharp and piercing, your eyes see all and convey more. Your <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2315\">Point Out</a> actions lose the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=541\">auditory</a> trait, and you don't need to be heard to convey the information to your allies. In addition, a creature you Point Out is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> to your allies until the start of your next turn.</p><p><b>Special</b> If you have the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4809\">Blind-Fight</a> feat, your allies gain that feat's benefits against any creature that's off-guard due to Empiricist's Eye.</p>",
-  "prereqText": "empiricism methodology",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Methodologies.aspx?ID=5\">empiricism</a> methodology",
+  "name": "Глаз эмпирика",
+  "html": "<p>Острые и проницательные, ваши глаза видят все и передают больше. Ваше действие <i>Указать</i> теряет признак слуховой, и вам не нужно быть услышанным, чтобы передать информацию своим союзникам. Кроме того, существо, на которое вы \"Указываете\", становится <i>Застигнутым врасплох</i> для ваших союзников до начала вашего следующего хода.</p><hr><p><strong>Особенность:</strong> Если у вас есть способность <i>Бой вслепую</i>, ваши союзники получают преимущества этой способности против любого существа, ставшего застигнутым врасплох из-за <em>\"Глаз эмпирика\"</em>.</p>",
+  "prereqText": "Методика эмпиризма",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5961",
-  "source": "Player Core 2 pg. 111",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2 pg. 111"
  },
  "feat-5962": {
-  "name": "Foresee Danger",
-  "html": "<p>You perceive every possible way your foe's attack could land and attempt to avoid them all. The triggering attack roll targets your Perception DC instead of your AC. Though this allows you to avoid taking penalties to your AC, it doesn't remove any conditions or other effects causing such penalties. For example, an enemy with sneak attack would still deal extra damage to you for being <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a>, even though you wouldn't take the –2 circumstance penalty when defending against the attack.</p>",
+  "name": "Предвидение опасности",
+  "html": "<p>Вы воспринимаете все возможные способы атаки вашего противника и пытаетесь избежать их. Спровоцировавший бросок атаки делается против вашего КС Восприятия вместо КБ. Хоть это и позволяет вам избежать получения штрафов к своему КБ, это не убирает любые состояния или другие эффекты вызывающие такие штрафы. Например, враг с внезапной атакой все еще нанес бы вам дополнительный урон когда вы <i>Застигнуты врасплох</i>, хоть при защите от атаки вы и не будете получать штраф обстоятельства −2.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "A creature targets you with an attack, and you can see the attacker."
+   "Триггер": "Существо целится в вас атакой и вы можете видеть атакующего"
   },
   "traits": [
    {
@@ -700,16 +652,15 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5962",
-  "source": "Player Core 2 pg. 111",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2 pg. 111"
  },
  "feat-5963": {
-  "name": "Just As Planned",
-  "html": "<p>In the blink of an eye, you calculate your enemy's movements and know exactly where to aim your next blow. If your next action is to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2813\">Devise a Stratagem</a>, you can roll the d20 twice and take the higher result.</p>",
+  "name": "Все по плану",
+  "html": "<p>В мгновение ока вы просчитываете движения противника и точно знаете, куда нанести следующий удар. Если вашим следующим действием будет <i>Придумать стратагему</i>, вы можете бросить d20 дважды и взять наивысший результат.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Frequency": "once per hour"
+   "Частота": "Раз в час"
   },
   "traits": [
    {
@@ -718,47 +669,43 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5963",
-  "source": "Player Core 2 pg. 111",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2 pg. 111"
  },
  "feat-5964": {
-  "name": "Make 'em Sweat",
-  "html": "<p>Your line of questioning lets a suspect know you can see right through them, shaking them to the core. When you succeed at using <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2816\">Pointed Question</a>, the target is also <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=76\">frightened 1</a> (or frightened 2 on a critical success). This added effect is an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=590\">emotion</a> and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=598\">fear</a> effect, but the other effects of Pointed Question still apply even if the target is immune to fear.</p>",
-  "prereqText": "interrogation methodology",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Methodologies.aspx?ID=8\">interrogation</a> methodology",
+  "name": "Пускай понервничают",
+  "html": "<p>Ваш способ допроса даёт подозреваемому понять, что вы видите его насквозь и это шокирует его до глубины души. Когда вы успешно используете <i>Наводящий вопрос</i>, цель также становится <i>Напугана 1</i> (или <i>Напугана 2</i> при критическом успехе). Этот дополнительный эффект имеет признаки эмоция и страх, но другие эффекты <em>\"Наводящего вопроса\"</em> применяются, даже если цель иммунна к страху.</p>",
+  "prereqText": "Методика допроса",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5964",
-  "source": "Player Core 2 pg. 111",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2 pg. 111"
  },
  "feat-5965": {
-  "name": "Reason Rapidly",
-  "html": "<p>Your mind works through clues at an unbelievable speed. You instantly use up to five <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2367\">Recall Knowledge</a> actions. If you have any special abilities or free actions that would normally be triggered when you Recall Knowledge, you can't use them for these actions.</p>",
+  "name": "Быстро рассуждать",
+  "html": "<p>Ваш разум обдумывает улики с невероятной скоростью. Вы мгновенно используете вплоть до 5 действий <i>Вспомнить информацию</i>. Если у вас есть любые специальные умения или свободные действия, которые обычно были бы спровоцированы вашим использованием \"Вспомнить информацию\", вы не можете использовать их с этими действиями.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5965",
-  "source": "Player Core 2 pg. 111",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2 pg. 111"
  },
  "feat-5966": {
-  "name": "Share Tincture",
-  "html": "<p>You use <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2814\">Quick Tincture</a>, and the item you create remains potent until the start of your next turn. Then you can Interact to pass the item to another creature. If you pass it by throwing it, your ranged attack automatically succeeds. You must have a versatile vial to use Quick Tincture, as normal.</p>",
-  "prereqText": "alchemical sciences methodology",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Methodologies.aspx?ID=5\">alchemical sciences methodology</a>",
+  "name": "Поделиться настойкой",
+  "html": "<p>Вы используете <i>Быструю настойку</i>, и созданный вами предмет остается действенным до начала вашего следующего хода. Затем вы можете <i>Взаимодействовать</i>, чтобы передать предмет другому существу. Если вы передаёте предмет, бросая его, ваша атака дальнего боя автоматически становится успешной. Чтобы использовать <em>\"Быструю настойку\"</em>, у вас, как обычно, должна быть универсальная склянка.</p>",
+  "prereqText": "Методика алхимических наук",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5966",
-  "source": "Player Core 2 pg. 112",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2 pg. 112"
  },
  "feat-5967": {
-  "name": "Surgical Shock",
-  "html": "<p>With a few well-placed jabs with your fist or weapon, you render your opponent disoriented or ungainly. Attempt a <a href=\"https://2e.aonprd.com/Skills.aspx?ID=42\">Medicine</a> check against the Fortitude DC of a target within your reach. The result of your check determines the severity of the condition you inflict.</p><p><b>Critical Success</b> The target is either <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=61\">clumsy 3</a> or <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=94\">stupefied 3</a> until the end of your next turn. The target is then immune to Surgical Shock for 1 hour.</p><p><b>Success</b> As critical success, but the target is either clumsy 2 or stupefied 2.</p><p><b>Failure</b> The target is minorly inconvenienced. You gain a +1 circumstance bonus to the next attack action you attempt against it before the end of your turn.</p><p><b>Critical Failure</b> The target is unaffected and you overextend yourself, triggering reactions as if you had used a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=645\">manipulate</a> action.</p>",
-  "prereqText": "forensic medicine methodology",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Methodologies.aspx?ID=7\">forensic medicine methodology</a>",
+  "name": "Хирургический шок",
+  "html": "<p>Несколько метких ударов кулаком или оружием заставят противника замешкаться или потерять равновесие. Совершите проверку Медицины против КС Стойкости цели в вашей досягаемости. Результат этой проверки определяет тяжесть накладываемого вами состояния.</p><hr><p><strong>Критический успех:</strong> Цель становится <i>Неуклюжей 3</i> или <i>Одурманенной 3</i> до конца вашего следующего хода. После этого цель становится временно иммунна к <em>\"Хирургическому шоку\"</em> на 1 час.</p><p><strong>Успех:</strong> Как критический успех, но цель становится <i>Неуклюжей 2</i> или <i>Одурманенной 2</i>.</p><p><strong>Провал:</strong> Вы причинили цели лишь малые неудобства. Вы получаете бонус обстоятельства +1 к своему следующему действию с признаком атака, которое вы совершите против цели до конца своего хода.</p><p><i>Эффект: Хирургический шок (Провал)</i></p><p><strong>Критический провал:</strong> Цель невредима, а вы слишком открываетесь, провоцируя реакции, как если бы использовали действие с признаком воздействие.</p>",
+  "prereqText": "Методика судебной медицины",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
@@ -767,17 +714,14 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5967",
-  "source": "Player Core 2 pg. 112",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2 pg. 112"
  },
  "feat-9012": {
-  "name": "Forensic Countermeasures",
-  "html": "<p>Your knowledge of deductive reasoning allows you to derail fellow <a href=\"https://2e.aonprd.com/Classes.aspx?ID=59\">investigators</a>. Over the course of a minute, you can tamper with a single location (such as a small room) to either obscure evidence or add misleading evidence. If you add misleading evidence, you choose what incorrect details it implies. A creature can see through these countermeasures with a successful <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2367\">Recall Knowledge</a> check against your <a href=\"https://2e.aonprd.com/Skills.aspx?ID=38\">Deception</a> DC, and only if they actively look for tampering.</p>",
-  "prereqText": "empiricism methodology",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Methodologies.aspx?ID=6\">empiricism methodology</a>",
-  "fields": {
-   "Access": "member of the Red Mantis assassins"
-  },
+  "name": "Криминалистическая контрмера",
+  "html": "<p>Ваши знания в области дедуктивных рассуждений позволяют вам сбивать с толку коллег-следователей. В течение минуты вы можете воздействовать на одно и тоже место (например на небольшую комнату), чтобы скрыть улики или добавить ложные доказательства. Если вы добавляете вводящие в заблуждение доказательства, вы сами выбираете, какие неверные детали они подразумевают. Существо может распознать эту контрмеру при успешной проверки <i>Вспомнить информацию</i> против вашего КС Обмана, и только в том случае, если оно активно ищет фальсификацию.</p>",
+  "prereqText": "Методика эмпиризма",
+  "prereqHtml": "",
+  "fields": {},
   "traits": [
    {
     "slug": "uncommon",
@@ -785,12 +729,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9012",
-  "source": "High Seas pg. 65",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "High Seas pg. 65"
  },
  "feat-5968": {
-  "name": "Plot the Future",
-  "html": "<p>You spend 10 minutes in contemplation to uncannily predict how events will play out. Choose a particular goal or activity you plan to engage in within 1 week, or an event you expect might happen within 1 week. You analyze whether it's likely to come to pass, learning whether it's highly likely, somewhat likely, somewhat unlikely, or highly unlikely. You also gain a piece of advice suggesting a course of action you or your allies could take that might make the chosen event more or less likely, whichever you prefer. The GM determines the likeliness of the event and the piece of advice you learn.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=9014\">Deduce Habits</a></p>",
+  "name": "Обрисовать будущее",
+  "html": "<p>Вы проводите 10 минут в размышлении, чтобы невероятным образом предсказать, как будут развиваться события. Выберите определённую цель или активность, которую вы хотите выполнить в течение 1 недели, или событие, которое, как вы ожидаете, может случиться в течение 1 недели. Вы анализируете вероятность того, что это произойдёт, узнавая, будет ли это весьма вероятно, скорее вероятно, маловероятно или очень маловероятно. Ещё вы получаете небольшой совет, предлагающий ход действия, который могли бы предпринять вы или ваши союзники, чтобы сделать выбранное событие более или менее вероятным, в зависимости от ваших предпочтений.</p><p>Мастер определяет вероятность события и тот совет, который вы узнаёте.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -809,16 +752,15 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5968",
-  "source": "Player Core 2 pg. 112",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2 pg. 112"
  },
  "feat-4898": {
-  "name": "Sense the Unseen",
-  "html": "<p>When you look for foes, you can catch even the slightest cues, such as their minute movements or the shifting of air currents on your skin. Even though you failed at the triggering check, you automatically sense any undetected creatures in the area where you’re Seeking, making them merely hidden to you.</p>",
+  "name": "Почувствовать незримое",
+  "html": "<p>Когда вы выискиваете врагов, то можете уловить даже самые незначительные сигналы, такие как их мельчайшие движения или почувствовать изменение воздушных потоков на вашей коже. Даже несмотря на то, что вы провалили спровоцировавшую проверку, вы автоматически чувствуете всех <i>Необнаруженных</i> существ в той области, где вы \"Ищете\", что делает их просто <i>Спрятанными</i> для вас.</p><hr><p data-visibility=\"owner\"><em><strong>Заметка:</strong> Мастера должны дать знать персонажу с этой способностью о том, что триггер их умения сработал, чтобы они могли использовать способность, если хотят.</em></p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You fail a check to Seek"
+   "Триггер": "Вы провалили проверку <i>Поиска</i>"
   },
   "traits": [
    {
@@ -831,45 +773,41 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4898",
-  "source": "Player Core pg. 162",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 162"
  },
  "feat-5969": {
-  "name": "Strategic Bypass",
-  "html": "<p>Your plans account for your foes' resistances, enabling you to strike a telling blow. When you hit with a Strike on which you substituted your attack roll due to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2813\">Devising a Stratagem</a>, you ignore an amount of resistance equal to your Intelligence modifier for each resistance that applies against your attack.</p>",
+  "name": "Стратегический обход",
+  "html": "<p>В ваших планах учитывают сопротивления врагов, что позволяет вам нанести серьезный удар. Когда вы попадаете <i>Ударом</i> к которому вы подменили свой бросок атаки с помощью <i>Придуманной стратагемы</i>, то игнорируете количество сопротивления, равное вашему модификатору Интеллекта, для каждого сопротивления применяемого против вашей атаки.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5969",
-  "source": "Player Core 2 pg. 112",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2 pg. 112"
  },
  "feat-5970": {
-  "name": "Didactic Strike",
-  "html": "<p>When you find a glaring weakness, you can set your allies up to annihilate your foe. When you use Shared Stratagem, you can designate up to 10 allies instead of just one. The foe is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> against the first attack from each designated ally before your next turn, and each ally's first attack deals an extra 2d6 precision damage to the target if it hits.</p>",
-  "prereqText": "Shared Stratagem",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=5944\">Shared Stratagem</a>",
+  "name": "Поучительный удар",
+  "html": "<p>Когда вы обнаружите явную слабость, то можете настроить своих союзников на уничтожение вашего врага. Когда вы используете <i>Общую стратагему</i>, то можете обозначить вплоть до 10 союзников вместо одного. До вашего следующего хода враг становится <i>Застигнут врасплох</i> для первой атаки каждого обозначенного союзника, и при попадании первая атака каждого союзника наносит цели дополнительные 2d6 точного урона.</p><p><i>Эффект: Поучительный удар</i></p>",
+  "prereqText": "Общая стратагема",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5970",
-  "source": "Player Core 2 pg. 113",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2 pg. 113"
  },
  "feat-5971": {
-  "name": "Implausible Purchase",
-  "html": "<p>It seems impossible, but you've analyzed every angle and are able to just keep pulling out exactly the item you need, even in far-flung locations. You can use <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5191\">Prescient Planner</a> even if you have already used it after purchasing goods, and you can use it as a single action instead of a 2-action activity, during which you Interact to draw the item. In addition, five times per day, you can use Prescient Planner to pull out a common <a href=\"https://2e.aonprd.com/Traits.aspx?ID=564\">consumable</a> item up to 6 levels lower than your level.</p>",
-  "prereqText": "Predictive Purchase",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=5953\">Predictive Purchase</a>",
+  "name": "Невероятная покупка (Сыщик)",
+  "html": "<p>Даже когда это невозможно, у вас всегда есть именно то, что вам нужно. Вы можете использовать способность <i>Дальновидный планировщик</i>, даже если уже использовали её после покупки вещей, и можете сделать это одиночным действием (<span class=\"action-icon\">1</span>) вместо активности в 2 действия (<span class=\"action-icon\">2</span>), во время которого вы <i>Взаимодействуете</i>, чтобы достать предмет. Дополнительно вы можете 5 раз в день использовать способность <em>\"Дальновидный планировщик\"</em>, чтобы доставать обычный расходуемый предмет вплоть до 6 уровней ниже вашего уровня.</p>",
+  "prereqText": "Предусмотрительная покупка",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5971",
-  "source": "Player Core 2 pg. 113",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2 pg. 113"
  },
  "feat-4984": {
-  "name": "Reconstruct The Scene",
-  "html": "<p>You spend 1 minute surveying a small location (such as a single room) to get an impression of events that occurred there in the last day. This involves moving about the area and studying footprints, spilled drinks or blood, and so forth. You get an indistinct mental impression of significant events that happened there. This gives you clues and details of the past, including the overall events and their time frame, but it’s not a perfect record. This also isn’t enough to identify who was involved in these events if you weren’t already aware the person was there. As determined by the GM, you also pick out various seemingly small details that could serve as important clues, like a memorable weapon someone used for a murder or the type of cloak someone wore when passing through.</p>",
+  "name": "Воссоздание места преступления",
+  "html": "<p>Вы тратите 1 минуту на осмотр небольшой локации (такой как, одна комната), чтобы получить представление о событиях, произошедших там за последний день. Это включает в себя перемещение по местности и изучение следов, расположения объектов, пролитых напитков или крови, и так далее.</p><p>Вы получаете смутное мысленное впечатление о значительных событиях, которые там произошли. Это дает вам улики и детали прошлого, включая общие события и их временные рамки, но это не идеальное представление произошедшего. Также, этого недостаточно, чтобы определить, кто был вовлечен в эти события, если вы еще не знали, что эта персона был там.</p><p>На усмотрение Мастера вы подмечаете различные, казалось бы, мелкие детали, которые могут служить важными уликами для <i>Расследования дела</i> — например, запоминающееся оружие, которое кто-то использовал для убийства, или вид плаща, который кто-то носил, проходя мимо.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -884,17 +822,14 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4984",
-  "source": "Player Core pg. 177",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 177"
  },
  "feat-9014": {
-  "name": "Deduce Habits",
-  "html": "<p>When you use Plot the Future, you can instead contemplate a person that you’ve gotten to observe within 30 feet for at least 1 minute. You deduce places they will habitually be in the next week and what time of day they’ll be there. For each location, you deduce the likelihood that they will be two of the following: alone, unarmed, or unaware. You also gain a piece of advice for each location suggesting a course of action you or your allies could take that might make it more or less likely for them to be in the chosen states. The GM determines the locations the person will visit and when, as well as the likelihood they’ll be alone, unarmed, or unaware.</p>",
-  "prereqText": "Plot the Future",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=5968\">Plot the Future</a>",
-  "fields": {
-   "Access": "member of the Red Mantis assassins"
-  },
+  "name": "Выявлять привычки",
+  "html": "<p>Когда вы используете <i>Обрисовать будущее</i>, вы можете вместо этого созерцать личность, которую вы наблюдали в радиусе 30 футов в течение как минимум 1 минуты. Вы определяете места, где он обычно находиться на следующей неделе, и время суток, в которое он там будет. Для каждого места вы определяете вероятность двух из следующих состояний для личности: один, безоружный или ничего не подозревающий. Вы также получаете совет по каждому месту, предлагающий план действий, который вы или ваши союзники могли бы предпринять, чтобы повысить или снизить шанс пребывания личности в выбранных состояниях. Мастер определяет, какие места и когда посетит личность, а также вероятность того, что он будет один, безоружен или ничего не подозревающий.</p>",
+  "prereqText": "Обрисовать будущее",
+  "prereqHtml": "",
+  "fields": {},
   "traits": [
    {
     "slug": "uncommon",
@@ -910,14 +845,13 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9014",
-  "source": "High Seas pg. 65",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "High Seas pg. 65"
  },
  "feat-5972": {
-  "name": "Lead Investigator",
-  "html": "<p>You spend 1 minute briefing up to four allies about one of your open investigations. Those allies gain the same circumstance bonus you do from <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2811\">Pursue a Lead</a> to checks to investigate the question at the heart of that investigation. This bonus lasts until you cease Pursing that Lead or for 1 day, whichever comes first. This doesn't confer any other benefits of pursuing a lead, such as adding the circumstance bonus to your saves with <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1457\">Detective's Readiness</a>.</p>",
-  "prereqText": "Clue Them All In",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=5955\">Clue Them All In</a>",
+  "name": "Ведущий сыщик",
+  "html": "<p>Вы тратите 1 минуту на инструктаж вплоть до 4 союзников об одном своём открытом расследовании. Эти союзники получают те же самые бонусы обстоятельства от <i>Расследования дела</i>, что и вы, для проверок относительно главного вопроса этого расследования. Этот бонус остается до тех пор, пока вы не перестанете <em>\"Расследовать\"</em> это дело или в течение 1 дня, в зависимости от того, что произойдёт раньше. Это не даёт никаких других преимуществ от расследования дела, таких как добавление бонуса обстоятельства к спасброскам от <i>Готовности детектива</i>.</p>",
+  "prereqText": "Подсказка для всех",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
@@ -926,17 +860,16 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5972",
-  "source": "Player Core 2 pg. 113",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2 pg. 113"
  },
  "feat-5973": {
-  "name": "Trickster's Ace",
-  "html": "<p>Whether from jury-rigged magic items, deduction from the study of magical interactions, or other means, you have a contingency in your back pocket for desperate situations. When the trigger occurs, you cause the spell to come into effect. The spell targets only you, no matter how many creatures it would affect normally. If you define particularly complicated conditions, as determined by the GM, the trigger might fail. Once the contingency is triggered, the spell is expended until your next daily preparations.</p>",
+  "name": "Туз в рукаве",
+  "html": "<p>Будь то фальшивые магические предметы, дедукция от изучения магических взаимодействий или другие средства, но на непредвиденные ситуации у вас есть запасной вариант в заднем кармане. Когда происходит триггер, вы заставляете сработать заклинание. Заклинание использует целью только вас, независимо от того на какое количество существ оно бы обычно действовало. На усмотрение Мастера, триггер может провалиться, если вы определяете особенно сложные условия. Как только случается эта внезапная ситуация, заклинание тратится до ваших следующих дневных приготовлений.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "When you make your daily preparations, you must specify a trigger for this reaction using the same restrictions as the triggers for the <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2299\">Ready</a> action. You also choose a single spell from the arcane, divine, occult, or primal list of 4th level or lower. The spell can’t have a cost, nor can its casting time be more than 10 minutes. The spell must be able to target a single creature, and you must be a valid target for it.",
-   "Trigger": "You specify the trigger when you make your daily preparations."
+   "Триггер": "Вы определяете триггер во время ежедневных приготовлений (см. Требования далее)",
+   "Требования": "Когда вы делаете свои ежедневные приготовления, то должны указать триггер для этой реакции, используя те же ограничения, что и для триггеров действия <i>Приготовиться</i>. Еще вы выбираете 1 заклинание 4-го ранга или ниже из списка арканных, сакральных, оккультных или природных. Заклинание не может иметь стоимость или время сотворения более 10 минут. Заклинание должно быть способно выбирать целью одно существо и вы должны быть для него допустимой целью"
   },
   "traits": [
    {
@@ -945,16 +878,15 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5973",
-  "source": "Player Core 2 pg. 113",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2 pg. 113"
  },
  "feat-2744": {
-  "name": "All the Time in the World",
-  "html": "<p>Your firsthand experience of the subjective nature of time and space has given you new observational insights. Your mind processes information so quickly that time appears to stop for all creatures but you. You can take up to 9 actions in 3 sets of up to 3 actions each. During this time, you can use purely mental and observational abilities such as <a href=\"https://2e.aonprd.com/Actions.aspx?ID=26\">Recall Knowledge</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=84\">Seek</a>, and <a href=\"https://2e.aonprd.com/Actions.aspx?ID=546\">Devise a Stratagem</a>, and you can use an action to move a mental projection of yourself to a location within a 60- foot radius to observe objects more closely and from different angles, though you can't affect your surroundings in any way (for instance, you could move your mental projection more closely to a distant door to read a minute inscription on its handle, but you could not open it to observe the other side). When the duration elapses, time resumes its normal flow.</p><p><b>Source</b> <a href=\"https://2e.aonprd.com/Sources.aspx?ID=87\">Pathfinder #168: King of the Mountain</a> pg. 75</p><p>Player characters can select one of the following new class feats for their 20th-level class feat upon entering the <i>Glass Lighthouse</i> or by meditating on the cushion in area H4.</p><p><b>Related Feats</b>: <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2745\">Dance of Intercession</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2746\">Demon's Hair</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2747\">Everdistant Defense</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2748\">Extradimensional Stash</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2749\">Head of the Night Parade</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2750\">Heart of the Kaiju</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2751\">Plum Deluge</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2752\">Ruby Resurrection</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2753\">Scapegoat Parallel Self</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2754\">Sever Space</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2755\">Time Dilation Cascade</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2756\">Vitality-Manipulating Stance</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2757\">Vivacious Afterimage</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2758\">Whirlwind Toss</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2759\">Worldsphere Gravity</a></p>",
+  "name": "Всё время в мире",
+  "html": "<p>Вы на собственном опыте убедились в субъективной природе времени и пространства, и у вас появились новые способности к наблюдению. Ваш разум обрабатывает информацию так быстро, что кажется, будто время остановилось для всех существ кроме вас. Вы можете совершить до 9 действий в 3 сериях по 3 действия в каждой. В течение этого времени вы можете использовать чисто ментальные или наблюдательные способности, такие как <i>Вспомнить информацию</i>, <i>Поиск</i> и <i>Придумать стратагему</i>, и вы можете использовать действие, чтобы переместить ментальную проекцию себя в место в радиусе 60 футов, чтобы наблюдать за объектами более внимательно и под разными углами, хотя вы не можете повлиять на свое окружение (например, вы можете переместить свою ментальную проекцию ближе к далекой двери, чтобы прочитать маленькую надпись на ручке, но вы не можете открыть дверь и посмотреть с другой стороны). Когда время истечёт, время возобновит свой ход.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Frequency": "once per hour"
+   "Частота": "Раз в час"
   },
   "traits": [
    {
@@ -963,29 +895,26 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=2744",
-  "source": "Pathfinder #168: King of the Mountain pg. 75",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Pathfinder #168: King of the Mountain pg. 75"
  },
  "feat-5974": {
-  "name": "Everyone's a Suspect",
-  "html": "<p>You are so suspicious of everyone you meet that you keep mental notes on how to defeat them all—even your own allies. After interacting with a creature for at least 1 minute, you automatically <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2811\">Pursue a Lead</a> with that creature as the subject. You can have any number of such leads at any given time, and when you Pursue a Lead again, you don't give up any of these automatic subjects.</p>",
+  "name": "Все под подозрением",
+  "html": "<p>Вы настолько подозрительны ко всем, кого встречаете, что держите в уме заметки о том, как победить их всех — даже своих собственных союзников. После взаимодействия с существом в течение хотя бы 1 минуты, вы автоматически используете <i>Расследовать дело</i> с этим существом в качестве субъекта расследования. У вас в любое время может быть неограниченное число таких зацепок, и когда вы снова используете <em>\"Расследовать дело\"</em>, то не отказываетесь ни от одного из этих автоматически полученных субъектов.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5974",
-  "source": "Player Core 2 pg. 113",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2 pg. 113"
  },
  "feat-5975": {
-  "name": "Just the Facts",
-  "html": "<p>You fundamentally understand everything to the point where your research can't possibly be wrong. You are permanently <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=89\">quickened</a> and can use the extra action to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2367\">Recall Knowledge</a>. In addition, you gain the following benefits with Recall Knowledge. <ul><li>Your checks to Recall Knowledge are no longer <a href=\"https://2e.aonprd.com/Traits.aspx?ID=690\">secret</a>.</li><li>When you Recall Knowledge, you use the outcome for one degree of success better than the result of your check.</li><li>If an effect (such as <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5142\">Dubious Knowledge</a>) would give you inaccurate information from your Recall Knowledge check, you know which information is inaccurate.</li><li>When one of your allies Recalls Knowledge and gains false information, you also know that information is inaccurate if they share it with you.</li></ul></p>",
-  "prereqText": "Thorough Research",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=5954\">Thorough Research</a>",
+  "name": "Всего лишь факты",
+  "html": "<p>Вы фундаментально понимаете все до такой степени, что ваши исследования попросту не могут быть ошибочными. Вы постоянно <i>Ускорены</i> и можете использовать это дополнительное действие только чтобы <i>Вспомнить информацию</i>. Также вы получаете следующие преимущества для \"Вспоминания информации\":</p><ul><li>Ваши проверки, чтобы \"Вспомнить информацию\" перестают быть тайными.</li><li>Когда вы \"Вспоминаете информацию\", вы получаете результат на одну степень успеха выше.</li><li>Если эффект (такой как <i>Сомнительные знания</i>) дал бы вам неточную информацию при проверке \"Вспомнить информацию\", вы узнаёте, какая информация неверна.</li><li>Когда один из ваших союзников \"Вспоминает информацию\" и получает ложную информацию, вы также знаете, что эта информация неверна, если он с вами ею поделится.</li></ul>",
+  "prereqText": "Тщательное исследование",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5975",
-  "source": "Player Core 2 pg. 113",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core 2 pg. 113"
  }
 };

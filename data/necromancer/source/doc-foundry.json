@@ -1,0 +1,1839 @@
+{
+ "source": "https://roll34.bayracraft.co.in",
+ "system": "8.7.2",
+ "babele": "2.9.1",
+ "pack": "pf2e.feats-srd",
+ "className": "necromancer",
+ "fetchedAt": "2026-12-15T17:45:13.050Z",
+ "traitNames": {
+  "necromancer": "Necromancer",
+  "occult": "Occult",
+  "manipulate": "Manipulate",
+  "spirit": "Spirit",
+  "healing": "Healing",
+  "holy": "Holy",
+  "poison": "Poison",
+  "thrall": "Thrall",
+  "concentrate": "Concentrate",
+  "aura": "Aura",
+  "unholy": "Unholy",
+  "void": "Void",
+  "vitality": "Vitality",
+  "spellshape": "Spellshape",
+  "bard": "Bard",
+  "druid": "Druid",
+  "sorcerer": "Sorcerer",
+  "summoner": "Summoner",
+  "witch": "Witch",
+  "wizard": "Wizard",
+  "animist": "Animist",
+  "cleric": "Cleric",
+  "magus": "Magus",
+  "oracle": "Oracle",
+  "psychic": "Psychic"
+ },
+ "links": {
+  "Compendium.pf2e.spells-srd.Item.IwwEHnmVbmZpXioJ": "Кровавый перенос",
+  "Compendium.pf2e.spells-srd.Item.77Zvk75oywQ7MBVV": "Цветение крови",
+  "Compendium.pf2e.feat-effects.Item.hK9cM3wR7gBpXn2L": "Эффект: Костяное вооружение",
+  "Compendium.pf2e.spells-srd.Item.2isMyTRtpZy0Xinj": "Полчище конечностей",
+  "Compendium.pf2e.spells-srd.Item.yXZMG66ROw3TjRRo": "Мост из могил",
+  "Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1": "При смерти",
+  "Compendium.pf2e.actionspf2e.Item.AjLSHZSWQ90exdLo": "Развеять",
+  "Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL": "Напуган",
+  "Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm": "Неуклюжесть",
+  "Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg": "Одурманен",
+  "Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7": "Ослаблен",
+  "Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18": "Тошнота",
+  "Compendium.pf2e.familiar-abilities.Item.5eqcXtPsYunphMOZ": "Конструкт",
+  "Compendium.pf2e.familiar-abilities.Item.embGS7NjgydDw8KO": "Дракон",
+  "Compendium.pf2e.bestiary-ability-glossary-srd.Item.fJSNOw4zHGbIm4bZ": "Быстрое исцеление",
+  "Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9": "Вырваться",
+  "Compendium.pf2e.feat-effects.Item.BCWpJb8yCCA8aGT8": "Эффект: Становление духом",
+  "Compendium.pf2e.feat-effects.Item.CM7kDXU9Mf06oT4A": "Эффект: Удлинение скелета",
+  "Compendium.pf2e.feat-effects.Item.Tf9i4pIixA0RqLav": "Эффект: Укреплённый скелет",
+  "Compendium.pf2e.spells-srd.Item.c3b6LdLlQDPngNIb": "Создание нежити",
+  "Compendium.pf2e.spells-srd.Item.L13n9NKvfGLApse1": "Кальцификация",
+  "Compendium.pf2e.spells-srd.Item.Q6cvsLytYffpeN3g": "Шторм ужасных москитов",
+  "Compendium.pf2e.spells-srd.Item.wdA52JJnsuQWeyqz": "Нанесение ран",
+  "Compendium.pf2e.spells-srd.Item.6dDtGIUerazSHIOu": "Желание",
+  "Compendium.pf2e.bestiary-ability-glossary-srd.Item.TTCw5NusiSSkJU1x": "Исцеление пустотой",
+  "Compendium.pf2e.feat-effects.Item.evFqVITRiK6AZd6d": "Эффект: Вор душ",
+  "Compendium.pf2e.spells-srd.Item.7wxPCEuw7XHhnfgf": "Скелеты-копейщики",
+  "Compendium.pf2e.spells-srd.Item.yZpWaJzm7kUjKvlQ": "Временная одержимость",
+  "Compendium.pf2e.spells-srd.Item.NjSzfuDu5i4rUR3a": "Связывание героического духа",
+  "Compendium.pf2e.feat-effects.Item.RT4mBRa3UlnALH3O": "Эффект: Обременяющее заклинание",
+  "Compendium.pf2e.feats-srd.Item.BocFD2KV0qgUC76x": "Дополнительные знания",
+  "Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf": "Без сознания",
+  "Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60": "Ничком",
+  "Compendium.pf2e.spells-srd.Item.dMKP4fkWx8V2cqAy": "Воссоздание",
+  "Compendium.pf2e.spells-srd.Item.lbQCmM0e89Y4ou7F": "Мышечный барьер",
+  "Compendium.pf2e.spells-srd.Item.oRKmyZPwGafCaFT2": "Песнь души",
+  "Compendium.pf2e.spells-srd.Item.qy5NVKy2A3LwNleW": "Кровавые щупальца",
+  "Compendium.pf2e.spells-srd.Item.ecXhGEAX3PYd6FqK": "Возвращающийся кошмар",
+  "Compendium.pf2e.spells-srd.Item.9WGeBwIIbbUuWKq0": "Призыв нежити",
+  "Compendium.pf2e.spells-srd.Item.aIPa7Yp4vGeKIKNG": "Смертоносный крик",
+  "Compendium.pf2e.spells-srd.Item.34d5j4TJFMwz4b8f": "Идеальный трэлл",
+  "Compendium.pf2e.spells-srd.Item.jtACJQc6n9ZaG9kA": "Цунами плоти",
+  "Compendium.pf2e.spells-srd.Item.iCzdCea2tm1oVpRf": "Ожившее кладбище",
+  "Compendium.pf2e.spells-srd.Item.d9sBzPOXX3KT8uTu": "Жуткие наросты",
+  "Compendium.pf2e.spells-srd.Item.Z9OrRXKgAPv6Hn5l": "Казнить",
+  "Compendium.pf2e.spells-srd.Item.M0jQlpQYUr0pp2Sv": "Иссушение",
+  "Compendium.pf2e.spells-srd.Item.10VcmSYNBrvBphu1": "Резня",
+  "Compendium.pf2e.spells-srd.Item.yfaTZv8nCsS4GtrA": "Костяной шквал",
+  "Compendium.pf2e.spells-srd.Item.ziujByCygD3MO2CK": "Орда зомби",
+  "Compendium.pf2e.spells-srd.Item.jtvMJEkiads8a4zj": "Оживление противника",
+  "Compendium.pf2e.spells-srd.Item.IkGYwHRLhkuoGReG": "Вернуть к жизни",
+  "Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz": "Сотворение заклинания",
+  "Compendium.pf2e.actionspf2e.Item.Q5iIYCFdqJFM31GW": "Выучить заклинание",
+  "Compendium.pf2e.actionspf2e.Item.OSefkMgojBLqmRDh": "Сфокусироваться",
+  "Compendium.pf2e.spells-srd.Item.cg1l2AxBenLU6JFE": "Некротическая бомба",
+  "Compendium.pf2e.spells-srd.Item.1JaRoJvlf8EPvnnD": "Создать трэлла",
+  "Compendium.pf2e.spells-srd.Item.NWDTNTpfPEc821pu": "Рывок трэлла",
+  "Compendium.pf2e.classfeatures.Item.vt0idZAV9EDD1UN1": "Кукловод",
+  "Compendium.pf2e.classfeatures.Item.u9U4ySRgjX77gwsq": "Жнец",
+  "Compendium.pf2e.actionspf2e.Item.9KkkDjNz5HMtutwA": "Неизбежное возвращение",
+  "Compendium.pf2e.feats-srd.Item.mSHBwDB1M1zghDDP": "Смертельный ультиматум",
+  "Compendium.pf2e.classfeatures.Item.qle7hjEReQK0nByC": "Дух",
+  "Compendium.pf2e.classfeatures.Item.4Y2Bt7bvuOeptAqS": "Кости",
+  "Compendium.pf2e.classfeatures.Item.gyN8OZZ3txxIAKLf": "Кровь",
+  "Compendium.pf2e.classfeatures.Item.nJLKij2UY2nxVmb9": "Плоть",
+  "Compendium.pf2e.spells-srd.Item.tFWa3ouvMC5Zz3P0": "Вливание крови",
+  "Compendium.pf2e.spells-srd.Item.4JXxqBXigKECcpTm": "Костяное копьё",
+  "Compendium.pf2e.spells-srd.Item.4kQMFyRKj5Gv13zl": "Мёртвый груз",
+  "Compendium.pf2e.spells-srd.Item.fgmxDC2PH2TEYGKG": "Вытягивание жизни",
+  "Compendium.pf2e.actionspf2e.Item.HW8FAK8Gp9GBrFUo": "Поглощение трэлла"
+ },
+ "rolls": {
+  "@Damage[4d4[persistent,poison]]": "4d4 продолжительного урона ядом",
+  "@Damage[1[bleed]]": "1 продолжительного урона кровотечением",
+  "@Check[fortitude|against:spell|options:area-effect]": "СпасбросокСтойкости"
+ },
+ "features": {
+  "Necromancer Spellcasting": {
+   "id": "1qt9KS6pCqXK8NQd",
+   "pack": "pf2e.classfeatures",
+   "name": "Колдовство некроманта",
+   "description": "<p>Изучение природы жизни и смерти дало вам возможность сотворять оккультные заклинания. Вы являетесь заклинателем и можете сотворять заклинания оккультного обычая, используя активность @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]. Будучи некромантом, при сотворении заклинаний ваши слова обычно напоминают элегии, заупокойные молитвы и элементы погребальных обрядов, а жесты сопровождаются неестественным движением мышц и треском костей.</p><p>На 1-м уровне вы можете каждое утро подготавливать одно заклинание 1-го ранга и 5 чар из числа @Trait[Common]{обычных} заклинаний из своей панихиды (см. ниже). Подготовленные заклинания остаются доступными, пока вы не используете их или до ваших следующих ежедневных приготовлений. Количество заклинаний, которые вы можете подготавливать каждый день, называется слотами заклинаний.</p><p>По мере увеличения вашего уровня некроманта также увеличивается количество заклинаний, которые вы можете подготавливать каждый день, и наивысший ранг заклинаний, которые вы можете сотворять, как показано в @UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.bzVZ4XoO8FcxKXEj#tablica-zaklinanij-nekromanta-v-denь]{Таблице заклинаний некроманта в день}.</p><p>Чтобы определить, насколько эффективны ваши заклинания, некоторые из них требуют совершить атаку заклинанием, или заставляют вашего врага совершить бросок против вашего КС заклинаний (обычно совершая спасбросок). Атаки заклинаниями и КС заклинаний используют ваш модификатор Интеллекта.</p><h3>Усиление заклинаний</h3><p>Когда вы получаете слоты заклинаний 2-го ранга и выше, то можете заполнить их усиленными версиями заклинаний низкого ранга. Это увеличивает ранг заклинания, усиливая его, чтобы он соответствовал рангу слота. Многие заклинания имеют определённые улучшения, когда усиливаются до определённого ранга.</p><h3>Чары</h3><p>Некоторые из ваших заклинаний являются чарами. Чары — это особый вид заклинаний, которые не используют слоты. Вы можете сотворять чары по желанию, сколько угодно раз в день. Чары автоматически усиливаются до половины вашего уровня, округленной в большую сторону, что обычно равняется самому высокому имеющемуся рангу слота заклинания некроманта. Например, как у некроманта 1-го уровня, ваши чары имеют 1-й ранг, а как некромант 5-го уровня, вы обладаете чарами 3-го ранга.</p><h3>Панихида</h3><p>Оккультные заклинания становятся частью вашей внутренней панихиды, эхом отдающейся в вашем теле, костях и даже духе. Каждый день, подготавливая заклинания, вы обращаетесь к определённым частям своей панихиды, чтобы её произнести.</p><p>Ваша панихида содержит 8 оккультных чар на ваш выбор, заклинание @UUID[Compendium.pf2e.spells-srd.Item.wdA52JJnsuQWeyqz] 1-го ранга и четыре других оккультных заклинания 1-го ранга на ваш выбор. Вы выбираете их из @Trait[Common]{обычных} заклинаний оккультного списка и из других оккультных заклинаний, к которым у вас есть доступ. Вы можете подготавливать и сотворять <em>нанесение ран</em> как оккультное заклинание.</p><p>При получении нового уровня вы добавляете в свою панихиду ещё 2 оккультных заклинания любого ранга, для которого у вас есть слоты, выбирая из @Trait[Common]{обычных} оккультных заклинаний и других заклинаний, к которым у вас есть доступ, и которые вы изучили с помощью активности @UUID[Compendium.pf2e.actionspf2e.Item.Q5iIYCFdqJFM31GW].</p>"
+  },
+  "Grave Spells": {
+   "id": "oa47wZGEpPlVwPVz",
+   "pack": "pf2e.classfeatures",
+   "name": "Могильные заклинания",
+   "description": "<p>Ваше мастерство в некромантии позволяет вам создавать уникальные эффекты, называемые могильными заклинаниями. Могильные заклинания — это тип заклинаний фокусировки. Сотворение заклинания фокусировки стоит 1 Очко Фокусировки, и вы начинаете с 1 очком в запасе. Вы восполняете свой запас Очков Фокусировки во время ежедневных приготовлений, и можете восстановить 1 Очко Фокусировки, потратив 10 минут на использование активности @UUID[Compendium.pf2e.actionspf2e.Item.OSefkMgojBLqmRDh], разговаривая с мёртвыми, размышляя над местными сверхъестественными явлениями или обдумывая анатомические истины. Если на момент начала \"Фокусировки\" у вас есть трэлл, вы можете уничтожить его, чтобы восстановить 2 ОФ в рамках этой активности.</p><p>Заклинания фокусировки автоматически усиливаются до половины вашего уровня, округленного до большего целого, как и чары. Для их сотворения не требуются слоты заклинаний, и вы не можете сотворять их из слотов заклинаний. Определённые способности могут давать вам больше заклинаний фокусировки. Максимум, который может содержать ваш запас ОФ, равен количеству ваших заклинаний фокусировки, но никогда не может превышать 3 очков.</p><p>На 1-м уровне вы изучаете могильное заклинание @UUID[Compendium.pf2e.spells-srd.Item.cg1l2AxBenLU6JFE] и дополнительное заклинание от своего @UUID[Compendium.pf2e.classfeatures.Item.PGUiN4995rreH3aU]{Мрачного увлечения}. Соответственно, в вашем начальном запасе 2 Очка Фокусировки. Вы можете изучать дополнительные могильные заклинания, выбирая определённые способности некроманта.</p><h3>Могильные чары</h3><p>Могильные чары — это особые могильные заклинания, которые не расходуют Очки Фокусировки, так что вы можете сотворять их так часто, как захотите. Могильные чары идут в дополнение к чарам, которые вы выбираете для своего колдовства некроманта. В отличие от других чар, вы не можете заменять могильные чары, полученные от способностей некроманта, на поздних уровнях, если только вы не замените определённую способность при помощи переобучения.</p><p>Вы изучаете могильные чары @UUID[Compendium.pf2e.spells-srd.Item.1JaRoJvlf8EPvnnD] и @UUID[Compendium.pf2e.spells-srd.Item.NWDTNTpfPEc821pu], что позволяет вам призвать расходных трэллов и приказывать им делать то, что вы пожелаете.</p>"
+  },
+  "Fatal Method": {
+   "id": "lM2qUPIKrxDGp5HQ",
+   "pack": "pf2e.classfeatures",
+   "name": "Смертельный метод",
+   "description": "<p>Будучи некромантом, вы выбираете один смертельный метод на 1-м уровне. Этот выбор определяет ваш стиль боя: кукловод создаёт больше трэллов для усиления своих заклинаний, а жнец больше сосредоточен на сражении с использованием оружия и доспеха.</p><ul><li>@UUID[Compendium.pf2e.classfeatures.Item.vt0idZAV9EDD1UN1]</li><li>@UUID[Compendium.pf2e.classfeatures.Item.u9U4ySRgjX77gwsq]</li></ul>"
+  },
+  "Mastery of Life and Death": {
+   "id": "P6jOiGkQYSmalYNB",
+   "pack": "pf2e.classfeatures",
+   "name": "Мастерство над жизнью и смертью",
+   "description": "<p>Вы изучили тонкий баланс между жизнью и смертью так хорошо, что можете с лёгкостью танцевать между ними. Когда вы @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{Сотворяете заклинание} или используете умение, наносящие урон пустотой или жизненностью, вы можете выбрать, нанести урон пустотой или жизненностью каждой из целей. Когда вы \"Сотворяете заклинание\" или используете умение, воздействующие только на живых существ или только на @Trait[Undead]{нежить}, вы можете воздействовать на оба типа существ и выбирать их целями. Это не применяется к целительным эффектам заклинаний и умений. Например, вы можете сделать так, чтобы заклинание @UUID[Compendium.pf2e.spells-srd.Item.wdA52JJnsuQWeyqz] наносило урон жизненностью врагам-@Trait[Undead]{нежити}, но оно не будет способно исцелять живых союзников.</p>"
+  },
+  "Undead Lore": {
+   "id": "kSSD172CQdHmfvoH",
+   "pack": "pf2e.classfeatures",
+   "name": "Знания нежити",
+   "description": "<p>Ваш опыт работы со смертью углубил ваши познания в области мрачного и ужасного. Вы знаете мёртвых, и на что они способны. Вы становитесь обучены Знаниям нежити (Undead) — особым Знаниям, которые можно использовать только для [[/act recall-knowledge skill=undead-lore]]{Вспоминания информации} о существах-@Trait[Undead]{нежити}, @Trait[Haunt]{призраках} и эффектах, создаваемых существами-нежитью или другими некромантами, но не для \"Вспоминания информации\" по другим темам.</p><p>На 3-м уровне вы становитесь экспертом Знаний нежити; на 7-м уровне вы становитесь мастером Знаний нежити; и на 15-м уровне вы становитесь легендой Знаний нежити.</p>"
+  },
+  "Inevitable Return": {
+   "id": "lnWtf7Pm9mfDNbdu",
+   "pack": "pf2e.classfeatures",
+   "name": "Неизбежное возвращение",
+   "description": "<p>Мёртвые не покоятся рядом с вами. Вы получаете реакцию @UUID[Compendium.pf2e.actionspf2e.Item.9KkkDjNz5HMtutwA].</p>"
+  },
+  "Mental Wards": {
+   "id": "3lEayfk8eSNihPt7",
+   "pack": "pf2e.classfeatures",
+   "name": "Ментальная защита",
+   "description": "<p>Вы создали обереги, чтобы защитить себя от ментальных эффектов, создаваемых существами-@Trait[Undead]{нежити} и эффектами @Trait[Undead]{нежити}. Ваше мастерство спасбросков Воли улучшается до эксперта. Когда при спасброске Воли против @Trait[Mental]{ментального} эффекта или эффекта @Trait[Possession]{одержимости}, вызванного @Trait[Undead]{нежитью} или @Trait[Haunt]{призраком}, вы получаете успех, результат считается критическим успехом.</p>"
+  },
+  "Expert Necromancy": {
+   "id": "fliFnICLk5Tgq72z",
+   "pack": "pf2e.classfeatures",
+   "name": "Эксперт некромантии",
+   "description": "<p>Вы достигли большего мастерства в искусстве некромантии. Ваше мастерство атак заклинаниями и КС заклинаний улучшается до эксперта.</p>"
+  },
+  "Unnatural Fortitude": {
+   "id": "0iUpOlHsG1meXXX9",
+   "pack": "pf2e.classfeatures",
+   "name": "Неестественная стойкость",
+   "description": "<p>Ваше тело было усилено с помощью некромантии. Ваше мастерство спасбросков Стойкости улучшается до мастера. Когда при спасброске Стойкости вы получаете успех, результат считается критическим успехом.</p>"
+  },
+  "Master Necromancy": {
+   "id": "gwhBQkj1I9S95ak0",
+   "pack": "pf2e.classfeatures",
+   "name": "Мастер некромантии",
+   "description": "<p>Души мёртвых внимают вашему зову. Ваше мастерство атак заклинаниями и КС заклинаний улучшается до мастера.</p>"
+  },
+  "Undying Resilience": {
+   "id": "OLeNZP6oq13wQXXd",
+   "pack": "pf2e.classfeatures",
+   "name": "Бессмертная стойкость",
+   "description": "<p>Ваше тело было усилено с помощью некромантии. Ваше мастерство спасбросков Стойкости улучшается до легенды. Когда при спасброске Стойкости вы получаете критический провал, результат считается обычным провалом. При провале спасброска Стойкости против наносящего урон эффекта вы получаете только половину урона.</p>"
+  },
+  "Epitaph": {
+   "id": "izD7eTUOgb1Fc0os",
+   "pack": "pf2e.classfeatures",
+   "name": "Эпитафия",
+   "description": "<p>Из глубочайших гробниц магических знаний вы призываете заклинание огромной оккультной силы. Вы получаете один слот заклинания 10-го ранга и можете подготовить в нём заклинание, используя колдовство некроманта. В отличие от других слотов заклинаний, вы не получаете больше заклинаний 10-го ранга по мере повышения уровня и не можете использовать слоты заклинаний 10-го ранга с умениями, которые дают вам больше слотов заклинаний или теми, которые позволяют колдовать не тратя слоты заклинаний. Вы можете взять способность @UUID[Compendium.pf2e.feats-srd.Item.mSHBwDB1M1zghDDP], чтобы получить второй слот заклинания 10-го ранга.</p>"
+  },
+  "Legendary Necromancy": {
+   "id": "NF9ygkyLVy7yN7N7",
+   "pack": "pf2e.classfeatures",
+   "name": "Легенда некромантии",
+   "description": "<p>Со смертью в одной руке и жизнью в другой, вы формируете циклы некромантии. Ваше мастерство атак заклинаниями и КС заклинаний улучшается до легенды.</p>"
+  },
+  "Grim Fascination": {
+   "id": "PGUiN4995rreH3aU",
+   "pack": "pf2e.classfeatures",
+   "name": "Мрачное увлечение",
+   "description": "<p>Будучи некромантом, вы выбираете одно мрачное увлечение на 1-м уровне. Это увлечение — область изучения некромантии, которую вы познали наиболее полно. Однако мрачные увлечения не мешают вам изучать и использовать другие формы некромантии. Выбранное вами мрачное увлечение даёт вам могильное заклинание и усиление трэлла, применяемое ко всем создаваемым вами трэллам.</p><ul><li>@UUID[Compendium.pf2e.classfeatures.Item.qle7hjEReQK0nByC]</li><li>@UUID[Compendium.pf2e.classfeatures.Item.4Y2Bt7bvuOeptAqS]</li><li>@UUID[Compendium.pf2e.classfeatures.Item.gyN8OZZ3txxIAKLf]</li><li>@UUID[Compendium.pf2e.classfeatures.Item.nJLKij2UY2nxVmb9]</li></ul>"
+  }
+ },
+ "options": {
+  "Blood": {
+   "id": "gyN8OZZ3txxIAKLf",
+   "pack": "pf2e.classfeatures",
+   "name": "Кровь",
+   "description": "<p>Некроманты, специализирующиеся на крови, также известные как сангвиманты, манипулируют собственной кровью и кровью своих врагов. Ваши трэллы часто напоминают порождений вампиров или конструктов из затвердевшей крови.</p><p><strong>Могильное заклинание:</strong> @UUID[Compendium.pf2e.spells-srd.Item.tFWa3ouvMC5Zz3P0]</p><p><strong>Усиление трэлла:</strong> Создаваемые вами трэллы усилены вашей собственной кровью, и когда их повергают, она возвращается к вам. Когда ваш трэлл оказывается уничтожен, вы восстанавливаете @Damage[(ceil(@actor.level / 4))[healing]|name:PF2E.SpecificRule.Necromancer.GrimFascination.ThrallEnhancement.Label]. На 5-м уровне и каждые 4 уровня после этого количество восстанавливаемых при уничтожении трэлла ОЗ увеличивается на 1.</p>"
+  },
+  "Bone": {
+   "id": "4Y2Bt7bvuOeptAqS",
+   "pack": "pf2e.classfeatures",
+   "name": "Кости",
+   "description": "<p>Некроманты, специализирующиеся на костях, также известные как остеоманты, создают что пожелают из скелетов усопших или же просто сотворяют новых скелетов, увеличивая небольшие кусочки костей и придавая им нужную форму.</p><p><strong>Могильное заклинание:</strong> @UUID[Compendium.pf2e.spells-srd.Item.4JXxqBXigKECcpTm]</p><p><strong>Усиление трэлла:</strong> Ваши трэллы имеют удачную конструкцию и весьма подвижны. Скорость всех ваших трэллов увеличивается на 5 футов.</p>"
+  },
+  "Flesh": {
+   "id": "nJLKij2UY2nxVmb9",
+   "pack": "pf2e.classfeatures",
+   "name": "Плоть",
+   "description": "<p>Некроманты, специализирующие на плоти, также известные как кароманты, являются экспертами по разрушению плоти и мышц, их созданию и манипулированию ими. Ваши трэллы обычно имеют форму зомби и других существ из мёртвой плоти.</p><p><strong>Могильное заклинание:</strong> @UUID[Compendium.pf2e.spells-srd.Item.4kQMFyRKj5Gv13zl]</p><p><strong>Усиление трэлла:</strong> Вы всё еще можете использовать плоть уничтоженного трэлла. Когда один из ваших трэллов оказывается уничтожен, вы можете заставить его оставить после себя @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#mestnostь]{Сложную местность} в пространстве, где он был уничтожен. Сложная местность существует в течение 10 минут.</p>"
+  },
+  "Spirit": {
+   "id": "qle7hjEReQK0nByC",
+   "pack": "pf2e.classfeatures",
+   "name": "Дух",
+   "description": "<p>Некроманты, специализирующиеся на духах, также известные как витаманты, стремятся раскрыть тайны души и играют с вечными энергиями живых и мертвых. Ваши трэллы часто напоминают привидений и духов.</p><p><strong>Могильное заклинание:</strong> @UUID[Compendium.pf2e.spells-srd.Item.fgmxDC2PH2TEYGKG]</p><p><strong>Усиление трэлла:</strong> Хоть ваши трэллы и привязаны к физическому миру, они обладают бесплотной сущностью. Когда один из ваших трэллов совершает @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар}, вы можете выбрать для него духовный урон или урон пустотой вместо физического.</p>"
+  },
+  "Puppeteer": {
+   "id": "vt0idZAV9EDD1UN1",
+   "pack": "pf2e.classfeatures",
+   "name": "Кукловод",
+   "description": "<p>Вы предпочитаете изучать жизнь и смерть издалека. Вы получаете действие @UUID[Compendium.pf2e.actionspf2e.Item.HW8FAK8Gp9GBrFUo] и умение <em>\"Распространение трэллов\"</em>.</p><p><strong>Распространение трэллов:</strong> Раз в раунд, когда вы сотворяете заклинание @UUID[Compendium.pf2e.spells-srd.Item.1JaRoJvlf8EPvnnD]{Создать трэлла}, вы создаёте одного дополнительного трэлла в пределах дистанции.</p>"
+  },
+  "Reaper": {
+   "id": "u9U4ySRgjX77gwsq",
+   "pack": "pf2e.classfeatures",
+   "name": "Жнец",
+   "description": "<p>Вы изучаете плоть вблизи, разрубая кости клинком. Вы получаете умения <em>\"Сноровка жнеца\"</em> и <em>\"Слаженность с трэллами\"</em>.</p><p><strong>Сноровка жнеца:</strong> Вы обучены ношению обращению с воинским оружием и ношению средних доспехов. На 11-м уровне вы становитесь экспертом обращения с воинским оружием, а на 13-м уровне — экспертом ношения средних доспехов.</p><p><strong>Слаженность с трэллами:</strong> Раз в раунд, когда вы сотворяете заклинание @UUID[Compendium.pf2e.spells-srd.Item.1JaRoJvlf8EPvnnD]{Создать трэлла}, вы можете свободным действием (@Glyph[Free]) совершить @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} ближнего боя по существу, которое находится в вашей досягаемости и рядом хотя бы с одним трэллом.</p>"
+  }
+ },
+ "feats": [
+  {
+   "id": "Olqa9St9mtKsRKN6",
+   "slug": "death-speaker",
+   "name": "Говорящий с мёртвыми",
+   "nameEn": "Death Speaker",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваш голос и магия взывают к глубинному естеству неживых существ, благодаря чему их понимание не требуется. При выборе целями существ-@Trait[Undead]{нежити} и воздействии на них ваши заклинания и умения игнорируют их признак @Trait[Mindless]{неразумное} и иммунитет к @Trait[Mental]{ментальным} эффектам, а также к эффектам @Trait[Emotion]{эмоций} и @Trait[Fear]{страха}. Также вы получаете бонус обстоятельства +1 к проверкам для @UUID[Compendium.pf2e.actionspf2e.Item.OX4fy22hQgUHDr0q]{Произведения впечатления} на существ-@Trait[Undead]{нежить} и для обращения к ним с @UUID[Compendium.pf2e.actionspf2e.Item.DCb62iCBrJXy0Ik6]{Просьбами}.</p>"
+  },
+  {
+   "id": "Vc3TsH5y2vsCawLy",
+   "slug": "reach-of-the-dead",
+   "name": "Досягаемость мертвых",
+   "nameEn": "Reach of the Dead",
+   "level": 1,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "concentrate",
+    "necromancer",
+    "spellshape"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы направляете свою некротическую магию через трэлла, уничтожая его в процессе. Если вашим следующим действием будет @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{Сотворение заклинания} с дистанцией, вы сотворяете его от одного из своих трэллов в радиусе 60 футов. Этот трэлл становится источником сотворения вашего заклинания. Вы рассчитываете дистанцию и @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#ukrytie]{Укрытие} от его пространства, а не от своего. После этого трэлл уничтожается.</p>"
+  },
+  {
+   "id": "CSyjg8ao4jKpUibR",
+   "slug": "the-hallowed-dead",
+   "name": "Священные мертвецы",
+   "nameEn": "The Hallowed Dead",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "holy",
+    "necromancer"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Вы не являетесь нечестивым."
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Хотя многие некроманты стремятся обрести нечестивую и извращённую силу, вы посвятили себя изучению некромантии, чтобы положить конец созданию постоянной нежити и осквернению душ. Вы и ваши трэллы получаете признак @Trait[Holy]{святой}. @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удары} ваших трэллов получают признак @Trait[Holy]{святой} и наносят дополнительные 1 духовного урона. Этот дополнительный духовный урон увеличивается до 2 на 10-м уровне. Также вы получаете следующую анафему: \"целенаправленно создавать нежить, чтобы причинять вред злонамеренно\".</p>"
+  },
+  {
+   "id": "RILJjpTU4WKK6wVk",
+   "slug": "the-unholy-dead",
+   "name": "Нечестивые мертвецы",
+   "nameEn": "The Unholy Dead",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer",
+    "unholy"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Вы не являетесь святым"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы обратили свою некромантию против божественных сил, которые стремятся помешать вам достичь ваших нечестивых целей. Вы и ваши трэллы получаете признак @Trait[Unholy]{нечестивый}. @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удары} ваших трэллов получают признак @Trait[Unholy]{нечестивый} и наносят дополнительные 1 духовного урона. Этот дополнительный духовный урон увеличивается до 2 на 10-м уровне. Также вы получаете следующую анафему: \"уничтожать нежить, которая вам не угрожает\".</p>"
+  },
+  {
+   "id": "IrR9DjX72s5RVCBs",
+   "slug": "undead-familiar",
+   "name": "Фамильяр-нежить",
+   "nameEn": "Undead Familiar",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы получаете возможность поднимать фамильяра-@Trait[Undead]{нежить}, который служит вам как верный и иногда расходный компаньон, пока вы изучаете магию некромантии. Вы получаете фамильяра. Он имеет признак @Trait[Undead]{нежить} вместо признака @Trait[Animal]{животное}, а также обладает иммунитетом к @Trait[Disease]{болезням}, кровотечению, @Trait[Mental]{ментальным} эффектам, эффектам @Trait[Death]{смерти} и @Trait[Poison]{ядам}. Вы можете выбирать только одну способность фамильяра за день вместо двух, и не можете выбирать способности, которые изменяют признак существа (например, @UUID[Compendium.pf2e.familiar-abilities.Item.5eqcXtPsYunphMOZ] или @UUID[Compendium.pf2e.familiar-abilities.Item.embGS7NjgydDw8KO]). Помимо этого, ваш фамильяр может быть целью для заклинаний и умений, целями которых являются ваши трэллы. Если вы уничтожаете своего фамильяра, то можете вновь вернуть его к нежизни во время своих ежедневных приготовлений.</p>"
+  },
+  {
+   "id": "SXFz4JqJdg60uo9u",
+   "slug": "widespread-fascination",
+   "name": "Обширное увлечение",
+   "nameEn": "Widespread Fascination",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы не довольствуетесь лишь одной областью исследований. Вместо этого вы изучаете более широкий спектр некромантии, чтобы расширить свои горизонты и погружаться в свои безнравственные увлечения. Вы изучаете могильное заклинание @UUID[Compendium.pf2e.classfeatures.Item.PGUiN4995rreH3aU]{Мрачного увлечения}, отличного от вашего. У вас должен быть доступ к этому увлечению. Доступ можно получить благодаря независимым исследованиям или же чьему-либо наставничеству.</p><hr /><p><strong>Особенность:</strong> Вы можете брать эту способность несколько раз, каждый раз выбирая новое могильное заклинание.</p>"
+  },
+  {
+   "id": "053PVJxq4Oxglqtt",
+   "slug": "bone-speaker",
+   "name": "Говорящий с костями",
+   "nameEn": "Bone Speaker",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Чтобы по-настоящему понять механические преимущества скелета нежити, вы должны разобраться, как он действовал при жизни. Вы можете @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Вспоминать информацию} о живых существах с внутренним или внешним скелетом, используя Знания нежити (Undead). Когда вы это делаете, вы можете получать только информацию, касающуюся биологии существа — но не о его умениях и умениях, получаемым им от предметов.</p><p>Помимо этого, вы можете проводить осмотр трупов, используя Знания нежити вместо Медицины, если это тело существа со скелетом.</p>"
+  },
+  {
+   "id": "sIeuPW0j39fTZm08",
+   "slug": "conceal-spell",
+   "name": "Скрыть заклинание",
+   "nameEn": "Conceal Spell",
+   "level": 2,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "animist",
+    "concentrate",
+    "necromancer",
+    "spellshape",
+    "witch",
+    "wizard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Анимист:</strong> Вы говорите неслышным голосом духов.</p><p><strong>Ведьма:</strong> Усилием мысли вы можете упростить заговоры и жесты, необходимые для сотворения заклинания, сделав их едва заметными.</p><p><strong>Волшебник:</strong> Придавая форму магическим энергиям и изменяя параметры своих заклинаний у себя в голове лишь путем концентрации, вы можете упростить заклинания и жесты, необходимые для произнесения заклинаний, делая их едва заметными.</p><p><strong>Некромант:</strong> Придавая форму магическим энергиям и изменяя параметры своих заклинаний лишь путём концентрации, вы можете упростить заклинания и жесты, необходимые для сотворения заклинаний, делая их едва заметными.</p><hr /><p>Если вашим следующим действием будет @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{Сотворение заклинания}, то это заклинание приобретает признак @Trait[Subtle]{незаметный}, скрывающее сияющие руны, искры магии и другие проявления, которые обычно выдают ваше заклинание. Этот признак скрывает только действия и проявления заклинания, но не его эффекты, так что наблюдатель всё равно может заметить исходящий от вас луч или увидеть, как вы растворяетесь в воздухе.</p>"
+  },
+  {
+   "id": "lCUHxfZsMo0z6Qn7",
+   "slug": "deathly-scream",
+   "name": "Смертоносный крик",
+   "nameEn": "Deathly Scream",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вопль трэлла повреждает разум ваших врагов и пугает их. Вы изучаете могильное заклинание @UUID[Compendium.pf2e.spells-srd.Item.aIPa7Yp4vGeKIKNG].</p>"
+  },
+  {
+   "id": "7dRLt7NO4AxziQ8T",
+   "slug": "draining-strike",
+   "name": "Истощающий удар",
+   "nameEn": "Draining Strike",
+   "level": 2,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "healing",
+    "necromancer",
+    "occult",
+    "spirit"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "turn"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в ход</p><hr /><p>Вы вытягиваете из врага жизнь, используя как своё оружие, так и своих трэллов. Совершите @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар}. Эта способность считается двумя атаками при подсчёте вашего штрафа множественных атак. При успехе вы можете уничтожить трэлла, находящегося в радиусе 10 футов от вашей цели, чтобы ваш \"Удар\" нанёс дополнительные 1d6 духовного урона. Вы восстанавливаете количество ОЗ, равное нанесённому духовному урону.</p><p>На 10-м и 18-м уровнях вы можете уничтожить одного дополнительного трэлла в рамках этого действия, чтобы нанести дополнительные 1d6 урона за каждого дополнительного трэлла, который был уничтожен.</p>"
+  },
+  {
+   "id": "4aPFOrmMivmwyLUj",
+   "slug": "enhanced-undead-familiar",
+   "name": "Усиленный фамильяр-нежить",
+   "nameEn": "Enhanced Undead Familiar",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Фамильяр-нежить"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы наполняете своего фамильяра-нежить энергией пустоты. Каждый день вы можете выбирать три способности фамильяра или хозяина вместо одной.</p>"
+  },
+  {
+   "id": "UL7J1su8fxuL6MXf",
+   "slug": "invert-harm",
+   "name": "Обращённые раны",
+   "nameEn": "Invert Harm",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Мастерство над жизнью и смертью"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваше мастерство над жизнью и смертью растёр. Когда вы сотворяете @UUID[Compendium.pf2e.spells-srd.Item.wdA52JJnsuQWeyqz], оно может исцелять живых существ, как если бы они были @Trait[Undead]{нежитью}.</p>"
+  },
+  {
+   "id": "hZPdVb05uIxCwq6g",
+   "slug": "muscle-barrier",
+   "name": "Мышечный барьер",
+   "nameEn": "Muscle Barrier",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы создаёте сверхтолстый слой мышц, чтобы защитить свою цель. Вы изучаете могильное заклинание @UUID[Compendium.pf2e.spells-srd.Item.lbQCmM0e89Y4ou7F].</p>"
+  },
+  {
+   "id": "iNlJL6UNe2RMHSv0",
+   "slug": "song-of-the-soul",
+   "name": "Песнь души",
+   "nameEn": "Song of the Soul",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы превращаете трэлла в особый музыкальный инструмент, который играет тихую успокаивающую мелодию, воспринимаемую лишь душой существа. Вы изучаете могильное заклинание @UUID[Compendium.pf2e.spells-srd.Item.oRKmyZPwGafCaFT2].</p>"
+  },
+  {
+   "id": "RDVkxam8T6khP1XX",
+   "slug": "undead-creator",
+   "name": "Создатель нежити",
+   "nameEn": "Undead Creator",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer",
+    "unholy"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Вы не являетесь святым"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы овладели нечестивым искусством создания постоянной нежити. Вы изучаете ритуал @UUID[Compendium.pf2e.spells-srd.Item.c3b6LdLlQDPngNIb]. Вы можете сотворять этот ритуал без вторичного заклинателя. Когда вы это делаете, вы должны соответствовать всем требованиям вторичного заклинателя, и сами делаете обычно совершаемую им вторичную проверку.</p>"
+  },
+  {
+   "id": "XnFSS0nBcEMPA8oZ",
+   "slug": "body-shield",
+   "name": "Мясной щит",
+   "nameEn": "Body Shield",
+   "level": 4,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "necromancer",
+    "occult"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Существо целится в вас атакой, и вы можете видеть атакующего.</p><p><strong>Требования:</strong> Вы находитесь рядом хотя бы с одними своим трэллом.</p><hr /><p>Вы приказываете находящемуся рядом трэллу броситься вперед, чтобы заслонить вас от атакующего. Трэлл даёт вам бонус обстоятельства +2 к КБ против спровоцировавшей атаки. Если атака всё равно попадает, вы получаете сопротивление всему урону против этой атаки, равное своему уровню. Независимо от результата, трэлл уничтожается.</p>"
+  },
+  {
+   "id": "vVk7neSp6wrwyKDd",
+   "slug": "bony-barrage",
+   "name": "Костяной шквал",
+   "nameEn": "Bony Barrage",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы запускаете мощный шквал мелких костей. Вы изучаете могильное заклинание @UUID[Compendium.pf2e.spells-srd.Item.yfaTZv8nCsS4GtrA].</p>"
+  },
+  {
+   "id": "3caMKLpJqHHTu8Se",
+   "slug": "ghostly-stride",
+   "name": "Призрачная поступь",
+   "nameEn": "Ghostly Stride",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "necromancer",
+    "occult",
+    "spirit"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы приобретаете частично бесплотные черты при движении. Вы @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Перемещаетесь} на расстояние вплоть до половины своей Скорости. Это движение не провоцирует реакции, и во время него вы можете двигаться через пространства врагов. Если у вас есть Скорость полёта, вместо этого вы можете @UUID[Compendium.pf2e.actionspf2e.Item.cS9nfDRGD83bNU1p]{Полететь} на расстояние вплоть до половины своей Скорости полёта.</p>"
+  },
+  {
+   "id": "SrDN6mzZZ3XVx9FU",
+   "slug": "mobile-thralls",
+   "name": "Подвижные трэллы",
+   "nameEn": "Mobile Thralls",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Теперь ваши трэллы могут последовать за вами, куда бы вы ни отправились. Каждый из создаваемых вами трэллов имеет Скорость карабканья или Скорость плавания, на ваш выбор. Эта дополнительная Скорость равна их наземной Скорости, и каждый раз, когда вы можете отдать трэллу команду @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Переместиться}, вместо этого вы можете позволить ему использовать действие движение, соответствующее этой дополнительной Скорости.</p><p>На 8-м уровне добавьте Скорость полёта к этим выборам. Летающие трэллы остаются в воздухе в конце вашего хода, даже если не использовали @UUID[Compendium.pf2e.actionspf2e.Item.cS9nfDRGD83bNU1p]{Полёт} в этом ходу.</p>"
+  },
+  {
+   "id": "3U8b87FDWFIuMfMY",
+   "slug": "osteo-armaments",
+   "name": "Костяное вооружение",
+   "nameEn": "Osteo Armaments",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "manipulate",
+    "necromancer",
+    "occult"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Если у вас есть кости, значит у вас есть оружие. Вы создаёте <em>разящее оружие +1</em> из кости и сухожилий, владению которым хотя бы обучены. Если это оружие требует амуниции, при перезарядке создаются простые костяные снаряды. Это оружие распадается через 1 час, если вы не удерживаете его на момент окончания вашего хода или когда вы используете это действие снова, в зависимости от того, что произойдёт раньше.</p><p> На 8-м уровне вы можете уничтожить находящегося рядом трэлла в рамках этого действия. Если вы так делаете, это действие приобретает признак @Trait[Thrall]{трэлл}, а ваше оружие также получает @UUID[Compendium.pf2e.equipment-srd.Item.fyiW23MFe8p06KL5]{Руну увядания}, либо @UUID[Compendium.pf2e.equipment-srd.Item.HGsA5gXtaAA65n9e]{Отличную руну увядания}, если вы хотя бы 15-го уровня.</p><p>Это оружие улучшается до <em>разящего +2</em> на 10-м уровне, до <em>отличного разящего +2</em> на 12-м уровне, до <em>отлично разящего +3</em> на 16-м уровне, и до <em>превосходно разящего +3</em> оружия на 19-м уровне.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.hK9cM3wR7gBpXn2L]</p>"
+  },
+  {
+   "id": "n0k48pnJWIl9kMem",
+   "slug": "overwhelming-harm",
+   "name": "Всеобъемлющие раны",
+   "nameEn": "Overwhelming Harm",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Мастерство над жизнью и смертью"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваше умение манипулировать энергией пустоты привело вас к заключению, что больше — всегда лучше. Когда вы сотворяете вариант @UUID[Compendium.pf2e.spells-srd.Item.wdA52JJnsuQWeyqz]{Нанесения ран} за 3 действия, вы можете увеличивать область до @Template[type:emanation|distance:60]{60-футовой эманации}.</p>"
+  },
+  {
+   "id": "YhTYFymFFVceP7ti",
+   "slug": "vampiric-spell",
+   "name": "Вампирическое заклинание",
+   "nameEn": "Vampiric Spell",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "concentrate",
+    "necromancer",
+    "spellshape"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваша магия вытягивает из врага жизнь. Если вашим следующим действием будет @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{Сотворение заклинания}, которое наносит урон, вы на 1 минуту получаете количество временных ОЗ, равное начальному урону, полученному одним существом от этого заклинания; для расчёта этих временных ОЗ используйте существо, получившее наибольший урон от этого заклинания.</p>"
+  },
+  {
+   "id": "Uiabur0YPdwoZmVH",
+   "slug": "void-siphon-necromancer",
+   "name": "Поглощение пустоты (Некромант)",
+   "nameEn": "Void Siphon (Necromancer)",
+   "level": 4,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "concentrate",
+    "necromancer",
+    "occult"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы должны получить урон пустотой.</p><p><strong>Требования:</strong> Вы являетесь живым существом.</p><hr /><p>Вы открываетесь энергии пустоты, чтобы поглотить её. Вы получаете сопротивление спровоцировавшему урону пустотой, равное своему уровню. После применения спровоцировавшего урона вы на 1 минуту получаете количество временных ОЗ, равное своему уровню.</p>"
+  },
+  {
+   "id": "bZpXETFW4TRKR7ac",
+   "slug": "bind-heroic-spirit",
+   "name": "Связывание героического духа",
+   "nameEn": "Bind Heroic Spirit",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Смертельный метод Жнеца"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы связываете с собой дух мёртвого героя, обретая некоторые из его талантов. Вы изучаете могильное заклинание @UUID[Compendium.pf2e.spells-srd.Item.NjSzfuDu5i4rUR3a].</p>"
+  },
+  {
+   "id": "kQbv3yCW1yhaKSJU",
+   "slug": "bloody-tendrils",
+   "name": "Кровавые щупальца",
+   "nameEn": "Bloody Tendrils",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы создаёте три неподвижных щупальца из крови, которые атакуют ваших врагов. Вы изучаете могильное заклинание @UUID[Compendium.pf2e.spells-srd.Item.qy5NVKy2A3LwNleW].</p>"
+  },
+  {
+   "id": "zFPWGwYLC0wxqUDg",
+   "slug": "bone-burst",
+   "name": "Костяной взрыв",
+   "nameEn": "Bone Burst",
+   "level": 6,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "concentrate",
+    "necromancer",
+    "occult"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Существо рядом с одним из ваших трэллов совершает действие с признаком @Trait[Manipulate]{воздействие} или @Trait[Move]{движение}, совершает атаку дальнего боя или покидает квадрат во время действия @Trait[Move]{движения}, и вы находитесь в радиусе 30 футов от этого трэлла.</p><hr /><p>Вы уничтожаете трэлла со взрывом костяных осколков, направленных в сторону спровоцировавшего существа, нанося ему @Damage[(ternary(gte(@actor.level,18),4,ternary(gte(@actor.level,12),3,2)))d10[piercing]|options:area-damage] с простым спасброском @Check[reflex|against:spell|basic|options:area-effect]{Рефлекса}. Этот урон увеличивается до 3d10 на 12-м уровне и до 4d10 на 18-м уровне.</p>"
+  },
+  {
+   "id": "JBfJSrPlfH4Dwp6k",
+   "slug": "collateral-reinforcement",
+   "name": "Площадное укрепление",
+   "nameEn": "Collateral Reinforcement",
+   "level": 6,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "necromancer",
+    "occult"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Благодаря сочетанию костяной брони, дополнительных слоёв плоти и тактическому нематериальному фазированию, вы защищаете своих трэллов от площадного урона. На 1 раунд ваши трэллы получают иммунитет к урону по области и урону брызгами.</p>"
+  },
+  {
+   "id": "lBo4ddvo98PEUiIJ",
+   "slug": "conjurer-of-corpses",
+   "name": "Призыватель трупов",
+   "nameEn": "Conjurer of Corpses",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Смертельный метод Кукловода"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете призывать множество видов нежити, чтобы она вам служила. Вы изучаете заклинание @UUID[Compendium.pf2e.spells-srd.Item.9WGeBwIIbbUuWKq0]. Призываемые вами с помощью этого заклинания существа-@Trait[Undead]{нежить} могут быть уничтожены вашими заклинаниями и умениями, как если бы были трэллами, и могут становиться целью таких заклинаний и умений. Каждый день вы получаете дополнительный слот заклинаний наивысшего ранга заклинаний некроманта. Вы можете подготавливать в нём только <em>призыв нежити</em>.</p>"
+  },
+  {
+   "id": "Gc5HwASZDFAQpb9Q",
+   "slug": "corrupted-ground",
+   "name": "Осквернённая земля",
+   "nameEn": "Corrupted Ground",
+   "level": 6,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "aura",
+    "concentrate",
+    "necromancer",
+    "occult",
+    "spirit",
+    "unholy",
+    "void"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Нечестивые мертвецы"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Земля, по которой вы ступаете — лишь топливо, которое вы сжигаете нечестивыми энергиями пустоты, оставляя за собой лишь иссечённую почву. Когда @Trait[Holy]{святое} существо или @Trait[Psychopomp]{психопомп} завершают свой ход в радиусе 10 футов от вас, они получают @Damage[(max(1,floor((@actor.level -2)/4)*2))[spirit]|options:area-damage]. Если это @Trait[Holy]{святое} живое существо, оно получает дополнительные @Damage[(max(1,floor((@actor.level -2)/4)*2))[void]|options:area-damage]. На 10-м уровне и каждые 4 уровня после него духовный урон и урон пустотой увеличиваются на 2. <em>\"Осквернённая земля\"</em> длится 1 минуту, но вы можете @UUID[Compendium.pf2e.actionspf2e.Item.AjLSHZSWQ90exdLo] её.</p>"
+  },
+  {
+   "id": "IvedXsxIyl0odI8U",
+   "slug": "hallowed-earth",
+   "name": "Священная земля",
+   "nameEn": "Hallowed Earth",
+   "level": 6,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "aura",
+    "concentrate",
+    "holy",
+    "necromancer",
+    "occult",
+    "spirit",
+    "vitality"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Священные мертвецы"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Земля — это то, откуда мертвецы восстают, и куда они возвращаются. Ваше присутствие освящает землю вокруг вас. Когда @Trait[Unholy]{нечестивое} существо завершает свой ход в радиусе 10 футов от вас, оно получает @Damage[(max(1,floor((@actor.level -2)/4)*2))[spirit]|options:area-damage]. Если это @Trait[Unholy]{нечестивое} существо-@Trait[Undead]{нежить}, оно получает дополнительные @Damage[(max(1,floor((@actor.level -2)/4)*2))[vitality]|options:area-damage]. На 10-м уровне и каждые 4 уровня после него духовный урон и урон жизненностью увеличиваются на 2. <em>\"Священная земля\"</em> длится 1 минуту, но вы можете @UUID[Compendium.pf2e.actionspf2e.Item.AjLSHZSWQ90exdLo] её.</p>"
+  },
+  {
+   "id": "IkqhUNVXUmi8ePEJ",
+   "slug": "reclaim-power",
+   "name": "Возвращение силы",
+   "nameEn": "Reclaim Power",
+   "level": 6,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "healing",
+    "necromancer",
+    "occult"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "PT10M"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в 10 минут</p><hr /><p>Вы используете своих трэллов, чтобы восстановиться. Уничтожьте вплоть до трёх своих трэллов в радиусе 60 футов и восстановите количество ОЗ, равное своему уровню (@Damage[@actor.level[healing]]) за каждого уничтоженного трэлла. Если вы уничтожаете трёх трэллов, вы можете уменьшить значение одного из следующих состояний на 1: @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL], @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm], @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg], @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7] или @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18].</p>"
+  },
+  {
+   "id": "uiGsVmvRfujQQRlK",
+   "slug": "steady-spellcasting",
+   "name": "Стойкое колдовство",
+   "nameEn": "Steady Spellcasting",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard",
+    "cleric",
+    "druid",
+    "magus",
+    "necromancer",
+    "oracle",
+    "psychic",
+    "sorcerer",
+    "witch",
+    "wizard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы уверены в своих колдовских приёмах и не теряете заклинания так просто. Если реакция должна прервать ваше колдовское действие, совершите @Check[flat|showDC:all|dc:15]{Чистую проверку}. При успехе ваше действие не прерывается.</p>"
+  },
+  {
+   "id": "w8tnb88wkkNLPpPN",
+   "slug": "zombie-horde-necromancer",
+   "name": "Орда зомби (Некромант)",
+   "nameEn": "Zombie Horde (Necromancer)",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы поднимаете кажущийся нескончаемым поток ходячих трупов. Вы изучаете могильное заклинание @UUID[Compendium.pf2e.spells-srd.Item.ziujByCygD3MO2CK].</p>"
+  },
+  {
+   "id": "5CMXD8D08D7jDpom",
+   "slug": "conglomerate-of-limbs",
+   "name": "Полчище конечностей",
+   "nameEn": "Conglomerate of Limbs",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы призываете громоздкую массу мясистых конечностей. Вы изучаете могильное заклинание @UUID[Compendium.pf2e.spells-srd.Item.2isMyTRtpZy0Xinj].</p>"
+  },
+  {
+   "id": "DlzqFgcu2APSli5K",
+   "slug": "final-spite",
+   "name": "Финальная злость",
+   "nameEn": "Final Spite",
+   "level": 8,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "necromancer",
+    "occult",
+    "poison"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "PT10M"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в 10 минут</p><p><strong>Триггер:</strong> Существо уменьшает ваши ОЗ или ОЗ вашего союзника в радиусе футов до 0.</p><hr /><p>Вы можете использовать это действие, даже будучи @UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1]. Вы можете воплотить силу смерти в ядовитой атаке, полной злости. Спровоцировавшее существо получает @Damage[4d4[persistent,poison]] с простым спасброском @Check[fortitude|against:spell|basic]{Стойкости} против вашего КС заклинаний. Если существо убивает вас или вашего союзника в рамках этого триггера, результат его спасброска считается на одну степень хуже.</p>"
+  },
+  {
+   "id": "nUKEfj7fI91JwO3o",
+   "slug": "infuse-void",
+   "name": "Вливание пустоты",
+   "nameEn": "Infuse Void",
+   "level": 8,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "concentrate",
+    "necromancer",
+    "occult",
+    "spellshape",
+    "void"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Если вашим следующим действием будет @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{Сотворение} могильного заклинания, которое наносит урон, получившие его существа получают дополнительный урон пустотой, равный рангу этого заклинания. Если этот урон пустотой или урон от заклинания уменьшает ОЗ одного или нескольких существ до 0, вы восстанавливаете 1 ОФ. Вы можете восстанавливать Очки Фокусировки таким образом только раз в 10 минут.</p>"
+  },
+  {
+   "id": "awSvRVuAYKrYMDhy",
+   "slug": "march-of-the-dead",
+   "name": "Марш мёртвых",
+   "nameEn": "March of the Dead",
+   "level": 8,
+   "actionType": "action",
+   "actions": 3,
+   "traits": [
+    "necromancer",
+    "occult"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "day"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в день</p><hr /><p>Вы отдаёте приказы своей орде трэллов, захлёстывая ими врагов. Вы отдаёте команду любому количеству трэллов в @Template[emanation|distance:60]{60-футовой эманации} @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Переместиться}. После завершения этого движения все враги, находящиеся в радиусе трёх или более ваших трэллов, должны преуспеть в спасброске @Check[fortitude|against:spell|options:area-effect,inflicts:encumbered,inflicts:slowed]{Стойкости} против вашего КС заклинаний, иначе станут @UUID[Compendium.pf2e.conditionitems.Item.D5mg6Tc7Jzrj6ro7]{Перегруженными} и @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Замедленными 1} до начала вашего следующего хода.</p>"
+  },
+  {
+   "id": "lsERThCKYcrrEhyN",
+   "slug": "poison-drinker",
+   "name": "Питьё яда",
+   "nameEn": "Poison Drinker",
+   "level": 8,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "healing",
+    "necromancer",
+    "occult",
+    "poison"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы критически преуспеваете в спасброске Стойкости против эффекта @Trait[Poison]{яда}.</p><hr /><p>Вы временно изменяете свою пищеварительную систему, чтобы получить насыщение от яда, который поглотили. Вы восстанавливаете количество ОЗ, равное уровню яда (или удвоенному рангу заклинания, если яд был вызван им), и насыщаетесь, как если бы употребили одно полноценное блюдо.</p>"
+  },
+  {
+   "id": "2SOiraJesv3dQY4J",
+   "slug": "sanguine-transference",
+   "name": "Кровавый перенос",
+   "nameEn": "Sanguine Transference",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы переносите свою кровь и душу в трэлла. Вы изучаете могильное заклинание @UUID[Compendium.pf2e.spells-srd.Item.IwwEHnmVbmZpXioJ].</p>"
+  },
+  {
+   "id": "JDESC0i487ydw2iC",
+   "slug": "wings-of-bone-and-sinew",
+   "name": "Крылья из жил и костей",
+   "nameEn": "Wings of Bone and Sinew",
+   "level": 8,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "necromancer",
+    "occult"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "PT1H"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в час</p><hr /><p>Вы можете использовать силу смерти, чтобы создать крылья из костей с тонкой мембраной из плоти. Вы уничтожаете одного трэлла в радиусе 30 футов, сливая его со своим телом и делая из него устрашающие костяные крылья. Вы получаете Скорость полёта 30 футов на 1 минуту. Вы можете @UUID[Compendium.pf2e.actionspf2e.Item.AjLSHZSWQ90exdLo] эти крылья. На 16-м уровне это действие теряет свою частоту и получает неограниченную продолжительность.</p>"
+  },
+  {
+   "id": "3SpiiD1fCCCxJQOk",
+   "slug": "blossoming-gore",
+   "name": "Цветение крови",
+   "nameEn": "Blossoming Gore",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы создаёте поле кровавых роз. Вы изучаете могильное заклинание @UUID[Compendium.pf2e.spells-srd.Item.77Zvk75oywQ7MBVV].</p>"
+  },
+  {
+   "id": "0yibAj2jEqErIRQO",
+   "slug": "desperate-surge",
+   "name": "Отчаянный порыв",
+   "nameEn": "Desperate Surge",
+   "level": 10,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "necromancer",
+    "occult"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "PT10M"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в 10 минут</p><hr /><p>Вы можете по желанию призывать ту силу, которую большинство существ может раскрыть только в смертельно опасных ситуациях. Вы можете попытаться [[/act trip statistic=spell-attack]]{Опрокинуть}, [[/act reposition statistic=spell-attack]]{Переставить}, [[/act grapple statistic=spell-attack]]{Схватить} или [[/act shove statistic=spell-attack]]{Толкнуть} существо, используя бросок атаки заклинанием вместо проверки Атлетики.<p></p>Вы можете перезарядить <em>\"Отчаянный порыв\"</em> досрочно, совершив безоружный @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} против трэлла в своей досягаемости и уничтожив его.</p>"
+  },
+  {
+   "id": "tupQ5oAnSEP7tELW",
+   "slug": "expanded-necromancy",
+   "name": "Расширенная некромантия",
+   "nameEn": "Expanded Necromancy",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы изучаете другие колдовские обычаи. Добавьте @UUID[Compendium.pf2e.spells-srd.Item.d9sBzPOXX3KT8uTu] в свою панихиду. Также добавьте следующие заклинания в свою панихиду, как только получите возможность сотворять заклинания некроманта соответствующего ранга:</p><ul><li><strong>7-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.Z9OrRXKgAPv6Hn5l]</li><li><strong>8-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.M0jQlpQYUr0pp2Sv]</li><li><strong>9-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.10VcmSYNBrvBphu1]</li></ul><p>Вы можете подготавливать и сотворять их как оккультные заклинания.</p>"
+  },
+  {
+   "id": "5JmzFpI488FXsnKP",
+   "slug": "necromantic-lifesense",
+   "name": "Некромантическая жизнечувствительность",
+   "nameEn": "Necromantic Lifesense",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваша связь с жизнью и смертью позволяет вам чувствовать жизненную силу существа, лишь бросив на него взгляд. Вы получаете жизнечувствительность как @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.q2chuQ4Am5puc9Cc#netochnye-chuvstva]{Неточное} чувство с дистанцией 30 футов. Это чувство позволяет вам ощущать живых и существ-@Trait[Undead]{нежить} в пределах дистанции. Также это чувство позволяет различать энергию жизненности, питающую живых существ, и энергию пустоты, оживляющую нежить, подобно тому, как зрение позволяет различать цвета.</p><p>Кроме того, вы знаете текущие и временные ОЗ всех живых существ и существ-@Trait[Undead]{нежити} в радиусе 30 футов, которых можете видеть.</p>"
+  },
+  {
+   "id": "dqzpn2ApipUI6cOl",
+   "slug": "overburdening-spell",
+   "name": "Обременяющее заклинание",
+   "nameEn": "Overburdening Spell",
+   "level": 10,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "concentrate",
+    "necromancer",
+    "occult",
+    "spellshape"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы научились отягощать своих врагов их собственной жизненной эссенцией. Если вашим следующим действием будет @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{Сотворение заклинания}, целью которого является одно существо, оно получит штраф состояния −15 футов к своим Скоростям на 1 раунд (этот штраф удваивается для Скоростей карабканья, плавания и полёта), если только не остаётся невредимой после этого заклинания.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.RT4mBRa3UlnALH3O]</p>"
+  },
+  {
+   "id": "z2ptq23nNBOeEI7H",
+   "slug": "quickened-casting",
+   "name": "Ускоренное колдовство",
+   "nameEn": "Quickened Casting",
+   "level": 10,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "bard",
+    "concentrate",
+    "necromancer",
+    "oracle",
+    "sorcerer",
+    "spellshape",
+    "witch",
+    "wizard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "day"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в день</p><hr /><p><strong>Бард:</strong> Если вашим следующим действием будет сотворение чар барда или заклинания барда, которое хотя бы на 2 ранга ниже, чем наивысший слот заклинания барда, который вам доступен, снизьте количество действий, необходимых для его сотворения, на 1 (до минимума в 1 действие).</p><p><strong>Ведьма:</strong> Вы ускоряете своё колдовство. Если вашим следующим действием будет сотворение чар ведьмы или заклинания ведьмы, которое хотя бы на 2 ранга ниже, чем наивысший слот заклинания ведьмы, который вам доступен, снизьте количество действий, необходимых для его сотворения, на 1 (до минимума в 1 действие).</p><p><strong>Волшебник:</strong> Напрягая разум, вы сокращаете формулы заклинаний, как только можете, в результате чего получается более короткое, но гораздо более сложное заклинание. Если вашим следующим действием будет сотворение чар волшебника или заклинания волшебника, которое хотя бы на 2 ранга ниже, чем наивысший слот заклинания волшебника, который вам доступен, снизьте количество действий, необходимых для его сотворения, на 1 (до минимума в 1 действие).</p><p><strong>Остальные:</strong> Если вашим следующим действием будет сотворение чар класса или заклинания класса, которое хотя бы на 2 ранга ниже, чем наивысший слот заклинания класса, который вам доступен, снизьте количество действий, необходимых для его сотворения, на 1 (до минимума в 1 действие).</p>"
+  },
+  {
+   "id": "KMbCpuGO6dvdSaBD",
+   "slug": "skeletal-extension",
+   "name": "Удлинение скелета",
+   "nameEn": "Skeletal Extension",
+   "level": 10,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "concentrate",
+    "necromancer",
+    "occult",
+    "spellshape"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы используете останки трэлла, чтобы удлинить свои конечности до неестественных размеров. Если вашим следующим действием будет @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{Сотворение} могильного заклинания, которое уничтожает трэлла, его части сливаются с вами, чтобы удлинить ваши конечности. До конца вашего следующего хода ваша досягаемости увеличивается на 10 футов, и вы можете двигаться на 15 футов, когда @UUID[Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB]{Шагаете}.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.CM7kDXU9Mf06oT4A]</p>"
+  },
+  {
+   "id": "dac1Mr5UtSsxB9Yc",
+   "slug": "speak-with-days-long-dead",
+   "name": "Разговор с давно ушедшими",
+   "nameEn": "Speak With Days Long Dead",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы призываете эссенции и отголоски давно умерших духов, обитающих в каком-либо месте, предмете или роду. Вы тратите 10 минут и должны находиться в соответствующем месте, иметь возможность касаться части соответствующего объекта или мочь испить каплю крови соответствующего рода, в зависимости от духов, к которым вы хотите воззвать. Вы узнаёте один элемент информации, связанный с этим местом, объектом или родом, либо об одном напрямую связанным с ними событиями, которое произошло за последний год. Вы можете взывать к каждой цели лишь раз в 24 часа.</p><p>На 12-м уровне вы можете узнать информацию или о событиях, произошедших за последнее десятилетие. Если же вы 16-го уровня, то за прошедшее столетие, а если 20-го — в любой момент истории.</p>"
+  },
+  {
+   "id": "JmDl4GXZEAomZYRO",
+   "slug": "become-as-spirit",
+   "name": "Становление духом",
+   "nameEn": "Become as Spirit",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Мрачное увлечение Духом"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете двигаться через пространства несогласных существ, как если бы они были @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#mestnostь]{Сложной местностью}. Помимо этого, вы игнорируете естественную сложную местность и получаете бонус обстоятельства +2 к своим попыткам @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]. Всякий раз, когда вы уничтожаете трэлла, вы на 1 раунд получаете сопротивление всему урону (кроме силы, <em>призрачного касания</em>, духовного урона и урона жизненностью), равное половине своего уровня.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.BCWpJb8yCCA8aGT8]</p>"
+  },
+  {
+   "id": "9f46En6U90ieEXsH",
+   "slug": "bridge-of-graves",
+   "name": "Мост из могил",
+   "nameEn": "Bridge of Graves",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы создаёте огромную линию могильной земли, по которой с лёгкостью могут проходить трэллы. Вы изучаете могильное заклинание @UUID[Compendium.pf2e.spells-srd.Item.yXZMG66ROw3TjRRo].</p>"
+  },
+  {
+   "id": "GXTB1hr7fvOw7PaU",
+   "slug": "endless-return",
+   "name": "Бесконечное возвращение",
+   "nameEn": "Endless Return",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Неизбежное возвращение"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете возвращать своих врагов в качестве трэллов, не задумываясь. В начале каждого своего хода вы получаете дополнительную реакцию, которую можете использовать только для @UUID[Compendium.pf2e.actionspf2e.Item.9KkkDjNz5HMtutwA]{Неизбежного возвращения}.</p>"
+  },
+  {
+   "id": "SxRlPreuyiksnfrM",
+   "slug": "grave-focus",
+   "name": "Могильная сосредоточенность",
+   "nameEn": "Grave Focus",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Могильные заклинания"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Благодаря предельно глубокому изучению некромантии, вы отточили своё умение находить связь между жизнью и смертью даже в самых неожиданных случаях. Когда вы @UUID[Compendium.pf2e.actionspf2e.Item.OSefkMgojBLqmRDh]{Фокусируетесь}, вы полностью восстанавливаете свой запас Очков Фокусировки.</p>"
+  },
+  {
+   "id": "Qc1ffiQRocCUD1JH",
+   "slug": "reinforced-skeleton",
+   "name": "Укреплённый скелет",
+   "nameEn": "Reinforced Skeleton",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Мрачное увлечение Костями"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы перенимаете крепость и лёгкость кости. Вы получаете сопротивление двум типам урона на свой выбор, равное половине своего уровня: один — огонь, холод или электричество, а другой — колющий или рубящий. Также вы получаете бонус состояния +5 футов к своим Скоростям. Каждый раз, когда вы уничтожаете своего трэлла, этот бонус к Скоростям увеличивается до +10 на 1 раунд.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.Tf9i4pIixA0RqLav]</p>"
+  },
+  {
+   "id": "IxVpW0kFMWRAGkyy",
+   "slug": "sanguine-mastery",
+   "name": "Кровавое мастерство",
+   "nameEn": "Sanguine Mastery",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Мрачное увлечение Кровью"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваше мастерство в тонкостях своего увлечение позволило вам наделять собственную кровь дополнительными целительными свойствами, также усиливая свою способность обескровливать тех противников, что противостоят вам. Вы получаете сопротивление урону кровотечением, равное половине своего уровня. Помимо этого, если в радиусе 30 футов от вас есть кровоточащий враг, вы получаете @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.fJSNOw4zHGbIm4bZ] со значением, равным половине своего уровня. Это быстрое исцеление отключается на время, пока у вас есть состояние @UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1].</p><p>Помимо этого, каждый раз, когда вы уничтожаете трэлла, одно находящееся рядом с ним существо получает @Damage[1[bleed]]. Если это существо уже получало продолжительный урон кровотечением, вместо этого он увеличивается на 1. Урон кровотечением для каждого существа может быть увеличен таким образом только раз в раунд.</p>"
+  },
+  {
+   "id": "2fUO5XltBN7oV6m8",
+   "slug": "thick-skin",
+   "name": "Толстая кожа",
+   "nameEn": "Thick Skin",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Мрачное увлечение Плотью"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы делаете свою кожу более толстой, добавляя невероятно тонкий слой плотных мышц прямо под её поверхностью. Увеличьте свои максимальные ОЗ на значение, равное своему уровню. Каждый раз, когда вы уничтожаете трэлла, все находящиеся рядом с вами враги должны преуспеть в спасброске @Check[fortitude|against:spell|options:area-effect,inflicts:sickened]{Стойкости} против вашего КС заклинаний, иначе получат @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Тошноту 1}.</p>"
+  },
+  {
+   "id": "R3nv6GqV8K6SjGoV",
+   "slug": "amalgamate",
+   "name": "Слияние",
+   "nameEn": "Amalgamate",
+   "level": 14,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "concentrate",
+    "necromancer",
+    "thrall"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы создаёте одно могучее чудище, используя части двух расходных трэллов. Вы уничтожаете двух своих трэллов в радиусе 30 футов, находящихся рядом друг с другом, сливая их в одно целое. Слияние является одним Большим трэллом с досягаемостью 10 футов и Скоростью 25 футов. Оно получает бонус состояния к броскам урона своих \"Ударов\", равное своему уровню.</p>"
+  },
+  {
+   "id": "4AVT6Ux0GDsxXLyJ",
+   "slug": "blood-pool",
+   "name": "Лужа крови",
+   "nameEn": "Blood Pool",
+   "level": 14,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "healing",
+    "necromancer",
+    "occult"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Существо с кровью в радиусе 30 футов от вас умирает или получает урон кровотечением.</p><hr /><p>Вы используете жизненную силу своих врагов для исцеления союзников. Вы превращаете кровь существа в лужу на земле, в пространстве рядом со спровоцировавшим существом, наделяя её целительными свойствами. Эта лужа существует 1 минуту или до тех пор, пока не будет поглощена союзником. Когда союзник входит в пространство с лужей крови, он может поглотить её свободным действием (@Glyph[Free]), восстанавливая @Damage[(@actor.level)[healing]]{количество ОЗ}, равное вашему уровню.</p>"
+  },
+  {
+   "id": "EEPefggvOCFHApGD",
+   "slug": "instinctual-creation",
+   "name": "Инстинктивное создание",
+   "nameEn": "Instinctual Creation",
+   "level": 14,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "necromancer",
+    "occult",
+    "thrall"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы бросаете инициативу.</p><hr /><p>Вы научились избегать ситуаций, когда вас застигают без хоть какой-либо некромантической защиты. Вы создаёте двух трэллов в пространствах рядом с собой.</p>"
+  },
+  {
+   "id": "0Ay5ZeuTkJFdfauC",
+   "slug": "ocular-flesh",
+   "name": "Глазная плоть",
+   "nameEn": "Ocular Flesh",
+   "level": 14,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "necromancer",
+    "occult"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы создаете мясистый глаз размером с небольшой шарик. Вы можете использовать одиночное действие с признаком @Trait[Concentrate]{концентрация}, чтобы смотреть через любой из своих глаз до начала вашего следующего хода. Глазом можно пользоваться как обычным шариком — его можно катать или бросать. Также его можно прикрепить к поверхности, например к стене, за 1 минуту. Глаз существует 24 часа, и в любой момент времени вы можете иметь не более трёх таких глаз. Создание четвёртого глаза приводит к уничтожению самого старого.</p><p>Глаза очень маленькие, но их легко заметить. Когда существо активно использует @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Поиск} или @UUID[Compendium.pf2e.actionspf2e.Item.TiNDYUGlMmxzxBYU]{Ищет}, оно автоматически находит глаза. Также они не очень прочные и могут быть уничтожены действием @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Взаимодействуете}.</p>"
+  },
+  {
+   "id": "kpIQnOMFUwfOPzYv",
+   "slug": "recurring-nightmare",
+   "name": "Повторяющийся кошмар",
+   "nameEn": "Recurring Nightmare",
+   "level": 14,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы призываете духа, который не желает оставаться мёртвым. Вы изучаете могильное заклинание @UUID[Compendium.pf2e.spells-srd.Item.ecXhGEAX3PYd6FqK].</p>"
+  },
+  {
+   "id": "YpTbTWdsciIRYRzN",
+   "slug": "skeletal-lancers",
+   "name": "Скелеты-копейщики",
+   "nameEn": "Skeletal Lancers",
+   "level": 14,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы создаёте множество стремительных воинов-скелетов. Вы изучаете могильное заклинание @UUID[Compendium.pf2e.spells-srd.Item.7wxPCEuw7XHhnfgf].</p>"
+  },
+  {
+   "id": "z20cgfTqQaf18hRr",
+   "slug": "unholy-resurrection",
+   "name": "Нечестивое возрождение",
+   "nameEn": "Unholy Resurrection",
+   "level": 14,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer",
+    "unholy"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Вы не являетесь святым"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете возвращать недавно умерших к жизни, но какой ценой? Вы добавляете заклинание @UUID[Compendium.pf2e.spells-srd.Item.IkGYwHRLhkuoGReG] в свою панихиду и можете сотворять его как оккультное заклинание. Однако, когда вы @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{Сотворяете} это заклинание, воскрешённое существо получает признак @Trait[Undead]{нежить} (существо знает, что будет воскрешено в виде @Trait[Undead]{нежити}, когда принимает решение о возвращении). Только могущественная магия — такая, как ритуал @UUID[Compendium.pf2e.spells-srd.Item.6dDtGIUerazSHIOu] — может вернуть цель к истинной жизни снова. Каждый день вы получаете дополнительный слот заклинаний наивысшего ранга заклинаний некроманта. Вы можете подготавливать в нём только <em>возвращение к жизни</em>.</p>"
+  },
+  {
+   "id": "1esdlPynQo6aCr73",
+   "slug": "anatomical-quartering",
+   "name": "Анатомическое разделение",
+   "nameEn": "Anatomical Quartering",
+   "level": 16,
+   "actionType": "action",
+   "actions": 3,
+   "traits": [
+    "necromancer",
+    "occult"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы на краткий миг разделяетесь на четыре формы, находящиеся в вашем пространстве. Первая сделана из крови, вторая — из костей, третья — из плоти, а четвёртая — из духа. Совершите вплоть до четырёх @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Ударов}, каждый по новой цели. Весь физический урон от последнего \"Удар\" становится духовным уроном. Все атаки учитываются при подсчёте вашего штрафа множественных атак, но он не увеличивается, пока вы все их не завершите.</p>"
+  },
+  {
+   "id": "Jh3Tcm2X9YcT0TuS",
+   "slug": "beckoning-dirge",
+   "name": "Звучная панихида",
+   "nameEn": "Beckoning Dirge",
+   "level": 16,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "necromancer",
+    "occult"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Смертельный метод Кукловода"
+   ],
+   "frequency": {
+    "max": 1,
+    "per": "day"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в день</p><hr /><p>Ваша панихида звучит раскатисто, переходя в трэлла в радиусе 60 футов. В этом ходу вы можете @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{Сотворить} одно заклинание из своей панихиды без расходования слота и необходимости иметь его подготовленным. Максимальный ранг этого заклинания на 1 ниже, чем ваш самый высокоранговый слот заклинаний некроманта. Выбранный трэлл становится источником этого заклинания, и вы рассчитываете дистанцию и @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#ukrytie]{Укрытие} от его пространства, а не от своего. После этого этот трэлл уничтожается.</p>"
+  },
+  {
+   "id": "u2gev0bUzDKwtpmI",
+   "slug": "desperate-revival",
+   "name": "Отчаянное возрождение",
+   "nameEn": "Desperate Revival",
+   "level": 16,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "healing",
+    "necromancer",
+    "occult",
+    "void"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "day"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в день</p><p><strong>Триггер:</strong> Ваши ОЗ должны уменьшиться до 0, но вы не будете убиты.</p><hr /><p>Находясь на пороге смерти, вы вытягиваете жизнь из всего вокруг в отчаянной попытке остаться в живых. Вы избегаете нокаута и остаётесь с 1 ОЗ. Все существа в @Template[type:emanation|distance:60]{60-футовой эманации} должны совершить спасбросок @Check[fortitude|against:spell|options:area-effect,damaging-effect]{Стойкости} против вашего КС заклинаний. Вы восстанавливаете количество ОЗ, равное суммарному нанесённому урону, вплоть до половину от своих максимальных ОЗ.</p><hr /><p><strong>Критический успех:</strong> Цель невредима.</p><p><strong>Успех:</strong> Цель получает урон пустотой, равный половине своего уровня.</p><p><strong>Провал:</strong> Цель получает урон пустотой, равный своему уровню.</p><p><strong>Критический провал:</strong> Цель получает урон пустотой, равный своему удвоенному уровню.</p>"
+  },
+  {
+   "id": "rgs6OZJYCgi5At8J",
+   "slug": "effortless-concentration",
+   "name": "Непринуждённая концентрация",
+   "nameEn": "Effortless Concentration",
+   "level": 16,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "bard",
+    "druid",
+    "necromancer",
+    "sorcerer",
+    "summoner",
+    "witch",
+    "wizard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Начинается ваш ход.</p><hr /><p>Вы можете поддерживать заклинание, едва подумав об этом. Вы мгновенно получаете эффекты действия @UUID[Compendium.pf2e.actionspf2e.Item.3f5DMFu8fPiqHpRg]{Поддержание}, что позволяет вам продлить длительность одного из ваших активных заклинаний класса.</p>"
+  },
+  {
+   "id": "sCUVKFGfaZzx6kz1",
+   "slug": "flesh-tsunami",
+   "name": "Цунами плоти",
+   "nameEn": "Flesh Tsunami",
+   "level": 16,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы призываете волну оплывшей плоти. Вы изучаете могильное заклинание @UUID[Compendium.pf2e.spells-srd.Item.jtACJQc6n9ZaG9kA].</p>"
+  },
+  {
+   "id": "ZPg2U5FEXMvH2dal",
+   "slug": "temporary-possession",
+   "name": "Временная одержимость",
+   "nameEn": "Temporary Possession",
+   "level": 16,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы временно берёте контроль над телом существа. Вы изучаете могильное заклинание @UUID[Compendium.pf2e.spells-srd.Item.yZpWaJzm7kUjKvlQ].</p>"
+  },
+  {
+   "id": "RgqD6qQa7ibt4meJ",
+   "slug": "calcification",
+   "name": "Кальцификация",
+   "nameEn": "Calcification",
+   "level": 18,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы пытаетесь превратить существо в чистую кость. Вы изучаете могильное заклинание @UUID[Compendium.pf2e.spells-srd.Item.L13n9NKvfGLApse1].</p>"
+  },
+  {
+   "id": "SeY3bzy47DQAMEDl",
+   "slug": "dread-mosquito-storm",
+   "name": "Шторм ужасных москитов",
+   "nameEn": "Dread Mosquito Storm",
+   "level": 18,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы создаёте огромный рой смертоносных кровососов. Вы изучаете могильное заклинание @UUID[Compendium.pf2e.spells-srd.Item.Q6cvsLytYffpeN3g].</p>"
+  },
+  {
+   "id": "uBBQtYDIsVxnUJsZ",
+   "slug": "ectoplasmic-aura",
+   "name": "Эктоплазматическая аура",
+   "nameEn": "Ectoplasmic Aura",
+   "level": 18,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "aura",
+    "concentrate",
+    "necromancer",
+    "occult",
+    "spirit"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>В течение следующих 10 минут вы и все союзники в @Template[type:emanation|distance:30]{30-футовой эманации} вокруг вас получаете бонус обстоятельства +1 к КБ, так как воздух между вами и вашими врагами пропитывается эктоплазмой. Помимо этого, любой враг, завершающий свой ход в этой ауре, должен совершить спасбросок @Check[fortitude|against:spell|options:area-effect] против вашего КС заклинаний. При провале он не может использовать реакции до начала своего следующего хода. Вы можете @UUID[Compendium.pf2e.actionspf2e.Item.AjLSHZSWQ90exdLo]{Развеять} это заклинание.</p>"
+  },
+  {
+   "id": "J5HRgWdM6IfhQ0hY",
+   "slug": "power-hungry",
+   "name": "Жажда силы",
+   "nameEn": "Power Hungry",
+   "level": 18,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Возвращение силы"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы фокусируете свою жажду, что позволяет вам вытягивать ещё больше силы из своих трэллов. Когда вы уничтожаете трёх трэллов при @UUID[Compendium.pf2e.feats-srd.Item.IkqhUNVXUmi8ePEJ]{Возвращении силы}, вы полностью восстанавливаете свой запас Очков Фокусировки.</p>"
+  },
+  {
+   "id": "wT6No3nyea1djz1d",
+   "slug": "reanimate-foe",
+   "name": "Оживление противника",
+   "nameEn": "Reanimate Foe",
+   "level": 18,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы пытаетесь вернуть существо к жизни, чтобы оно сражалось на вашей стороне. Вы изучаете могильное заклинание @UUID[Compendium.pf2e.spells-srd.Item.jtvMJEkiads8a4zj].</p>"
+  },
+  {
+   "id": "e2tvXcAf6cOXkw3A",
+   "slug": "final-union",
+   "name": "Финальное единение",
+   "nameEn": "Final Union",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Связывание героического духа"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы и героический дух заключили вечный пакт, и теперь делите ваше тело. Вы постоянно находитесь под эффектами заклинания @UUID[Compendium.pf2e.spells-srd.Item.NjSzfuDu5i4rUR3a] 10-го ранга. Вы выбираете, остаётся ли героический дух отдельной сущностью, связанной с вами, или вы становитесь единым духом, живущим в гармонии, возможно даже образовав совершенно новую личность.</p><p>Вы получаете способность @UUID[Compendium.pf2e.feats-srd.Item.BocFD2KV0qgUC76x] для темы, которая была знакома духу при жизни — обычно для Знаний военного дела (Warfare).</p><p>Если вы должны оказаться @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf], вы не падаете @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60] и не роняете никакие предметы. Вместо этого ваш героический дух берёт контроль над вашим телом, что позволяет вам совершать действия, как если бы вы были в сознании. Если вы должны умереть, героический дух управляет вашим телом вплоть до 1 минуты после вашей смерти или до тех пор, пока ваше тело не будет уничтожено. Будучи мёртвым, вы являетесь объектом-@Trait[Undead]{нежитью}, что даёт вам иммунитет к @Trait[Disease]{болезням}, @Trait[Healing]{исцелению}, кровотечению, несмертельным атакам, @Trait[Void]{пустоте} и @Trait[Poison]{яду}, а также к состояниям @Condition[Unconscious]{бессознательности}, @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Истощения}, @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{Обречённости}, @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Тошноты} и @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Утомления}. Будучи объектом, вы имеете 200 ОЗ и Предел Поломки в 100 ОЗ. Будучи @UUID[Compendium.pf2e.conditionitems.Item.6dNUvdb1dhToNDj3]{Сломанным}, вы становитесь @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Замедлены 1}. Если вы оказываетесь уничтожены, ваше тело необходимо восстановить, прежде чем вас можно будет вернуть к жизни. Существо может потратить 8 часов и совершить проверку @Check[crafting|dc:45]{Ремесла}, восстанавливая ваше тело при успехе. В качестве альтернативы, могущественная магия — такая, как заклинание @UUID[Compendium.pf2e.spells-srd.Item.dMKP4fkWx8V2cqAy] или ритуал @UUID[Compendium.pf2e.spells-srd.Item.6dDtGIUerazSHIOu] — также может быть использована для восстановления вашего тела.</p>"
+  },
+  {
+   "id": "FWAiNuqFQiCgJrWj",
+   "slug": "instant-army",
+   "name": "Мгновенная армия",
+   "nameEn": "Instant Army",
+   "level": 20,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "concentrate",
+    "necromancer",
+    "occult",
+    "thrall"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "day"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в день</p><hr /><p>Вы держите запас трэллов наготове на случай чрезвычайных ситуаций. Вы создаёте вплоть до 20 трэллов в радиусе 120 футов.</p>"
+  },
+  {
+   "id": "tCi9hIvIWMXV2ziz",
+   "slug": "living-graveyard",
+   "name": "Ожившее кладбище",
+   "nameEn": "Living Graveyard",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы призываете громадное оживлённое кладбище. Вы изучаете могильное заклинание @UUID[Compendium.pf2e.spells-srd.Item.iCzdCea2tm1oVpRf].</p>"
+  },
+  {
+   "id": "mSHBwDB1M1zghDDP",
+   "slug": "mortem-ultimatum",
+   "name": "Смертельный ультиматум",
+   "nameEn": "Mortem Ultimatum",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Эпитафия"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы раскрыли величайшие секреты жизни и смерти. Вы получаете дополнительный слот заклинаний 10-го ранга.</p>"
+  },
+  {
+   "id": "o7Nrbfq9VCVNYK9G",
+   "slug": "perfected-thrall",
+   "name": "Идеальный трэлл",
+   "nameEn": "Perfected Thrall",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "necromancer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Используя накопленные знания обо всех формах некромантии, вы создаёте идеального трэлла. Вы изучаете могильное заклинание @UUID[Compendium.pf2e.spells-srd.Item.34d5j4TJFMwz4b8f].</p>"
+  },
+  {
+   "id": "YeQn7mJoFO7PR6uO",
+   "slug": "soul-thief",
+   "name": "Вор душ",
+   "nameEn": "Soul Thief",
+   "level": 20,
+   "actionType": "action",
+   "actions": 3,
+   "traits": [
+    "concentrate",
+    "necromancer",
+    "occult",
+    "unholy"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Вы являетесь нечестивым"
+   ],
+   "frequency": {
+    "max": 1,
+    "per": "day"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в день</p><hr /><p>Вы пытаетесь похитить душу существа не ниже 18-го уровня, погибшего в течение предыдущей минуты. Сделайте проверку @Check[occultism]{Оккультизма} против трудного КС для уровня цели. При успехе вы захватываете его душу и превращаете её в драгоценный камень, в котором душа остаётся заточена. Пока душа находится в заточении, её невозможно вернуть к жизни никакими средствами, даже с помощью такой мощной магии, как ритуал @UUID[Compendium.pf2e.spells-srd.Item.6dDtGIUerazSHIOu]. Если драгоценный камень будет уничтожен, душа освободится, и вам станет известно о его уничтожении. Единовременно у вас может быть не более трёх таких камней. Если вы попытаетесь создать четвёртый, вам придётся выбирать, какую из душ освободить.</p><p>Вы можете поглотить заточённую душу, проглотив драгоценный камень. Это даст вам признаки @Trait[Undead]{нежить} и @Trait[Unholy]{нечестивый}, а также продлит ваше существование на 50 лет. Вы получаете @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.TTCw5NusiSSkJU1x], не уничтожаетесь мгновенно по достижении 0 ОЗ и вас невозможно немедленно убить эффектами @Trait[Death]{смерти}. Если вы оказываетесь уничтожены, вы можете воссоздать себя в месте, где находится один из ваших камней души. Восстановление вашего тела расходует камень и занимает 24 часа. Если вы оказываетесь уничтожены и не можете воссоздать своё тело, все поглощённые вами души освобождаются.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.evFqVITRiK6AZd6d]</p>"
+  }
+ ]
+}

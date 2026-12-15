@@ -77,6 +77,11 @@
       "Legendary Necromancy": "Некромант-легенда"
     }
   },
+  "docFoundry": {
+    "feats": {
+      "Infused Void": "Infuse Void"
+    }
+  },
   "themes": [
     "theme-thrall",
     "theme-grave",

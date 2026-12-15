@@ -68,6 +68,11 @@
       "Infinite Mind": "Безграничный разум"
     }
   },
+  "docFoundry": {
+    "feats": {
+      "Automatic Psychic Action": "Autonomic Psychic Action"
+    }
+  },
   "themes": [
     "theme-psyche",
     "theme-mind",

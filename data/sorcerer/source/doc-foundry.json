@@ -1,0 +1,1903 @@
+{
+ "source": "https://roll34.bayracraft.co.in",
+ "system": "8.7.2",
+ "babele": "2.9.1",
+ "pack": "pf2e.feats-srd",
+ "className": "sorcerer",
+ "fetchedAt": "2026-12-15T17:27:02.635Z",
+ "traitNames": {
+  "sorcerer": "Sorcerer",
+  "bard": "Bard",
+  "manipulate": "Manipulate",
+  "oracle": "Oracle",
+  "spellshape": "Spellshape",
+  "witch": "Witch",
+  "wizard": "Wizard",
+  "concentrate": "Concentrate",
+  "healing": "Healing",
+  "cleric": "Cleric",
+  "magus": "Magus",
+  "psychic": "Psychic",
+  "detection": "Detection",
+  "earth": "Earth",
+  "druid": "Druid",
+  "light": "Light",
+  "primal": "Primal",
+  "animist": "Animist",
+  "thaumaturge": "Thaumaturge",
+  "divine": "Divine",
+  "occult": "Occult",
+  "arcane": "Arcane",
+  "necromancer": "Necromancer",
+  "summoner": "Summoner",
+  "attack": "Attack"
+ },
+ "links": {
+  "Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz": "Сотворение заклинания",
+  "Compendium.pf2e.spells-srd.Item.sxQZ6yqTn0czJxVd": "Огненный шар",
+  "Compendium.pf2e.spells-srd.Item.gpzpAAAJ1Lza2JVl": "Обнаружение магии",
+  "Compendium.pf2e.spells-srd.Item.4YnON9JHYqtLzccu": "Призыв животного",
+  "Compendium.pf2e.spells-srd.Item.jSRAyd57kd4WZ4yE": "Призыв растения или гриба",
+  "Compendium.pf2e.classfeatures.Item.SNZ46g3u7U6x0XJj": "Улучшенная связь с фамильяром",
+  "Compendium.pf2e.familiar-abilities.Item.ReIgBsaM95BTvHpN": "Медик",
+  "Compendium.pf2e.familiar-abilities.Item.ou91pzf9TlOnIjYn": "Светящийся",
+  "Compendium.pf2e.familiar-abilities.Item.3y6GGXQgyJ4Hq4Yt": "Сияющий",
+  "Compendium.pf2e.familiar-abilities.Item.cy7bdQqVANipyljS": "Эрудит",
+  "Compendium.pf2e.spells-srd.Item.0873MWM0qKDDv81O": "Проецирование образа",
+  "Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG": "Рассеять магию",
+  "Compendium.pf2e.feat-effects.Item.7MQLLkQACZt8cspt": "Эффект: Очищающий бриз",
+  "Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo": "Вспомнить информацию",
+  "Compendium.pf2e.spells-srd.Item.IarZrgCeaiUqOuRu": "Огненная стена",
+  "Compendium.pf2e.classfeatures.Item.1RfnAiyQ5FR7vnuH": "Репертуар заклинаний",
+  "Compendium.pf2e.classfeatures.Item.VKRjmXxBFLrJK01c": "Коронные заклинания",
+  "Compendium.pf2e.spells-srd.Item.4gBIw4IDrSfFHik4": "Ступор",
+  "Compendium.pf2e.spells-srd.Item.R8bqnYiThB6MYTxD": "Фантомная боль",
+  "Compendium.pf2e.spells-srd.Item.CQb8HtQ1BPeZmu9h": "Одурманивание",
+  "Compendium.pf2e.spells-srd.Item.N1Z1oLPdBxaSgrEE": "Вампирическое пиршество",
+  "Compendium.pf2e.spells-srd.Item.LiGbewa9pO0yjbsY": "Замешательство",
+  "Compendium.pf2e.spells-srd.Item.xFp4EwVcYwSG336t": "Гадюшник",
+  "Compendium.pf2e.spells-srd.Item.5BbU1V6wGSGbrmRD": "Не бери в голову",
+  "Compendium.pf2e.spells-srd.Item.8kJbiBEjMWG4VUjs": "Искривление разума",
+  "Compendium.pf2e.spells-srd.Item.Jvyy6oVIQsD34MHB": "Неудержимый танец",
+  "Compendium.pf2e.spells-srd.Item.FmNDwqMEjeTEGPrY": "Непостижимая песнь",
+  "Compendium.pf2e.spells-srd.Item.i8PBZsnoCrK7IWph": "Руки-щупальца",
+  "Compendium.pf2e.spells-srd.Item.qhJfRnkCRrMI4G1O": "Потусторонние шепоты",
+  "Compendium.pf2e.spells-srd.Item.ddKBoCjmSyPSHcws": "Необычная анатомия",
+  "Compendium.pf2e.feat-effects.Item.UQ7vZgmfK0VSFS8A": "Эффект: Магия крови аберрации",
+  "Compendium.pf2e.spells-srd.Item.TVKNbcgTee19PXZR": "Щит",
+  "Compendium.pf2e.spells-srd.Item.aAbfKn8maGjJjk2W": "Мистический доспех",
+  "Compendium.pf2e.spells-srd.Item.WPu3UE3kTXSLqO40": "Духовное вооружение",
+  "Compendium.pf2e.spells-srd.Item.KqvqNAfGIE5a9wSv": "Героизм",
+  "Compendium.pf2e.spells-srd.Item.gfKhtVsXF3HKSdmY": "Клеймить судьбу",
+  "Compendium.pf2e.spells-srd.Item.hghGRzOSzEl4UXdS": "Вызов духов",
+  "Compendium.pf2e.spells-srd.Item.NhGXgmI3AjkkwnPk": "Ослепляющая ярость",
+  "Compendium.pf2e.spells-srd.Item.Z9OrRXKgAPv6Hn5l": "Казнить",
+  "Compendium.pf2e.spells-srd.Item.Ht35SDf9PDStJfoC": "Духовная песня",
+  "Compendium.pf2e.spells-srd.Item.10VcmSYNBrvBphu1": "Резня",
+  "Compendium.pf2e.spells-srd.Item.dQ7LrD2HxJoCzi2M": "Зазубренное копьё",
+  "Compendium.pf2e.spells-srd.Item.9ZwpT9RDwCxhYQXd": "Крылья валькирии",
+  "Compendium.pf2e.spells-srd.Item.USKnG2ZSzVs4xn85": "Да не упокоятся падшие",
+  "Compendium.pf2e.spells-srd.Item.WBmvzNDfpwka3qT4": "Свет",
+  "Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs": "Исцеление",
+  "Compendium.pf2e.spells-srd.Item.DyiD239dNS7RIxZE": "Священный свет",
+  "Compendium.pf2e.spells-srd.Item.hVU9msO9yGkxKZ3J": "Божественный гнев",
+  "Compendium.pf2e.spells-srd.Item.A16eFTRh82xIjMu8": "Божественное сожжение",
+  "Compendium.pf2e.spells-srd.Item.jj5d830iUi2ZlQfs": "Благословенный рубеж",
+  "Compendium.pf2e.spells-srd.Item.sX2o0HH4RjJDAZ8C": "Божественный указ",
+  "Compendium.pf2e.spells-srd.Item.4MOew29Z1oCX8O28": "Момент обновления",
+  "Compendium.pf2e.spells-srd.Item.qsNeG9KZpODSACMq": "Предвидение",
+  "Compendium.pf2e.spells-srd.Item.w3uGXDVEdbLFZVO0": "Ангельское сияние",
+  "Compendium.pf2e.spells-srd.Item.kRsmUlSWhi6PJvZ7": "Ангельские крылья",
+  "Compendium.pf2e.spells-srd.Item.9WlTR9JlEcjRmGiD": "Клеймо небожителя",
+  "Compendium.pf2e.feat-effects.Item.s1tulrmW6teTFjVd": "Эффект: Ангельская магия крови",
+  "Compendium.pf2e.spells-srd.Item.thAHF1zxNplLCJPO": "Едкий взрыв",
+  "Compendium.pf2e.spells-srd.Item.4koZzrnMXhhosn0D": "Страх",
+  "Compendium.pf2e.spells-srd.Item.wzctak6BxOW8xvFV": "Увеличение",
+  "Compendium.pf2e.spells-srd.Item.WsUwpfmhKrKwoIe3": "Замедление",
+  "Compendium.pf2e.spells-srd.Item.59NR1hA2jPSgg2sW": "Волдырь",
+  "Compendium.pf2e.spells-srd.Item.r7ihOgKv19eJQnik": "Дезинтеграция",
+  "Compendium.pf2e.spells-srd.Item.qlxM7Ik3uUeUIOcv": "Песнопение вечной скорби",
+  "Compendium.pf2e.spells-srd.Item.4WS7HrFjwNvTn8T2": "Имплозия",
+  "Compendium.pf2e.spells-srd.Item.SdXFiQ4Py8761sNO": "Челюсти чревоугодия",
+  "Compendium.pf2e.spells-srd.Item.iQD8OhhkwhvD8Blw": "Болото лени",
+  "Compendium.pf2e.spells-srd.Item.crF4g9jRN1y84MSD": "Хтонический гнев",
+  "Compendium.pf2e.feat-effects.Item.aKRo5TIhUtu0kyEr": "Эффект: Демоническая магия крови",
+  "Compendium.pf2e.spells-srd.Item.6DfLZBl8wKIV03Iq": "Воспламенение",
+  "Compendium.pf2e.spells-srd.Item.vLA0q0WOK2YPuJs6": "Очаровать",
+  "Compendium.pf2e.spells-srd.Item.2ZdHjnpEQJuqOYSG": "Парящее пламя",
+  "Compendium.pf2e.spells-srd.Item.IihxWhRfpsBgQ5jS": "Захватывающая речь",
+  "Compendium.pf2e.spells-srd.Item.qwlh6aDgi86U3Q7H": "Внушение",
+  "Compendium.pf2e.spells-srd.Item.GaRQlC9Yw1BGKHfN": "Волна отчаяния",
+  "Compendium.pf2e.spells-srd.Item.uqlxMQQeSGWEVjki": "Истинное зрение",
+  "Compendium.pf2e.spells-srd.Item.KtTGLbLG9nqMbUYL": "Божественное вдохновение",
+  "Compendium.pf2e.spells-srd.Item.jrBa9deU2ULFWvSl": "Падающие звёзды",
+  "Compendium.pf2e.spells-srd.Item.Vctwx1ewa8HUOA94": "Дьявольский указ",
+  "Compendium.pf2e.spells-srd.Item.ilGsyGLGjjIPHbyP": "Объятия преисподней",
+  "Compendium.pf2e.spells-srd.Item.9LHr9SuDLTicdbXs": "Струя адского пламени",
+  "Compendium.pf2e.feat-effects.Item.n1vhmOd7aNiuR3nk": "Эффект: Дьявольская магия крови (На себя)",
+  "Compendium.pf2e.spells-srd.Item.o6YCGx4lycsYpww4": "Ускорение",
+  "Compendium.pf2e.spells-srd.Item.A2JfEKe6BZcTG1S8": "Полёт",
+  "Compendium.pf2e.spells-srd.Item.5c692cCcTDXjSEzk": "Форма дракона",
+  "Compendium.pf2e.spells-srd.Item.O6VQC1Bs4aSYDa6R": "Маска ужаса",
+  "Compendium.pf2e.spells-srd.Item.fkDeKktdmbeplYRY": "Всепоглощающее присутствие",
+  "Compendium.pf2e.spells-srd.Item.K8vvrOgW4bGakXxm": "Шквал когтей",
+  "Compendium.pf2e.spells-srd.Item.JcobNl4iE9HmMYtE": "Драконье дыхание",
+  "Compendium.pf2e.spells-srd.Item.HWJODX2zPg5cg34F": "Драконьи крылья",
+  "Compendium.pf2e.spells-srd.Item.ZxHC7V7HtjUsB8zH": "Пылающая стрела",
+  "Compendium.pf2e.spells-srd.Item.GP3wewkQXEPrLxYj": "Подсознательное внушение",
+  "Compendium.pf2e.spells-srd.Item.Oj1PJBMQD9vuwCv7": "Загадка",
+  "Compendium.pf2e.spells-srd.Item.TaaMEYdZXQXF0Sks": "Кровавая вендетта",
+  "Compendium.pf2e.spells-srd.Item.y2cQYLr5mljDSu1G": "Неутомимое наблюдение",
+  "Compendium.pf2e.spells-srd.Item.1xbFBQDRs0hT5xZ9": "Разбивающий звук",
+  "Compendium.pf2e.spells-srd.Item.xxWhyl81w3ckslAU": "Воющая метель",
+  "Compendium.pf2e.spells-srd.Item.x7SPrsRxGb2Vy2nu": "Землетрясение",
+  "Compendium.pf2e.spells-srd.Item.41TZEjhO6D1nWw2X": "Предзнаменование",
+  "Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.Dy1cyGJUfzyZ4EIy": "Наследия драконьей крови чародея",
+  "Compendium.pf2e.spells-srd.Item.Fr58LDSrbndgld9n": "Сопротивление энергии",
+  "Compendium.pf2e.spells-srd.Item.aqRYNoSvxsVfqglH": "Свободное движение",
+  "Compendium.pf2e.spells-srd.Item.1K6AYGisvo9gqdhs": "Форма элементаля",
+  "Compendium.pf2e.spells-srd.Item.m2xFMNyQiUKQDRaj": "Энергетическая защита",
+  "Compendium.pf2e.spells-srd.Item.yLJROsQtyrPIKcDx": "Гневный шторм",
+  "Compendium.pf2e.spells-srd.Item.0JUOgbbFCapp3HlW": "Бросок стихии",
+  "Compendium.pf2e.spells-srd.Item.B8aCUMCHCIMUCEVK": "Движение стихии",
+  "Compendium.pf2e.spells-srd.Item.Qlp8G3knwLGhAxQ0": "Стихийный взрыв",
+  "Compendium.pf2e.spells-srd.Item.IxhGEKl63R4QBvkj": "Обморожение",
+  "Compendium.pf2e.spells-srd.Item.jfVCuOpzC6mUrf6f": "Водный толчок",
+  "Compendium.pf2e.spells-srd.Item.oUDNCArkQTdhllxD": "Водяная сфера",
+  "Compendium.pf2e.spells-srd.Item.9W2Qv0wXLg6tQg3y": "Искрящаяся защита",
+  "Compendium.pf2e.spells-srd.Item.dDiOnjcsBFbAvP6t": "Штормовой взрыв",
+  "Compendium.pf2e.spells-srd.Item.KcLVELhCUcKXxiKE": "Попутный ветер",
+  "Compendium.pf2e.spells-srd.Item.it4ZsAi6XgvGcodc": "Стена ветра",
+  "Compendium.pf2e.spells-srd.Item.TDNlDWbYb58Y55Da": "Цепь молний",
+  "Compendium.pf2e.spells-srd.Item.uZK2BYzPnxUBnDjr": "Оплетающая лоза",
+  "Compendium.pf2e.spells-srd.Item.qXTB7Ec9yYh5JPPV": "Очищение кухни",
+  "Compendium.pf2e.spells-srd.Item.KsWhliKfUs3IpW3c": "Терновая стена",
+  "Compendium.pf2e.spells-srd.Item.JbAcSLu62TU1OgNF": "Опутывающие лианы",
+  "Compendium.pf2e.spells-srd.Item.zA0jNIBRgLsyTpbm": "Рассеять щебень",
+  "Compendium.pf2e.spells-srd.Item.Rn2LkoSq1XhLsODV": "Бьющие обломки",
+  "Compendium.pf2e.spells-srd.Item.gPvtmKMRpg9I9D7H": "Земные оковы",
+  "Compendium.pf2e.spells-srd.Item.znv4ECL7ZtuiagtA": "Окаменеть",
+  "Compendium.pf2e.spells-srd.Item.kBhaPuzLUSwS6vVf": "Электрическая дуга",
+  "Compendium.pf2e.spells-srd.Item.zDJS8E66UI0himqV": "Удар грома",
+  "Compendium.pf2e.spells-srd.Item.9AAkVUCwF6WVNNY2": "Удар молнии",
+  "Compendium.pf2e.spells-srd.Item.y6rAdMK6EFlV6U0t": "Дыхание огнём",
+  "Compendium.pf2e.spells-srd.Item.u5FAOOXuqK7fLqKW": "Дерево времён года",
+  "Compendium.pf2e.spells-srd.Item.0zU8CPejjQFnhZFI": "Вымысел",
+  "Compendium.pf2e.spells-srd.Item.tlSE7Ly8vi1Dgddv": "Приступ смеха",
+  "Compendium.pf2e.spells-srd.Item.U58aQWJ47VrI36yP": "Галлюцинация",
+  "Compendium.pf2e.spells-srd.Item.WPXzPl7YbMEIGWfi": "Обманка",
+  "Compendium.pf2e.spells-srd.Item.jBGAYmR0BkkbpJvG": "Опасные видения",
+  "Compendium.pf2e.spells-srd.Item.pswdik31kuHEvdno": "Метаморфоза",
+  "Compendium.pf2e.spells-srd.Item.IkS3lDGUpIOMug7v": "Пыль феи",
+  "Compendium.pf2e.spells-srd.Item.mBojKJatf9PTYC38": "Исчезновение феи",
+  "Compendium.pf2e.spells-srd.Item.DdXKfIjDtORUtUvY": "Чары феи",
+  "Compendium.pf2e.feat-effects.Item.rJpkKaPRGaH0pLse": "Эффект: Фейская магия крови",
+  "Compendium.pf2e.spells-srd.Item.i35dpZFI7jZcRoBo": "Иллюзорная маскировка",
+  "Compendium.pf2e.spells-srd.Item.TUj8eugNqAvB1vVR": "Созидание",
+  "Compendium.pf2e.spells-srd.Item.KPDHmmjJiw7PhTYF": "Великолепный особняк",
+  "Compendium.pf2e.spells-srd.Item.OyiKIbWllLZC6sGz": "Покров джинна",
+  "Compendium.pf2e.spells-srd.Item.PVXqMko4yGgw90uo": "Заветное желание",
+  "Compendium.pf2e.spells-srd.Item.B3tbO85GBpzQ3u8l": "Искажающее желание",
+  "Compendium.pf2e.feat-effects.Item.9AUcoY48H5LrVZiF": "Эффект: Магия крови гениев",
+  "Compendium.pf2e.spells-srd.Item.XXqE1eY3w3z6xJCB": "Невидимость",
+  "Compendium.pf2e.spells-srd.Item.Ucf8eynbZMfUucjE": "Иллюзорная сцена",
+  "Compendium.pf2e.spells-srd.Item.wi405lBjPcbF1DeR": "Суровые ветры",
+  "Compendium.pf2e.spells-srd.Item.0qaqksrGGDj74HXE": "Разоблачающий свет",
+  "Compendium.pf2e.spells-srd.Item.kOa055FIrO9Smnya": "Стена из камня",
+  "Compendium.pf2e.spells-srd.Item.Mt6ZzkVX8Q4xigFq": "Создание еды",
+  "Compendium.pf2e.spells-srd.Item.bay4AfSu2iIozNNW": "Изгнание",
+  "Compendium.pf2e.spells-srd.Item.uEyfLoFQsRKBRIcB": "Сбивающие с толку цвета",
+  "Compendium.pf2e.spells-srd.Item.Seaah9amXg70RKw2": "Хождение по воде",
+  "Compendium.pf2e.spells-srd.Item.zfn5RqAdF63neqpP": "Управление водой",
+  "Compendium.pf2e.spells-srd.Item.M0jQlpQYUr0pp2Sv": "Иссушение",
+  "Compendium.pf2e.spells-srd.Item.VosLNn2M8S7JH67D": "Слепота",
+  "Compendium.pf2e.spells-srd.Item.KSAEhNfZyXMO7Z7V": "Проклятие изгнанника",
+  "Compendium.pf2e.spells-srd.Item.z2mfh3oPnfYqXflY": "Проклятие моряка",
+  "Compendium.pf2e.spells-srd.Item.dN8QBNuTiaBHCKUe": "Проклятая метаморфоза",
+  "Compendium.pf2e.spells-srd.Item.MJx7DmjsWYzDZ3a4": "Фантасмагория",
+  "Compendium.pf2e.spells-srd.Item.kvm68hVtmADiIvN4": "Завистливая ворожба",
+  "Compendium.pf2e.spells-srd.Item.aZg3amDcrXz3cLCz": "Ужасающий облик",
+  "Compendium.pf2e.spells-srd.Item.x2LALaHXO7644GQA": "Ты — мой",
+  "Compendium.pf2e.spells-srd.Item.6ZIKB0151LUR19Rw": "Дурная примета",
+  "Compendium.pf2e.spells-srd.Item.ppA1StEigPLKEQqR": "Проводник странника",
+  "Compendium.pf2e.spells-srd.Item.tcwT97RWKxsJiefG": "Теневое перенаправление",
+  "Compendium.pf2e.spells-srd.Item.rsZ5c0AUyywe5yoK": "Видение прошлого",
+  "Compendium.pf2e.spells-srd.Item.qDjeG6dxT4aEEC6J": "Жуть [Legacy]",
+  "Compendium.pf2e.spells-srd.Item.PaHxcqXihXkkXPsB": "Распутывающий взрыв",
+  "Compendium.pf2e.spells-srd.Item.82gDiXTKsCmdIF6Q": "Призыв харро",
+  "Compendium.pf2e.spells-srd.Item.BAu5AgqoO556clyK": "Переписать возможность",
+  "Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM": "Шквал силы",
+  "Compendium.pf2e.spells-srd.Item.VlNcjmYyu95vOUe8": "Смещение",
+  "Compendium.pf2e.spells-srd.Item.Ek5XI0aEdZhBgm21": "Зоркий глаз",
+  "Compendium.pf2e.spells-srd.Item.dtOUkMC57izf93z5": "Воспоминания предков",
+  "Compendium.pf2e.spells-srd.Item.LyqqvufOUIh8U25d": "Расширить магию крови",
+  "Compendium.pf2e.spells-srd.Item.h47yv6j6x1pUtzlr": "Арканная контрмера",
+  "Compendium.pf2e.feat-effects.Item.vguxP8ukwVTWWWaA": "Эффект: Возвышенная магия крови",
+  "Compendium.pf2e.spells-srd.Item.b515AZlB0sridKSq": "Спокойствие",
+  "Compendium.pf2e.spells-srd.Item.1HfusQ8NDWutGvMx": "Животный взор",
+  "Compendium.pf2e.spells-srd.Item.ikSb3LRGnrwXJBVX": "Живительный маяк",
+  "Compendium.pf2e.spells-srd.Item.yrZA4k2VAqEP8xx7": "Отторжение",
+  "Compendium.pf2e.spells-srd.Item.bVtkBJvGLP69qVGI": "Свободная стая",
+  "Compendium.pf2e.spells-srd.Item.pHrVvoTKygXeczVG": "Символ нимфы",
+  "Compendium.pf2e.spells-srd.Item.Q56HLIHVKY6bC5W3": "Ослепляющая красота",
+  "Compendium.pf2e.spells-srd.Item.XlQBVvlDWGrGlApl": "Установить защиту",
+  "Compendium.pf2e.feat-effects.Item.SVGW8CLKwixFlnTv": "Эффект: Магия крови нимф",
+  "Compendium.pf2e.spells-srd.Item.jwK43yKsHTkJQvQ9": "Увидеть невидимое",
+  "Compendium.pf2e.spells-srd.Item.SUKaxVZW2TlM8lu0": "Очищение от недуга",
+  "Compendium.pf2e.spells-srd.Item.Hnc7eGi7vyZenAIm": "Дыхание жизни",
+  "Compendium.pf2e.spells-srd.Item.WG91Z5TiR6oO5FOw": "Сопряжённость",
+  "Compendium.pf2e.spells-srd.Item.lZx8jZfKrMEtyGY0": "Омолаживающее пламя",
+  "Compendium.pf2e.spells-srd.Item.Q1OWufw6dUiY8yEI": "Покров пламени",
+  "Compendium.pf2e.spells-srd.Item.tf4PMMMzR5xxJDun": "Очищающее пламя",
+  "Compendium.pf2e.spells-srd.Item.kcelf6IHl3L9VXXg": "Опалить жизненностью",
+  "Compendium.pf2e.spells-srd.Item.ksLCg62cLOojw3gN": "Планарный якорь",
+  "Compendium.pf2e.spells-srd.Item.YvXKGlHOt7mdW2jZ": "Защита от смерти",
+  "Compendium.pf2e.spells-srd.Item.PHVHBbdHeQRfjLmE": "Духовный взрыв",
+  "Compendium.pf2e.spells-srd.Item.3mINzPzup2m9qzFU": "Погребальная маска",
+  "Compendium.pf2e.spells-srd.Item.pQ3NIzZXeIIcU81C": "Духовная завеса",
+  "Compendium.pf2e.spells-srd.Item.SzKkzq3Rr6vKIxbp": "Пастырь душ",
+  "Compendium.pf2e.feat-effects.Item.7BFd8A9HFrmg6vwL": "Эффект: Магия крови психопомпа (На себя)",
+  "Compendium.pf2e.spells-srd.Item.mAMEt4FFbdqoRnkN": "Искажение пустотой",
+  "Compendium.pf2e.spells-srd.Item.k34hDOfIIMAxNL4a": "Мрачные щупальца",
+  "Compendium.pf2e.spells-srd.Item.4GE2ZdODgIQtg51c": "Тьма",
+  "Compendium.pf2e.spells-srd.Item.sRfSBHWHdbIa0aGc": "Леденящая тьма",
+  "Compendium.pf2e.spells-srd.Item.tlcrVRqW1MSKJ5IC": "Призрачный убийца [Legacy]",
+  "Compendium.pf2e.spells-srd.Item.c3XygMbzrZMgV1y3": "Коллективный перенос",
+  "Compendium.pf2e.spells-srd.Item.73rToy0v5Ra9NvL6": "Копия врага",
+  "Compendium.pf2e.spells-srd.Item.wfleiawxsfhpRRwf": "Исчезновение",
+  "Compendium.pf2e.spells-srd.Item.6UafOE1ZUbHamsZJ": "Приглушить свет",
+  "Compendium.pf2e.spells-srd.Item.0chL1b4OFIZxpN3v": "Украсть тень",
+  "Compendium.pf2e.spells-srd.Item.HMTloW1hvRFJ5Z2D": "Поглощающая тьма",
+  "Compendium.pf2e.feat-effects.Item.Nv70aqcQgCBpDYp8": "Эффект: Теневая магия крови",
+  "Compendium.pf2e.spells-srd.Item.wdA52JJnsuQWeyqz": "Нанесение ран",
+  "Compendium.pf2e.spells-srd.Item.GUeRTriJkMlMlVrk": "Захватить нежить",
+  "Compendium.pf2e.spells-srd.Item.FM3SmEW8N1FCRjqt": "Говорящий труп",
+  "Compendium.pf2e.spells-srd.Item.fd31tAHSSGXyOxW6": "Вампирическое обескровливание",
+  "Compendium.pf2e.spells-srd.Item.FEsuyf203wTNE2et": "Стенания проклятых",
+  "Compendium.pf2e.spells-srd.Item.FedTjedva2rYk33r": "Благословение нежити",
+  "Compendium.pf2e.spells-srd.Item.cqdmSmQnM0q6wbWG": "Вытягивание жизни",
+  "Compendium.pf2e.spells-srd.Item.2YIr0S2Gt14PMMQp": "Могильная хватка",
+  "Compendium.pf2e.spells-srd.Item.OhD2Z6rIGGD5ocZA": "Чтение ауры",
+  "Compendium.pf2e.spells-srd.Item.Mv5L4201uk8hnAtD": "Отражающая чешуя",
+  "Compendium.pf2e.feat-effects.Item.fILVhS5NuCtGXfri": "Эффект: Магия крови благословлённого вирмом"
+ },
+ "rolls": {},
+ "features": {
+  "Sorcerer Spellcasting": {
+   "id": "gmnx7e1g08bppbqt",
+   "pack": "pf2e.classfeatures",
+   "name": "Колдовство чародея",
+   "description": "<p>Ваше наследие крови даёт вам невероятную магическую силу. Вы — заклинатель и можете сотворять заклинания, используя активность @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]. Обычай, из которого происходят ваши заклинания чародея, определяется вашим наследием крови. Как колдун, вы черпаете свою силу изнутри, и жесты и заклинания, которые вы используете для формирования своей силы, могут отражать природу вашего наследия крови. Например, чародей с демоническим наследием крови может произносить неистовые гортанные фразы или делать короткие отрывистые жесты, для сотворения заклинания.</p><p>Каждый день, вы можете сотворять вплоть до трёх заклинаний 1-го ранга. Чтобы сотворять заклинания, вы должны знать их, а изучаете вы их с помощью особенности класса @UUID[Compendium.pf2e.classfeatures.Item.1RfnAiyQ5FR7vnuH]. Количество заклинаний, которые вы можете сотворять каждый день называется слотами заклинаний.</p><p>По мере повышения уровней как чародей, количество заклинаний в день увеличивается, как и наивысший ранг заклинаний, которые вы можете колдовать, как указано в таблице Заклинаний чародея в день.</p><p>Чтобы узнать насколько ваши заклинания эффективны, некоторые из них требуют совершить атаку заклинанием, или заставить вашего врага совершать бросок против вашего КС заклинаний (обычно совершая спасбросок). Так как ваша ключевая характеристика это Харизма, атаки заклинаниями и КС заклинаний используют модификатор Харизмы.</p><h3>Усиление заклинаний</h3><p>Когда вы получаете слоты заклинаний 2-го ранга и выше, то можете заполнить их усиленными версиями заклинаний низкого ранга. Это увеличивает ранг заклинания, усиливая его, чтобы он соответствовал рангу слота. Чтобы усилить заклинание до желаемого ранга, вы должны иметь его в своем репертуаре с этим рангом. Многие заклинания имеют определённые улучшения, когда усиливаются до определённого ранга. Особенность класса @UUID[Compendium.pf2e.classfeatures.Item.VKRjmXxBFLrJK01c] позволяет вам свободно усиливать определённые заклинания.</p><h3>Чары</h3><p>Некоторые из ваших заклинаний — чары. Чары — это особый вид заклинаний, которые не используют слоты. Вы можете сотворять чары по желанию, сколько угодно раз в день. Чары автоматически усиливаются до половины вашего уровня, округленной в большую сторону, что обычно равняется самому высокому имеющемуся рангу слота заклинания чародея. Например, как у чародея 1-го уровня, ваши чары имеют 1-й ранг, а как чародей 5-го уровня, вы обладаете чарами 3-го ранга.</p>"
+  },
+  "Spell Repertoire": {
+   "id": "1RfnAiyQ5FR7vnuH",
+   "pack": "pf2e.classfeatures",
+   "name": "Репертуар заклинаний",
+   "description": "<p><strong>Бард:</strong> @Localize[PF2E.SpecificRule.ClassFeatures.SpellRepertoire.bard.PartOne]</p><p>@Localize[PF2E.SpecificRule.ClassFeatures.SpellRepertoire.bard.PartTwo]</p><p>@Localize[PF2E.SpecificRule.ClassFeatures.SpellRepertoire.bard.PartThree]</p><p><strong>Замена заклинаний в вашем репертуаре</strong></p><p>@Localize[PF2E.SpecificRule.ClassFeatures.SpellRepertoire.bard.SpellSwapping]</p><hr /><p><strong>Оракул:</strong> @Localize[PF2E.SpecificRule.ClassFeatures.SpellRepertoire.oracle.PartOne]</p><p>@Localize[PF2E.SpecificRule.ClassFeatures.SpellRepertoire.oracle.PartTwo]</p><p>@Localize[PF2E.SpecificRule.ClassFeatures.SpellRepertoire.oracle.PartThree]</p><p><strong>Замена заклинаний в вашем репертуаре</strong></p><p>@Localize[PF2E.SpecificRule.ClassFeatures.SpellRepertoire.oracle.SpellSwapping]</p><hr /><p><strong>Экстрасенс:</strong> @Localize[PF2E.SpecificRule.ClassFeatures.SpellRepertoire.psychic.PartOne]</p><p>@Localize[PF2E.SpecificRule.ClassFeatures.SpellRepertoire.psychic.PartTwo]</p><p>@Localize[PF2E.SpecificRule.ClassFeatures.SpellRepertoire.psychic.PartThree]</p><p><strong>Замена заклинаний в вашем репертуаре</strong></p><p>@Localize[PF2E.SpecificRule.ClassFeatures.SpellRepertoire.psychic.SpellSwapping]</p><hr /><p><strong>Чародей:</strong> @Localize[PF2E.SpecificRule.ClassFeatures.SpellRepertoire.sorcerer.PartOne]</p><p>@Localize[PF2E.SpecificRule.ClassFeatures.SpellRepertoire.sorcerer.PartTwo]</p><p>@Localize[PF2E.SpecificRule.ClassFeatures.SpellRepertoire.sorcerer.PartThree]</p><p><strong>Замена заклинаний в вашем репертуаре</strong></p><p>@Localize[PF2E.SpecificRule.ClassFeatures.SpellRepertoire.sorcerer.SpellSwapping]</p><hr /><p><strong>Призыватель:</strong> @Localize[PF2E.SpecificRule.ClassFeatures.SpellRepertoire.summoner.PartOne]</p><p>@Localize[PF2E.SpecificRule.ClassFeatures.SpellRepertoire.summoner.PartTwo]</p><p>@Localize[PF2E.SpecificRule.ClassFeatures.SpellRepertoire.summoner.PartThree]</p><p><strong>Замена заклинаний в вашем репертуаре</strong></p><p>@Localize[PF2E.SpecificRule.ClassFeatures.SpellRepertoire.summoner.SpellSwapping]</p>"
+  },
+  "Sorcerous Potency": {
+   "id": "yBvGqA6Edp6ImaR3",
+   "pack": "pf2e.classfeatures",
+   "name": "Мощь чародея",
+   "description": "<p>Благодаря магической силе, присущей вашей крови, ваши заклинания, ранящие или исцеляющие, сильнее, чем у других заклинателей. Когда вы @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{Сотворяете} заклинание из своих слотов заклинаний, которое либо наносит урон, либо восстанавливает ОЗ, вы получаете бонус состояния к урону или исцелению этого заклинания, равный рангу заклинания. Это применяется только к начальному урону или исцелению, возникающему при сотворении заклинания. Существо получает этот урон или преимущество от исцеления только один раз за заклинание, даже если заклинание нанесёт урон или исцелит это существо несколько раз.</p>"
+  },
+  "Signature Spells": {
+   "id": "VKRjmXxBFLrJK01c",
+   "pack": "pf2e.classfeatures",
+   "name": "Коронные заклинания",
+   "description": "<p>Вы научились более гибко сотворять некоторые из заклинаний. Для каждого доступного вам ранга заклинаний, выберите 1 заклинание этого ранга, которое будет коронным. Вам не надо отдельно учить усиленные версии коронных заклинаний; вместо этого, вы можете свободно усиливать их. Если вы выучили коронное заклинание на высоком ранге, вместо минимального, вы также можете колдовать все его версии пониженных рангов, не изучая их отдельно. Если вы меняете коронное заклинание, то можете выбрать на замену другое того же ранга, на котором выучили предыдущее. Вы также можете переобучиться, специально, чтобы выбрать другое коронное заклинание того же ранга, без замены заклинаний; это занимает столько же времени, сколько и обычное переизучение заклинания.</p>"
+  },
+  "Magical Fortitude": {
+   "id": "70jqXP2eS4tRZ0Ok",
+   "pack": "pf2e.classfeatures",
+   "name": "Магическая стойкость",
+   "description": "<p><strong>Ведьма:</strong> Сила вашего покровителя укрепляет вашу физическую стойкость. Ваше мастерство спасбросков Стойкости улучшается до эксперта.</p><p><strong>Волшебник, Оракул, Чародей:</strong> Магическая сила улучшила стойкость вашего тела. Ваше мастерство спасбросков Стойкости улучшается до эксперта.</p>"
+  },
+  "Majestic Will": {
+   "id": "7D8duG4ARFxLLm9F",
+   "pack": "pf2e.classfeatures",
+   "name": "Величественная воля",
+   "description": "<p>Ваш разум и воля закалены вашим владением магическими силами. Ваше мастерство спасбросков Воли улучшается до мастера. Когда при спасброске Воли вы получаете успех, результат считается критическим успехом.</p>"
+  },
+  "Bloodline Paragon": {
+   "id": "feCnVrPPlKhl701x",
+   "pack": "pf2e.classfeatures",
+   "name": "Совершенный наследник",
+   "description": "<p>Вы усовершенствовали магию своего наследия крови. Добавьте в свой репертуар 2 обычных заклинания 10-го ранга вашего колдовского обычая. Вы получаете 1 слот заклинания 10-го ранга, чтобы колдовать эти заклинания, используя чародейское колдовство. В отличие от других слотов, вы не получаете больше заклинаний 10-го ранга по мере повышения уровня, и они не могут быть использованы для умений, которые позволяют колдовать без траты слотов, или тех, которые дают вам больше слотов заклинаний. Вы можете взять способность чародея @UUID[Compendium.pf2e.feats-srd.Item.6SEDoht4dXEJE5SW]{Наследственное совершенство}, чтобы получить второй слот.</p>"
+  },
+  "Bloodline": {
+   "id": "2goYo6VNbwC6aKF1",
+   "pack": "pf2e.classfeatures",
+   "name": "Наследие крови",
+   "description": "<p>Выберите наследие крови, которое даёт вам талант заклинателя. Этот выбор определяет вид используемых вами заклинаний и список, из которого вы их выбираете, узнаваемые дополнительные заклинания, и дополнительные навыки, которым вы обучены. Вы также получаете Очки Фокусировки и специальные заклинания фокусировки, в зависимости от наследия крови. Далее кратко перечислены наследия крови:</p><ul><li><strong>@UUID[Compendium.pf2e.classfeatures.Item.3qqvnC2U8W26yae7]{Аберрация}:</strong> Странное и непостижимое влияние даёт вам оккультные заклинания.</li><li><strong>@UUID[Compendium.pf2e.classfeatures.Item.vhW3glAaEfq2DKrw]{Ангельское}:</strong> Святое благоволение дарует вам сакральные заклинания.</li><li><strong>@UUID[Compendium.pf2e.classfeatures.Item.dKTb959aCQIzSIXj]{Благословлённый вирмом}:</strong> Драконье благословение наделяет вас сакральными заклинаниями.</li><li><strong>@UUID[Compendium.pf2e.classfeatures.Item.ZEtJJ5UOlV5oTWWp]{Возвышенное}:</strong> Древняя сила даёт вам арканные заклинания.</li><li><strong>@UUID[Compendium.pf2e.classfeatures.Item.tYOMBiH3HbViNWwn]{Гений}:</strong> Благодаря родословной, магии или воплощению желаний, в ваших жилах течёт кровь благородного гения, давая вам арканные заклинания.</li><li><strong>@UUID[Compendium.pf2e.classfeatures.Item.w5koctOVrEcpxTIq]{Демоническое}:</strong> Греховная порочность даёт вам сакральные заклинания.</li><li><strong>@UUID[Compendium.pf2e.classfeatures.Item.ZHabYxSgYK0XbjhM]{Драконье}:</strong> Кровь драконов дарует вам арканные заклинания.</li><li><strong>@UUID[Compendium.pf2e.classfeatures.Item.o39zQMIdERWtmBSB]{Дьявольское}:</strong> Связь с дьяволами даёт вам сакральные заклинания.</li><li><strong>@UUID[Compendium.pf2e.classfeatures.Item.7WBZ2kkhZ7JorWu2]{Загробное}:</strong> Касание смерти даёт вам сакральные заклинания.</li><li><strong>@UUID[Compendium.pf2e.classfeatures.Item.O0uXZRWMNliDbkxU]{Карга}:</strong> Пагубное влияние карги наделило вас оккультными заклинаниями.</li><li><strong>@UUID[Compendium.pf2e.classfeatures.Item.5Wxjghw7lHuCxjZz]{Нимфа}:</strong> Кто-то из ваших предков был вдохновлен нимфой, а может, и сам был ею, и теперь красота природы живет в вас.</li><li><strong>@UUID[Compendium.pf2e.classfeatures.Item.PpzH9tJULk5ksX9w]{Психопомп}:</strong> Хорошо это или плохо, но деяния ваших предков привлекли внимание психопомпов, или же каким-то образом один из них оказался в вашем семейном древе. На вас оставило неизгладимый след присутствие этих пастырей душ и врагов нежити, даруя вам сакральные заклинания.</li><li><strong>@UUID[Compendium.pf2e.classfeatures.Item.RXRnJcG4XSabZ35a]{Стихийное}:</strong> Сила стихий проявляется в вас в виде природных заклинаний.</li><li><strong>@UUID[Compendium.pf2e.classfeatures.Item.uoQOm41BVdSo6pAS]{Теневое}:</strong> То ли благодаря манипуляциям вельстрака, то ли в результате планетарного путешествия, которое пошло не по плану, в вашу родословную попала жилка тени.</li><li><strong>@UUID[Compendium.pf2e.classfeatures.Item.TWR1wbPJuCLnGdFZ]{Феникс}:</strong> Исцеляющий огонь, благословение феникса, дарует вам природные заклинания.</li><li><strong>@UUID[Compendium.pf2e.classfeatures.Item.eW3cfCH7Wpx2vik2]{Фея}:</strong> Влияние фей даёт вам природные заклинания.</li><li><strong>@UUID[Compendium.pf2e.classfeatures.Item.b6hyZTs1rVGHDexz]{Харро}:</strong> У вас глубокая связь с харро.</li></ul>"
+  }
+ },
+ "options": {
+  "Aberrant": {
+   "id": "3qqvnC2U8W26yae7",
+   "pack": "pf2e.classfeatures",
+   "name": "Наследие крови (Аберрация)",
+   "description": "<p>Что-то древнее и непознаваемое говорит с вами из-за звезд или из-под земли.</p><p><strong>Обычай:</strong> оккультный</p><p><strong>Навыки наследия:</strong> Запугивание, Оккультизм</p><p><strong>Чародейские дары:</strong></p><ul><li><strong>Чары:</strong> @UUID[Compendium.pf2e.spells-srd.Item.4gBIw4IDrSfFHik4]</li><li><strong>1-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.R8bqnYiThB6MYTxD]</li><li><strong>2-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.CQb8HtQ1BPeZmu9h]</li><li><strong>3-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.N1Z1oLPdBxaSgrEE]</li><li><strong>4-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.LiGbewa9pO0yjbsY]</li><li><strong>5-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.xFp4EwVcYwSG336t]</li><li><strong>6-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.5BbU1V6wGSGbrmRD]</li><li><strong>7-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.8kJbiBEjMWG4VUjs]</li><li><strong>8-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.Jvyy6oVIQsD34MHB]</li><li><strong>9-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.FmNDwqMEjeTEGPrY]</li></ul><p><strong>Заклинания наследия крови:</strong></p><ul><li><strong>Начальное:</strong> @UUID[Compendium.pf2e.spells-srd.Item.i8PBZsnoCrK7IWph]</li><li><strong>Продвинутое:</strong> @UUID[Compendium.pf2e.spells-srd.Item.qhJfRnkCRrMI4G1O]</li><li><strong>Великое:</strong> @UUID[Compendium.pf2e.spells-srd.Item.ddKBoCjmSyPSHcws]</li></ul><p><strong>Магия крови—Жуткая завеса:</strong> Зловещая пелена разливается по вашему сознанию. Либо одна цель на 1 раунд получает штраф состояния −1 к спасброскам Воли, либо вы 1 раунд получаете бонус состояния +2 к спасброскам Воли.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.UQ7vZgmfK0VSFS8A]</p>"
+  },
+  "Aesir": {
+   "id": "TFihgf3jDhmKd0fa",
+   "pack": "pf2e.classfeatures",
+   "name": "Наследие крови (Ас)",
+   "description": "<p>Один из ваших предков испытал прикосновение аса, и теперь удар стали о сталь и постоянный призыв к битве отзываются эхом через вашу кровь.</p><p><strong>Обычай:</strong> сакральный</p><p><strong>Навыки наследия:</strong> Запугивание, Религия</p><p><strong>Чародейские дары:</strong></p><ul><li><strong>Чары:</strong> @UUID[Compendium.pf2e.spells-srd.Item.TVKNbcgTee19PXZR]</li><li><strong>1-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.aAbfKn8maGjJjk2W]</li><li><strong>2-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.WPu3UE3kTXSLqO40]</li><li><strong>3-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.KqvqNAfGIE5a9wSv]</li><li><strong>4-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.gfKhtVsXF3HKSdmY]</li><li><strong>5-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.hghGRzOSzEl4UXdS]</li><li><strong>6-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.NhGXgmI3AjkkwnPk]</li><li><strong>7-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.Z9OrRXKgAPv6Hn5l]</li><li><strong>8-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.Ht35SDf9PDStJfoC]</li><li><strong>9-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.10VcmSYNBrvBphu1]</li></ul><p><strong>Заклинания наследия крови:</strong></p><ul><li><strong>Начальное:</strong> @UUID[Compendium.pf2e.spells-srd.Item.dQ7LrD2HxJoCzi2M]</li><li><strong>Продвинутое:</strong> @UUID[Compendium.pf2e.spells-srd.Item.9ZwpT9RDwCxhYQXd]</li><li><strong>Великое:</strong> @UUID[Compendium.pf2e.spells-srd.Item.USKnG2ZSzVs4xn85]</li></ul><p><strong>Магия крови—Призвать бурю:</strong> Вы спускаете с небес удар молнии, чтобы поразить врага или зарядить себя. Либо вы на 1 раунд получаете бонус состояния +2 к спасброска Рефлекса, либо цель получает 1 урона электричеством за ранг заклинания. Если заклинание уже наносит урон электричеством, объедините этот урон с начальным уроном заклинания перед определением слабостей и сопротивлений.</p>"
+  },
+  "Angelic": {
+   "id": "vhW3glAaEfq2DKrw",
+   "pack": "pf2e.classfeatures",
+   "name": "Наследие крови (Ангельское)",
+   "description": "<p>Один из ваших предков был родом из небесного царства, или преданность ваших предков привела к тому, что их род был благословлен.</p><p><strong>Список заклинаний:</strong> сакральный</p><p><strong>Навыки наследия:</strong> Дипломатия, Религия</p><p><strong>Дарованные заклинания:</strong></p><ul><li><strong>Чары:</strong> @UUID[Compendium.pf2e.spells-srd.Item.WBmvzNDfpwka3qT4]</li><li><strong>1-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs]</li><li><strong>2-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.WPu3UE3kTXSLqO40]</li><li><strong>3-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.DyiD239dNS7RIxZE]</li><li><strong>4-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.hVU9msO9yGkxKZ3J]</li><li><strong>5-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.A16eFTRh82xIjMu8]</li><li><strong>6-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.jj5d830iUi2ZlQfs]</li><li><strong>7-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.sX2o0HH4RjJDAZ8C]</li><li><strong>8-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.4MOew29Z1oCX8O28]</li><li><strong>9-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.qsNeG9KZpODSACMq]</li></ul><p><strong>Заклинания наследия крови:</strong></p><ul><li><strong>Начальное:</strong> @UUID[Compendium.pf2e.spells-srd.Item.w3uGXDVEdbLFZVO0]</li><li><strong>Продвинутое:</strong> @UUID[Compendium.pf2e.spells-srd.Item.kRsmUlSWhi6PJvZ7]</li><li><strong>Великое:</strong> @UUID[Compendium.pf2e.spells-srd.Item.9WlTR9JlEcjRmGiD]</li></ul><p><strong>Магия крови—Божественная аура:</strong> Вы проецируете согревающую ауру, которая защищает вас или одну цель, даруя на 1 раунд бонус состояния +1 к спасброскам</p><p>@UUID[Compendium.pf2e.feat-effects.Item.s1tulrmW6teTFjVd]</p>"
+  },
+  "Demonic": {
+   "id": "w5koctOVrEcpxTIq",
+   "pack": "pf2e.classfeatures",
+   "name": "Наследие крови (Демоническое)",
+   "description": "<p>Демоны портят всё, к чему прикасаются. Один из ваших предков был развращен ими, и вы обременены этим грехом.</p><p><strong>Обычай:</strong> сакральный</p><p><strong>Навыки наследия:</strong> Запугивание, Религия</p><p><strong>Чародейские дары:</strong></p><ul><li><strong>Чары:</strong> @UUID[Compendium.pf2e.spells-srd.Item.thAHF1zxNplLCJPO]</li><li><strong>1-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.4koZzrnMXhhosn0D]</li><li><strong>2-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.wzctak6BxOW8xvFV]</li><li><strong>3-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.WsUwpfmhKrKwoIe3]</li><li><strong>4-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.hVU9msO9yGkxKZ3J]</li><li><strong>5-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.59NR1hA2jPSgg2sW]</li><li><strong>6-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.r7ihOgKv19eJQnik]</li><li><strong>7-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.sX2o0HH4RjJDAZ8C]</li><li><strong>8-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.qlxM7Ik3uUeUIOcv]</li><li><strong>9-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.4WS7HrFjwNvTn8T2]</li></ul><p><strong>Заклинания наследия крови:</strong></p><ul><li><strong>Начальное:</strong> @UUID[Compendium.pf2e.spells-srd.Item.SdXFiQ4Py8761sNO]</li><li><strong>Продвинутое:</strong> @UUID[Compendium.pf2e.spells-srd.Item.iQD8OhhkwhvD8Blw]</li><li><strong>Великое:</strong> @UUID[Compendium.pf2e.spells-srd.Item.crF4g9jRN1y84MSD]</li></ul><p><strong>Магия крови—Развращение греха:</strong> Вы мысленно транслируете краткие проблески самых тёмных желаний разума. Либо цель на 1 раунд получает штраф состояния −1 КБ, либо вы на 1 раунд получаете бонус состояния +2 к проверкам Запугивания.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.aKRo5TIhUtu0kyEr]</p>"
+  },
+  "Diabolic": {
+   "id": "o39zQMIdERWtmBSB",
+   "pack": "pf2e.classfeatures",
+   "name": "Наследие крови (Дьявольское)",
+   "description": "<p>Дьяволы — красноречивые злыдни, и один из ваших предков погрузился во тьму или заключил адский договор.</p><p><strong>Список заклинаний:</strong> сакральный</p><p><strong>Навыки наследия:</strong> Обман, Религия</p><p><strong>Чародейские дары:</strong></p><ul><li><strong>Чары:</strong> @UUID[Compendium.pf2e.spells-srd.Item.6DfLZBl8wKIV03Iq]</li><li><strong>1-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.vLA0q0WOK2YPuJs6]</li><li><strong>2-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.2ZdHjnpEQJuqOYSG]</li><li><strong>3-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.IihxWhRfpsBgQ5jS]</li><li><strong>4-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.qwlh6aDgi86U3Q7H]</li><li><strong>5-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.GaRQlC9Yw1BGKHfN]</li><li><strong>6-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.uqlxMQQeSGWEVjki]</li><li><strong>7-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.sX2o0HH4RjJDAZ8C]</li><li><strong>8-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.KtTGLbLG9nqMbUYL]</li><li><strong>9-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.jrBa9deU2ULFWvSl]</li></ul><p><strong>Заклинания наследия крови:</strong></p><ul><li><strong>Начальное:</strong> @UUID[Compendium.pf2e.spells-srd.Item.Vctwx1ewa8HUOA94]</li><li><strong>Продвинутое:</strong> @UUID[Compendium.pf2e.spells-srd.Item.ilGsyGLGjjIPHbyP]</li><li><strong>Великое:</strong> @UUID[Compendium.pf2e.spells-srd.Item.9LHr9SuDLTicdbXs]</li></ul><p><strong>Магия крови—Язык из пламени:</strong> Ваш язык становится пропитанным огнём Ада, и вы можете либо обрушить его на врага, либо проглотить, чтобы сделать свою ложь более привлекательной. Либо цель получает 1 урона огнём за ранг заклинания (если заклинание уже наносит изначальный урон огнём, объедините их до определения сопротивлений и слабостей), либо вы на 1 раунд получаете бонус состояния +2 к проверкам Обмана.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.n1vhmOd7aNiuR3nk]</p>"
+  },
+  "Draconic": {
+   "id": "ZHabYxSgYK0XbjhM",
+   "pack": "pf2e.classfeatures",
+   "name": "Наследие крови (Драконье)",
+   "description": "<p>Кровь драконов течёт в ваших венах. Эти чудовища как страшны в бою, так и умелы в магии.</p><p><strong>Обычай:</strong> различный (см. Драконьи образцы далее)</p><p><strong>Навыки наследия:</strong> Запугивание и один другой навык (см. Драконьи образцы далее)</p><p><strong>Чародейские дары:</strong></p><ul><li><strong>Чары:</strong> @UUID[Compendium.pf2e.spells-srd.Item.TVKNbcgTee19PXZR]</li><li><strong>1-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.4koZzrnMXhhosn0D]</li><li><strong>2-й:</strong> см. Драконьи образцы далее</li><li><strong>3-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.o6YCGx4lycsYpww4]</li><li><strong>4-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.A2JfEKe6BZcTG1S8]</li><li><strong>5-й:</strong> см. Драконьи образцы далее</li><li><strong>6-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.5c692cCcTDXjSEzk] (дракон должен соответствовать вашему драконьему образцу)</li><li><strong>7-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.O6VQC1Bs4aSYDa6R]</li><li><strong>8-й:</strong> см. Драконьи образцы далее</li><li><strong>9-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.fkDeKktdmbeplYRY]</li></ul><p><strong>Заклинания наследия крови:</strong></p><ul><li><strong>Начальное:</strong> @UUID[Compendium.pf2e.spells-srd.Item.K8vvrOgW4bGakXxm]</li><li><strong>Продвинутое:</strong> @UUID[Compendium.pf2e.spells-srd.Item.JcobNl4iE9HmMYtE]</li><li><strong>Великое:</strong> @UUID[Compendium.pf2e.spells-srd.Item.HWJODX2zPg5cg34F]</li></ul><p><strong>Магия крови—Чешуйчатая шкура:</strong> На вас или цели вырастает драконья чешуя, на 1 раунд давая бонус состояния +1 к КБ.</p><h3>Драконьи образцы</h3><p>На 1-м уровне, выберите обычай, связанный с драконом, который повлиял на ваше наследие крови. Вы не можете изменить своего драконьего образца позднее. Это влияет на ваши особенности магии крови и на ваши заклинания чародейских даров.</p><ul><li><strong>Акранный:</strong> <p><strong>Обычай:</strong> арканный</p><p><strong>Навык наследия крови:</strong> Аркана</p><p><strong>Чародейские дары:</strong></p><ul><li><strong>2-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.ZxHC7V7HtjUsB8zH]</li><li><strong>5-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.GP3wewkQXEPrLxYj]</li><li><strong>8-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.Oj1PJBMQD9vuwCv7]</li></ul><p></p></li><li><strong>Оккультный:</strong> <p><strong>Обычай:</strong> оккультный</p><p><strong>Навык наследия крови:</strong> Оккультизм</p><p><strong>Чародейские дары:</strong></p><ul><li><strong>2-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.TaaMEYdZXQXF0Sks]</li><li><strong>5-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.xFp4EwVcYwSG336t]</li><li><strong>8-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.y2cQYLr5mljDSu1G]</li></ul><p></p></li><li><strong>Природный:</strong> <p><strong>Обычай:</strong> природный</p><p><strong>Навык наследия крови:</strong> Природа</p><p><strong>Чародейские дары:</strong></p><ul><li><strong>2-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.1xbFBQDRs0hT5xZ9]</li><li><strong>5-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.xxWhyl81w3ckslAU]</li><li><strong>8-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.x7SPrsRxGb2Vy2nu]</li></ul></li><li><strong>Сакральный:</strong> <p><strong>Обычай:</strong> сакральный</p><p><strong>Навык наследия крови:</strong> Религия</p><p><strong>Чародейские дары:</strong></p><ul><li><strong>2-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.41TZEjhO6D1nWw2X]</li><li><strong>5-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.A16eFTRh82xIjMu8]</li><li><strong>8-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.KtTGLbLG9nqMbUYL]</li></ul></li></ul><p>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.Dy1cyGJUfzyZ4EIy]</p>"
+  },
+  "Elemental": {
+   "id": "RXRnJcG4XSabZ35a",
+   "pack": "pf2e.classfeatures",
+   "name": "Наследие крови (Стихийное)",
+   "description": "<p>Стихийное влияние наполнило вашу кровь природной яростью. Вы получаете разные заклинания чародейского дара и разный тип урона от магии крови в зависимости от повлиявшей на ваше наследие крови стихии (см. Стихийные влияния далее).</p><p><strong>Обычай:</strong> природный</p><p><strong>Навыки наследия:</strong> Запугивание, Природа</p><p><strong>Чародейские дары:</strong></p><ul><li><strong>Чары:</strong> см. Стихийные влияния далее</li><li><strong>1st:</strong> см. Стихийные влияния далее</li><li><strong>2-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.Fr58LDSrbndgld9n]</li><li><strong>3-й:</strong> см. Стихийные влияния далее</li><li><strong>4-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.aqRYNoSvxsVfqglH]</li><li><strong>5-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.1K6AYGisvo9gqdhs] (только стихийное влияние)</li><li><strong>6-й:</strong> см. Стихийные влияния далее</li><li><strong>7-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.m2xFMNyQiUKQDRaj]</li><li><strong>8-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.x7SPrsRxGb2Vy2nu]</li><li><strong>9-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.yLJROsQtyrPIKcDx]</li></ul><p><strong>Заклинания наследия крови:</strong></p><ul><li><strong>Начальное:</strong> @UUID[Compendium.pf2e.spells-srd.Item.0JUOgbbFCapp3HlW]</li><li><strong>Продвинутое:</strong> @UUID[Compendium.pf2e.spells-srd.Item.B8aCUMCHCIMUCEVK]</li><li><strong>Великое:</strong> @UUID[Compendium.pf2e.spells-srd.Item.Qlp8G3knwLGhAxQ0]</li></ul><p><strong>Магия крови—Ярость стихии:</strong> Стихийная энергия окутывает вас и наполняет вашу магию. Либо вы на 1 раунд получаете бонус состояния +2 к проверкам Запугивания, либо цель получает 1 урона за ранг заклинания; этот тип урона указан в вашем стихийном влиянии. Если заклинание уже наносит этот тип урона, объедините этот урон с начальным уроном заклинания перед определением слабостей и сопротивлений.</p><h3>Стихийные влияния</h3><p>На 1-м уровне, выберите тип стихии, которая повлияла на ваше наследие крови: вода, воздух, дерево, земля, металл или огонь. Вы не можете изменить этот выбор позднее. Вы получаете разные заклинания на определённых рангах, соответствующие этому влиянию.</p><ul><li><strong>Вода—Чародейские дары:</strong> <ul><li><strong>Чары:</strong> @UUID[Compendium.pf2e.spells-srd.Item.IxhGEKl63R4QBvkj]</li><li><strong>1-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.jfVCuOpzC6mUrf6f]</li><li><strong>3-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.oUDNCArkQTdhllxD]</li><li><strong>6-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.9W2Qv0wXLg6tQg3y]</li></ul><p><strong>Урон магии крови:</strong> дробящий</p></li><li><strong>Воздух—Чародейские дары:</strong> <ul><li><strong>Чары:</strong> @UUID[Compendium.pf2e.spells-srd.Item.dDiOnjcsBFbAvP6t]</li><li><strong>1-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.KcLVELhCUcKXxiKE]</li><li><strong>3-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.it4ZsAi6XgvGcodc]</li><li><strong>6-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.TDNlDWbYb58Y55Da]</li></ul><p><strong>Урон магии крови:</strong> рубящий</p></li><li><strong>Дерево—Чародейские дары:</strong> <ul><li><strong>Чары:</strong> @UUID[Compendium.pf2e.spells-srd.Item.uZK2BYzPnxUBnDjr]</li><li><strong>1-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.qXTB7Ec9yYh5JPPV]</li><li><strong>3-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.KsWhliKfUs3IpW3c]</li><li><strong>6-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.JbAcSLu62TU1OgNF]</li></ul><p><strong>Урон магии крови:</strong> дробящий</p></li><li><strong>Земля—Чародейские дары:</strong> <ul><li><strong>Чары:</strong> @UUID[Compendium.pf2e.spells-srd.Item.zA0jNIBRgLsyTpbm]</li><li><strong>1-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.Rn2LkoSq1XhLsODV]</li><li><strong>3-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.gPvtmKMRpg9I9D7H]</li><li><strong>6-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.znv4ECL7ZtuiagtA]</li></ul><p><strong>Урон магии крови:</strong> дробящий</p></li><li><strong>Металл—Чародейские дары:</strong> <ul><li><strong>Чары:</strong> @UUID[Compendium.pf2e.spells-srd.Item.kBhaPuzLUSwS6vVf]</li><li><strong>1-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.zDJS8E66UI0himqV]</li><li><strong>3-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.9AAkVUCwF6WVNNY2]</li><li><strong>6-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.TDNlDWbYb58Y55Da]</li></ul><p><strong>Урон магии крови:</strong> колющий</p></li><li><strong>Огонь—Чародейские дары:</strong> <ul><li><strong>Чары:</strong> @UUID[Compendium.pf2e.spells-srd.Item.6DfLZBl8wKIV03Iq]</li><li><strong>1-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.y6rAdMK6EFlV6U0t]</li><li><strong>3-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.sxQZ6yqTn0czJxVd]</li><li><strong>6-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.u5FAOOXuqK7fLqKW] (все стручки летние)</li></ul><p><strong>Урон магии крови:</strong> огненный</p></li></ul>"
+  },
+  "Fey": {
+   "id": "eW3cfCH7Wpx2vik2",
+   "pack": "pf2e.classfeatures",
+   "name": "Наследие крови (Фея)",
+   "description": "<p>Каприз феи или встреча в роще, залитой лунным светом, наложила на ваш род чарующую магию Первого Мира.</p><p><strong>Обычай:</strong> природный</p><p><strong>Навыки наследия:</strong> Обман, Природа</p><p><strong>Чародейские дары:</strong></p><ul><li><strong>Чары:</strong> @UUID[Compendium.pf2e.spells-srd.Item.0zU8CPejjQFnhZFI]</li><li><strong>1-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.vLA0q0WOK2YPuJs6]</li><li><strong>2-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.tlSE7Ly8vi1Dgddv]</li><li><strong>3-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.IihxWhRfpsBgQ5jS]</li><li><strong>4-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.qwlh6aDgi86U3Q7H]</li><li><strong>5-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.U58aQWJ47VrI36yP]</li><li><strong>6-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.WPXzPl7YbMEIGWfi]</li><li><strong>7-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.jBGAYmR0BkkbpJvG]</li><li><strong>8-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.Jvyy6oVIQsD34MHB]</li><li><strong>9-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.pswdik31kuHEvdno]</li></ul><p><strong>Заклинания наследия крови:</strong></p><ul><li><strong>Начальное:</strong> @UUID[Compendium.pf2e.spells-srd.Item.IkS3lDGUpIOMug7v]</li><li><strong>Продвинутое:</strong> @UUID[Compendium.pf2e.spells-srd.Item.mBojKJatf9PTYC38]</li><li><strong>Великое:</strong> @UUID[Compendium.pf2e.spells-srd.Item.DdXKfIjDtORUtUvY]</li></ul><p><strong>Магия крови—Плащ из лент:</strong> Вокруг вас танцуют разноцветные ленты фей. Либо вы на 1 раунд получаете бонус состояния +2 к Выступлению, либо вы на 1 раунд можете стать @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Скрытым}. Такое очевидное @Condition[Concealed]{сокрытие} не может быть использовано, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{Спрятаться}</p><p>@UUID[Compendium.pf2e.feat-effects.Item.rJpkKaPRGaH0pLse]</p>"
+  },
+  "Genie": {
+   "id": "tYOMBiH3HbViNWwn",
+   "pack": "pf2e.classfeatures",
+   "name": "Наследие крови (Гений)",
+   "description": "<p>Через родословную, магию или желания, ставшие реальностью, в ваших жилах течёт кровь благородного гения.</p><p><strong>Список заклинаний:</strong> арканный</p><p><strong>Навыки наследия:</strong> Аркана, Обман</p><p><strong>Дарованные заклинания:</strong></p><ul><li><strong>Чары:</strong> @UUID[Compendium.pf2e.spells-srd.Item.gpzpAAAJ1Lza2JVl]</li><li><strong>1-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.i35dpZFI7jZcRoBo]</li><li><strong>2-й:</strong> различается (см. далее вид гения)</li><li><strong>3-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.IihxWhRfpsBgQ5jS]</li><li><strong>4-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.TUj8eugNqAvB1vVR]</li><li><strong>5-й:</strong> различается (см. далее вид гения)</li><li><strong>6-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.uqlxMQQeSGWEVjki]</li><li><strong>7-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.m2xFMNyQiUKQDRaj]</li><li><strong>8-й:</strong> различается (см. далее вид гения)</li><li><strong>9-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.KPDHmmjJiw7PhTYF]</li></ul><p><strong>Заклинания наследия крови:</strong></p><ul><li><strong>Начальное:</strong> @UUID[Compendium.pf2e.spells-srd.Item.OyiKIbWllLZC6sGz]</li><li><strong>Продвинутое:</strong> @UUID[Compendium.pf2e.spells-srd.Item.PVXqMko4yGgw90uo]</li><li><strong>Великое:</strong> @UUID[Compendium.pf2e.spells-srd.Item.B3tbO85GBpzQ3u8l]</li></ul><p><strong>Магия крови:</strong> Ваше колдовство искажает пространство и отвлекает врагов. Либо вы на 1 раунд получаете бонус состояния +1 к проверкам Обмана, либо цель на 1 раунд получает штраф состояния −1 к Восприятию.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.9AUcoY48H5LrVZiF]</p><p><strong>Вид гения</strong></p><p>На 1-м уровне выберите вид гения, который повлиял на ваше наследие: джаатум, джабали, джанн, ифрит или файдхан. Позднее вы не можете изменить вид гения. Это определяет какие заклинания вы получаете на 2-м, 5-м и 8-м уровнях.</p><ul><li><strong>Джаатум:</strong> <ul><li><strong>2-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.XXqE1eY3w3z6xJCB]</li><li><strong>5-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.Ucf8eynbZMfUucjE]</li><li><strong>8-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.wi405lBjPcbF1DeR]</li></ul></li><li><strong>Джабали:</strong> <ul><li><strong>2-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.0qaqksrGGDj74HXE]</li><li><strong>5-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.kOa055FIrO9Smnya]</li><li><strong>8-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.x7SPrsRxGb2Vy2nu]</li></ul></li><li><strong>Джанн:</strong> <ul><li><strong>2-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.Mt6ZzkVX8Q4xigFq]</li><li><strong>5-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.bay4AfSu2iIozNNW]</li><li><strong>8-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.uEyfLoFQsRKBRIcB]</li></ul></li><li><strong>Ифрит:</strong> <ul><li><strong>2-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.wzctak6BxOW8xvFV]</li><li><strong>5-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.1K6AYGisvo9gqdhs] (только огонь)</li><li><strong>8-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.Oj1PJBMQD9vuwCv7]</li></ul></li><li><strong>Файдхан:</strong> <ul><li><strong>2-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.Seaah9amXg70RKw2]</li><li><strong>5-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.zfn5RqAdF63neqpP]</li><li><strong>8-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.M0jQlpQYUr0pp2Sv]</li></ul></li></ul>"
+  },
+  "Hag": {
+   "id": "O0uXZRWMNliDbkxU",
+   "pack": "pf2e.classfeatures",
+   "name": "Наследие крови (Карга)",
+   "description": "<p>Давным-давно карга прокляла вашу семью, либо вы потомок карги или подменыша, и их магия поселилась в вашей крови и душе.</p><p><strong>Обычай:</strong> оккультный</p><p><strong>Навыки наследия:</strong> Обман, Оккультизм</p><p><strong>Чародейские дары:</strong></p><ul><li><strong>Чары:</strong> @UUID[Compendium.pf2e.spells-srd.Item.4gBIw4IDrSfFHik4]</li><li><strong>1-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.i35dpZFI7jZcRoBo]</li><li><strong>2-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.CQb8HtQ1BPeZmu9h]</li><li><strong>3-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.VosLNn2M8S7JH67D]</li><li><strong>4-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.KSAEhNfZyXMO7Z7V]</li><li><strong>5-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.z2mfh3oPnfYqXflY]</li><li><strong>6-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.dN8QBNuTiaBHCKUe]</li><li><strong>7-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.8kJbiBEjMWG4VUjs]</li><li><strong>8-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.Oj1PJBMQD9vuwCv7]</li><li><strong>9-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.MJx7DmjsWYzDZ3a4]</li></ul><p><strong>Заклинания наследия крови:</strong></p><ul><li><strong>Начальное:</strong> @UUID[Compendium.pf2e.spells-srd.Item.kvm68hVtmADiIvN4]</li><li><strong>Продвинутое:</strong> @UUID[Compendium.pf2e.spells-srd.Item.aZg3amDcrXz3cLCz]</li><li><strong>Великое:</strong> @UUID[Compendium.pf2e.spells-srd.Item.x2LALaHXO7644GQA]</li></ul><p><strong>Магия крови—Караюшая злоба:</strong> Злоба и язвительность обретают вокруг вас физическую форму. Вы наносите 4 ментального урона за ранг заклинания (простой спасбросок Воли) первому существу, которое наносит вам урон до конца вашего следующего хода; если ни одно существо не нанесло вам урон за это время, вы проглатываете эту злобу, получая временные ОЗ в начале своего следующего хода в количестве, равном рангу заклинания. Эти временные ОЗ длятся до начала следующего за их получением хода.</p>"
+  },
+  "Harrow": {
+   "id": "b6hyZTs1rVGHDexz",
+   "pack": "pf2e.classfeatures",
+   "name": "Наследие крови (Харро)",
+   "description": "<p><strong>Список заклинаний:</strong> оккультный</p><p><strong>Навыки наследия:</strong> Выступление, Оккультизм</p><p><strong>Дарованные заклинания:</strong></p><ul><li><strong>Чары:</strong> @UUID[Compendium.pf2e.spells-srd.Item.gpzpAAAJ1Lza2JVl]</li><li><strong>1-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.6ZIKB0151LUR19Rw]</li><li><strong>2-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.41TZEjhO6D1nWw2X]</li><li><strong>3-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.ppA1StEigPLKEQqR]</li><li><strong>4-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.qwlh6aDgi86U3Q7H]</li><li><strong>5-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.tcwT97RWKxsJiefG]</li><li><strong>6-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.uqlxMQQeSGWEVjki]</li><li><strong>7-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.rsZ5c0AUyywe5yoK]</li><li><strong>8-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.y2cQYLr5mljDSu1G]</li><li><strong>9-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.qDjeG6dxT4aEEC6J]</li></ul><p><strong>Заклинания наследия крови:</strong></p><ul><li><strong>Начальное:</strong> @UUID[Compendium.pf2e.spells-srd.Item.PaHxcqXihXkkXPsB]</li><li><strong>Продвинутое:</strong> @UUID[Compendium.pf2e.spells-srd.Item.82gDiXTKsCmdIF6Q]</li><li><strong>Великое:</strong> @UUID[Compendium.pf2e.spells-srd.Item.BAu5AgqoO556clyK]</li></ul><p><strong>Магия крови:</strong> Вас окутывает возможность, представленная как несколько версий вас самих из ваших возможных вариантов будущего, наложенных друг на друга. Вы получаете @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Сокрытие} на 1 раунд, но не можете использовать это @Condition[Concealed]{сокрытие}, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{Спрятаться}.</p>"
+  },
+  "Imperial": {
+   "id": "ZEtJJ5UOlV5oTWWp",
+   "pack": "pf2e.classfeatures",
+   "name": "Наследие крови (Возвышенное)",
+   "description": "<p>Один из ваших предков был смертным, который в совершенстве овладел магией.</p><p><strong>Обычай:</strong> арканный</p><p><strong>Навыки наследия:</strong> Аркана, Общество</p><p><strong>Чародейские дары:</strong></p><ul><li><strong>Чары:</strong> @UUID[Compendium.pf2e.spells-srd.Item.gpzpAAAJ1Lza2JVl]</li><li><strong>1-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]</li><li><strong>2-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]</li><li><strong>3-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.o6YCGx4lycsYpww4]</li><li><strong>4-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.VlNcjmYyu95vOUe8]</li><li><strong>5-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.Ek5XI0aEdZhBgm21]</li><li><strong>6-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.r7ihOgKv19eJQnik]</li><li><strong>7-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.rsZ5c0AUyywe5yoK]</li><li><strong>8-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.Oj1PJBMQD9vuwCv7]</li><li><strong>9-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.4WS7HrFjwNvTn8T2]</li></ul><p><strong>Заклинания наследия крови:</strong></p><ul><li><strong>Начальное:</strong> @UUID[Compendium.pf2e.spells-srd.Item.dtOUkMC57izf93z5]</li><li><strong>Продвинутое:</strong> @UUID[Compendium.pf2e.spells-srd.Item.LyqqvufOUIh8U25d]</li><li><strong>Великое:</strong> @UUID[Compendium.pf2e.spells-srd.Item.h47yv6j6x1pUtzlr]</li></ul><p><strong>Магия крови—Высокомерная защита:</strong> Чистая магия исходит из каждой клетки вашего тела, защищая вас. До начала вашего следующего хода, вы получаете на свой выбор либо бонус состояния +1 к КБ, либо бонус состояния +1 к спасброскам.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.vguxP8ukwVTWWWaA]</p>"
+  },
+  "Nymph": {
+   "id": "5Wxjghw7lHuCxjZz",
+   "pack": "pf2e.classfeatures",
+   "name": "Наследие крови (Нимфа)",
+   "description": "<p>Один из ваших предков был вдохновлён нимфой или, возможно, сам был нимфой, и теперь в вас живёт красота природы.</p><p><strong>Список заклинаний:</strong> природный</p><p><strong>Навыки наследия:</strong> Дипломатия, Природа</p><p><strong>Дарованные заклинания:</strong></p><ul><li><strong>Чары:</strong> @UUID[Compendium.pf2e.spells-srd.Item.uZK2BYzPnxUBnDjr]</li><li><strong>1-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.vLA0q0WOK2YPuJs6]</li><li><strong>2-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.b515AZlB0sridKSq]</li><li><strong>3-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.1HfusQ8NDWutGvMx]</li><li><strong>4-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.ikSb3LRGnrwXJBVX]</li><li><strong>5-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.GaRQlC9Yw1BGKHfN]</li><li><strong>6-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.yrZA4k2VAqEP8xx7]</li><li><strong>7-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.bVtkBJvGLP69qVGI]</li><li><strong>8-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.4MOew29Z1oCX8O28]</li><li><strong>9-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.fkDeKktdmbeplYRY]</li></ul><p><strong>Заклинания наследия крови:</strong></p><ul><li><strong>Начальное:</strong> @UUID[Compendium.pf2e.spells-srd.Item.pHrVvoTKygXeczVG]</li><li><strong>Продвинутое:</strong> @UUID[Compendium.pf2e.spells-srd.Item.Q56HLIHVKY6bC5W3]</li><li><strong>Великое:</strong> @UUID[Compendium.pf2e.spells-srd.Item.XlQBVvlDWGrGlApl]</li></ul><p><strong>Магия крови:</strong> Грация нимфы подчёркивает ваши движения и отвлекает врагов, либо на 1 раунд давая вам бонус состояния +1 к проверкам Дипломатии, либо на 1 раунд накладывая на цель штраф состояния −1 к спасброскам Воли.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.SVGW8CLKwixFlnTv]</p>"
+  },
+  "Phoenix": {
+   "id": "TWR1wbPJuCLnGdFZ",
+   "pack": "pf2e.classfeatures",
+   "name": "Наследие крови (Феникс)",
+   "description": "<p>Вы были благословлены фениксом, возможно, через какое-то магическое взаимодействие с такой же благословенной личностью. Предоставьте это новое наследие крови игрокам, которые завершили Путь приключений Кулаки Рубинового Феникса. Игроки в последствии могут использовать это наследие крови для всех новых чародеев, которые они создают для будущих кампаний.</p><p><strong>Список заклинаний:</strong> природный</p><p><strong>Навыки наследия:</strong> Дипломатия, Природа</p><p><strong>Дарованные заклинания:</strong></p><ul><li><strong>Чары:</strong> @UUID[Compendium.pf2e.spells-srd.Item.gpzpAAAJ1Lza2JVl]</li><li><strong>1-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.y6rAdMK6EFlV6U0t]</li><li><strong>2-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.jwK43yKsHTkJQvQ9]</li><li><strong>3-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.sxQZ6yqTn0czJxVd]</li><li><strong>4-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.SUKaxVZW2TlM8lu0]</li><li><strong>5-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.Hnc7eGi7vyZenAIm]</li><li><strong>6-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.r7ihOgKv19eJQnik]</li><li><strong>7-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.WG91Z5TiR6oO5FOw]</li><li><strong>8-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.4MOew29Z1oCX8O28]</li><li><strong>9-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.jrBa9deU2ULFWvSl]</li></ul><p><strong>Заклинания наследия крови:</strong></p><ul><li><strong>Начальное:</strong> @UUID[Compendium.pf2e.spells-srd.Item.lZx8jZfKrMEtyGY0]</li><li><strong>Продвинутое:</strong> @UUID[Compendium.pf2e.spells-srd.Item.Q1OWufw6dUiY8yEI]</li><li><strong>Великое:</strong> @UUID[Compendium.pf2e.spells-srd.Item.tf4PMMMzR5xxJDun]</li></ul><p><strong>Магия крови:</strong> Первобытный огонь жизни и смерти течёт сквозь вас или одну цель. Выберите, чтобы вы или цель заклинания получили временные ОЗ, равные рангу заклинания, на 1 раунд, или чтобы цель заклинания получила урон огнём, равный рангу заклинания (если заклинание уже наносит урон огнём, объедините его с первоначальным уроном заклинания при определении слабостей и сопротивления).</p>"
+  },
+  "Psychopomp": {
+   "id": "PpzH9tJULk5ksX9w",
+   "pack": "pf2e.classfeatures",
+   "name": "Наследие крови (Психопомп)",
+   "description": "<p>Хорошо это или плохо, но поступки ваших предков привлекли внимание психопомпов, либо в вашем генеалогическом древе может найтись один из них. Присутствие этих пастырей душ и врагов нежити оставило на вас неизгладимый след.</p><p><strong>Список заклинаний:</strong> сакральный</p><p><strong>Навыки наследия:</strong> Запугивание, Религия</p><p><strong>Дарованные заклинания:</strong></p><ul><li><strong>Чары:</strong> @UUID[Compendium.pf2e.spells-srd.Item.kcelf6IHl3L9VXXg]</li><li><strong>1-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs]</li><li><strong>2-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.b515AZlB0sridKSq]</li><li><strong>3-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.DyiD239dNS7RIxZE]</li><li><strong>4-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.ksLCg62cLOojw3gN]</li><li><strong>5-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.YvXKGlHOt7mdW2jZ]</li><li><strong>6-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.PHVHBbdHeQRfjLmE]</li><li><strong>7-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.Z9OrRXKgAPv6Hn5l]</li><li><strong>8-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.Ht35SDf9PDStJfoC]</li><li><strong>9-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.10VcmSYNBrvBphu1]</li></ul><p><strong>Заклинания наследия крови:</strong></p><ul><li><strong>Начальное:</strong> @UUID[Compendium.pf2e.spells-srd.Item.3mINzPzup2m9qzFU]</li><li><strong>Продвинутое:</strong> @UUID[Compendium.pf2e.spells-srd.Item.pQ3NIzZXeIIcU81C]</li><li><strong>Великое:</strong> @UUID[Compendium.pf2e.spells-srd.Item.SzKkzq3Rr6vKIxbp]</li></ul><p><strong>Магия крови:</strong> Граница между жизнью и смертью становится для вас размытой. Либо вы на 1 раунд получаете бонус состояния +2 к спасброскам Стойкости, либо цель получает 1 урона за ранг заклинания. Это урон пустотой, если цель живая, либо урон жизненностью, если цель нежить. Если заклинание уже наносит этот тип урона, то объедините его с изначальным уроном заклинания до определения сопротивлений и слабостей.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.7BFd8A9HFrmg6vwL]</p>"
+  },
+  "Shadow": {
+   "id": "uoQOm41BVdSo6pAS",
+   "pack": "pf2e.classfeatures",
+   "name": "Наследие крови (Теневое)",
+   "description": "<p>То ли из-за манипуляций вельстрака, то ли из-за планарной прогулки, которая прошла ужасно неправильно, ваша родословная была пропитана прожилкой тени.</p><p><strong>Список заклинаний:</strong> оккультный</p><p><strong>Навыки наследия:</strong> Оккультизм, Скрытность</p><p><strong>Дарованные заклинания:</strong></p><ul><li><strong>Чары:</strong> @UUID[Compendium.pf2e.spells-srd.Item.mAMEt4FFbdqoRnkN]</li><li><strong>1-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.k34hDOfIIMAxNL4a]</li><li><strong>2-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.4GE2ZdODgIQtg51c]</li><li><strong>3-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.sRfSBHWHdbIa0aGc]</li><li><strong>4-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.tlcrVRqW1MSKJ5IC]</li><li><strong>5-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.tcwT97RWKxsJiefG]</li><li><strong>6-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.c3XygMbzrZMgV1y3]</li><li><strong>7-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.73rToy0v5Ra9NvL6]</li><li><strong>8-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.wfleiawxsfhpRRwf]</li><li><strong>9-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.qDjeG6dxT4aEEC6J]</li></ul><p><strong>Заклинания наследия крови:</strong></p><ul><li><strong>Начальное:</strong> @UUID[Compendium.pf2e.spells-srd.Item.6UafOE1ZUbHamsZJ]</li><li><strong>Продвинутое:</strong> @UUID[Compendium.pf2e.spells-srd.Item.0chL1b4OFIZxpN3v]</li><li><strong>Великое:</strong> @UUID[Compendium.pf2e.spells-srd.Item.HMTloW1hvRFJ5Z2D]</li></ul><p><strong>Магия крови:</strong> Тени сгущаются вокруг вас или цели, либо на 1 раунд давая бонус состояния +1 к Скрытности, либо накладывая штраф состояния −1 к Восприятию.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.Nv70aqcQgCBpDYp8]</p>"
+  },
+  "Undead": {
+   "id": "7WBZ2kkhZ7JorWu2",
+   "pack": "pf2e.classfeatures",
+   "name": "Наследие крови (Загробное)",
+   "description": "<p>Крупинка нежизни течёт в вашей крови. Ваши фамильное древо могло включать могущественную нежить, такую как вампира.</p><p><strong>Обычай:</strong> сакральный</p><p><strong>Навыки наследия:</strong> Запугивание, Религия</p><p><strong>Чародейские дары:</strong></p><ul><li><strong>Чары:</strong> @UUID[Compendium.pf2e.spells-srd.Item.mAMEt4FFbdqoRnkN]</li><li><strong>1-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.wdA52JJnsuQWeyqz]</li><li><strong>2-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.jwK43yKsHTkJQvQ9]</li><li><strong>3-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.GUeRTriJkMlMlVrk]</li><li><strong>4-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.FM3SmEW8N1FCRjqt]</li><li><strong>5-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.hghGRzOSzEl4UXdS]</li><li><strong>6-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.fd31tAHSSGXyOxW6]</li><li><strong>7-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.Z9OrRXKgAPv6Hn5l]</li><li><strong>8-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.qlxM7Ik3uUeUIOcv]</li><li><strong>9-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.FEsuyf203wTNE2et]</li></ul><p><strong>Заклинания наследия крови:</strong></p><ul><li><strong>Начальное:</strong> @UUID[Compendium.pf2e.spells-srd.Item.FedTjedva2rYk33r]</li><li><strong>Продвинутое:</strong> @UUID[Compendium.pf2e.spells-srd.Item.cqdmSmQnM0q6wbWG]</li><li><strong>Великое:</strong> @UUID[Compendium.pf2e.spells-srd.Item.2YIr0S2Gt14PMMQp]</li></ul><p><strong>Магия крови—Украденная жизнь:</strong> Вы можете направлять некромантическую энергию вашей крови. Либо вы получаете временные ОЗ в количестве, равном рангу заклинания, которые длятся до начала вашего следующего хода, либо цель получает 1 урон пустотой за ранг заклинания (если заклинание уже наносит начальный урон пустотой, объедините этот урон с начальным уроном заклинания перед определением слабостей и сопротивлений).</p>"
+  },
+  "Wyrmblessed": {
+   "id": "dKTb959aCQIzSIXj",
+   "pack": "pf2e.classfeatures",
+   "name": "Наследие крови (Благословленный вирмом)",
+   "description": "<p>Вы претендуете на мощь драконов, но ваши силы священны, а не арканны — рождены поклонением драконьей мощи, настолько могущественной, что она наполнила вашу кровь, или, возможно, из-за благословения небесной или драконьей силы, которую получил один из ваших предков.</p><p><strong>Список заклинаний:</strong> сакральный</p><p><strong>Навыки наследия:</strong> Запугивание, Религия</p><p><strong>Дарованные заклинания:</strong></p><ul><li><strong>Чары:</strong> @UUID[Compendium.pf2e.spells-srd.Item.OhD2Z6rIGGD5ocZA]</li><li><strong>1-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.aAbfKn8maGjJjk2W]</li><li><strong>2-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.Fr58LDSrbndgld9n]</li><li><strong>3-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.o6YCGx4lycsYpww4]</li><li><strong>4-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.Mv5L4201uk8hnAtD]</li><li><strong>5-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.Mv5L4201uk8hnAtD]</li><li><strong>6-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.yrZA4k2VAqEP8xx7]</li><li><strong>7-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.O6VQC1Bs4aSYDa6R]</li><li><strong>8-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.KtTGLbLG9nqMbUYL]</li><li><strong>9-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.fkDeKktdmbeplYRY]</li></ul><p><strong>Заклинания наследия крови:</strong></p><ul><li><strong>Начальное:</strong> @UUID[Compendium.pf2e.spells-srd.Item.K8vvrOgW4bGakXxm]</li><li><strong>Продвинутое:</strong> @UUID[Compendium.pf2e.spells-srd.Item.JcobNl4iE9HmMYtE]</li><li><strong>Великое:</strong> @UUID[Compendium.pf2e.spells-srd.Item.HWJODX2zPg5cg34F]</li></ul><p><strong>Магия крови:</strong> Драконья мощь звучит в вашем голосе. Либо вы получаете бонус состояния +1 к проверкам Запугивания на 1 раунд, либо цель получает штраф состояния −1 к спасброскам Воли на 1 раунд.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.fILVhS5NuCtGXfri]</p><h2 class=\"title\">Вид дракона</h2><p>На 1-м уровне, выберите вид дракона, который повлиял на ваше наследие крови. Вы не можете изменить этот выбор позднее. Это влияет на то, как действуют некоторые из ваших заклинаний наследия крови.</p><p>Добрые металлические драконы и их типы урона: латунный (огонь), бронзовый (электричество), медный (кислота), золотой (огонь), серебряный (холод).</p><p>Злые цветные драконы и их типы урона: чёрный (кислота), синий (электричество), зеленый (яд), красный (огонь), белый (холод).</p><p>Первородные драконы планарного происхождения и их типы урона: солевой (кислота), облачный (электричество), кристаллический (колющий), магматический (огонь), теневой (пустота).</p><p>Величественные драконы и их типы урона: лесной (колющий), морской (дробящий), небесный (электричество), монарший (ментальный), подземный (огонь).</p><p>Для заклинания фокусировки <em>дыхание дракона</em>, область становится @Template[line|distance:60]{60-футовой линией} для солевого дракона; @Template[cone|distance:30]{30-футовым конусом} для кристаллического, лесного, магматического, монаршего, облачного и теневого дракона; и @Template[burst|distance:10]{10-футовым взрывом} в радиусе 30 футов для морского, небесного или подземного дракона.</p><h2 class=\"title\">Родственные наследия крови</h2><p>Поскольку наследия крови @UUID[Compendium.pf2e.classfeatures.Item.ZHabYxSgYK0XbjhM]{Драконье} и @UUID[Compendium.pf2e.classfeatures.Item.dKTb959aCQIzSIXj]{Благословленный вирмом} имеют похожее происхождение, то они считаются равнозначными с целью удовлетворения предварительных условий и требований доступа.</p>"
+  }
+ },
+ "feats": [
+  {
+   "id": "avCmIwmwJH7d7gri",
+   "slug": "ancestral-blood-magic",
+   "name": "Наследственная магия крови",
+   "nameEn": "Ancestral Blood Magic",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "sorcerer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Магия вашего наследия крови смешивается с магией вашей родословной. В дополнение к обычным условиям, которые провоцируют магию крови, вы получаете эффект своей магии крови когда сотворяете заклинание, не являющееся чарами, которое вы получили от способности родословной или способности наследия.</p>"
+  },
+  {
+   "id": "82ATEfDMPkZDxV5H",
+   "slug": "blessed-blood-sorcerer",
+   "name": "Благословенная кровь (Чародей)",
+   "nameEn": "Blessed Blood (Sorcerer)",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "sorcerer"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Вы последователь божества",
+    "Наследие крови, дающее сакральные заклинания"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваши благословения божества проявляются в силе вашей крови. Добавьте вплоть до трёх заклинаний вашего божества (это заклинания, которые божество дарует жрецам) к своему списку заклинаний. Они не добавляются автоматически к вашему репертуару, но вы можете выбирать их как обычно из списка сакральных заклинаний.</p>"
+  },
+  {
+   "id": "zrSOBBQZoeewqkUk",
+   "slug": "blood-rising",
+   "name": "Восстание крови",
+   "nameEn": "Blood Rising",
+   "level": 1,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "sorcerer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Существо целится в вас заклинанием того же обычая, что и ваше наследие крови.</p><hr /><p>В ответ на заклинание противника в вашей крови начинает бурлить магия. Вы создаёте известный вам эффект магии крови, даже если на вас уже действует эффект магии крови. Его целью должны быть либо вы либо спровоцировавшее <em>\"Восстание крови\"</em> существо. Если эффект магии крови даст вам бонус к КБ или к соответствующему спасброску, этот бонус срабатывает и на спровоцировавшее заклинание. Если у эффекта есть продолжительность, вместо этого он длится до начала вашего следующего хода.</p><hr /><p><strong>Особенность:</strong> Эта способность имеет признак, соответствующий обычаю вашего наследия крови.</p>"
+  },
+  {
+   "id": "deoHKUzpzT7iwWhL",
+   "slug": "counterspell-spontaneous",
+   "name": "Контрзаклинание (Спонтанный)",
+   "nameEn": "Counterspell (Spontaneous)",
+   "level": 1,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "sorcerer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Существо @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{Сотворяет} заклинание, которое есть в вашем репертуаре.</p><p><strong>Требования:</strong> У вас есть не потраченный слот, который вы можете использовать, чтобы колдовать спровоцировавшее заклинание.</p><hr /><p>Когда враг выполняет \"Сотворение заклинания\", которое вы знаете, и вы можете видеть как оно проявляется, то можете использовать свою магию, чтобы противостоять ему. Вы тратите один из своих слотов, чтобы противостоять спровоцировавшему существу в сотворении заклинания, которое есть в вашем репертуаре. Вы теряете свой слот заклинания, как если бы сотворили спровоцировавшее заклинание. Потом вы пытаетесь @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.E4Q7EiSG18sIvFwg]{Противодействовать} спровоцировавшему заклинанию.</p><p><strong>Особенность:</strong> Эта способность имеет признак соответствующий обычаю используемого заклинания (@Trait[Arcane]{аркана}, @Trait[Occult]{оккультный}, @Trait[Primal]{природный} или @Trait[Divine]{сакральный}).</p>"
+  },
+  {
+   "id": "bcxIg7wi8ZAhvhOD",
+   "slug": "familiar",
+   "name": "Фамильяр",
+   "nameEn": "Familiar",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "magus",
+    "sorcerer",
+    "thaumaturge",
+    "wizard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Волшебник:</strong> Вы заключаете договор с существом, которое служит вам и помогает вашему колдовству.</p><p><strong>Магус, Чародей:</strong> Животное служит вам и помогает вашему колдовству.</p><p><strong>Тауматург:</strong> Будь то следуя оккультным ритуалам, собирая воедино обрывки арканной теории или каким-то иным способом, вы вызвали существо, которое теперь служит вам постоянным компаньоном в изучении сверхъестественного.</p><hr /><p>Вы получаете фамильяра (см. <a href=https://clck.ru/YZyt4>Фамильяры</a>).</p>"
+  },
+  {
+   "id": "BWomK7EVY0WXxWgh",
+   "slug": "reach-spell",
+   "name": "Досягаемое заклинание",
+   "nameEn": "Reach Spell",
+   "level": 1,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "bard",
+    "cleric",
+    "concentrate",
+    "druid",
+    "oracle",
+    "sorcerer",
+    "spellshape",
+    "witch",
+    "wizard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете увеличить дистанцию своих заклинаний. Если вашим следующим действием будет @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz], у которого есть дистанция, увеличьте дистанцию заклинания на 30 футов. Как обычно при увеличении дистанций заклинания, если оно имеет дистанцию касания, то вы увеличиваете его дистанцию до 30 футов.</p>"
+  },
+  {
+   "id": "nA1yG3NJFK6pFE0a",
+   "slug": "tap-into-blood",
+   "name": "Задействовать кровь",
+   "nameEn": "Tap into Blood",
+   "level": 1,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "concentrate",
+    "sorcerer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы получаете преимущества эффекта магии крови</p><hr /><p>Сила в вашей крови позволяет вам совершать небольшие магические чудеса. Вы можете выполнять одно из следующих действий в зависимости от обычая вашего наследия крови.</p><ul><li><strong>Арканный:</strong> Вашему разуму на время открываются тайны мира. Совершите проверку для @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]; вы можете использовать Аркану вместо навыка, обычно используемого для этой проверки. Если вы критически провалите эту проверку, результат считается провалом.</li><li><strong>Оккультный:</strong> Странные туманы или клубящиеся цвета скрывают ваше движение. Вы @UUID[Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB]{Шагаете} на 10 футов.</li><li><strong>Природный:</strong> В вашем голосе слышны отголоски невероятной силы природы. Совершите проверку [[/act demoralize skill=nature]]{Природы}, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Деморализовать} цель.</li><li><strong>Сакральный:</strong> Какое бы божественное происхождение ни было в вашей родословной, оно помогает вам инстинктивно вывести себя или других из-под удара. Вы делаете @UUID[Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB]{Шаг} или @UUID[Compendium.pf2e.actionspf2e.Item.lOE4yjUnETTdaf2T]{Перестановку} цели в вашей досягаемости, используя для этой проверки Религию.</li></ul>"
+  },
+  {
+   "id": "FoWO4RnHRwfEIC7Q",
+   "slug": "widen-spell",
+   "name": "Расширенное заклинание",
+   "nameEn": "Widen Spell",
+   "level": 1,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "druid",
+    "manipulate",
+    "oracle",
+    "sorcerer",
+    "spellshape",
+    "witch",
+    "wizard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы управляете энергией заклинания, заставляя его воздействовать на область шире обычного. Если вашим следующим действием будет @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{Сотворение заклинания}, у которого есть область взрыва, конуса или линии, и оно не имеет продолжительности, то увеличьте область этого заклинания. Добавьте 5 футов к радиусу взрыва, обычно имеющего радиус хотя бы 10 футов (не изменяет взрыв с меньшим радиусом). Добавьте 5 футов к длине конуса или линии, обычно имеющих длину 15 футов или меньше, и добавьте 10 футов к длине бо́льшего конуса или линии.</p>"
+  },
+  {
+   "id": "bRftzbFvSF1pilIo",
+   "slug": "anoint-ally",
+   "name": "Помазать союзника",
+   "nameEn": "Anoint Ally",
+   "level": 2,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "manipulate",
+    "sorcerer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы устанавливаете мистическую связь с союзником, используя своё тело в качестве фокуса, позволяя ему получать преимущества от вашей магии.</p><p>Вы размещаете руну крови на союзнике рядом с вами, которая длится 1 минуту. Когда вы получите эффект магии крови, то можете отказаться от него, вместо этого давая его своему союзнику.</p><p>Вы можете помазать одновременно только 1 союзника; если вы поставите другую руну, то предыдущая закончится.</p>"
+  },
+  {
+   "id": "skPVYOSDj7oC6PSX",
+   "slug": "bleed-out",
+   "name": "Истекать кровью",
+   "nameEn": "Bleed Out",
+   "level": 2,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "attack",
+    "sorcerer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вашим последним действием было сотворение заклинания, не являющегося чарами, которое дало вам эффект магии крови.</p><hr /><p>Вы направляете остаточную энергию последнего сотворённого вами заклинания на дальнее кровопускание. Сделайте атаку дальнего боя заклинанием против КБ цели в радиусе 60 футов. Эта атака наносит продолжительный урон кровотечением, равный рангу сотворённого вами заклинания.</p>"
+  },
+  {
+   "id": "A7ofsoPva0UtjqrX",
+   "slug": "cantrip-expansion",
+   "name": "Расширение чар",
+   "nameEn": "Cantrip Expansion",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard",
+    "cleric",
+    "magus",
+    "oracle",
+    "psychic",
+    "sorcerer",
+    "witch",
+    "wizard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Бард, Оракул, Чародей:</strong> Обучение расширило ваш арсенал простых заклинаний.</p><p><strong>Ведьма:</strong> Ваш покровитель понимает вашу нужду в гибкости и выразительности, и даёт вам силу подготавливать большее количество простых заклинаний.</p><p><strong>Жрец:</strong> Вы изучаете более широкий диапазон простых заклинаний.</p><p><strong>Волшебник, Магус:</strong> Специализированное обучение позволяет вам подготавливать более широкий диапазон простых заклинаний для любой ситуации.</p><p><strong>Экстрасенс:</strong> Вы расширяете возможности своего ума.</p><hr /><p><strong>Подготовленные:</strong> Вы можете приготавливать 2 дополнительных чар каждый день.</p><p><strong>Спонтанные:</strong> Вы добавляете 2 дополнительных чар в свой репертуар заклинаний.</p>"
+  },
+  {
+   "id": "N7dTFxpjXGn4ddq8",
+   "slug": "enhanced-familiar",
+   "name": "Усиленный фамильяр",
+   "nameEn": "Enhanced Familiar",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "animist",
+    "druid",
+    "magus",
+    "sorcerer",
+    "thaumaturge",
+    "witch",
+    "wizard"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Фамильяр"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Анимист:</strong> Вы способны материализовать больше сущности своего гармонизируемого явления, создавая более мощное вместилище, в которое он может вселиться и использовать для помощи вам.</p><p><strong>Ведьма, Волшебник, Чародей:</strong> Вы наполняете своего фамильяра дополнительной магической энергией.</p><p><strong>Друид:</strong> Вы наполняете своего фамильяра дополнительной природной энергией, усиливая его возможности.</p><p><strong>Магус:</strong> Вы наполняете своего фамильяра дополнительной магической энергией.</p><p><strong>Тауматург:</strong> Применяя лучшие из многочисленных магических обычаев, вы нашли более эффективный способ хранения энергии для вашего фамильяра.</p><hr /><p>Каждый день вы можете выбирать суммарно 4 способности фамильяра или хозяина вместо 2.</p><hr /><p><strong>Особенность:</strong> Добавьте к их числу бонусные способности фамильяра, которые вы получаете как ведьма. Если ваша арканная диссертация — @UUID[Compendium.pf2e.classfeatures.Item.SNZ46g3u7U6x0XJj], то количество изначальных способностей вашего фамильяра до добавления любых дополнительных способностей от диссертации равняется 4.</p>"
+  },
+  {
+   "id": "EaIczkGVI5DUo3c9",
+   "slug": "entreat-with-forebears",
+   "name": "Мольба к предкам",
+   "nameEn": "Entreat with Forebears",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "sorcerer"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Наследие крови, соотносящееся с признаком существа"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Что-то в вашем присутствии заставляет существ вашего наследия, сознательно или нет, признать вас одним из своих, и вы привыкаете к их трюкам. Вы получаете бонус обстоятельства +1 к проверкам Дипломатии, Обмана и Запугивания, когда взаимодействуете с существами, у которых есть признак соотносящийся с вашим наследием крови и вы получаете бонус обстоятельства +1 к Восприятию и спасброскам против таких существ. Например, чародей наследия аберрации получит это преимущество против существ с признаком аберрация. Мастер дает финальное решение о том, является ли существо относящимся к вашему наследию.</p>"
+  },
+  {
+   "id": "3JebYAYEYPdOf4kS",
+   "slug": "propelling-sorcery",
+   "name": "Продвигающее колдовство",
+   "nameEn": "Propelling Sorcery",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "sorcerer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Сила вашей магии может быть использована для приведения в движение себя или другого. Вы изучаете следующий эффект магии крови.</p><p><strong>Магия крови—Продвигающее колдовство:</strong> Вы направляете свою магию наружу, превращая её в стремительное движение. Либо вы делаете @UUID[Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB]{Шаг} свободным действием (@Glyph[Free]), либо двигаете цель на 5 футов в направлении на ваш выбор.</p>"
+  },
+  {
+   "id": "qxh4evekG28Gt1vj",
+   "slug": "arcane-evolution",
+   "name": "Арканная эволюция",
+   "nameEn": "Arcane Evolution",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "arcane",
+    "sorcerer"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Наследие крови, дающее арканные заклинания"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваше арканное наследие позволяет вам понимать, как магия влияет на всё. Вы становитесь обучены одному навыку на свой выбор.</p><p>Кроме того, вы можете использовать арканные искусства, чтобы изменить свой выбор заклинаний. Во время своих ежедневных приготовлений, вы можете выбрать одно заклинание в своём репертуаре заклинаний, чтобы сделать его коронным на этот день.</p><p>Вы можете использовать активность @UUID[Compendium.pf2e.actionspf2e.Item.Q5iIYCFdqJFM31GW]{Выучить заклинание}, чтобы добавить больше арканных заклинаний в список, из которого можно выбрать, но если вы готовите заклинание, которое не в вашем репертуаре, вы временно добавляете его в свой репертуар с рангом на ваш выбор, вместо того, чтобы делать его коронным заклинанием.</p>"
+  },
+  {
+   "id": "tWBK7Zbt80JlPryC",
+   "slug": "bespell-strikes",
+   "name": "Околдованные удары",
+   "nameEn": "Bespell Strikes",
+   "level": 4,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "oracle",
+    "sorcerer",
+    "wizard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "value": 1,
+    "max": 1,
+    "per": "turn"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в ход</p><p><strong>Требования:</strong> Вашим последним действием было сотворение заклинания, не являющегося чарами.</p><hr /><p><strong>Волшебник:</strong> Вы наполняете энергией заклинания одно оружие, которым владеете, или одну свою безоружную атаку — такую, как кулак. До конца вашего хода это оружие или безоружная атака наносит дополнительные 1d6 урона силой и получает признак @Trait[Arcane]{арканный}, если ещё его не имеет. Если заклинание нанесло урон другого типа, \"Удар\" вместо этого наносит урон этого типа (или один из типов урона на ваш выбор, если заклинание могло нанести урон нескольких типов).</p><p><strong>Оракул:</strong> Вы наполняете энергией заклинания одно оружие, которым владеете, или одну свою безоружную атаку — такую, как кулак. До конца вашего хода это оружие или безоружная атака наносит дополнительные 1d6 урона силой и получает признак @Trait[Divine]{сакральный}, если ещё его не имеет. Если заклинание нанесло урон другого типа, \"Удар\" вместо этого наносит урон этого типа (или один из типов урона на ваш выбор, если заклинание могло нанести урон нескольких типов).</p><p><strong>Чародей:</strong> Вы наполняете энергией заклинания одно оружие, которым владеете, или одну свою безоружную атаку — такую, как кулак. До конца вашего хода это оружие или безоружная атака наносит дополнительные 1d6 урона силой и получает признак обычая вашего наследия крови, если ещё его не имеет. Если заклинание нанесло урон другого типа, \"Удар\" вместо этого наносит урон этого типа (или один из типов урона на ваш выбор, если заклинание могло нанести урон нескольких типов).</p>"
+  },
+  {
+   "id": "WHOCaVobY7N3UTtA",
+   "slug": "divine-evolution",
+   "name": "Сакральная эволюция",
+   "nameEn": "Divine Evolution",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "divine",
+    "sorcerer"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Наследие крови, дающее сакральные заклинания"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Сакральная мощь, дарованная вашим наследием, течёт сквозь вас. Вы получаете дополнительный слот заклинания вашего наивысшего ранга, который можете использовать только для заклинания @UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs]{Исцеления} или @UUID[Compendium.pf2e.spells-srd.Item.wdA52JJnsuQWeyqz]{Нанесения ран}. Вы можете сотворять любое из этих заклинаний, используя этот слот, даже если его нет в вашем репертуаре заклинаний.</p>"
+  },
+  {
+   "id": "pCVegyXxNibF4ulp",
+   "slug": "elaborate-flourish",
+   "name": "Замысловатый росчерк",
+   "nameEn": "Elaborate Flourish",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "concentrate",
+    "manipulate",
+    "sorcerer",
+    "spellshape"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы приукрашиваете своё колдовство восхитительными размашистыми движениями и громкими фразами, что затрудняет идентификацию или противодействие. Если вашим следующим действием будет @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz], то существа с умением сотворять это заклинание не узнают автоматически, что это за заклинание.</p><p>Дополнительно, существа, которые являются свидетелями вашего колдовства, получают штраф обстоятельства −2 на проверки идентификацию этого заклинания с помощью @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Вспомнить информацию} и проверки @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.E4Q7EiSG18sIvFwg]{Противодействия} этому заклинанию во время его сотворения (как при @UUID[Compendium.pf2e.feats-srd.Item.EpBG4CFMNSZQx7vI]{Контрзаклинании}).</p>"
+  },
+  {
+   "id": "lL2fQJ2oRyBgga8Q",
+   "slug": "occult-evolution",
+   "name": "Оккультная эволюция",
+   "nameEn": "Occult Evolution",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "occult",
+    "sorcerer"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Наследие крови, дающее оккультные заклинания"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Проблески смутных тайн вселенной дают вам силу. Вы становитесь обученным одному навыку на свой выбор. Дополнительно, раз в день, вы можете потратить 1 минуту, чтобы выбрать 1 ментальное оккультное заклинание, которое вы не знаете, и добавить его в свой репертуар заклинаний. Вы теряете это временное заклинание во время следующих дневных приготовлений (однако, вы можете использовать это умение, чтобы снова добавить его).</p>"
+  },
+  {
+   "id": "K3TasgeZLJQ84qtZ",
+   "slug": "primal-evolution",
+   "name": "Природная эволюция",
+   "nameEn": "Primal Evolution",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "primal",
+    "sorcerer"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Наследие крови, дающее природные заклинания"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете обратиться за помощью к диким существам. Вы получаете дополнительный слот заклинания вашего наивысшего ранга, который можете использовать только для заклинания @UUID[Compendium.pf2e.spells-srd.Item.4YnON9JHYqtLzccu] или @UUID[Compendium.pf2e.spells-srd.Item.jSRAyd57kd4WZ4yE]. Вы можете сотворять любое из этих заклинаний, используя этот слот, даже если его нет в вашем репертуаре заклинаний.</p>"
+  },
+  {
+   "id": "DS0XlHfi3ztb3ET7",
+   "slug": "split-shot",
+   "name": "Разделённый выстрел",
+   "nameEn": "Split Shot",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "concentrate",
+    "sorcerer",
+    "spellshape"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы разделяете заклинание дальнего боя. Если вашим следующим действием будет \"Сотворение\" заклинания, не имеющего продолжительности и требующего бросок атаки по одной цели, вы можете выбрать вторую цель в пределах дистанции. Вы делаете один бросок атаки и сравниваете этот результат с КБ обеих целей.</p><p>Это считается одной атакой для штрафа множественных атак. Заклинание наносит второй цели только половину своего обычного урона, и не наносит дополнительных эффектов помимо начального урона (таких как состояния или штрафы).</p>"
+  },
+  {
+   "id": "eZrftEihfuJBldG5",
+   "slug": "advanced-bloodline",
+   "name": "Улучшенное наследие крови",
+   "nameEn": "Advanced Bloodline",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "sorcerer"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Заклинание наследия крови"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы черпаете больше силы из своего наследия крови. Вы получаете продвинутое заклинание своего наследия крови.</p>"
+  },
+  {
+   "id": "K5ZONljq5XzS8MQc",
+   "slug": "detonating-spell",
+   "name": "Взрывное заклинание",
+   "nameEn": "Detonating Spell",
+   "level": 6,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "cleric",
+    "concentrate",
+    "oracle",
+    "sorcerer",
+    "spellshape",
+    "witch",
+    "wizard"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваше заклинание становится нестабильным и взрывоопасным. Если вашим следующим действием будет \"Сотворение\" заклинания, наносящего урон одной цели, и это заклинание успешно наносит урон этой цели, то оно взрывается, нанося соседним существам урон @Trait[Splash]{брызгами}, равный рангу сотворённого заклинания. В отличие от обычного урона брызгами, этот урон не наносится самой цели. Тип урона брызгами соответствует типу урону самого заклинания.</p>"
+  },
+  {
+   "id": "PqZZSo06BH5N7x7C",
+   "slug": "diverting-vortex",
+   "name": "Отклоняющий вихрь",
+   "nameEn": "Diverting Vortex",
+   "level": 6,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "sorcerer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вашим последним действием было сотворение заклинания, не являющегося чарами.</p><hr /><p>Вы переносите остатки магической энергии в окружающий вас воздух, создавая вихрь, который отклоняет атаки дальнего боя. До начала вашего следующего хода, вы получаете бонус состояния +1 к КБ против атак дальнего боя оружием и физических безоружных атак дальнего боя.</p>"
+  },
+  {
+   "id": "PiBXXCeDNQGfQVoJ",
+   "slug": "divine-emissary",
+   "name": "Божественный посланник",
+   "nameEn": "Divine Emissary",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "sorcerer",
+    "witch"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Вы последователь доброго божества или покровителя",
+    "Фамильяр"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваш фамильяр — это божественный эмиссар, посланный вам вашим божеством или покровителем и наделенный небесными силами. Каждый день вы можете выбрать одну дополнительную способность фамильяра, которая должна быть одной из следующих способностей фамильяра-божественного эмиссара. Вы не можете выбрать более одной способности фамильяра-божественного эмиссара единовременно.</p><ul><li>@UUID[Compendium.pf2e.familiar-abilities.Item.ReIgBsaM95BTvHpN]</li><li>@UUID[Compendium.pf2e.familiar-abilities.Item.ou91pzf9TlOnIjYn]</li><li>@UUID[Compendium.pf2e.familiar-abilities.Item.3y6GGXQgyJ4Hq4Yt]</li><li>@UUID[Compendium.pf2e.familiar-abilities.Item.cy7bdQqVANipyljS]</li></ul>"
+  },
+  {
+   "id": "yUpZcrQHrz4mflKQ",
+   "slug": "energetic-resonance",
+   "name": "Энергетический резонанс",
+   "nameEn": "Energetic Resonance",
+   "level": 6,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "sorcerer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы получите от заклинания урон звуком, кислотой, огнём, холодом или электричеством.</p><p><strong>Требования:</strong> У вас есть непотраченный слот заклинания с рангом, большим или равный рангу спровоцировавшего заклинания.</p><hr /><p>Ваша кровь резонирует с магической энергией, смягчая эффекты вредных заклинаний.</p><p>Потратьте один из ваших слотов заклинаний с рангом, большим или равным рангу спровоцировавшего заклинания. Вы получаете сопротивление одному из типов урона эффекта спровоцировавшего заклинания, равное удвоенному рангу потраченного слота заклинания.</p>"
+  },
+  {
+   "id": "lG4dYrnkE42IgnGG",
+   "slug": "energy-ward",
+   "name": "Энергетическая защита",
+   "nameEn": "Energy Ward",
+   "level": 6,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "sorcerer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "value": 1,
+    "max": 1,
+    "per": "turn"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в ход</p><p><strong>Требования:</strong> Вашим последним действием было сотворение заклинания, не являющегося чарами и наносящего энергетический урон.</p><hr /><p>Вы преобразуете энергию последнего сотворённого вами заклинания в защитный оберег. До начала вашего следующего хода, вы получаете сопротивление одному типу энергии (звук, жизненность, кислота, огонь, пустота, сила, холод или электричество), равное 4 + ранг заклинания.</p>"
+  },
+  {
+   "id": "6KiB0SLYB1p8Th5U",
+   "slug": "safeguard-spell",
+   "name": "Оберегающее заклинание",
+   "nameEn": "Safeguard Spell",
+   "level": 6,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "concentrate",
+    "sorcerer",
+    "spellshape"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы нечувствительны к эффектам собственных заклинаний. Если вашим следующим действием будет @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz] с областью действия, то вы не подвержены эффектам этого заклинания, даже если вы в пределах области действия.</p>"
+  },
+  {
+   "id": "zwEaXGKqnlBTllfE",
+   "slug": "spell-relay",
+   "name": "Реле заклинаний",
+   "nameEn": "Spell Relay",
+   "level": 6,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "concentrate",
+    "sorcerer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Союзник @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{Сотворяет заклинание}, и вы в пределах дистанции этого заклинания.</p><hr /><p>Вы открываете силу в своей крови для колдовства вашего союзника, используя свою магию, чтобы усилить их дистанцию. Ваш союзник может использовать вас как исходную точку своего заклинания, рассчитывая дистанцию и @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#ukrytie]{Укрытия} из вашего пространства, вместо своего.</p>"
+  },
+  {
+   "id": "uiGsVmvRfujQQRlK",
+   "slug": "steady-spellcasting",
+   "name": "Стойкое колдовство",
+   "nameEn": "Steady Spellcasting",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard",
+    "cleric",
+    "druid",
+    "magus",
+    "necromancer",
+    "oracle",
+    "psychic",
+    "sorcerer",
+    "witch",
+    "wizard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы уверены в своих колдовских приёмах и не теряете заклинания так просто. Если реакция должна прервать ваше колдовское действие, совершите @Check[flat|showDC:all|dc:15]{Чистую проверку}. При успехе ваше действие не прерывается.</p>"
+  },
+  {
+   "id": "zf6Poru1jNmrO3kk",
+   "slug": "bloodline-resistance",
+   "name": "Наследственное сопротивление",
+   "nameEn": "Bloodline Resistance",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "sorcerer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Магическая кровь делает вас более стойким к магии. Вы получаете бонус состояния +1 к спасброскам против заклинаний и магических эффектов.</p>"
+  },
+  {
+   "id": "5uny1fH9ybbO6ytR",
+   "slug": "chaotic-spell",
+   "name": "Хаотическое заклинание",
+   "nameEn": "Chaotic Spell",
+   "level": 8,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "bard",
+    "manipulate",
+    "oracle",
+    "sorcerer",
+    "spellshape",
+    "witch",
+    "wizard"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>В этом и заключается секрет хаотической магии — ваш противник вряд ли сможет предсказать и парировать ваши действия, если вы сами не знаете что произойдёт. Если следующим вашим действием будет @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{Сотворение заклинания}, наносящего урон звуком, кислотой, огнём, холодом или электричеством, бросьте [[/r 1d6]]{d6}. Тип урона меняется на тип, указанный ниже, в соответствие с результатом броска, и каждое существо, получившее урон от заклинания, получает перечисленный дополнительный эффект.</p><p><strong>1 (Кислота):</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Тошнота 1}</p><p><strong>2 (Холод):</strong> Штраф −10 футов ко всем Скоростям до конца вашего следующего хода</p><p><strong>3 (Электричество):</strong> @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнут врасплох} до конца вашего следующего хода</p><p><strong>4 (Огонь):</strong> Продолжительный урон огнём, равный рангу заклинания</p><p><strong>5 (Сила):</strong> Без дополнительного эффекта</p><p><strong>6 (Звук):</strong> @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{Глухота} на 2 раунда</p>"
+  },
+  {
+   "id": "CN7tu5H6wTe9ENmO",
+   "slug": "crossblooded-evolution",
+   "name": "Межкровная эволюция",
+   "nameEn": "Crossblooded Evolution",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "sorcerer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Необычные взаимодействия в вашем наследии крови дают вам неожиданные эффекты. Выберите другое @UUID[Compendium.pf2e.classfeatures.Item.2goYo6VNbwC6aKF1]{Наследие крови}. Вы узнаёте эффект магии крови этого наследия. Если эффект магии крови зависит от выбора, который вы бы сделали на 1-м уровне (такое как стихийное влияние стихийного наследия крови), сделайте этот выбор когда вы берёте эту способность.</p>"
+  },
+  {
+   "id": "S9j95EYaDt6ugd7c",
+   "slug": "explosion-of-power",
+   "name": "Взрыв силы",
+   "nameEn": "Explosion of Power",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "sorcerer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваша магия взрывается. Вы изучаете следующий эффект магии крови.</p><p><strong>Магия крови—Врыв силы:</strong> Из вас вырывается необузданная сила. Каждое существо в @Template[emanation|distance:5]{5-футовой эманации} получает 1d6 урона за ранг сотворённого заклинания (с простым спасброском Рефлекса). Тип урона определяется обычаем вашего наследия крови. Если вы сотворяете арканные заклинания, вы наносите урон силой. Если вы сотворяете оккультные заклинания, вы наносите ментальный урон. Если вы сотворяете природные заклинания, вы наносите урон огнём. Если вы сотворяете сакральные заклинания, вы наносите духовный урон.</p>"
+  },
+  {
+   "id": "9tXGk4h9Bw3Wcnra",
+   "slug": "helts-spelldance",
+   "name": "Танец заклинаний Хельта",
+   "nameEn": "Helt's Spelldance",
+   "level": 8,
+   "actionType": "action",
+   "actions": 3,
+   "traits": [
+    "bard",
+    "sorcerer",
+    "witch",
+    "wizard"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Эксперт Выступления"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Раник Хельт знает особую технику, позволяющую скрывать свои заклинания во время выступления, и вы научились этой технике. Демонстративно выступая, вы перемещаетесь по полю боя, заставая врагов врасплох и создавая брешь для своего заклинания. Совершите проверку @Check[performance|against:perception]{Выступления} против КС Восприятия всех наблюдателей. Затем совершите @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Перемещение} один или два раза. Во время этого движения вы не провоцируете реакций, которые провоцируются вашим движением у существ, против которых вы преуспели в проверке Выступления.</p><p>Если вы использовали одно \"Перемещение\", вы можете @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{Сотворить заклинание} за 1 или 2 действия; если вы использовали два \"Перемещения\" вы можете \"Сотворить заклинание\" только за 1 действие. Если вы получили критический успех в проверке против существа, оно получает штраф обстоятельства −1 к любому спасброску против любого заклинания, сотворенного в рамках <em>\"Танца заклинания Хельта\"</em>, из-за вашего отвлекающего действия. Все существа, наблюдавшие за вами, становятся временно иммунны к <em>\"Танцу заклинания Хельта\"</em> на 10 минут.</p>"
+  },
+  {
+   "id": "YGBPIpHaOgCsa2qO",
+   "slug": "soulsight-sorcerer",
+   "name": "Духовный взор (Чародей)",
+   "nameEn": "Soulsight (Sorcerer)",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "sorcerer"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Наследие крови, дающее оккультные или сакральные заклинания"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Духовная сущность в вашей крови открыла ваши сенсорные чувства потустороннему миру. Вы получаете духовное чувство, как неточное сенсорное чувство с дальностью 60 футов. Духовное чувство позволяет вам в указанной дальности чувствовать духов существ, включая живых существ, большинство разумной нежити и @Trait[Haunt]{призраков}. Как в случае с вашим слухом и другими неточными чувствами, вам всё ещё надо делать [[/act seek]]{Поиск}, чтобы найти @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Необнаруженное} существо.</p><p>Так как духовное чувство обнаруживает духовную сущность, а не физические тела, оно может обнаруживать духов, проецируемых заклинаниями, такими как @UUID[Compendium.pf2e.spells-srd.Item.0873MWM0qKDDv81O] или одержимости бездушными объектами. Оно не может обнаружить бездушные тела, конструктов или объекты, и, как большинство чувств, оно не проникает сквозь сплошные объекты.</p>"
+  },
+  {
+   "id": "YNk0BekymS3bBvCT",
+   "slug": "ancestral-mage",
+   "name": "Наследственный маг",
+   "nameEn": "Ancestral Mage",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "sorcerer"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Наследственная магия крови"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Магия вашей родословной и наследия крови — одна и та же. Добавьте в ваш репертуар любые врожденные заклинания, которые у вас есть от способности родословной или способности наследия, что позволяет вам колдовать их, используя свои слоты заклинаний.</p>"
+  },
+  {
+   "id": "JQs2O2TTgKWXgJgZ",
+   "slug": "consecrate-spell",
+   "name": "Освящённое заклинание",
+   "nameEn": "Consecrate Spell",
+   "level": 10,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "cleric",
+    "concentrate",
+    "oracle",
+    "sorcerer",
+    "spellshape"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Сакральные заклинания",
+    "Умение сотворять заклинания фокусировки"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы наполняете заклинание силой своей веры, освящая его. Если следующим вашим действием будет @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz], целью которого является одно существо-@Trait[Undead]{нежить}, вы можете потратить Очко Фокусировки, направив силу ваших заклинаний фокусировки в основное заклинание. При этом сотворённое заклинание наносит дополнительный духовный урон или урон жизненностью (на ваш выбор), равный рангу вашего заклинания фокусировки. Как обычно для дополнительного урона, этот дополнительный урон удваивается, если заклинание требует броска атаки и результат броска атаки — критическое попадание, или если заклинание требует спасброска и результат броска спасброска — критический провал.</p>"
+  },
+  {
+   "id": "MgqRwyL8PWyYvoZs",
+   "slug": "energy-fusion",
+   "name": "Энергетическое слияние",
+   "nameEn": "Energy Fusion",
+   "level": 10,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "concentrate",
+    "sorcerer",
+    "spellshape"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы сливаете два заклинания вместе, объединяя их виды энергий. Если вашим следующим действием будет @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz], наносящее энергетический урон, то выберите из своего репертуара заклинание, не являющееся чарами, которое наносит другой тип энергетического урона, и потратьте дополнительный слот того же ранга, что у этого вторичного заклинания.</p><p>Заклинание, которое вы сотворяете, наносит дополнительный урон, равный рангу вторичного слота заклинания. Общий урон заклинания делится поровну между типом энергии заклинания, которое вы сотворяете и типом энергии вторичного заклинания.</p>"
+  },
+  {
+   "id": "DpRMdytpPiCypmkJ",
+   "slug": "greater-bloodline",
+   "name": "Великое наследие крови",
+   "nameEn": "Greater Bloodline",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "sorcerer"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Заклинание наследия крови"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы раскрываете большие тайны своего наследия крови. Вы получаете великое заклинание своего наследия крови.</p>"
+  },
+  {
+   "id": "tXNfWDa6P7bCKrCt",
+   "slug": "overwhelming-energy",
+   "name": "Непреодолимая энергия",
+   "nameEn": "Overwhelming Energy",
+   "level": 10,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "druid",
+    "manipulate",
+    "sorcerer",
+    "spellshape",
+    "wizard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Друид:</strong> С помощью сложных жестов вы взываете к природной мощи вашего заклинания, чтобы преодолеть сопротивление врага.</p><p><strong>Чародей:</strong> Вы меняете свои заклинания, чтобы преодолеть сопротивления.</p><p><strong>Волшебник:</strong> Несколько кругов рун вращаются вокруг вашей руки, когда вы перегружаете ваше заклинание, чтобы преодолеть защиту вашего противника.</p><hr /><p>Если вашим следующим действием будет @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz], то заклинание игнорирует у цели сопротивление урону звуком, кислотой, огнём, холодом или электричеством, равное вашему уровню. Это применяется ко всему наносимому заклинанием урону, включая продолжительный урон, и урон, вызванный длящимися эффектами заклинания, такими как стена, созданная заклинанием @UUID[Compendium.pf2e.spells-srd.Item.IarZrgCeaiUqOuRu]. Иммунитеты существа не затрагиваются.</p>"
+  },
+  {
+   "id": "z2ptq23nNBOeEI7H",
+   "slug": "quickened-casting",
+   "name": "Ускоренное колдовство",
+   "nameEn": "Quickened Casting",
+   "level": 10,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "bard",
+    "concentrate",
+    "necromancer",
+    "oracle",
+    "sorcerer",
+    "spellshape",
+    "witch",
+    "wizard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "day"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в день</p><hr /><p><strong>Бард:</strong> Если вашим следующим действием будет сотворение чар барда или заклинания барда, которое хотя бы на 2 ранга ниже, чем наивысший слот заклинания барда, который вам доступен, снизьте количество действий, необходимых для его сотворения, на 1 (до минимума в 1 действие).</p><p><strong>Ведьма:</strong> Вы ускоряете своё колдовство. Если вашим следующим действием будет сотворение чар ведьмы или заклинания ведьмы, которое хотя бы на 2 ранга ниже, чем наивысший слот заклинания ведьмы, который вам доступен, снизьте количество действий, необходимых для его сотворения, на 1 (до минимума в 1 действие).</p><p><strong>Волшебник:</strong> Напрягая разум, вы сокращаете формулы заклинаний, как только можете, в результате чего получается более короткое, но гораздо более сложное заклинание. Если вашим следующим действием будет сотворение чар волшебника или заклинания волшебника, которое хотя бы на 2 ранга ниже, чем наивысший слот заклинания волшебника, который вам доступен, снизьте количество действий, необходимых для его сотворения, на 1 (до минимума в 1 действие).</p><p><strong>Остальные:</strong> Если вашим следующим действием будет сотворение чар класса или заклинания класса, которое хотя бы на 2 ранга ниже, чем наивысший слот заклинания класса, который вам доступен, снизьте количество действий, необходимых для его сотворения, на 1 (до минимума в 1 действие).</p>"
+  },
+  {
+   "id": "UjYHf7rlWTFJ0v0A",
+   "slug": "signature-spell-expansion",
+   "name": "Расширение коронных заклинаний",
+   "nameEn": "Signature Spell Expansion",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "sorcerer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваша врождённая связь с магией позволяет вам более гибко колдовать больше заклинаний. Вы получаете 2 дополнительных коронных заклинания, каждое из которых должно иметь минимальный ранг 3 или меньше.</p>"
+  },
+  {
+   "id": "va7YMidXZW21oFwA",
+   "slug": "blood-component-substitution",
+   "name": "Кровавая замена компонента",
+   "nameEn": "Blood Component Substitution",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "sorcerer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете обойти нужду в магических словах и жестах, черпая энергию прямо из своей крови, что заставляет вас заметно светиться цветом своей крови и потрескивать магической энергией. Когда вы @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{Сотворяете заклинание}, то можете заменить все словесные, жестовые или материальные компоненты колдовства с помощью кровавого компонента.</p><p>Чтобы использовать кровавый компонент, вы теряете ОЗ, равные удвоенному рангу заклинания, так как расходуется энергия в вашей крови, и вы никаким образом не можете снизить эту потерю ОЗ.</p><p>Как обычно при изменении компонентов, это не имеет эффекта на количество действий, требуемых для сотворения заклинания, и ваша активность \"Сотворение заклинания\" получает признак @Trait[Concentrate]{концентрация}, но не @Trait[Manipulate]{воздействие}. Вы не можете использовать кровавый компонент, для замены любых требуемых частей из \"Стоимости\" заклинания.</p>"
+  },
+  {
+   "id": "WkHZbd79yfn15xod",
+   "slug": "blood-sovereignty",
+   "name": "Господство крови",
+   "nameEn": "Blood Sovereignty",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "sorcerer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы мастерски владеете магией крови. Когда вы получили бы преимущество эффекта магии крови, вы можете потратить ОЗ в количестве, равном удвоенному рангу заклинания, так как вы вытягиваете энергию своей крови. Это не тратит дополнительных действий, и в результате вы получаете преимущества двух разных эффектов магии крови, которые вы знаете. Эти два эффекта могут иметь разные цели.</p>"
+  },
+  {
+   "id": "zSTPB1FFWMfA1JPi",
+   "slug": "bloodline-focus",
+   "name": "Фокусировка наследия крови",
+   "nameEn": "Bloodline Focus",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "sorcerer"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Заклинание наследия крови"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Прислушиваясь к биению своего сердца, вы быстрее восстанавливаете концентрацию. Каждый раз, когда вы @UUID[Compendium.pf2e.actionspf2e.Item.OSefkMgojBLqmRDh]{Фокусируетесь}, вы полностью восстанавливаете Запас Фокусировки.</p>"
+  },
+  {
+   "id": "O1qdoz5N3G4yvHcH",
+   "slug": "greater-physical-evolution",
+   "name": "Отличная физическая эволюция",
+   "nameEn": "Greater Physical Evolution",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "sorcerer"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Арканная эволюция или Природная эволюция"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы с лёгкостью меняете форму. Раз в день, вы можете использовать слот заклинания чародея, чтобы сотворить любое обычное заклинание полиморфа боевой формы, рангом слота заклинания, как если бы это было коронное заклинание вашего репертуара. Вы можете использовать дополнительный слот заклинания от @UUID[Compendium.pf2e.feats-srd.Item.K3TasgeZLJQ84qtZ]{Природной эволюции} вместо слота заклинаний чародея.</p>"
+  },
+  {
+   "id": "gVLICIDQMvWN5D89",
+   "slug": "greater-spiritual-evolution",
+   "name": "Отличная духовная эволюция",
+   "nameEn": "Greater Spiritual Evolution",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "sorcerer"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Оккультная эволюция или Сакральная эволюция"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваша магическая кровь позволяет вашим заклинаниям быть полностью эффективными против бестелесных существ. Ваши заклинания имеют эффекты руны свойства @UUID[Compendium.pf2e.equipment-srd.Item.JQdwHECogcTzdd8R]{Призрачное касание}. Ими можно целиться и воздействовать на существ проецирующих свое сознание (как при помощи @UUID[Compendium.pf2e.spells-srd.Item.0873MWM0qKDDv81O]) или использующих одержимость на другое существо, даже если их тело где-то в другом месте, однако вы должны знать об одержимости или проекции и решить так сделать. Ваши заклинания могут воздействовать на существ на Эфирном Плане, однако это не дает вам умение обнаруживать их.</p>"
+  },
+  {
+   "id": "AXy4A7zTYk1JAiOV",
+   "slug": "magic-sense",
+   "name": "Ощущение магии",
+   "nameEn": "Magic Sense",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "detection",
+    "oracle",
+    "sorcerer",
+    "wizard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>У вас буквально есть шестое чувство на магию в вашем окружении. Вы можете ощущать присутствие магических аур, как если бы вы постоянно использовали @UUID[Compendium.pf2e.spells-srd.Item.gpzpAAAJ1Lza2JVl] 1-го ранга. Это обнаруживает магию только в вашем поле зрения. Когда вы @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Ищете}, то получаете преимущества <em>обнаружения магии</em> 3-го ранга для того, что вы видите (в дополнение к обычным преимуществам \"Поиска\"). Вы можете отключить или включить это чувство свободным действием (@Glyph[Free]) в начале или конце своего хода.</p><hr /><p><strong>Особенность:</strong> Эта способность обладает признаком, соответствующим обычаю сотворяемых вами заклинаний (@Trait[Arcane]{аркана}, @Trait[Occult]{оккультный}, @Trait[Primal]{природный}, @Trait[Divine]{сакральный}).</p>"
+  },
+  {
+   "id": "vFa9crHKkNkPUjFl",
+   "slug": "shared-sight",
+   "name": "Общий взор",
+   "nameEn": "Shared Sight",
+   "level": 12,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "bard",
+    "concentrate",
+    "sorcerer",
+    "spellshape"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Духовный взор"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы передаёте мистическое видение, дарованное вам вашей музой, своим союзникам. Если следующим вашим действием будет @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz], не являющегося чарами и воздействующего на одного или нескольких ваших союзников, все затронутые союзники получат ваш @UUID[Compendium.pf2e.feats-srd.Item.DYc108IqRBP9N9W6]{Духовный взор} на 1 минуту.</p>"
+  },
+  {
+   "id": "AmKUbCrBUImXNP0Z",
+   "slug": "terraforming-trickery",
+   "name": "Хитрость терраформирования",
+   "nameEn": "Terraforming Trickery",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "concentrate",
+    "earth",
+    "sorcerer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы умеете использовать преобразующие аспекты своей магии крови, чтобы изменять окружающее пространство. Вы изучаете следующий эффект магии крови.</p><p><strong>Магия крови—Хитрость терраформирования:</strong> Либо все пространства рядом с вами становятся @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#mestnostь]{Сложной местностью}, либо все пространства рядом с вами перестают быть сложной местностью. Это не влияет на особо сложную местность, и не убирает эффекты наносящие урон от @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#mestnostь]{Опасной местности}.</p>"
+  },
+  {
+   "id": "VyErxNnOtzm9Vvkv",
+   "slug": "blood-ascendancy",
+   "name": "Возвышение крови",
+   "nameEn": "Blood Ascendancy",
+   "level": 14,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "sorcerer"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Восстание крови"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Когда вы получите преимущество эффекта магии крови от <em>\"Восстания крови\"</em>, вы можете получить преимущества от двух известных вам эффектов магии крови. Эти эффекты используют правила, приведённые в <em>\"Восстании крови\"</em>, и каждый эффект может иметь разную цель.</p>"
+  },
+  {
+   "id": "d8yggbcJsKKyHip7",
+   "slug": "consume-spell",
+   "name": "Поглощение заклинания",
+   "nameEn": "Consume Spell",
+   "level": 14,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "sorcerer"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Контрзаклинание"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Когда вы успешно используете @UUID[Compendium.pf2e.feats-srd.Item.deoHKUzpzT7iwWhL]{Контрзаклинание} против заклинания, обычай которого соответствует вашему наследию крови, то вы его поглощаете, пополняя себя его энергией. Когда вы это делаете, то питаетесь как если бы съели пищу и восстанавливаете ОЗ, равное удвоенному рангу нейтрализованного заклинания.</p>"
+  },
+  {
+   "id": "bjNeSAldeTzRcEaQ",
+   "slug": "interweave-dispel",
+   "name": "Вплетённое рассеивание заклинаний",
+   "nameEn": "Interweave Dispel",
+   "level": 14,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "sorcerer",
+    "spellshape"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "В вашем репертуаре есть Рассеять магию"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы вплетаете в заклинание энергию, разрушающую магию. Если вашим следующим действием будет \"Сотворение заклинания\" с одиночной целью против врага, и вы либо попадаете по врагу атакой заклинанием, либо враг проваливает свой спасбросок, то вы можете сотворить @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG] на этого врага свободным действием (@Glyph[Free]), как обычно тратя слот заклинания и целясь в один эффект заклинания, действующий на врага.</p>"
+  },
+  {
+   "id": "k42ntHdg70ZMEKrs",
+   "slug": "purifying-breeze",
+   "name": "Очищающий бриз",
+   "nameEn": "Purifying Breeze",
+   "level": 14,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "cleric",
+    "oracle",
+    "sorcerer"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Сакральные заклинания"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вашим последним действием было сотворение заклинания с признаком @Trait[Healing]{исцеление}, не являющегося чарами.</p><hr /><p>Вы наделяете божественной природой своей магии окружающий вас воздух, очищая его от токсинов. Совершите проверку @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.E4Q7EiSG18sIvFwg]{Противодействия} каждому эффекту @Trait[Disease]{болезни} или @Trait[Poison]{яда}, передающихся по воздуху, в @Template[emanation|distance:15]{15-футовой эманации} вокруг вас. Независимо от успеха или провала, до начала вашего следующего хода все существа, находящиеся в очищенной области, получают бонус состояния +1 к спасброскам Стойкости.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.7MQLLkQACZt8cspt]</p>"
+  },
+  {
+   "id": "Qy25HbkFgoUn4Vb3",
+   "slug": "reflect-harm",
+   "name": "Отражение вреда",
+   "nameEn": "Reflect Harm",
+   "level": 14,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "sorcerer"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете окутать свою магию подобно плащу, который карает тех, кто осмелится наложить на вас заклинания, аналогичной участью. Вы изучаете следующий эффект магии крови.</p><p><strong>Магия крови—Отражение вреда:</strong> Ваша кровь гарантирует, что те, кто вредит вам с помощью магии, пострадают в ответ. Первый раз, когда вы получаете урон от заклинания перед началом своего следующего хода, совершите бросок атаки заклинанием против существа, сотворившего спровоцировавшее заклинание. При попадании оно получает такое же количество урона того же типа, который получили вы. При критическом попадании существо получает двойной урон.</p>"
+  },
+  {
+   "id": "k72W0qMXsX5ekJTF",
+   "slug": "reflect-spell",
+   "name": "Отражение заклинания",
+   "nameEn": "Reflect Spell",
+   "level": 14,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "sorcerer",
+    "witch",
+    "wizard"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Контрзаклинание"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Когда вы успешно используете @UUID[Compendium.pf2e.feats-srd.Item.deoHKUzpzT7iwWhL]{Контрзаклинание}, чтобы @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.E4Q7EiSG18sIvFwg]{Противодействовать} заклинанию, которое действует на существ или область, вы можете обратить эффект этого заклинания на изначального заклинателя. Будучи отражённым, заклинание действует только на изначального колдуна, даже если это заклинание, действующее на область или более чем на 1 существо. Изначальный заклинатель, как обычно, может совершить спасбросок и использовать другие защиты против отражённого заклинания.</p>"
+  },
+  {
+   "id": "DT1O80hPD7MX6oWp",
+   "slug": "spell-shroud",
+   "name": "Магическая пелена",
+   "nameEn": "Spell Shroud",
+   "level": 14,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "concentrate",
+    "sorcerer",
+    "spellshape"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваше заклинание окутывает вас клубящимся облаком. Если вашим следующим действием будет @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz], целью которого являетесь вы, то вы окружаете себя @Template[emanation|distance:15]{15-футовой эманацией} плотного магического тумана, который длится до начала вашего следующего хода. Все существа в облаке становятся @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Скрыты}, а все существа вне облака @Condition[Concealed]{скрыты} для существ внутри него.</p>"
+  },
+  {
+   "id": "rgs6OZJYCgi5At8J",
+   "slug": "effortless-concentration",
+   "name": "Непринуждённая концентрация",
+   "nameEn": "Effortless Concentration",
+   "level": 16,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "bard",
+    "druid",
+    "necromancer",
+    "sorcerer",
+    "summoner",
+    "witch",
+    "wizard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Начинается ваш ход.</p><hr /><p>Вы можете поддерживать заклинание, едва подумав об этом. Вы мгновенно получаете эффекты действия @UUID[Compendium.pf2e.actionspf2e.Item.3f5DMFu8fPiqHpRg]{Поддержание}, что позволяет вам продлить длительность одного из ваших активных заклинаний класса.</p>"
+  },
+  {
+   "id": "8HYfYT4fHtxXP199",
+   "slug": "greater-mental-evolution",
+   "name": "Отличная ментальная эволюция",
+   "nameEn": "Greater Mental Evolution",
+   "level": 16,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "sorcerer"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Арканная эволюция или Оккультная эволюция"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Глубина связи вашего наследия крови с ментальной сущностью значительно расширяет ваш репертуар заклинаний. Добавьте в свой репертуар 1 заклинание на каждом ранге заклинаний, которые вы можете колдовать.</p>"
+  },
+  {
+   "id": "ND3nKsXCDBShUgYc",
+   "slug": "greater-vital-evolution",
+   "name": "Отличная жизненная эволюция",
+   "nameEn": "Greater Vital Evolution",
+   "level": 16,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "sorcerer"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Природная эволюция или Сакральная эволюция"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Жизненная сила пронизывает вас, как источник энергии. Дважды в день, вы можете сотворять заклинание после того как закончились слоты заклинаний подходящего ранга; два заклинания, которые вы колдуете с помощью этой способности, должны быть разного ранга заклинаний.</p>"
+  },
+  {
+   "id": "DSmYJvCHMvZCP0aD",
+   "slug": "scintillating-spell",
+   "name": "Сверкающее заклинание",
+   "nameEn": "Scintillating Spell",
+   "level": 16,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "concentrate",
+    "light",
+    "sorcerer",
+    "spellshape",
+    "wizard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваши заклинания становятся ярким проявлением света и цвета. Если вашим следующим действием будет @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz] у которого нет признака @Trait[Darkness]{тьма}, нет продолжительности, и которое требует от существ совершить спасбросок Рефлекса, то в дополнение к своим другим эффектам, заклинание взрывается брызгами мерцающих огней. Каждое существо, провалившее свой спасбросок Рефлекса против заклинания, получает состояние @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Ослеплен} на 1 раунд, а те, кто критически провалили — @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Слепоту} на 1 раунд.</p>"
+  },
+  {
+   "id": "NvEYf0jIETEu2LtP",
+   "slug": "echoing-spell",
+   "name": "Эхо заклинания",
+   "nameEn": "Echoing Spell",
+   "level": 18,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "concentrate",
+    "sorcerer",
+    "spellshape"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы рассчитываете компоненты своего заклинания с высокой точностью, создавая резонанс, который дублирует эффекты заклинания. Если вашим следующим действием будет @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz] 4-го ранга или ниже, у которого нет продолжительности, то энергия заклинания отражается и отдаётся эхом. Вы можете \"Сотворить\" это заклинание второй раз до конца своего следующего хода, не тратя слот.</p>"
+  },
+  {
+   "id": "doD3jZylVXZ0oHWO",
+   "slug": "greater-crossblooded-evolution",
+   "name": "Отличная межкровная эволюция",
+   "nameEn": "Greater Crossblooded Evolution",
+   "level": 18,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "sorcerer"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Межкровная эволюция"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваше наследие крови чрезвычайно сложное. Выберите вплоть до трёх заклинаний чародейского дара вашего второго наследия крови. Вы добавляете эти заклинания в свой репертуар заклинаний, усиленные до наибольшего ранга заклинаний, который вы можете сотворять, или до наибольшего ранга, до которого их можно усилить, который меньше наибольшего ранга заклинаний, которые вы можете сотворять. Вы сотворяете эти заклинания обычаем своего основного наследия крови.</p>"
+  },
+  {
+   "id": "AmfO4FHmfFr0oNi9",
+   "slug": "bloodline-conduit",
+   "name": "Проводник наследия",
+   "nameEn": "Bloodline Conduit",
+   "level": 20,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "sorcerer",
+    "spellshape"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "PT1M"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в минуту</p><hr /><p>Ваша врождённая магическая сущность позволяет перенаправлять окружающие энергии на подпитку своих заклинаний. Если вашим следующим действием будет @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz] 5-го ранга или ниже, которое не имеет продолжительности, то вы не тратите слот заклинания когда колдуете его.</p>"
+  },
+  {
+   "id": "GIKySPq1n7xUmICw",
+   "slug": "bloodline-metamorphosis",
+   "name": "Метаморфоза наследия крови",
+   "nameEn": "Bloodline Metamorphosis",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "sorcerer"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы научились манипулировать врождённой силой своего наследия крови и приспосабливать её к своим нуждам. Во время ежедневных приготовлений вы можете поменять одно заклинание 9-го ранга или ниже на другое заклинание того же ранга. Вы не можете поменять заклинания, дарованные именно вашим наследием крови.</p>"
+  },
+  {
+   "id": "N1ajKcWRo3O0oMQg",
+   "slug": "bloodline-mutation",
+   "name": "Мутация наследия крови",
+   "nameEn": "Bloodline Mutation",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "sorcerer"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Наследие на основе определённого вида существа"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы навсегда мутируете, чтобы стать больше похожим на существ своего наследия. Вы получаете соответствующий признак или признаки для этого вида существ (@Trait[Aberration]{аберрация} для аберрации, @Trait[Angel]{ангел} и @Trait[Celestial]{небожитель} для ангельского, @Trait[Demon]{демон} и @Trait[Fiend]{бес} для демонического, и т.д.). Вы получаете @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.q2chuQ4Am5puc9Cc#sumerechnoe-zrenie]{Сумеречное зрение} или @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.q2chuQ4Am5puc9Cc#nochnoe-zrenie-i-silьnoe-nochnoe-zrenie]{Ночное зрение}, если оно есть у существ с этими признаками. Выберите одно из следующего:</p><ul><li>Если у существ, связанных с вашим наследием, есть возможность @UUID[Compendium.pf2e.actionspf2e.Item.cS9nfDRGD83bNU1p]{Летать}, вы получаете Скорость полёта, равную своей наземной Скорости.</li><li>Если существа, связанные с вашим наследием, водные или земноводные, то вы становитесь амфибией, способной одинаково хорошо дышать в воде и в воздухе, и получаете Скорость плавания, равную своей наземной Скорости.</li><li>Если у существ, связанных с вашим наследием, есть сопротивление или иммунитет к урону звуком, кислотой, огнём, пустотой, холодом или электричеством, выберите тип энергии, к которому у вашего наследия крови есть сопротивление или иммунитет, и получите сопротивление 20 против этого типа энергии.</li></ul>"
+  },
+  {
+   "id": "6SEDoht4dXEJE5SW",
+   "slug": "bloodline-perfection",
+   "name": "Наследственное совершенство",
+   "nameEn": "Bloodline Perfection",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "sorcerer"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Совершенный наследник"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы управляете абсолютной мощью вашего наследия крови и магического обычая. Вы получаете дополнительный слот заклинания 10-го ранга.</p>"
+  },
+  {
+   "id": "9Slu8lSOYnDtKsIb",
+   "slug": "ruby-resurrection",
+   "name": "Рубиновое воскрешение",
+   "nameEn": "Ruby Resurrection",
+   "level": 20,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "healing",
+    "sorcerer"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "day"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в день</p><p><strong>Триггер:</strong> Ваши ОЗ будут снижены до 0.</p><hr /><p>В порыве пламени вы восстанавливаете здоровье, словно феникс, восставший из пепла. Измените текущее количество ОЗ на 30 и сотворите @UUID[Compendium.pf2e.spells-srd.Item.sxQZ6yqTn0czJxVd] с центром на себе. Этот <em>огненный шар</em> не действует на вас. Ваши волосы становятся ярко-красными на 1 час.</p><p>Если вы не использовали <em>\"Рубиновое воскрешение\"</em> и умерли, вы остаётесь в инициативе, и <em>\"Рубиновое воскрешение\"</em> срабатывает автоматически в начале вашего следующего хода, возвращая вас к жизни с 0 ОЗ, прежде чем начнутся его обычные эффекты. Это происходит только в том случае, если есть остатки для воскрешения; например, если вы были убиты @UUID[Compendium.pf2e.spells-srd.Item.r7ihOgKv19eJQnik]{Дезинтеграцией}, вы не вернётесь.</p><p><strong>Особенность:</strong> Эта способность имеет признак, соответствующий обычаю сотворяемых вами заклинания.</p>"
+  },
+  {
+   "id": "kKZ4gnT7okaWS6tB",
+   "slug": "spellshape-mastery",
+   "name": "Мастерство формы заклинаний",
+   "nameEn": "Spellshape Mastery",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "sorcerer",
+    "wizard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Изменение заклинаний не занимает больше времени, чем их обычное сотворение. Вы можете использовать одиночные действия @Trait[Spellshape]{формы заклинания} как свободные действия (@Glyph[Free]).</p>"
+  },
+  {
+   "id": "UlCbjWWVEmfvaf5a",
+   "slug": "tenacious-blood-magic",
+   "name": "Упорная магия крови",
+   "nameEn": "Tenacious Blood Magic",
+   "level": 20,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "sorcerer"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "PT1M"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в минуту</p><p><strong>Триггер:</strong> Вы накладываете эффект своей магии крови, который длится хотя бы 1 раунд.</p><hr /><p>Вы научились более основательно вкладывать магию, наблюдая за трудами Ародена. Спровоцировавший эффект магии крови длится 1 минуту вместо 1 раунда.</p>"
+  }
+ ]
+}

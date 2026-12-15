@@ -1,0 +1,2588 @@
+{
+ "source": "https://roll34.bayracraft.co.in",
+ "system": "8.7.2",
+ "babele": "2.9.1",
+ "pack": "pf2e.feats-srd",
+ "className": "druid",
+ "fetchedAt": "2026-12-15T17:14:17.471Z",
+ "traitNames": {
+  "druid": "Druid",
+  "alchemist": "Alchemist",
+  "archetype": "Archetype",
+  "wizard": "Wizard",
+  "barbarian": "Barbarian",
+  "emotion": "Emotion",
+  "fear": "Fear",
+  "mental": "Mental",
+  "rage": "Rage",
+  "visual": "Visual",
+  "fire": "Fire",
+  "concentrate": "Concentrate",
+  "spellshape": "Spellshape",
+  "focus": "Focus",
+  "ranger": "Ranger",
+  "manipulate": "Manipulate",
+  "bard": "Bard",
+  "cleric": "Cleric",
+  "oracle": "Oracle",
+  "sorcerer": "Sorcerer",
+  "witch": "Witch",
+  "exploration": "Exploration",
+  "move": "Move",
+  "champion": "Champion",
+  "commander": "Commander",
+  "primal": "Primal",
+  "animist": "Animist",
+  "magus": "Magus",
+  "thaumaturge": "Thaumaturge",
+  "auditory": "Auditory",
+  "curse": "Curse",
+  "linguistic": "Linguistic",
+  "earth": "Earth",
+  "water": "Water",
+  "cold": "Cold",
+  "healing": "Healing",
+  "vitality": "Vitality",
+  "morph": "Morph",
+  "stance": "Stance",
+  "necromancer": "Necromancer",
+  "summoner": "Summoner",
+  "psychic": "Psychic",
+  "sonic": "Sonic"
+ },
+ "links": {
+  "Compendium.pf2e.spells-srd.Item.lpT6LotUaQPfinjj": "Призыв элементаля",
+  "Compendium.pf2e.feats-srd.Item.54JzsYCx3uoj7Wlz": "Чудовищное обличье",
+  "Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz": "Сотворение заклинания",
+  "Compendium.pf2e.spells-srd.Item.XYhU3Wi94n1RKxTa": "Владыка бури",
+  "Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731": "Толкнуть",
+  "Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP": "Опрокинуть",
+  "Compendium.pf2e.spells-srd.Item.8RWfKConLYFZpQ9X": "Дикое обличье",
+  "Compendium.pf2e.spells-srd.Item.NzXpEzcZAjuDTZjK": "Воздушная форма",
+  "Compendium.pf2e.spells-srd.Item.5c692cCcTDXjSEzk": "Форма дракона",
+  "Compendium.pf2e.spells-srd.Item.1K6AYGisvo9gqdhs": "Форма элементаля",
+  "Compendium.pf2e.spells-srd.Item.zCcfPS4y5SrZzU2x": "Растительная форма",
+  "Compendium.pf2e.spells-srd.Item.8AMvNVOUEtxBCDvJ": "Чудовищная форма",
+  "Compendium.pf2e.feats-srd.Item.wNHUryoRzlfDCFAd": "Парящее обличье",
+  "Compendium.pf2e.spells-srd.Item.H481wmQUtEUhxHzi": "Грибной выдох",
+  "Compendium.pf2e.familiar-abilities.Item.lLWkoGiNLNIEm5Sp": "Растение",
+  "Compendium.pf2e.familiar-abilities.Item.jew52aXGdNyR4N5B": "Гриб",
+  "Compendium.pf2e.spells-srd.Item.i35dpZFI7jZcRoBo": "Иллюзорная маскировка",
+  "Compendium.pf2e.spells-srd.Item.Ucf8eynbZMfUucjE": "Иллюзорная сцена",
+  "Compendium.pf2e.spells-srd.Item.2oH5IufzdESuYxat": "Иллюзорный объект",
+  "Compendium.pf2e.spells-srd.Item.FhOaQDTSnsY7tiam": "Переписать память",
+  "Compendium.pf2e.feat-effects.Item.5PIaLkys5ZqP2BUv": "Эффект: Природная эгида",
+  "Compendium.pf2e.feat-effects.Item.AggnVD5loQHLb7zj": "Эффект: Поднять менхир",
+  "Compendium.pf2e.actionspf2e.Item.wnZhAUiYcs2mv8sZ": "Первобытный вой",
+  "Compendium.pf2e.actionspf2e.Item.QNAVeNKtHA0EUw4X": "Финт",
+  "Compendium.pf2e.feats-srd.Item.sIeuPW0j39fTZm08": "Скрыть заклинание",
+  "Compendium.pf2e.spells-srd.Item.Z3kJty995FkrsZRb": "Возгорание",
+  "Compendium.pf2e.spells-srd.Item.ECApRjIIxD0JogOa": "Каменная пика",
+  "Compendium.pf2e.spells-srd.Item.v4QHuVOhFD1JMAqu": "Мощный вдох",
+  "Compendium.pf2e.spells-srd.Item.E80SrXuBdZViPGiH": "Распыляющий каскад",
+  "Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D": "Бегство",
+  "Compendium.pf2e.spells-srd.Item.ho1jSoYKrHUNnM90": "Внезапная буря",
+  "Compendium.pf2e.spells-srd.Item.YWrfKetOqDwVFut7": "Дубовая устойчивость",
+  "Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9": "Вырваться",
+  "Compendium.pf2e.spells-srd.Item.kwlKUxEuT8T15YW6": "Природный призыв",
+  "Compendium.pf2e.spells-srd.Item.gSFg9zKwgcNZLMEs": "Штормовой полет",
+  "Compendium.pf2e.spells-srd.Item.KhM8MhoUgoUjBMIz": "Форма динозавра",
+  "Compendium.pf2e.feats-srd.Item.VaIHQzOE5ibmbtqU": "Дикое обличие",
+  "Compendium.pf2e.bestiary-ability-glossary-srd.Item.uJSseLa57HZYSMUu": "Проглотить целиком",
+  "Compendium.pf2e.classfeatures.Item.SNZ46g3u7U6x0XJj": "Улучшенная связь с фамильяром",
+  "Compendium.pf2e.spells-srd.Item.XI6Lzd2B5pernkPd": "Форма насекомого",
+  "Compendium.pf2e.spells-srd.Item.gfPjmG6Fe6D3MFjl": "Форма вредителя",
+  "Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF": "Деморализовать",
+  "Compendium.pf2e.spells-srd.Item.z0ffligcrkVtKZd6": "Тюрьма живой изгороди",
+  "Compendium.pf2e.actionspf2e.Item.tfa4Sh7wcxCEqL29": "Повторять за экспертом",
+  "Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8": "Блок щитом",
+  "Compendium.pf2e.spells-srd.Item.4YnON9JHYqtLzccu": "Призыв животного",
+  "Compendium.pf2e.spells-srd.Item.jSRAyd57kd4WZ4yE": "Призыв растения или гриба",
+  "Compendium.pf2e.feat-effects.Item.8HGz3rQCHNgdAqFC": "Эффект: Потоковое заклинание",
+  "Compendium.pf2e.familiar-abilities.Item.LUBS9csNNgRTui4p": "Цепляющиеся усики",
+  "Compendium.pf2e.familiar-abilities.Item.43xB5UnexISlfRa5": "Очистка воздуха",
+  "Compendium.pf2e.familiar-abilities.Item.SKIS1xexaOvrecdV": "Зеленый взрыв",
+  "Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs": "Исцеление",
+  "Compendium.pf2e.spells-srd.Item.2qGqa33E4GPUCbMV": "Форма гуманоида",
+  "Compendium.pf2e.spells-srd.Item.qsNeG9KZpODSACMq": "Предвидение",
+  "Compendium.pf2e.spells-srd.Item.ZXwxs5tRjEGrjAJT": "Воплощение природы",
+  "Compendium.pf2e.feats-srd.Item.I9rSWQyueWHQyNxe": "Растительное обличье",
+  "Compendium.pf2e.actionspf2e.Item.pn557VVMaNJyq0jX": "Истинный оборотень",
+  "Compendium.pf2e.feat-effects.Item.kzSjzK72CQ67wfBH": "Эффект: Маска защитного духа",
+  "Compendium.pf2e.adventure-specific-actions.Item.KIU5eDZP9VyQIfas": "Запрет защитника",
+  "Compendium.pf2e.feats-srd.Item.9onf3uGvZRnNLPR6": "Исследователь орденов",
+  "Compendium.pf2e.actionspf2e.Item.JAka1VWMPGOm5JpR": "Зеленый отдых",
+  "Compendium.pf2e.spells-srd.Item.qqQYrXaRJXr7uc4i": "Наивысший компаньон",
+  "Compendium.pf2e.feats-srd.Item.NMbOfl885pn0Yzu9": "Подготовить стихийное лекарство",
+  "Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F": "Взаимодействовать",
+  "Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa": "Спрятаться",
+  "Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4": "Красться",
+  "Compendium.pf2e.spells-srd.Item.IarZrgCeaiUqOuRu": "Огненная стена",
+  "Compendium.pf2e.spells-srd.Item.oGV6YdpZLIG4G4gH": "Прокалывающий шиповник",
+  "Compendium.pf2e.feats-srd.Item.OWedlrKGsVZVkSnT": "Насекомое обличье",
+  "Compendium.pf2e.feats-srd.Item.Le30algCdKIsxmeK": "Свирепое обличье",
+  "Compendium.pf2e.feats-srd.Item.85V3vdew0gykEtmu": "Исцеляющее превращение",
+  "Compendium.pf2e.feats-srd.Item.RsluSLtSWq1vN8Hc": "Управление формой",
+  "Compendium.pf2e.actionspf2e.Item.Q5iIYCFdqJFM31GW": "Выучить заклинание",
+  "Compendium.pf2e.feats-srd.Item.cg816q76S5otM7yD": "Эмпатия животных",
+  "Compendium.pf2e.feats-srd.Item.ahyQpMVDIqhvXkQ4": "Эмпатия растений",
+  "Compendium.pf2e.actionspf2e.Item.OSefkMgojBLqmRDh": "Сфокусироваться",
+  "Compendium.pf2e.classfeatures.Item.acqqlYmti8D9QJi0": "Орден бури",
+  "Compendium.pf2e.classfeatures.Item.FuUXyv2yBs7zRgqT": "Орден волны",
+  "Compendium.pf2e.classfeatures.Item.v0EjtiwdeMj8ykI0": "Орден дикости",
+  "Compendium.pf2e.classfeatures.Item.POBvoXifa9HaejAg": "Орден животных",
+  "Compendium.pf2e.classfeatures.Item.fKTewWlYgFuhl4KA": "Орден камня",
+  "Compendium.pf2e.classfeatures.Item.u4nlOzPj2WHkIj9l": "Орден листвы",
+  "Compendium.pf2e.classfeatures.Item.NdeFvIXdHwKYLiUj": "Орден пламени",
+  "Compendium.pf2e.feats-srd.Item.f2Pl5dWEL9ZvEyI1": "Зверь-компаньон",
+  "Compendium.pf2e.spells-srd.Item.Zmh4ynfnCtwKeAYl": "Исцеление животного",
+  "Compendium.pf2e.feats-srd.Item.7y1BCJLrdk9mKXlc": "Фамильяр леший",
+  "Compendium.pf2e.spells-srd.Item.vQuwLqtFFYt0K15N": "Рог изобилия",
+  "Compendium.pf2e.feats-srd.Item.yOloZIGkulrrPYG4": "Огненное легкое",
+  "Compendium.pf2e.spells-srd.Item.jks2h5pMsm8pCi8e": "Дикое пламя",
+  "Compendium.pf2e.spells-srd.Item.xCfOskoogDf9LBlD": "Грибная грядка",
+  "Compendium.pf2e.feats-srd.Item.QEOe9AhQzdqIx1ei": "Устойчивый камень",
+  "Compendium.pf2e.spells-srd.Item.AiWtiVmyasyL42J8": "Сокрушающая земля",
+  "Compendium.pf2e.feats-srd.Item.UpEjRfQkCJCruAfb": "Бурерожденный",
+  "Compendium.pf2e.spells-srd.Item.0xR9vrt6uDFl0Umo": "Дикая трансформация",
+  "Compendium.pf2e.feats-srd.Item.kS4wxSKrZxcOvSNK": "Береговой шаг",
+  "Compendium.pf2e.spells-srd.Item.zTN6zuruDUKOea6h": "Поднимающийся прибой"
+ },
+ "rolls": {
+  "@Damage[1d6[piercing]]": "1d6 колющего урона",
+  "@Damage[2d6[piercing]]": "2d6 колющего урона",
+  "@Damage[3d6[piercing]]": "3d6 колющего урона",
+  "@Damage[1d6[bleed]]": "1d6 продолжительного урона кровотечением"
+ },
+ "features": {
+  "Druid Spellcasting": {
+   "id": "b8pnRxGuNzG0buuh",
+   "pack": "pf2e.classfeatures",
+   "name": "Колдовство друида",
+   "description": "<p>Сила природы течет через вас. Вы можете сотворять природные заклинания, используя активность @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]. Как друид, ваши заклинания могут быть связаны с окружающей средой или древними обетами; ваши руки могут колыхаться как ивы, или изгибаться в форме когтей, когда вы жестами направляете свою магию.</p><p>На 1-м уровне, вы можете каждое утро подготавливать 2 заклинания 1-го ранга и 5 чар, из числа обычных заклинаний природного списка, или из числа других природных заклинаний к которым вы получаете доступ и изучаете с помощью @UUID[Compendium.pf2e.actionspf2e.Item.Q5iIYCFdqJFM31GW]. Подготовленные заклинания остаются доступными пока вы не используете их или пока вы снова не подготовите заклинания. Количество заклинаний, которые вы можете подготовить, называется слотами заклинаний.</p><p>По мере того, как вы повышаетесь в уровне как друид, увеличивается количество заклинаний, которые вы можете подготовить каждый день, как и наивысший ранг заклинаний, которые вы можете сотворять, как показано в @UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.8ElntNAGahQka70r#tablica-zaklinanij-druida-v-denь]{Таблице заклинаний друида в день}.</p><p>Чтобы узнать насколько ваши заклинания эффективны, некоторые из них требуют совершить атаку заклинанием, или заставить вашего врага совершать бросок против вашего КС заклинаний (обычно совершая спасбросок). Так как ваш ключевой атрибут — Мудрость, атаки заклинаниями и КС заклинаний используют модификатор Мудрости.</p><h2>Усиление заклинаний:</h2><p>Когда вы получаете слоты заклинаний 2-го ранга и выше, то можете заполнить их усиленными версиями заклинаний низкого ранга. Это увеличивает ранг заклинания, усиливая его, чтобы он соответствовал рангу слота. Многие заклинания имеют определенные улучшения, когда усиливаются до определенного ранга.</p><h2>Чары</h2><p>Чары это особый вид заклинаний, которые не используют слоты. Вы можете сотворять чары по желанию, сколько угодно раз в день. Чары автоматически усиливаются до половины вашего уровня, округленного до большего целого, что обычно равняется самому высокому имеющемуся рангу слота заклинания друида. Например, как у друида 1-го уровня, ваши чары имеют 1-й ранг, а как друид 5-го уровня, вы обладаете чарами 3-го ранга.</p>"
+  },
+  "Wildsong": {
+   "id": "RiAGlnnp4S21BAG3",
+   "pack": "pf2e.classfeatures",
+   "name": "Дикопеснь",
+   "description": "<p>Вы знаете дикопеснь, секретный язык известный только орденам друидов, в дополнение к любым языкам, которые вы знаете по своей родословной. Дикопеснь - мелодичный и тональный язык, больше похожий на зов животных, чем на разговорный язык, а его алфавит состоит из фракталов и спиралей, как расположение камер ракушек, кристаллов, снежинок или веточек папоротника. Обучение посторонних дикопесне - анафема.</p>"
+  },
+  "Voice of Nature": {
+   "id": "d5BFFHXFJYKs5LXr",
+   "pack": "pf2e.classfeatures",
+   "name": "Голос природы",
+   "description": "<p>Вы получаете на выбор способность друида @UUID[Compendium.pf2e.feats-srd.Item.cg816q76S5otM7yD] или @UUID[Compendium.pf2e.feats-srd.Item.ahyQpMVDIqhvXkQ4].</p>"
+  },
+  "Shield Block": {
+   "id": "eZNCckLzbH3GyncH",
+   "pack": "pf2e.classfeatures",
+   "name": "Блок щитом",
+   "description": "<p>Вы получаете общую способность @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8], это реакция для уменьшения урона с помощью щита.</p>"
+  },
+  "Wild Willpower": {
+   "id": "yqaRnXFjRnFWsWvY",
+   "pack": "pf2e.classfeatures",
+   "name": "Дикая сила воли",
+   "description": "<p>Ваша первобытная воля, подобно воле величайшего зверя, не поддаётся укрощению. Ваше мастерство спасбросков Воли улучшается до мастера. Когда при спасброске Воли вы получаете успех, результат считается критическим успехом.</p>"
+  },
+  "Druidic Order": {
+   "id": "8STJEFVJISujgpMR",
+   "pack": "pf2e.classfeatures",
+   "name": "Орден друидов",
+   "description": "<p>Став друидом, вы объединяетесь с орденом, который предоставляет вам классовую способность, заклинание ордена (см. далее) и обучает дополнительному навыку, связанному с вашим орденом. Хотя вы всегда будете членом вашего первоначального ордена, друиду дозволено учиться у других орденов в поисках большего понимания природного мира, и игровые персонажи-друиды вполне вероятно могут стать одними из таких, чтобы смешать силы разных орденов.</p><p>Заклинания ордена это вид заклинаний фокусировки. Сотворение заклинания фокусировки стоит 1 Очко Фокусировки, и вы начинаете с 1 очком в запасе. Вы восполняете свой запас очков фокусировки во время ежедневных приготовлений, и можете восстановить 1 Очко Фокусировки тратя 10 минут на использование активности @UUID[Compendium.pf2e.actionspf2e.Item.OSefkMgojBLqmRDh], чтобы наладить связь с духами природы или иным образом заботиться о дикой природе в соответствии с вашим орденом.</p><p>Заклинания фокусировки автоматически усиливаются до половины вашего уровня, округленной в большую сторону, как чары. Они не требуют слоты заклинаний, и вы не можете сотворять их, используя слоты заклинаний. Определённые способности могут давать вам больше заклинаний фокусировки. Максимум, который может содержать ваш запас ОФ, равен количеству ваших заклинаний фокусировки, но никогда не может превышать 3 очков.</p><p><strong>Навык ордена:</strong> Вы становитесь указанному навыку. Если вы уже обучены этому навыку, вы становитесь обучены другому навыку на свой выбор.</p><p><strong>Способность друида:</strong> Вы получаете эту способность друида 1-го уровня.</p><p><strong>Заклинание ордена:</strong> Вы автоматически получаете указанное заклинание ордена на 1-м уровне.</p><p><strong>Анафема:</strong> Добавьте эту анафему к анафеме для всех друидов.</p><hr /><p>@UUID[Compendium.pf2e.classfeatures.Item.acqqlYmti8D9QJi0]</p><p>@UUID[Compendium.pf2e.classfeatures.Item.FuUXyv2yBs7zRgqT]</p><p>@UUID[Compendium.pf2e.classfeatures.Item.v0EjtiwdeMj8ykI0]</p><p>@UUID[Compendium.pf2e.classfeatures.Item.POBvoXifa9HaejAg]</p><p>@UUID[Compendium.pf2e.classfeatures.Item.fKTewWlYgFuhl4KA]</p><p>@UUID[Compendium.pf2e.classfeatures.Item.u4nlOzPj2WHkIj9l]</p><p>@UUID[Compendium.pf2e.classfeatures.Item.NdeFvIXdHwKYLiUj]</p>"
+  }
+ },
+ "options": {
+  "Animal": {
+   "id": "POBvoXifa9HaejAg",
+   "pack": "pf2e.classfeatures",
+   "name": "Орден животных",
+   "description": "<p>У вас сильная связь с животными, вам всегда казалось, что вы понимаете их (и они вас) лучше, чем свой народ. Вы стоите на защите животных природы, и могущественный зверь-компаньон на вашей стороне.</p><ul><li><strong>Навык ордена:</strong> Атлетика</li><li><strong>Способность друида:</strong> @UUID[Compendium.pf2e.feats-srd.Item.f2Pl5dWEL9ZvEyI1]</li><li><strong>Заклинание ордена:</strong> @UUID[Compendium.pf2e.spells-srd.Item.Zmh4ynfnCtwKeAYl]</li><li><strong>Анафема:</strong> Совершать бессмысленную жестокость по отношению к животным или убивать животных без необходимости - анафема для вашего ордена (это не мешает вам защищаться от животных или убивать их исключительно для еды).</li></ul>"
+  },
+  "Cultivation": {
+   "id": "IiYUhFGqq2Nw0b5Y",
+   "pack": "pf2e.classfeatures",
+   "name": "Орден культивации",
+   "description": "<p>Вы верите, что за природой лучше всего ухаживать, подрезать и поддерживать. Природа по своей сути беспорядочна и хаотична в силу необходимости выживания - цветок разбрасывает свои семена далеко и широко, надеясь, что некоторые из них прорастут, но вы верите, что растения действительно процветают в упорядоченной среде. Поэтому вы протягиваете руку помощи, очищая застоявшиеся растения, высаживая их в идеальных местах, пересаживая те, что растут в неоптимальных местах, мульчируя почву и выполняя другие работы по уходу. Хотя многие друиды могут счесть ваш подход \"вмешательством\" или \"неестественным\", вы знаете, что ваша работа жизненно важна для общего здоровья окружающей среды, за которой вы ухаживаете.</p><hr /><p><strong>Навык ордена:</strong> Ремесло</p><p><strong>Способность друида:</strong> @UUID[Compendium.pf2e.feats-srd.Item.7y1BCJLrdk9mKXlc]</p><p><strong>Заклинание ордена:</strong> @UUID[Compendium.pf2e.spells-srd.Item.vQuwLqtFFYt0K15N]</p><p><strong>Анафема:</strong> Беспричинная жестокость по отношению к растениям или грибам или пренебрежение заботой о растениях, нуждающихся в уходе - анафема для вашего ордена. Это не мешает вам убивать растения или грибы и не мешает вам защищаться от них.</p><hr /><p><strong>Особенность:</strong> Орден культивации является разновидностью ордена листвы. Если вы из ордена культивации, вы считаетесь членом ордена листвы и имеет право на способности ордена листвы.</p>"
+  },
+  "Flame": {
+   "id": "NdeFvIXdHwKYLiUj",
+   "pack": "pf2e.classfeatures",
+   "name": "Орден пламени",
+   "description": "<p>Вы чувствуете родство с пламенем и можете использовать его для помощи и разрушения.</p><ul><li><strong>Навык ордена:</strong> Акробатика</li><li><strong>Способность друида:</strong> @UUID[Compendium.pf2e.feats-srd.Item.yOloZIGkulrrPYG4]</li><li><strong>Заклинание ордена:</strong> @UUID[Compendium.pf2e.spells-srd.Item.jks2h5pMsm8pCi8e]</li><li><strong>Анафема:</strong> Позволять распространяться неестественным пожарам или препятствование возникновению естественных пожаров, таким образом, чтобы они наносили вред окружающей среде, является анафемой для вашего ордена (это не мешает вам использовать огонь деструктивно или заставляет вас бороться с контролируемым или естественным пожаром).</li></ul>"
+  },
+  "Leaf": {
+   "id": "u4nlOzPj2WHkIj9l",
+   "pack": "pf2e.classfeatures",
+   "name": "Орден листвы",
+   "description": "<p>Вы почитаете щедрость природы, действуя одновременно как садовник и хранитель дикой природы. Со своим фамильяром лешим вы помогаете природе восстановиться после катастроф или небрежного расширения и обращаете флору против тех, кто злоупотребляет ими.</p><ul><li><strong>Навык ордена:</strong> Дипломатия</li><li><strong>Способность друида:</strong> @UUID[Compendium.pf2e.feats-srd.Item.7y1BCJLrdk9mKXlc]</li><li><strong>Заклинание ордена:</strong> @UUID[Compendium.pf2e.spells-srd.Item.vQuwLqtFFYt0K15N]</li><li><strong>Анафема:</strong> Совершать бессмысленную жестокость по отношению к растениям или грибам, а также убивать растения или грибы без необходимости - анафема для вашего ордена (это не мешает вам защищаться от растений или грибов или собирать их когда это необходимо для выживания).</li></ul>"
+  },
+  "Spore": {
+   "id": "X0k3njLOLX0322Po",
+   "pack": "pf2e.classfeatures",
+   "name": "Орден спор",
+   "description": "<p>Вы очарованы плесенью и грибками и понимаете, какую важную роль они играют в сохранении здоровья экосистем. Из-за этого интереса вы часто вступаете в конфликт с местным населением, которое считает плесень и грибки чем-то, что нужно уничтожать, а не лелеять.</p><hr /><p><strong>Навык ордена:</strong> Запугивание</p><p><strong>Способность друида:</strong> @UUID[Compendium.pf2e.feats-srd.Item.7y1BCJLrdk9mKXlc]</p><p><strong>Заклинание ордена:</strong> @UUID[Compendium.pf2e.spells-srd.Item.xCfOskoogDf9LBlD]</p><p><strong>Анафема:</strong> Беспричинная жестокость по отношению к плесени или грибам, убийство плесени и грибов без необходимости или вмешательство в естественные процессы разложения - анафема для вашего ордена. Это не мешает вам защищаться от грибков или плесени или собирать грибки и плесень для пропитания.</p><hr /><p><strong>Особенность:</strong> Орден спор является разновидностью ордена листвы. Если вы из ордена спор, вы считаетесь членом ордена листвы, и вам доступны способности ордена листвы.</p>"
+  },
+  "Stone": {
+   "id": "fKTewWlYgFuhl4KA",
+   "pack": "pf2e.classfeatures",
+   "name": "Орден камня",
+   "description": "<p>Вы выносливы, как камень, и вас успокаивает его непоколебимое присутствие, как в природном виде, так и в обработанном.</p><ul><li><strong>Навык ордена:</strong> Ремесло</li><li><strong>Способность друида:</strong> @UUID[Compendium.pf2e.feats-srd.Item.QEOe9AhQzdqIx1ei]</li><li><strong>Заклинание ордена:</strong> @UUID[Compendium.pf2e.spells-srd.Item.AiWtiVmyasyL42J8]</li><li><strong>Анафема:</strong> Отравление или загрязнение земли, а также ее бездумное разграбление с целью расхищения ее природных ресурсов являются анафемой для вашего ордена (это не мешает вам ответственно подходить к раскопкам или добыче полезных ископаемых).</li></ul>"
+  },
+  "Storm": {
+   "id": "acqqlYmti8D9QJi0",
+   "pack": "pf2e.classfeatures",
+   "name": "Орден бури",
+   "description": "<p>Неважно, родились ли вы под штормом или пережили молнии с ясного неба, теперь вы несете в сердце ярость бури, проводя ее ужасающую энергию и разнося ветры по небу.</p><ul><li><strong>Навык ордена:</strong> Акробатика</li><li><strong>Способность друида:</strong> @UUID[Compendium.pf2e.feats-srd.Item.UpEjRfQkCJCruAfb]</li><li><strong>Заклинание ордена:</strong> @UUID[Compendium.pf2e.spells-srd.Item.ho1jSoYKrHUNnM90]</li><li>Анафема:<strong></strong> Загрязнять воздух или позволять кому-то вызывать серьезные загрязнения воздуха, или изменение климата и остаться безнаказанными - анафема для вашего ордена (это не заставляет вас принимать меры против возможно потенциального вреда окружающей среде или жертвовать собой против явно превосходящего противника).</li></ul>"
+  },
+  "Untamed": {
+   "id": "v0EjtiwdeMj8ykI0",
+   "pack": "pf2e.classfeatures",
+   "name": "Орден дикости",
+   "description": "<p>Дикий, неуправляемый зов природы наполняет ваше тело. Возможно, вас воспитывал дикий зверь, или вы отвергли искусственность городов, когда выросли в одном из них. Теперь, природная магия даёт вам возможность изменить свой облик и принять свирепую форму необузданного существа.</p><p><strong>Навык ордена:</strong> Запугивание</p><p><strong>Способность друида:</strong> @UUID[Compendium.pf2e.feats-srd.Item.VaIHQzOE5ibmbtqU]</p><p><strong>Заклинание ордена:</strong> @UUID[Compendium.pf2e.spells-srd.Item.0xR9vrt6uDFl0Umo]</p><p><strong>Анафема:</strong> Стать полностью зависимым от соблазнов цивилизации - анафема для вашего ордена (это не мешает вам покупать и использовать обработанные товары или оставаться в городе во время приключения, но вы никогда не сможете полагаться на эти удобства или действительно называть такое место своим постоянным домом).</p>"
+  },
+  "Wave": {
+   "id": "FuUXyv2yBs7zRgqT",
+   "pack": "pf2e.classfeatures",
+   "name": "Орден волны",
+   "description": "<p>Вода - источник жизни, и вы научились определять, как она течет.</p><ul><li><strong>Навык ордена:</strong> Медицина</li><li><strong>Способность друида:</strong> @UUID[Compendium.pf2e.feats-srd.Item.kS4wxSKrZxcOvSNK]</li><li><strong>Заклинание ордена:</strong> @UUID[Compendium.pf2e.spells-srd.Item.zTN6zuruDUKOea6h]</li><li><strong>Анафема:</strong> Загрязнение воды или оставление безнаказанными тех, кто загрязняет источники воды, является анафемой для вашего ордена (это не заставляет вас принимать меры против потенциального загрязнения воды или жертвовать собой против явно превосходящего противника).</li></ul>"
+  }
+ },
+ "feats": [
+  {
+   "id": "f2Pl5dWEL9ZvEyI1",
+   "slug": "animal-companion",
+   "name": "Зверь-компаньон",
+   "nameEn": "Animal Companion",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Орден животных"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>С вами путешествует <a href=https://clck.ru/ZTT69>Молодой зверь-компаньон</a> и подчиняется вашим простым командам так хорошо, как только может.</p>"
+  },
+  {
+   "id": "cg816q76S5otM7yD",
+   "slug": "animal-empathy",
+   "name": "Эмпатия животных",
+   "nameEn": "Animal Empathy",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>У вас есть связь с существами природного мира, что позволяет вам общаться с ними на базовом уровне. Вы можете задавать вопросы @Trait[Animal]{животным}, получать от них ответы и использовать навык Дипломатии с животными. В большинстве случаев дикие животные дадут вам время, чтобы вы привели свои доводы.</p>"
+  },
+  {
+   "id": "yOloZIGkulrrPYG4",
+   "slug": "fire-lung",
+   "name": "Огненное легкое",
+   "nameEn": "Fire Lung",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Орден пламени"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Близость к пламени на протяжении всей жизни приучила ваши легкие и глаза к дыму. Вы можете нормально дышать в областях пепла и дыма без риска задохнуться, и вы игнорируете состояние @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Скрытости} из-за дыма. Для восстановления от @UUID[Compendium.pf2e.conditionitems.Item.lDVqvLKA6eF3Df60]{Продолжительного урона огнем} вам нужна лишь успешная @Check[flat|dc:10|showDC:none]{КС 10}, вместо КС 15 (а при получении особенно эффективной помощи становится @Check[flat|dc:5|showDC:none]{КС 5} вместо 10).</p>"
+  },
+  {
+   "id": "7y1BCJLrdk9mKXlc",
+   "slug": "leshy-familiar",
+   "name": "Фамильяр леший",
+   "nameEn": "Leshy Familiar",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Орден листа"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы призываете меньшего духа природы в тело растения, создавая лешего компаньона, который будет помогать вам в ваших заклинаниях. Вы получаете фамильяра — у которого на ваш выбор есть способность фамильяра @UUID[Compendium.pf2e.familiar-abilities.Item.lLWkoGiNLNIEm5Sp] или @UUID[Compendium.pf2e.familiar-abilities.Item.jew52aXGdNyR4N5B], эта способность не учитывается в обычном лимите способностей фамильяра (обычно 2). Вызванный вами дух имеет более слабую связь со своим растительным телом, чем полностью независимый леший, поэтому он Крошечного размера, как и другие фамильяры.</p>"
+  },
+  {
+   "id": "ahyQpMVDIqhvXkQ4",
+   "slug": "plant-empathy",
+   "name": "Эмпатия растений",
+   "nameEn": "Plant Empathy",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>У вас есть связь с растительным миром, что позволяет вам общаться с ними на базовом уровне. Вы можете задавать вопросы, получать от них ответы и использовать навык Дипломатии с растениями и грибами.</p>"
+  },
+  {
+   "id": "BWomK7EVY0WXxWgh",
+   "slug": "reach-spell",
+   "name": "Досягаемое заклинание",
+   "nameEn": "Reach Spell",
+   "level": 1,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "bard",
+    "cleric",
+    "concentrate",
+    "druid",
+    "oracle",
+    "sorcerer",
+    "spellshape",
+    "witch",
+    "wizard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете увеличить дистанцию своих заклинаний. Если вашим следующим действием будет @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz], у которого есть дистанция, увеличьте дистанцию заклинания на 30 футов. Как обычно при увеличении дистанций заклинания, если оно имеет дистанцию касания, то вы увеличиваете его дистанцию до 30 футов.</p>"
+  },
+  {
+   "id": "kS4wxSKrZxcOvSNK",
+   "slug": "shore-step",
+   "name": "Береговой шаг",
+   "nameEn": "Shore Step",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Орден волны"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Мелководье и заводи всегда манили вас и беспрепятственно пропускали. Вы игнорируете @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#mestnostь]{Сложную местность} вызванную мелководьем. Кроме того, если при проверке Акробатики для @UUID[Compendium.pf2e.actionspf2e.Item.M76ycLAqHoAgbcej]{Балансирования} на скользкой или мокрой поверхности, либо проверки Атлетики для @UUID[Compendium.pf2e.actionspf2e.Item.c8TGiZ48ygoSPofx]{Плавания} вы получаете успех, результат считается критическим успехом.</p>"
+  },
+  {
+   "id": "QEOe9AhQzdqIx1ei",
+   "slug": "steadying-stone",
+   "name": "Устойчивый камень",
+   "nameEn": "Steadying Stone",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Орден камня"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Земля научили вас оставаться крепким и непоколебимым. Если при совершении проверки Акробатики для @UUID[Compendium.pf2e.actionspf2e.Item.M76ycLAqHoAgbcej]{Балансирования} на неровной земле, состоящей из почвы или камня вы получаете успех, результат считается критическим успехом. Пока вы остаетесь на земле, вы получаете бонус обстоятельства +2 к своим КС Стойкости и КС Рефлекса против попыток @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Толкнуть} или @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Опрокинуть} вас. Еще этот бонус применяется к спасброскам против заклинаний или эффектов, которые собьют вас на землю @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Ничком}. Если вы @UUID[Compendium.pf2e.heritages.Item.VSyOvtgJ1ZNpIVgC]{Каменный дварф}, то этот бонус увеличивается до +3.</p>"
+  },
+  {
+   "id": "UpEjRfQkCJCruAfb",
+   "slug": "storm-born",
+   "name": "Бурерожденный",
+   "nameEn": "Storm Born",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Орден бури"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>В стихиях вы чувствуете себя как дома, упиваясь высвобожденной силой природы. Вы не получаете штрафы обстоятельства к атакам дальнего боя заклинаниями или проверкам Восприятия, вызванными погодой, и ваши нацеливаемые заклинания не требуют чистой проверки, чтобы попасть по цели, которая имеет состояние @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Скрыт} из-за погоды (такой как туман).</p>"
+  },
+  {
+   "id": "VaIHQzOE5ibmbtqU",
+   "slug": "untamed-form",
+   "name": "Дикое обличие",
+   "nameEn": "Untamed Form",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Орден дикости"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы едины с дикой природой, всегда меняетесь и приспосабливаетесь к любым вызовам. Вы получаете заклинание ордена @UUID[Compendium.pf2e.spells-srd.Item.8RWfKConLYFZpQ9X], которое позволяет вам перевоплощаться в различные формы, которые вы можете расширять при помощи способностей друида.</p>"
+  },
+  {
+   "id": "qPFWEyihvbWsCcUv",
+   "slug": "verdant-weapon",
+   "name": "Зелёное оружие",
+   "nameEn": "Verdant Weapon",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid",
+    "exploration"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы выращиваете семя, которое может прорасти в деревянный посох, хлыст лозы или другое оружие. Вы тратите 10 минут, фокусируя природную энергию в семя, запечатлевая его с потенциалом одного оружия 0-го уровня, с которым вы обучены обращаться, и у которого нет механических частей или металлических компонентов. Когда вы держите запечатлённое семя, вы можете использовать одно действие @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F], чтобы заставить его мгновенно вырасти в оружие; второе действие \"Взаимодействовать\" возвращает его в форму семечка. На зелёном оружии можно гравировать руны или к нему можно прикрепить талисман, как обычно, но все они подавляются, когда оружие в форме семечка.</p><p>У вас одновременно может быть только 1 зелёное семечко. Если вы готовите второе, то ваше первое семечко мгновенно становится обычным; любые руны с предыдущего семечка, которые подходят для нового, переносятся между ними бесплатно, но любые неприменимые руны подавляются.</p>"
+  },
+  {
+   "id": "FoWO4RnHRwfEIC7Q",
+   "slug": "widen-spell",
+   "name": "Расширенное заклинание",
+   "nameEn": "Widen Spell",
+   "level": 1,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "druid",
+    "manipulate",
+    "oracle",
+    "sorcerer",
+    "spellshape",
+    "witch",
+    "wizard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы управляете энергией заклинания, заставляя его воздействовать на область шире обычного. Если вашим следующим действием будет @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{Сотворение заклинания}, у которого есть область взрыва, конуса или линии, и оно не имеет продолжительности, то увеличьте область этого заклинания. Добавьте 5 футов к радиусу взрыва, обычно имеющего радиус хотя бы 10 футов (не изменяет взрыв с меньшим радиусом). Добавьте 5 футов к длине конуса или линии, обычно имеющих длину 15 футов или меньше, и добавьте 10 футов к длине бо́льшего конуса или линии.</p>"
+  },
+  {
+   "id": "ZvPgibovxwiN8Wse",
+   "slug": "call-of-the-wild",
+   "name": "Зов природы",
+   "nameEn": "Call of the Wild",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы взываете к природным существам, чтобы они пришли на помощь. Вы можете потратить 10 минут в гармонии с природой, чтобы заменить одно из подготовленных заклинаний в слоте заклинаний друида, на заклинание @UUID[Compendium.pf2e.spells-srd.Item.4YnON9JHYqtLzccu] или @UUID[Compendium.pf2e.spells-srd.Item.jSRAyd57kd4WZ4yE] того же ранга.</p>"
+  },
+  {
+   "id": "N7dTFxpjXGn4ddq8",
+   "slug": "enhanced-familiar",
+   "name": "Усиленный фамильяр",
+   "nameEn": "Enhanced Familiar",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "animist",
+    "druid",
+    "magus",
+    "sorcerer",
+    "thaumaturge",
+    "witch",
+    "wizard"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Фамильяр"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Анимист:</strong> Вы способны материализовать больше сущности своего гармонизируемого явления, создавая более мощное вместилище, в которое он может вселиться и использовать для помощи вам.</p><p><strong>Ведьма, Волшебник, Чародей:</strong> Вы наполняете своего фамильяра дополнительной магической энергией.</p><p><strong>Друид:</strong> Вы наполняете своего фамильяра дополнительной природной энергией, усиливая его возможности.</p><p><strong>Магус:</strong> Вы наполняете своего фамильяра дополнительной магической энергией.</p><p><strong>Тауматург:</strong> Применяя лучшие из многочисленных магических обычаев, вы нашли более эффективный способ хранения энергии для вашего фамильяра.</p><hr /><p>Каждый день вы можете выбирать суммарно 4 способности фамильяра или хозяина вместо 2.</p><hr /><p><strong>Особенность:</strong> Добавьте к их числу бонусные способности фамильяра, которые вы получаете как ведьма. Если ваша арканная диссертация — @UUID[Compendium.pf2e.classfeatures.Item.SNZ46g3u7U6x0XJj], то количество изначальных способностей вашего фамильяра до добавления любых дополнительных способностей от диссертации равняется 4.</p>"
+  },
+  {
+   "id": "9onf3uGvZRnNLPR6",
+   "slug": "order-explorer",
+   "name": "Исследователь орденов",
+   "nameEn": "Order Explorer",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы узнали секреты другого ордена друидов, пройдя все необходимые обряды посвящения и получив доступ к его тайнам. Выберите орден, отличный от вашего изначального. Вы получаете способность 1-го уровня, которой требуется этот орден в качестве предварительного условия, и вы теперь считаетесь членом этого ордена с целью удовлетворения предварительных условий способности. Если вы совершите действия, считающиеся анафемой для вашего нового ордена, вы теряете все способности и умения требующие этого ордена, но сохраняете способности и умения своего другого ордена. Вы не получаете другие преимущества от выбора ордена.</p><p><strong>Особенность:</strong> Вы можете выбрать эту способность несколько раз. Каждый раз, когда это делаете, вы должны выбрать другой орден, отличный от вашего.</p>"
+  },
+  {
+   "id": "0lieFKdwgNVXep7u",
+   "slug": "poison-resistance",
+   "name": "Сопротивление яду",
+   "nameEn": "Poison Resistance",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "alchemist",
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Алхимик:</strong> Многократное воздействие токсичных реагентов укрепило ваш организм против всевозможных ядов.</p><p><strong>Друид:</strong> Ваша близость к миру природы даёт вам защиту от некоторых его опасностей.</p><hr /><p>Вы получаете сопротивление яду, равное половине вашего уровня, и получаете бонус состояния +1 к спасброскам против ядов.</p>"
+  },
+  {
+   "id": "cxwDj2gZ7kJdP4hs",
+   "slug": "anthropomorphic-shape",
+   "name": "Антропоморфное обличье",
+   "nameEn": "Anthropomorphic Shape",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Дикое обличье"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Предполагаемое место гуманоидов отдельно от животных — глупость, их формы просто требуют дополнительной практики. Вы добавляете формы, перечисленные в @UUID[Compendium.pf2e.spells-srd.Item.2qGqa33E4GPUCbMV] к списку доступных для @UUID[Compendium.pf2e.spells-srd.Item.8RWfKConLYFZpQ9X].</p>"
+  },
+  {
+   "id": "OIrBqz2nIdyu5NKR",
+   "slug": "brutal-crush",
+   "name": "Жестокое сокрушение",
+   "nameEn": "Brutal Crush",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "barbarian",
+    "druid",
+    "mental"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Животный инстинкт или орден дикости"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Ваше последнее действие нанесло дробящий урон, используя безоружный \"Удар\", дарованный эффектом @Trait[Morph]{трансформации} или @Trait[Polymorph]{полиморфа}.</p><hr /><p>Вы научились затуманивать разум врагов жестоким воздействием ваших повторных атак. Совершите безоружный \"Удар\" по той же цели. Если \"Удар\" попадает и наносит дробящий урон, цель @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Одурманена 2} на 1 раунд (@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Одурманена 3} при критическом попадании).</p>"
+  },
+  {
+   "id": "E6fkmjX6b8Nz5B0y",
+   "slug": "creature-comforts",
+   "name": "Комфорт существ",
+   "nameEn": "Creature Comforts",
+   "level": 4,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "barbarian",
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Животный инстинкт или орден дикости"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы становитесь @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Напуганы}.</p><p><strong>Требования:</strong> Вы находитесь под эффектом @Trait[Morph]{трансформации} или @Trait[Polymorph]{полиморфа}.</p><hr /><p>Вы нашли утешение в формах других существ, изолируя себя от чувства страха. Уменьшите значение состояния @Condition[Frightened]{напуган} на 1 (минимум до 0).</p>"
+  },
+  {
+   "id": "6oObLoUn3MjmwbaW",
+   "slug": "cryptic-spell",
+   "name": "Загадочное заклинание",
+   "nameEn": "Cryptic Spell",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "concentrate",
+    "druid",
+    "spellshape"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы находитесь в природной местности.</p><hr /><p>Вы скрываете свою магию в кваканье лягушек, шелесте деревьев, завывании ветра и мерцании блуждающих огоньков. Если вашим следующим действием будет @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz], это заклинание получает признак @Trait[Subtle]{незаметный}, скрывая его проявления в естественных явлениях и звуках окружающей среды.</p><p>Это умение скрывает только заклинательские действия и проявления, но не его эффекты, так что наблюдатель всё равно может увидеть, как вы превращаетесь в гигантского медведя.</p>"
+  },
+  {
+   "id": "011wnYpjIwCEzFtl",
+   "slug": "elemental-summons",
+   "name": "Стихийный призыв",
+   "nameEn": "Elemental Summons",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете призвать к себе стихии. Вы можете потратить 10 минут в согласии с природой, чтобы заменить одно из заклинаний, которые вы приготовили в одном из своих слотов заклинаний друида, на @UUID[Compendium.pf2e.spells-srd.Item.lpT6LotUaQPfinjj] того же уровня.</p>"
+  },
+  {
+   "id": "qbH9ns3HMYBxIvEQ",
+   "slug": "fire-resistance",
+   "name": "Огненная сопротивляемость",
+   "nameEn": "Fire Resistance",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Орден пламени"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваша связь с жаром и пламенем означает, что огонь неохотно обрушивает на вас всю свою силу. Вы получаете сопротивление огню, равное половине вашего уровня и бонус обстоятельства +1 к спасброскам против огненных эффектов.</p>"
+  },
+  {
+   "id": "lKgpe2JKaeLjgnYF",
+   "slug": "forest-passage",
+   "name": "Лесная поступь",
+   "nameEn": "Forest Passage",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Орден листа"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы всегда можете найти путь, как если бы листва расступилась перед вами. Вы игнорируете любую @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#mestnostь]{Сложную местность} вызванную растениями или грибами, как например, кусты, лианы и заросли.</p>"
+  },
+  {
+   "id": "RsluSLtSWq1vN8Hc",
+   "slug": "form-control",
+   "name": "Управление формой",
+   "nameEn": "Form Control",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "druid",
+    "manipulate",
+    "spellshape"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Дикое обличье"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Приложив дополнительные усилия и осторожность, вы можете принять другую форму на более длительный период времени. Если вашим следующим действием будет сотворение заклинания @UUID[Compendium.pf2e.spells-srd.Item.8RWfKConLYFZpQ9X], ранг этого заклинания на 2 ранга ниже чем обычно (минимально 1-го ранга), но вы можете оставаться перевоплощенным вплоть до 1 часа или указанной продолжительности (в зависимости от того, что дольше). Вы всё так же можете @UUID[Compendium.pf2e.actionspf2e.Item.AjLSHZSWQ90exdLo]{Развеять} <em>дикое обличье</em> как обычно.</p>"
+  },
+  {
+   "id": "baz18CdB13DVMHV9",
+   "slug": "leshy-familiar-secrets",
+   "name": "Тайны фамильяра лешего",
+   "nameEn": "Leshy Familiar Secrets",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Орден листа"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Тайны ордена листвы позволяют вашему фамильяру получать преимущество от его формы лешего. Каждый день вы можете выбрать 1 дополнительную возможность фамильяра, которая должна быть одной из следующих возможностей фамильяра лешего. Вы не можете выбрать одновременно более одной возможности фамильяра лешего.</p><ul><li><strong>@UUID[Compendium.pf2e.familiar-abilities.Item.LUBS9csNNgRTui4p]</strong> Ваш фамильяр может вытягивать лозы или подобные усики, увеличивая его досягаемость до 15 футов.</li><li><strong>@UUID[Compendium.pf2e.familiar-abilities.Item.43xB5UnexISlfRa5]</strong> Ваш фамильяр перерабатывает воздух, давая достаточно кислорода для существа Среднего размера, в областях с затхлым воздухом, такими как запечатанная комната или @Trait[Extradimensional]{межпространственный} карман. Если леший в области эффекта вдыхаемого яда или эффекта, который полагается на запах, то существа в @Template[emanation|distance:15]{15-футовой эманации} от лешего получают бонус обстоятельства +2 к своим спасброскам против этого эффекта.</li><li><strong>@UUID[Compendium.pf2e.familiar-abilities.Item.SKIS1xexaOvrecdV]</strong> Когда ваш фамильяр умирает, он высвобождает свою природную энергию для сотворения версии заклинания @UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs] за 3 действия (@Glyph[Action 3]), усиленного до ранга на 1 ниже, чем ваш наивысший слот заклинания. <em>Исцеление</em> получает бонус состояния, равный удвоенному рангу заклинания к ОЗ восстанавливаемыем растениями. Чтобы выбрать эту способность фамильяра, вы должны быть способны сотворять заклинания 2-го ранга используя слоты заклинаний.</li></ul>"
+  },
+  {
+   "id": "yozSCfdLFHVBbTxj",
+   "slug": "mature-animal-companion-druid",
+   "name": "Взрослый зверь-компаньон (Друид)",
+   "nameEn": "Mature Animal Companion (Druid)",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Зверь-компаньон"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваш зверь-компаньон вырастает, становясь взрослым, что дает ему дополнительные умения. Смотрите правила о животных компаньонах в разделе <a href=https://clck.ru/YvdBA>Взрослый зверь-компаньон</a>.</p><p>Ваш зверь-компаньон обладает большей независимостью. Во время столкновения, даже если вы не используете действие @UUID[Compendium.pf2e.actionspf2e.Item.q9nbyIF0PEBqMtYe]{Команда животному}, ваш зверь-компаньон всё ещё может использовать 1 действие в этом раунде во время вашего хода, чтобы сделать \"Удар\" или \"Перемещение\" (или \"Карабканье\", \"Плавание\", \"Полёт\" или \"Рытьё\" если у него есть такая Скорость). Он может сделать это в любой момент вашего хода, когда вы не совершаете собственных действий. Если он это сделает, то это все действия, которые он получит в этом раунде — вы не сможете \"Командовать\" им позже.</p>"
+  },
+  {
+   "id": "epBOnfEDOd4V9mQ0",
+   "slug": "natural-swimmer",
+   "name": "Прирождённый пловец",
+   "nameEn": "Natural Swimmer",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Орден волны"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вода обтекает вокруг вас, позволяя рассекать волны, словно вы рождены для этого. Вы получаете Скорость плавания 15 футов. Если у вас уже есть постоянная Скорость плавания, то для вас плыть вверх или вниз не является @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#mestnostь]{Сложной местностью}.</p>"
+  },
+  {
+   "id": "oHdUwzUUblg3neCT",
+   "slug": "order-magic",
+   "name": "Магия ордена",
+   "nameEn": "Order Magic",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Исследователь орденов"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы глубже погружаетесь в изучение нового ордена, получая доступ к желанному заклинанию ордена. Выберите орден, который вы выбрали для @UUID[Compendium.pf2e.feats-srd.Item.9onf3uGvZRnNLPR6]. Вы получаете начальное заклинание этого ордена.</p><p><strong>Особенность:</strong> Вы можете выбрать эту способность несколько раз. Каждый раз, когда вы так делаете, вы должны выбрать другой орден, который вы выбрали вместе со способностью <em>\"Исследователь орденов\"</em>.</p>"
+  },
+  {
+   "id": "EDZ1MwbNM9EcdTsh",
+   "slug": "rip-and-tear",
+   "name": "Рвать и метать",
+   "nameEn": "Rip and Tear",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "barbarian",
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Животный инстинкт или орден дикости"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Ваше последнее действие нанесло колющий или рубящий урон, используя безоружный \"Удар\", дарованный эффектом @Trait[Morph]{трансформации} или @Trait[Polymorph]{полиморфа}.</p><hr /><p>Вы научились ослаблять своих врагов так же, как охотник разрывает свою добычу. Совершите безоружный \"Удар\" по той же цели. Если этот \"Удар\" попадает и наносит колющий или рубящий урон, цель получает дополнительные 1d6 урона кровотечением. Если вы 12-го уровня или выше, этот урон увеличивается до 2d6.</p>"
+  },
+  {
+   "id": "RzElsoBGTjKWjPgY",
+   "slug": "sheltering-cave",
+   "name": "Пещера-убежище",
+   "nameEn": "Sheltering Cave",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid",
+    "earth",
+    "exploration",
+    "primal"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Орден камня"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы стоите на земле состоящей из почвы, камня или подобного материала</p><hr /><p>Вы проводите 10 минут общаясь с духами земли и камня, прося у них убежища. По окончании этого времени, земля поднимается и раскрывается, формируя небольшую пещеру или земляную насыпь 20 футов в диаметре и 10 футов высотой. Эта пещера обладает признаком @Trait[Structure]{строение} и теми же ограничениями, что и строение создаваемое магическими предметами. Пещера имеет один вход и дает укрытие от стихий. Она остается на 12 часов или пока вы не потратите 10 минут убеждая землю закрыться.</p>"
+  },
+  {
+   "id": "ds9dNclMMiDBKRtm",
+   "slug": "snowdrift-spell",
+   "name": "Формирующее сугроб заклинание",
+   "nameEn": "Snowdrift Spell",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "cold",
+    "druid",
+    "manipulate",
+    "spellshape"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Орден бури"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Завывающий ветер и осадки от вашей магии превращаются в густой снег. Если вашим следующим действием будет @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz] с признаком @Trait[Water]{вода}, @Trait[Air]{воздух} или @Trait[Cold]{холод} и не имеющее признак @Trait[Fire]{огонь}, выберите одно существо на поверхности, затронутое этим заклинанием. Каждый квадрат на поверхности под существом и рядом с ним заполняется снегом глубиной по щиколотку. Эти квадраты становятся @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#mestnostь]{Сложной местностью} до начала вашего следующего хода. Существо может @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Взаимодействовать}, чтобы очистить квадрат от снега, и снег в квадрате растает, если этот квадрат подвергнется воздействию эффекта @Trait[Fire]{огня}.</p>"
+  },
+  {
+   "id": "DPk7a0cdFOjDOdn5",
+   "slug": "advanced-elemental-spell",
+   "name": "Продвинутое стихийное заклинание",
+   "nameEn": "Advanced Elemental Spell",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Орден бури, волны камня или пламени"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваша связь с одним из великих стихийных аспектов природы усиливается, позволяя вам укрепить контроль над её силами.</p><p>Вы получаете продвинутое заклинание своего ордена:</p><ul><li>Если вы член ордена Пламени, вы получаете @UUID[Compendium.pf2e.spells-srd.Item.Z3kJty995FkrsZRb];</li><li>если вы член ордена Камня, вы получаете @UUID[Compendium.pf2e.spells-srd.Item.ECApRjIIxD0JogOa];</li><li>если вы член ордена Бури, вы получаете @UUID[Compendium.pf2e.spells-srd.Item.v4QHuVOhFD1JMAqu];</li><li>если вы получаете орден Волны, вы получаете @UUID[Compendium.pf2e.spells-srd.Item.E80SrXuBdZViPGiH].</li></ul><p>Увеличьте количество Очков Фокусировки в запасе на 1.</p>"
+  },
+  {
+   "id": "g64AWb9hj46ZmhlR",
+   "slug": "chiardmar-steed",
+   "name": "Chiardmar Steed",
+   "nameEn": "Chiardmar Steed",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "champion",
+    "commander",
+    "druid",
+    "ranger"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Зверь-компаньон лошадь"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Доступ:</strong> Вы из Нидала.</p><hr /><p>Your steed is one of the free-spirited wild horses of the Atteran Hills. Your horse animal companion gains a +5 foot status bonus to its Speed and ignores the first 10 feet of difficult terrain it moves through each turn.</p><hr /><p><strong>Особенность:</strong> Your horse animal companion can't gain the benefits of a different breed, such as Nidarrmar Steed.</p>"
+  },
+  {
+   "id": "ajesR7y0jWzqjAgc",
+   "slug": "current-spell",
+   "name": "Потоковое заклинание",
+   "nameEn": "Current Spell",
+   "level": 6,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "concentrate",
+    "druid",
+    "spellshape"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Когда вы используете свою магию для управления воздухом или водой, то уводите часть её потоков, чтобы создать вокруг себя барьер. Если вашим следующим действием будет @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz] с признаком @Trait[Air]{воздух} или @Trait[Water]{вода}, то до начала вашего следующего хода, вы получаете бонус обстоятельства +1 к КБ или бонус обстоятельства +2 от атак дальнего боя. Этот эффект имеет признак @Trait[Air]{воздух} или @Trait[Water]{вода}, либо оба, в зависимости от признаков сотворенного вами заклинания. Еще, в зависимости от признаков заклинания, до начала вашего следующего хода, вы получаете бонус обстоятельства +1 ко всем спасброскам против эффектов с признаком @Trait[Air]{воздух}, @Trait[Water]{вода}, или обоих.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.8HGz3rQCHNgdAqFC]</p>"
+  },
+  {
+   "id": "6y2rSSlCXUpk8DMY",
+   "slug": "fungal-exhalation",
+   "name": "Грибной выдох",
+   "nameEn": "Fungal Exhalation",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid",
+    "focus"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Орден спор"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете создавать токсичные споры, чтобы заражать врагов. Вы получаете заклинание ордена @UUID[Compendium.pf2e.spells-srd.Item.H481wmQUtEUhxHzi].</p>"
+  },
+  {
+   "id": "3vjOXL9ZD4ibaJL6",
+   "slug": "green-empathy",
+   "name": "Эмпатия растений",
+   "nameEn": "Green Empathy",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Орден листа"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете общаться с @Trait[Plant]{растениями} или @Trait[Fungus]{грибками} на базовом уровне и использовать Дипломатию, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.OX4fy22hQgUHDr0q]{Произвести впечатление} на них и давать им очень простые @UUID[Compendium.pf2e.actionspf2e.Item.DCb62iCBrJXy0Ik6]{Просьбы}. Растения, которые не являются существами, обычно не могут выполнить многое из того о чем вы просите, если только у вас нет доступа к другой магии, такой как @UUID[Compendium.pf2e.spells-srd.Item.qvwIwJ9QBihy8R0t]{Разговор с растениями}. Из-за вашей принадлежности к ордену листвы, растения чувствуют что вы поддерживаете их, поэтому вы получаете бонус обстоятельства +2 к своим проверкам \"Просьбы\" к растениям используя <em>\"Эмпатию растений\"</em>.</p>"
+  },
+  {
+   "id": "GmSY4YVyzgAZ4I78",
+   "slug": "grown-of-oak",
+   "name": "Выращенный из дуба",
+   "nameEn": "Grown of Oak",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Орден листа"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете придать своей коже древесную стойкость древнего дерева и подтолкнуть своего фамильяра последовать вашему примеру. Вы можете сотворять @UUID[Compendium.pf2e.spells-srd.Item.YWrfKetOqDwVFut7] по желанию как врождённое природное заклинание с рангом на один ниже самого высокого ранга заклинаний, которое вы можете сотворить. Это заклинание нацелено на вас, а также на вашего фамильяра, если он находится в радиусе 30 футов от вас.</p>"
+  },
+  {
+   "id": "Uuvu1TojhHcDm7EV",
+   "slug": "hedge-prison",
+   "name": "Тюрьма живой изгороди",
+   "nameEn": "Hedge Prison",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid",
+    "focus"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Орден культивации"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы выращиваете растения, чтобы заманить врагов в ловушку. Вы получаете заклинание ордена @UUID[Compendium.pf2e.spells-srd.Item.z0ffligcrkVtKZd6].</p>"
+  },
+  {
+   "id": "OWedlrKGsVZVkSnT",
+   "slug": "insect-shape",
+   "name": "Насекомое обличье",
+   "nameEn": "Insect Shape",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Дикое обличье"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваше понимание жизни расширяется, позволяя вам подражать большему кругу существ. Добавьте формы из @UUID[Compendium.pf2e.spells-srd.Item.XI6Lzd2B5pernkPd] к вашему списку форм для @UUID[Compendium.pf2e.spells-srd.Item.8RWfKConLYFZpQ9X]. Всякий раз, когда вы используете <em>дикое обличье</em>, чтобы полиморфировать в форму нелетающего насекомого из перечисленных в @UUID[Compendium.pf2e.spells-srd.Item.gfPjmG6Fe6D3MFjl], то продолжительность становится 24 часа вместо 10 минут.</p>"
+  },
+  {
+   "id": "buRSqam06r9jFAbB",
+   "slug": "instinctive-support",
+   "name": "Инстинктивная поддержка",
+   "nameEn": "Instinctive Support",
+   "level": 6,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Зверь-компаньон"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы \"Сотворяете заклинание\" не являющееся чарами, направленное только на вашего зверя-компаньона.</p><hr /><p>Когда вы поддерживаете своего зверя-компаньона, он в свою очередь поддерживает вас. После того как ваше заклинание сработало, ваш компаньон получает свои действия на ход, как если бы вы \"Командовали\" им, и одним из действий должна быть \"Поддержка\". Если компаньон уже использовал какие-либо другие действия, он не может \"Поддержать\" вас, как обычно.</p>"
+  },
+  {
+   "id": "qOGD3K8VlQAAjsWy",
+   "slug": "intensified-element-stance",
+   "name": "Стойка усиления стихии",
+   "nameEn": "Intensified Element Stance",
+   "level": 6,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "druid",
+    "ranger",
+    "stance"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Обучен Медицине"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Доступ:</strong> Вы родом из Тянь Ся</p><p><strong>Требования:</strong> Во время последних ежедневных приготовлений вы были пациентом, принявшим стихийное лекарство (см. @UUID[Compendium.pf2e.feats-srd.Item.NMbOfl885pn0Yzu9]).</p><hr /><p>Вы расходуете стихийное лекарство в своём теле, чтобы усилить свои атаки, но не можете потреблять больше стихийных лекарств до следующего дня. В состоянии усиления стихий, ваши удары и наносящие урон заклинания наносят дополнительные 1d6 урона определенным существам, в зависимости от типа принятого стихийного лекарства. Если тот, кто изготовил стихийное лекарство был легендой используемого навыка, урон увеличивается до 2d6.</p><ul><li><strong>Вода:</strong> урон звуком против @Trait[Fire]{огненных} существ</li><li><strong>Дерево:</strong> урон холодом против @Trait[Earth]{земляных} существ и @Trait[Construct]{конструктов}, состоящих в основном из камня или земли</li><li><strong>Земля:</strong> урон кислотой против @Trait[Water]{водных} существ</li><li><strong>Металл:</strong> урон электричеством против @Trait[Wood]{древесных} или @Trait[Plant]{растительных} существ и @Trait[Construct]{конструктов}, состоящих в основном из дерева или растений</li><li><strong>Огонь:</strong> урон огнём против @Trait[Metal]{металлических} существ и @Trait[Construct]{конструктов}, состоящих в основном из металла</li></ul>"
+  },
+  {
+   "id": "EOYxsteDMSSZovfV",
+   "slug": "misty-transformation",
+   "name": "Туманное превращение",
+   "nameEn": "Misty Transformation",
+   "level": 6,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "druid",
+    "primal"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "PT1M"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в минуту</p><p><strong>Триггер:</strong> Вы превращаетесь под действием эффекта @Trait[Polymorph]{полиморфа}.</p><hr /><p>Дикий туман покрывает вашу форму. Вы создаете туманное облако в @Template[burst|distance:5]{5-футовом взрыве} сосредоточенном в одном из углов вашего пространства. Если ваша новая форма Большая или больше, облако покрывает все ваше пространство. Все существа, находящиеся в этой области @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Скрытыми}, а все существа вне тумана, становятся @Condition[Concealed]{скрытыми} для существ внутри него. Облако длится до начала вашего следующего хода, но тут же рассеивается сильным ветром.</p>"
+  },
+  {
+   "id": "EE5hE8Ibf49jCome",
+   "slug": "nidarrmar-steed",
+   "name": "Nidarrmar Steed",
+   "nameEn": "Nidarrmar Steed",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "champion",
+    "commander",
+    "druid",
+    "ranger"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Зверь-компаньон лошадь"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Доступ:</strong> Вы из Нидала.</p><hr /><p>Your steed was bred from the steadfast stock of the Atteran Ranches. Your horse animal companion reduces any penalties to its Speed by 10 feet, and if it would gain the @UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D] or controlled conditions, you can choose to have it instead become @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} for the same duration.</p><hr /><p><strong>Особенность:</strong> Your horse animal companion can't gain the benefits of a different breed, such as Chiardmar Steed.</p>"
+  },
+  {
+   "id": "uiGsVmvRfujQQRlK",
+   "slug": "steady-spellcasting",
+   "name": "Стойкое колдовство",
+   "nameEn": "Steady Spellcasting",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard",
+    "cleric",
+    "druid",
+    "magus",
+    "necromancer",
+    "oracle",
+    "psychic",
+    "sorcerer",
+    "witch",
+    "wizard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы уверены в своих колдовских приёмах и не теряете заклинания так просто. Если реакция должна прервать ваше колдовское действие, совершите @Check[flat|showDC:all|dc:15]{Чистую проверку}. При успехе ваше действие не прерывается.</p>"
+  },
+  {
+   "id": "F1DVDJRARfdb1Kjz",
+   "slug": "storm-retribution",
+   "name": "Штормовое возмездие",
+   "nameEn": "Storm Retribution",
+   "level": 6,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Заклинание ордена внезапная буря",
+    "Орден бури"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Противник, находящийся рядом с вами критически попадает по вам атакой ближнего боя или безоружной атакой ближнего боя</p><p><strong>Требования:</strong> У вас есть хотя бы 1 доступное Очко Фокусировки</p><hr /><p>Вы набрасываетесь на существо, которое навредило вам, направляя в него порыв бушующей ярости. Вы можете использовать @UUID[Compendium.pf2e.spells-srd.Item.ho1jSoYKrHUNnM90] на спровоцировавшем противнике и оттолкнуть это существо на 5 футов, если оно провалило спасбросок Рефлекса, или на 10 футов, если оно критически провалило. Это @UUID[Compendium.pf2e-ru.journals.JournalEntry.TE5vtCwJvYQ6Lcjk.JournalEntryPage.IUMmAe6m8ilq2OQ3]{Принудительное передвижение}.</p>"
+  },
+  {
+   "id": "2hwNGs7WQnO6yv0Q",
+   "slug": "toppling-transformation",
+   "name": "Смещающее превращение",
+   "nameEn": "Toppling Transformation",
+   "level": 6,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Ваш размер увеличивается под действием эффекта @Trait[Polymorph]{полиморфа}.</p><hr /><p>Вы используете расширение своего тела как рычаг, чтобы сместить соседнее существо. Вы пытаетесь @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731] или @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP] соседнее существо. Для определения размера существа, на которое вы можете воздействовать, используйте конечный результат после срабатывания эффекта.</p>"
+  },
+  {
+   "id": "9sl2t3jb5ZdQA3K4",
+   "slug": "cant-you-see",
+   "name": "Разве вы не видите?",
+   "nameEn": "Can't You See?",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid",
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Обучен Оккультизму",
+    "Эксперт Скрытности"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Глаза не верят, разум не желает осознавать — и сколько бы те, кто может вас видеть, не пытались объяснить, что там что-то есть, взгляды их друзей лишь скользят по вам, словно боящиеся приземлиться птицы. Персонаж, который пытается @UUID[Compendium.pf2e.actionspf2e.Item.sn2hIy1iIJX9Vpgj]{Указать} на ваше местоположение, должен совершить @Check[flat|dc:14]{Чистую проверку}. При провале союзники указывающего персонажа неверно его понимают и всё ещё не уверены, где вы находитесь. При критическом провале союзники указывающего персонажа считают, что тот указал совсем в другое место, выбранное Мастером. По аналогии когда существо критически проваливает @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Поиск} в попытке найти вас, пока вы для него @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Спрятаны} или @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Необнаружены}, считает, что вы находитесь в другом месте на усмотрение Мастера. В любом случае, для существа, которое считает, что вы находитесь в другом месте, вы кажетесь @Condition[Hidden]{спрятанным}, однако при выборе вас в качестве цели и для дальнейших действий \"Поиска\" вы на самом деле считаетесь для него @Condition[Undetected]{необнаруженным}.</p>"
+  },
+  {
+   "id": "UFVw57jWNC4UCfyN",
+   "slug": "deimatic-display",
+   "name": "Отпугивание хищника",
+   "nameEn": "Deimatic Display",
+   "level": 8,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Обучен Запугиванию"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Имитируя демонстрацию угрозы животным, вы кажетесь больше и внушительнее. Сделайте бросок проверки Запугивания, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF] каждого врага в радиусе 30 футов. Эта проверка получает признак @Trait[Visual]{визуальный}, теряет признак @Trait[Auditory]{слуховой}, ивы не получаете штраф, если существо не понимает ваш язык. Совершите проверку только один раз, и сравните её результат с КС всех целей. Вы получаете бонус обстоятельства +2 против @Trait[Fungus]{грибов}, @Trait[Animal]{животных} и @Trait[Plant]{растений}, и штраф обстоятельства −2 против других существ. Каждая цель затем временно иммунна на 1 минуту.</p>"
+  },
+  {
+   "id": "po0WNUVwtaEBK8LH",
+   "slug": "eerie-environs",
+   "name": "Зловещее окружение",
+   "nameEn": "Eerie Environs",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid",
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Обучен Запугиванию",
+    "Обучен Скрытности"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Мир дикой природы может быть опасным для тех, кто к нему не привык — и вы делаете его ещё более устрашающим. Если вы @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Спрятаны} от существа, то можете попытаться [[/act demoralize]]{Деморализовать} его, не теряя состояния @Condition[Hidden]{спрятан} — для этого вы имитируете звуки странных зверей или заставляете листву угрожающе шуршать. Когда так делаете, вы не получаете обычного штрафа к своей проверке, если цель не понимает ваш язык.</p>"
+  },
+  {
+   "id": "BaKEnNbzbGlenmRv",
+   "slug": "eerie-traces",
+   "name": "Зловещие следы",
+   "nameEn": "Eerie Traces",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "concentrate",
+    "druid",
+    "exploration",
+    "move",
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Обучен Выживанию",
+    "Обучен Запугиванию"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Следы, которые вы оставляете, кажутся странными, сбивающими с толку и пугающими — они могут идти в обратном направлении или их можно найти в местах, через которые никто не подумал бы идти. Вы превращаете свои следы в зловещие отпечатки, двигаясь при этом с половиной скорости. Вам не нужно совершать проверку Выживания, чтобы изменить свои следы таким образом, но любой, кто пытается вас выследить, должен совершить спасбросок @Check[will|against:class-spell]{Воли} против вашего КС заклинаний или КС класса, в зависимости от того, что больше.</p><p><strong>Успех:</strong> Выслеживающее существо невредимо.</p><p><strong>Провал:</strong> Выслеживающее существо становится @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Напугано 1} на все время, пока идёт по вашим следам. Это состояние не уменьшается, пока существо не перестанет следовать за вами, и возвращается, если оно продолжает выслеживать вас. Если выслеживающее существо вступает с вами в столкновение, следуя по вашим следам, то оно начинает его с состоянием @Condition[Frightened]{напуган 1}.</p><p><strong>Критический провал:</strong> Как провал, но ваши пугающие отпечатки делают выслеживающее существо @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Напуганным 2}.</p>"
+  },
+  {
+   "id": "Le30algCdKIsxmeK",
+   "slug": "ferocious-shape",
+   "name": "Свирепое обличье",
+   "nameEn": "Ferocious Shape",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Дикое обличье"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы освоили обличье свирепых динозавров. Добавьте формы перечисленные в @UUID[Compendium.pf2e.spells-srd.Item.KhM8MhoUgoUjBMIz] к списку вашего заклинания @UUID[Compendium.pf2e.feats-srd.Item.VaIHQzOE5ibmbtqU]. Всякий раз, когда вы используете @UUID[Compendium.pf2e.spells-srd.Item.8RWfKConLYFZpQ9X], чтобы принять форму, которая дает вам особый модификатор Атлетики, вы получаете бонус состояния +1 к вашим проверкам Атлетики.</p>"
+  },
+  {
+   "id": "8rE5zLEVe4putosB",
+   "slug": "fey-caller",
+   "name": "Гость фей",
+   "nameEn": "Fey Caller",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы изучили некоторые уловки, которые используют феи, чтобы подчинить природную магию для иллюзий и уловок. Добавьте @UUID[Compendium.pf2e.spells-srd.Item.i35dpZFI7jZcRoBo], @UUID[Compendium.pf2e.spells-srd.Item.Ucf8eynbZMfUucjE] и @UUID[Compendium.pf2e.spells-srd.Item.2oH5IufzdESuYxat] к вашему списку заклинаний в качестве природных заклинаний.</p>"
+  },
+  {
+   "id": "6biVVoaqqUdQmQ37",
+   "slug": "fiery-retort",
+   "name": "Огненный ответ",
+   "nameEn": "Fiery Retort",
+   "level": 8,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "druid",
+    "fire"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Орден пламени"
+   ],
+   "frequency": {
+    "max": 1,
+    "per": "PT1M"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Оппонент находящийся рядом с вами попадает по вам оружием ближнего боя или безоружной атакой ближнего боя</p><p><strong>Частота:</strong> Раз в минуту</p><hr /><p>Игнорируя свою боль вы опаляете атакующего волной пламени. Спровоцировавший оппонент получает огненный урон равный вашему @Damage[(@actor.level)[fire]]{уровню}.</p>"
+  },
+  {
+   "id": "ffLzfZIq7LoNXqWO",
+   "slug": "floral-restoration",
+   "name": "Цветочное восстановление",
+   "nameEn": "Floral Restoration",
+   "level": 8,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "druid",
+    "healing",
+    "vitality"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Орден листа"
+   ],
+   "frequency": {
+    "max": 1,
+    "per": "day"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в день</p><hr /><p>Вы просите близлежащие растения поделиться с вами своей жизненной силой, чтобы восстановить ваше тело и магию. Вы восстанавливаете 1 очко фокусировки и @Damage[ceil(@actor.level/2)d8[vitality,healing]].</p><p>Вы должны находиться в области хотя бы 15 футов × 15 футов со здоровой растительной массой, хотя это может быть трава, лишайник, водоросли или любая другая форма естественной флоры. Использование <em>\"Цветочного восстановления\"</em> на данном участке природы не вредит ему, но это не позволяет этому участку природы отдать свою жизненную силу другому использованию <em>\"Цветочного восстановления\"</em> в течение 24 часов.</p><p>На 9-м уровне и каждые 2 последующих уровня, исцеление увеличивается на 1d8.</p>"
+  },
+  {
+   "id": "ASAXLrckAyTBYi8E",
+   "slug": "forgotten-presence",
+   "name": "Забытое присутствие",
+   "nameEn": "Forgotten Presence",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Сам мир старается сделать вас незамеченным и позабытым — воспоминания о вас затуманиваются, ваши портреты трескаются и лицо на них искажается, а чернила, которыми написано ваше имя, выцветают. Существа, пытающиеся совершить проверку @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Вспомнить информацию} про вас, получают штраф обстоятельства −2. Добавьте в свой список заклинаний @UUID[Compendium.pf2e.spells-srd.Item.FhOaQDTSnsY7tiam] в качестве природного заклинания.</p>"
+  },
+  {
+   "id": "qgW8uHJXJGl3DKBS",
+   "slug": "incredible-companion-druid",
+   "name": "Невероятный компаньон (Друид)",
+   "nameEn": "Incredible Companion (Druid)",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Взрослый зверь-компаньон"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваш зверь-компаньон продолжает расти и развиваться. Он становится ловким или свирепым зверем-компаньоном (на ваш выбор), получая дополнительные возможности в зависимости от вида компаньона (см. <a href=https://clck.ru/YpJiN>Виды компаньонов</a>).</p>"
+  },
+  {
+   "id": "BuVIM4cV7qhVZ2WF",
+   "slug": "raise-menhir",
+   "name": "Поднять менгир",
+   "nameEn": "Raise Menhir",
+   "level": 8,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "PT1H"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в час</p><hr /><p>Вы поднимаете друидический монумент, например стоячий камень или дерево, создавая мощный природный барьер, блокирующий другие виды магии. Монумент появляется в свободном квадрате на поверхности в радиусе 30 футов, делая этот квадрат @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#mestnostь]{Сложной местностью}. Выберите аркану, сакральную или оккультную; все существа в @Template[emanation|distance:15]{15-футовой эманации} от монумента получают бонус состояния +2 к спасброскам против эффектов с этим признаком. Монумент действует в течение 1 раунда, после чего разрушается и превращается в землю или увядает, но вы можете @UUID[Compendium.pf2e.actionspf2e.Item.3f5DMFu8fPiqHpRg]{Поддерживать} монумент вплоть до 1 минуты.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.AggnVD5loQHLb7zj]</p>"
+  },
+  {
+   "id": "wNHUryoRzlfDCFAd",
+   "slug": "soaring-shape",
+   "name": "Парящее обличье",
+   "nameEn": "Soaring Shape",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Дикое обличье"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Крылья освобождают вас от земных оков. Добавьте формы летучей мыши и птицы из @UUID[Compendium.pf2e.spells-srd.Item.NzXpEzcZAjuDTZjK] к вашему списку @UUID[Compendium.pf2e.spells-srd.Item.8RWfKConLYFZpQ9X]. Если у вас есть @UUID[Compendium.pf2e.feats-srd.Item.OWedlrKGsVZVkSnT], то вы еще добавляете форму осы. Если у вас есть @UUID[Compendium.pf2e.feats-srd.Item.Le30algCdKIsxmeK], то вы еще добавляете форму птерозавра. Всякий раз, когда вы используете <em>дикое обличье</em>, чтобы принять форму, которая даёт вам особый модификатор Акробатики, вы получаете бонус состояния +1 к проверкам Акробатики.</p>"
+  },
+  {
+   "id": "Jj6sVfIX81tgvSY4",
+   "slug": "wind-caller",
+   "name": "Призыватель ветра",
+   "nameEn": "Wind Caller",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Орден бури"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы приказываете ветрам поднять вас и нести по воздуху и позволяя преодолевать самые сильные встречные ветры. Вы получаете заклинание ордена @UUID[Compendium.pf2e.spells-srd.Item.gSFg9zKwgcNZLMEs].</p>"
+  },
+  {
+   "id": "Ob4w36tsd1WKSxZo",
+   "slug": "eerie-proclamation",
+   "name": "Зловещее заявление",
+   "nameEn": "Eerie Proclamation",
+   "level": 10,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "auditory",
+    "concentrate",
+    "curse",
+    "druid",
+    "linguistic",
+    "manipulate",
+    "primal",
+    "ranger"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Эксперт Выживания",
+    "Эксперт Оккультизма"
+   ],
+   "frequency": {
+    "max": 1,
+    "per": "PT1H"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в час</p><p><strong>Требования:</strong> Вы должны находиться в природной местности или же в заброшенной, либо сравнительно неиспользуемой искусственной местности (такой, как тёмная аллея или дом с привидениями)</p><hr /><p>Вы знаете, что в этом мире есть места, с которыми что-то не так — места, где птицы не поют и все время кажется, что за вами кто-то наблюдает. Вы умеете замечать и пробуждать такие места. Чтобы сделать это, вы должны указать на @Template[square|distance:10]{10-футовый квадрат} и сделать какое-либо пророческое заявление (пр. \"Это проклятая земля\" или \"Это дурное место\"). Следующее существо, попадающее на отмеченную территорию, должно совершить спасбросок @Check[will|against:spell]{Воли} против вашего КС заклинаний (для друида) или спасбросок @Check[will|against:ranger]{Воли} против вашего КС класса (для рейнджера).</p><hr /><p><strong>Успех:</strong> Цель невредима.</p><p><strong>Провал:</strong> С жертвой, находящееся на проклятой земле, случается что-то ужасное. Подробности остаются на усмотрение Мастера — это может быть вполне \"естественное\" происшествие (например, существо может наступить в старый медвежий капкан), либо же что-то более таинственное и зловещее. Цель получает состояние на 2 раунда. Совершите бросок [[/r 1d4]] и используйте колонку провала из таблицы ниже для определения состояния.</p><p><strong>Критический провал:</strong> Как провал, но эффект оказывается особенно ужасающим. Используйте колонку критического провала, и указанное состояние длится 1 минуту.</p><table class=\"pf2e remaster\"><thead><tr><th>d4</th><th>Провал</th><th>Критический провал</th></tr></thead><tbody><tr><td>1</td><td>@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Неуклюжесть 2}</td><td>@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Неуклюжесть 3}</td></tr><tr><td>2</td><td>@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Ослаблен 2}</td><td>@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Ослаблен 3}</td></tr><tr><td>3</td><td>@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Одурманен 2}</td><td>@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Одурманен 3}</td></tr><tr><td>4</td><td>@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Ослеплён}</td><td>@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Слепота} на 1 раунд, потом @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Ослеплён}</td></tr></tbody></table>"
+  },
+  {
+   "id": "F0MYBfiyOD8YHq5t",
+   "slug": "elemental-shape",
+   "name": "Стихийное обличье",
+   "nameEn": "Elemental Shape",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Дикое обличье"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы понимаете фундаментальные стихии природы таким образом, что можете наполнить ими свое тело и проявиться как их живое воплощение. Добавьте формы перечисленные в @UUID[Compendium.pf2e.spells-srd.Item.1K6AYGisvo9gqdhs] к списку вашего @UUID[Compendium.pf2e.spells-srd.Item.8RWfKConLYFZpQ9X]. Всякий раз, когда вы превращаетесь в другую форму, используя <em>дикое обличье</em>, вы получаете сопротивление 5 огню.</p>"
+  },
+  {
+   "id": "REgTwIVgI3j1FQiJ",
+   "slug": "harden-flesh",
+   "name": "Затвердевание плоти",
+   "nameEn": "Harden Flesh",
+   "level": 10,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "druid",
+    "earth"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Орден камня"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы стоите на земле из почвы или камня</p><hr /><p>Вы укрепляете свою кожу минералами взятыми из земли и камня. Вы до начала своего следующего хода получаете сопротивление 3 физическому урону, кроме адамантина. На 12-м уровне и каждые 4 уровня после него, сопротивление увеличивается на 1, до максимального 6 на 20-м уровне.</p>"
+  },
+  {
+   "id": "85V3vdew0gykEtmu",
+   "slug": "healing-transformation",
+   "name": "Исцеляющее превращение",
+   "nameEn": "Healing Transformation",
+   "level": 10,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "druid",
+    "spellshape"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете получить преимущество от изменяющей форму магии, для того, чтобы закрыть раны и залатать повреждения. Если ваше следующее действие — сотворение заклинания @Trait[Polymorph]{полиморфа} не являющееся чарами, которое выбирает целью только 1 существо, то оно еще восстанавливает этому существу 1d6 ОЗ за ранг заклинания. Это эффект @Trait[Healing]{исцеления}.</p>"
+  },
+  {
+   "id": "tXNfWDa6P7bCKrCt",
+   "slug": "overwhelming-energy",
+   "name": "Непреодолимая энергия",
+   "nameEn": "Overwhelming Energy",
+   "level": 10,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "druid",
+    "manipulate",
+    "sorcerer",
+    "spellshape",
+    "wizard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Друид:</strong> С помощью сложных жестов вы взываете к природной мощи вашего заклинания, чтобы преодолеть сопротивление врага.</p><p><strong>Чародей:</strong> Вы меняете свои заклинания, чтобы преодолеть сопротивления.</p><p><strong>Волшебник:</strong> Несколько кругов рун вращаются вокруг вашей руки, когда вы перегружаете ваше заклинание, чтобы преодолеть защиту вашего противника.</p><hr /><p>Если вашим следующим действием будет @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz], то заклинание игнорирует у цели сопротивление урону звуком, кислотой, огнём, холодом или электричеством, равное вашему уровню. Это применяется ко всему наносимому заклинанием урону, включая продолжительный урон, и урон, вызванный длящимися эффектами заклинания, такими как стена, созданная заклинанием @UUID[Compendium.pf2e.spells-srd.Item.IarZrgCeaiUqOuRu]. Иммунитеты существа не затрагиваются.</p>"
+  },
+  {
+   "id": "I9rSWQyueWHQyNxe",
+   "slug": "plant-shape",
+   "name": "Растительное обличье",
+   "nameEn": "Plant Shape",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Орден листа или Дикое обличье"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете принять форму растительного существа. Если у вас нет @UUID[Compendium.pf2e.feats-srd.Item.VaIHQzOE5ibmbtqU]{Дикого обличья}, вы можете сотворять заклинание @UUID[Compendium.pf2e.spells-srd.Item.zCcfPS4y5SrZzU2x] раз в день, усиленное до того же ранга, что и ваш наибольший слот заклинания друида.</p><p>Если у вас есть <em>\"Дикое обличье\"</em>, добавьте формы, перечисленные в заклинании <em>растительная форма</em> к ваше списку заклинания @UUID[Compendium.pf2e.spells-srd.Item.8RWfKConLYFZpQ9X], и когда вы меняете форму на другую, используя <em>дикое обличье</em>, то получаете сопротивление 5 яду.</p>"
+  },
+  {
+   "id": "Cp7UttoCxTyO1pDg",
+   "slug": "primal-howl",
+   "name": "Первобытный рёв",
+   "nameEn": "Primal Howl",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Невероятный компаньон"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваш компаньон может испустить вой, пронизанный вашей природной магией. Он получает продвинутый манёвр @UUID[Compendium.pf2e.actionspf2e.Item.wnZhAUiYcs2mv8sZ], в дополнение к тем продвинутым манёврам, которые он уже знает.</p>"
+  },
+  {
+   "id": "nWxNV9pFeBHV671W",
+   "slug": "pristine-weapon",
+   "name": "Первозданное оружие",
+   "nameEn": "Pristine Weapon",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Зелёное оружие"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваше зелёное оружие может пробивать сопротивления магических существ. Оружие считается сделанным из @UUID[Compendium.pf2e-ru.journals.JournalEntry.Vu0ZL4Lp4mxLAZHJ.JournalEntryPage.JqvMkGQ7pqdLpGwN#serebro]{Серебра} и @UUID[Compendium.pf2e-ru.journals.JournalEntry.Vu0ZL4Lp4mxLAZHJ.JournalEntryPage.JqvMkGQ7pqdLpGwN#holodnoe-zhelezo]{Холодного железа}. Если вы критически попадаете по существу, у которого есть слабость к серебру или холодному железу, то цель получает @Damage[1d6[bleed]], так как природная энергия внутри вашего оружия замедляет его естественное исцеление.</p>"
+  },
+  {
+   "id": "j5Xjr8vZuBhCixIr",
+   "slug": "side-by-side-druid",
+   "name": "Бок о бок (Друид)",
+   "nameEn": "Side by Side (Druid)",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Зверь-компаньон"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы и ваш зверь-компаньон сражаетесь в тандеме, отвлекая своих врагов и выводя их из равновесия. Всякий раз, когда вы и ваш активный зверь-компаньон оказываетесь рядом с одним и тем же противником, вы оба берете в тиски этого врага друг для друга, независимо от ваших фактических позиций.</p>"
+  },
+  {
+   "id": "vYfRgneZnHYBzUy5",
+   "slug": "thunderclap-spell",
+   "name": "Формирующее раскат грома",
+   "nameEn": "Thunderclap Spell",
+   "level": 10,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "druid",
+    "sonic",
+    "spellshape"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Орден бури"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваша молния раскалывает воздух, порождая мощную ударную волну. Если вашим следующим действием будет @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{Сотворение заклинания} с признаком @Trait[Electricity]{электричество} или наносящее урон электричеством, не имеющее продолжительности и требующее от существ спасброска, сила молнии заклинания создаёт раскат грома в дополнение к другим его эффектам. Каждое существо, провалившее спасбросок Рефлекса против этого заклинания, @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{Оглушено} на 1 раунд, а те, кто критически провалил спасбросок, также падают @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Ничком}.</p>"
+  },
+  {
+   "id": "aJyNVKbTdpWFoM5z",
+   "slug": "defensive-dismissal",
+   "name": "Защитное развеивание",
+   "nameEn": "Defensive Dismissal",
+   "level": 12,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Существо, о котором вы знаете, критически успешно наносит вам \"Удар\".</p><p><strong>Требования:</strong> На вас наложен эффект @Trait[Polymorph]{полиморфа}, который вы можете \"Развеять\".</p><hr /><p>Вы меняете форму, чтобы уклониться от потенциально смертельного удара. Вы @UUID[Compendium.pf2e.actionspf2e.Item.AjLSHZSWQ90exdLo]{Развеиваете} эффект @Trait[Polymorph]{полиморфа}, под которым находитесь, и результат спровоцировавшего \"Удара\" становится успехом, а не критическим успехом. Если в результате возвращения в обычную форму вы больше не помещаетесь в пространстве, это действие проваливается, и вы не \"Развеиваете\" от эффекта @Trait[Polymorph]{полиморфа}.</p>"
+  },
+  {
+   "id": "p0jZhb8PSswUsZaz",
+   "slug": "dragon-shape",
+   "name": "Драконье обличье",
+   "nameEn": "Dragon Shape",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Парящее обличье"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете принять форму одних из наиболее страшных в мире существ. Добавьте формы, перечисленные в @UUID[Compendium.pf2e.spells-srd.Item.5c692cCcTDXjSEzk] к вашему списку @UUID[Compendium.pf2e.spells-srd.Item.8RWfKConLYFZpQ9X]. Всякий раз, когда вы полиморфируетесь в другую форму, используя <em>дикое обличье</em>, то получаете на свой выбор сопротивление 5 дробящему урону или яду.</p>"
+  },
+  {
+   "id": "IK6xmiKfmotl8Hm9",
+   "slug": "explosive-metamorphosis",
+   "name": "Взрывная метаморфоза",
+   "nameEn": "Explosive Metamorphosis",
+   "level": 12,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "druid",
+    "spellshape"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы используете дополнительную природную энергию для превращения, создавая всплеск стихийной энергии, дополняющей ваше превращение. Если ваше следующее действие \"Сотворить\" не-чары @Trait[Morph]{трансформации} или @Trait[Polymorph]{полиморфа}, выберите кислоту, холод, электричество или огонь. Ваше превращение создает @Template[emanation|distance:5]{5-футовую эманацию} вокруг вашей новой формы, наносящей 1d6 урона этого типа за ранг заклинания. Каждое существо в этой области совершает простой спасбросок @Check[reflex|against:class-spell|basic|showDC:all]{Рефлекса} против вашего КС заклинаний.</p><p>Если ваше действие полиморфа имело признак соответствующего типа энергии, вы должны выбрать его, если это возможно. Это действие приобретает признак, соответствующей выбранному типу энергии.</p>"
+  },
+  {
+   "id": "qUoAthRX9cNVHT9s",
+   "slug": "garland-spell",
+   "name": "Формирующее гирлянду заклинание",
+   "nameEn": "Garland Spell",
+   "level": 12,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "druid",
+    "manipulate",
+    "spellshape"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Орден листа"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Если вашим следующим действием будет @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz] с признаком @Trait[Fungus]{грибковый} или @Trait[Plant]{растение}, в дистанции заклинания в @Template[burst|distance:10]{10-футовом взрыве} вырастает гирлянда растений. Растения являются @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#mestnostь]{Сложной и опасной местностью}, покрытой на ваш выбор шипами или ядовитыми лианами. Любое существо, попадающее в один из этих квадратов или заканчивающее свой ход в нем, получает 2d6 урона: (@Damage[(ternary(gte(@actor.level,20),4,ternary(gte(@actor.level,16),3,2)))d6[piercing]|options:area-damage] для шипов или @Damage[(ternary(gte(@actor.level,20),4,ternary(gte(@actor.level,16),3,2)))d6[poison]|options:area-damage] для лиан). Существо может получить этот урон только один раз за ход. Вы и ваш фамильяр невосприимчивы к этому урону.</p><p>Растения длятся в течение 1 минуты или пока вы не сотворите другое <em>\"Формирующее гирлянду заклинание\"</em>, в зависимости от того, что произойдёт раньше.</p><p>Урон увеличивается до 3d6 на 16-м уровне и 4d6 на 20-м уровне.</p>"
+  },
+  {
+   "id": "vwBD55BRDOatp4ZV",
+   "slug": "green-tongue",
+   "name": "Зелёный язык",
+   "nameEn": "Green Tongue",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Эмпатия растений"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы разделяете особое родство со всем зеленым и живым. Вы (и ваш фамильяр леший, если он есть) постоянно находитесь под эффектами @UUID[Compendium.pf2e.spells-srd.Item.qvwIwJ9QBihy8R0t]{Разговор с растениями}. Большинство растений, не являющихся существами, узнают вас как друида ордена листвы и дружелюбны к вам.</p>"
+  },
+  {
+   "id": "YZEG7LsiIIhwRB91",
+   "slug": "necromantic-deflection",
+   "name": "Отражение некромантии",
+   "nameEn": "Necromantic Deflection",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "champion",
+    "druid"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы наделяете свой щит живительной энергией для отражения вредоносной магии некромантии. Когда ваш щит поднят, вы получаете бонус обстоятельств щита к вашему КБ и спасброскам против заклинаний <a href=https://clck.ru/jk85T><s>`некромантии`</s></a>. Если у вас есть реакция @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8], то урон, полученный от заклинания некромантии, могут послужить триггером для этой реакции, даже если этот урон не физический.</p>"
+  },
+  {
+   "id": "hPanopG3TbXKr52O",
+   "slug": "pesh-skin",
+   "name": "Кожура пеша",
+   "nameEn": "Pesh Skin",
+   "level": 12,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "druid",
+    "morph"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы превращаетесь в растение с помощью заклинания @Trait[Polymorph]{полиморфа}.</p><hr /><p>Ваша растительная форма обрастает сотнями шипов, а ваша кровь вызывает легкие галлюцинации у существ, подвергшихся её воздействию. Каждый раз, когда существо прикасается к вам, бьет вас безоружной атакой ближнего боя или атакой оружием находясь рядом с вами, оно получает @Damage[1d6[piercing]]. Урон увеличивается до @Damage[2d6[piercing]] если заклинание полиморфа 8-го ранга или выше, или до @Damage[3d6[piercing]] если заклинание 10-го ранга.</p><p>Когда стоящее рядом существо наносит вам колющий или рубящий урон, оно должно совершить спасбросок @Check[fortitude|against:class|options:inflicts:stupefied]{Стойкости} против вашего КС класса, иначе станет @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Одурманено 1} (@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Одурманено 2} при критическом провале) до конца своего следующего хода.</p><p>Эти преимущества действуют до тех пор, пока вы не перестанете полиморфироваться в растение.</p>"
+  },
+  {
+   "id": "RSUmrIiFBEchdM8B",
+   "slug": "primal-focus",
+   "name": "Природное сосредоточение",
+   "nameEn": "Primal Focus",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваша связь с природой особенно сильна, и духи природы кружатся вокруг вас, помогая восстановить фокусировку. Каждый раз, когда вы @UUID[Compendium.pf2e.actionspf2e.Item.OSefkMgojBLqmRDh]{Фокусируетесь}, вы полностью восстанавливаете Запас Фокусировки.</p>"
+  },
+  {
+   "id": "I00uuseTfPypVgLQ",
+   "slug": "primal-summons",
+   "name": "Природный призыв",
+   "nameEn": "Primal Summons",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Зов природы"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Всякий раз, когда вы призываете союзника, вы можете усилить его с помощью мощи стихии. Вы получаете заклинание ордена @UUID[Compendium.pf2e.spells-srd.Item.kwlKUxEuT8T15YW6].</p>"
+  },
+  {
+   "id": "VzQtyHSjq12E4Dzh",
+   "slug": "purifying-spell",
+   "name": "Очищающее заклинание",
+   "nameEn": "Purifying Spell",
+   "level": 12,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "concentrate",
+    "druid",
+    "spellshape",
+    "water"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Орден волны"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы очищаете воду в теле существа, чтобы избавить его от болезни. Если ваше следующее действие — \"Сотворение\" @UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs]{Исцеления}, целясь в одно живое существо, то в дополнение к обычным эффектам <em>исцеления</em>, вы пытаетесь @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.E4Q7EiSG18sIvFwg]{Противодействовать} болезни или яду действующему на цель. Если вы так делаете, то <em>исцеление</em> получает признак @Trait[Water]{вода}.</p>"
+  },
+  {
+   "id": "ZaEK0IGhxqd1yH6Q",
+   "slug": "uplifting-winds",
+   "name": "Восходящие ветра",
+   "nameEn": "Uplifting Winds",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Орден бури"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ветры стремятся удержать вас в воздухе. Когда вы летите и @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz] с признаком @Trait[Air]{воздух} или @Trait[Electricity]{электричество}, вы получаете бонус состояния +10 футов к Скорости полета и можете немедленно \"Взлететь\" вверх до половины своей Скорости.</p>"
+  },
+  {
+   "id": "BlfgmJHjDyTVGdPs",
+   "slug": "wandering-oasis",
+   "name": "Блуждающий оазис",
+   "nameEn": "Wandering Oasis",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Мастер Выживания"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы окружены успокаивающей энергией. Вы и союзники в радиусе 60 футов от вас защищены от сильного окружающего жара и холода. Если вы являетесь легендой Выживания, то вы и ваши союзники еще защищены от экстремального жара и холода окружающей среды.</p>"
+  },
+  {
+   "id": "AV6KZvUed7GdhHzc",
+   "slug": "bizarre-transformation",
+   "name": "Странное превращение",
+   "nameEn": "Bizarre Transformation",
+   "level": 14,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "druid",
+    "manipulate",
+    "spellshape"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Дикое обличье"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>В обличья, которые вы принимаете, просто невозможно поверить — например, в чудовищно закрученные рога или кислотную слюну. Если вашим следующим действием будет \"Сотворение\" заклинания @UUID[Compendium.pf2e.spells-srd.Item.8RWfKConLYFZpQ9X]{Дикое обличье}, вы можете изменить тип урона одной безоружной атаки полученной от <em>дикого обличья</em> на один из следующих: дробящий, кислота, колющий, огонь, рубящий, холод, электричество или яд. Выбранная атака приобретает соответствующий признак.</p>"
+  },
+  {
+   "id": "wS9a03TKVu8FQ8wC",
+   "slug": "cleansing-transformation",
+   "name": "Очищающее превращение",
+   "nameEn": "Cleansing Transformation",
+   "level": 14,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Исцеляющее превращение"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы научились очищать организм от токсинов вместе с превращениями, совершаемыми с помощью магии меняющей форму. Когда вы используете @UUID[Compendium.pf2e.feats-srd.Item.85V3vdew0gykEtmu], ваше заклинание @Trait[Polymorph]{полиморфа} также может попытаться противодействовать одной болезни или яду, поразившему цель. Если вы не сможете успешно противостоять ему, вы не сможете использовать \"Очищающее превращение\" против этого конкретного недуга в течение 24 часов.</p>"
+  },
+  {
+   "id": "4Q9Q41KLPYJMdV4b",
+   "slug": "reactive-transformation",
+   "name": "Рефлекторное превращение",
+   "nameEn": "Reactive Transformation",
+   "level": 14,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Дикое обличье",
+    "Драконье обличье, Парящее обличье, Растительное обличье или Стихийное обличие"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> различается</p><hr /><p>Вы рефлекторно превращаетесь в момент опасности. Вы сотворяете @UUID[Compendium.pf2e.spells-srd.Item.8RWfKConLYFZpQ9X], чтобы в зависимости от триггера превратиться в одну из форм, дарованных имеющейся у вас способностью из предварительных условий. Сопротивление и слабость вашей формы применяются против спровоцировавшего урона.</p><hr /><p><strong>Триггер:</strong> Вы @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.QnqlEgRJdEsrdM9q]{Падаете} 10 футов или более</p><p><strong>Эффект:</strong> Выберите форму из @UUID[Compendium.pf2e.spells-srd.Item.NzXpEzcZAjuDTZjK].</p><hr /><p><strong>Триггер:</strong> Вы получаете дробящий урон или урон ядом</p><p><strong>Эффект:</strong> Выберите форму из @UUID[Compendium.pf2e.spells-srd.Item.5c692cCcTDXjSEzk], которая сопротивляется спровоцировавшему урону.</p><hr /><p><strong>Триггер:</strong> Вы получаете урон огнём</p><p><strong>Эффект:</strong> Выберите элементаля огня из @UUID[Compendium.pf2e.spells-srd.Item.1K6AYGisvo9gqdhs].</p><hr /><p><strong>Триггер:</strong> Вы получаете урон ядом</p><p><strong>Эффект:</strong> Выберите форму из @UUID[Compendium.pf2e.spells-srd.Item.zCcfPS4y5SrZzU2x].</p>"
+  },
+  {
+   "id": "TyWFsX9DliAdAVs8",
+   "slug": "sow-spell",
+   "name": "Посеять заклинание",
+   "nameEn": "Sow Spell",
+   "level": 14,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "concentrate",
+    "druid",
+    "spellshape"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы вкладываете свое заклинание в семечко. Если вашим следующим действием является \"Сотворение заклинания\" за 1 или 2 действия, то вместо этого, заклинание садится в квадрат рядом. Вы должны принять все решения относительно заклинания в момент его сотворения. В течение следующих 10 минут, вы можете направлять свое посеянное заклинание, чтобы оно проросло и произвело эффекты заклинания как реакцию, которая провоцируется, когда существо входит в квадрат посеянного заклинания или смежный с ним. У вас одновременно может быть только одно посеянное заклинание, и если вы не активируете заклинание в течение 10 минут, оно распадается и заклинание пропадает. Существо может заметить посеянное заклинание успешной проверкой @Check[perception|against:spell]{Восприятия} против вашего КС заклинаний.</p>"
+  },
+  {
+   "id": "3r5rg0BCqSh5RBNS",
+   "slug": "specialized-companion-druid",
+   "name": "Специализация компаньона (Друид)",
+   "nameEn": "Specialized Companion (Druid)",
+   "level": 14,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Невероятный компаньон"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваш зверь-компаньон продолжает набирать мощь и приобретать способности, и становится достаточно хитрым, чтобы получить специализацию. Он получает одну специализацию по вашему выбору (см. <a href=https://clck.ru/ZU3ng>Специализация зверя-компаньона</a>).</p><hr /><p><strong>Особенность:</strong> Вы можете выбрать эту способность вплоть до 3 раз. Каждый раз добавьте своему компаньону другую специализацию.</p>"
+  },
+  {
+   "id": "TpWS2b9ISHnXVfZg",
+   "slug": "timeless-nature",
+   "name": "Нестареющая природа",
+   "nameEn": "Timeless Nature",
+   "level": 14,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Благодаря поддерживающей вас природной магии, вы перестаете стареть. Переполняющая природная энергия дает вам бонус состояния +2 к спасброскам против болезней и природной магии.</p>"
+  },
+  {
+   "id": "4001krxk4fI1cTmV",
+   "slug": "towering-transformation",
+   "name": "Возвышающее превращение",
+   "nameEn": "Towering Transformation",
+   "level": 14,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "barbarian",
+    "druid",
+    "emotion",
+    "fear",
+    "mental",
+    "rage",
+    "visual"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Ваш размер увеличивается под действием эффекта @Trait[Polymorph]{полиморфа}.</p><hr /><p>Физический рост вашего превращения — зрелище, потрясающее врагов до глубины души. Каждый враг меньше вашего нового размера в радиусе 30 футов от вас должен совершить спасбросок @Check[will|against:class-spell|options:area-effect,inflicts:frightened]{Воли} против КС класса или КС заклинаний, в зависимости от того, что больше.</p><hr /><p><strong>Успех:</strong> Существо невредимо.</p><p><strong>Провал:</strong> Существо становится @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Напугано 1}.</p><p><strong>Критический провал:</strong> Существо @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Напугано 2} и вы можете оттолкнуть его от себя вплоть до 10 футов. Это @UUID[Compendium.pf2e-ru.journals.JournalEntry.TE5vtCwJvYQ6Lcjk.JournalEntryPage.IUMmAe6m8ilq2OQ3]{Принудительное передвижение}.</p>"
+  },
+  {
+   "id": "orjVLLoziFTmf1mz",
+   "slug": "verdant-metamorphosis",
+   "name": "Лиственная метаморфоза",
+   "nameEn": "Verdant Metamorphosis",
+   "level": 14,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Орден листа"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы превращаетесь в растительную версию самого себя. Вы получаете признак @Trait[Plant]{растение} и теряете любой признак, несоответствующий вашей новой форме (обычно @Trait[Humanoid]{гуманоид} для игровых персонажей, но также возможно @Trait[Animal]{животное} или @Trait[Fungus]{грибковый}). Вы также получаете действие @UUID[Compendium.pf2e.actionspf2e.Item.JAka1VWMPGOm5JpR]</p>"
+  },
+  {
+   "id": "rgs6OZJYCgi5At8J",
+   "slug": "effortless-concentration",
+   "name": "Непринуждённая концентрация",
+   "nameEn": "Effortless Concentration",
+   "level": 16,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "bard",
+    "druid",
+    "necromancer",
+    "sorcerer",
+    "summoner",
+    "witch",
+    "wizard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Начинается ваш ход.</p><hr /><p>Вы можете поддерживать заклинание, едва подумав об этом. Вы мгновенно получаете эффекты действия @UUID[Compendium.pf2e.actionspf2e.Item.3f5DMFu8fPiqHpRg]{Поддержание}, что позволяет вам продлить длительность одного из ваших активных заклинаний класса.</p>"
+  },
+  {
+   "id": "urYHB6VHhqvPMSy7",
+   "slug": "impaling-briars",
+   "name": "Прокалывающий шиповник",
+   "nameEn": "Impaling Briars",
+   "level": 16,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Орден листа"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете заполнить область разрушительным шиповником, который пронзает ваших врагов и мешает им. Вы получаете заклинание ордена @UUID[Compendium.pf2e.spells-srd.Item.oGV6YdpZLIG4G4gH].</p>"
+  },
+  {
+   "id": "54JzsYCx3uoj7Wlz",
+   "slug": "monstrosity-shape",
+   "name": "Чудовищное обличье",
+   "nameEn": "Monstrosity Shape",
+   "level": 16,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Дикое обличье"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете превращаться в мощное магическое существо. Добавьте формы фиолетового червя и морского змея, перечисленные в @UUID[Compendium.pf2e.spells-srd.Item.8AMvNVOUEtxBCDvJ] к вашему списку @UUID[Compendium.pf2e.spells-srd.Item.8RWfKConLYFZpQ9X]. Если у вас есть @UUID[Compendium.pf2e.feats-srd.Item.wNHUryoRzlfDCFAd], то еще добавьте форму феникса.</p>"
+  },
+  {
+   "id": "MXCIjS0cnmy3CLvP",
+   "slug": "too-much-to-swallow",
+   "name": "Слишком много, чтобы проглотить",
+   "nameEn": "Too Much to Swallow",
+   "level": 16,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Дикое обличье"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> На вас наложен эффект, от которого вы можете попытаться @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9].</p><hr /><p>Хотя в обычной ситуации вы можете быть достаточно маленьким, чтобы схватить вас, вы можете изменить это в один момент. Вы сотворяете @UUID[Compendium.pf2e.spells-srd.Item.8RWfKConLYFZpQ9X]. Если вы приняли новую форму, которая слишком велика для эффекта, вы автоматически \"Вырветесь\". В противном случае вы пытаетесь \"Вырваться\". Если при этом заканчивается эффект, при котором вы вошли в пространство существа, например @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.uJSseLa57HZYSMUu], выйдите из него в соседнюю область, где может поместиться ваша новая форма.</p>"
+  },
+  {
+   "id": "2RaDe6Fi4t7S2IDF",
+   "slug": "invoke-disaster",
+   "name": "Вызвать бедствие",
+   "nameEn": "Invoke Disaster",
+   "level": 18,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Призыватель ветра"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете обрушить на своих врагов ярость природы. Вы получаете заклинание ордена @UUID[Compendium.pf2e.spells-srd.Item.XYhU3Wi94n1RKxTa].</p>"
+  },
+  {
+   "id": "xAIUuSw5A85XEStY",
+   "slug": "perfect-form-control",
+   "name": "Идеальное управление формой",
+   "nameEn": "Perfect Form Control",
+   "level": 18,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Сила +4",
+    "Управление формой"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Благодаря магии и мышечной памяти, вы можете оставаться в вашей альтернативной форме бесконечно; возможно вы даже забыли свою изначальную форму. Когда вы используете @UUID[Compendium.pf2e.feats-srd.Item.RsluSLtSWq1vN8Hc], вместо длительности в 1 час, @UUID[Compendium.pf2e.spells-srd.Item.8RWfKConLYFZpQ9X] длится постоянно пока вы не @UUID[Compendium.pf2e.actionspf2e.Item.AjLSHZSWQ90exdLo]{Развеете} его.</p>"
+  },
+  {
+   "id": "AbjVJIBdNjbQbVnV",
+   "slug": "primal-aegis",
+   "name": "Природная эгида",
+   "nameEn": "Primal Aegis",
+   "level": 18,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы окружаете себя толстым полем защитной природной энергии. Вы и союзники в радиусе 30 футов от вас получаете сопротивление, равное вашему модификатору Мудрости, от кислоты, холода, электричества, огня, энергии жизненности и пустоты.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.5PIaLkys5ZqP2BUv]</p>"
+  },
+  {
+   "id": "p353WH847errsNvh",
+   "slug": "apex-companion",
+   "name": "Наивысший компаньон",
+   "nameEn": "Apex Companion",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Зверь-компаньон"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете призвать сущность каждого животного определенного вида, чтобы временно превратить свое животное в образец своего вида. Вы изучаете заклинание ордена @UUID[Compendium.pf2e.spells-srd.Item.qqQYrXaRJXr7uc4i].</p>"
+  },
+  {
+   "id": "CuJzCxGwd1EZDift",
+   "slug": "cunning-trickster-mask",
+   "name": "Маска хитрого ловкача",
+   "nameEn": "Cunning Trickster Mask",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "archetype",
+    "druid",
+    "wizard"
+   ],
+   "rarity": "rare",
+   "prerequisites": [
+    "Посвящение волшебника или Посвящение друида"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваша маска несет в себе наследие Зеленого Паука, Оратора Нужд, позволяя вам обманывать и перехитрять своих врагов. Вы можете совершить @UUID[Compendium.pf2e.actionspf2e.Item.QNAVeNKtHA0EUw4X] против цели в радиусе 30 футов, и если вы преуспели или критически преуспели, цель \"Финта\" получает штраф обстоятельства −2 к спасброскам против ваших заклинаний до начала вашего следующего хода. Если у вас нет способности @UUID[Compendium.pf2e.feats-srd.Item.sIeuPW0j39fTZm08], вы получаете её как бонусную способность, что позволяет вам маскировать заклинания от чужих глаз. Если у вас уже есть способность \"Скрыть заклинание\", вы можете использовать \"Скрыть заклинание\" один раз в раунд как свободное действие (@Glyph[Free]), вместо одиночного действия.</p>"
+  },
+  {
+   "id": "HxO0Sh3hNFMoSsTB",
+   "slug": "emancipators-mask",
+   "name": "Маска освободителя",
+   "nameEn": "Emancipator's Mask",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "archetype",
+    "druid",
+    "wizard"
+   ],
+   "rarity": "rare",
+   "prerequisites": [
+    "Посвящение волшебника или Посвящение друида"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваша маска наделяет вас способностями Свистящего Бумажного Змея, Бдительного Провидца, освободившего тысячи людей. Когда вы пытаетесь освободить кого-то от эффекта, который @Condition[Immobilized]{обездвиживает}, @Condition[Paralyzed]{парализует} или @Condition[Controlled]{контролирует} его, бросьте дважды и возьмите лучший результат; это эффект @Trait[Fortune]{удачи}. Мастер может решить, что этот эффект удачи применяется при попытке снять другие состояния или эффекты, чтобы освободить другого. Сразу после того как @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz] не являющееся чарами, направленное только на одно существо, вы можете разрешить цели совершить проверку @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9].</p>"
+  },
+  {
+   "id": "f4k5ripShCn5orZB",
+   "slug": "grand-medics-mask",
+   "name": "Маска великого врача",
+   "nameEn": "Grand Medic's Mask",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "archetype",
+    "druid",
+    "wizard"
+   ],
+   "rarity": "rare",
+   "prerequisites": [
+    "Посвящение волшебника или Посвящение друида"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваша маска пропитана восстанавливающей магией, связанной с Горным Козлом, Цвещутим Полем, поэтому она постоянно ремонтирует себя. Вы получаете быстрое исцеление 5. Если вы потеряете конечность или другую часть тела, она отрастет в течение 1 дня. Сразу после @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz] не являющееся чарами, нацеленного только на одно существо, вы можете выбрать, чтобы заклинание также давало этому существу временные ОЗ, равные рангу заклинания, до начала вашего следующего хода.</p>"
+  },
+  {
+   "id": "1ul2dasQBdlaMEC5",
+   "slug": "heart-of-the-kaiju",
+   "name": "Сердце кайдзю",
+   "nameEn": "Heart of the Kaiju",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Чудовищное обличье"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Близкое наблюдение за мощью кайдзю Короля Могару, Алру и Торалоа пробудило в вас новую свирепость. Когда вы превращаетесь, используя @UUID[Compendium.pf2e.feats-srd.Item.54JzsYCx3uoj7Wlz], вы можете принять форму кайдзю. Когда вы берёте эту способность, выберите урон звуком, кислотой, огнём, холодом или электричеством; это урон, наносимый вашей <em>\"Атакой дыханием\"</em>. Впоследствии вы не сможете изменить этот выбор. Боевая форма имеет Исполинский размер и следующие особые способности; значения урона уже включают дополнительную кость от заклинания 9-го ранга.</p><p><strong>Кайдзю:</strong> Скорость 40 футов; сопротивление 5 физическому урону</p><p><strong>Ближний бой:</strong> @Glyph[Action 1] челюсти (@Trait[Reach 20]{досягаемость 20 футов}), <strong>Урон:</strong> 3d12+20 колющий</p><p><strong>Ближний бой:</strong> @Glyph[Action 1] когти (@Trait[Agile]{быстрое}, @Trait[Reach 20]{досягаемость 20 футов}), <strong>Урон:</strong> 3d8+20 рубящий</p><p><strong>Атака дыханием:</strong> @Glyph[Action 2] (@Trait[Primal]{природный}) Каждое существо в @Template[cone|distance:60]{60-футовом конусе} получает @Damage[15d6[@item.flags.system.rulesSelections.damageType]|options:area-damage] (выбранного вами типа урона), с простым спасброском @Check[reflex|against:spell|basic|options:area-effect]{Рефлекса} против вашего КС заклинаний. После активации, вашу <em>\"Атаку дыханием\"</em> нельзя использовать снова [[/r 1d4 #Перезарядка атаки дыханием]]{1d4 раунда}.</p>"
+  },
+  {
+   "id": "Chu6s3xVnpOB64GH",
+   "slug": "hierophants-power",
+   "name": "Сила иерофанта",
+   "nameEn": "Hierophant's Power",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы переплетены с природным миром, и его полная сила течет через вас. Вы получаете дополнительный слот заклинания 10-го ранга.</p>"
+  },
+  {
+   "id": "BQkk7qSSRTFc5jNG",
+   "slug": "ley-line-conduit",
+   "name": "Проводник лей-линий",
+   "nameEn": "Ley Line Conduit",
+   "level": 20,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "concentrate",
+    "druid",
+    "manipulate",
+    "spellshape"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "PT1M"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в минуту</p><hr /><p>Вы можете сотворять свои заклинания без особых усилий, черпая силу из лей-линий мира. Если ваше следующее действие — @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz] 5-го ранга или ниже, которое не имеет продолжительности, то вы не тратите подготовленное заклинание когда сотворяете его.</p>"
+  },
+  {
+   "id": "nn7DiYYWinsSYrZy",
+   "slug": "protective-spirit-mask",
+   "name": "Маска защитного духа",
+   "nameEn": "Protective Spirit Mask",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "archetype",
+    "druid",
+    "wizard"
+   ],
+   "rarity": "rare",
+   "prerequisites": [
+    "Посвящение волшебника или Посвящение друида"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваша маска несет в себе защитные инстинкты Белого Быка, Кузнеца Рогов, и никто не причинит вреда вашим союзникам, пока вы можете что-то сказать по этому поводу. Сразу после того как вы \"Сотворяете заклинание\" не являющееся чарами, нацеленное только на одного союзника, вы можете выбрать, чтобы это заклинание также давало этому существу бонус обстоятельства +1 к КБ до начала вашего следующего хода. @UUID[Compendium.pf2e.feat-effects.Item.kzSjzK72CQ67wfBH]</p><p>Вы также получаете реакцию @UUID[Compendium.pf2e.adventure-specific-actions.Item.KIU5eDZP9VyQIfas].</p>"
+  },
+  {
+   "id": "SS8JSDB2P0SFX1KH",
+   "slug": "sky-master-mask",
+   "name": "Маска повелителя неба",
+   "nameEn": "Sky Master Mask",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "archetype",
+    "druid",
+    "wizard"
+   ],
+   "rarity": "rare",
+   "prerequisites": [
+    "Посвящение волшебника или Посвящение друида"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваша маска хранит наследие Черной Цапли, Крыла Знаний, объединившего аэромантов Империи Шори. Вы можете использовать остаточную магическую силу, чтобы летать. Вы получаете Скорость полёта, равную вашей Скорости. Сразу после того как вы \"Сотворили заклинание\" не являющееся чарами, нацеленное только на вас, ваша Скорость полёта удваивается до начала вашего следующего хода.</p>"
+  },
+  {
+   "id": "tFUo2tsdreWBxMfs",
+   "slug": "stalking-feline-mask",
+   "name": "Маска преследующей кошки",
+   "nameEn": "Stalking Feline Mask",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "archetype",
+    "druid",
+    "wizard"
+   ],
+   "rarity": "rare",
+   "prerequisites": [
+    "Посвящение волшебника или Посвящение друида"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Подобно Лазурному Леопарду, Терпеливому Надзирателю, ваша маска позволяет вам чувствовать себя как дома в ночи и учит использовать темноту для охоты. Вы получаете сильное ночное зрение. Сразу после того, как вы @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz] не являющееся чарами с признаком @Trait[Shadow]{тень} или @Trait[Darkness]{тьма}, вы можете попытаться @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa] или @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4] свободным действием (@Glyph[Free]). При этом вы должны выполнить обычные требования выбранного вами действия, например, иметь укрытие или сокрытие для \"Прятаться\" и быть @Condition[Undetected]{необнаруженным} или @Condition[Hidden]{спрятанным} для \"Красться\".</p>"
+  },
+  {
+   "id": "dj0aOPPcDOqmptpX",
+   "slug": "storytellers-mask",
+   "name": "Маска рассказчика",
+   "nameEn": "Storyteller's Mask",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "archetype",
+    "druid",
+    "wizard"
+   ],
+   "rarity": "rare",
+   "prerequisites": [
+    "Посвящение волшебника или Посвящение друида"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваша маска помнит истории Скачущей Лягушки, Сказителя Прошлого и Будущего. Вы можете сотворять @UUID[Compendium.pf2e.spells-srd.Item.qsNeG9KZpODSACMq] раз в день, как врождённое заклинание, либо арканное, если у вас @UUID[Compendium.pf2e.feats-srd.Item.oQ6EZRFXbHWCx08C]{Посвящение волшебника}, либо природное, если у вас @UUID[Compendium.pf2e.feats-srd.Item.vhw3n86TEs6laopA]{Посвящение друида}, но с продолжительностью 10 минут вместо 1 часа. Сразу после \"Сотворения заклинания\" не являющееся чарами, нацеленного только на одного противника, вы можете @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Вспомнить информацию} об этом противнике.</p>"
+  },
+  {
+   "id": "6PCNYExygF5890Fl",
+   "slug": "thick-hide-mask",
+   "name": "Маска толстой шкуры",
+   "nameEn": "Thick Hide Mask",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "archetype",
+    "druid",
+    "wizard"
+   ],
+   "rarity": "rare",
+   "prerequisites": [
+    "Посвящение волшебника или Посвящение друида"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваша маска наделяет вас прочностью Слона, Зачарованного Хрониста. Увеличьте ваши максимальные ОЗ на 20. Сразу после @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz] не являющееся чарами, нацеленного только на вас, вы получаете сопротивление 10 ко всему физическому урону до начала вашего следующего хода.</p>"
+  },
+  {
+   "id": "XHOhAHv2HLdJQz2q",
+   "slug": "tireless-guides-mask",
+   "name": "Маска неутомимого проводника",
+   "nameEn": "Tireless Guide's Mask",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "archetype",
+    "druid",
+    "wizard"
+   ],
+   "rarity": "rare",
+   "prerequisites": [
+    "Посвящение волшебника или Посвящение друида"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>В вашей маске хранится наследие Золотого Змея, Неутомимого Проводника, что позволяет вам с легкостью направлять других. Ваши союзники могут использовать @UUID[Compendium.pf2e.actionspf2e.Item.tfa4Sh7wcxCEqL29], чтобы повторять за вами при использовании любого из ваших обученных навыков, в дополнение к навыкам, в которых вы являетесь экспертом или лучше. Когда они повторяют за вами, когда вы используете обученный навык, их бонус обстоятельства равен +1. Сразу после @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{Сотворения} заклинания, не являющегося чарами, нацеленного только на одного вашего союзника, этот союзник может @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Переместиться} свободным действием (@Glyph[Free]).</p>"
+  },
+  {
+   "id": "mGzPR7M9H733j2wN",
+   "slug": "true-shapeshifter",
+   "name": "Истинный оборотень",
+   "nameEn": "True Shapeshifter",
+   "level": 20,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "concentrate",
+    "druid"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Дикое обличье",
+    "Драконье обличье"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы выходите за пределы ограничений формы. Раз в день, вы можете превратиться в кайдзю с эффектами @UUID[Compendium.pf2e.spells-srd.Item.ZXwxs5tRjEGrjAJT]; если у вас есть @UUID[Compendium.pf2e.feats-srd.Item.I9rSWQyueWHQyNxe], то можете превратиться в зеленого человека. Вы также получаете активность @UUID[Compendium.pf2e.actionspf2e.Item.pn557VVMaNJyq0jX]</p>"
+  },
+  {
+   "id": "Lbpm0OrQb4u2LVtj",
+   "slug": "verdant-presence",
+   "name": "Присутствие зелени",
+   "nameEn": "Verdant Presence",
+   "level": 20,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "druid"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "PT1H"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в час</p><p><strong>Триггер:</strong> Вы получаете урон или сотворяете природное заклинание.</p><hr /><p>Живительные свойства сфер эона расцветают внутри вас. На всех поверхностях в радиусе 60 футов вокруг вас магическим образом появляются маленькие растения или грибы. Эта жизнь увядает спустя 1 день, если окружающая среда не может её поддержать. Каждый раз при использовании этой способности, вы можете выбрать одну из следующих опций.</p><ul><li>Вы можете сделать так, что любое количество 5-футовых квадратов в области будет покрыто зарослями, который является @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#mestnostь]{Сложной местностью} и обеспечивает @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#ukrytie]{Небольшое укрытие}.</li><li>Вы можете вызвать появление дерева или гигантского гриба в любом свободном пространстве области; он занимает весь 5-футовый квадрат и обеспечивает стандартное @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#ukrytie]{Укрытие}. Дерево или гриб имеет Твёрдость 5 и 50 ОЗ.</li></ul>"
+  },
+  {
+   "id": "20Yax5lEqjftKBHZ",
+   "slug": "vigilant-mask",
+   "name": "Маска бдительности",
+   "nameEn": "Vigilant Mask",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "archetype",
+    "druid",
+    "wizard"
+   ],
+   "rarity": "rare",
+   "prerequisites": [
+    "Посвящение волшебника или Посвящение друида"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваша маска наделяет вас экстраординарными магическими чувствами Пунцовой Пасти, Гиены что Смотрит Между. Вы получаете @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.q2chuQ4Am5puc9Cc#nyuh]{Нюх} как @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.q2chuQ4Am5puc9Cc#tochnye-chuvstva]{Точное чувство} с дистанцией 60 футов. Если у вас уже есть @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.q2chuQ4Am5puc9Cc#nyuh]{Нюх} как @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.q2chuQ4Am5puc9Cc#tochnye-chuvstva]{Точное чувство}, увеличьте его дистанцию на 60 футов. Иногда вы можете уловить слабый запах самой магии. Сразу после @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz] не являющееся чарами, ваш нюх распространяется между мирами, как у Пунцовой Пасти. Благодаря этому вы можете учуять эфирных существ, тех кто находится в межпространственном кармане с отверстием, находящимся в радиусе действия вашего нюха, @Trait[Incorporeal]{бестелесных} существ и предметы, не имеющие материальной формы или не полностью совпадающие с реальностью. В отличие от обычного нюха, это @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.q2chuQ4Am5puc9Cc#netochnye-chuvstva]{Неточное чувство}.</p>"
+  }
+ ]
+}

@@ -2,35 +2,31 @@
 (window.CLASS_TEXT = window.CLASS_TEXT || {})["doc"] = {
  "root": {
   "name": "Бард",
-  "html": "An occult spellcaster whose performances are magic: compositions inspire allies and hinder foes. The muse is chosen at 1st level (cards above the tree) and grants its muse feat; some bard feats require a particular muse.<hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=32\">Bard Spellcasting</a></h4><p>You draw upon magic from esoteric knowledge. You are a spellcaster and can cast spells of the <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=3\">occult</a> tradition using the Cast a Spell activity (see <a href=\"https://2e.aonprd.com/Rules.aspx?ID=280\">Casting Spells</a>). As a bard, when you cast spells, your incantations might be musical riffs or clever limericks, your gestures might incorporate dance and dramatic pantomiming, and you might accompany your spellcasting by playing a musical instrument.</p><p>Each day, you can cast up to two 1st-rank spells. You must know spells to cast them, and you learn them via the spell repertoire class feature. The number of spells you can cast each day is called your spell slots. As you increase in level as a bard, your number of spells per day increases, as does the highest rank of spells you can cast, as shown on the Bard Spells per Day table.</p><p>Some of your spells require you to attempt a spell attack to see how effective they are or have your enemies roll against your spell DC (typically by attempting a saving throw). Since your key attribute is Charisma, your spell attack modifiers and spell DCs use your Charisma modifier.</p><p>When you get spell slots of 2nd rank and higher, you can fill those slots with stronger versions of lower-rank spells. This increases the spell's rank, heightening it to match the spell slot. You must have a spell in your spell repertoire at the rank you want to cast in order to heighten it to that rank. Many spells have specific improvements when they are <a href=\"https://2e.aonprd.com/Rules.aspx?ID=273\">heightened</a> to certain ranks. The signature spells class feature lets you heighten certain spells freely.</p><p>Some of your spells are cantrips. A cantrip is a special type of spell that doesn't use spell slots. You can cast a cantrip at will, any number of times per day. A cantrip is automatically heightened to half your level rounded up—this is usually equal to the highest rank of bard spell slot you have. For example, as a 1st-level bard, your cantrips are 1st-rank spells, and as a 5th-level bard, your cantrips are 3rd-rank spells.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=32\">Spell Repertoire</a></h4><p>The collection of spells you can cast is called your spell repertoire. At 1st level, you learn two 1st-rank occult spells of your choice and five occult cantrips of your choice. You choose these from the common spells from the <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=3\">occult</a> list or from other occult spells to which you have access. You can cast any spell in your spell repertoire by using a spell slot of an appropriate spell rank.</p><p>You add to this spell repertoire as you increase in level. Each time you get a spell slot (see the Bard Spells per Day table), you add a spell to your spell repertoire of the same rank. At 2nd level, you select another 1st-rank spell; at 3rd level, you select two 2nd-rank spells, and so on. When you add spells, you might add a higher-rank version of a spell you already have, so you can cast a heightened version of that spell.</p><p>Though you gain them at the same rate, your spell slots and the spells in your spell repertoire are separate. If a feat or other ability adds a spell to your spell repertoire, it wouldn't give you another spell slot, and vice versa.</p><p>As you gain new spells in your repertoire, you might want to replace some of the spells you previously learned. Each time you gain a level and learn new spells, you can swap out one of your old spells for a different spell of the same rank. This spell can be a cantrip. You can also swap out spells by retraining during <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2447\">downtime</a>.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=32\">Composition Spells</a></h4><p>You can infuse your performances with magic to create unique effects called compositions. Compositions are a special type of spell that often require you to use the Performance skill when casting them. Composition spells are a type of focus spell. It costs 1 Focus Point to cast a focus spell, and you start with a focus pool of 1 Focus Point. You refill your focus pool during your daily preparations, and you can regain 1 Focus Point by spending 10 minutes using the Refocus activity to perform, write a new composition, or otherwise engage your muse.</p><p>Focus spells are automatically heightened to half your level rounded up, much like cantrips. Focus spells don't require spell slots, and you can't cast them using spell slots. Taking feats can give you more focus spells and increase the size of your focus pool, though your focus pool can never hold more than 3 Focus Points. The full rules for focus spells appear <a href=\"https://2e.aonprd.com/Rules.aspx?ID=276\">here</a>.</p><p>You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=381\"><i>counter performance</i></a> composition spell, protecting against <a href=\"https://2e.aonprd.com/Traits.aspx?ID=16\">auditory</a> and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=163\">visual</a> effects.</p><p>Composition cantrips are special composition spells that don't cost Focus Points, so you can use them as often as you like. Composition cantrips are in addition to the cantrips you choose with bard spellcasting. Unlike other cantrips, you can't swap out composition cantrips gained from bard feats at a later level, unless you swap out the specific feat via <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2447\">retraining</a>.</p><p>You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=386\"><i>courageous anthem</i></a> composition cantrip, which boosts your allies' attacks, damage, and defense against <a href=\"https://2e.aonprd.com/Traits.aspx?ID=68\">fear</a>.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=32\">Signature Spells</a></h4><p>Experience allows you to cast some spells more flexibly. For each spell rank you have access to, choose one spell of that rank to be a signature spell. You don't need to learn heightened versions of signature spells separately; instead, you can heighten these spells freely. If you've learned a signature spell at a higher rank than its minimum, you can also cast all its lower-rank versions without learning those separately. If you swap out a signature spell, you can choose a replacement signature spell of the same spell rank at which you learned the previous spell. You can also retrain specifically to change a signature spell to a different spell of that rank without swapping any spells; this takes as much time as retraining a spell normally does.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=32\">Performer's Heart</a></h4><p>The greatest performances require an understanding of your own mind and flawless concentration. Your proficiency rank for Will saves increases to master. When you roll a success on a Will save, you get a critical success instead.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=32\">Greater Performer's Heart</a></h4><p>Your performances warp the mind and cause emotions to flower, and understanding how to do this also forges an incomparable understanding of your own mind. Your proficiency rank for Will saves increases to legendary. When you roll a critical failure on a Will save, you get a failure instead. When you fail a Will save against an effect that deals damage, you take half damage.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=32\">Magnum Opus</a></h4><p>You have tuned your spellcasting to the highest caliber. Add two common 10th-rank occult spells to your repertoire. You gain a single 10th-rank spell slot you can use to cast these spells using bard spellcasting. Unlike other spell slots, you can't use 10th-rank slots with abilities that give you more spell slots or that let you cast spells without expending spell slots. You don't gain more 10th-rank spells as you level up, but you can take the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=212\">Perfect Encore</a> feat to gain a second slot.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=32",
-  "note": "Описание есть только в оригинале Archives of Nethys."
+  "html": "<h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Колдовство барда</a></h4><p>Вы черпаете магию из эзотерических знаний. Вы можете сотворять оккультные заклинания, используя активность <i>Сотворение заклинания</i>.</p><p>Как бард, когда вы Сотворяете заклинание, ваши заклинания могут быть музыкальными риффами или умными лимериками, ваши жесты могут включать танцы и драматическую пантомиму, и вы можете сопровождать свои заклинания игрой на музыкальном инструменте.</p><p>Каждый день, вы можете сотворять вплоть до 2 заклинаний 1-го ранга. Чтобы сотворять заклинания, вы должны знать их, а изучаете вы их с помощью особенности класса <i>Репертуар заклинаний</i>. Количество заклинаний, которые вы можете сотворять каждый день называется слотами заклинаний.</p><p>По мере повышения уровней как бард, количество заклинаний в день увеличивается, как и наивысший ранг заклинаний, которые вы можете колдовать (<i>Таблица заклинаний барда в день</i>).</p><p>Чтобы узнать насколько ваши заклинания эффективны, некоторые из них требуют совершить атаку заклинанием, или заставить вашего врага совершать бросок против вашего КС заклинаний (обычно совершая спасбросок). Так как ваша ключевой атрибут это Харизма, атаки заклинаниями и КС заклинаний используют модификатор Харизмы.</p><p><strong>Усиление заклинаний</strong></p><p>Когда вы получаете слоты заклинаний 2-го ранга и выше, то можете заполнить их усиленными версиями заклинаний низкого ранга. Это увеличивает ранг заклинания, усиливая его, чтобы он соответствовал рангу слота. Чтобы усилить заклинание до желаемого ранга, вы должны иметь его в своём репертуаре с этим рангом. Многие заклинания имеют определённые улучшения, когда усиливаются до определённого ранга. Особенность класса <i>Коронные заклинания</i> позволяет вам свободно усиливать определённые заклинания.</p><p><strong>Чары</strong></p><p>Некоторые из ваших заклинаний — чары. Чары — это особый вид заклинаний, которые не используют слоты. Вы можете сотворять чары по желанию, сколько угодно раз в день. Чары всегда автоматически усиливаются до половины вашего уровня, округлённой в большую сторону, что обычно равняется самому высокому имеющемуся рангу слота заклинания барда. Например, как у барда 1-го уровня, ваши чары имеют 1-й ранг, а как бард 5-го уровня, вы обладаете чарами 3-го ранга.</p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Репертуар заклинаний</a></h4><p><strong>Бард:</strong> </p><p></p><p></p><p><strong>Замена заклинаний в вашем репертуаре</strong></p><p></p><hr><p><strong>Оракул:</strong> </p><p></p><p></p><p><strong>Замена заклинаний в вашем репертуаре</strong></p><p></p><hr><p><strong>Экстрасенс:</strong> </p><p></p><p></p><p><strong>Замена заклинаний в вашем репертуаре</strong></p><p></p><hr><p><strong>Чародей:</strong> </p><p></p><p></p><p><strong>Замена заклинаний в вашем репертуаре</strong></p><p></p><hr><p><strong>Призыватель:</strong> </p><p></p><p></p><p><strong>Замена заклинаний в вашем репертуаре</strong></p><p></p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Заклинания-композиции</a></h4><p>Вы можете наделить свои выступления магией, чтобы создать уникальные эффекты, называемые композициями. Композиции это особый вид заклинаний, которые часто требуют от вас использовать навык Выступление, при их сотворении. Заклинания-композиции — вид заклинаний фокусировки. Сотворение заклинания фокусировки стоит 1 Очко Фокусировки, и вы начинаете с 1 очком в запасе. Вы восполняете свой запас очков фокусировки во время ежедневных приготовлений, и можете восстановить 1 Очко Фокусировки, тратя 10 минут на использование активности <i>Сфокусироваться</i>, во время которой вы выступаете, пишите новую композицию, или иным образом задействуйте свою музу.</p><p>Заклинания фокусировки автоматически усиливаются до половины вашего уровня, округленной в большую сторону. Они не требуют слоты заклинаний, и вы не можете сотворять их, используя слоты заклинаний. Определённые способности могут давать вам больше заклинаний фокусировки и увеличить ваш запас Очков Фокусировки, но он никогда не может превышать 3 Очков. Вы изучаете заклинание-композицию <i>Ответное выступление</i>, защищающее от визуальных и слуховых эффектов.</p><p><strong>Чары-композиции</strong></p><p>Чары-композиции — особые заклинания-композиции, которые не стоят Очков Фокусировки, так что вы можете использовать их так часто, как захотите. Чары-композиции, идут в дополнение к чарам, которые вы выбирали из оккультного списка. В отличие от других чар, вы не можете заменять чары-композиции, полученные от способностей барда на поздних уровнях, если только вы не замените определенную способность при помощи переобучения (см Переобучение).</p><p>Вы изучаете чары-композицию <i>Гимн отваги</i>, которая увеличивает союзникам атаку, урон, и защиту от страха.</p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Коронные заклинания</a></h4><p>Вы научились более гибко сотворять некоторые из заклинаний. Для каждого доступного вам ранга заклинаний, выберите 1 заклинание этого ранга, которое будет коронным. Вам не надо отдельно учить усиленные версии коронных заклинаний; вместо этого, вы можете свободно усиливать их. Если вы выучили коронное заклинание на высоком ранге, вместо минимального, вы также можете колдовать все его версии пониженных рангов, не изучая их отдельно. Если вы меняете коронное заклинание, то можете выбрать на замену другое того же ранга, на котором выучили предыдущее. Вы также можете переобучиться, специально, чтобы выбрать другое коронное заклинание того же ранга, без замены заклинаний; это занимает столько же времени, сколько и обычное переизучение заклинания.</p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Сердце исполнителя</a></h4><p>Величайшие выступления требуют понимания собственного разума и безупречной концентрации. Ваше мастерство спасбросков Воли улучшается до мастера. Когда при спасброске Воли вы получаете успех, результат считается критическим успехом.</p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Великое сердце исполнителя</a></h4><p>Ваши выступления искривляют сознание и вызывают бурные эмоции, а понимание того, как это делается, также формирует несравненное понимание вашего собственного разума. Ваше мастерство спасбросков Воли улучшается до легенды. Когда при спасброске Воли вы получаете успех, результат считается критическим успехом. Когда при спасброске Воли вы получаете критический провал, результат считается обычным провалом. При провале спасброска Воли против наносящего урон эффекта вы получаете только половину урона.</p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Магнум опус</a></h4><p>Вы настроили своё колдовство на высший уровень. Добавьте в свой репертуар 2 обычных оккультных заклинания 10-го ранга. Вы получаете 1 слот заклинания 10-го ранга, который вы можете использовать, чтобы, используя колдовство барда, сотворять одно из этих двух заклинаний. В отличие от других слотов заклинаний, вы не можете использовать слоты 10-го ранга с умениями, которые дают вам больше слотов заклинаний или теми, которые позволяют колдовать, не тратя слоты заклинаний. Вы не получаете больше заклинаний 10-го ранга по мере повышения уровня, но можете взять способность <i>Безупречный бис</i>, чтобы получить второй слот заклинания 10-го ранга.</p>",
+  "url": "https://2e.aonprd.com/Classes.aspx?ID=32"
  },
  "group-muse": {
   "name": "Муза",
-  "html": "<p>As a bard, you select one muse at 1st level. This muse leads you to great things and might be someone you know, a supernatural creature, location, deity, philosophy, or captivating mystery. Depending on the type of inspiration you receive, your 1st-level muse grants you a specific 1st-level bard feat and adds a spell to your repertoire.</p><p>In addition to this, each muse opens the door to many later bard feats. If one type of inspiration is not enough to represent your muse, consider the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=187\">Multifarious Muse</a> feat.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=32"
+  "html": "<p>Как бард, вы выбираете одну музу на 1-м уровне. Муза ведет вас к великим делам и может быть кем-то, кого вы знаете, сверхъестественным существом, местом, божеством, философией или пленительной тайной. В зависимости от вида получаемого вам вдохновения, ваша муза 1-го уровня даёт вам особую способность барда 1-го уровня и добавляет заклинание в ваш репертуар.</p><p>Кроме того, каждая муза открывает дверь для многих последующих способностей барда. Если для характеризации вашей музы недостаточно одного типа вдохновения, вас может заинтересовать способность <i>Многогранная муза</i>.</p><ul><li><i>Воин</i></li><li><i>Загадка</i></li><li><i>Зоофония</i></li><li><i>Маэстро</i></li><li><i>Эрудит</i></li></ul>",
+  "url": "https://pf2e.ru"
  },
  "muse-enigma": {
-  "name": "Enigma",
-  "html": "<p>Your muse is a mystery, driving you to uncover the hidden secrets of life and the multiverse. These muses can be people you cannot fully grasp, texts layered deeply with symbolism, or emotional paradoxes that underline a lifetime's work. If your muse is an otherworldly creature, it might be a mysterious aeon or an occult dragon; if a deity, it might be <a href=\"https://2e.aonprd.com/Deities.aspx?ID=10\">Irori</a> or <a href=\"https://2e.aonprd.com/Deities.aspx?ID=12\">Nethys</a>. Art inspired by an enigma muse could be cryptic, eerie, or laden with speculation and conspiracy. As a bard with the enigma muse, you support your allies by providing knowledge alongside inspiration and occult support.</p><p><b>Muse Feat</b> <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4573\">Bardic Lore</a> <b>Muse Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1709\"><i>sure strike</i></a></p>",
+  "name": "Загадка",
+  "html": "<p>Ваша муза — загадка, побуждающая вас на раскрытие скрытых тайн жизни и вселенной. Такими музами могут быть личности, которых вы не можете полностью понять, тексты, наполненные глубоким символизмом или эмоциональные парадоксы, подчеркивающие работу всей жизни. Если ваша муза — потустороннее существо, то это может быть таинственный эон или оккультный дракон; если божество, то это может быть <i>Ирори</i> или <i>Нэфис</i>. Искусство, вдохновленное музой загадки может быть загадочным, жутким или наполненным домыслами и заговорами.</p><p>Как бард с музой-загадкой вы поддерживаете своих союзников, предоставляя им знания, вдохновение и оккультную поддержку.</p><p><strong>Способность музы:</strong> <i>Знания барда</i></p><p><strong>Заклинание музы:</strong> <i>Верный удар</i></p>",
   "url": "https://2e.aonprd.com/Muses.aspx?ID=5",
-  "source": "Player Core",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core"
  },
  "muse-maestro": {
-  "name": "Maestro",
-  "html": "<p>Your muse constantly inspires you to greater heights of artistic prowess. For many bards, a teacher or rival fills this role, although some set their sights higher and attempt to surpass great composers of the past or blaze a new trail entirely. If your muse is a supernatural creature, it might be one who loves to perform, such as a choral angel or a lyrakien azata; if a deity, it might be <a href=\"https://2e.aonprd.com/Deities.aspx?ID=17\">Shelyn</a>. Art inspired by a maestro muse is precise and inventive, a formalist achievement. As a bard with a maestro muse, you are an inspiration to your allies and confident of your musical and oratorical abilities.</p><p><b>Muse Feat</b> <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4575\">Lingering Composition</a> <b>Muse Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1678\"><i>soothe</i></a></p>",
+  "name": "Маэстро",
+  "html": "<p>Ваша муза постоянно вдохновляет вас на достижение великих свершений художественного мастерства. Для многих бардов эту роль играет учитель или соперник, но некоторые ставят перед собой более высокие цели и пытаются превзойти великих композиторов прошлого или проложить новую тропу. Если ваша муза это сверхъестественное существо, это может быть существо которое любит выступать, такое как хоровой ангел или лилленд азата; если божество, то это может быть <i>Шелин</i>. Искусство, вдохновлённое музой маэстро, отличается точностью и изобретательностью, это достижение формализма.</p><p>Как бард с музой маэстро, вы вдохновляете своих союзников и уверены в своих музыкальных и ораторских способностях.</p><p><strong>Способность музы:</strong> <i>Затяжная композиция</i></p><p><strong>Заклинание музы:</strong> <i>Успокоение</i></p>",
   "url": "https://2e.aonprd.com/Muses.aspx?ID=6",
-  "source": "Player Core",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core"
  },
  "muse-polymath": {
-  "name": "Polymath",
-  "html": "<p>Your muse is a jack of all trades, flitting between skills and pursuits. Some bards are constantly moved by new muses or draw their inspiration from an idealized being, whether it's based on a real person or purely philosophical. If your muse is a single creature, it might be an eclectic creature like a fey or one who's learned a lot over a long lifespan; if a deity, it might be <a href=\"https://2e.aonprd.com/Deities.aspx?ID=5\">Desna</a> or <a href=\"https://2e.aonprd.com/Deities.aspx?ID=3\">Calistria</a>. Art inspired by a polymath muse is restless, with each composition exhibiting new techniques and an ever-evolving style. As a bard with a polymath muse, you are interested in a wide array of topics but rarely dedicated to any one, and you rarely make up your mind—you want to try everything.</p><p><b>Muse Feat</b> <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4578\">Versatile Performance</a> <b>Muse Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1631\"><i>phantasmal minion</i></a></p>",
+  "name": "Эрудит",
+  "html": "<p>Ваша муза — мастер на все руки, порхающий между навыками и увлечениями. Некоторых бардов постоянно посещают новые музы или они черпают вдохновение в идеализированной сущности, будь то реальная личность или чисто философское существо. Если ваша муза — отдельное существо, это может быть разностороннее существо вроде феи или тот, кто многому научился за долгую жизнь; если божество, это может быть <i>Дезна</i> или <i>Калистрия</i>. Искусство вдохновленное музой эрудита не знает покоя, в каждой композиции появляются новые техники и постоянно развивающийся стиль.</p><p>Как бард с эрудированной музой, вы интересуетесь широким спектром тем, но редко посвящаете себя какой-либо одной, и вы редко можете принять решение, так как хотите перепробовать всё.</p><p><strong>Способность музы:</strong> <i>Разностороннее выступление</i></p><p><strong>Заклинание музы:</strong> <i>Призрачный приспешник</i></p>",
   "url": "https://2e.aonprd.com/Muses.aspx?ID=7",
-  "source": "Player Core",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core"
  },
  "muse-trickster": {
   "name": "Trickster",
@@ -40,18 +36,16 @@
   "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
  },
  "muse-warrior": {
-  "name": "Warrior",
-  "html": "<p>The battlefield is your stage, the clang of steel, your song. Your muse has seen countless battles, whether reveling in combat or resigned to its necessity. An individual soldier or general might inspire you, but so might a battlefield or weapon with a particularly profound history. If your muse is a creature, it might be an otherworldly soldier, such as an archon or devil soldier. If it's a deity, it might be <a href=\"https://2e.aonprd.com/Deities.aspx?ID=7\">Gorum</a>. Art inspired by a warrior muse is triumphant and strident, often detailing epic battles. As a bard with a warrior muse, you train for battle in addition to performance, and you prepare your allies for the dangers of combat. You might even wade into the thick of things with them.</p><p><b>Muse Feat</b> <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4576\">Martial Performance</a> <b>Muse Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1524\"><i>fear</i></a></p>",
+  "name": "Воин",
+  "html": "<p>Поле битвы - ваша сцена, лязг стали — ваша песня. Ваша муза участвует в бесчисленных битвах, наслаждаясь битвой либо смирившись с ее необходимостью. Вас может вдохновить отдельный солдат или генерал, но также может вдохновить поле боя или оружие с особенно глубокой историей. Если ваша муза — существо, то это может быть потусторонний воин, как архонт или дьявол. Если божество, то им может быть <i>Горум</i>. Искусство вдохновленное музой-воином, триумфальное и яростное, часто описывает эпические битвы.</p><p>Как бард с музой-воином, в дополнение к выступлению, вы обучены сражаться и готовите своих союзников к опасностям битвы. Вы даже можете забраться с ними в самую гущу событий.</p><p><strong>Способность музы:</strong> <i>Боевое выступление</i></p><p><strong>Заклинание музы:</strong> <i>Страх</i></p>",
   "url": "https://2e.aonprd.com/Muses.aspx?ID=8",
-  "source": "Player Core",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core"
  },
  "muse-zoophonia": {
-  "name": "Zoophonia",
-  "html": "<p>Your muse is a master of birdsong, wolf howls, trumpeting elephants, and other animal communication, pushing you to new heights and encouraging your connections with nature. If your muse is a creature, it might be an enlightened animal or a <a href=\"https://2e.aonprd.com/MonsterFamilies.aspx?ID=264\">spirit guide</a>. If it's a deity, it might be one of the Wardens of the Wild, <a href=\"https://2e.aonprd.com/Deities.aspx?ID=284\">Gozreh</a>, or another representative of nature.</p><p><b>Muse Feat</b> <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5415\">Zoophonic Communication</a> <b>Muse Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1694\"><i>summon animal</i></a></p>",
+  "name": "Зоофония",
+  "html": "<p>Ваша муза — мастер пения птиц, волчьего воя, трубных звуков слонов и других видов общения животных, подталкивающий вас к новым высотам и поощряющий вашу связь с природой. Если ваша муза — существо, это может быть просветлённое животное или дух-проводник. Если это божество, то это может быть один из Стражей Дикой Природы (Wardens of the Wild), Гозрея или другого представителя природы.</p><p><strong>Способность музы:</strong> <i>Зоофоническое общение</i></p><p><strong>Заклинание музы:</strong> <i>Призыв животного</i></p>",
   "url": "https://2e.aonprd.com/Muses.aspx?ID=9",
-  "source": "Howl of the Wild",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Howl of the Wild"
  },
  "theme-composition": {
   "name": "Композиции",
@@ -97,48 +91,44 @@
   "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
  },
  "feat-4573": {
-  "name": "Bardic Lore",
-  "html": "<p>Your studies make you informed on every subject. You are trained in Bardic Lore, a special Lore skill that can be used only to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2367\">Recall Knowledge</a>, but on any topic. If you have legendary proficiency in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=44\">Occultism</a>, you gain expert proficiency in Bardic Lore, but you can’t increase your proficiency rank in Bardic Lore by any other means.</p>",
-  "prereqText": "enigma muse",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Muses.aspx?ID=1\">enigma muse</a>",
+  "name": "Знания барда",
+  "html": "<p>Ваше обучение делает вас знающим по каждой теме. Вы обучены Знаниям барда (Bardic), особому навыку Знаний, который может быть использован только чтобы <i>Вспомнить информацию</i>, но по любой теме. Если вы являетесь легендой Оккультизма, то становитесь экспертом Знаний барда, но вы не можете улучшить своё мастерство этого навыка любыми другими способами.</p>",
+  "prereqText": "Муза загадки",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4573",
-  "source": "Player Core pg. 100",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 100"
  },
  "feat-4574": {
-  "name": "Hymn of Healing",
-  "html": "<p>You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1768\"><i>hymn of healing</i></a> composition spell, which imbues your music with rich melodies that help your allies recover from harm.</p>",
+  "name": "Гимн исцеления",
+  "html": "<p>Вы изучаете заклинание-композицию <i>Гимн исцеления</i>, которое наполняет вашу музыку богатыми мелодиями и помогают вашим союзникам восстанавливаться от вреда.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4574",
-  "source": "Player Core pg. 101",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 101"
  },
  "feat-4575": {
-  "name": "Lingering Composition",
-  "html": "<p>By adding a flourish, you make your compositions last longer. You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1769\"><i>lingering composition</i></a> focus spell.</p>",
-  "prereqText": "maestro muse",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Muses.aspx?ID=2\">maestro muse</a>",
+  "name": "Затяжная композиция",
+  "html": "<p>Добавляя нечто особенное в свои композиции, вы продлеваете их действие. Вы изучаете заклинание фокусировки <i>Затяжная композиция</i>.</p>",
+  "prereqText": "Муза маэстро",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4575",
-  "source": "Player Core pg. 101",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 101"
  },
  "feat-4576": {
-  "name": "Martial Performance",
-  "html": "<p>Your muse has taught you how to handle a wider variety of weapons than most bards, empowering you to effortlessly blend your performance into combat tools. When you have a <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1763\"><i>courageous anthem</i></a> composition cantrip active, and you damage an enemy with a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strike</a>, the spell’s duration is extended by 1 round. You can extend an individual casting only once in this way.</p><p>If you gain the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1773\"><i>rallying anthem</i></a> or <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1775\"><i>song of strength</i></a> composition cantrips, you can apply this benefit to those cantrips as well.</p>",
-  "prereqText": "warrior muse",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Muses.aspx?ID=4\">warrior muse</a>",
+  "name": "Боевое выступление",
+  "html": "<p>Ваша муза научила вас, в отличие от большинства бардов, обращаться с более широким спектром оружия давая возможность без особых усилий сочетать свое мастерство в бою даже с самыми неэлегантными инструментами. Когда у вас активны чары-композиции <i>Гимн отваги</i> и вы наносите урон врагу \"Ударом\", продолжительность заклинания увеличивается на 1 раунд. Вы можете продлить действие отдельного заклинания только один раз.</p><p>Если вы получили чары-композиции <i>Гимн сплочения</i> или <i>Песня силы</i>, вы можете применить это преимущество к этим чарам.</p>",
+  "prereqText": "Муза воин",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4576",
-  "source": "Player Core pg. 101",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 101"
  },
  "feat-4577": {
   "name": "Досягаемое заклинание",
@@ -148,8 +138,16 @@
   "fields": {},
   "traits": [
    {
+    "slug": "cleric",
+    "name": "Жрец"
+   },
+   {
     "slug": "concentrate",
     "name": "Концентрация"
+   },
+   {
+    "slug": "druid",
+    "name": "Друид"
    },
    {
     "slug": "oracle",
@@ -166,49 +164,50 @@
    {
     "slug": "witch",
     "name": "Ведьма"
+   },
+   {
+    "slug": "wizard",
+    "name": "Wizard"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4577",
   "source": "Player Core pg. 101"
  },
  "feat-4578": {
-  "name": "Versatile Performance",
-  "html": "<p>You can rely on the grandeur of your performances rather than ordinary social skills. You can use <a href=\"https://2e.aonprd.com/Skills.aspx?ID=45\">Performance</a> instead of <a href=\"https://2e.aonprd.com/Skills.aspx?ID=39\">Diplomacy</a> to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2392\">Make an Impression</a> and instead of <a href=\"https://2e.aonprd.com/Skills.aspx?ID=40\">Intimidation</a> to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2395\">Demoralize</a>. You can also use an acting Performance instead of <a href=\"https://2e.aonprd.com/Skills.aspx?ID=38\">Deception</a> to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2388\">Impersonate</a>. In addition, you can use your proficiency rank in Performance to meet the prerequisites of skill feats that require a particular proficiency rank in Deception, Diplomacy, or Intimidation.</p>",
-  "prereqText": "polymath muse",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Muses.aspx?ID=3\">polymath muse</a>",
+  "name": "Разностороннее выступление",
+  "html": "<p>Вы можете положиться на ваши великолепные выступления, а не на обычные социальные навыки. Вы можете использовать Выступление вместо Дипломатии, чтобы <i>Произвести впечатление</i> (make-an-impression skill=performance) и вместо Запугивания, чтобы <i>Деморализовать</i> (demoralize skill=performance). Еще вы можете использовать актёрское Выступление вместо Обмана, чтобы <i>Перевоплотиться</i> (impersonate skill=performance).</p><p>Вы можете использовать своё мастерство Выступления, чтобы соответствовать требованиям способностей навыков, которые требуют определенного ранга мастерства Обмана, Дипломатии, или Запугивания.</p>",
+  "prereqText": "Муза эрудит",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4578",
-  "source": "Player Core pg. 101",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 101"
  },
  "feat-4579": {
-  "name": "Well-Versed",
-  "html": "<p>You’re resilient to performative influences that aren’t your own. You gain a +1 circumstance bonus to saving throws against effects with the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=541\">auditory</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=629\">illusion</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=642\">linguistic</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=697\">sonic</a>, or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=727\">visual</a> traits.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4599\">Educate Allies</a></p>",
+  "name": "Сведущий",
+  "html": "<p>Вы устойчивы к влиянию выступлений, которые не являются вашими собственными. Вы получаете бонус обстоятельства +1 к спасброскам против эффектов с признаками слуховой, визуальный, языковой, иллюзия или звук.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4579",
-  "source": "Player Core pg. 101",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 101"
  },
  "feat-5415": {
-  "name": "Zoophonic Communication",
-  "html": "<p>Your studies have expanded your ability to parley and negotiate into the animal realm. You can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2393\">Request</a> from <a href=\"https://2e.aonprd.com/Traits.aspx?ID=531\">animals</a> using <a href=\"https://2e.aonprd.com/Skills.aspx?ID=45\">Performance</a> instead of <a href=\"https://2e.aonprd.com/Skills.aspx?ID=39\">Diplomacy</a> as though you shared a language, although this gives you no special ability to understand their responses. You can also use Performance instead of <a href=\"https://2e.aonprd.com/Skills.aspx?ID=43\">Nature</a> to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2400\">Command an Animal</a>.</p>",
-  "prereqText": "zoophonia muse",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Muses.aspx?ID=9\">zoophonia muse</a>",
+  "name": "Зоофоническое общение",
+  "html": "<p>Ваши исследования расширили ваши способности к переговорам и общению с животными. Вы можете <i>Просить</i> (request skill=performance) животных используя Выступление вместо Дипломатии, как если бы вы говорили на одном языке, хотя это не дает вам особых способностей понимать их ответы. Вы также можете использовать Выступление вместо Природы, для <i>Команды животному</i> (command-an-animal skill=performance).</p>",
+  "prereqText": "Муза зоофонии",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5415",
-  "source": "Howl of the Wild pg. 65",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Howl of the Wild pg. 65"
  },
  "feat-5416": {
-  "name": "Bestial Snarling",
-  "html": "<p>You can convey the subtle menace of a low growl or predatory rumble. Attempt a <a href=\"https://2e.aonprd.com/Skills.aspx?ID=43\">Nature</a> or <a href=\"https://2e.aonprd.com/Skills.aspx?ID=45\">Performance</a> check, and compare it to the Will DC of each enemy adjacent to you. If you have an animal minion, such as an animal companion or summoned animal, you can also compare it to each enemy adjacent to them. For each creature that you succeed at, it's <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=76\">frightened 1</a> (or frightened 2 if it's an animal). Regardless of the result, each target is temporarily immune to your Bestial Snarling for 10 minutes.</p>",
-  "prereqText": "zoophonia muse",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Muses.aspx?ID=9\">zoophonia muse</a>",
+  "name": "Звериный рык",
+  "html": "<p>Вы можете передать тонкую угрозу низкого рыка или хищного урчания. Совершите проверку Природы или Выступления против КС Воли каждого врага рядом с вами. Если у вас есть животное миньон, например животное компаньон или призванное животное, вы также можете совершить проверку против каждого врага, находящегося рядом с ним. Каждое существо, против которого вы добились успеха, <i>Напугано 1</i> (или <i>Напугано 2</i>, если это животное). Независимо от результата, каждая цель временно иммунна к вашему \"Звериному рыку\" на 10 минут.</p>",
+  "prereqText": "Муза зоофонии",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
@@ -229,16 +228,23 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5416",
-  "source": "Howl of the Wild pg. 65",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Howl of the Wild pg. 65"
  },
  "feat-4580": {
   "name": "Расширение чар",
-  "html": "<p><b>Бард, Оракул, Чародей:</b> Обучение расширило ваш арсенал простых заклинаний.</p><p><b>Ведьма:</b> Ваш покровитель понимает вашу нужду в гибкости и выразительности, и даёт вам силу подготавливать большее количество простых заклинаний.</p><p><b>Жрец:</b> Вы изучаете более широкий диапазон простых заклинаний.</p><p><b>Волшебник, Магус:</b> Специализированное обучение позволяет вам подготавливать более широкий диапазон простых заклинаний для любой ситуации.</p><p><b>Экстрасенс:</b> Вы расширяете возможности своего ума.</p><hr><p><b>Подготовленные:</b> Вы можете приготавливать 2 дополнительных чар каждый день.</p><p><b>Спонтанные:</b> Вы добавляете 2 дополнительных чар в свой репертуар заклинаний.</p>",
+  "html": "<p><strong>Бард, Оракул, Чародей:</strong> Обучение расширило ваш арсенал простых заклинаний.</p><p><strong>Ведьма:</strong> Ваш покровитель понимает вашу нужду в гибкости и выразительности, и даёт вам силу подготавливать большее количество простых заклинаний.</p><p><strong>Жрец:</strong> Вы изучаете более широкий диапазон простых заклинаний.</p><p><strong>Волшебник, Магус:</strong> Специализированное обучение позволяет вам подготавливать более широкий диапазон простых заклинаний для любой ситуации.</p><p><strong>Экстрасенс:</strong> Вы расширяете возможности своего ума.</p><hr><p><strong>Подготовленные:</strong> Вы можете приготавливать 2 дополнительных чар каждый день.</p><p><strong>Спонтанные:</strong> Вы добавляете 2 дополнительных чар в свой репертуар заклинаний.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
+   {
+    "slug": "cleric",
+    "name": "Жрец"
+   },
+   {
+    "slug": "magus",
+    "name": "Магус"
+   },
    {
     "slug": "oracle",
     "name": "Оракул"
@@ -254,21 +260,24 @@
    {
     "slug": "witch",
     "name": "Ведьма"
+   },
+   {
+    "slug": "wizard",
+    "name": "Wizard"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4580",
   "source": "Player Core pg. 101"
  },
  "feat-4581": {
-  "name": "Directed Audience",
-  "html": "<p>You can shape the area of your <a href=\"https://2e.aonprd.com/Traits.aspx?ID=559\">composition</a> spells. Whenever you cast a composition spell whose area is an <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2387\">emanation</a>, you can change the spell’s area to a cone 10 feet larger, to a maximum of twice the original area. For example, you could modify a composition spell that affects a 30-foot emanation to affect a 40-foot cone, but a 5-foot emanation could only become a 10-foot cone.</p>",
+  "name": "Направленная аудитория",
+  "html": "<p>Вы можете формировать область своих заклинаний-композиций. Всякий раз, когда вы колдуете заклинание-композицию, которое имеет область эманацию, вы можете изменить область заклинания на конус, размер которого на 10 футов больше, но максимум вплоть до удвоения изначальной области. Например, вы можете модифицировать заклинание-композицию, которое затрагивает 30-футовую эманацию, на 40-футовый конус, но 5-футовая эманация может стать только 10-футовым конусом.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4581",
-  "source": "Player Core pg. 101",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 101"
  },
  "feat-9563": {
   "name": "Double Take",
@@ -285,12 +294,12 @@
   "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
  },
  "feat-4582": {
-  "name": "Emotional Push",
-  "html": "<p>You prepare to take advantage of your enemy’s sudden change in emotions. The target is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> against your next attack before the end of your next turn.</p>",
+  "name": "Эмоциональный толчок",
+  "html": "<p>Вы готовитесь воспользоваться внезапной сменой настроения. Цель оказывается <i>Застигнут врасплох</i> против вашей следующей атаки до конца вашего следующего хода.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "An enemy you’re aware of fails its save against an emotion spell"
+   "Триггер": "Противник, о котором вы знаете, проваливает спасбросок против заклинания эмоции"
   },
   "traits": [
    {
@@ -299,25 +308,23 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4582",
-  "source": "Player Core pg. 101",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 101"
  },
  "feat-4583": {
-  "name": "Esoteric Polymath",
-  "html": "<p>You keep a book of occult spells, similar to a <a href=\"https://2e.aonprd.com/Classes.aspx?ID=39\">wizard</a>’s spellbook, and can use its spells to supplement your spell repertoire. Add all the spells in your repertoire to this book for free. You can use the <a href=\"https://2e.aonprd.com/Skills.aspx?ID=44\">Occultism</a> skill to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2366\">Learn Spells</a> and add them to your spellbook by paying the appropriate cost. During your <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2575\">daily preparations</a>, choose any one spell from your book of occult spells. If that spell is already in your spell repertoire, you can treat it as an additional signature spell that day. If it isn’t in your repertoire, treat it as though it were until your next daily preparations.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4617\">Eclectic Polymath</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4636\">Impossible Polymath</a></p>",
-  "prereqText": "polymath muse",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Muses.aspx?ID=3\">polymath muse</a>",
+  "name": "Эзотерический эрудит",
+  "html": "<p>Вы храните книгу оккультных заклинаний, подобную книге заклинаний волшебника, и можете использовать её заклинания, чтобы дополнить свой репертуар заклинаний. Бесплатно добавьте все заклинания из своего репертуара в эту книгу. Вы можете использовать навык Оккультизм, чтобы <i>Выучить заклинание</i> и добавлять их в свою книгу заклинаний, платя соответствующую стоимость, подобно волшебнику.</p><p>Во время своих ежедневных приготовлений, выберите 1 любое заклинание из своей книги оккультных заклинаний. Если оно уже есть в вашем репертуаре, то вы можете считать его как дополнительное коронное заклинание на этот день. Если его нет в вашем репертуаре заклинаний, то вы можете считать, что оно в нем есть до ваших следующих ежедневных приготовлений.</p>",
+  "prereqText": "Муза эрудит",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4583",
-  "source": "Player Core pg. 101",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 101"
  },
  "feat-4584": {
-  "name": "Loremaster's Etude",
-  "html": "<p>You magically unlock memories, making them easier to recall. You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1770\"><i>loremaster's etude</i></a> composition spell.</p>",
-  "prereqText": "enigma muse",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Muses.aspx?ID=1\">enigma muse</a>",
+  "name": "Этюд хранителя тайн",
+  "html": "<p>Вы волшебным образом высвобождаете воспоминания, что позволяет их легче вспомнить. Вы изучаете заклинание-композицию <i>Этюд хранителя тайн</i>.</p>",
+  "prereqText": "Муза загадки",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
@@ -326,28 +333,24 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4584",
-  "source": "Player Core pg. 101",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 101"
  },
  "feat-4585": {
-  "name": "Multifarious Muse",
-  "html": "<p>Your muse doesn’t fall into a single label. Choose a type of muse other than that of your own. You gain a 1st-level feat that requires that muse, and your muse is now also a muse of that type, allowing you to take feats with the other muse as a prerequisite. You don’t gain any of the other effects of the muse you chose.</p><p><b>Special</b> You can take this feat multiple times. Each time you do, you must choose a different type of muse other than that of your own.</p>",
+  "name": "Многогранная муза",
+  "html": "<p>Вашей музе чуждо навешивание ярлыков. Выберите вид музы отличный от вашей. Вы получаете способность 1-го уровня, требующую наличия этой музы, и ваша муза теперь также является музой этого типа, что позволяет брать способность с другой музой в качестве предварительного условия. Вы не получаете других эффектов от выбранной музы.</p><p><strong>Особенность:</strong> Вы можете выбрать эту способность несколько раз. Каждый раз, когда вы так делаете, вы должны выбрать другой вид музы, отличный от вашей.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4585",
-  "source": "Player Core pg. 101",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 101"
  },
  "feat-3624": {
   "name": "Надежный оруженосец",
-  "html": "<p>Вы знаете, что победа не достигается в одиночку, и при любой возможности оказываете помощь своим спутникам. Вы получаете бонус обстоятельства +2 к проверкам Помощи. Если при проверке для «Помощи» вы получаете критический провал, результат считается обычным провалом.</p>",
+  "html": "<p>Вы знаете, что победа не достигается в одиночку, и при любой возможности оказываете помощь своим спутникам. Вы получаете бонус обстоятельства +2 к проверкам <i>Помощи</i>. Если при проверке для \"Помощи\" вы получаете критический провал, результат считается обычным провалом.</p>",
   "prereqText": "",
   "prereqHtml": "",
-  "fields": {
-   "Access": "Knights of Lastwall have access to this feat."
-  },
+  "fields": {},
   "traits": [
    {
     "slug": "uncommon",
@@ -362,30 +365,28 @@
   "source": "Knights of Lastwall pg. 82"
  },
  "feat-4586": {
-  "name": "Song of Strength",
-  "html": "<p>Your performances inspire strength in your allies to aid them at physical tasks. You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1775\"><i>song of strength</i></a> composition cantrip.</p>",
-  "prereqText": "warrior muse",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Muses.aspx?ID=4\">warrior muse</a>",
+  "name": "Песня силы",
+  "html": "<p>Ваши выступления вселяют силу в ваших союзников. Вы изучаете чары-композицию <i>Песня силы</i>.</p>",
+  "prereqText": "Муза воин",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4586",
-  "source": "Player Core pg. 102",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 102"
  },
  "feat-4587": {
-  "name": "Uplifting Overture",
-  "html": "<p>You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1779\"><i>uplifting overture</i></a> composition cantrip, which aids your allies’ skills with the inspiring nature of your performance.</p>",
-  "prereqText": "maestro muse",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Muses.aspx?ID=2\">maestro muse</a>",
+  "name": "Возвышающая увертюра",
+  "html": "<p>Вы изучаете чары-композицию <i>Бодрящая увертюра</i>, способствующую развитию навыков ваших союзников, благодаря вдохновляющей природе вашего выступления.</p>",
+  "prereqText": "Муза маэстро",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4587",
-  "source": "Player Core pg. 102",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 102"
  },
  "feat-4588": {
-  "name": "Combat Reading",
-  "html": "<p>You use a performer’s cold reading techniques, aura reading, and other tricks to discover your foe’s strengths and weaknesses. The GM rolls a secret <a href=\"https://2e.aonprd.com/Skills.aspx?ID=44\">Occultism</a> check for you against the <a href=\"https://2e.aonprd.com/Skills.aspx?ID=38\">Deception</a> or <a href=\"https://2e.aonprd.com/Skills.aspx?ID=48\">Stealth</a> DC (whichever is higher) of an enemy of your choice who is not <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=62\">concealed</a> from you, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=79\">hidden</a> from you, or <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=96\">undetected</a> by you, and who is engaged in combat. The GM might apply a penalty for the distance between you and the enemy. The enemy is then temporarily immune to your Combat Reading for 1 day.</p><p><b>Critical Success</b> The GM chooses and tells you two of the following pieces of information about the enemy: which of the enemy's weaknesses is highest, which of the enemy's saving throws has the lowest modifier, one immunity the enemy has, or which of the enemy's resistances is highest. In the event of a tie, the GM should pick one at random.</p><p><b>Success</b> The GM chooses one piece of information from the above list to tell you about the enemy.</p><p><b>Critical Failure</b> The GM gives you false information (the GM makes up the information).</p>",
+  "name": "Боевое чтение",
+  "html": "<p>Вы используете техники холодного чтения, чтения ауры и другие уловки используемые исполнителем, чтобы раскрыть сильные и слабые стороны вашего врага. Совершите тайную проверку Оккультизма против КС Обмана или КС Скрытности врага (в зависимости от того, что больше) по вашему выбору, который ввязан в бой и не имеет относительно вас состояния <i>Скрыт</i>, <i>Спрятан</i> или <i>Необнаружен</i>. Мастер может применить штраф в зависимости от дистанции между вами и врагом. Потом враг временно иммунен для вашего <em>\"Боевого чтения\"</em> на 1 день.</p><hr><p><strong>Критический успех:</strong> Мастер выбирает 2 кусочка информации, которые рассказывает вам о враге: какая из слабостей самая большая, спасбросок с наименьшим модификатором, один имеющийся у врага иммунитет, или какое из сопротивлений наибольшее. В случае равенства параметров, Мастер должен выбрать один случайным образом.</p><p><strong>Успех:</strong> Мастер сообщает вам 1 пункт из информации о враге перечисленной выше</p><p><strong>Критический провал:</strong> Мастер дает вам ложную информацию (Мастер придумывает информацию)</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -396,14 +397,13 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4588",
-  "source": "Player Core pg. 102",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 102"
  },
  "feat-4589": {
-  "name": "Courageous Advance",
-  "html": "<p>With a rousing call, you exhort an ally to advance. If your next action is to cast the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1763\"><i>courageous anthem</i></a> composition cantrip, one ally of your choice who gains a status bonus from the spell can immediately use their reaction to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2305\">Stride</a>.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4628\">Courageous Onslaught</a></p>",
-  "prereqText": "warrior muse",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Muses.aspx?ID=4\">warrior muse</a>",
+  "name": "Смелое наступление",
+  "html": "<p>С помощью воодушевляющего призыва вы побуждаете союзника к наступлению. Если ваше следующим действием будет сотворение чар-композиции <i>Гимн отваги</i>, то один союзник, который получает бонус состояния от этого заклинания, может мгновенно использовать реакцию, чтобы <i>Переместиться</i>.</p>",
+  "prereqText": "Муза воин",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
@@ -420,14 +420,13 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4589",
-  "source": "Player Core pg. 102",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 102"
  },
  "feat-4590": {
-  "name": "In Tune",
-  "html": "<p>You attune your great skill in performing to another, granting them a small measure of your skill as though anyone could do it. If your next action is casting a composition spell with an <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2387\">emanation</a> area, its area spreads from a willing ally of your choice within 60 feet instead of you.</p><p>If you have <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4581\">Directed Audience</a>, you can have that cone originate from the ally instead.</p>",
-  "prereqText": "maestro muse",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Muses.aspx?ID=2\">maestro muse</a>",
+  "name": "В такт",
+  "html": "<p>Вы настраиваете свое великое мастерство выступления на другого, даруя ему малую толику своего такта, как если бы ваше мастерство исходило от него. Если вашим следующим действием будет <i>Сотворение</i> заклинания-композиции с областью эманации, его область распространяется не от вас, а от выбранного вами согласного союзника в радиусе 60 футов от вас.</p><p>Если у вас есть способность <i>Направленная аудитория</i>, вы можете сделать так, чтобы этот конус исходил не от вас, а от союзника.</p>",
+  "prereqText": "Муза маэстро",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
@@ -440,16 +439,15 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4590",
-  "source": "Player Core pg. 102",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 102"
  },
  "feat-3629": {
   "name": "Вдохновляющая стойкость",
-  "html": "<p>Вы проявляете непоколебимость в трудные времена и вдохновляете своих товарищей быть упорными. Союзники в радиусе 30 футов от вас получают бонус обстоятельства +1 к спасброску против спровоцировавшего эффекта, или бонус +2, если эффект исходит от нежити.</p><p>Эффект: Вдохновляющая стойкость</p>",
+  "html": "<p>Вы проявляете непоколебимость в трудные времена и вдохновляете своих товарищей быть упорными. Союзники в радиусе 30 футов от вас получают бонус обстоятельства +1 к спасброску против спровоцировавшего эффекта, или бонус +2, если эффект исходит от нежити.</p><p><i>Эффект: Вдохновляющая стойкость</i></p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Триггер": "Вы и по крайней мере одно другое существо становитесь целью заклинания или эффекта с признаком эмоция, страх или ментальный, позволяющего совершить спасбросок, и вы еще не бросили его."
+   "Триггер": "Вы и по крайней мере одно другое существо становитесь целью заклинания или эффекта с признаком эмоция, страх или ментальный, позволяющего совершить спасбросок, и вы еще не бросили его"
   },
   "traits": [
    {
@@ -473,10 +471,10 @@
   "source": "Knights of Lastwall pg. 83"
  },
  "feat-4044": {
-  "name": "Masquerade of Seasons Stance",
-  "html": "<p>You have mastered the opening steps to the Masquerade of Seasons, a dance that channels the power of spring, summer, winter, and autumn. Choose one of the following traits: <a href=\"https://2e.aonprd.com/Traits.aspx?ID=165\">water</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=72\">fire</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=118\">negative</a>, or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=27\">cold</a>. You gain resistance 5 to damage dealt by effects with the chosen trait. You can use an action to reenter this stance at any time, changing the granted resistance to another of the available options. If you are at least 12th level, the granted resistance increases to be equal to half your level.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4046\">Grand Dance</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4045\">Pirouette</a></p>",
-  "prereqText": "Trained in Performance",
-  "prereqHtml": "Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=12\">Performance</a>",
+  "name": "Стойка маскарада сезонов",
+  "html": "<p>Вы освоили первые шаги Маскарада Сезонов — танца, который пропитан силой весны, лета, зимы и осени. Выберите один из следующих признаков: вода, огонь, пустота или холод. Вы получаете сопротивление 5 урону, наносимому эффектами с выбранным признаком. Вы можете в любое время использовать действие, чтобы снова принять эту стойку, изменив предоставляемый ей тип сопротивления на любой другой из доступных вариантов. Если вы 12-го уровня или выше, предоставляемое стойкой сопротивление увеличивается и становится равным половине вашего уровня.</p>",
+  "prereqText": "Обучен Выступлению",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
@@ -497,12 +495,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4044",
-  "source": "Impossible Lands pg. 126",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Lands pg. 126"
  },
  "feat-4591": {
-  "name": "Melodious Spell",
-  "html": "<p>You subtly weave your spellcasting into a performance. If the next action you use is to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=72\">Cast a Spell</a>, the spell gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=522\">subtle</a> trait, hiding the shining runes, sparks of magic, and other manifestations that would usually give away your spellcasting. The trait hides only the spell’s spellcasting actions and manifestations, not its effects, so an observer might still see a ray streak out from you or see you vanish into thin air.</p><p>As part of using Melodious Spell, you can choose to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2387\">Create a Diversion</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2395\">Demoralize</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2401\">Perform</a>, or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2393\">Request</a>. If you do so, the spell you cast must have the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=541\">auditory</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=590\">emotion</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=697\">sonic</a>, or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=727\">visual</a> trait to gain the subtle trait.</p>",
+  "name": "Мелодичное заклинание",
+  "html": "<p>Вы неуловимо вплетаете свое колдовство в выступление. Если вашим следующим действием будет <i>Сотворение заклинания</i>, заклинание приобретает признак незаметный, скрывая сияющие руны, искры магии и другие проявления, обычно выдающие ваши заклинания. Этот признак скрывает только заклинательские действия и проявления, а не его эффекты, так что наблюдатель все равно может увидеть исходящий от вас луч, или увидеть, как вы растворяетесь в воздухе.</p><p>При использовании \"Мелодичного заклинания\" вы можете выбрать <i>Отвлечь внимание</i>, <i>Деморализовать</i>, <i>Выступить</i> или сделать <i>Просьбу</i>. Если вы это сделаете, то сотворенное заклинание должно иметь признак слуховой, эмоция, звук или визуальный, чтобы получить признак незаметный.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -517,8 +514,7 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4591",
-  "source": "Player Core pg. 103",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 103"
  },
  "feat-9564": {
   "name": "Misdirecting Composition",
@@ -535,21 +531,20 @@
   "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
  },
  "feat-4592": {
-  "name": "Rallying Anthem",
-  "html": "<p>You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1773\"><i>rallying anthem</i></a> composition cantrip, which protects you and allies.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4597\">Defensive Coordination</a></p>",
+  "name": "Гимн сплочения",
+  "html": "<p>Вы изучаете чары-композицию <i>Гимн сплочения</i>, которая защищает вас и союзников.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4592",
-  "source": "Player Core pg. 103",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 103"
  },
  "feat-4593": {
-  "name": "Ritual Researcher",
-  "html": "<p>Careful research into the art of rituals has made you better at performing them. You gain a +2 circumstance bonus to all primary and secondary checks you attempt as part of casting a ritual.</p>",
-  "prereqText": "enigma muse; Expert in Occultism",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Muses.aspx?ID=1\">enigma muse</a>; Expert in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=11\">Occultism</a>",
+  "name": "Изучающий ритуалы",
+  "html": "<p>Тщательное изучение искусства ритуалов, помогло вам лучше их выполнять. Вы получаете бонус обстоятельства +2 ко всем первичным и вторичным проверкам, которые вы делаете, как часть выполнения ритуала.</p>",
+  "prereqText": "Муза загадки; Эксперт Оккультизма",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
@@ -558,50 +553,45 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4593",
-  "source": "Player Core pg. 103",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 103"
  },
  "feat-4594": {
-  "name": "Triple Time",
-  "html": "<p>You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1778\"><i>triple time</i></a> composition cantrip, which speeds up you and your allies for a round.</p>",
+  "name": "Трехдольный размер",
+  "html": "<p>Вы изучаете чары-композицию <i>Трехдольный размер</i>, которая на 1 раунд ускоряет вас и окружающих союзников.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4594",
-  "source": "Player Core pg. 103",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 103"
  },
  "feat-4595": {
-  "name": "Versatile Signature",
-  "html": "<p>While most bards are known for certain signature performances and spells, you’re always tweaking your available repertoire. When you make your <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2575\">daily preparations</a>, you can change one of your signature spells to a different spell of that rank from your repertoire.</p>",
-  "prereqText": "polymath muse",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Muses.aspx?ID=3\">polymath muse</a>",
+  "name": "Многогранная натура",
+  "html": "<p>В то время, как большинство бардов известны за определенные фирменные выступления и заклинания, вы всегда подстраиваете свой доступный репертуар. Во время ежедневных приготовлений, вы можете поменять 1 из своих коронных заклинаний на другое заклинание, такого же уровня имеющееся в репертуаре.</p>",
+  "prereqText": "Муза эрудит",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4595",
-  "source": "Player Core pg. 103",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 103"
  },
  "feat-5417": {
-  "name": "Zoophonic Composition",
-  "html": "<p>When the inspiration strikes, you can weave messages for animals into your compositions. You Sustain a <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1694\"><i>summon animal</i></a> spell or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2400\">Command an Animal</a>.</p>",
-  "prereqText": "zoophonia muse",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Muses.aspx?ID=9\">zoophonia muse</a>",
+  "name": "Зоофоническая композиция",
+  "html": "<p>Когда приходит вдохновение, вы можете вплетать в свои композиции послания для животных. Вы <i>Поддерживаете</i> заклинание <i>Призыв животного</i> или <i>Командуете животному</i>.</p>",
+  "prereqText": "Муза зоофонии",
+  "prereqHtml": "",
   "fields": {
-   "Requirements": "Your most recent action was to cast a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=559\">composition</a> spell.",
-   "Frequency": "once per day"
+   "Требования": "Вашим последним действием было сотворение заклинания композиции"
   },
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5417",
-  "source": "Howl of the Wild pg. 65",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Howl of the Wild pg. 65"
  },
  "feat-4596": {
-  "name": "Assured Knowledge",
-  "html": "<p>You can procure information with confidence. Whenever you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2367\">Recall Knowledge</a> using any skill (including <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4573\">Bardic Lore</a>), you can forgo rolling your check to instead receive a result of 10 + your proficiency bonus (don’t apply any other bonuses, penalties, or modifiers).</p><p>As long as you are an expert in a skill, you meet the prerequisites for the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5122\">Automatic Knowledge</a> skill feat for that skill, even if you don’t have the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5121\">Assurance</a> feat for that skill.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4618\">Enigma's Knowledge</a></p>",
-  "prereqText": "enigma muse",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Muses.aspx?ID=5\">enigma muse</a>",
+  "name": "Гарантированное знание",
+  "html": "<p>Вы можете с уверенностью получать информацию. Всякий раз, когда вы используете <i>Вспомнить информацию</i> с любым навыком (в том числе с <i>Знания барда</i>), вы можете не делать бросок, а получить результат 10 + ваш бонус мастерства (не применяйте любые другие бонусы, штрафы или модификаторы).</p><p>Пока вы эксперт навыка, то соответствуете предварительным условиям для способности навыка <i>Автоматическое знание</i> с этим навыком, даже если у вас нет <i>Уверенности</i> для него.</p>",
+  "prereqText": "Муза загадки",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
@@ -610,14 +600,13 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4596",
-  "source": "Player Core pg. 103",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 103"
  },
  "feat-4597": {
-  "name": "Defensive Coordination",
-  "html": "<p>Like the storied heroes who persist in the face of overwhelming odds, you and your allies will hold the line. If your next action is to cast the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1773\"><i>rallying anthem</i></a> composition cantrip, you can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2316\">Raise a Shield</a>, and one ally of your choice who gains a status bonus from the spell can immediately use their reaction to Raise a Shield.</p>",
-  "prereqText": "warrior muse; Rallying Anthem",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Muses.aspx?ID=4\">warrior muse</a>; <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4592\">Rallying Anthem</a>",
+  "name": "Защитная координация",
+  "html": "<p>Подобно легендарным героям, которые стоят перед подавляющим большинством, вы и ваши союзники будете держать оборону. Если ваше следующее действие — сотворять чары-композицию <i>Гимн сплочения</i> вы можете <i>Поднять щит</i>, и один союзник, который получает от этого заклинания бонус состояния, может мгновенно использовать реакцию, чтобы тоже <em>\"Поднять щит\"</em>.</p>",
+  "prereqText": "Гимн сплочения; Муза воин",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
@@ -634,27 +623,25 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4597",
-  "source": "Player Core pg. 103",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 103"
  },
  "feat-4598": {
-  "name": "Dirge of Doom",
-  "html": "<p>You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1764\"><i>dirge of doom</i></a> composition cantrip, which frightens your enemies and keeps them from fully recovering from their fear.</p>",
+  "name": "Роковая панихида",
+  "html": "<p>Вы изучаете чары-композицию <i>Роковая панихида</i>, которая пугает ваших врагов и не даёт им полностью оправится от страха.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4598",
-  "source": "Player Core pg. 103",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 103"
  },
  "feat-4599": {
-  "name": "Educate Allies",
-  "html": "<p>You tweak the properties of your <a href=\"https://2e.aonprd.com/Traits.aspx?ID=559\">composition</a> spell to convey a bit of your defensive knowledge. All allies affected by your composition spell gain your +1 circumstance bonus from <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4579\">Well-Versed</a> until the start of your next turn. Teaching your allies also bolsters your own skills; your personal circumstance bonus from Well-Versed also increases to +2 until the start of your next turn.</p>",
-  "prereqText": "Well-Versed",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4579\">Well-Versed</a>",
+  "name": "Просвещение союзников",
+  "html": "<p>Вы настраиваете свойства своего заклинания-композиции, чтобы передать немного своих защитных знаний. Все союзники, на которых действует ваше заклинание-композиция, получают бонус обстоятельства +1 от <i>Сведущий</i> до начала вашего следующего хода.</p><p>Еще обучение ваших союзников усиливает свои собственные навыки; также ваш личный бонус обстоятельства от <em>\"Сведущего\"</em> увеличивается до +2, до начала вашего следующего хода. <i>Эффект: Просвещение союзников</i></p>",
+  "prereqText": "Сведущий",
+  "prereqHtml": "",
   "fields": {
-   "Trigger": "An ally benefiting from one of your composition spells is subject to an effect with the auditory, illusion, linguistic, sonic, or visual trait"
+   "Триггер": "Союзник, получающий преимущество от одного из ваших заклинаний-композиций, подвергается эффекту с признаком слуховой, визуальный, языковой, иллюзия или звук"
   },
   "traits": [
    {
@@ -663,14 +650,13 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4599",
-  "source": "Player Core pg. 103",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 103"
  },
  "feat-4600": {
-  "name": "Harmonize",
-  "html": "<p>You can perform multiple compositions simultaneously, typically by performing in multiple ways at the same time, using special vocal techniques to double your voice, or creating occult magic that replicates your song or speech. If your next action is to cast a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=559\">composition</a>, it becomes a harmonized composition. Unlike a normal composition, a harmonized composition doesn’t end if you cast another composition, and you can cast another composition on the same turn as a harmonized one. Casting another harmonized composition ends any harmonized composition you already have in effect.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4640\">Symphony of the Muse</a></p>",
-  "prereqText": "maestro muse",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Muses.aspx?ID=2\">maestro muse</a>",
+  "name": "Гармонизация",
+  "html": "<p>Вы можете одновременно исполнять несколько композиций, как правило, исполняя их несколькими способами в одно и то же время, используя специальные вокальные техники, чтобы удвоить свой голос, или создавая оккультную магию, копирующую вашу песню или речь. Если вашим следующим действием будет \"Сотворение\" композиции, она становится гармонизированной композицией. В отличие от обычной композиции, гармонизированная не заканчивается, если вы сотворяете другую композицию, и вы можете сотворять другую композицию в тот же ход, что и гармонизированную. Сотворение другой гармонизированной композиции заканчивает любую гармонизированную композицию которая уже действует.</p>",
+  "prereqText": "Муза маэстро",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
@@ -687,17 +673,16 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4600",
-  "source": "Player Core pg. 103",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 103"
  },
  "feat-4045": {
-  "name": "Pirouette",
-  "html": "<p>You twirl gracefully, spinning on one foot to evade your opponent's attack. You gain a +2 circumstance bonus to AC against the triggering attack. If the attack misses you, you can immediately Step. If the attack hits you anyway, reduce the damage it deals by an amount equal to half your level; this reduction in damage is applied after calculating immunities, resistances, and weakness.</p>",
-  "prereqText": "Masquerade of Seasons Stance",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4044\">Masquerade of Seasons Stance</a>",
+  "name": "Пируэт",
+  "html": "<p>Вы грациозно прокручиваетесь на одной ноге, чтобы уклониться от атаки противника. Вы получаете бонус обстоятельства +2 к КБ против спровоцировавшей атаки. Если атака промахивается по вам, то вы сразу можете сделать <i>Шаг</i>. Если атака всё равно попадает по вам, уменьшите наносимый ею урон на величину, равную половине вашего уровня; это снижение урона применяется после подсчёта иммунитетов, сопротивлений и слабостей.</p>",
+  "prereqText": "Стойка маскарада сезонов",
+  "prereqHtml": "",
   "fields": {
-   "Requirements": "You're in Masquerade of Seasons Stance.",
-   "Trigger": "An enemy targets you with a Strike."
+   "Требования": "Вы в Стойке Маскарада Сезонов",
+   "Триггер": "Враг целится в вас <i>Ударом</i>"
   },
   "traits": [
    {
@@ -714,27 +699,33 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4045",
-  "source": "Impossible Lands pg. 126",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Lands pg. 126"
  },
  "feat-4601": {
-  "name": "Song of Marching",
-  "html": "<p>You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1774\"><i>song of marching</i></a> composition cantrip, which enables you and your allies to cross vast distances without strain.</p>",
+  "name": "Походная песня",
+  "html": "<p>Вы изучаете чары-композицию <i>Походная песня</i>, которая позволяет вам и вашим союзникам не напрягаясь преодолевать огромные расстояния.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4601",
-  "source": "Player Core pg. 103",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 103"
  },
  "feat-4602": {
   "name": "Стойкое колдовство",
-  "html": "<p>Вы уверены в своих колдовских приёмах и не теряете заклинания так просто. Если реакция должна прервать ваше колдовское действие, совершите <i>DC 15 Чистую проверку</i>. При успехе ваше действие не прерывается.</p>",
+  "html": "<p>Вы уверены в своих колдовских приёмах и не теряете заклинания так просто. Если реакция должна прервать ваше колдовское действие, совершите Чистую проверку. При успехе ваше действие не прерывается.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
+   {
+    "slug": "cleric",
+    "name": "Жрец"
+   },
+   {
+    "slug": "druid",
+    "name": "Друид"
+   },
    {
     "slug": "necromancer",
     "name": "Некромант"
@@ -754,18 +745,22 @@
    {
     "slug": "witch",
     "name": "Ведьма"
+   },
+   {
+    "slug": "wizard",
+    "name": "Wizard"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4602",
   "source": "Player Core pg. 103"
  },
  "feat-4603": {
-  "name": "Accompany",
-  "html": "<p>You use your performance to supplement an ally’s spellcasting, providing magical energy for their spell in their stead. Attempt a Performance check, using a very high DC for the ally’s level (GM Core 53), and either spend a Focus Point (if the triggering spell is a focus spell) or expend a spell slot at least 1 rank higher than the triggering spell. If you succeed at your Performance check, your ally’s spell doesn’t cost the Focus Point or spell slot that ally would normally need to spend.</p>",
+  "name": "Аккомпанировать",
+  "html": "<p>Вы используете свои выступления, чтобы дополнить заклинание союзника, обеспечивая магическую энергию для его заклинаний.</p><p>Совершите проверку Выступления, используя <i>Очень тяжёлый</i> <i>КС для уровня союзника</i>, и либо потратьте Очко Фокусировки (если спровоцировавшее заклинание — фокусное), либо израсходуйте слот заклинания хотя бы на 1 ранг выше, чем спровоцировавшее заклинание. Если вы успешно делаете проверку Выступления, то заклинание вашего союзника не стоит ему Очка Фокусировки или слота заклинания.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "An ally within 30 feet Casts a Spell"
+   "Триггер": "Союзник в радиусе 30 футов <i>Сотворяет заклинание</i>"
   },
   "traits": [
    {
@@ -778,12 +773,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4603",
-  "source": "Player Core pg. 104",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 104"
  },
  "feat-4604": {
-  "name": "Call and Response",
-  "html": "<p>Your composition takes the form of a call-and-response chant that lets your allies continue the effect without you. If your next action is to cast a composition cantrip with a duration of 1 round, it becomes a call. While the spell is active, one ally of your choice affected by the spell can respond to your call as a single action that has the auditory and concentrate traits to extend the spell’s duration by 1 round. Only one ally can respond to a given call, and responding to the ally’s response has no additional effect</p>",
+  "name": "Посыл-ответ",
+  "html": "<p>Ваша композиция принимает форму посыл-ответ, что позволяет вашим союзникам продолжать эффект без вас.</p><p>Если ваше следующее действие — колдовать чары-композицию, длительность которых 1 раунд, то оно становится посылом.</p><p>Пока заклинание активно, один союзник, на которого воздействовало заклинание, может ответить на ваш посыл за одиночное действие (<span class=\"action-icon\">1</span>) с признаками концентрация и слуховой, чтобы продлить продолжительность заклинания на 1 раунд. Только один союзник может ответить на данный посыл, и ответ на ответ союзника не имеет дополнительного эффекта.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -802,12 +796,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4604",
-  "source": "Player Core pg. 104",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 104"
  },
  "feat-4386": {
   "name": "Хаотическое заклинание",
-  "html": "<p>В этом и заключается секрет хаотической магии — ваш противник вряд ли сможет предсказать и парировать ваши действия, если вы сами не знаете что произойдёт. Если следующим вашим действием будет <i>Сотворение заклинания</i>, наносящего урон звуком, кислотой, огнём, холодом или электричеством, бросьте <i>d6</i>. Тип урона меняется на тип, указанный ниже, в соответствие с результатом броска, и каждое существо, получившее урон от заклинания, получает перечисленный дополнительный эффект.</p><p><b>1 (Кислота):</b> <i>Тошнота 1</i></p><p><b>2 (Холод):</b> Штраф −10 футов ко всем Скоростям до конца вашего следующего хода</p><p><b>3 (Электричество):</b> <i>Застигнут врасплох</i> до конца вашего следующего хода</p><p><b>4 (Огонь):</b> Продолжительный урон огнём, равный рангу заклинания</p><p><b>5 (Сила):</b> Без дополнительного эффекта</p><p><b>6 (Звук):</b> <i>Глухота</i> на 2 раунда</p>",
+  "html": "<p>В этом и заключается секрет хаотической магии — ваш противник вряд ли сможет предсказать и парировать ваши действия, если вы сами не знаете что произойдёт. Если следующим вашим действием будет <i>Сотворение заклинания</i>, наносящего урон звуком, кислотой, огнём, холодом или электричеством, бросьте d6. Тип урона меняется на тип, указанный ниже, в соответствие с результатом броска, и каждое существо, получившее урон от заклинания, получает перечисленный дополнительный эффект.</p><p><strong>1 (Кислота):</strong> <i>Тошнота 1</i></p><p><strong>2 (Холод):</strong> Штраф −10 футов ко всем Скоростям до конца вашего следующего хода</p><p><strong>3 (Электричество):</strong> <i>Застигнут врасплох</i> до конца вашего следующего хода</p><p><strong>4 (Огонь):</strong> Продолжительный урон огнём, равный рангу заклинания</p><p><strong>5 (Сила):</strong> Без дополнительного эффекта</p><p><strong>6 (Звук):</strong> <i>Глухота</i> на 2 раунда</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -825,34 +818,44 @@
     "name": "Форма заклинаний"
    },
    {
+    "slug": "oracle",
+    "name": "Оракул"
+   },
+   {
     "slug": "sorcerer",
     "name": "Чародей"
+   },
+   {
+    "slug": "witch",
+    "name": "Ведьма"
+   },
+   {
+    "slug": "wizard",
+    "name": "Wizard"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4386",
   "source": "Wake the Dead #3 pg. 25"
  },
  "feat-5418": {
-  "name": "Ears of the Forest",
-  "html": "<p>Beyond relying on your own senses, you keep an ear open for nearby creatures for help in exploring your surroundings. When you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2301\">Seek</a>, if there are any willing <a href=\"https://2e.aonprd.com/Traits.aspx?ID=531\">animals</a> in the selected area, you can borrow their senses. Doing so lets you Seek with <a href=\"https://2e.aonprd.com/Rules.aspx?ID=417\">scent</a> and <a href=\"https://2e.aonprd.com/MonsterAbilities.aspx?ID=82\">tremorsense</a> as <a href=\"https://2e.aonprd.com/Rules.aspx?ID=412\">imprecise</a> senses, along with any other senses appropriate to the animals in the area, at the GM's discretion.</p>",
-  "prereqText": "zoophonia muse",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Muses.aspx?ID=9\">zoophonia muse</a>",
+  "name": "Уши леса",
+  "html": "<p>Помимо того, что вы полагаетесь на собственные органы чувств, вы также прислушиваетесь к близлежащим существам, которые могут помочь вам в исследовании окрестностей. Когда вы <i>Ищете</i>, если в выбранной области есть согласные животные, вы можете заимствовать их чувства. Это позволит вам использовать <i>Нюх</i> и <i>Виброчувствительность</i> в качестве <i>Неточных чувств</i>, а также любые другие чувства, подходящие для животных в данной местности, по решению Мастера.</p>",
+  "prereqText": "Муза зоофонии",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5418",
-  "source": "Howl of the Wild pg. 65",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Howl of the Wild pg. 65"
  },
  "feat-4605": {
-  "name": "Eclectic Skill",
-  "html": "<p>Your broad experiences translate to a range of skills. Your proficiency bonus to untrained skill checks is equal to your level. You can attempt any skill check that normally requires you to be trained, even if you are untrained. If you have legendary proficiency in Occultism, you can attempt any skill check that normally requires you to have expert proficiency, even if untrained or trained.</p>",
-  "prereqText": "polymath muse; Master in Occultism",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Muses.aspx?ID=3\">polymath muse</a>; Master in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=11\">Occultism</a>",
+  "name": "Эклектический навык",
+  "html": "<p>Ваш обширный опыт преобразуется в ряд навыков. Ваш бонус мастерства, в проверках для нетренированных навыков, равен вашему уровню. Даже если вы нетренированы, то можете совершить любую проверку навыка, которая обычно требует быть обученным. Если вы являетесь легендой Оккультизма, даже если вы нетренированы или обучены, то можете совершить любую проверку навыка, которая обычно требует быть экспертом.</p>",
+  "prereqText": "Мастер Оккультизма; Муза эрудит",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4605",
-  "source": "Player Core pg. 104",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 104"
  },
  "feat-9565": {
   "name": "Faceless Trickster",
@@ -866,23 +869,22 @@
   "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
  },
  "feat-4606": {
-  "name": "Fortissimo Composition",
-  "html": "<p>Your anthems grow louder and more potent, bolstered by your muse’s power. You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1766\"><i>fortissimo composition</i></a>  spellshape focus spell.</p>",
-  "prereqText": "maestro muse",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Muses.aspx?ID=2\">maestro muse</a>",
+  "name": "Фортиссимо композиция",
+  "html": "<p>Ваши гимны становятся все громче и мощнее, подкреплённые силой вашей музы. Вы изучаете формирующее заклинание фокусировки <i>Фортиссимо композиция</i>.</p>",
+  "prereqText": "Муза маэстро",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4606",
-  "source": "Player Core pg. 104",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 104"
  },
  "feat-4046": {
-  "name": "Grand Dance",
-  "html": "<p>You can summon the full magic of Bhopan's grand dance. Stride up to your Speed; during this Stride, you can walk on air as if it were solid ground. You can ascend and descend in this way at a maximum of a 45-degree angle. You must end your Stride on a surface that can support you or you fall.</p>",
-  "prereqText": "Masquerade of Seasons Stance",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4044\">Masquerade of Seasons Stance</a>",
+  "name": "Великий танец",
+  "html": "<p>Вы можете призвать всю магию великого танца Бопана. <i>Переместитесь</i> вплоть до своей Скорости; во время этого \"Перемещения\" вы можете ходить по воздуху, как если бы это была твёрдая земля. Таким образом, вы можете подниматься и спускаться под углом не более 45 градусов. Вы должны закончить своё \"Перемещение\" на поверхности, которая способна удержать вас, иначе вы упадёте.</p>",
+  "prereqText": "Стойка маскарада сезонов",
+  "prereqHtml": "",
   "fields": {
-   "Requirements": "You're in Masquerade of Seasons Stance."
+   "Требования": "Вы в Стойке Маскарада Сезонов"
   },
   "traits": [
    {
@@ -899,17 +901,14 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4046",
-  "source": "Impossible Lands pg. 126",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Lands pg. 126"
  },
  "feat-4130": {
-  "name": "Helt's Spelldance",
-  "html": "<p>Ranik Helt knows a special technique to hide his spells as part of a performance, and you've learned this technique. Ostentatiously performing, you move across the battlefield, taking foes aback and creating an opening for your spell. Attempt a Performance check against all observers' Perception DCs. Then, Stride once or twice. During this movement, you don't trigger reactions that are triggered by your movement from the creatures against which you succeeded on your Performance check. After your movement, you can Cast a Spell. If you used one Stride, you can cast either a 1-action or a 2-action spell; if you used two Strides, you can only cast a 1-action spell. If you critically succeed on your check against any creature, they take a –1 circumstance penalty to their saving throws against any spell you cast as part of your Helt's Spelldance due to your distracting performance. All creatures that observed you become temporarily immune to your Helt's Spelldance for 10 minutes.</p>",
-  "prereqText": "Expert in Performance",
-  "prereqHtml": "Expert in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=12\">Performance</a>",
-  "fields": {
-   "Access": "Members of the Firebrands at the rank of second mark or higher have access to this feat."
-  },
+  "name": "Танец заклинаний Хельта",
+  "html": "<p>Раник Хельт знает особую технику, позволяющую скрывать свои заклинания во время выступления, и вы научились этой технике. Демонстративно выступая, вы перемещаетесь по полю боя, заставая врагов врасплох и создавая брешь для своего заклинания. Совершите проверку Выступления против КС Восприятия всех наблюдателей. Затем совершите <i>Перемещение</i> один или два раза. Во время этого движения вы не провоцируете реакций, которые провоцируются вашим движением у существ, против которых вы преуспели в проверке Выступления.</p><p>Если вы использовали одно \"Перемещение\", вы можете <i>Сотворить заклинание</i> за 1 или 2 действия; если вы использовали два \"Перемещения\" вы можете \"Сотворить заклинание\" только за 1 действие. Если вы получили критический успех в проверке против существа, оно получает штраф обстоятельства −1 к любому спасброску против любого заклинания, сотворенного в рамках <em>\"Танца заклинания Хельта\"</em>, из-за вашего отвлекающего действия. Все существа, наблюдавшие за вами, становятся временно иммунны к <em>\"Танцу заклинания Хельта\"</em> на 10 минут.</p>",
+  "prereqText": "Эксперт Выступления",
+  "prereqHtml": "",
+  "fields": {},
   "traits": [
    {
     "slug": "uncommon",
@@ -929,14 +928,13 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4130",
-  "source": "Firebrands pg. 77",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Firebrands pg. 77"
  },
  "feat-4607": {
-  "name": "Know-It-All",
-  "html": "<p>When you succeed at a check to Recall Knowledge, you gain additional information or context. When you critically succeed at a check to Recall Knowledge, you get additional information or context or can ask an additional follow-up question (the GM chooses which).</p>",
-  "prereqText": "[Bard] enigma muse",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=3\">[Bard</a>] <a href=\"https://2e.aonprd.com/Muses.aspx?ID=1\">enigma muse</a>",
+  "name": "Всезнайка",
+  "html": "<p><strong>Бард:</strong> При успехе проверки <i>Вспомнить информацию</i>, вы узнаёте дополнительную информацию или контекст. При критическом успехе проверки \"Вспомнить информацию\", вы получаете дополнительную информацию или контекст, либо задаёте последующий вопрос (на усмотрение Мастера).</p><p><strong>Тауматург:</strong> Выслушав и тщательно изучив каждый слух или историю, вы наверняка знаете, что если вы что-то и слышали, то, скорее всего, узнали об этом очень подробно. При успехе вашей проверки <i>Вспомнить информацию</i>, вы получаете дополнительную информацию или контекст по данной теме. При критическом успехе вашей проверки \"Вспомнить информацию\", на усмотрение Мастера, вы можете получить даже больше дополнительной информации или контекста, чем обычно.</p>",
+  "prereqText": "Муза загадки",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
@@ -945,17 +943,16 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4607",
-  "source": "Player Core pg. 104",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 104"
  },
  "feat-4608": {
-  "name": "Reflexive Courage",
-  "html": "<p>You bellow a ferocious call to arms, inspiring yourself to lash out at a foe. Make a melee Strike against the triggering creature. If the attack is a critical hit and the trigger was a manipulate action, the action is disrupted.</p>",
-  "prereqText": "warrior muse",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Muses.aspx?ID=4\">warrior muse</a>",
+  "name": "Рефлекторное мужество",
+  "html": "<p>Вы выкрикиваете свирепый призыв к нападению, вдохновляя себя наброситься на врага. Сделайте \"Удар\" ближнего боя по спровоцировавшему существу. Если результатом атаки становится критическое попадание, а триггером являлось действие с признаком воздействие, то это действие прервано.</p>",
+  "prereqText": "Муза воин",
+  "prereqHtml": "",
   "fields": {
-   "Requirements": "You are affected by courageous anthem",
-   "Trigger": "A creature within your reach uses an auditory effect, manipulate action, or move action; makes a ranged attack; or leaves a square during its move action"
+   "Триггер": "Существо в вашей досягаемости использует слуховой эффект, действие с признаком воздействие или действие с признаком движение; совершает атаку дальнего боя; или покидает квадрат во время своего действия движения",
+   "Требования": "Вы под действием <i>Гимн отваги</i>"
   },
   "traits": [
    {
@@ -968,23 +965,21 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4608",
-  "source": "Player Core pg. 105",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 105"
  },
  "feat-5419": {
-  "name": "Songbird's Call",
-  "html": "<p>You call to the wilds with the voice of a songbird, thereby summoning a cloud of its kin. You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1944\"><i>songbird's call</i></a> composition spell.</p>",
-  "prereqText": "zoophonia muse",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Muses.aspx?ID=9\">zoophonia muse</a>",
+  "name": "Зов певчей птицы",
+  "html": "<p>Вы взываете к дикой природе голосом певчей птицы, тем самым вызывая облако её сородичей. Вы изучаете заклинание-композицию <i>Зов певчей птицы</i>.</p>",
+  "prereqText": "Муза зоофонии",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5419",
-  "source": "Howl of the Wild pg. 65",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Howl of the Wild pg. 65"
  },
  "feat-4609": {
-  "name": "Soulsight",
-  "html": "<p>Your muse has opened your senses to the world beyond. You gain spiritsense as an imprecise sense with a range of 60 feet. Spiritsense enables you to sense the spirits of creatures, including living creatures, most non-mindless undead, and haunts within the listed range. As with your hearing and other imprecise senses, you still need to Seek to locate an undetected creature.</p><p>As spiritsense detects spiritual essence, not physical bodies, it can detect spirits projected by spells such as project image or possessing otherwise soulless objects. It can’t detect soulless bodies, constructs, or objects, and like most senses, it doesn’t penetrate through solid objects.</p>",
+  "name": "Духовный взор (Бард)",
+  "html": "<p>Ваша муза, раскрыла ваши сенсорные чувства потустороннему миру. Вы получаете духовное чувство, как неточное сенсорное чувство с дальностью 60 футов. Духовное чувство позволяет вам в указанной дальности чувствовать духов существ, включая живых существ, большинство разумной нежити и призраков. Как в случае с вашим слухом и другими неточными чувствами, вам всё ещё надо делать Поиск, чтобы найти <i>Необнаруженное</i> существо.</p><p>Так как духовное чувство обнаруживает духовную сущность, а не физические тела, оно может обнаруживать духов проецируемых заклинаниями, такими как <i>Проецирование образа</i> или одержимости бездушных объектов. Оно не может обнаружить бездушные тела, конструктов или объекты, и как большинство чувств, оно не проникает сквозь сплошные объекты.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -995,12 +990,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4609",
-  "source": "Player Core pg. 105",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 105"
  },
  "feat-4610": {
-  "name": "Annotate Composition",
-  "html": "<p>By putting composition to paper, you can create a source of stirring words or song that others can read and understand. You spend 10 minutes and 1 Focus Point to transpose a composition spell on a special scroll that you or another creature can later activate. This composition spell must take a single action to cast. If the chosen composition spell requires a Performance check as part of the casting, the GM rolls this check as a secret check when you annotate your score. If you have fortissimo composition or lingering composition, you can also use one of those spells to modify the annotated composition, provided the annotated composition can benefit from the modification. The GM rolls the secret Performance check. If you do, you spend an additional Focus Point, even if the secret check fails.</p><p>Any creature that can read the language you used when annotating your composition can Activate the Item by spending a single action, which has the concentrate trait. This produces the effects of the composition as though the activating creature had Cast the Spell.</p><p>A composition you create this way loses its power the next time you make your daily preparations. While the composition is in your possession, you can render it inert using a single action that has the concentrate trait. You can’t regain the Focus Points you spent to create the annotated composition until it is activated or loses its magic.</p>",
+  "name": "Записать композицию",
+  "html": "<p>Помещая композицию на бумагу, вы можете создать источник волнующих слов или песню, которые другие могут прочитать и понять. Вы тратите 10 минут и 1 Очко Фокусировки, чтобы перенести заклинание-композицию на особый свиток, который позднее можете активировать вы или другое существо. Сотворение этого заклинания-композиции должно занимать одиночное действие (<span class=\"action-icon\">1</span>). Если выбранное заклинание-композиция требует сделать проверку Выступления, как часть колдовства, то совершите проверку тайно, когда вы записываете свое произведение.</p><p>Если у вас есть <i>Фортиссимо композиция</i> или <i>Затяжная композиция</i> и выбранное заклинание-композиция позволяет, то вы еще можете использовать одно из этих заклинаний, чтобы изменить записываемую композицию, и совершите тайную проверку Выступления. Если вы это делаете, то тратите дополнительное Очко Фокусировки, даже если тайная проверка проваливается.</p><p>Любое существо, которое может прочитать язык использованный вами для записи композиции, может Активировать предмет потратив одиночное действие (<span class=\"action-icon\">1</span>), которое имеет признак концентрация. Это воспроизводит эффекты композиции, как если бы активирующее существо делало <i>Сотворение заклинания</i>.</p><p>Композиция, создаваемая таким способом, теряет свою силу при ваших следующих дневных приготовлениях. Пока композиция находится в вашем распоряжении, вы можете сделать её инертной, используя одно действие (<span class=\"action-icon\">1</span>), которое имеет признак концентрация. Вы не можете восстановить Очко Фокусировки, которое потратили на создание записи композиции, пока она не будет активирована или не потеряет свою магию.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -1015,14 +1009,13 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4610",
-  "source": "Player Core pg. 105",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 105"
  },
  "feat-4611": {
-  "name": "Courageous Assault",
-  "html": "<p>With a mighty shout, you can stir an ally to attack. If your next action is to cast the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1763\"><i>courageous anthem</i></a> composition cantrip, one ally of your choice who gains a status bonus from the spell can immediately use their reaction to make a melee <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strike</a>.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4628\">Courageous Onslaught</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4621\">Shared Assault</a></p>",
-  "prereqText": "warrior muse",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Muses.aspx?ID=4\">warrior muse</a>",
+  "name": "Храброе нападение",
+  "html": "<p>Могучим криком вы можете заставить союзника атаковать. Если вашим следующим действием будет сотворение чар-композиции <i>Гимн отваги</i>, то один союзник, который получает бонус состояния от этого заклинания, может мгновенно использовать реакцию, чтобы совершить <i>Удар</i> ближнего боя.</p>",
+  "prereqText": "Муза воин",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
@@ -1039,19 +1032,17 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4611",
-  "source": "Player Core pg. 105",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 105"
  },
  "feat-4612": {
-  "name": "House of Imaginary Walls",
-  "html": "<p>You erect an imaginary barrier others believe to be real. You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1767\"><i>house of imaginary walls</i></a> <a href=\"https://2e.aonprd.com/Traits.aspx?ID=559\">composition</a> cantrip.</p>",
+  "name": "Дом воображаемых стен",
+  "html": "<p>Вы воздвигаете воображаемый барьер, который другие считают реальным. Вы изучаете чары-композицию <i>Дом воображаемых стен</i>.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4612",
-  "source": "Player Core pg. 105",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 105"
  },
  "feat-9566": {
   "name": "Just A Flesh Wound",
@@ -1081,19 +1072,18 @@
   "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
  },
  "feat-4613": {
-  "name": "Ode to Ouroboros",
-  "html": "<p>You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1771\"><i>ode to ouroboros</i></a> <a href=\"https://2e.aonprd.com/Traits.aspx?ID=559\">composition</a> spell, which enables you to temporarily spare your allies from death.</p>",
+  "name": "Ода Уроборосу",
+  "html": "<p>Вы изучаете заклинание-композицию <i>Ода уроборосу</i>, которое позволяет вам временно избавить своих союзников от смерти.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4613",
-  "source": "Player Core pg. 105",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 105"
  },
  "feat-4614": {
   "name": "Ускоренное колдовство",
-  "html": "<p><b>Бард:</b> Если вашим следующим действием будет сотворение чар барда или заклинания барда, которое хотя бы на 2 ранга ниже, чем наивысший слот заклинания барда, который вам доступен, снизьте количество действий, необходимых для его сотворения, на 1 (до минимума в 1 действие).</p><p><b>Ведьма:</b> Вы ускоряете своё колдовство. Если вашим следующим действием будет сотворение чар ведьмы или заклинания ведьмы, которое хотя бы на 2 ранга ниже, чем наивысший слот заклинания ведьмы, который вам доступен, снизьте количество действий, необходимых для его сотворения, на 1 (до минимума в 1 действие).</p><p><b>Волшебник:</b> Напрягая разум, вы сокращаете формулы заклинаний, как только можете, в результате чего получается более короткое, но гораздо более сложное заклинание. Если вашим следующим действием будет сотворение чар волшебника или заклинания волшебника, которое хотя бы на 2 ранга ниже, чем наивысший слот заклинания волшебника, который вам доступен, снизьте количество действий, необходимых для его сотворения, на 1 (до минимума в 1 действие).</p><p><b>Остальные:</b> Если вашим следующим действием будет сотворение чар класса или заклинания класса, которое хотя бы на 2 ранга ниже, чем наивысший слот заклинания класса, который вам доступен, снизьте количество действий, необходимых для его сотворения, на 1 (до минимума в 1 действие).</p>",
+  "html": "<p><strong>Бард:</strong> Если вашим следующим действием будет сотворение чар барда или заклинания барда, которое хотя бы на 2 ранга ниже, чем наивысший слот заклинания барда, который вам доступен, снизьте количество действий, необходимых для его сотворения, на 1 (до минимума в 1 действие).</p><p><strong>Ведьма:</strong> Вы ускоряете своё колдовство. Если вашим следующим действием будет сотворение чар ведьмы или заклинания ведьмы, которое хотя бы на 2 ранга ниже, чем наивысший слот заклинания ведьмы, который вам доступен, снизьте количество действий, необходимых для его сотворения, на 1 (до минимума в 1 действие).</p><p><strong>Волшебник:</strong> Напрягая разум, вы сокращаете формулы заклинаний, как только можете, в результате чего получается более короткое, но гораздо более сложное заклинание. Если вашим следующим действием будет сотворение чар волшебника или заклинания волшебника, которое хотя бы на 2 ранга ниже, чем наивысший слот заклинания волшебника, который вам доступен, снизьте количество действий, необходимых для его сотворения, на 1 (до минимума в 1 действие).</p><p><strong>Остальные:</strong> Если вашим следующим действием будет сотворение чар класса или заклинания класса, которое хотя бы на 2 ранга ниже, чем наивысший слот заклинания класса, который вам доступен, снизьте количество действий, необходимых для его сотворения, на 1 (до минимума в 1 действие).</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
@@ -1105,27 +1095,42 @@
     "name": "Концентрация"
    },
    {
+    "slug": "necromancer",
+    "name": "Некромант"
+   },
+   {
+    "slug": "oracle",
+    "name": "Оракул"
+   },
+   {
     "slug": "sorcerer",
     "name": "Чародей"
    },
    {
     "slug": "spellshape",
     "name": "Форма заклинаний"
+   },
+   {
+    "slug": "witch",
+    "name": "Ведьма"
+   },
+   {
+    "slug": "wizard",
+    "name": "Wizard"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4614",
   "source": "Player Core pg. 105"
  },
  "feat-4615": {
-  "name": "Symphony of the Unfettered Heart",
-  "html": "<p>You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1777\"><i>symphony of the unfettered heart</i></a> <a href=\"https://2e.aonprd.com/Traits.aspx?ID=559\">composition</a> spell, which enables you to protect an ally against incapacitating conditions.</p>",
+  "name": "Симфония раскрепощённого сердца",
+  "html": "<p>Вы изучаете заклинание-композицию <i>Симфония раскрепощённого сердца</i>, которое позволяет вам защитить союзника от состояний недееспособности.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4615",
-  "source": "Player Core pg. 105",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 105"
  },
  "feat-9567": {
   "name": "Theatrical Throwdown",
@@ -1139,10 +1144,10 @@
   "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
  },
  "feat-4616": {
-  "name": "Unusual Composition",
-  "html": "<p>You can translate the emotion and power of a composition to other mediums. If your next action is to cast a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=559\">composition</a> spell that is <a href=\"https://2e.aonprd.com/Traits.aspx?ID=541\">auditory</a> or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=727\">visual</a>, you can have it affect creatures who can witness it with any sense, not just those the traits indicate, even including <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2409\">special senses</a> like <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2413\">tremorsense</a>. You can choose to exclude any senses you choose.</p>",
-  "prereqText": "polymath muse",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Muses.aspx?ID=3\">polymath muse</a>",
+  "name": "Необычная композиция",
+  "html": "<p>Вы можете передать эмоции и силу композиции другими средствами. Если вашим следующим действием будет сотворение заклинания-композиции с признаком визуальный или слуховой, вы сможете воздействовать на существ, наблюдающих его с помощью любых чувств, а не только тех, что указаны в признаках, включая даже особые чувства, такие как виброчувствительность. Вы можете исключить любые чувства по вашему выбору.</p>",
+  "prereqText": "Муза эрудит",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
@@ -1159,85 +1164,76 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4616",
-  "source": "Player Core pg. 105",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 105"
  },
  "feat-5420": {
-  "name": "Chorus Companion",
-  "html": "<p>Animals can be musical partners as much as the subjects or audience. Your animal companion becomes trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=45\">Performance</a> (or expert if it was already trained). When you cast a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=559\">composition</a> spell, you can have it originate either from you or from your animal companion, if your animal companion is within 30 feet of you.</p>",
-  "prereqText": "zoophonia muse, mature animal companion",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Muses.aspx?ID=9\">zoophonia muse</a>, mature animal companion",
+  "name": "Хоровой компаньон",
+  "html": "<p>Животные могут быть такими же музыкальными партнёрами, как и исполнители или зрители. Ваш зверь-компаньон становится обучено Выступлению (или экспертом, если уже было обучено). Когда вы сотворяете заклинание-композицию, оно может исходить либо от вас, либо от вашего зверя-компаньона, если ваш зверь-компаньон находится в радиусе 30 футов от вас.</p>",
+  "prereqText": "Взрослый зверь-компаньон; Муза зоофонии",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5420",
-  "source": "Howl of the Wild pg. 65",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Howl of the Wild pg. 65"
  },
  "feat-4617": {
-  "name": "Eclectic Polymath",
-  "html": "<p>Your flexible mind can quickly shift from one spell to another. If you add a spell to your repertoire during your daily preparations using <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4583\">Esoteric Polymath</a>, when you prepare again, you can choose to keep the new spell from Esoteric Polymath in your repertoire and instead lose access to another spell of the same rank in your repertoire.</p>",
-  "prereqText": "Esoteric Polymath",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4583\">Esoteric Polymath</a>",
+  "name": "Эклектический эрудит",
+  "html": "<p>Ваш гибкий ум может быстро менять заклинания. Если вы добавляете заклинание в свой репертуар во время ежедневных приготовлений используя <i>Эзотерический эрудит</i>, то при повторной подготовке, можете оставить новое заклинание <em>\"Эзотерического эрудита\"</em> в репертуаре, и вместо этого потерять доступ к другому заклинанию, того же уровня из репертуара.</p>",
+  "prereqText": "Эзотерический эрудит",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4617",
-  "source": "Player Core pg. 105",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 105"
  },
  "feat-4618": {
-  "name": "Enigma's Knowledge",
-  "html": "<p>Your muse whispers knowledge to you at all the right times. You gain the benefits of the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5122\">Automatic Knowledge</a> skill feat with any skill you can use to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2367\">Recall Knowledge</a>. As per the special clause in the Automatic Knowledge feat, you can still only use Automatic Knowledge once per round.</p>",
-  "prereqText": "Assured Knowledge",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4596\">Assured Knowledge</a>",
+  "name": "Знания загадки",
+  "html": "<p>В нужное время ваша муза нашёптывает вам знания. Вы получаете преимущества способности навыка <i>Автоматическое знание</i> с любым навыком, который вы можете использовать, чтобы <i>Вспомнить информацию</i>. Как указано в особенности способности <em>\"Автоматическое знание\"</em>, вы всё ещё можете использовать его только раз в раунд.</p>",
+  "prereqText": "Гарантированное знание",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4618",
-  "source": "Player Core pg. 106",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 106"
  },
  "feat-4619": {
-  "name": "Inspirational Focus",
-  "html": "<p>Your connection to your muse has granted you unusual focus. Whenever you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=71\">Refocus</a>, completely refill your focus pool.</p>",
+  "name": "Вдохновляющее сосредоточение",
+  "html": "<p>Ваша связь с музой дает вам необычную фокусировку. Каждый раз, когда вы <i>Фокусируетесь</i>, вы полностью восстанавливаете Запас Фокусировки.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4619",
-  "source": "Player Core pg. 106",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 106"
  },
  "feat-4620": {
-  "name": "Reverberate",
-  "html": "<p>You can manipulate the acoustics around you to deflect sonic damage back at its source. Attempt a <a href=\"https://2e.aonprd.com/Skills.aspx?ID=45\">Performance</a> check against the Will DC of the creature or Fortitude DC of a hazard. If the damage came from a spell, use the creature’s spell DC if it’s lower.</p><p><b>Critical Success</b> You reduce the triggering damage by an amount up to four times your level. The caster takes sonic damage equal to the amount of damage you reduced in this way.</p><p><b>Success</b> As critical success, but you reduce the triggering damage by an amount up to twice your level.</p><p><b>Critical Failure</b> You misdirect the sonic waves at yourself, taking twice the triggering damage.</p>",
+  "name": "Реверберировать",
+  "html": "<p>Вы можете манипулировать акустикой вокруг вас, чтобы отразить урон звуком обратно в его источник. Совершите проверку Выступления против КС Воли существа или КС Стойкости опасности. Если урон был получен от заклинания, используйте КС заклинаний существа, если он ниже.</p><hr><p><strong>Критический успех:</strong> Вы снижаете спровоцировавший урон на значение, вплоть до своего учетверенного уровня. Заклинатель получает урон звуком, в количестве, на которое вы таким образом снизили урон.</p><p><strong>Успех:</strong> Как критический успех, но вы снижаете спровоцировавший урон на значение, вплоть до своего удвоенного уровня</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "A creature or hazard would deal sonic damage to you"
+   "Триггер": "Существо или опасность наносят вам урон звуком"
   },
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4620",
-  "source": "Player Core pg. 106",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 106"
  },
  "feat-4621": {
-  "name": "Shared Assault",
-  "html": "<p>In the triumph of battle, you can share the glory with another ally. When the ally you chose for <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4611\">Courageous Assault</a> critically succeeds at the <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strike</a> granted by that action, another ally affected by your <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1763\"><i>courageous anthem</i></a> <a href=\"https://2e.aonprd.com/Traits.aspx?ID=559\">composition</a> spell can immediately use a reaction to make a melee Strike. This effect doesn’t continue to a third ally, even if the second ally also critically succeeds.</p>",
-  "prereqText": "Courageous Assault",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4611\">Courageous Assault</a>",
+  "name": "Совместное нападение",
+  "html": "<p>В торжестве битвы вы можете разделить славу с другим союзником. Когда союзник, которого вы выбрали для <i>Храброе нападение</i> критически успешно попадает <i>Ударом</i> полученным от этого действия, другой союзник под действием ваших чар-композиции <i>Гимн отваги</i> может мгновенно использовать реакцию, чтобы нанести \"Удар\" ближнего боя. Поскольку 2-й союзник не был тем, которого вы выбрали для <em>\"Храброго нападения\"</em>, этот эффект не продолжается на 3-го союзника, даже если 2-й союзник тоже критически успешно попал своим \"Ударом\".</p>",
+  "prereqText": "Храброе нападение",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4621",
-  "source": "Player Core pg. 106",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 106"
  },
  "feat-3642": {
-  "name": "Shared Sight",
-  "html": "<p>You bestow the mystical vision granted to you by your muse upon your allies. If your next action is to cast a non-cantrip spell that affects one or more of your allies, all affected allies gain your spiritsense for 1 minute.</p>",
-  "prereqText": "Soulsight",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=1647\">Soulsight</a>",
-  "fields": {
-   "Access": "Knights of Lastwall have access to this feat."
-  },
+  "name": "Общий взор",
+  "html": "<p>Вы передаёте мистическое видение, дарованное вам вашей музой, своим союзникам. Если следующим вашим действием будет <i>Сотворение заклинания</i>, не являющегося чарами и воздействующего на одного или нескольких ваших союзников, все затронутые союзники получат ваш <i>Духовный взор</i> на 1 минуту.</p>",
+  "prereqText": "Духовный взор",
+  "prereqHtml": "",
+  "fields": {},
   "traits": [
    {
     "slug": "uncommon",
@@ -1257,12 +1253,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3642",
-  "source": "Knights of Lastwall pg. 85",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Knights of Lastwall pg. 85"
  },
  "feat-926": {
-  "name": "Silver's Refrain",
-  "html": "<p>You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=555\"><i>silver’s refrain</i></a> composition cantrip, which aids you when fighting <a href=\"https://2e.aonprd.com/MonsterFamilies.aspx?ID=30\">devils</a>.</p><p><b>Source</b> <a href=\"https://2e.aonprd.com/Sources.aspx?ID=8\">Pathfinder #147: Tomorrow Must Burn</a> pg. 72</p><p>If the PCs earn Mialari Docur's trust and prove their worth by defeating the Scarlet Triad, she rewards them by granting them access to several feats and spells she and her students have developed over the years.</p><p><b>Related Feats</b>: <a href=\"https://2e.aonprd.com/Feats.aspx?ID=923\">Different Worlds</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=924\">Reveal Machinations</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=925\">Secret Speech</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=927\">Tweak Appearances</a></p>",
+  "name": "Серебряный припев",
+  "html": "<p>Вы изучаете чары-композицию <i>Серебряный припев</i>, помогающие вам в борьбе с дьяволами.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -1273,23 +1268,21 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=926",
-  "source": "Pathfinder #147: Tomorrow Must Burn pg. 73",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Pathfinder #147: Tomorrow Must Burn pg. 73"
  },
  "feat-4622": {
-  "name": "Allegro",
-  "html": "<p>You can quicken your allies with a fast-paced performance. You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1761\"><i>allegro</i></a> <a href=\"https://2e.aonprd.com/Traits.aspx?ID=559\">composition</a> cantrip.</p>",
+  "name": "Аллегро",
+  "html": "<p>Вы можете ускорить своих союзников при помощи быстрого выступления. Вы изучаете чары-композицию — <i>Аллегро</i>.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4622",
-  "source": "Player Core pg. 106",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 106"
  },
  "feat-4623": {
-  "name": "Earworm",
-  "html": "<p>By endlessly repeating a motif, you implant a memorable song that repeats over and over again in your allies’ heads, preparing them to respond to it later. Choose a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=559\">composition</a> cantrip and spend 10 minutes repeating a melody, chant, speech, series of motions, or a similar performance that embodies that cantrip. This activity gains the traits appropriate to the type of performance. You implant the earworm within all allies who can see or hear you (as appropriate for the type of performance) for the entire activity.</p><p>Once you’ve created the earworm, you can attempt a <a href=\"https://2e.aonprd.com/Skills.aspx?ID=45\">Performance</a> check as a free action to activate it. This check uses the highest Will DC of the earworm’s targets present at the time of activation. On a success, you cast the cantrip on all allies who learned the earworm and can perceive your performance; on a failure, the earworm is corrupted and lost. Because it is based on the earlier repetitions, you can’t use further free actions like <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1769\"><i>lingering composition</i></a> or <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1766\"><i>fortissimo composition</i></a> to modify the activated earworm. Allies forget the earworm after it is activated, if you spend 10 minutes to implant another earworm, or during your next daily preparations, whichever comes first.</p>",
+  "name": "Приставучая мелодия",
+  "html": "<p>Бесконечно повторяя мотив, вы заражаете союзников навязчивой песней, которая снова и снова повторяется в их головах, подготавливая их к ответу на нее позже. Выберите чары-композицию и потратьте 10 минут повторяя мелодию, напев, речь, последовательность движений или подобное выступление, которое эти чары воплощают. Эта активность получает признаки соответствующие виду выступления. Вы заражаете приставучей мелодией всех союзников, которые могут видеть или слышать вас (в зависимости от вида выступления), в течение всей активности.</p><p>Как только вы создали навязчивую мелодию, то можете активировать её, совершив проверку Выступления свободным действием. Эта проверка использует наивысший КС Воли цели, присутствующей в момент активации. При успехе вы сотворяете эти чары на всех союзников, которые выучили приставучую мелодию и могут воспринимать ваше выступление; при провале приставучая мелодия испорчена и пропадает. Так как это основано на предварительной репетиции, вы не можете использовать дальнейшие свободные действия, такие как <i>Затяжная композиция</i> или <i>Фортиссимо композиция</i>, чтобы модифицировать активированную мелодию. Союзники забывают навязчивую песенку после того как она активирована, если вы тратите 10 минут, чтобы заразить их другой навязчивой песней, или во время ваших следующих ежедневных приготовлений, в зависимости от того, что произойдёт раньше.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -1300,8 +1293,7 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4623",
-  "source": "Player Core pg. 106",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 106"
  },
  "feat-9568": {
   "name": "Infectious Joke",
@@ -1334,54 +1326,50 @@
   "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
  },
  "feat-5421": {
-  "name": "Musical Summons",
-  "html": "<p>Your studies have given you a deeper understanding of animals and beasts, allowing you to call them to your side as you cast your spell. You cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1694\"><i>summon animal</i></a> and a one-action <a href=\"https://2e.aonprd.com/Traits.aspx?ID=559\">composition</a> spell.</p>",
-  "prereqText": "zoophonia muse",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Muses.aspx?ID=9\">zoophonia muse</a>",
+  "name": "Музыкальный призыв",
+  "html": "<p>Благодаря своим занятиям вы стали лучше понимать животных и чудовищ, что позволяет вам призывать их к себе во время сотворения заклинания. Вы сотворяете <i>Призыв животного</i> и заклинание-композицию за одно действие.</p>",
+  "prereqText": "Муза зоофонии",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5421",
-  "source": "Howl of the Wild pg. 65",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Howl of the Wild pg. 65"
  },
  "feat-4624": {
-  "name": "Soothing Ballad",
-  "html": "<p>You soothe your allies’ wounds with the power of performance. You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1776\"><i>soothing ballad</i></a> <a href=\"https://2e.aonprd.com/Traits.aspx?ID=559\">composition</a> spell.</p>",
+  "name": "Успокаивающая баллада",
+  "html": "<p>Вы успокаиваете раны своих союзников силой вашего выступления. Вы изучаете заклинание-композицию <i>Успокаивающая баллада</i>.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4624",
-  "source": "Player Core pg. 106",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 106"
  },
  "feat-4625": {
-  "name": "Triumphant Inspiration",
-  "html": "<p>With a triumphant shout, you inspire your allies. You cast a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=559\">composition</a> cantrip you know that normally takes a single action to cast.</p>",
-  "prereqText": "warrior muse",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Muses.aspx?ID=4\">warrior muse</a>",
+  "name": "Триумфальное вдохновение",
+  "html": "<p>Вы вдохновляете своих союзников победным криком. Вы сотворяете известные вам чары-композицию, которые обычно сотворяются за 1 действие (<span class=\"action-icon\">1</span>).</p>",
+  "prereqText": "Муза воин",
+  "prereqHtml": "",
   "fields": {
-   "Trigger": "You critically hit a foe with a melee weapon Strike or a melee unarmed attack"
+   "Триггер": "Вы критически попадаете по врагу с помощью <i>Удара</i> ближнего боя или безоружной атакой ближнего боя"
   },
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4625",
-  "source": "Player Core pg. 106",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 106"
  },
  "feat-4626": {
-  "name": "True Hypercognition",
-  "html": "<p>Your mind works at an incredible pace. You instantly use up to five <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2367\">Recall Knowledge</a> actions. If you have any special abilities or free actions that would normally be triggered when you Recall Knowledge, you can’t use them for these actions.</p>",
-  "prereqText": "enigma muse",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Muses.aspx?ID=1\">enigma muse</a>",
+  "name": "Истинная гиперкогнитивность",
+  "html": "<p>Ваш разум работает с невероятной скоростью. Вы мгновенно используете вплоть до 5 действий <i>Вспомнить информацию</i>. Если у вас есть любые специальные умения или свободные действия, которые обычно могут быть спровоцированы вашим использованием \"Вспомнить информацию\", то вы не можете использовать их с этими действиями.</p>",
+  "prereqText": "Муза загадки",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4626",
-  "source": "Player Core pg. 106",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 106"
  },
  "feat-4627": {
-  "name": "Vigorous Anthem",
-  "html": "<p>You instill magical vigor in your allies when you inspire them to attack. If your next action is to cast the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1763\"><i>courageous anthem</i></a> <a href=\"https://2e.aonprd.com/Traits.aspx?ID=559\">composition</a> cantrip, you and all affected allies gain temporary HP equal to 3 + your Charisma modifier that last for 1 minute.</p>",
+  "name": "Энергичный гимн",
+  "html": "<p>Когда вдохновляете союзников на атаку, вы вселяете в них магическую энергию. Если вашим следующим действием будет сотворение чар-композиции <i>Гимн отваги</i>, вы и все союзники под действием гимна получаете временные ОЗ в количестве 3 + ваш модификатор Харизмы, которые длятся 1 минуту.</p><p><i>Эффект: Энергичный гимн</i></p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -1400,14 +1388,13 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4627",
-  "source": "Player Core pg. 106",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 106"
  },
  "feat-4628": {
-  "name": "Courageous Onslaught",
-  "html": "<p>You use your performance to orchestrate an onslaught against your enemies. If your next action is to cast the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1763\"><i>courageous anthem</i></a> <a href=\"https://2e.aonprd.com/Traits.aspx?ID=559\">composition</a> cantrip, one ally of your choice who gains a status bonus from the spell can immediately use their reaction to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2305\">Stride</a> and then make a melee <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strike</a>.</p>",
-  "prereqText": "Courageous Advance; Courageous Assault",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4589\">Courageous Advance</a>; <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4611\">Courageous Assault</a>",
+  "name": "Храбрый натиск",
+  "html": "<p>Вы используете свое выступление, чтобы организовать нападение на ваших врагов. Если вашим следующим действием будет сотворение чар-композиции <i>Гимн отваги</i>, то один союзник, который получает бонус состояния от заклинания, может мгновенно использовать реакцию, чтобы сделать <i>Перемещение</i> и потом <i>Удар</i> ближнего боя.</p>",
+  "prereqText": "Смелое наступление; Храброе нападение",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
@@ -1424,8 +1411,7 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4628",
-  "source": "Player Core pg. 106",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 106"
  },
  "feat-4629": {
   "name": "Непринуждённая концентрация",
@@ -1433,9 +1419,13 @@
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Триггер": "Начинается ваш ход."
+   "Триггер": "Начинается ваш ход"
   },
   "traits": [
+   {
+    "slug": "druid",
+    "name": "Друид"
+   },
    {
     "slug": "necromancer",
     "name": "Некромант"
@@ -1447,18 +1437,26 @@
    {
     "slug": "summoner",
     "name": "Призыватель"
+   },
+   {
+    "slug": "witch",
+    "name": "Ведьма"
+   },
+   {
+    "slug": "wizard",
+    "name": "Wizard"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4629",
   "source": "Player Core pg. 106"
  },
  "feat-4630": {
-  "name": "Resounding Finale",
-  "html": "<p>You bring your performance to a sudden, dramatic finish, drowning out other sounds. Your composition spell ends immediately, and all allies that had been benefiting from the spell’s effects gain sonic resistance against the triggering damage equal to twice the composition spell’s rank.</p>",
-  "prereqText": "maestro muse",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Muses.aspx?ID=2\">maestro muse</a>",
+  "name": "Оглушительный финал",
+  "html": "<p>Вы доводите свое выступление до внезапного, драматического конца, заглушая другие звуки. Ваше заклинание-композиция мгновенно заканчивается, и все союзники, которые получали преимущества от его эффектов, получают сопротивление звуку против спровоцировавшего урона, равное удвоенному рангу заклинания-композиции.</p><p><i>Эффект: Оглушительный финал</i></p>",
+  "prereqText": "Муза маэстро",
+  "prereqHtml": "",
   "fields": {
-   "Trigger": "You or an ally benefiting from your composition spell would take sonic damage"
+   "Триггер": "Вы или союзник получите звуковой урон, получая преимущество от заклинания-композиции"
   },
   "traits": [
    {
@@ -1467,27 +1465,25 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4630",
-  "source": "Player Core pg. 107",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 107"
  },
  "feat-4631": {
-  "name": "Studious Capacity",
-  "html": "<p>Your continued study of occult magic has increased your magical capacity, allowing you to cast spells even when it seems impossible. You can cast one spell each day even after you’ve run out of spell slots of the appropriate spell rank, but you can’t use this ability to cast a spell of your highest spell rank.</p>",
-  "prereqText": "enigma muse; Legendary in Occultism",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Muses.aspx?ID=1\">enigma muse</a>; Legendary in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=11\">Occultism</a>",
+  "name": "Изумительная вместимость",
+  "html": "<p>Ваше дальнейшее изучение оккультной магии увеличило ваши магические способности, позволяя вам сотворять заклинания даже тогда, когда это кажется невозможным. Каждый день, вы можете сотворять одно заклинание даже после того, как у вас закончились слоты заклинаний подходящего ранга, но вы не можете использовать эту способность, чтобы сотворять заклинание вашего наибольшего ранга.</p>",
+  "prereqText": "Легенда Оккультизма; Муза загадки",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4631",
-  "source": "Player Core pg. 107",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 107"
  },
  "feat-4632": {
-  "name": "All in my Head",
-  "html": "<p>Using your occult connections and incredible powers of persuasion, you convince yourself that the triggering damage is a figment of your imagination. The damage changes from its usual damage type to mental damage, and the damaging effect gains the nonlethal trait. You can’t use this reaction if you are immune to mental effects or mental damage.</p>",
+  "name": "Лишь мое воображение",
+  "html": "<p>Используя свои оккультные связи и невероятную силу убеждения, вы внушаете себе, что спровоцировавший урон — плод вашего воображения.</p><p>Урон, изменяет свой обычный тип урона на ментальный урон, и эффект наносящий урон получает признак несмертельное. Вы не можете использовать эту реакцию, если вы иммунны к ментальным эффектам или ментальному урону.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You would take damage from a Strike or spell that doesn’t have the death trait or otherwise cause instant death (such as disintegrate)"
+   "Триггер": "Вы получите урон от <i>Удара</i> или заклинания, у которых нет признака смерть или они иным образом вызывают мгновенную смерть (как <i>Дезинтеграция</i>)"
   },
   "traits": [
    {
@@ -1500,25 +1496,23 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4632",
-  "source": "Player Core pg. 107",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 107"
  },
  "feat-4633": {
-  "name": "Deep Lore",
-  "html": "<p>Your repertoire is vast, containing far more spells than usual. Add one spell to your repertoire of each spell rank you can cast.</p>",
-  "prereqText": "enigma muse; Legendary in Occultism",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Muses.aspx?ID=1\">enigma muse</a>; Legendary in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=11\">Occultism</a>",
+  "name": "Глубокие знания",
+  "html": "<p>Ваш репертуар огромен и содержит намного больше заклинаний, чем обычно. Добавьте одно заклинание к вашему репертуару на каждый ранг, который вы можете колдовать.</p>",
+  "prereqText": "Легенда Оккультизма; Муза загадки",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4633",
-  "source": "Player Core pg. 107",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 107"
  },
  "feat-4634": {
-  "name": "Discordant Voice",
-  "html": "<p>Your courageous anthem lets loose a discordant shriek that imbues your allies’ attacks with powerful sonic reverberations. While your allies are affected by your courageous anthem, their weapon Strikes and unarmed attacks deal an additional 1d6 sonic damage.</p>",
-  "prereqText": "_Courageous Anthem_",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Spells.aspx?ID=1763\"><i>Courageous Anthem</i></a>",
+  "name": "Диссонирующий голос",
+  "html": "<p>Ваше <em>\"courageous anthem\"</em> выпускает диссонирующий вскрик, который наполняет атаки ваших союзников мощными звуковыми реверберациями. Пока ваши союзники под воздействием вашего <i>Гимн отваги</i>, их \"Удары\" оружием и безоружные атаки наносят дополнительные 1d6 урона звуком.</p><p><i>Эффект: Диссонирующий голос</i></p>",
+  "prereqText": "Гимн отваги",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
@@ -1527,59 +1521,54 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4634",
-  "source": "Player Core pg. 107",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 107"
  },
  "feat-4635": {
-  "name": "Eternal Composition",
-  "html": "<p>The world is a stage upon which you are always playing. You are permanently quickened; you can use your extra action only to cast a composition cantrip that requires 1 action to cast. While in exploration mode, you can declare that you are performing an eligible composition cantrip while using any exploration tactic. Even before your first turn in a combat encounter, that cantrip is active as if you had cast it on your previous turn.</p>",
-  "prereqText": "maestro muse",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Muses.aspx?ID=2\">maestro muse</a>",
+  "name": "Вечная композиция",
+  "html": "<p>Мир — это сцена, на которой вы всегда играете. Вы постоянно <i>Ускорен</i>; вы можете использовать это дополнительное действие только чтобы сотворять чары-композицию, которая требует 1 действие. Во время режима исследования вы можете объявить, что исполняете подходящую чары-композицию используя тактику исследования. Даже до вашего первого хода в боевом столкновении, эти чары активны, как если бы вы колдовали их в ваш прошлый ход.</p>",
+  "prereqText": "Муза маэстро",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4635",
-  "source": "Player Core pg. 107",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 107"
  },
  "feat-4636": {
-  "name": "Impossible Polymath",
-  "html": "<p>Your esoteric formulas are so unusual that they allow you to dabble in magic from diverse traditions that other bards don’t understand. As long as you’re trained in Arcana, you can add arcane spells to your book from Esoteric Polymath; as long as you’re trained in Nature, you can add primal spells to your book; and as long as you are trained in Religion, you can add divine spells to your book.</p><p>Like your other spells in your book, you can add one of these spells from another tradition to your repertoire as an occult spell each day using Esoteric Polymath, but you can’t retain any spells from another tradition when you prepare again, even if you have Eclectic Polymath.</p>",
-  "prereqText": "Trained in Arcana, Trained in Nature, or Trained in Religion; Esoteric Polymath",
-  "prereqHtml": "Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=2\">Arcana</a>, Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=10\">Nature</a>, or Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=13\">Religion</a>; <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4583\">Esoteric Polymath</a>",
+  "name": "Невозможный эрудит",
+  "html": "<p>Ваши эзотерические формулы настолько необычны, что позволяют вам заниматься магией из различных обычаев, которые другие барды не понимают. Пока вы обучены Аркане, вы можете добавить арканные заклинания в вашу книгу от <i>Эзотерический эрудит</i>; пока вы обучены Природе, вы можете добавить природные заклинания в вашу книгу; пока вы обучены Религии, вы можете добавить сакральные заклинания в вашу книгу.</p><hr><p>Как и свои другие заклинания в книге, вы каждый день можете добавлять 1 из этих заклинаний из другого обычая в свой репертуар как оккультное заклинание используя <em>\"Эзотерического эрудита\"</em>, но вы не можете оставить любое заклинание из другого обычая когда повторно подготавливаетесь, даже если у вас есть <i>Эклектический эрудит</i>.</p>",
+  "prereqText": "Обучен Аркане, Природе или Религии; Эзотерический эрудит",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4636",
-  "source": "Player Core pg. 107",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 107"
  },
  "feat-5422": {
-  "name": "Pack Performance",
-  "html": "<p>When you and animals sing together, your words ring even brighter and bolder, cutting through disruptions. The animal assisting you can Stride and Strike the triggering creature. If the attack succeeds, your action isn't counteracted or disrupted.</p>",
-  "prereqText": "zoophonia muse",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Muses.aspx?ID=9\">zoophonia muse</a>",
+  "name": "Стайное выступление",
+  "html": "<p>Когда вы поете вместе с животными, ваши слова звучат еще ярче и смелее, пробиваясь сквозь помехи. Животное, помогающее вам, может \"Переместиться\" и \"Ударить\" спровоцировавшее существо. Если атака успешна, ваше действие не будет противодействовано или прервано.</p>",
+  "prereqText": "Муза зоофонии",
+  "prereqHtml": "",
   "fields": {
-   "Requirements": "You have an animal minion within 30 feet of you.",
-   "Trigger": "A creature <a href=\"https://2e.aonprd.com/Rules.aspx?ID=371\">counteracts</a> or <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2342\">disrupts</a> the spell you're casting."
+   "Триггер": "Существо противодейтсвует или прерывает сотворяемое вами заклинание",
+   "Требования": "У вас есть животное-миньон в радиусе 30 футов"
   },
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=5422",
-  "source": "Howl of the Wild pg. 65",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Howl of the Wild pg. 65"
  },
  "feat-4637": {
-  "name": "Fatal Aria",
-  "html": "<p>Your songs overwhelm the target with unbearable emotion, potentially striking them dead on the spot. You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1765\"><i>fatal aria</i></a> composition spell.</p>",
+  "name": "Фатальная ария",
+  "html": "<p>Ваши песни переполняют цель невыносимой эмоцией, возможно поражая их насмерть на месте. Вы изучаете заклинание-композицию <i>Фатальная ария</i>.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4637",
-  "source": "Player Core pg. 107",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 107"
  },
  "feat-2749": {
-  "name": "Head of the Night Parade",
-  "html": "<p>You remember the revelry of the Night Parade and call them to your aid in a riotous display. You <a href=\"https://2e.aonprd.com/Actions.aspx?ID=59\">Perform</a> and cast 8th-level <a href=\"https://2e.aonprd.com/Spells.aspx?ID=702\"><i>mad monkeys</i></a> three times, except that the spell calls various apparitions such as dancing <a href=\"https://2e.aonprd.com/MonsterFamilies.aspx?ID=272\">tsukumogami</a> or drinking <a href=\"https://2e.aonprd.com/MonsterFamilies.aspx?ID=144\">oni</a> rather than monkeys. Each casting can produce a different kind of mischief. You can Sustain all three Spells each round using a single Perform action.</p><p><b>Source</b> <a href=\"https://2e.aonprd.com/Sources.aspx?ID=87\">Pathfinder #168: King of the Mountain</a> pg. 75</p><p>Player characters can select one of the following new class feats for their 20th-level class feat upon entering the <i>Glass Lighthouse</i> or by meditating on the cushion in area H4.</p><p><b>Related Feats</b>: <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2744\">All the Time in the World</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2745\">Dance of Intercession</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2746\">Demon's Hair</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2747\">Everdistant Defense</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2748\">Extradimensional Stash</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2750\">Heart of the Kaiju</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2751\">Plum Deluge</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2752\">Ruby Resurrection</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2753\">Scapegoat Parallel Self</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2754\">Sever Space</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2755\">Time Dilation Cascade</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2756\">Vitality-Manipulating Stance</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2757\">Vivacious Afterimage</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2758\">Whirlwind Toss</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2759\">Worldsphere Gravity</a></p>",
+  "name": "Начальник ночного парада",
+  "html": "<p>Вы помните, как веселились участники Ночного Парада, и призываете их к себе на помощь в буйном представлении. Вы <i>Выступаете</i> и трижды сотворяете <i>Обезумевшие обезьяны</i> 8-го ранга, но при этом заклинание вызывает не обезьян, а различных духов, таких как танцующие цукумогами или пьющие они. Каждое заклинание может привести к разным бедам. Вы можете <i>Поддерживать</i> все три заклинания каждый раунд, используя одно действие \"Выступить\".</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -1590,39 +1579,36 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=2749",
-  "source": "Pathfinder #168: King of the Mountain pg. 75",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Pathfinder #168: King of the Mountain pg. 75"
  },
  "feat-4638": {
-  "name": "Perfect Encore",
-  "html": "<p>You develop another incredible creation. You gain an additional 10th-rank spell slot.</p>",
-  "prereqText": "magnum opus",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=3\">magnum opus</a>",
+  "name": "Безупречный бис",
+  "html": "<p>Вы создаете еще одно невероятное творение. Вы получаете дополнительный слот заклинания 10-го ранга.</p>",
+  "prereqText": "Магнум опус",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4638",
-  "source": "Player Core pg. 107",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 107"
  },
  "feat-4639": {
-  "name": "Pied Piping",
-  "html": "<p>You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1772\"><i>pied piping</i></a> composition spell, which enables you to control the actions of weak-minded individuals.</p>",
+  "name": "Крысоловство",
+  "html": "<p>Вы изучаете заклинание-композицию <i>Крысоловство</i>, которое позволяет вам контролировать действия слабоумных личностей.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4639",
-  "source": "Player Core pg. 107",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 107"
  },
  "feat-1248": {
-  "name": "Ringmaster's Introduction",
-  "html": "<p>You announce the triggering ally with a litany of their legendary achievements, spurring them to action. The target is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=32\">quickened</a> this turn and can spend the extra action to Stride, Strike, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=53\">Demoralize</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=48\">Feint</a>, or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=59\">Perform</a>.</p><p><b>Source</b> <a href=\"https://2e.aonprd.com/Sources.aspx?ID=36\">Pathfinder #156: The Apocalypse Prophet</a> pg. 72</p><p>Characters who have reached 20th level can choose from the following feats, representing the pinnacle of mortal power influenced by their triumphs.</p><p><b>Related Feats</b>: <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1240\">Annihilating Swing</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1241\">Astonishing Explosion</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1242\">Banishing Blow</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1243\">Denier of Destruction</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1244\">Endurance of the Rooted Tree</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1245\">Mimic Protections</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1246\">Reclaim Spell</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1247\">Reflecting Riposte</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1249\">Steal Essence</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1250\">Tenacious Blood Magic</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1251\">Verdant Presence</a></p>",
+  "name": "Вступление директора манежа",
+  "html": "<p>Вы объявляете спровоцировавшего союзника, перечисляя его легендарные достижения и побуждаете его к действию. Цель <i>Ускорен</i> в этом ходу и может потратить дополнительное действие на <i>Перемещение</i>, <i>Удар</i>, <i>Деморализовать</i>, <i>Финт</i> или <i>Выступить</i>.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "The ally hasn't acted in the current combat.",
-   "Trigger": "An ally's turn begins."
+   "Требования": "Союзник не действовал в текущем бою",
+   "Триггер": "Начинается ход союзника"
   },
   "traits": [
    {
@@ -1635,14 +1621,13 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=1248",
-  "source": "Pathfinder #156: The Apocalypse Prophet pg. 73",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Pathfinder #156: The Apocalypse Prophet pg. 73"
  },
  "feat-1168": {
-  "name": "Song of the Fallen",
-  "html": "<p>The moving power of your songs can stir the spirits of the dead to rise once more and fight alongside you. You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=563\"><i>song of the fallen</i></a> composition spell. Increase the number of Focus Points in your focus pool by 1.</p><p><b>Source</b> <a href=\"https://2e.aonprd.com/Sources.aspx?ID=15\">Pathfinder #150: Broken Promises</a> pg. 75</p><p>The citizens of Promise represent some of the most capable experts, greatest minds, and powerful warriors on Golarion—ideal teachers and trainers for PCs who want to maximize their own potential. If the PCs secure Visitor’s Pins or an alliance with Mengkare, their access to Promise’s trainers and records unlock all of the following uncommon class feats.</p><p><b>Related Feats</b>: <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1160\">Apex Companion</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1161\">Aura of Unbreakable Virtue</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1162\">Bloodline Metamorphosis</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1163\">Efficient Alchemy (Paragon)</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1164\">Emblazon Divinity</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1165\">Enduring Debilitation</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1166\">Golden Body</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1843\">Spell Mastery</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1170\">Superior Sight</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1732\">Ultimate Flexibility</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1631\">Unstoppable Juggernaut</a></p>",
-  "prereqText": "focus pool",
-  "prereqHtml": "focus pool",
+  "name": "Песнь падших",
+  "html": "<p>Трогательная сила ваших песен может пробудить духи мертвых, чтобы они вновь восстали и сражались вместе с вами. Вы изучаете заклинание композицию <i>Песнь падших</i>.</p>",
+  "prereqText": "Запас очков фокусировки",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
@@ -1651,29 +1636,26 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=1168",
-  "source": "Pathfinder #150: Broken Promises pg. 76",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Pathfinder #150: Broken Promises pg. 76"
  },
  "feat-4640": {
-  "name": "Symphony of the Muse",
-  "html": "<p>You have learned how to weave countless performances together into a solo symphony with multitudinous effects. You are no longer limited to a single composition each turn or a single composition at a time; when you use a new composition, all previous compositions’ effects continue for their remaining duration.</p>",
-  "prereqText": "Harmonize",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4600\">Harmonize</a>",
+  "name": "Симфония муз",
+  "html": "<p>Вы способны переплетать бесчисленные выступления в одну симфонию с множеством эффектов. Вы больше не ограничены одной композицией каждый ход или одной композицией за раз; когда вы используете новую композицию, эффекты всех предыдущих композиций продолжаются в течение их оставшейся продолжительности.</p>",
+  "prereqText": "Гармонизация",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4640",
-  "source": "Player Core pg. 107",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 107"
  },
  "feat-4641": {
-  "name": "Ultimate Polymath",
-  "html": "<p>You can flexibly cast all of your spells, granting a dizzying array of possible options. All of the spells in your repertoire are signature spells for you.</p>",
-  "prereqText": "polymath muse",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Muses.aspx?ID=3\">polymath muse</a>",
+  "name": "Абсолютный эрудит",
+  "html": "<p>Вы можете гибко колдовать все свои заклинания, что дает вам головокружительный набор возможных вариантов. Все заклинания в вашем репертуаре становятся для вас коронными.</p>",
+  "prereqText": "Муза эрудит",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4641",
-  "source": "Player Core pg. 107",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 107"
  }
 };

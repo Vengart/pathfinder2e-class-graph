@@ -1,0 +1,2692 @@
+{
+ "source": "https://roll34.bayracraft.co.in",
+ "system": "8.7.2",
+ "babele": "2.9.1",
+ "pack": "pf2e.feats-srd",
+ "className": "monk",
+ "fetchedAt": "2026-12-15T17:44:25.202Z",
+ "traitNames": {
+  "monk": "Monk",
+  "archetype": "Archetype",
+  "attack": "Attack",
+  "concentrate": "Concentrate",
+  "occult": "Occult",
+  "water": "Water",
+  "stance": "Stance",
+  "fortune": "Fortune",
+  "flourish": "Flourish",
+  "spellshape": "Spellshape",
+  "incapacitation": "Incapacitation",
+  "fire": "Fire",
+  "void": "Void",
+  "aura": "Aura",
+  "emotion": "Emotion",
+  "mental": "Mental",
+  "polymorph": "Polymorph",
+  "auditory": "Auditory",
+  "fear": "Fear",
+  "fighter": "Fighter",
+  "air": "Air",
+  "manipulate": "Manipulate",
+  "poison": "Poison",
+  "electricity": "Electricity"
+ },
+ "links": {
+  "Compendium.pf2e.spells-srd.Item.oo7YcRC2gcez81PV": "Взрыв ки",
+  "Compendium.pf2e.spells-srd.Item.Az3PmWnlWSb5ELX9": "Сократить дистанцию",
+  "Compendium.pf2e.feats-srd.Item.jaAnxfXVmUQy0IKU": "Дюймовый удар",
+  "Compendium.pf2e.feats-srd.Item.8bMmGBO6gsMfWZk3": "Оглушающие удары",
+  "Compendium.pf2e.actionspf2e.Item.nbfNETdpee8CVM17": "Шквал ударов",
+  "Compendium.pf2e.spells-srd.Item.mau1Olq58ECF0ZPi": "Принять небытие",
+  "Compendium.pf2e.spells-srd.Item.YDMOqndvYFu3OjA6": "Форма ки",
+  "Compendium.pf2e.spells-srd.Item.n8eEXXAtguoErW0y": "Паутина тени",
+  "Compendium.pf2e.spells-srd.Item.ZL8NTvB22NeEWhVG": "Внутреннее потрясение",
+  "Compendium.pf2e.spells-srd.Item.SkarN4VlNxSJSJNw": "Стойка диких ветров",
+  "Compendium.pf2e.spells-srd.Item.wTYxxYJWN348oV15": "Гнев медузы",
+  "Compendium.pf2e.spells-srd.Item.Ovvflf5aFbmBxqq8": "Касание смерти",
+  "Compendium.pf2e.spells-srd.Item.kRxlkPPe6Gr7Du59": "Прыжок ветра",
+  "Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR": "Удар",
+  "Compendium.pf2e.spells-srd.Item.uJXs4M6IeixfPBLc": "Стойка цепляющихся теней",
+  "Compendium.pf2e.feat-effects.Item.XM1AA8z5cHm8sJXM": "Эффект: Просветлённое присутствие",
+  "Compendium.pf2e.spells-srd.Item.qJZZdYBdNaWRJFER": "Придти в гармонию с собой",
+  "Compendium.pf2e.feat-effects.Item.h45sUZFs5jhuQdCE": "Стойка: Манипулирования жизненностью",
+  "Compendium.pf2e.feats-srd.Item.MTO0spetPKyIa4sT": "Бег по воде",
+  "Compendium.pf2e.feats-srd.Item.iOY6YfGBaOvMNAor": "Подводный мародер",
+  "Compendium.pf2e.feat-effects.Item.1dxD3xsTzak6GNj5": "Стойка: Лучника-монаха",
+  "Compendium.pf2e.feats-srd.Item.bEh5qUgX5eFaQwzU": "Знакомство с оружием котолюдей",
+  "Compendium.pf2e.feats-srd.Item.bf7NCeKqDClaqhTR": "Стойка журавля",
+  "Compendium.pf2e.classfeatures.Item.VgZIutWjFl8oZQFi": "Удары эксперта",
+  "Compendium.pf2e.spells-srd.Item.8TBgEzjZxPaOJOm1": "Гнев обиженного монаха",
+  "Compendium.pf2e.feat-effects.Item.EfMaI6AnROP4X9lN": "Эффект: Горная крепость",
+  "Compendium.pf2e.spells-srd.Item.jrlCEw9rqBi4qU6g": "Увидеть точку разрыва ки",
+  "Compendium.pf2e.feat-effects.Item.tPKXLtDJ3bzJcXlv": "Стойка: Железная",
+  "Compendium.pf2e.spells-srd.Item.ps0nmhclT6aIXgd8": "Рывок ки"
+ },
+ "rolls": {
+  "@Damage[3d6[persistent,bleed]]": "3d6 продолжительного урона кровотечением",
+  "@Damage[7d6[bludgeoning]|options:area-damage]": "7d6 дробящего урона",
+  "@Damage[12d6[fire]]": "12d6 урона огнём",
+  "@Damage[1d6[persistent,fire]]": "1d6 продолжительного урона огнём",
+  "@Damage[6d6[fire]]": "6d6 урона огнём",
+  "@Damage[1d6[bludgeoning]]": "1d6 дробящего урона",
+  "@Damage[3d6[electricity]]": "3d6 урона электричеством"
+ },
+ "features": {
+  "Flurry of Blows": {
+   "id": "NLHHHiAcdnZ5ohc2",
+   "pack": "pf2e.classfeatures",
+   "name": "Шквал ударов",
+   "description": "<p>Совершите два безоружных @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удара}. Если оба попадают по одному существу, объедините урон для учета сопротивлений и слабостей. Применяйте свой штраф множественных атак к \"Ударам\" как обычно. Так как действие имеет признак @Trait[Flourish]{размах}, вы можете использовать \"Шквал ударов\" только раз за ход.</p>"
+  },
+  "Powerful Fist": {
+   "id": "SB8UJ8rZmvbcBweJ",
+   "pack": "pf2e.classfeatures",
+   "name": "Мощный кулак",
+   "description": "<p>Ваши кулаки — смертельное оружие. Кость урона вашего кулака увеличивается с 1d4 до 1d6. Вы не получаете обычного штрафа обстоятельства −2, когда совершаете смертельную атаку кулаком или другую безоружную атаку.</p>"
+  },
+  "Incredible Movement": {
+   "id": "Cq6NjvcKZOMySBVj",
+   "pack": "pf2e.classfeatures",
+   "name": "Невероятное движение",
+   "description": "<p>Вы движетесь как ветер. Когда не носите доспехи, вы получаете бонус состояния +10 футов к Скорости. Этот бонус увеличивается на 5 футов каждые 4 уровня после 3-го.</p>"
+  },
+  "Mystic Strikes": {
+   "id": "D2AE8RfMlZ3D1FuV",
+   "pack": "pf2e.classfeatures",
+   "name": "Мистические удары",
+   "description": "<p>Сосредотачивая свою волю на физических атаках, вы наполняете их мистической энергией. Ваши безоружные атаки становятся магическими, позволяя им преодолевать сопротивления немагических атак. Однако, вам всё ещё нужен предмет, такой как @UUID[Compendium.pf2e.equipment-srd.Item.FNDq4NFSN0g2HKWO]{Повязки могучих ударов}, чтобы получить бонус предмета на броски атак или увеличения костей урона оружия ваших атак.</p>"
+  },
+  "Path to Perfection": {
+   "id": "1K6m6AVmn3r8XZ9d",
+   "pack": "pf2e.classfeatures",
+   "name": "Путь к совершенству",
+   "description": "<p>Вы продвинулись на своем пути к просветлению. Выберите спасбросок Стойкости, Рефлекса или Воли. Ваше мастерство спасбросок выбранного вида улучшается до мастера. Когда при спасброске выбранного вами вида вы получаете успех, результат считается критическим успехом.</p>"
+  },
+  "Perfected Form": {
+   "id": "KmTfg7Sg5va4yU00",
+   "pack": "pf2e.classfeatures",
+   "name": "Совершенная форма",
+   "description": "<p>Вы избавились от несовершенства своих приёмов. Для вашего первого @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удара} во время своего хода, если при броске выпадаёт ниже 10, то вы можете считать бросок атаки как 10. Это эффект @Trait[Fortune]{удачи}.</p>"
+  }
+ },
+ "options": {},
+ "feats": [
+  {
+   "id": "bf7NCeKqDClaqhTR",
+   "slug": "crane-stance",
+   "name": "Стойка журавля",
+   "nameEn": "Crane Stance",
+   "level": 1,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "monk",
+    "stance"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы не носите доспех</p><hr /><p>Ваши руки порхают, как крылья журавля.</p><p>Вы получаете бонус обстоятельства +1 к КБ, но единственные @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удары}, которые вы можете совершать — \"крыло журавля\". Эта атака наносит 1d6 дробящего урона, относится к группе \"драка\", и имеет признаки @Trait[Unarmed]{безоружное}, @Trait[Agile]{быстрое}, @Trait[Nonlethal]{несмертельное} и @Trait[Finesse]{точное}.</p><p>Пока находитесь в <em>\"Стойке журавля\"</em>, снизьте КС для @UUID[Compendium.pf2e.actionspf2e.Item.2HJ4yuEFY1Cast4h]{Прыжка в высоту} или @UUID[Compendium.pf2e.actionspf2e.Item.JUvAvruz7yRQXfz2]{Прыжка в длину} на 5, а когда используете @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Прыжок}, вы можете преодолеть дополнительные 5 футов по горизонтали или 2 фута по вертикали.</p>"
+  },
+  {
+   "id": "8sy3sHwOHS4ImwvJ",
+   "slug": "dragon-stance",
+   "name": "Стойка дракона",
+   "nameEn": "Dragon Stance",
+   "level": 1,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "monk",
+    "stance"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы не носите доспех</p><hr /><p>Вы становитесь в стойку дракона и делаете мощные удары ногами, будто хлещущим драконьим хвостом. Вы можете совершать атаки \"драконьим хвостом\", которая наносит 1d10 дробящего урона. Относится к группе \"драка\", и имеет признаки @Trait[Unarmed]{безоружное}, @Trait[Nonlethal]{несмертельное} и @Trait[Backswing]{обратный замах}.</p><p>Пока находитесь в <em>\"Стойке дракона\"</em>, то во время @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Перемещения} можете игнорировать первый квадрат @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#mestnostь]{Сложной местности}.</p>"
+  },
+  {
+   "id": "lqStZou2d2WMLJxz",
+   "slug": "flood-stance",
+   "name": "Стойка наводнения",
+   "nameEn": "Flood Stance",
+   "level": 1,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "monk",
+    "stance",
+    "water"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Уроки наводнения обучают стойке, распределяющей и циркулирующей по телу одно дыхание и позволяющей вашим ударам содержать сфокусированную силу потока воды. Находясь в этой стойке вы задерживаете дыхание вплоть до 10 минут, и выходите из стойки, если перестаете задерживать дыхание. Вы не теряете дополнительный воздух, если атакуете, получаете критическое попадание по себе или критически проваливаете спасбросок. Вы всё равно теряете весь оставшийся воздух, если говорите, в том числе для \"Сотворения заклинаний\". Единственные удары, которые вы можете наносить — это безоружные атаки \"затопляющей реки\". Они наносят 1d8 дробящего урона; относятся к группе \"драка\"; и имеют признаки @Trait[Unarmed]{безоружное}, @Trait[Water]{вода}, @Trait[Nonlethal]{несмертельное} и @Trait[Trip]{опрокидывание}; также вы не получаете обычный штраф за использование атак под водой. Эти атаки приобретают признак @Trait[Forceful]{силовое} пока вы находитесь под водой.</p>"
+  },
+  {
+   "id": "DqD7htz8Sd1dh3BT",
+   "slug": "gorilla-stance",
+   "name": "Стойка гориллы",
+   "nameEn": "Gorilla Stance",
+   "level": 1,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "monk",
+    "stance"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы опускаетесь на землю и принимаете внушительную стойку, ходя на костяшках пальцев. Когда вы в этой стойке, единственные @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удары}, которые вы можете совершать — безоружные атаки \"удары гориллы\". Они наносят 1d8 дробящего урона, относятся к группе \"драка\", и имеют признаки @Trait[Unarmed]{безоружное}, @Trait[Grapple]{захват}, @Trait[Nonlethal]{несмертельное}, @Trait[Backswing]{обратный замах} и @Trait[Forceful]{силовое}.</p><p>Пока вы в <em>\"Стойке гориллы\"</em>, вы получаете бонус обстоятельства +2 к проверкам Атлетики для @UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{Карабканья}, а если при проверке Атлетики для \"Карабканья\" вы получаете успех, результат считается критическим успехом.</p>"
+  },
+  {
+   "id": "YG2RxXE9SMfwo6wP",
+   "slug": "monastic-archer-stance",
+   "name": "Стойка лучника-монаха",
+   "nameEn": "Monastic Archer Stance",
+   "level": 1,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "monk",
+    "stance"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы не носите доспех и владеете длинным луком, коротким луком или луком с признаком @Trait[Monk]{монах}.</p><hr /><p>Вы встаёте в специальную стойку уникального боевого искусства, сосредоточенного на использовании лука. Когда вы в этой стойке, единственные @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удары}, которые вы можете совершать — те, которые используют длинные луки, короткие луки, или луки с признаком @Trait[Monk]{монах}.</p><p>Вы можете использовать @UUID[Compendium.pf2e.actionspf2e.Item.nbfNETdpee8CVM17]{Шквал ударов} с этими луками. Вы можете использовать с этими луками свои другие монашеские способности или умения, которые обычно требуют безоружных атак, когда атакуете в пределах половины 1-го шага дистанции (обычно 50 футов для длинного лука и 30 футов для короткого), если для способности или умения не требуется один конкретный \"Удар\".</p><p>@UUID[Compendium.pf2e.feat-effects.Item.1dxD3xsTzak6GNj5]</p><hr /><p><strong>Особенность:</strong> Когда вы выбираете эту способность, то становитесь обучены длинному луку, короткому луку и любым простым и воинским лукам с признаком @Trait[Monk]{монах}. Если вы получаете особенность класса @UUID[Compendium.pf2e.classfeatures.Item.VgZIutWjFl8oZQFi]{Удары эксперта}, то ваше мастерство обращения с этим оружием улучшается до эксперта, а если вы получаете особенность класса @UUID[Compendium.pf2e.classfeatures.Item.0iidKkzC2yy13lIf]{Мастерские удары}, то ваше мастерство обращения с этим оружием улучшается до мастера.</p>"
+  },
+  {
+   "id": "YW4FdWgzTwRFneFF",
+   "slug": "monastic-weaponry",
+   "name": "Монашеское оружие",
+   "nameEn": "Monastic Weaponry",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы тренировались с монашеским оружием вашего монастыря или школы. Вы получаете доступ к необычному оружию, которое имеет признак @Trait[Monk]{монах} и становитесь обучены простому и воинскому монашескому оружию. Когда ваше мастерство безоружных атак улучшается до эксперта или до мастера, вместе с ним улучшается и мастерство обращения с этим оружием — до эксперта или до мастера соответственно. Если вы знакомы с @Trait[Agile]{быстрым} или @Trait[Finesse]{точным} оружием (например, от способности @UUID[Compendium.pf2e.feats-srd.Item.bEh5qUgX5eFaQwzU]), для вас это оружие также получает признак @Trait[Monk]{монах}. Вы можете использовать монашеское оружие ближнего боя с любыми своими способностями монаха или классовыми умениями, которые обычно требуют безоружных атак, однако вы не можете делать это, если способность или умение требует использовать определенный вид атаки, как например @UUID[Compendium.pf2e.feats-srd.Item.bf7NCeKqDClaqhTR]. Если вы получаете преимущество критической специализации для безоружных атак (например, с особенностью класса @UUID[Compendium.pf2e.classfeatures.Item.VgZIutWjFl8oZQFi]), вы также получаете его для монашеского оружия.</p>"
+  },
+  {
+   "id": "ZL5UU9quCTvcWzfY",
+   "slug": "mountain-stance",
+   "name": "Стойка горы",
+   "nameEn": "Mountain Stance",
+   "level": 1,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "monk",
+    "stance"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы не носите доспех и касаетесь земли</p><hr /><p>Вы становитесь в стойку несокрушимой горы, техники, впервые открытой дварфскими монахами, позволяющей вам наносить удар весом лавины и блокировать удары своей одеждой. Единственные @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удары}, который вы можете совершать — безоружные атаки \"падающего камня\". Она наносит 1d8 дробящего урона, относится к группе \"драка\", и имеет признаки @Trait[Unarmed]{безоружное}, @Trait[Nonlethal]{несмертельное} и @Trait[Forceful]{силовое}.</p><p>Пока находитесь в <em>\"Стойке горы\"</em>, вы получаете бонус предмета +4 к КБ и бонус обстоятельства +2 к любой защите против действий @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Толкнуть} и @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Опрокинуть}. Однако, ваше ограничение модификатора Ловкости к КБ становится +0, что значит, вы не добавляете к КБ свой модификатор Ловкости, и все ваши Скорости снижены на 5 футов. Бонус предмета к КБ от <em>\"Стойки горы\"</em> складывается с @UUID[Compendium.pf2e.equipment-srd.Item.Ro3g2JpJXrKXVyEr]{Руной мощи доспеха} на вашей @UUID[Compendium.pf2e.equipment-srd.Item.dDIPA1WE9ESF67EB]{Одежде исследователя}, заклинанием @UUID[Compendium.pf2e.spells-srd.Item.aAbfKn8maGjJjk2W]{Мистический доспех} и @UUID[Compendium.pf2e.equipment-srd.Item.02q8s6sSicMkhs1l]{Браслетах силы}.</p>"
+  },
+  {
+   "id": "yA9tsWT9uzL2REnw",
+   "slug": "qi-spells",
+   "name": "Заклинания ки",
+   "nameEn": "Qi Spells",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы культивировали свой ки, чтобы производить магические эффекты. Вы получаете заклинание @UUID[Compendium.pf2e.spells-srd.Item.ZL8NTvB22NeEWhVG], @UUID[Compendium.pf2e.spells-srd.Item.ps0nmhclT6aIXgd8], или другое заклинание ки 1-го ранга, к которому у вас есть доступ.</p><hr /><p><strong>Особенность:</strong> Вы можете брать эту способность несколько раз, каждый раз выбирая новое заклинание.</p>"
+  },
+  {
+   "id": "rbiMK71SvGZGRLJ1",
+   "slug": "rain-of-embers-stance",
+   "name": "Стойка дождя тлеющих углей",
+   "nameEn": "Rain of Embers Stance",
+   "level": 1,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fire",
+    "monk",
+    "stance"
+   ],
+   "rarity": "rare",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы не носите доспех.</p><hr /><p>Вы принимаете позу разъяренного феникса, держа пальцы жесткими, будто смертоносные когти, и двигаясь быстрыми, мерцающими жестами, танцующими с кусачим пламенем. Единственные \"Удары\", которые вы можете наносить — это \"Удары\" огненного когтя. Они наносят 1d4 урона огнём, относятся к группе \"драка\", и имеют признаки @Trait[Unarmed]{безоружное}, @Trait[Agile]{быстрое}, @Trait[Nonlethal]{несмертельное}, @Trait[Fire]{огонь}, @Trait[Finesse]{точное}.</p><p>Находясь в стойке дождя тлеющих углей вы получаете бонус состояния +1 к КБ и сопротивление урону огнём, равное половине вашего уровня (минимум 1).</p>"
+  },
+  {
+   "id": "knZUN4sYExIyRC4F",
+   "slug": "reflective-ripple-stance",
+   "name": "Стойка отражающей ряби",
+   "nameEn": "Reflective Ripple Stance",
+   "level": 1,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "monk",
+    "stance",
+    "water"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы не носите доспех.</p><hr /><p>Вы принимаете стойку плавной грации, а во время ваших движений и атак вас обтекает небольшое количество воды. Вы можете совершать атаки \"текучей волны\", наносящие 1d6 дробящего урона. Они относятся к группе \"драка\" и обладают признаками @Trait[Unarmed]{безоружное}, @Trait[Agile]{быстрое}, @Trait[Water]{вода}, @Trait[Nonlethal]{несмертельное}, @Trait[Trip]{опрокидывание}, @Trait[Disarm]{разоружение}, @Trait[Finesse]{точное}.</p><p>Когда вы в <em>\"Стойке отражающей ряби\"</em>, то получаете бонус обстоятельства +1 к проверкам Атлетики для @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Опрокидывания}, @UUID[Compendium.pf2e.actionspf2e.Item.c8TGiZ48ygoSPofx]{Плавания} или @UUID[Compendium.pf2e.actionspf2e.Item.Dt6B1slsBy8ipJu9]{Разоружения}, а также бонус обстоятельства +2 к КС Рефлекса для избежания \"Опрокидывания\" и \"Разоружения\".</p><hr /><p><strong>Особенность:</strong> Если это возможно, то данная способность получает признак @Trait[Occult]{оккультный} или @Trait[Divine]{сакральный}, соответственно обычаю ваших заклинаний ки.</p>"
+  },
+  {
+   "id": "BQWGOK0lVmljCunm",
+   "slug": "rushing-goat-stance",
+   "name": "Стойка мчащегося козла",
+   "nameEn": "Rushing Goat Stance",
+   "level": 1,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "monk",
+    "stance"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы не носите доспех.</p><hr /><p>Вы становитесь в стойку непокорного козла, опуская тело и готовясь столкнуться лбами с противником. Единственные @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удары}, который вы можете совершать — \"таран рогами\". Эти удары наносят 1d8 дробящего урона, относятся к группе \"драка\", и имеют признаки @Trait[Unarmed]{безоружное}, @Trait[Nonlethal]{несмертельное}, @Trait[Forceful]{силовое}, @Trait[Shove]{толчок}. Когда вы совершаете \"таран рогами\", и вашим предыдущим действием было @UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{Карабканье}, @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Перемещение} или @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Прыжок}, вы получаете бонус обстоятельства к урону, равный количеству костей урона оружия. Вы можете совершать \"Удары\" \"тараном рогами\" когда \"Карабкаетесь\", даже если у вас нет свободной руки.</p>"
+  },
+  {
+   "id": "GuEdTz1VMEptQnOd",
+   "slug": "stoked-flame-stance",
+   "name": "Стойка горящего пламени",
+   "nameEn": "Stoked Flame Stance",
+   "level": 1,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fire",
+    "monk",
+    "stance"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы не носите доспех.</p><hr /><p>Вы принимаете стойку быстрых, огненных движений. Вы можете совершать атаки \"сверкающей искры\", которые наносят 1d8 рубящего урона. Они относятся к группе \"драка\" и обладают признаками @Trait[Unarmed]{безоружное}, @Trait[Nonlethal]{несмертельное}, @Trait[Sweep]{размашистое} и @Trait[Forceful]{силовое}. Если у вас есть доступ к эффекту критической специализации сверкающих искр, то можете вместо этого использовать альтернативный эффект: если ваш критический @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} нанёс урон, то цель получает 1d6 продолжительного урона огнём.</p><p>Находясь в <em>\"Стойке горящего пламени\"</em>, вы получаете бонус состояния +5 футов к Скорости. Если у вас есть @UUID[Compendium.pf2e.classfeatures.Item.Cq6NjvcKZOMySBVj]{Невероятное движение}, то увеличьте преимущества <em>\"Невероятного движения\"</em> до бонуса состояния +15 футов + 5 футов за каждые 4 уровня после 3-го.</p><hr /><p><strong>Особенность:</strong> Если это возможно, то данная способность получает признак @Trait[Occult]{оккультный} или @Trait[Divine]{сакральный}, соответственно обычаю ваших заклинаний ки.</p>"
+  },
+  {
+   "id": "7FRYyKXDKjGoANYj",
+   "slug": "stumbling-stance",
+   "name": "Спотыкающаяся стойка",
+   "nameEn": "Stumbling Stance",
+   "level": 1,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "monk",
+    "stance"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Обучен Обману"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы встаете в стойку, кажущуюся несобранной, которая имитирует движения пьяного — покачивание, заплетание, оставление ложных возможностей для атаки и отвлечение врагов от ваших истинных движений.</p><p>В этой стойке вы получаете бонус обстоятельства +1 к проверкам Обмана для @UUID[Compendium.pf2e.actionspf2e.Item.QNAVeNKtHA0EUw4X]{Финта}. Единственные @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удары}, которые вы можете совершать в этой стойке — безоружные атаки \"спотыкающийся замах\". Они наносят 1d8 дробящего урона, относятся к группе \"драка\", и имеют признаки @Trait[Unarmed]{безоружное}, @Trait[Agile]{быстрое}, @Trait[Nonlethal]{несмертельное}, @Trait[Backstabber]{предательское} и @Trait[Finesse]{точное}.</p><p>Если враг попадает по вам \"Ударом\" ближнего боя, когда вы в этой стойке, то он становится @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнут врасплох} для следующего удара \"Удара\" \"Спотыкающегося замаха\", который вы сделаете по нему до окончания вашего следующего хода.</p>"
+  },
+  {
+   "id": "VCjAlOvjNvFJOsG5",
+   "slug": "tiger-stance",
+   "name": "Стойка тигра",
+   "nameEn": "Tiger Stance",
+   "level": 1,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "monk",
+    "stance"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы не носите доспех</p><hr /><p>Вы становитесь в стойку тигра и можете совершать атаки \"коготь тигра\". Они наносят 1d8 рубящего урона; относятся к группе \"драка\", и имеют признаки @Trait[Unarmed]{безоружное}, @Trait[Agile]{быстрое}, @Trait[Nonlethal]{несмертельное} и @Trait[Finesse]{точное}.</p><p>При критическом попадании когтями тигра, если вы наносите урон, цель получает 1d4 продолжительного урона кровотечением.</p><p>Пока в <em>\"Стойке тигра\"</em> ваша Скорость равна хотя бы 20 футам, вы можете делать @UUID[Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB]{Шаг} на 10 футов.</p>"
+  },
+  {
+   "id": "VN6Cws7BBta81AQ9",
+   "slug": "twisting-petal-stance",
+   "name": "Стойка кружащегося лепестка",
+   "nameEn": "Twisting Petal Stance",
+   "level": 1,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "monk",
+    "stance"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Обучен Обману"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы не носите доспех.</p><hr /><p>Ваше тело движется, как лепесток, кружащийся на ветру, сбивая противников с толку и используя их энергию против них самих. Вы можете совершать удары \"порыва цветения\", которые наносят 1d6 рубящего урона. Эти удары относятся к группе \"драка\", и имеют признаки @Trait[Unarmed]{безоружное}, @Trait[Agile]{быстрое}, @Trait[Nonlethal]{несмертельное}, @Trait[Shove]{толчок} и @Trait[Finesse]{точное}. Пока вы находитесь в <em>\"Стойке кружащегося лепестка\"</em>, вы получаете бонус обстоятельства +1 к проверкам Атлетики для @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Толкания} и бонус обстоятельства +2 к вашей КС Стойкости для избежания \"Толкания\" вас. Вы также получаете бонус обстоятельства +1 к проверкам Обмана для @UUID[Compendium.pf2e.actionspf2e.Item.QNAVeNKtHA0EUw4X]{Финта} и бонус обстоятельства +2 к КС Восприятия против попыток \"Финта\" противников.</p>"
+  },
+  {
+   "id": "AN9jY1JVcU20Qdw6",
+   "slug": "wolf-stance",
+   "name": "Стойка волка",
+   "nameEn": "Wolf Stance",
+   "level": 1,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "monk",
+    "stance"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы не носите доспех</p><hr /><p>Вы становитесь в стойку волка, низко пригнувшись к земле, держа руки как клыки. Вы можете совершать безоружные атаки \"пасть волка\". Она наносит 1d8 колющего урона; относится к группе \"драка\", и имеет признаки @Trait[Unarmed]{безоружное}, @Trait[Agile]{быстрое}, @Trait[Nonlethal]{несмертельное}, @Trait[Backstabber]{предательское} и @Trait[Finesse]{точное}.</p><p>Если вы берете цель в тиски, находясь в <em>\"Стойке волка\"</em>, то ваши безоружные атаки \"пастью волка\" получают признак @Trait[Trip]{опрокидывание}.</p>"
+  },
+  {
+   "id": "VQz5VypVRLCloapa",
+   "slug": "ancestral-weaponry",
+   "name": "Родовое оружие",
+   "nameEn": "Ancestral Weaponry",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Монашеское оружие",
+    "Способность, дающая доступ ко всему оружию с признаком родословной (такой как эльф или орк)"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы смешиваете монашеские приемы с исконными боевыми стилями своего народа. Выберите родословную, для которой у вас есть доступ ко всему оружию с этим признаком. Для вас, оружие ближнего боя с признаком этой родословной и либо признаком @Trait[Agile]{быстрое}, либо @Trait[Finesse]{точное}, получают признак @Trait[Monk]{монах}.</p>"
+  },
+  {
+   "id": "VeVHWTrzE3aDm3rx",
+   "slug": "brawling-focus",
+   "name": "Сосредоточение на драке",
+   "nameEn": "Brawling Focus",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы знаете, как по максимуму использовать ваши атаки, когда сражаетесь врукопашную. Вы получаете доступ к эффектам критической специализации безоружных ударов в группе \"драка\" и оружию из группы \"драка\". Если у вас есть @UUID[Compendium.pf2e.feats-srd.Item.YW4FdWgzTwRFneFF]{Монашеское оружие}, вы также получаете эффекты критической специализации всего монашеского оружия, которому обучены.</p>"
+  },
+  {
+   "id": "hGjmbTNBUiJqYvsE",
+   "slug": "crushing-grab",
+   "name": "Сокрушающий захват",
+   "nameEn": "Crushing Grab",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Своей твёрдой хваткой вы сдавливаете цель как сильный удав. Когда вы успешно используете @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Захватить} на существо, то можете нанести ему @Damage[@actor.abilities.str.mod[bludgeoning]]{дробящий урон}, равный вашему модификатору Силы. Вы можете сделать эту атаку несмертельной, не получая штрафа.</p>"
+  },
+  {
+   "id": "OWhTAowdMvBZnCrT",
+   "slug": "dancing-leaf",
+   "name": "Танцующий лист",
+   "nameEn": "Dancing Leaf",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы легкий как лист, кружащийся на ветру. Когда вы делаете @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Прыжок} или успешный @UUID[Compendium.pf2e.actionspf2e.Item.2HJ4yuEFY1Cast4h]{Прыжок в высоту} или @UUID[Compendium.pf2e.actionspf2e.Item.JUvAvruz7yRQXfz2]{Прыжок в длину}, увеличьте расстояние прыжка на 5 футов. Когда рассчитываете урон от падения, не учитывайте расстояние, когда вы были вплотную к стене во время падения.</p>"
+  },
+  {
+   "id": "BU4NBIBkVZxdWLLH",
+   "slug": "elemental-fist",
+   "name": "Кулак стихии",
+   "nameEn": "Elemental Fist",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Внутреннее потрясение"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете окрасить свой ки яркой стихийной энергией. Когда вы сотворяете @UUID[Compendium.pf2e.spells-srd.Item.ZL8NTvB22NeEWhVG], в дополнение к обычно доступным типам урона, вы можете нанести дополнительный урон стихийной магией, добавляя признак стихии и меняя тип урона на указанный здесь: <strong>вода</strong> холод (волна холодной воды), <strong>воздух</strong> электричество (искрящий порыв), <strong>дерево</strong> дробящий (колотящие сосновые шишки), <strong>земля</strong> дробящий (кусок камня), <strong>металл</strong> рубящий (летящие металлические осколки), или <strong>огонь</strong> огонь (трепещущее пламя)</p>"
+  },
+  {
+   "id": "6cQSPqXoAO6oJl0i",
+   "slug": "shooting-stars-stance",
+   "name": "Стойка падающих звезд",
+   "nameEn": "Shooting Stars Stance",
+   "level": 2,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "monk",
+    "stance"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Монашеское оружие"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы встаёте в стойку, которая позволяет вам молниеносно метать сюрикены. Пока вы в этой стойке, то можете использовать свои способности или умения монаха вместе с сюрикеном, которые обычно требуют безоружных атак.</p>"
+  },
+  {
+   "id": "WHplmUTHN8L6q1b2",
+   "slug": "student-of-water",
+   "name": "Ученик воды",
+   "nameEn": "Student of Water",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk",
+    "water"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>После изучения воды, ваша ци будоражит воду природного мира. Если вы находитесь под водой, у вас есть укрытие от существ вне воды. Как только вы выполняете предварительные условия способностей @UUID[Compendium.pf2e.feats-srd.Item.MTO0spetPKyIa4sT] и @UUID[Compendium.pf2e.feats-srd.Item.iOY6YfGBaOvMNAor], вы получаете эти способности.</p>"
+  },
+  {
+   "id": "8bMmGBO6gsMfWZk3",
+   "slug": "stunning-blows",
+   "name": "Оглушающие удары",
+   "nameEn": "Stunning Blows",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Шквал ударов"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Сосредоточенная сила вашего шквала ударов способна ошеломить противника. Когда вы целитесь в одно существо обоими @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Ударами} из @UUID[Compendium.pf2e.actionspf2e.Item.nbfNETdpee8CVM17]{Шквала ударов}, вы можете попытаться оглушить существо. Если любой \"Удар\" попадает и наносит урон, цель должна преуспеть в спасброске @Check[fortitude|against:class]{Стойкости} против вашего КС класса, иначе будет @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ошеломлена 1} (@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ошеломлена 3} при критическом провале). Это эффект с признаком @Trait[Incapacitation]{недееспособность}.</p>"
+  },
+  {
+   "id": "6XL3usbKH9g5FaQo",
+   "slug": "waterfowl-stance",
+   "name": "Стойка водоплавающей птицы",
+   "nameEn": "Waterfowl Stance",
+   "level": 2,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "monk",
+    "stance",
+    "water"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Монашеское оружие"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>В ваших руках мечи танцуют подобно дождю на волнах; кто может сказать, где кончается шторм и начинается море? Разработанная Мастером Меча Ганхилом для соперничества с Домом Раскручиваемого Железа (House of Untwisting Iron), эта стойка позволяет интегрировать плавное владение мечом даже в самые простые движения.</p><p>Находясь в <em>\"Стойке водоплавающей птицы\"</em>, зульфикар, пата, скимитар и тальвар получают признак @Trait[Monk]{монах} для вас. Когда вы @UUID[Compendium.pf2e.actionspf2e.Item.21WIfSu7Xd7uKqV8]{Проскакиваете} через пространство существа или @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Перепрыгиваете} через существо, владея одним из этих видов оружия, вы можете нанести ему 1d6 рубящего урона. Этот урон увеличивается до 2d6 если в вашем оружии есть отличная разящая руна и 3d6 если в вашем оружии есть <em>превосходная разящая руна</em>.</p><hr /><p><strong>Особенность:</strong> Вы получаете доступ к зульфикару, пате, скимитару и тальвару.</p>"
+  },
+  {
+   "id": "AkV4Jyllo6nlK2Sl",
+   "slug": "cobra-stance",
+   "name": "Стойка кобры",
+   "nameEn": "Cobra Stance",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "monk",
+    "stance"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы принимаете аккуратную стойку, свернувшись, как вьющаяся кобра, с руками, подобными ядовитым клыкам.</p><p>Когда вы в этой стойке, единственные @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удары}, которые вы можете совершать — безоружные атаки \"клык кобры\". Она наносит 1d4 колющего урона, относится к группе \"драка\", и имеет признаки @Trait[Unarmed]{безоружное}, @Trait[Deadly d10]{смертельное d10}, @Trait[Finesse]{точное} и @Trait[Venomous]{ядовитое}.</p><p>Пока вы находитесь в <em>\"Стойке кобры\"</em>, то получаете бонус обстоятельства +1 к спасброскам Стойкости и КС Стойкости, и сопротивление яду, равное половине вашего уровня.</p>"
+  },
+  {
+   "id": "sgaqlDFTVC7Ryurt",
+   "slug": "deflect-projectile",
+   "name": "Отражение снаряда",
+   "nameEn": "Deflect Projectile",
+   "level": 4,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы являетесь целью физической атаки дальнего боя.</p><p><strong>Требования:</strong> Вы знаете об атаке, не @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнуты врасплох} для нее, и имеете свободную руку.</p><hr /><p>Вы получаете бонус обстоятельства +4 к КБ против спровоцировавшей атаки. Если атака промахивается, то вы отражаете её. Вы не можете использовать эту способность для отражения необычайно больших метательных снарядов (таких как булыжники или снаряды баллисты).</p>"
+  },
+  {
+   "id": "yFc0tN9HviAJnG1r",
+   "slug": "divert-streamflow",
+   "name": "Отклонить поток",
+   "nameEn": "Divert Streamflow",
+   "level": 4,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы получаете урон от \"Удара\" ближнего боя существа в вашей досягаемости.</p><hr /><p>Коротким жестом вы быстро подстраиваетесь под атаку, словно текущий поток. Совершите проверку [[/act reposition]]{Атлетики}, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.lOE4yjUnETTdaf2T]{Переставить} существо, нанёсшее провоцирующий урон. Если вы преуспели, вы можете сделать \"Шаг\" свободным действием (@Glyph[Free]).</p>"
+  },
+  {
+   "id": "wz2edbLFnDKDNWWZ",
+   "slug": "flurry-of-maneuvers",
+   "name": "Шквал манёвров",
+   "nameEn": "Flurry of Maneuvers",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Эксперт Атлетики"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваша серия это комбинация приемов. Вы можете заменить одну или обе атаки вашего @UUID[Compendium.pf2e.classfeatures.Item.NLHHHiAcdnZ5ohc2]{Шквал ударов} на действие @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Захватить}, @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Опрокинуть}, @UUID[Compendium.pf2e.actionspf2e.Item.lOE4yjUnETTdaf2T]{Переместить} или @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Толкнуть}.</p>"
+  },
+  {
+   "id": "wB1ONG2uO7RnD1iC",
+   "slug": "flying-kick",
+   "name": "Удар в полёте",
+   "nameEn": "Flying Kick",
+   "level": 4,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы прыгаете во врага. Сделайте @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Прыжок} или совершите @UUID[Compendium.pf2e.actionspf2e.Item.2HJ4yuEFY1Cast4h]{Прыжок в высоту} или @UUID[Compendium.pf2e.actionspf2e.Item.JUvAvruz7yRQXfz2]{Прыжок в длину}.</p><p>Если вы вплотную ко врагу в конце прыжка, то можете сразу сделать @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} по этому врагу безоружной атакой, даже если он в воздухе. После удара вы @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.QnqlEgRJdEsrdM9q]{Падаете} на землю. Если расстояние, которое вы падаете, не более высоты прыжка, то вы приземляетесь на ноги и не получаете урона.</p>"
+  },
+  {
+   "id": "fO1vRDEfl9pysfLU",
+   "slug": "guarded-movement",
+   "name": "Защищённое передвижение",
+   "nameEn": "Guarded Movement",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваша защита высока, даже во время передвижения. Вы получаете бонус обстоятельства +4 к КБ против реакций, провоцируемых движением.</p>"
+  },
+  {
+   "id": "UWG1USE0L2ZxEPiO",
+   "slug": "harmonize-self",
+   "name": "Придти в гармонию с собой",
+   "nameEn": "Harmonize Self",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Заклинания ки"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете восстанавливать своё здоровье, задействовав ваш ки. Вы получаете заклинание ки @UUID[Compendium.pf2e.spells-srd.Item.qJZZdYBdNaWRJFER].</p>"
+  },
+  {
+   "id": "C3MgEkPNaIhTddbr",
+   "slug": "peafowl-stance",
+   "name": "Стойка павлина",
+   "nameEn": "Peafowl Stance",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "monk",
+    "stance"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Монашеское оружие"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете мечом в одной руке, который имеет признак @Trait[Monk]{монах}.</p><hr /><p>Вы принимаете высокую и гордую позу, со всей грацией и самообладанием павлина, при этом оставаясь подвижным. Когда вы в этой стойке, единственные @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удары}, которые вы можете совершать — \"Удары\" требуемым мечом. Раз в раунд, после того, как вы попадаете \"Ударом\" монашеским мечом, то своим следующим действием можете сделать @UUID[Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB]{Шаг} свободным действием (@Glyph[Free]).</p>"
+  },
+  {
+   "id": "Mj1KTiAwwovm7K9f",
+   "slug": "stand-still",
+   "name": "Остановить",
+   "nameEn": "Stand Still",
+   "level": 4,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Существо в вашей досягаемости использует действие с признаком @Trait[Move]{движение} или покидает квадрат во время используемого действия с признаком @Trait[Move]{движение}</p><hr /><p>Вы набрасываетесь, когда ваш враг пытается сбежать. Совершите @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} ближнего боя по спровоцировавшему существу. Если атака была критическим попаданием и триггером было действие с признаком @Trait[Move]{движение}, то вы прерываете это действие.</p>"
+  },
+  {
+   "id": "0HgfWQMIo2UEAlAm",
+   "slug": "tributary-circulation",
+   "name": "Циркуляция притоков",
+   "nameEn": "Tributary Circulation",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "concentrate",
+    "monk",
+    "occult",
+    "water"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Никогда не отстраняясь от благотворного присутствия воды, ваши уточненные дыхательные техники направляют ваше осознание и контроль над водой внутрь себя. Вы получаете бонус обстоятельства +2 к спасброскам Воли и спасброскам от @Trait[Poison]{яда} до начала вашего следующего хода. Если вы потратили два действия на \"Циркуляцию притоков\", вы также можете совершить @Check[flat|dc:10]{Чистую проверку}, чтобы прекратить продолжительный урон ядом, уменьшив КС до 10, как если бы вы получили преимущества помощи в восстановлении.</p>"
+  },
+  {
+   "id": "Sebm8u9jyKPRguNf",
+   "slug": "advanced-monastic-weaponry",
+   "name": "Продвинутое монашеское оружие",
+   "nameEn": "Advanced Monastic Weaponry",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Монашеское оружие"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваши строгие тренировки позволяют вам с лёгкостью владеть сложным оружием. Для определения вашего мастерства обращения с продвинутым @Trait[Monk]{монашеским} оружием, вы считаете его воинским @Trait[Monk]{монашеским} оружием.</p>"
+  },
+  {
+   "id": "10DbphslCihq8mxQ",
+   "slug": "advanced-qi-spells",
+   "name": "Продвинутые заклинания ки",
+   "nameEn": "Advanced Qi Spells",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Заклинания ки"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваш талант управления своим ки достиг новых высот. Вы получаете @UUID[Compendium.pf2e.spells-srd.Item.oo7YcRC2gcez81PV], @UUID[Compendium.pf2e.spells-srd.Item.Az3PmWnlWSb5ELX9], или другое заклинание ки 3-го ранга, к которому у вас есть доступ.</p><hr /><p><strong>Особенность:</strong> Вы можете брать эту способность несколько раз, каждый раз выбирая новое заклинание.</p>"
+  },
+  {
+   "id": "6iDd7CTzxkvMp6lB",
+   "slug": "align-qi",
+   "name": "Нацеленное ки",
+   "nameEn": "Align Qi",
+   "level": 6,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Заклинания ки"
+   ],
+   "frequency": {
+    "max": 1,
+    "per": "PT1H"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в час</p><p><strong>Триггер:</strong> Вы @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{Сотворили заклинание}, которое имеет признак @Trait[Monk]{монах}.</p><hr /><p>Мощь вашего ки унимает раны и заряжает вас энергией для битвы. Восстанавливаете @Damage[(@actor.abilities.wis.mod + @actor.level)[healing]]{ОЗ} в количестве, равном вашему уровню + модификатору Мудрости.</p>"
+  },
+  {
+   "id": "tan8sBy1tjCggnSu",
+   "slug": "asp-stance",
+   "name": "Стойка гадюки",
+   "nameEn": "Asp Stance",
+   "level": 6,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "monk",
+    "stance"
+   ],
+   "rarity": "rare",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы принимаете плавную, извивающуюся стойку, раскачивая телом, скручивая руки и переставляя ноги так, что кажется, будто вы почти скользите по земле. Находясь в этой стойке, ваши безоружные \"Удары\" наносят колющий урон, и вы получаете сопротивление ядам, равное половине вашего уровня. Когда вы нацеливаетесь по одному и тому же существу двумя \"Ударами\" с помощью @UUID[Compendium.pf2e.classfeatures.Item.NLHHHiAcdnZ5ohc2]{Шквала ударов}, если один из них критически попадает, цель получает @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Тошноту 1}.</p>"
+  },
+  {
+   "id": "XYaaj872JOO9CAws",
+   "slug": "blazing-talon-surge",
+   "name": "Скачок огненного когтя",
+   "nameEn": "Blazing Talon Surge",
+   "level": 6,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "fire",
+    "flourish",
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Стойка дождя тлеющих углей"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы в @UUID[Compendium.pf2e.feats-srd.Item.rbiMK71SvGZGRLJ1]{Стойке дождя тлеющих углей}.</p><hr /><p>Вы бросаетесь вперед и вцепляетесь в своего врага когтями алчущего пламени.</p><p>@UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Переместитесь} один раз. Если вы завершаете своё движение в досягаемости хотя бы одного врага, вы можете нанести \"Удар\" огненного когтя по этому врагу, который наносит дополнительные 1d4 продолжительного урона огнём. Если он попадет по врагу и наносит урон, вы можете совершить проверку Атлетики, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Захватить} существо, по которому вы попали.</p>"
+  },
+  {
+   "id": "S14S52HjszTgIy4l",
+   "slug": "crane-flutter",
+   "name": "Взмах журавля",
+   "nameEn": "Crane Flutter",
+   "level": 6,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Стойка журавля"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы становитесь целью атаки @UUID[Compendium.pf2e.conditionitems.Item.1wQY3JYyhMYeeV2G]{Замеченного} врага.</p><p><strong>Требования:</strong> Вы в @UUID[Compendium.pf2e.feats-srd.Item.bf7NCeKqDClaqhTR]{Стойке журавля}.</p><hr /><p>Вы выдвигаете свою руку между собой и вашим противником. Ваш бонус обстоятельства к КБ от <em>\"Стойки журавля\"</em> против спровоцировавшей атаки увеличивается до +3. Если атака промахивается по вам, и атакующий в вашей досягаемости, то вы можете мгновенно сделать @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} крылом журавля по нему со штрафом −2.</p>"
+  },
+  {
+   "id": "AsOVi8AqE3v10ee0",
+   "slug": "culverts-collapse",
+   "name": "Крушение дренажа",
+   "nameEn": "Culvert's Collapse",
+   "level": 6,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "monk",
+    "water"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Стойка наводнения"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы в <em>\"Стойке наводнения\"</em> и получили урон от врага в предыдущем ходу.</p><hr /><p>Под натиском врагов вода в вашей бурной крови взбудораживается. Ваше убийственное намерение разгорается, а муки подталкивают вас к неизбежному возрождению. Совершите \"Удар\" затопляющей реки по врагу, нанесшему вам урон в предыдущем ходу. Этот \"Удар\" наносит дополнительные 1d8 урона кровотечением.</p>"
+  },
+  {
+   "id": "SELSj1vvVLx5cP72",
+   "slug": "dragon-roar",
+   "name": "Драконий рык",
+   "nameEn": "Dragon Roar",
+   "level": 6,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "auditory",
+    "emotion",
+    "fear",
+    "mental",
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Стойка дракона"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы в @UUID[Compendium.pf2e.feats-srd.Item.8sy3sHwOHS4ImwvJ]{Стойке дракона}</p><hr /><p>Вы рычите, вселяя страх в своих врагов. Враги в @Template[emanation|distance:15]{15-футовой эманации} должны преуспеть в спасброске @Check[will|against:intimidation|options:area-effect,inflicts:frightened]{Воли} против вашего КС Запугивания или станут @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Напуганы 1} (@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Напуганы 2} при критическом провале). Когда существо, @Condition[Frightened]{напуганное} рыком, начинает свой ход рядом с вами, оно в этот ход не может снизить значение состояния @Condition[Frightened]{напуган} ниже 1.</p><p>Ваша первая атака, которая попадает по @Condition[Frightened]{напуганному} существу после рыка и до окончания вашего следующего хода, получает бонус обстоятельства +4 к урону.</p><p>После использования <em>\"Драконьего рыка\"</em>, вы не можете снова использовать его [[/r 1d4 #Перезарядка драконьего рыка]]{1d4 раундов}. Его эффекты заканчиваются сразу, если вы перестаёте быть в <em>\"Стойке дракона\"</em>. Существа в области вашего рыка после этого временно иммунны на 1 минуту.</p>"
+  },
+  {
+   "id": "nRjyyDulHnP5OewA",
+   "slug": "gorilla-pound",
+   "name": "Бить в грудь",
+   "nameEn": "Gorilla Pound",
+   "level": 6,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "emotion",
+    "flourish",
+    "mental",
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Стойка гориллы",
+    "Эксперт Запугивания"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы в @UUID[Compendium.pf2e.feats-srd.Item.DqD7htz8Sd1dh3BT]{Стойке гориллы}.</p><hr /><p>Вы колотите себя в грудь, прежде чем врезаться в своих врагов. Совершите проверку [[/act demoralize]]{Запугивания}, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Деморализовать}, после чего @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} гориллы по той же цели. Если ваш \"Удар\" попадает, то вы получаете бонус обстоятельства к броску урона, равный утроенному значению состояния @Condition[Frightened]{напуган} у цели.</p><hr /><p><strong>Особенность:</strong> Если у вас есть эта способность, то когда вы в <em>\"Стойке гориллы\"</em>, вы получаете Скорость карабканья 15 футов.</p>"
+  },
+  {
+   "id": "PdQAAKtCW5dS9IYj",
+   "slug": "inner-fire-monk",
+   "name": "Внутренний огонь (Монах)",
+   "nameEn": "Inner Fire (Monk)",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Стойка горящего пламени"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Когда вы в @UUID[Compendium.pf2e.feats-srd.Item.GuEdTz1VMEptQnOd]{Стойке горящего пламени}, то у вас есть сопротивление огню и холоду, равное половине вашего уровня, и любое существо, которое попадает по вам безоружной атакой, пытающееся @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.Tkd8sH4pwFIPzqTr]{Схватить} или @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Захватить} вас, или как-либо иначе касается вас, получает @Damage[@actor.abilities.wis.mod[fire]]{огненный урон}, равный вашему модификатору Мудрости (минимум 1). Существо может получить этот урон не более 1 раза за ход.</p>"
+  },
+  {
+   "id": "sNth17W3rRvtqjQp",
+   "slug": "ki-cutting-sight",
+   "name": "Увидеть точку разрыва ки",
+   "nameEn": "Ki Cutting Sight",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "rare",
+   "prerequisites": [
+    "Внутреннее потрясение"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Все взаимосвязано — все является частью целого, а целое распределено по бесконечным частям. Найдите куда приложить свой ки, и вы сможете разорвать целое. Вы получаете заклинание ки @UUID[Compendium.pf2e.spells-srd.Item.jrlCEw9rqBi4qU6g]. Увеличьте запас Очков Фокусировки на 1.</p>"
+  },
+  {
+   "id": "QlBQEkFqiYsU2Y3x",
+   "slug": "momentous-charge",
+   "name": "Мгновенный рывок",
+   "nameEn": "Momentous Charge",
+   "level": 6,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Стойка мчащегося козла"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы в @UUID[Compendium.pf2e.feats-srd.Item.BQWGOK0lVmljCunm]{Стойке мчащегося козла}.</p><hr /><p>Вы бросаетесь на своих врагов с огромной и безрассудной силой. Вы @UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{Карабкаетесь}, @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Перемещаетесь} или @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Прыгаете}, а затем совершаете \"Удар\" \"тарана рогами\". В случае успеха, цель \"Удара\" отталкивается от вас на 10 футов. При критическом успехе цель также @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ошеломлена 1}.</p>"
+  },
+  {
+   "id": "n2hawNmzW7DBn1Lm",
+   "slug": "mountain-stronghold",
+   "name": "Горная крепость",
+   "nameEn": "Mountain Stronghold",
+   "level": 6,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Стойка горы"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы в @UUID[Compendium.pf2e.feats-srd.Item.ZL5UU9quCTvcWzfY]{Стойке горы}</p><hr /><p>Вы сосредотачиваетесь на связи с землёй и взываете к горе, чтобы блокировать атаки против вас. Вы получаете бонус обстоятельства +2 к КБ до начала своего следующего хода.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.EfMaI6AnROP4X9lN]</p><hr /><p><strong>Особенность:</strong> Если у вас есть эта способность, пока вы в @UUID[Compendium.pf2e.feats-srd.Item.ZL5UU9quCTvcWzfY]{Стойке горы}, ограничение модификатора Ловкости к вашему КБ увеличивается с +0 до +1.</p>"
+  },
+  {
+   "id": "jaAnxfXVmUQy0IKU",
+   "slug": "one-inch-punch",
+   "name": "Дюймовый удар",
+   "nameEn": "One-Inch Punch",
+   "level": 6,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Удары эксперта"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы вкладываете всю свою силу в один мощный, тщательно контролируемый удар. Сделайте безоружный @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар}. Если вы тратите 2 действия (@Glyph[Action 2]) и \"Удар\" попадает, то вы наносите дополнительную кость урона оружия. Вместо этого вы можете потратить 3 действия (@Glyph[Action 3]) на еще более мощную атаку, при попадании нанося вторую дополнительную кость урона оружия.</p><p>Если вы хотя бы 10-го уровня, то количество дополнительных костей, добавляемых от этой способности удваивается, до общих 2 дополнительных костей за 2 действия или 4 дополнительных костей за 3 действия.</p><p>Если вы хотя бы 18-го уровня, то количество дополнительных костей, добавляемых от этой способности утраивается, до общих 3 дополнительных костей за 2 действия или 6 дополнительных костей для 3 действия.</p>"
+  },
+  {
+   "id": "OINfbwNZGnlyMqPR",
+   "slug": "return-fire",
+   "name": "Ответный огонь",
+   "nameEn": "Return Fire",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Отражение снаряда",
+    "Стойка лучника-монаха"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы в @UUID[Compendium.pf2e.feats-srd.Item.YG2RxXE9SMfwo6wP]{Стойке лучника-монаха}, владеете луком и у вас есть свободная рука.</p><hr /><p>Поймав в воздухе стрелу, вы мгновенно прикладываете её к луку и открываете ответный огонь. Когда вы успешно использовали @UUID[Compendium.pf2e.feats-srd.Item.sgaqlDFTVC7Ryurt]{Отражение снаряда}, который является стрелой, как часть этой реакции, вы можете мгновенно сделать @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} дальнего боя из своего лука, пустив эту отражённую стрелу.</p>"
+  },
+  {
+   "id": "kYA6LkDw4AzKI156",
+   "slug": "stumbling-feint",
+   "name": "Спотыкающийся финт",
+   "nameEn": "Stumbling Feint",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Спотыкающаяся стойка",
+    "Эксперт Обмана"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы в @UUID[Compendium.pf2e.feats-srd.Item.7FRYyKXDKjGoANYj]{Спотыкающейся стойке}.</p><hr /><p>Вы сбивчиво нападаете, с казалось бы слабым движением, но это позволяет вам обрушить опасную серию ударов на вашего ничего не подозревающего противника.</p><p>Когда вы используете @UUID[Compendium.pf2e.actionspf2e.Item.nbfNETdpee8CVM17]{Шквал ударов}, то сразу перед первым \"Ударом\" можете сделать проверку для @UUID[Compendium.pf2e.actionspf2e.Item.QNAVeNKtHA0EUw4X]{Финта} свободным действием (@Glyph[Free]). При успехе вместо того, чтобы сделать цель @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнутой врасплох} для вашей следующей атаки, она становится @Condition[Off-Guard]{застигнутой врасплох} для обеих атак из <em>\"Шквала ударов\"</em>.</p>"
+  },
+  {
+   "id": "6J2ZSGNsXPKPcJGV",
+   "slug": "tiger-slash",
+   "name": "Тигриный порез",
+   "nameEn": "Tiger Slash",
+   "level": 6,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Стойка тигра"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы в @UUID[Compendium.pf2e.feats-srd.Item.VCjAlOvjNvFJOsG5]{Стойке тигра}</p><hr /><p>Вы делаете яростные взмахи обеими руками. Сделайте @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} когтями тигра. Он наносит 2 дополнительные кости урона оружия (3 дополнительные кости, если вы 14-го уровня или больше), и вы можете оттолкнуть цель на 5 футов назад как, если бы успешно использовали @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Толчок}.</p><p>Если атака критическая и наносит урон, добавьте ваш модификатор Силы к продолжительному урону кровотечением от когтей тигра.</p>"
+  },
+  {
+   "id": "6gLWr3xghsHSFwxc",
+   "slug": "water-step",
+   "name": "Водный шаг",
+   "nameEn": "Water Step",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Перемещаться} по жидкости и поверхностям, которые не выдерживают ваш вес. Это преимущество длится только во время вашего движения. Если вы закончите движение на поверхности, которая не может удержать вас, вы проваливаетесь в неё или она рушится как обычно.</p>"
+  },
+  {
+   "id": "w0nSRBNwexM5Dh0D",
+   "slug": "whirling-throw",
+   "name": "Круговой бросок",
+   "nameEn": "Whirling Throw",
+   "level": 6,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "attack",
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> У вас есть @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Схваченное} или @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Сдерживаемое} существо.</p><hr /><p>Вы толкаете противника на большое расстояние. Совершите проверку @UUID[Compendium.pf2e.action-macros.Macro.7zqvzpR9gvHPUDqC]{Атлетики} против КС Стойкости врага. Вы получаете штраф обстоятельства −2 к этой проверке, если цель на один размер больше вас и штраф обстоятельства −4, если она ещё больше. Вы получаете бонус обстоятельства +2 к этой проверке, если цель на один размер меньше вас, и бонус обстоятельства +4, если она ещё меньше.</p><hr /><p><strong>Критический успех:</strong> Вы бросаете существо на расстояние вплоть до 10 футов + 5 футов × ваш модификатор Силы ([[/r 10+(5*@actor.abilities.str.mod)]] футов). Оно получает дробящий урон, равный вашему модификатору Силы + 1d6 за каждые 10 футов, на которые вы его бросили (@Damage[((floor((10+(5*@actor.abilities.str.mod))/10))d6 + @actor.abilities.str.mod)[bludgeoning]]). Если вы бросили существо хотя бы на 10 футов и в твёрдое препятствие, используйте максимальную дистанцию, на которую вы могли бы его бросить, для расчёта урона. Существо падает @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Ничком}.</p><p><strong>Успех:</strong> Как критический успех, но существо не падает @Condition[Prone]{ничком}.</p><p><strong>Провал:</strong> Вы не бросаете существо.</p><p><strong>Критический провал:</strong> Вы не бросаете существо, а само оно больше не @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Схвачено} и не @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Сдерживается} вами.</p>"
+  },
+  {
+   "id": "uJpghjJtNbqKUxRd",
+   "slug": "wolf-drag",
+   "name": "Волчья хватка",
+   "nameEn": "Wolf Drag",
+   "level": 6,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Стойка волка"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы в @UUID[Compendium.pf2e.feats-srd.Item.AN9jY1JVcU20Qdw6]{Стойке волка}</p><hr /><p>Вы сбиваете врага с ног.</p><p>Сделайте @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} \"пастью волка\". Для этого \"Удара\" ваша \"пасть волка\" получает признак @Trait[Fatal d12]{фатальное d12}, и если атака успешная, вы опрокидываете цель @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Ничком} на землю.</p>"
+  },
+  {
+   "id": "QkKMile0qqmuVY67",
+   "slug": "clinging-shadows-initiate",
+   "name": "Посвящённый цепляющихся теней",
+   "nameEn": "Clinging Shadows Initiate",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Заклинания ки"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы изучаете таинственную стойку, которая превращает ваш ки в липкий дым, который окутывает ваши конечности. Вы получаете заклинание ки @UUID[Compendium.pf2e.spells-srd.Item.uJXs4M6IeixfPBLc]. Хотя встать в стойку — заклинание ки, атаки \"теневой хватки\", которые даёт стойка — нет, и пока находитесь в этой стойке, то можете использовать их так часто как хотите.</p>"
+  },
+  {
+   "id": "x9cYkB8DrUBBwqJd",
+   "slug": "ironblood-stance",
+   "name": "Железная стойка",
+   "nameEn": "Ironblood Stance",
+   "level": 8,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "monk",
+    "stance"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы не носите доспех</p><hr /><p>Вы становитесь в стойку непробиваемого железа, отказываясь поддаваться любому удару. Вы можете делать безоружные атаки \"железного размаха\". Они наносят 1d8 дробящего урона, относятся к группе \"драка\", и имеют признаки @Trait[Unarmed]{безоружное}, @Trait[Nonlethal]{несмертельное}, @Trait[Parry]{парирование} и @Trait[Sweep]{размашистое}.</p><p>Пока вы находитесь в <em>\"Железной стойке\"</em>, то получаете сопротивление 2 ко всему урону. Сопротивление увеличивается до 3 на 12-м уровне, до 4 на 16-м уровне и до 5 на 20-м уровне.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.tPKXLtDJ3bzJcXlv]</p>"
+  },
+  {
+   "id": "Jwq5o13uZF3ooln1",
+   "slug": "jellyfish-stance",
+   "name": "Стойка медузы",
+   "nameEn": "Jellyfish Stance",
+   "level": 8,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "monk",
+    "stance"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы не носите доспех.</p><hr /><p>Вы облегчаете осанку и расслабляете суставы, позволяя себе двигаться с невероятной плавностью. Вы можете совершать атаки \"жалящей плети\", которые наносят 1d6 рубящего урона. Эти атаки относятся к группе \"драка\", и обладают признаками @Trait[Unarmed]{безоружное}, @Trait[Reach]{досягаемость}, @Trait[Nonlethal]{несмертельное} и @Trait[Finesse]{точное}.</p><p>Пока вы находитесь в <em>\"Стойке медузы\"</em>, вы получаете бонус обстоятельства +2 к спасброскам Рефлекса и проверкам, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Вырваться} и @UUID[Compendium.pf2e.actionspf2e.Item.kMcV8e5EZUxa6evt]{Протиснуться}.</p>"
+  },
+  {
+   "id": "RwOGkOLCalt4sqz6",
+   "slug": "kaiju-stance",
+   "name": "Стойка кайдзю",
+   "nameEn": "Kaiju Stance",
+   "level": 8,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "monk",
+    "polymorph",
+    "stance"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Доступ:</strong> Вы встретили кайдзю и выжили.</p><p><strong>Требования:</strong> Вы не носите доспех.</p><hr /><p>Встреча с одной из редких сил природы, известной как кайдзю, наделила вас знаниями о боевом искусстве, позволяющем имитировать часть их силы. Когда вы входите в <em>\"Стойку кайдзю\"</em>, вы становитесь Большим и @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Неуклюжим 1}. Единственные доступные вам \"Удары\" — атаки \"сокрушение земли\". Эти удары наносят 1d8 дробящего урона, относятся к группе \"драка\", и обладают признаками @Trait[Unarmed]{безоружное}, @Trait[Reach]{досягаемость}, @Trait[Backswing]{обратный замах} и @Trait[Fatal d12]{фатальное d12}. В случае критического успеха атаки \"сокрушения земли\", все существа, кроме вас, находящиеся в 10 футах от цели, включая саму цель, получают 1 урон дробящими брызгами за кость урона оружия.</p><p>Пока вы в <em>\"Стойке кайдзю\"</em>, вы игнорируете @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#mestnostь]{Сложную местность}.</p>"
+  },
+  {
+   "id": "jCIBYryi6Y3JwmqH",
+   "slug": "mixed-maneuver",
+   "name": "Комбинированный манёвр",
+   "nameEn": "Mixed Maneuver",
+   "level": 8,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Мастер Атлетики"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы используете свои знания боевых искусств, чтобы соединить различные манёвры в одну плавную комбинацию. Выберите любые два из @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Захватить}, @UUID[Compendium.pf2e.actionspf2e.Item.lOE4yjUnETTdaf2T]{Перестановка}, @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Толкнуть} и @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Опрокинуть}. Совершите обе выбранные атаки против одного или разных существ, но не применяйте штраф множественных атак до окончания обеих атак.</p>"
+  },
+  {
+   "id": "AiV2xFhYB90KHt2x",
+   "slug": "pinning-fire",
+   "name": "Пригвождающий выстрел",
+   "nameEn": "Pinning Fire",
+   "level": 8,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы используете @UUID[Compendium.pf2e.actionspf2e.Item.nbfNETdpee8CVM17]{Шквал ударов}, чтобы сделать 2 @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удара} дальнего боя колющим оружием по одной и той же цели.</p><hr /><p>Вы прицеливаетесь в одежду, снаряжение или болтающуюся плоть противника колющими снарядами, чтобы пригвоздить их к земле или ближайшей поверхности.</p><p>Если обе атаки попадают, цель должна сделать успешный @Check[reflex|against:class]{Рефлекса} с вашим КС класса, иначе получает состояние @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Обездвижен} пока она сама или существо рядом не сможет успешно пройти проверку @Check[athletics|dc:10|name:Вытащить пригвождающий снаряд]{Атлетики}, чтобы вытащить пригвоздившие её снаряды.</p><p>Существо не пригвождается, если оно бестелесно, жидкое (как водяной элементаль или слизи) или может другим образом без усилий выбраться.</p>"
+  },
+  {
+   "id": "dTPVRVzfVBlBUV2l",
+   "slug": "projectile-snatching",
+   "name": "Схватить снаряд",
+   "nameEn": "Projectile Snatching",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Отражение снаряда"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы хватаете снаряды во время их полёта и метаете обратно туда, откуда они вылетели. Когда вы успешно отражаете атаку с помощью @UUID[Compendium.pf2e.feats-srd.Item.sgaqlDFTVC7Ryurt]{Отражения снаряда}, как часть этой реакции, вы можете затем мгновенно сделать @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} дальнего боя против атакующего, используя отражённый вами снаряд. Это считается метательным оружием с тем же шагом дистанции и эффектом при попадании, как и спровоцировавшая атака.</p>"
+  },
+  {
+   "id": "9MiK0Lyro5dQgHij",
+   "slug": "rippling-spin",
+   "name": "Вращение водной ряби",
+   "nameEn": "Rippling Spin",
+   "level": 8,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "flourish",
+    "monk",
+    "occult",
+    "water"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Стойка отражающей ряби"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> По вам попали физической атакой ближнего боя, вы можете видеть атакующего и он находится в досягаемости.</p><p><strong>Требования:</strong> Вы в @UUID[Compendium.pf2e.feats-srd.Item.knZUN4sYExIyRC4F]{Стойке отражающей ряби}.</p><hr /><p>После завершения спровоцировавшей атаки, сделайте @UUID[Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB]{Шаг}. Вы должны закончить этот \"Шаг\" в досягаемости атакующего. После этого вы можете совершить проверку Атлетики, чтобы [[/act disarm]]{Разоружить} или [[/act trip]]{Опрокинуть} его.</p>"
+  },
+  {
+   "id": "qbNo5NLm1eXHkOMI",
+   "slug": "scattering-in-spring",
+   "name": "Рассеивание по весне",
+   "nameEn": "Scattering in Spring",
+   "level": 8,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Стойка кружащегося лепестка"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Враг в вашей досягаемости атакует вас атакой ближнего боя, и вам известно об этой атаке.</p><p><strong>Требования:</strong> Вы в @UUID[Compendium.pf2e.feats-srd.Item.VN6Cws7BBta81AQ9]{Стойке кружащегося лепестка ряби}.</p><hr /><p>Вы уклоняетесь от атаки, используя тактику противника в свою пользу. Вы получаете бонус обстоятельства +2 к КБ против спровоцировавшей атаки. Если атака промахивается по вам, вы мгновенно можете совершить @UUID[Compendium.pf2e.actionspf2e.Item.QNAVeNKtHA0EUw4X]{Финт} или @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Толкнуть} атаковавшего; если при броске вы получаете успех, результат считается критическим успехом.</p>"
+  },
+  {
+   "id": "GEonUnKYVyWoHh1O",
+   "slug": "snakebirds-shadow",
+   "name": "Тень змеешейки",
+   "nameEn": "Snakebird's Shadow",
+   "level": 8,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "flourish",
+    "monk",
+    "occult",
+    "water"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Стойка водоплавающей птицы"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы в <em>\"Стойке водоплавающей птицы\"</em> и владеете оружием монаха из группы \"мечей\".</p><hr /><p>Ганхил разработал эту технику, наблюдая за остроклювыми змеешейками, промышляющими в водах Прада Ханама (Prada Hanam), и стремясь совместить их скорость и гибкость со стихийной вспышкой своего клинка. Нанесите \"Удар\" ближнего боя требуемым оружием по каждому врагу в @Template[type:line|distance:15]{15-футовой линии}, так как вашего клинка отходят острые как бритва тени воды. Каждая атака засчитывается в штраф множественных атак, но штраф не увеличивается, пока вы не совершите все атаки.</p>"
+  },
+  {
+   "id": "2tUdsoPEnW9yS8so",
+   "slug": "tangled-forest-stance",
+   "name": "Стойка опутывающего леса",
+   "nameEn": "Tangled Forest Stance",
+   "level": 8,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "monk",
+    "stance"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы не носите доспех</p><hr /><p>Вы вытягиваете руки, как сучковатые ветви, чтобы мешать движениям ваших врагов. Вы можете делать безоружные атаки \"извивающаяся ветвь\". Они наносят 1d8 рубящего урона, относятся к группе \"драка\", и имеют признаки @Trait[Unarmed]{безоружное}, @Trait[Agile]{быстрое}, @Trait[Nonlethal]{несмертельное} и @Trait[Finesse]{точное}.</p><p>Пока вы в <em>\"Стойке опутывающего леса\"</em> и можете действовать, любой враг в вашей досягаемости, который пытается удалиться от вас, должен сделать успешный спасбросок @Check[reflex|against:class]{Рефлекса}, проверку @Check[acrobatics|against:class]{Акробатики} или проверку @Check[athletics|against:class]{Атлетики} против вашего КС класса, иначе будет @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Обездвижен} для этого действия. Если вы предпочитаете, то можете разрешить врагу двигаться.</p>"
+  },
+  {
+   "id": "iAtdHXY6wqL7QRBb",
+   "slug": "wake-to-strife",
+   "name": "Пробуждение к борьбе",
+   "nameEn": "Wake to Strife",
+   "level": 8,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "monk",
+    "occult",
+    "water"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Существо лежит @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Ничком} или @UUID[Compendium.pf2e.actionspf2e.Item.c8TGiZ48ygoSPofx]{Плывёт} в вашей досягаемости.</p><hr /><p>Вы вызываете взрывную силу гейзера под противником. Требуемое существо должно совершить спасбросок @Check[fortitude|against:class]{Стойкости} против вашего КС класса, так как стихия воды сбивает его с толку; если существо лежит, оно может @UUID[Compendium.pf2e.actionspf2e.Item.OdIUybJ3ddfL7wzj]{Встать} свободным действием (@Glyph[Free]).</p><hr /><p><strong>Критический успех:</strong> Цель невредима.</p><p><strong>Успех:</strong> Цель получает @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Тошноту 1}.</p><p><strong>Провал:</strong> Цель получает @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Тошноту 2}. Если у вас есть свободная рука и существо не больше вас, вы можете совершить проверку [[/act grapple]]{Атлетики}, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Захватить} свободным действием (@Glyph[Free]).</p><p><strong>Критический провал:</strong> Как провал, но если вы преуспели в проверке Атлетики для \"Захвата\", результат считается критическим успехом.</p>"
+  },
+  {
+   "id": "7IsHNime3WneCan6",
+   "slug": "wall-run",
+   "name": "Бег по стене",
+   "nameEn": "Wall Run",
+   "level": 8,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы пренебрегаете гравитацией, перемещаясь по вертикальным плоскостям так же легко, как и по земле. Совершите @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Перемещение} на расстояние вплоть до вашей Скорости. Вы должны начать ваше движение на горизонтальной поверхности.</p><p>Во время этого движения, вы можете взбегать по вертикальным поверхностям, таким как стены, на полной Скорости. Если вы заканчиваете \"Перемещение\" над землёй, то @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.QnqlEgRJdEsrdM9q]{Падаете} после совершения следующего действия или когда ваш ход завершается, в зависимости от того что произойдёт раньше (хотя вы можете @UUID[Compendium.pf2e.actionspf2e.Item.3yoajuKjwHZ9ApUY]{Схватиться за уступ}, если это применимо).</p><p>Если у вас есть @UUID[Compendium.pf2e.feats-srd.Item.6gLWr3xghsHSFwxc]{Водный шаг} или похожее умение, <em>\"Бег по стене\"</em> позволяет вам бегать по непрочным вертикальным поверхностям, а также по вертикальным жидкостям, таким как водопад.</p>"
+  },
+  {
+   "id": "CL9pFxxMXqzIyg4j",
+   "slug": "wild-winds-initiate",
+   "name": "Посвящённый диких ветров",
+   "nameEn": "Wild Winds Initiate",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Заклинания ки"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы изучаете стойку, которая позволяет вам атаковать на расстоянии. Вы получаете заклинание ки @UUID[Compendium.pf2e.spells-srd.Item.SkarN4VlNxSJSJNw].</p><p>Хотя встать в стойку — заклинание ки, @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удары} \"грохота ветра\", которые дает стойка — нет, и пока находитесь в этой стойке, то можете использовать их так часто как хотите.</p>"
+  },
+  {
+   "id": "oltE3dIYZlM8s5BI",
+   "slug": "blazing-streak",
+   "name": "Пылающий поток",
+   "nameEn": "Blazing Streak",
+   "level": 10,
+   "actionType": "action",
+   "actions": 3,
+   "traits": [
+    "flourish",
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Стойка горящего пламени"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы в @UUID[Compendium.pf2e.feats-srd.Item.GuEdTz1VMEptQnOd]{Стойке горящего пламени}.</p><hr /><p>@UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Переместитесь} дважды, совершая в любой момент этого движения @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удары} по вплоть до 4 разным существам в досягаемости. \"Удары\" сверкающих искр, нанесенные во время <em>\"Пылающего потока\"</em> наносят урон огнём вместо рубящего.</p>"
+  },
+  {
+   "id": "xQuNswWB3eg1UM28",
+   "slug": "cobra-envenom",
+   "name": "Отравление кобры",
+   "nameEn": "Cobra Envenom",
+   "level": 10,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "monk",
+    "poison"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Стойка кобры",
+    "Эксперт безоружных атак"
+   ],
+   "frequency": {
+    "max": 1,
+    "per": "PT1M"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в минуту</p><p><strong>Требования:</strong> Вы в @UUID[Compendium.pf2e.feats-srd.Item.AkV4Jyllo6nlK2Sl]{Стойке кобры}.</p><hr /><p>Вы слегка вывихиваете суставы, чтобы броситься на врага с коварным намерением и способностью отравить его. Совершите \"Удар\" \"клыком кобры\". Ваша досягаемость этим \"Ударом\" на 5 футов больше обычной. Если этот \"Удар\" попадает, продолжительный урон ядом от вашего признака @Trait[Venomous]{ядовитый} увеличивается до @Damage[1d4[persistent,poison]]{1d4 продолжительного урона ядом} за кость урона оружия.</p><hr /><p><strong>Особенность:</strong> Если у вас есть эта способность, бонус обстоятельства к спасброскам Стойкости и КС Стойкости от @UUID[Compendium.pf2e.feats-srd.Item.AkV4Jyllo6nlK2Sl]{Стойки кобры} увеличивается с +1 до +2.</p>"
+  },
+  {
+   "id": "PSqxbLzKKzbMUnU9",
+   "slug": "entwined-energy-ki",
+   "name": "Переплетённая энергия ки",
+   "nameEn": "Entwined Energy Ki",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете преобразовать свою внутреннюю силу в вид энергии, чтобы расширить свои возможности ки. Когда вы получаете эту способность, выберите урон звуком, кислотой, огнём, холодом или электричеством. Когда вы сотворяете @UUID[Compendium.pf2e.spells-srd.Item.oo7YcRC2gcez81PV]{Взрыв ки}, вы можете изменить тип наносимого им урона с урона силой на выбранный вами. Когда вы сотворяете @UUID[Compendium.pf2e.spells-srd.Item.YDMOqndvYFu3OjA6]{Форму ки} или @UUID[Compendium.pf2e.spells-srd.Item.ZL8NTvB22NeEWhVG]{Внутреннее потрясение}, добавьте выбранный тип урона к списку тех, из которых вы можете выбрать для этого заклинания.</p><p><strong>Особенность:</strong> По решению Мастера, эта способность может изменять другие заклинания ки.</p>"
+  },
+  {
+   "id": "2OYJOFaEkhc8dFbl",
+   "slug": "knockback-strike",
+   "name": "Отталкивающий удар",
+   "nameEn": "Knockback Strike",
+   "level": 10,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "concentrate",
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы сосредотачиваете силу в ударе, достаточно сильном, чтобы оттолкнуть врага от вас. Сделайте безоружный @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар}. Если он попадает, совершите проверку [[/act shove]]{Атлетики}, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Толкнуть} цель. Эта атака использует тот же штраф множественных атак, что и ваш \"Удар\", и не считается к вашему штрафу множественных атак.</p>"
+  },
+  {
+   "id": "a01E0vIphNQrzBd1",
+   "slug": "lessons-of-flux",
+   "name": "Уроки текучести",
+   "nameEn": "Lessons of Flux",
+   "level": 10,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "fortune",
+    "monk"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "PT1H"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в час</p><p><strong>Триггер:</strong> Вы проваливаете проверку @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Захвата}, @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Опрокидывания}, @UUID[Compendium.pf2e.actionspf2e.Item.lOE4yjUnETTdaf2T]{Перестановки}, @UUID[Compendium.pf2e.actionspf2e.Item.21WIfSu7Xd7uKqV8]{Проскакивания} или @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Толчка}.</p><hr /><p>Вы применяете к своим неудачам упорство и изменчивость, которым учат файдханы. Вы перебрасываете проверку и используете второй результат. Если проверка все равно будет провалом или критическим провалом, вы можете задать вопрос о существе, которое вы пытались \"Захватить\", \"Опрокинуть\", \"Переставить\", \"Толкнуть\", или мимо которого пытались \"Проскочить\", как если бы вы преуспели в проверке @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Вспомнить информацию}.</p>"
+  },
+  {
+   "id": "u2fgdFIdQDplKOS3",
+   "slug": "peafowl-strut",
+   "name": "Павлинья походка",
+   "nameEn": "Peafowl Strut",
+   "level": 10,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "flourish",
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Стойка павлина"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы в @UUID[Compendium.pf2e.feats-srd.Item.C3MgEkPNaIhTddbr]{Стойке павлина}.</p><hr /><p>Вы медленно перемещаетесь по полю боя с опасной грацией. @UUID[Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB]{Шагните} дважды, а затем сделайте @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар}. Этот \"Удар\" должен быть сделан мечом, необходимым для <em>\"Стойки павлина\"</em>.</p>"
+  },
+  {
+   "id": "Xw7qG0SHepXx24vl",
+   "slug": "prevailing-position",
+   "name": "Преобладающая позиция",
+   "nameEn": "Prevailing Position",
+   "level": 10,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Хотя бы одна способность стойки"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы в стойке и являетесь целью атаки или делаете спасбросок Рефлекса против эффекта, наносящего урон.</p><hr /><p>Гибкость в выборе стойки позволяет вам жертвовать её преимуществами, чтобы лучше защитить себя. Вы выходите из стойки, в которой были, получая бонус обстоятельства +4 к спровоцировавшему спасброску или к вашему КБ против спровоцировавшей атаки.</p>"
+  },
+  {
+   "id": "E1WXnYE2QwhHQxQb",
+   "slug": "sleeper-hold",
+   "name": "Усыпляющий захват",
+   "nameEn": "Sleeper Hold",
+   "level": 10,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "incapacitation",
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> У вас есть @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Схваченное} или @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Сдерживаемое} существо.</p><hr /><p>Вы давите на важные нервные окончания вашей цели, затрудняя её функционирование. Совершите проверку [[/act grapple skill=athletics]]{Атлетики}, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Захватить} существо, используя следующие эффекты в случае успеха или критического успеха вместо обычных эффектов.</p><hr /><p><strong>Критический успех:</strong> Цель @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Теряет сознание} на 1 минуту, хотя остаётся стоять и не роняет удерживаемые предметы.</p><p><strong>Успех:</strong> Цель становится @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Неуклюжей 1} до конца своего следующего хода.</p>"
+  },
+  {
+   "id": "mXQG0WtHHGVyJfZf",
+   "slug": "wave-dashes-rocks",
+   "name": "Волна разбивает камни",
+   "nameEn": "Wave Dashes Rocks",
+   "level": 10,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "monk",
+    "water"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> У вас есть @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Сдерживаемое} или @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Схваченное} существо.</p><hr /><p>Вы обрушиваете на неудачливого противника огромную силу обрушивающейся волны. Нанесите \"Удар\" ближнего боя по требуемому существу, после чего оно больше не будет \"Сдерживаемо\" или \"Схвачено\" вами. Этот \"Удар\" должен быть безоружной атакой или @Trait[Monk]{монашеским} оружием. Если вы нанесете урон этим \"Ударом\", цель упадет @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Ничком} и будет @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Неуклюжа 1} и @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Ослаблена 1} до конца своего следующего хода.</p>"
+  },
+  {
+   "id": "FWIQ3m5KZDWzDg47",
+   "slug": "wind-jump",
+   "name": "Прыжок ветра",
+   "nameEn": "Wind Jump",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Заклинания ки"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы собираете под собой ветер, позволяющий вам взлететь когда прыгаете. Вы получаете заклинание ки @UUID[Compendium.pf2e.spells-srd.Item.kRxlkPPe6Gr7Du59].</p>"
+  },
+  {
+   "id": "vXH0HWMHzevA1Wox",
+   "slug": "winding-flow",
+   "name": "Извилистый поток",
+   "nameEn": "Winding Flow",
+   "level": 10,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "value": 1,
+    "max": 1,
+    "per": "round"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в раунд</p><hr /><p>Любое путешествие — это больше, чем просто достижение вашего места назначения. Вы используете 2 следующих действия в любом порядке: @UUID[Compendium.pf2e.actionspf2e.Item.OdIUybJ3ddfL7wzj]{Встать}, @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Перемещение} и @UUID[Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB]{Шаг}. Вы не можете дважды использовать одно и то же действие.</p>"
+  },
+  {
+   "id": "aajcuwKYihsinPCt",
+   "slug": "wronged-monks-wrath",
+   "name": "Гнев обиженного монаха",
+   "nameEn": "Wronged Monk's Wrath",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Заклинания ки"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы получаете заклинание ки @UUID[Compendium.pf2e.spells-srd.Item.8TBgEzjZxPaOJOm1].</p>"
+  },
+  {
+   "id": "GMrJdGwajADbL1y5",
+   "slug": "diamond-soul",
+   "name": "Алмазный дух",
+   "nameEn": "Diamond Soul",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы укрепили свое тело и разум против сверхъестественных эффектов. Вы получаете бонус состояния +1 к спасброскам против магии.</p>"
+  },
+  {
+   "id": "P13ZhZcR67Ev0vrS",
+   "slug": "disrupt-qi",
+   "name": "Нарушение ки",
+   "nameEn": "Disrupt Qi",
+   "level": 12,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "monk",
+    "void"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы аккуратно воздействуете на точки давления существа, чтобы блокировать его внутреннюю жизненную силу. Сделайте безоружный @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]. Если он наносит урон живому существу, то это существо получает @Damage[(floor(@actor.level/6))d6[persistent,void]] и состояние @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Ослаблен 1} пока не закончится продолжительный урон. Если вы 18-го уровня или выше, продолжительный урон пустотой увеличивается до 3d6.</p>"
+  },
+  {
+   "id": "nBWoZ311FXFJC8Zl",
+   "slug": "dodging-roll",
+   "name": "Уклонение перекатом",
+   "nameEn": "Dodging Roll",
+   "level": 12,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Мастер Акробатики"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы получаете урон от эффекта по области, позволяющий совершить спасбросок Рефлекса.</p><hr /><p>Вы уклоняетесь от удара в самый последний момент.</p><p>Вы делаете @UUID[Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB]{Шаг} и получаете сопротивление всему урону, равное вашему уровню, против спровоцировавшего эффекта. Если ваш \"Шаг\" выведет вас из области спровоцировавшего эффекта, то вместо этого ваше сопротивление равно вашему уровню + модификатор Ловкости.</p>"
+  },
+  {
+   "id": "gq1gGsJDLQuQDrhW",
+   "slug": "five-gods-ram",
+   "name": "Таран пяти богов",
+   "nameEn": "Five-Gods Ram",
+   "level": 12,
+   "actionType": "action",
+   "actions": 3,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Стойка мчащегося козла"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы в @UUID[Compendium.pf2e.feats-srd.Item.BQWGOK0lVmljCunm]{Стойке мчащегося козла}.</p><hr /><p>Вы атакуете непрерывным шквалом ударов головой. @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Переместитесь} или @UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{Карабкайтесь} и сделайте @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} \"тарана рогом\". Если этот \"Удар\" успешен, вы мгновенно отталкиваете цель на 10 футов, а затем @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Перемещаетесь} или @UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{Карабкаетесь} и совершаете второй \"Удар\" \"тарана рогом\". Если второй \"Удар\" успешен, вы мгновенно опрокидываете цель @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Ничком}, но если второй \"Удар\" промахивается или если вы неспособны выполнить необходимые действия, вы становитесь @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ошеломлены 1}.</p><p>Оба \"Удара\" считаются к вашему множественных атак, но он не увеличивается, пока не будут совершены обе атаки.</p>"
+  },
+  {
+   "id": "d7DQhCJKYcLxpHen",
+   "slug": "focused-shot",
+   "name": "Сфокусированный выстрел",
+   "nameEn": "Focused Shot",
+   "level": 12,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "concentrate",
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Стойка лучника-монаха"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы в @UUID[Compendium.pf2e.feats-srd.Item.YG2RxXE9SMfwo6wP]{Стойке лучника-монаха}.</p><hr /><p>Вы достигаете состояния совершенного спокойствия, прежде чем совершить атаку, для увеличения точности открывая свой ум мельчайшим движениям окружающего мира. Совершите @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} дальнего боя оружием по цели в пределах 1-го шага дистанции оружия. Этот \"Удар\" игнорирует все @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#ukrytie]{Укрытия} и состояние цели @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Скрыт}.</p>"
+  },
+  {
+   "id": "HPETR6zq8L6YJyi1",
+   "slug": "improved-knockback",
+   "name": "Улучшенное отталкивание",
+   "nameEn": "Improved Knockback",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Отталкивающий удар"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Когда вы успешно @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Толкаете} существо, увеличьте расстояние, на которое вы можете оттолкнуть существо и дистанцию, которую вы можете пройти, чтобы проследовать за целью, на 5 футов при успехе или 10 футов при критическом успехе. Если вы толкаете цель в другое существо или препятствие, то они оба получают @Damage[1d6[bludgeoning]]{1d6 дробящего урона} за каждые 5 футов предотвращённого движения.</p>"
+  },
+  {
+   "id": "fcFrxvqbIX6k71os",
+   "slug": "meditative-focus",
+   "name": "Медитативная фокусировка",
+   "nameEn": "Meditative Focus",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Заклинания ки"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваша медитация настолько эффективна, что вы можете достичь глубокой сосредоточенности на окружающем мире. Когда вы @UUID[Compendium.pf2e.actionspf2e.Item.OSefkMgojBLqmRDh]{Фокусируетесь}, вы восстанавливаете все Очки Фокусировки вместо 1.</p>"
+  },
+  {
+   "id": "Dwxi1q1OWB1ufFvy",
+   "slug": "overwhelming-breath",
+   "name": "Непреодолимое дыхание",
+   "nameEn": "Overwhelming Breath",
+   "level": 12,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "concentrate",
+    "monk",
+    "spellshape"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Заклинания ки"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы контролируете своё дыхание, равняя его с вашим ки, выдыхая с контролируемой силой, чтобы преодолеть сопротивление вашего противника. Если вашим следующим действием будет @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{Сотворения заклинания} с признаком @Trait[Monk]{монах} и без продолжительности, заклинание и все \"Удары\" нанесенные в результате сотворения заклинания, игнорируют сопротивление цели к физическому урону, равное вашему уровню.</p>"
+  },
+  {
+   "id": "LI9VtCaL5ZRk0Wo8",
+   "slug": "reflexive-stance",
+   "name": "Рефлексивная стойка",
+   "nameEn": "Reflexive Stance",
+   "level": 12,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы бросаете инициативу</p><hr /><p>Вы не задумываясь встаёте в стойку. Используйте действие с признаком @Trait[Stance]{стойка}.</p>"
+  },
+  {
+   "id": "bbpFExz1RXCkOhnb",
+   "slug": "sense-ki",
+   "name": "Чувство ки",
+   "nameEn": "Sense Ki",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Заклинания ки"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете читать присутствие ки в области. Вы получаете @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.sebk9XseMCRkDqRg]{Жизнечувствительность} как @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.q2chuQ4Am5puc9Cc#netochnye-chuvstva]{Неточное чувство} с дистанцией 30 футов.</p>"
+  },
+  {
+   "id": "fLlCodqKXyXbZR7C",
+   "slug": "wave-spiral",
+   "name": "Волновая спираль",
+   "nameEn": "Wave Spiral",
+   "level": 12,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "flourish",
+    "monk",
+    "occult",
+    "water"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Стойка отражающей ряби"
+   ],
+   "frequency": {
+    "max": 1,
+    "per": "PT1M"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в минуту</p><p><strong>Требования:</strong> Вы в @UUID[Compendium.pf2e.feats-srd.Item.knZUN4sYExIyRC4F]{Стойке отражающей ряби}.</p><hr /><p>Вы уклоняетесь и вращаетесь, высвобождая широкий водоворот. Совершите проверку [[/act trip]]{Атлетики}, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Опрокинуть} каждое существо в @Template[emanation|distance:10]{10-футовой эманации}, стоящее на земле. Все эти атаки засчитываются к вашему штрафу множественных атак, но он не увеличивается, пока вы не совершите все атаки.</p>"
+  },
+  {
+   "id": "EqNhUXGFjk99QzCg",
+   "slug": "whirling-in-the-summer-storm",
+   "name": "Кружение в летнем шторме",
+   "nameEn": "Whirling in the Summer Storm",
+   "level": 12,
+   "actionType": "action",
+   "actions": 3,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Стойка кружащегося лепестка"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы в @UUID[Compendium.pf2e.feats-srd.Item.VN6Cws7BBta81AQ9]{Стойке кружащегося лепестка ряби}.</p><hr /><p>Ваши руки движутся гипнотическим и отвлекающим шквалом, который выводит противника из равновесия, а затем вы отбрасываете его неистовым пируэтом.</p><p>Вы делаете @UUID[Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB]{Шаг}. Затем каждый враг в вашей досягаемости должен совершить спасбросок @Check[will]{Воли} против вашего КС класса или КС Обмана, в зависимости от того, что больше. В случае провала, они @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнуты врасплох} для атак ближнего боя от вас и ваших союзников до конца вашего следующего хода. После этого, @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Толкните} вплоть до трёх находящихся рядом противников. Каждый \"Толчок\" учитывается к вашему штрафу множественных атак, но он не увеличивается пока все попытки \"Толкнуть\" не будут совершены.</p>"
+  },
+  {
+   "id": "OEwNLolzBarx8icm",
+   "slug": "explosive-death-drop",
+   "name": "Взрывной проброс",
+   "nameEn": "Explosive Death Drop",
+   "level": 14,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fire",
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Скачок огненного когтя"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы в @UUID[Compendium.pf2e.feats-srd.Item.rbiMK71SvGZGRLJ1]{Стойке дождя тлеющих углей}, цель @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Схвачена} или @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Сдерживается} вами.</p><hr /><p>Вы поднимаете своего врага в воздух, прежде чем вбить его в землю огненным взрывом. Совершите проверку @Check[athletics|defense:fortitude]{Атлетики} против КС Стойкости цели. Вы получаете штраф обстоятельства −1 к этой проверке, если цель на один размер больше вас и штраф обстоятельства −3, если она ещё больше. Вы получаете бонус обстоятельства +1 к этой проверке, если цель на один размер меньше вас, и бонус обстоятельства +3, если она ещё меньше.</p><hr /><p><strong>Критический успех:</strong> Цель получает @Damage[12d6[fire]] и падает @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Ничком} в свободном квадрате по вашему выбору. Цель больше не @Condition[Grabbed]{схвачена}. Цель и любое соседнее существо, также получают @Damage[1d6[persistent,fire]].</p><p><strong>Успех:</strong> Как критический успех, но цель получает @Damage[6d6[fire]] и существа не получают продолжительного урона огнём.</p><p><strong>Провал:</strong> Цель больше не @Condition[Grabbed]{схвачена}.</p><p><strong>Критический провал:</strong> Как провал и вы падаете @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Ничком}.</p>"
+  },
+  {
+   "id": "0EY2WQC3Hb6Mitgz",
+   "slug": "form-lock",
+   "name": "Блокировать форму",
+   "nameEn": "Form Lock",
+   "level": 14,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "archetype",
+    "attack",
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Посвящение борца"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> У вас есть @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Схваченное} или @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Сдерживаемое} существо</p><hr /><p>Ваша способность манипулировать телом противника настолько сильна, что вы можете разрывать и разрушать альтернативные формы. Совершите проверку @Check[type:athletics]{Атлетики}, чтобы @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.E4Q7EiSG18sIvFwg]{Противодействовать} действующему на цель эффекту @Trait[Polymorph]{полиморфа}. Если цель каким-то образом находится под действием нескольких эффектов @Trait[Polymorph]{полиморфа}, вы можете выбрать, какому из них противодействовать — либо Мастер выбирает случайным образом, если отдельные эффекты не очевидны. После этого цель становится временно иммунной на 1 день.</p>"
+  },
+  {
+   "id": "IqDbNiwHQH1xApo9",
+   "slug": "ironblood-surge",
+   "name": "Железная стойкость",
+   "nameEn": "Ironblood Surge",
+   "level": 14,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Железная стойка"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы в @UUID[Compendium.pf2e.feats-srd.Item.x9cYkB8DrUBBwqJd]{Железной стойке}</p><hr /><p>Вы укрепляете себя, готовясь противостоять встречным атакам, и используете свои мышцы для поглощения удара.</p><p>Вы получаете преимущества признака @Trait[Parry]{парирование} от \"железного размаха\" (бонус обстоятельства +1 к КБ до начала вашего следующего хода) и на такую же продолжительность ваше сопротивление от @UUID[Compendium.pf2e.feats-srd.Item.x9cYkB8DrUBBwqJd]{Железной стойки} увеличивается до вашего модификатора Силы (если он выше).</p>"
+  },
+  {
+   "id": "hO4sKslTrSQMLbGx",
+   "slug": "mountain-quake",
+   "name": "Горная дрожь",
+   "nameEn": "Mountain Quake",
+   "level": 14,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Горная крепость"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы в @UUID[Compendium.pf2e.feats-srd.Item.ZL5UU9quCTvcWzfY]{Стойке горы}</p><hr /><p>Вы топаете, сотрясая под собой землю. Существа на земле в @Template[emanation|distance:20]{20-футовой эманации} получают урон, равный вашему модификатору Силы (минимум 0), с простым спасброском @Check[fortitude|against:class|basic]{Стойкости} против вашего КС класса. При провале они также падают на @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Ничком}. После того, как вы используете это действие, вы не можете использовать его снова [[/r 1d4 #раунды]]{1d4 раунда}.</p><hr /><p><strong>Особенность:</strong> Если у вас есть эта способность, то когда вы используете @UUID[Compendium.pf2e.feats-srd.Item.ZL5UU9quCTvcWzfY]{Стойку горы}, ограничение модификатора Ловкости к вашему КБ увеличивается с +1 до +2.</p>"
+  },
+  {
+   "id": "GsXKThvUN2Mi9eNk",
+   "slug": "peerless-form",
+   "name": "Бесподобная форма",
+   "nameEn": "Peerless Form",
+   "level": 14,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваше мастерство обращения со своим телом достаточно совершенно, чтобы сдержать натиск времени. Вы перестаёте стареть, но все равно умрёте когда придёт ваше время. Кроме того, вы получаете бонус состояния +2 к спасброскам Стойкости и Воли.</p>"
+  },
+  {
+   "id": "AfTMuAln2f0Pa3Lj",
+   "slug": "shadows-web",
+   "name": "Паутина тени",
+   "nameEn": "Shadow's Web",
+   "level": 14,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Посвящённый цепляющихся теней"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы выпускаете из своего тела волну теневого ки, нанося урон вашим противникам и потенциально связывая их на месте. Вы получаете заклинание ки @UUID[Compendium.pf2e.spells-srd.Item.n8eEXXAtguoErW0y].</p>"
+  },
+  {
+   "id": "ewbt80Yin18k6oLq",
+   "slug": "tangled-forest-rake",
+   "name": "Замах опутывающего леса",
+   "nameEn": "Tangled Forest Rake",
+   "level": 14,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Стойка опутывающего леса"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы в @UUID[Compendium.pf2e.feats-srd.Item.2tUdsoPEnW9yS8so]{Стойке опутывающего леса}.</p><hr /><p>Вы перемещаете противников с помощью сгребающих атак. Сделайте @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} извивающейся ветви. Если вы попадаете и наносите урон, то можете @UUID[Compendium.pf2e.actionspf2e.Item.lOE4yjUnETTdaf2T]{Переставить} цель до 10 футов. В течение этого движения, вы можете перемещать цель сквозь ваше пространство.</p>"
+  },
+  {
+   "id": "5cxkVY3mBsbYWd5K",
+   "slug": "timeless-body",
+   "name": "Нестареющее тело",
+   "nameEn": "Timeless Body",
+   "level": 14,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы перестаёте стареть. Так же, вы получаете бонус состояния +2 к спасброскам от ядов и болезней, и получаете сопротивление урону ядом, равное половине вашего уровня.</p>"
+  },
+  {
+   "id": "ct4dJHBn1Dj4cx4B",
+   "slug": "tongue-of-sun-and-moon",
+   "name": "Язык солнца и луны",
+   "nameEn": "Tongue of Sun and Moon",
+   "level": 14,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы преодолели барьеры между словами и смыслом. Вы можете понимать все разговорные языки и говорить на них.</p>"
+  },
+  {
+   "id": "IaiEZaA8erufMUCr",
+   "slug": "whirling-blade-stance",
+   "name": "Стойка кружащегося клинка",
+   "nameEn": "Whirling Blade Stance",
+   "level": 14,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "monk",
+    "stance"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Монашеское оружие"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы входите в осознанную стойку, которая создаёт глубокую связь между вами и вашим монашеским оружием, позволяя вам манипулировать им даже на расстоянии с помощью вашей ки. Все монашеское оружие ближнего боя которым вы владеете, и имеющее признак @Trait[Finesse]{точное}, получает признак @Trait[Thrown 10]{метательное 10 фт} (если только у него уже не было признака @Trait[Thrown 10]{метательное} с большей дистанцией).</p><p>Как только вы сделали таким оружием метательный @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар}, то можете использовать точность своего броска для дополнительных ударов, даже на расстоянии. Начните с пространства цели предыдущего \"Удара\", чтобы определить шаг дистанции, и имеет ли новая цель @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#ukrytie]{Укрытие}. В конце вашего хода метательное оружие летит к вам обратно по прямой. Если твёрдая преграда блокирует оружию путь, оно падает на землю после попадания в эту преграду.</p>"
+  },
+  {
+   "id": "wKx7BWdQu5sEjL9j",
+   "slug": "wild-winds-gust",
+   "name": "Порыв дикого ветра",
+   "nameEn": "Wild Winds Gust",
+   "level": 14,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "air",
+    "concentrate",
+    "manipulate",
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Посвящённый диких ветров"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы в @UUID[Compendium.pf2e.spells-srd.Item.SkarN4VlNxSJSJNw]{Стойке диких ветров}</p><hr /><p>Повторяющимися движениями вы нагнетаете давление воздуха, а затем выпускаете огромный серп стремительных ударов ветра. Сделайте \"Удар\" грохота ветра по каждому существу в @Template[cone|distance:30]{30-футовом конусе} или @Template[line|distance:60]{60-футовой линии}, на ваш выбор. Все эти атаки считаются к вашему штрафу множественных атак, но он не увеличивается пока вы не сделаете все атаки.</p>"
+  },
+  {
+   "id": "9oQRX6ss2pSqMZBr",
+   "slug": "world-breaking-footfall",
+   "name": "Раскалывающий мир топот",
+   "nameEn": "World-Breaking Footfall",
+   "level": 14,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Стойка кайдзю"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы в @UUID[Compendium.pf2e.feats-srd.Item.RwOGkOLCalt4sqz6]{Стойке кайдзю} и касаетесь земли.</p><hr /><p>Вы бьёте о землю и издаете устрашающий рёв, разбрасывая во все стороны куски земли. Земля в @Template[type:emanation|distance:20]{20-футовой эманации} вокруг вас становится @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#mestnostь]{Сложной местностью}, или особо сложной местностью, если уже была сложной местностью. Все остальные существа в эманации получают @Damage[7d6[bludgeoning]|options:area-damage] с простым спасброском @Check[reflex|against:monk|basic|options:area-effect]{Рефлекса} против вашего КС класса. После этого вы не можете использовать <em>\"Раскалывающий мир топот\"</em> [[/r 1d4 #Перезарядка раскалывающего мир топота]]{1d4 раунда}.</p>"
+  },
+  {
+   "id": "zfnZki2CxmZXdNBO",
+   "slug": "electric-counter",
+   "name": "Электрическое противодействие",
+   "nameEn": "Electric Counter",
+   "level": 16,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "electricity",
+    "monk"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Посвящённый диких ветров"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы должны получить урон.</p><p><strong>Требования:</strong> Вы в @UUID[Compendium.pf2e.spells-srd.Item.SkarN4VlNxSJSJNw]{Стойке диких ветров}.</p><hr /><p>Вы получаете сопротивление электричеству, равное вашему уровню, до начала вашего следующего хода. Если спровоцировавший урон был нанесён электричеством, это сопротивление распространяется и на него. Если урон был нанесён атакой ближнего боя, атакующий получает @Damage[3d6[electricity]].</p><hr /><p><strong>Особенность:</strong> Эта способность имеет признак, соответствующий обычаю ки заклинаний, которые вы сотворяете — @Trait[Divine]{сакральный} или @Trait[Occult]{оккультный}.</p>"
+  },
+  {
+   "id": "ROnjdPMvH0vkkWjQ",
+   "slug": "enlightened-presence",
+   "name": "Просветлённое присутствие",
+   "nameEn": "Enlightened Presence",
+   "level": 16,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "aura",
+    "emotion",
+    "mental",
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы излучаете ауру решимости. Вы и союзники в радиусе 15 футов получаете бонус состояния +2 к спасброскам Воли против @Trait[Mental]{ментальных} эффектов.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.XM1AA8z5cHm8sJXM]</p>"
+  },
+  {
+   "id": "uL6q4wtwvuP8I4po",
+   "slug": "flinging-blow",
+   "name": "Отбрасывающий удар",
+   "nameEn": "Flinging Blow",
+   "level": 16,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы мгновение концентрируетесь, а затем выпускаете мощный удар, который отбрасывает вашу цель кувырком прочь.</p><p>Сделайте безоружный @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар}. Если вы попадаете, цель должна преуспеть в спасброске @Check[fortitude|against:class]{Стойкости} против вашего КС класса, иначе будет отброшена вплоть до 10 футов в направлении от вас (или 20 футов, при критическом провале) и упасть на землю @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Ничком}.</p><p>Если на пути этого движения будет другое существо или физический объект, то оба, цель и блокирующее существо или объект, получают @Damage[1d6[bludgeoning]] за 5 футов движения, которые были предотвращены.</p>"
+  },
+  {
+   "id": "kceciNwoldkzAMbq",
+   "slug": "fuse-stance",
+   "name": "Слияние стоек",
+   "nameEn": "Fuse Stance",
+   "level": 16,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Хотя бы две стойки"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы объединили две стойки в одну собственную. Когда вы берёте эту способность, выберите две известные вам стойки и объедините их в одну. Дайте вашей объединенной стойке уникальное имя. Когда вы встаете в вашу стойку, то получаете все эффекты обоих стоек, включая требования и ограничения.</p><p>Если обе стойки дают особые атаки, вы получаете все эти атаки. Если стойка ограничивает вас только одной атакой (например, @UUID[Compendium.pf2e.feats-srd.Item.bf7NCeKqDClaqhTR]), вы обязаны следовать этому ограничению. Если в объединённых стоек несовместимые требования, Мастер определяет, какие подходят, или решает, что вы не можете объединять эти стойки.</p>"
+  },
+  {
+   "id": "qX9ZtfaAj6rxrVA7",
+   "slug": "master-of-many-styles",
+   "name": "Мастер многих стилей",
+   "nameEn": "Master of Many Styles",
+   "level": 16,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "fighter",
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Открывающая стойка (Воин)",
+    "Рефлексивная стойка (Монах)"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Ваш ход начинается</p><hr /><p>Вы плавно переходите из одной стойки в другую, используя своё мастерство ведения боя, чтобы всегда выбирать оптимальную тактику. Вы используете действие с признаком @Trait[Stance]{стойка}.</p>"
+  },
+  {
+   "id": "DAFF7zJphhDPcAws",
+   "slug": "master-qi-spells",
+   "name": "Мастерские заклинания ки",
+   "nameEn": "Master Qi Spells",
+   "level": 16,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Заклинания ки"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы достигли почти полного владения своим ки. Вы получаете @UUID[Compendium.pf2e.spells-srd.Item.wTYxxYJWN348oV15], @UUID[Compendium.pf2e.spells-srd.Item.Ovvflf5aFbmBxqq8], или другое заклинание ки 8-го ранга, к которому у вас есть доступ.</p><hr /><p><strong>Особенность:</strong> Вы можете брать эту способность несколько раз, каждый раз выбирая новое заклинание.</p>"
+  },
+  {
+   "id": "4caP26xpkQajkaDp",
+   "slug": "one-millimeter-punch",
+   "name": "Миллиметровый удар",
+   "nameEn": "One-Millimeter Punch",
+   "level": 16,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Дюймовый удар"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваши удары обладают невероятной силой и контролем. Когда вы наносите урон цели, используя @UUID[Compendium.pf2e.feats-srd.Item.jaAnxfXVmUQy0IKU], то можете сосредоточить свой ки, чтобы отбросить врага. Если вы так делаете, то цель должна совершить спасбросок @Check[fortitude|against:monk]{Стойкости} против вашего КС класса.</p><hr /><p><strong>Критический успех:</strong> Цель невредима.</p><p><strong>Успех:</strong> Цель отброшена назад на 5 футов.</p><p><strong>Провал:</strong> Цель отброшена назад на 10 футов.</p><p><strong>Критический провал:</strong> Вы отбрасываете цель на 10 футов назад за каждое действие, потраченное на <em>\"Дюймовый удар\"</em>.</p>"
+  },
+  {
+   "id": "E4xubBMtj81kX5Bk",
+   "slug": "shattering-strike-monk",
+   "name": "Разрушающий удар (Монах)",
+   "nameEn": "Shattering Strike (Monk)",
+   "level": 16,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Сила вашего обдуманного удара разрушает объекты и укрепления. Сделайте безоружный @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар}. Он преодолевает сопротивления цели. Если у цели есть Твёрдость, то \"Удар\" учитывает лишь половину её величины.</p>"
+  },
+  {
+   "id": "zTulA4sVXwLRm28Z",
+   "slug": "diamond-fists",
+   "name": "Алмазные кулаки",
+   "nameEn": "Diamond Fists",
+   "level": 18,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваше тело твердеет, когда вы объединяете свои атаки, делая ваши завершающие удары более разрушительными. Ваши безоружные атаки получают признак @Trait[Forceful]{силовое} и @Trait[Deadly d10]{смертельное d10}. Все те атаки, которые уже имеют один из этих признаков, увеличивают кость урона оружия на одну ступень.</p>"
+  },
+  {
+   "id": "LLCf2xPXA7FVQT1D",
+   "slug": "effortless-reach",
+   "name": "Пассивная досягаемость",
+   "nameEn": "Effortless Reach",
+   "level": 18,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Сосредоточив силу своего ки для усиления ударов, вы вытягиваете и удлиняете свое тело способами, не поддающимися логике. Ваши безоружные атаки получают признак @Trait[Reach]{досягаемость}.</p>"
+  },
+  {
+   "id": "6GUl9WG7OKvfVQo4",
+   "slug": "grandmaster-qi-spells",
+   "name": "Грандмастерские заклинания ки",
+   "nameEn": "Grandmaster Qi Spells",
+   "level": 18,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Заклинания ки"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы открыли технику ки, доступную только тем, кто полностью овладел своим телом и духом. Вы получаете @UUID[Compendium.pf2e.spells-srd.Item.mau1Olq58ECF0ZPi], @UUID[Compendium.pf2e.spells-srd.Item.YDMOqndvYFu3OjA6], или другое заклинание ки 9-го ранга, к которому у вас есть доступ.</p><hr /><p><strong>Особенность:</strong> Вы можете брать эту способность несколько раз, каждый раз выбирая новое заклинание.</p>"
+  },
+  {
+   "id": "wIRZDXOacqWfI670",
+   "slug": "qi-center",
+   "name": "Средоточие ки",
+   "nameEn": "Qi Center",
+   "level": 18,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Заклинания ки",
+    "Мастер многих стилей"
+   ],
+   "frequency": {
+    "max": 1,
+    "per": "PT1M"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в минуту</p><hr /><p>Вы концентрируетесь на вселенной и черпаете её огромную силу. Вы сотворяете заклинание ки, использующее одиночное действие (@Glyph[Action 1]), с признаком @Trait[Stance]{стойка}, при этом не тратя Очко Фокусировки.</p>"
+  },
+  {
+   "id": "IxggfXunfldeVOsQ",
+   "slug": "swift-river",
+   "name": "Быстрая река",
+   "nameEn": "Swift River",
+   "level": 18,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Ваш ход заканчивается и у вас есть штраф состояния к Скорости или вы @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Обездвижены} или @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Замедлены}</p><hr /><p>Вы течёте, как вода, избегая всего что вас сдерживает. Завершите один штраф состояния вашей Скорости, или завершите одно действующее на вас состояние @Condition[Immobilized]{обездвижен} или @Condition[Slowed]{замедлен}.</p>"
+  },
+  {
+   "id": "62glnJI2o0KnHULB",
+   "slug": "triangle-shot",
+   "name": "Треугольный выстрел",
+   "nameEn": "Triangle Shot",
+   "level": 18,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "concentrate",
+    "fortune",
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Оглушающие удары",
+    "Стойка лучника-монаха"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы в @UUID[Compendium.pf2e.feats-srd.Item.YG2RxXE9SMfwo6wP]{Стойке лучника-монаха} и владеете луком, используемым с этой стойкой.</p><hr /><p>Вы заряжаете в лук три стрелы и выстреливаете их разом. Совершите 3 @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удара} дальнего боя требуемым оружием по одной цели, каждый, используя ваш текущий штраф множественных атак, и вы получаете дополнительный штраф −2. Для расчета штрафа множественных атак, это считается за 2 атаки, и вы объединяете урон атак с целью преодоления сопротивлений и слабостей. Преимущество вашей способности @UUID[Compendium.pf2e.feats-srd.Item.8bMmGBO6gsMfWZk3] применяется к <em>\"Треугольному выстрелу\"</em>, хоть это и не @UUID[Compendium.pf2e.actionspf2e.Item.nbfNETdpee8CVM17]. Если все 3 \"Удара\" попадают, то цель получает @Damage[3d6[persistent,bleed]].</p>"
+  },
+  {
+   "id": "TLCeFMDRXFB46sa8",
+   "slug": "deadly-strikes",
+   "name": "Смертельные удары",
+   "nameEn": "Deadly Strikes",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы отточили свое тело, чтобы атаковать со смертельным сосредоточением. Ваши безоружные атаки получают признак @Trait[Deadly d10]{смертельное d10}, или вы увеличиваете их признак @Trait[Deadly]{смертельное} до d10, если он уже был, но с меньшей костью.</p>"
+  },
+  {
+   "id": "RYUb5oxd46Yvdypz",
+   "slug": "endurance-of-the-rooted-tree",
+   "name": "Выносливость укоренённого дерева",
+   "nameEn": "Endurance of the Rooted Tree",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Единство тела"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Подобно тому, как Долина Ародена сохраняет свет и жизнь, несмотря на негостеприимное окружение, вы можете поддерживать себя независимо от окружающей среды. Вам не нужно ни есть, ни пить, ни дышать.</p><p>Кроме того, вы можете сотворять заклинание ки @UUID[Compendium.pf2e.spells-srd.Item.qJZZdYBdNaWRJFER] практически без усилий. Вы можете сотворять его как свободное действие (@Glyph[Free]), спровоцированное началом вашего хода.</p>"
+  },
+  {
+   "id": "txLcSHu6kEfmrJj1",
+   "slug": "enduring-quickness",
+   "name": "Постоянная скорость",
+   "nameEn": "Enduring Quickness",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы двигаетесь так же быстро и высоко, как сам ветер. Вы постоянно @UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{Ускорены}.</p><p>Вы можете использовать это дополнительное действие для @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Перемещения} или @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Прыжка}, или для одного из действий, нужных для @UUID[Compendium.pf2e.actionspf2e.Item.2HJ4yuEFY1Cast4h]{Прыжка в высоту} или @UUID[Compendium.pf2e.actionspf2e.Item.JUvAvruz7yRQXfz2]{Прыжка в длину}</p>"
+  },
+  {
+   "id": "07TYbc4cOQi5tduT",
+   "slug": "godbreaker",
+   "name": "Богокрушитель",
+   "nameEn": "Godbreaker",
+   "level": 20,
+   "actionType": "action",
+   "actions": 3,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Круговой бросок",
+    "Сокрушающий захват"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> У вас есть @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Схваченное} или @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Сдерживаемое} существо.</p><hr /><p>Вы овладели высшей техникой захвата, способной сломить даже самого сильного противника. Вы подбрасываете существо на 20 футов в воздух, следуя за ним мощным прыжком, а затем наносите безоружный @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар}. Если этот \"Удар\" был успешным, вы можете повторить этот процесс ещё два раза, подбрасывая врага ещё на 20 футов вверх каждым \"Ударом\". Существо сохраняет состояния @Condition[Grabbed]{схвачен} и @Condition[Restrained]{сдерживается} всё это время. Если вы промахиваетесь любым из ваших \"Ударов\", <em>\"Богокрушитель\"</em> и состояния @Condition[Grabbed]{схвачен} и @Condition[Restrained]{сдерживаем} мгновенно заканчиваются, а и вы и ваш противник @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.QnqlEgRJdEsrdM9q]{Падаете}, получая обычный урон от падения с высоты вашего прыжка.</p><p>Если все три \"Удара\" были успешными, вы мгновенно хватаете существо и обрушиваете его на землю, нанося ему урон от безоружного удара плюс урон от падения. Вы приземляетесь на ноги рядом с существом, не получая урона от падения, и существо остаётся @Condition[Grabbed]{схваченным} и @Condition[Restrained]{сдерживаемым} вами.</p>"
+  },
+  {
+   "id": "uwp7Y4LNtPbhELjS",
+   "slug": "golden-body",
+   "name": "Золотое тело",
+   "nameEn": "Golden Body",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы совершенствуете свое тело, доводя до максимальной эффективности сгибание каждой мышцы и разгибание каждого сустава. Ваши безоружные \"Удары\" приобретают признак @Trait[Deadly d12]{смертельное d12} и вы получаете быстрое исцеление 20, позволяющее вам восстановить 20 ОЗ в начале каждого хода, если у вас есть хотя бы 1 ОЗ.</p>"
+  },
+  {
+   "id": "QuRhGFEhvF7z0Pz9",
+   "slug": "immortal-techniques",
+   "name": "Бессмертные техники",
+   "nameEn": "Immortal Techniques",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Мастер многих стилей"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы переходите от техники к технике, обновляясь по мере погружения в каждый освоенный вами стиль. Первый раз за раунд, когда вы используете действие, у которого есть признаки @Trait[Monk]{монах} и @Trait[Stance]{стойка}, вы получаете 20 временных ОЗ, которые длятся до начала вашего следующего хода.</p>"
+  },
+  {
+   "id": "srWsvDDdz77yieY1",
+   "slug": "impossible-technique",
+   "name": "Невозможный приём",
+   "nameEn": "Impossible Technique",
+   "level": 20,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "fortune",
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Атака врага попадает по вам или вы проваливаете спасбросок против умения врага.</p><p><strong>Требования:</strong> Вы не носите доспех и не @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Утомлены}</p><hr /><p>Вы выполняете манёвр, вопреки возможности. Если спровоцировавший эффект был атакой врага, попавшей по вам, враг перебрасывает бросок атаки и использует наименьший результат. Если спровоцировавший эффект был вашим провалом спасброска, то вы перебрасываете спасбросок и используете наибольший результат.</p>"
+  },
+  {
+   "id": "ZhiO6FDz68VCWybl",
+   "slug": "lightning-qi",
+   "name": "Молниеносный ки",
+   "nameEn": "Lightning Qi",
+   "level": 20,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "PT10M"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в 10 минут</p><hr /><p>Ки свободно течет изнутри вас. Если вашим следующим действием будет @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{Сотворение} заклинания ки, которое требует хотя бы двух действий (@Glyph[Action 2]–@Glyph[Action 3]) для сотворения, уменьшите количества действий для его сотворения на 1 (минимум 1 действие).</p>"
+  },
+  {
+   "id": "Tj79ePSD212EZjRM",
+   "slug": "vitality-manipulating-stance",
+   "name": "Стойка манипулирования жизненностью",
+   "nameEn": "Vitality-Manipulating Stance",
+   "level": 20,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "monk",
+    "stance"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Оглушающий кулак"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы научились атаковать меридианы и точки давления, как ваш соперник Шино Хакуса. Вы получаете безоружный \"Удар\" дальнего боя \"заряд жизненности\", наносящий 1d4 урона пустотой, дистанцией 30 футов и признаками @Trait[Unarmed]{безоружное} и @Trait[Versatile]{универсальное жизненность}.</p><p>Кроме того, когда вы используете @UUID[Compendium.pf2e.feats-srd.Item.8bMmGBO6gsMfWZk3], вместо спасброска против @Condition[Stunned]{ошеломления}, вы можете выбрать, чтобы цель совершила спасбросок @Check[fortitude|against:class]{Стойкости} против вашего КС класса, со следующими результатами. Вы должны решить это до того, как цель совершит спасбросок.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.h45sUZFs5jhuQdCE]</p><hr /><p><strong>Критический успех:</strong> Цель невредима.</p><p><strong>Успех:</strong> Мышцы цели временно ослабевают. На 1 раунд цель @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Ослаблена 2} и при любой попытке совершить действие с признаком @Trait[Manipulate]{воздействие}, действие будет прервано, если цель не преуспеет в Чистой проверке с КС, равным 5 + значение @Condition[Enfeebled]{ослаблен}.</p><p><strong>Провал:</strong> Как успех, но продолжительность составляет 1 минуту.</p><p><strong>Критический провал:</strong> Как успех, но продолжительность 1 минута, @Check[flat|dc:11]{Чистая проверка} и цель получает штраф состояния −10 футов ко всем Скоростям на эту продолжительность.</p>"
+  },
+  {
+   "id": "U2yGfKU47VZYP071",
+   "slug": "wake-of-devastation",
+   "name": "След опустошения",
+   "nameEn": "Wake of Devastation",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Стойка кайдзю"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы в @UUID[Compendium.pf2e.feats-srd.Item.RwOGkOLCalt4sqz6]{Стойке кайдзю}.</p><hr /><p>Как кайдзю, вы оставляете за собой след разрушений. Ваши атаки сокрушения земли получают признак @Trait[Razing]{повреждающее}. Когда вы совершаете успешную атаку сокрушения земли, стоя на земле, она прогибается под мощью вашего удара, и все квадраты под вами становятся @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#mestnostь]{Сложной местностью}.</p><p>Если вы совершаете критически успешную атаку сокрушения земли по существу, стоящему на земле в области сложной местности, вы вбиваете это существо в землю. Оно становится @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Обездвижено}, пока не @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Вырвется} с вашим КС класса.</p>"
+  }
+ ]
+}

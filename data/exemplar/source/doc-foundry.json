@@ -1,0 +1,1424 @@
+{
+ "source": "https://roll34.bayracraft.co.in",
+ "system": "8.7.2",
+ "babele": "2.9.1",
+ "pack": "pf2e.feats-srd",
+ "className": "exemplar",
+ "fetchedAt": "2026-12-15T17:44:49.952Z",
+ "traitNames": {
+  "exemplar": "Exemplar",
+  "ikon": "Ikon",
+  "fighter": "Fighter",
+  "flourish": "Flourish",
+  "auditory": "Auditory",
+  "concentrate": "Concentrate",
+  "divine": "Divine",
+  "light": "Light",
+  "spirit": "Spirit",
+  "polymorph": "Polymorph",
+  "healing": "Healing",
+  "vitality": "Vitality",
+  "linguistic": "Linguistic",
+  "mental": "Mental",
+  "fortune": "Fortune",
+  "manipulate": "Manipulate",
+  "barbarian": "Barbarian",
+  "champion": "Champion",
+  "commander": "Commander",
+  "guardian": "Guardian",
+  "magus": "Magus",
+  "swashbuckler": "Swashbuckler",
+  "transcendence": "Transcendence",
+  "void": "Void",
+  "morph": "Morph"
+ },
+ "links": {
+  "Compendium.pf2e.actionspf2e.Item.mBqZ2IahMT9Jvo7k": "Звенящий вызов",
+  "Compendium.pf2e.actionspf2e.Item.ObFY26oKlreyVIUm": "Мимолетная дуга сквозь небо и землю",
+  "Compendium.pf2e.actionspf2e.Item.jD8RW5PdLI6snlsO": "Отметить средоточие",
+  "Compendium.pf2e.actionspf2e.Item.5VbPhxZYfagIqE1z": "Потрясать взглядом горгоны",
+  "Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg": "Застигнут врасплох",
+  "Compendium.pf2e.actionspf2e.Item.c40APnn4a7bWhtcZ": "Вызов для героев",
+  "Compendium.pf2e.actionspf2e.Item.Y9XUwC8ihxZCfndG": "Перерубить солнце",
+  "Compendium.pf2e.feats-srd.Item.O3vj6p7K49gKKVWM": "Ударим по рекам, захватим ветра",
+  "Compendium.pf2e.actionspf2e.Item.Ypwa9HIw7uXdt25D": "Сокрушить небесный столп",
+  "Compendium.pf2e.actionspf2e.Item.rU3CE5niG8vHc5x4": "Сбросить смертную кожу",
+  "Compendium.pf2e.actionspf2e.Item.TIIM35m8aDUEU4gF": "Разгадать будущее",
+  "Compendium.pf2e.actionspf2e.Item.exuTl8tvVlewxVGJ": "Пробраться в мир мёртвых",
+  "Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60": "Ничком",
+  "Compendium.pf2e.spells-srd.Item.Y3G6Y6EDgCY0s3fq": "Водный поток",
+  "Compendium.pf2e.spells-srd.Item.zfn5RqAdF63neqpP": "Управление водой",
+  "Compendium.pf2e.spells-srd.Item.xxWhyl81w3ckslAU": "Воющая метель",
+  "Compendium.pf2e.spells-srd.Item.O7ZEqWjwdKyo2CUv": "Извержение вулкана",
+  "Compendium.pf2e.spells-srd.Item.wi405lBjPcbF1DeR": "Суровые ветры",
+  "Compendium.pf2e.actionspf2e.Item.SjmKHgI7a5Z9JzBx": "Открыть силой",
+  "Compendium.pf2e.actionspf2e.Item.8r9ePG6BnrnO6YE1": "Только ты и я",
+  "Compendium.pf2e.feats-srd.Item.HJYQlmGTdtyGWr6a": "Мощный прыжок",
+  "Compendium.pf2e.feats-srd.Item.ZBhvJ9O8MvBFAlhq": "Быстрый прыжок",
+  "Compendium.pf2e.actionspf2e.Item.XFdTDDAPO7U0r4Et": "Оборвать четыре стрекозиных крыла",
+  "Compendium.pf2e.actionspf2e.Item.CJnA1wEg2kA5BXfe": "Тяжесть короны",
+  "Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs": "Исцеление",
+  "Compendium.pf2e.spells-srd.Item.wdA52JJnsuQWeyqz": "Нанесение ран",
+  "Compendium.pf2e.actionspf2e.Item.cfQb0mBbyrjhyGf5": "Посадить тридцать колючек",
+  "Compendium.pf2e.classfeatures.Item.ktgzHtKoeUZ5H8KA": "Теневые ножны",
+  "Compendium.pf2e.feats-srd.Item.pJaJUmTrQkXW2s9G": "Парные звезды",
+  "Compendium.pf2e.actionspf2e.Item.I08t3hnpMZSRX5Ug": "Воссоединиться в полете",
+  "Compendium.pf2e.actionspf2e.Item.JtEzSceixS0WA8wn": "Небеса проливают дождь",
+  "Compendium.pf2e.actionspf2e.Item.cGCQkCz14sF238gE": "Запутывающая загадка",
+  "Compendium.pf2e.actionspf2e.Item.mbOa48mQCqj86lVw": "Кольцо змей",
+  "Compendium.pf2e.actionspf2e.Item.Y6ee2ZvIE2fzzvAY": "Ослепление иглы",
+  "Compendium.pf2e.spells-srd.Item.wzctak6BxOW8xvFV": "Увеличение",
+  "Compendium.pf2e.actionspf2e.Item.tHHpBREXDaafK3TF": "Спазм берсерка",
+  "Compendium.pf2e.actionspf2e.Item.ZhVJ7EUTJngrIO2Z": "Выжигание времени",
+  "Compendium.pf2e.feat-effects.Item.UNq3f2ALPG1b67ar": "Эффект: Рыба с краю водопада",
+  "Compendium.pf2e.actionspf2e.Item.9cGJBXSJW6EpgibP": "Перенос имманентности",
+  "Compendium.pf2e.actionspf2e.Item.cS9nfDRGD83bNU1p": "Лететь",
+  "Compendium.pf2e.actionspf2e.Item.MrTULCUsE9naPxXg": "Гонка по небу",
+  "Compendium.pf2e.actionspf2e.Item.ZL5o9c4jV5fRwTGR": "Вырваться на свободу",
+  "Compendium.pf2e.actionspf2e.Item.vZwa0PZLQvm3X5ME": "Испить моих врагов",
+  "Compendium.pf2e.actionspf2e.Item.jTfJzj1yfmPLsxmj": "Пленительное очарование",
+  "Compendium.pf2e.actionspf2e.Item.V4HToYPQlkw8AW50": "Объятия судьбы",
+  "Compendium.pf2e.actionspf2e.Item.kAwE9YqU6GH1cD7W": "Бесконечное мгновение",
+  "Compendium.pf2e.actionspf2e.Item.6xWX8Ey5ShAyj1HO": "Удар текучего духа",
+  "Compendium.pf2e.actionspf2e.Item.K3hd3w20M707t6Iq": "Дикий замах",
+  "Compendium.pf2e.actionspf2e.Item.PdEJEiPUP0FDaBki": "Накормить массы",
+  "Compendium.pf2e.actionspf2e.Item.IBEbFlMmDbGsrN4G": "Поднять стены",
+  "Compendium.pf2e.actionspf2e.Item.24k7qCV8S95yYK3y": "Пожинать поле",
+  "Compendium.pf2e.actionspf2e.Item.oaJeGdGPmHiNT5mP": "Бей, дыши, раздирай",
+  "Compendium.pf2e.actionspf2e.Item.NdMSHDtV9G7MbdP2": "Выжить в диких землях",
+  "Compendium.pf2e.feats-srd.Item.I0BhPWqYf1bbzEYg": "Несгибаемый",
+  "Compendium.pf2e.actionspf2e.Item.JdpUaQeNwoVr2VHL": "Один лишь этот шрам",
+  "Compendium.pf2e.feat-effects.Item.je3lgJso1WmyC81w": "Эффект: Оружие теневых ножен",
+  "Compendium.pf2e.actionspf2e.Item.egXlMyYLBthoQSgh": "Скрытый клинок лжеца",
+  "Compendium.pf2e.actionspf2e.Item.Cu7P7NB3XH67mi1N": "Разбиться о меня",
+  "Compendium.pf2e.actionspf2e.Item.ukt9Dr4qmj9pUQII": "Нести бремя союзников",
+  "Compendium.pf2e.actionspf2e.Item.tzuYnmYCvA3zrj6w": "Разящая великанов комета",
+  "Compendium.pf2e.actionspf2e.Item.AZt0m0EHRmtDCd5s": "Марафонский рывок",
+  "Compendium.pf2e.actionspf2e.Item.Ei4T4aQx0a5EdBhm": "Разлом гор",
+  "Compendium.pf2e.actionspf2e.Item.cCCOjU9ihfrn0spp": "Расщепить стрелу стрелой",
+  "Compendium.pf2e.actionspf2e.Item.IEBBHnI7wWRt44KG": "Один миг до славы",
+  "Compendium.pf2e.feats-srd.Item.9rHQn9Hn8JhY2e4V": "Энергичная искра",
+  "Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9": "Вырваться",
+  "Compendium.pf2e.feat-effects.Item.FL24cTM3EDqWLgHA": "Эффект: Танцор сезонов",
+  "Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1": "При смерти",
+  "Compendium.pf2e.feat-effects.Item.NuCwsyydiaBQpwiL": "Эффект: Целитель мира",
+  "Compendium.pf2e.feat-effects.Item.2JnREGOAqZCZPfdK": "Эффект: Гордый",
+  "Compendium.pf2e.actionspf2e.Item.ijZ0DDFpMkWqaShd": "Ловкость рук",
+  "Compendium.pf2e.actionspf2e.Item.RDXXE7wMrSPCLv5k": "Украсть",
+  "Compendium.pf2e.feat-effects.Item.nP3k4N52NzrR3KKf": "Эффект: Чей крик гром"
+ },
+ "rolls": {
+  "@Damage[5d10[vitality]|options:area-damage]": "5d10 урона жизненностью",
+  "@Damage[5d10[void]|options:area-damage]": "5d10 урона пустотой",
+  "@Damage[5[persistent,vitality]]": "5 продолжительного урона жизненностью",
+  "@Damage[5[persistent,void]]": "5 продолжительного урона пустотой",
+  "@Damage[5d8[vitality,healing]]": "5d8 ОЗ",
+  "@Check[will|against:class]": "СпасбросокВоли",
+  "@Damage[1d6[void]]": "1d6 урона пустотой",
+  "@Damage[1d6[electricity]]": "1d6 урона электричеством"
+ },
+ "features": {
+  "Divine Spark and Ikons": {
+   "id": "GtxSH6TudkQoKToW",
+   "pack": "pf2e.classfeatures",
+   "name": "Искра божественности и ипостаси",
+   "description": "<p>В вашей душе есть крошечная искра божественной силы, не принадлежащая к божеству, а являющейся тем, на что вы сами претендуете. Вы можете направлять эту божественную силу с помощью особых предметов, известных как ипостаси. Ипостаси — это предметы или телесные особенности, неразрывно связанные с вами — священные сосуды, выкованные из вашей божественности и способные проводить ее силу.</p><p>Вложив свою искру божественности в одну из ипостасей, вы наделяете его способность совершать деяния, непосильные смертным. Каждая ипостась обладает как пассивным эффектом имманентности, так и активным эффектом трансцендентности. Оба эти эффекта требуют, чтобы в ипостаси находилась ваша искра божественности. Вы можете поместить свою искру в ипостась, используя действие @UUID[Compendium.pf2e.actionspf2e.Item.9cGJBXSJW6EpgibP].</p><h3>Трансцендентность искры</h3><p>Пока ваша искра обитает в ипостаси, вы получаете эффект имманентности ипостаси. Однако вы также можете высечь <em>\"Трансцендентность искры\"</em> в могущественном деянии, направляя свою божественность через ипостась — хотя, когда вы используете <em>\"Трансцендентность искры\"</em>, сила этого действия временно изгоняет вашу искру божественности из ипостаси. Действие трансцендентности каждой ипостаси отображается в его блоке статистики с признаком @Trait[Transcendence]{трансцендентность}.</p><h3>Расширение имманентности и трансцендентности</h3><p>Каждая ипостась обладает одной способностью имманентности и одной способностью трансцендентности при получении, но вы можете наделить свои ипостаси дополнительными способностями с помощью высокоуровневых особенностей и способностей героя. Эти способности имеют признак @Trait[Ikon]{ипостась}.</p><h2>Ипостаси</h2><p>Как герой вы выбираете три ипостаси на первом уровне. Как правило, вы хотите, чтобы хотя бы одна из ваших ипостасей была оружием. Ипостаси тела подчеркивают физическую особенность вашего тела, поэтому их нельзя украсть, обезоружить, развеять или отнять иным способом. Носимые ипостаси и ипостаси оружия связаны с предметами силы. Выбрав один из них, вы получаете на свой выбор немагический предмет 0 уровня, соответствующий его назначению. Провидение гарантирует, что вы столкнетесь с этими предметами; возможно, путешествуя по тропе, вы обнаружите копье в дереве, которое можете выбить только вы, или проснетесь со сверкающим поясом, который вы видели во сне.</p><p>Ваши ипостаси могут быть испещрены рунами, улучшены или иным образом модифицированы, как обычно для предметов такого типа. На ипостасях тела или носимых ипостасях могут быть выгравированы руны, которые могут применяться к вашим безоружным атакам, как если бы это были <em>повязки могучих ударов</em>, хотя только одна из ваших ипостасей может иметь эти руны, и ни одна ипостась не может иметь как эти руны, так и руны доспехов или оружия.</p><p>Если вы приобретаете новый предмет, к которому можно применить ипостась, вы можете переключить свою ипостась на новый предмет, проведя с ним 1 день отдыха, пока вы насыщаете предмет своей божественной энергией. Вы можете использовать этот процесс, чтобы превратить существующий магический предмет, например <em>плащ иллюзий</em> или <em>обжигающий клинок</em> в свою ипостась. Если предмет ещё не был сакральным, он становится таким на время, пока является вашей ипостасью, при этом с предмета снимается признак @Trait[Arcane]{арканный}, @Trait[Occult]{оккультный}, @Trait[Primal]{природный} или @Trait[Magical]{магический}, и он приобретает признак @Trait[Divine]{сакральный}. Артефакты, разумные предметы и другие подобные могущественные объекты могут сопротивляться вашим попыткам связать их с вашей божественностью с непредсказуемыми результатами, определяемыми Мастером.</p>"
+  },
+  "Humble Strikes": {
+   "id": "tmTlnyVxo6zPqJvh",
+   "pack": "pf2e.classfeatures",
+   "name": "Смиренные удары",
+   "description": "<p>Даже самое непритязательное оружие может совершать великие дела. Если вы владеете простым оружием, увеличьте размер кости урона на один шаг.</p>"
+  },
+  "Root Epithet": {
+   "id": "Mlane2mQ7gCFQrfw",
+   "pack": "pf2e.classfeatures",
+   "name": "Основной эпитет",
+   "description": "<p>По мере того, как разворачивается ваша история, ваша личность и поступки начинают формировать потенциал вашей искры божественности. Вы становитесь обладателем эпитета — слова или фразы, которая, кажется, навсегда запомнилась тем, кто описывает вас. Эпитеты наделяют вас дополнительными способностями, особенно когда ваша искра божественности выходит на поверхность.</p><p>Сначала вы получаете основной эпитет, описывающий один из аспектов вашей личности. Это даёт вам навык, а также особый эффект, возникающий когда вы высекаете <em>\"Трансцендентность искры\"</em>. Если вы уже обучены полученному навыку, вы становитесь обучены другому навыку по вашему выбору, как обычно. Эффект, возникающий после <em>\"Трансцендентности искры\"</em> происходит сразу после того, как действие трансцендентности полностью завершено.</p>"
+  },
+  "Dominion Epithet": {
+   "id": "yQY2griL1Sykw25V",
+   "pack": "pf2e.classfeatures",
+   "name": "Эпитет господства",
+   "description": "<p>Ваша божественность выросла в силе вместе с вашими деяниями, что позволило вам начать претендовать на господство над аспектами творения. Выберите один из следующих эпитетов. Каждый из них даёт эффект критической специализации, который вы можете использовать вместо других доступных вам, а также способность, которую вы можете использовать с \"Трансцендентностью искры\". Вы можете использовтаь не более одной способности эпитета каждый раз, когда высекаете \"Трансцендентность искры\". Некоторые эпитеты дают дополнительные преимущества, например способности.</p>"
+  },
+  "Sovereignty Epithet": {
+   "id": "8AdMvVrcx40iaMwT",
+   "pack": "pf2e.classfeatures",
+   "name": "Эпитет суверенитета",
+   "description": "<p>После того как вы совершили множество героических поступков, ваша искра божественности разгорелась настолько ярко, что теперь освещает ваше наследие. Выберите один из следующих эпитетов, наделяющий вас способностью, которую вы можете использовать во время \"Трансцендентности искры\". Вы можете использовать не более одной способности эпитета каждый раз, когда высекаете \"Трансцендентность искры\".</p>"
+  },
+  "Spirit Striking": {
+   "id": "cAuV9xgPTwZ26Nj0",
+   "pack": "pf2e.classfeatures",
+   "name": "Духовные удары",
+   "description": "<p>Ваша божественная сила не может быть сдержана и вырывается наружу в виде вспышек и искр, когда вы творите насилие. Вы наносите дополнительные 2 духовного урона оружием и безоружными атаками, экспертом обращения с которыми вы являетесь. Этот урон увеличивается до 3 для ранга мастера, и до 4 для ранга легенды.</p>"
+  },
+  "Unassailable Soul": {
+   "id": "ScUPQN2FDfr9shQj",
+   "pack": "pf2e.classfeatures",
+   "name": "Неприступная душа",
+   "description": "<p>Твердое знание (или глупая гордость) о себе и своих способностях укрепляет ваш разум против сомнений и вторжений. Ваше мастерство спасбросков Воли улучшается до мастера. Когда при спасброске Воли вы получаете успех, результат считается критическим успехом.</p>"
+  },
+  "Divine Premonition": {
+   "id": "e2MJdkZQorNwhbGn",
+   "pack": "pf2e.classfeatures",
+   "name": "Божественное предчувствие",
+   "description": "<p>Ощущение потока судьбы позволяет вам реагировать на опасность со сверхъестественной быстротой. Ваше мастерство спасбросков Рефлекса улучшается до эксперта.</p>"
+  },
+  "Mortality Reforged": {
+   "id": "A8rAsfXHpO8lWe2r",
+   "pack": "pf2e.classfeatures",
+   "name": "Усиление смертности",
+   "description": "<p>Внутренний огонь выжег хрупкость вашего смертного тела. Ваше мастерство спасбросков Стойкости улучшается до мастера. Когда при спасброске Стойкости вы получаете успех, результат считается критическим успехом.</p>"
+  },
+  "Deific Mastery": {
+   "id": "2CtYJJjesShbkyOv",
+   "pack": "pf2e.classfeatures",
+   "name": "Божественное мастерство",
+   "description": "<p>Вы достигли полного мастерства над своей искрой божественности, и ее сила течет через ваше тело и ипостаси. Ваше мастерство КС класса героя улучшается до мастера.</p>"
+  }
+ },
+ "options": {
+  "Bands Of Imprisonment": {
+   "id": "N1hWQx0IuKWjZ2dn",
+   "pack": "pf2e.classfeatures",
+   "name": "Полосы заключения",
+   "description": "<p><strong>Использование:</strong> носимые браслеты или венец (часто в качестве головной повязки)</p><hr /><p>Эти утяжеленные пояса не усиливают вашу силу — скорее, они сдерживают её в узде, оттачивая дисциплину.</p><p><strong>Имманентность:</strong> Полосы заключения затягиваются, сохраняя остроту ума. Вы получаете бонус состояния +1 к спасброскам Воли и сопротивление ментальному урону, равное половине вашего уровня.</p><p><strong>Трансцендентность—</strong>@UUID[Compendium.pf2e.actionspf2e.Item.ZL5o9c4jV5fRwTGR] @Glyph[Action 2] (@Trait[Transcendence]{трансцендентность})</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.ZL5o9c4jV5fRwTGR inline]</p>"
+  },
+  "Barrow's Edge": {
+   "id": "LfgeEJgJdA8WAKV8",
+   "pack": "pf2e.classfeatures",
+   "name": "Могильное лезвие",
+   "description": "<p><strong>Использование:</strong> оружие ближнего боя, наносящее колющий или рубящий урон</p><hr /><p>Этот клинок тихонько бряцает в ножнах, словно желая, чтобы его вынули и он мог поглотить насилие.</p><p><strong>Имманентность:</strong> Могильное лезвие наносит дополнительную 1 духовного урона за кость урона оружием. Если у существа менее половины ОЗ, оружие наносит дополнительные 3 духовного урона за кость урона оружием. Если в досягаемости оружия находится враг, чьи ОЗ ниже половины от максимума, могильное лезвие начинает дрожать сильнее, давая вам понять, что враг находится на грани смерти.</p><p><strong>Трансцендентность—</strong>@UUID[Compendium.pf2e.actionspf2e.Item.vZwa0PZLQvm3X5ME] @Glyph[Action 1] (@Trait[Healing]{исцеление}, @Trait[Vitality]{жизненность}, @Trait[Transcendence]{трансцендентность})</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.vZwa0PZLQvm3X5ME inline]</p>"
+  },
+  "Eye-Catching Spot": {
+   "id": "Em5gwwyVHql9cSW2",
+   "pack": "pf2e.classfeatures",
+   "name": "Привлекательное место",
+   "description": "<p><strong>Использование:</strong> нанесено на лицо</p><hr /><p>Привлекательное пятно под глазом или теплая, как солнце улыбка, отвлекают врагов и покоряют сердца.</p><p><strong>Имманентность:</strong> (@Trait[Mental]{ментальный}, @Trait[Visual]{визуальный}) Ваша красота становится сверхъестественно усиленной, отвлекая врагов и накладывая штраф обстоятельства −1 к броскам атаки ближнего боя против вас.</p><p><strong>Трансцендентность—</strong>@UUID[Compendium.pf2e.actionspf2e.Item.jTfJzj1yfmPLsxmj] @Glyph[Action 2] (@Trait[Visual]{визуальный}, @Trait[Concentrate]{концентрация}, @Trait[Mental]{ментальный}, @Trait[Transcendence]{трансцендентность}, @Trait[Emotion]{эмоция})</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.jTfJzj1yfmPLsxmj inline]</p>"
+  },
+  "Fetching Bangles": {
+   "id": "xrJ4nGGgejUPf16q",
+   "pack": "pf2e.classfeatures",
+   "name": "Изысканные браслеты",
+   "description": "<p><strong>Использование:</strong> носимые браслеты</p><hr /><p>Эти прекрасные браслеты сверкают и переливаются, отражая ваш собственный невероятный магнетизм</p><p><strong>Имманентность:</strong> (@Trait[Aura]{аура}, @Trait[Mental]{ментальный}) Другим трудно оставлять ваше пленительное присутствие. Аура окружает вас в @Template[type:emanation|distance:10]{10-футовой эманации}. Враг в ауре, пытающийся отойти от вас, должен преуспеть в спасброске @Check[will|against:class]{Воли} против вашего КС класса или его действие будет прервано.</p><p><strong>Трансцендентность—</strong>@UUID[Compendium.pf2e.actionspf2e.Item.V4HToYPQlkw8AW50] @Glyph[Action 1] (@Trait[Spirit]{дух}, @Trait[Mental]{ментальный}, @Trait[Transcendence]{трансцендентность})</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.V4HToYPQlkw8AW50 inline]</p>"
+  },
+  "Gaze Sharp As Steel": {
+   "id": "hfn5w8ZuI22vfimn",
+   "pack": "pf2e.classfeatures",
+   "name": "Взгляд, острый как сталь",
+   "description": "<p><strong>Использование:</strong> нанесено на глаза</p><hr /><p>Ваши глаза сверкают почти осязаемой остротой, позволяя заметить мельчайшую ласточку на горизонте или самую быструю стрелу в полёте.</p><p><strong>Имманентность:</strong> Ваше зрение обостряется и позволяет вам почувствовать атаку противника почти сразу же после её начала, давая вам бонус состояния +1 к проверкам Восприятия и бонус состояния +2 к вашему КБ против атак дальнего боя.</p><p><strong>Трансцендентность—</strong>@UUID[Compendium.pf2e.actionspf2e.Item.kAwE9YqU6GH1cD7W] @Glyph[Action 1] (@Trait[Concentrate]{концентрация}, @Trait[Prediction]{предсказание}, @Trait[Transcendence]{трансцендентность})</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.kAwE9YqU6GH1cD7W inline]</p>"
+  },
+  "Gleaming Blade": {
+   "id": "o8Q7wWx2oKvKMi1s",
+   "pack": "pf2e.classfeatures",
+   "name": "Сверкающий клинок",
+   "description": "<p><strong>Использование:</strong> оружие из группы \"меч\" или \"нож\", или безоружная атака ближнего боя, наносящая рубящий урон</p><hr /><p>Этот клинок сверкает своей остротой, что кажется, разрезает сам воздух перед собой.</p><p><strong>Имманентность:</strong> \"Удары\" сверкающим клинком наносят дополнительные 2 духовного урона за кость урона оружия.</p><p><strong>Трансцендентность—</strong>@UUID[Compendium.pf2e.actionspf2e.Item.6xWX8Ey5ShAyj1HO] @Glyph[Action 2] (@Trait[Spirit]{дух}, @Trait[Transcendence]{трансцендентность})</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.6xWX8Ey5ShAyj1HO inline]</p>"
+  },
+  "Hands Of The Wildling": {
+   "id": "MhM6u4Stl0jV6CF2",
+   "pack": "pf2e.classfeatures",
+   "name": "Руки одичалого",
+   "description": "<p><strong>Использование:</strong> оружие ближнего боя с признаком @Trait[Free hand]{свободная рука} или безоружный \"Удар\" ближнего боя</p><hr /><p>Татуированные кулаки, дикие когти или даже мощные перчатки — вы размахиваете каждым из них с яростью лесного зверя.</p><p><strong>Имманентность:</strong> \"Удары\" руками одичалого наносят дополнительные 1 духовного урона брызгами за кость урона оружия. Вы невосприимчивы к этому урону брызгами.</p><p><strong>Трансцендентность—</strong>@UUID[Compendium.pf2e.actionspf2e.Item.K3hd3w20M707t6Iq] @Glyph[Action 2] (@Trait[Spirit]{дух}, @Trait[Transcendence]{трансцендентность})</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.K3hd3w20M707t6Iq inline]</p>"
+  },
+  "Horn Of Plenty": {
+   "id": "gjZXHLjezR0mkMnc",
+   "pack": "pf2e.classfeatures",
+   "name": "Рог изобилия",
+   "description": "<p><strong>Использование:</strong> кошелек, сумка или аналогичный контейнер на 1 Массу, который можно носить на теле</p><hr /><p>Будь то сумка, тыква, кошелек, рог или подобный сосуд для пищи, эта ипостась напоминает об урожае и очаге. Открыть сосуд можно только с помощью умений имманентности и трансцендентности ипостаси. Каждый день во время ежедневных приготовлений ипостась производит один временный @UUID[Compendium.pf2e.equipment-srd.Item.hDLbR56Id2OtU318]{Эликсир жизни}. Вы можете выбрать, чтобы он изготовил другой эликсир или зелье, формула которого вам известна. Уровень любого эликсира или зелья, созданного рогом, должен не превышать ваш уровень. Количество эликсиров, создаваемых рогом, увеличивается до двух на 8-м уровне и до трёх на 16-м уровне, и вы можете выбрать каждый предмет отдельно. Эти временные предметы исчезают когда вы в следующий раз совершаете ежедневные приготовления, и все оставшиеся эффекты временных предметов завершаются. Временный эликсир или зелье не имеют ценности.</p><p><strong>Имманентность:</strong> Рог изобилия мерцает, открывая доступ к хранящимся внутри расходуемым предметам. Вы можете \"Взаимодействовать\", чтобы вытащить расходуемый предмет и выпить его за одно действие, пока ваша искра божественности покоится в роге. Другие существа не могут получить доступ к содержимому, если вы им этого не позволите.</p><p><strong>Трансцендентность—</strong>@UUID[Compendium.pf2e.actionspf2e.Item.PdEJEiPUP0FDaBki] @Glyph[Action 1] (@Trait[Transcendence]{трансцендентность})</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.PdEJEiPUP0FDaBki inline]</p>"
+  },
+  "Mirrored Aegis": {
+   "id": "lJAQPRT2t8IABR4v",
+   "pack": "pf2e.classfeatures",
+   "name": "Зеркальная эгида",
+   "description": "<p><strong>Использование:</strong> любой щит</p><hr /><p>Этот щит отполирован так ярко, что может отражать даже духовные и бесплотные атаки.</p><p><strong>Имманентность:</strong> (@Trait[Aura]{аура}) Зеркальная эгида излучает ауру в @Template[type:emanation|distance:15]{15-футовой эманации}, защищая вас и ваших союзников от вреда, давая бонус состояния +1 к КБ. Если зеркальная эгида хранит вашу искру божественности в течение 10 непрерывных минут, она восстанавливается до своих полных ОЗ.</p><p><strong>Трансцендентность—</strong>@UUID[Compendium.pf2e.actionspf2e.Item.IBEbFlMmDbGsrN4G] @Glyph[Action 1] (@Trait[Force]{сила}, @Trait[Transcendence]{трансцендентность})</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.IBEbFlMmDbGsrN4G inline]</p>"
+  },
+  "Mortal Harvest": {
+   "id": "HhDQOylStcEVZCNg",
+   "pack": "pf2e.classfeatures",
+   "name": "Смертная жатва",
+   "description": "<p><strong>Использование:</strong> серп или любое оружие из группы \"топор\", \"цеп\" или \"древковое\"</p><hr /><p>Это оружие, когда-то использовавшееся для рубки деревьев или сбора посевов, теперь жнёт жизни.</p><p><strong>Имманентность:</strong> \"Удары\" смертной жатвы наносят 1 продолжительного духовного урона за кость урона оружия.</p><p><strong>Трансцендентность—</strong>@UUID[Compendium.pf2e.actionspf2e.Item.24k7qCV8S95yYK3y] @Glyph[Action 1] (@Trait[Transcendence]{трансцендентность})</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.24k7qCV8S95yYK3y inline]</p>"
+  },
+  "Noble Branch": {
+   "id": "ndSCXO9Dg57fmZIY",
+   "pack": "pf2e.classfeatures",
+   "name": "Благородная ветвь",
+   "description": "<p><strong>Использование:</strong> посох, посох бо, боевая палка, хакхара или любое оружие из группы \"копьё\" или \"древковое\"</p><hr /><p>Это скромное оружие, похожее на палку, отличается элегантной простотой, обеспечивая вам надёжные удары, а не броские маневры.</p><p><strong>Имманентность:</strong> \"Удары\" благородной ветвью наносят дополнительные 2 духовного урона за кость урона оружия.</p><p><strong>Трансцендентность—</strong>@UUID[Compendium.pf2e.actionspf2e.Item.oaJeGdGPmHiNT5mP] @Glyph[Action 1] (@Trait[Spirit]{дух}, @Trait[Transcendence]{трансцендентность})</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.oaJeGdGPmHiNT5mP inline]</p>"
+  },
+  "Pelt Of The Beast": {
+   "id": "Wy6vSjm588txUFFv",
+   "pack": "pf2e.classfeatures",
+   "name": "Шкура зверя",
+   "description": "<p><strong>Использование:</strong> носимый плащ или пояс</p><hr /><p>Эта звериная шкура, надетая на плечи или пояс — всё, что вам нужно, чтобы выжить даже в самых суровых стихиях. Когда вы совершаете ежедневные приготовления, выберите холод, электричество, огонь, яд или звук. Шкура настраивается на этот тип урона.</p><p><strong>Имманентность:</strong> Вы получаете сопротивление, равное половине вашего уровня, к тому типу урона, на который настроена шкура. Кроме того, эффекты холода и жары окружающей среды становятся на одну ступень слабее.</p><p><strong>Трансцендентность—</strong>@UUID[Compendium.pf2e.actionspf2e.Item.NdMSHDtV9G7MbdP2] @Glyph[Action 1] (@Trait[Aura]{аура}, @Trait[Manipulate]{воздействие}, @Trait[Transcendence]{трансцендентность})</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.NdMSHDtV9G7MbdP2 inline]</p>"
+  },
+  "Scar Of The Survivor": {
+   "id": "9mYcuun58wYNL1Ci",
+   "pack": "pf2e.classfeatures",
+   "name": "Шрам выжившего",
+   "description": "<p><strong>Использование:</strong> нанесено на кожу</p><hr /><p>Шрам на вашем теле напоминает о том, как кто-то пытался прервать вашу историю и потерпел неудачу — свидетельство вашей стойкости и мужества.</p><p><strong>Имманентность:</strong> Божественная энергия распространяется от вашего шрама наружу, укрепляя вашу плоть. Вы получаете преимущества общей способности @UUID[Compendium.pf2e.feats-srd.Item.I0BhPWqYf1bbzEYg] и бонус состояния +1 к спасброскам Стойкости.</p><p><strong>Трансцендентность—</strong>@UUID[Compendium.pf2e.actionspf2e.Item.JdpUaQeNwoVr2VHL] @Glyph[Action 1] (@Trait[Vitality]{жизненность}, @Trait[Healing]{исцеление}, @Trait[Concentrate]{концентрация}, @Trait[Transcendence]{трансцендентность})</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.JdpUaQeNwoVr2VHL inline]</p>"
+  },
+  "Shadow Sheath": {
+   "id": "ktgzHtKoeUZ5H8KA",
+   "pack": "pf2e.classfeatures",
+   "name": "Теневые ножны",
+   "description": "<p><strong>Использование:</strong> кобура или ножны, предназначенные для одноручного метательного оружия с лёгкой Массой или менее</p><hr /><p>С бесконечным набором дротиков, метательных ножей или аналогичного оружия вам никогда не придётся беспокоиться о том, что вы безоружны. Вы можете потратить 1 минуту, чтобы разместить в ножнах оружие, отвечающее требованиям использования теневых ножен, спрятанных где-то на вас.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.je3lgJso1WmyC81w]</p><p>Пока теневые ножны при вас, вы можете \"Взаимодействовать\", чтобы вытащить из ножен точную копию оружия. Эти копии сохраняют руны и способности спрятанного в ножнах оружия, но если вы используете какие-либо способности с ограниченным применением (например талисманы или Активации с ограниченной частотой), они засчитываются в счёт оригинального оружия. Копия исчезает вскоре после того, как покидает вашу руку (или используется для метательного \"Удара\").</p><p><strong>Имманентность:</strong> Вы можете \"Взаимодействовать\", чтобы вытащить оружие из теневых ножен свободным действием (@Glyph[Free]). Ваши \"Удары\" вытащенным из теневых ножен оружием наносят дополнительные 2 духовного урона за кость урона оружия или 3 за кость урона оружия, если цель была @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнута врасплох}.</p><p><strong>Трансцендентность—</strong> @UUID[Compendium.pf2e.actionspf2e.Item.egXlMyYLBthoQSgh] @Glyph[Action 1] (@Trait[Spirit]{дух}, @Trait[Transcendence]{трансцендентность})</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.egXlMyYLBthoQSgh inline]</p>"
+  },
+  "Skin Hard As Horn": {
+   "id": "GyvVXuL0fDaNsa93",
+   "pack": "pf2e.classfeatures",
+   "name": "Кожа твёрдая как рог",
+   "description": "<p><strong>Использование:</strong> нанесено на кожу</p><hr /><p>Закалённая в духе, ваша кожа подобна доспехам, хотя одно место на вашем теле остается незащищенным, что является проклятием и вызовом в вашей легенде. Во время ежедневных приготовлений вы можете слегка ударить по своей коже предметом, наносящим дробящий, рубящий или колющий урон, чтобы приучить кожу к этому типу урона, настроив ипостась на этот тип урона.</p><p><strong>Имманентность:</strong> Когда в вашей коже находится искра божественности, вы получаете сопротивление настроенному типу урона, равное половине вашего уровня. Это сопротивление не действует против критических попаданий, успешно находящих ваше незащищенное место.</p><p><strong>Трансцендентность—</strong>@UUID[Compendium.pf2e.actionspf2e.Item.Cu7P7NB3XH67mi1N] @Glyph[Action 1] (@Trait[Transcendence]{трансцендентность})</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.Cu7P7NB3XH67mi1N inline]</p>"
+  },
+  "Skybearer's Belt": {
+   "id": "iecFmUwSrytQNwoE",
+   "pack": "pf2e.classfeatures",
+   "name": "Пояс держателя небосвода",
+   "description": "<p><strong>Использование:</strong> носимый пояс</p><hr /><p>Этот пояс обхватывает вашу талию, увеличивая вашу силу до такой степени, что вам кажется, будто вы можете нести само небо.</p><p><strong>Имманентность:</strong> Непостижимая сила льется потоком. Вы можете совершить @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Захват}, @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Опрокидывание}, @UUID[Compendium.pf2e.actionspf2e.Item.Dt6B1slsBy8ipJu9]{Разоружение} или @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Толчок} существ вплоть до двух размеров больше вашего и получаете бонус обстоятельства +1 к этим проверкам и спасброскам, чтобы противостоять этим действиям.</p><p><strong>Трансцендентность—</strong> @UUID[Compendium.pf2e.actionspf2e.Item.ukt9Dr4qmj9pUQII] @Glyph[Action 2] (@Trait[Transcendence]{трансцендентность})</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.ukt9Dr4qmj9pUQII inline]</p>"
+  },
+  "Starshot": {
+   "id": "LC8i3ZJjhhKEHSLI",
+   "pack": "pf2e.classfeatures",
+   "name": "Звёздный выстрел",
+   "description": "<p><strong>Использование:</strong> оружие дальнего боя</p><hr /><p>Возможно, только вы способны натянуть этот лук или надавить на спусковой крючок, в любом случае, выстрелы ипостаси наполнены взрывной силой и поражают, как падающие звёзды.</p><p><strong>Имманентность:</strong> \"Удары\" звёздным выстрелом наносят дополнительные 1 духовного урона @Trait[Splash]{брызгами} за кость урона оружия.</p><p><strong>Трансцендентность—</strong>@UUID[Compendium.pf2e.actionspf2e.Item.tzuYnmYCvA3zrj6w] @Glyph[Action 2] (@Trait[Spirit]{дух}, @Trait[Transcendence]{трансцендентность})</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.tzuYnmYCvA3zrj6w inline]</p>"
+  },
+  "Thousand-League Sandals": {
+   "id": "6dtTNqL4SdPFKOrh",
+   "pack": "pf2e.classfeatures",
+   "name": "Сандалии тысячи лиг",
+   "description": "<p><strong>Использование:</strong> носимая обувь</p><hr /><p>Потёртые, но надёжные, ваши сандалии пронесли вас так далеко, и они пронесут вас ещё гораздо дальше.</p><p><strong>Имманентность:</strong> Ваши сандалии облегчают вам путь, давая бонус состояния +10 футов к вашей Скорости.</p><p><strong>Трансцендентность—</strong>@UUID[Compendium.pf2e.actionspf2e.Item.AZt0m0EHRmtDCd5s] @Glyph[Action 1] (@Trait[Transcendence]{трансцендентность})</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.AZt0m0EHRmtDCd5s inline]</p>"
+  },
+  "Titan's Breaker": {
+   "id": "jpS7wcMnBXK1rS4J",
+   "pack": "pf2e.classfeatures",
+   "name": "Крушитель титанов",
+   "description": "<p><strong>Использование:</strong> любое оружие ближнего боя из группы \"дубинка\", \"молот\" или \"топор\", или любой безоружный \"Удар\" ближнего боя, наносящий дробящий урон</p><hr /><p>Вы владеете оружием, удары которого с лёгкостью сокрушают горы.</p><p><strong>Имманентность:</strong> \"Удары\" крушителем титанов наносят дополнительные 2 духовного урона за кость урона оружием. Конструкты и объекты не имеют иммунитета к этому духовному урону, и этот духовный урон автоматически обходит Твёрдость на величину, равную вашему уровню.</p><p><strong>Трансцендентность—</strong>@UUID[Compendium.pf2e.actionspf2e.Item.Ei4T4aQx0a5EdBhm] @Glyph[Action 2] (@Trait[Spirit]{дух}, @Trait[Transcendence]{трансцендентность})</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.Ei4T4aQx0a5EdBhm inline]</p>"
+  },
+  "Unfailing Bow": {
+   "id": "Jm8L7uSM01pJxSiW",
+   "pack": "pf2e.classfeatures",
+   "name": "Верный лук",
+   "description": "<p><strong>Использование:</strong> оружие дальнего боя</p><hr /><p>Выстрелы из этого оружия словно направляются с божественной точностью, находя самые неуловимые цели.</p><p><strong>Имманентность:</strong> \"Удары\" верным луком наносят дополнительные 1 духовного урона за кость урона оружия или дополнительные 1d4 духовного урона за кость урона оружия при критическом попадании.</p><p><strong>Трансцендентность—</strong>@UUID[Compendium.pf2e.actionspf2e.Item.cCCOjU9ihfrn0spp] @Glyph[Action 1] (@Trait[Transcendence]{трансцендентность})</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.cCCOjU9ihfrn0spp inline]</p>"
+  },
+  "Victor's Wreath": {
+   "id": "pHUi7KCh1DH5pxMe",
+   "pack": "pf2e.classfeatures",
+   "name": "Венок победителя",
+   "description": "<p><strong>Использование:</strong> носимый головной убор или пояс (обычно поясок)</p><hr /><p>Этот символ победы — лавровый венок на голове или медаль на шее — напоминает вам и вашим союзникам, что победа — единственный приемлемый исход.</p><p><strong>Имманентность:</strong> (@Trait[Aura]{аура}, @Trait[Mental]{ментальный}, @Trait[Emotion]{эмоция}) Вы вдохновляете своих союзников на большую славу. Вы и все союзники в 15-футовой эманации от вас получаете бонус состояния к броскам атаки.</p><p><strong>Трансцендентность—</strong>@UUID[Compendium.pf2e.actionspf2e.Item.IEBBHnI7wWRt44KG] @Glyph[Action 1] (@Trait[Concentrate]{концентрация}, @Trait[Mental]{ментальный}, @Trait[Transcendence]{трансцендентность}, @Trait[Emotion]{эмоция})</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.IEBBHnI7wWRt44KG inline]</p>"
+  },
+  "Born of the Bones of the Earth": {
+   "id": "cIj344sA3BlfqoJU",
+   "pack": "pf2e.classfeatures",
+   "name": "Рожденный из костей земли",
+   "description": "<p>Ваше господство - над камнем и землей, столпами, поддерживающими сцену великих легенд истории. Вы получаете способность героя @UUID[Compendium.pf2e.feats-srd.Item.9rHQn9Hn8JhY2e4V], для земли или огня по вашему выбору. Когда вы критически попадаете \"Ударом\" и цель критического попадания стоит на поверхности земли или камня, цель вбивается и погружается в землю. Цель @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Обездвижена} и должна преуспеть в проверке @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9] против вашего КС класса, чтобы покончить с обездвиживанием. Существо не застревает, если оно @Trait[Incorporeal]{бестелесное}, жидкое (например водяной элементаль или некоторая слизь), обладает Скоростью рытья или может выбраться иным способом без усилий.</p><p>Когда вы высекаете \"Трансцендентность искры\", стоя на поверхности земли или камня, вы можете выбрать раздробить поверхность в @Template[type:emanation|distance:10], превращая ее в @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#mestnostь]{Сложную местность}. На вас эта сложная местность не влияет.</p>"
+  },
+  "Dancer in the Seasons": {
+   "id": "vrKfwncFKxapUYRp",
+   "pack": "pf2e.classfeatures",
+   "name": "Танцор сезонов",
+   "description": "<p>Вы расцветаете весной и бездействуете летом, отдаете осенью и забираете зимой. Вы получаете способность героя @UUID[Compendium.pf2e.feats-srd.Item.9rHQn9Hn8JhY2e4V] для дерева, огня, пустоты и холода по вашему выбору. Когда вы критически попадаете по существу \"Ударом\", вы можете свободным действием \"Шагнуть\" в вихре листьев, снега, цветов или мерцающего тепла. Время года меняется, сменяя друг друга, каждый раз когда вы используете эту способность.</p><p>Когда вы высекаете \"Трансцендентность искры\", вы получаете временные ОЗ, равные половине вашего уровня, поскольку вас оживляет смена времен года, эти ВОЗ сохраняются до начала вашего следующего хода.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.FL24cTM3EDqWLgHA]</p>"
+  },
+  "Healer of the World": {
+   "id": "xSgUH97WkWadielz",
+   "pack": "pf2e.classfeatures",
+   "name": "Целитель мира",
+   "description": "<p>Ваше наследие записано в жизнях, что вы сохранили. В вашем присутствии прекращается кашель и утихают боли, а мягкое сияние наполняет любое живое существо. Магия струящаяся из одной руки заживляет раны, а другая придаёт бодрости. После того как вы высечете \"Трансцендентность искры\", выберите любое количество согласных или @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Бессознательных} существ в @Template[type:emanation|distance:30]. Каждое умирающее существо теряет состояние @UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1] и остается без сознания с 0 ОЗ, а каждое согласное не-умирающее существо получает 10 временных ОЗ, что действуют до начала вашего следующего хода. Это эффект с признаками @Trait[Healing]{исцеление} и @Trait[Vitality]{жизненность}.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.NuCwsyydiaBQpwiL]</p>"
+  },
+  "Of Verse Unbroken": {
+   "id": "RieSRew9aMGvaGhz",
+   "pack": "pf2e.classfeatures",
+   "name": "Из неразрывных стихов",
+   "description": "<p>Хотя вы и воин, вы уважаете силу песни, ораторского искусства и других искусств, зная, что именно эти силы делают битвы достойными сражений. Вы получаете способность героя @UUID[Compendium.pf2e.feats-srd.Item.9rHQn9Hn8JhY2e4V] для звука или жизненности по вашему выбору. Когда вы критически попадаете \"Ударом\", вокруг цели звучит призрачная мелодия, что делает ее @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Одурманенной 1}, если только она не преуспеет в @Check[will|against:class] против вашего КС класса.</p><p>Когда вы высекаете \"Трансцендентность искры\", ваша искра божественности выпускает возвышенную песню, гармонирующую с вашими союзниками. До начала вашего следующего хода любой из ваших союзников, начавший свой ход в радиусе 30 футов от вас, может напевать, чтобы \"Поддержать\" один из своих поддерживаемых эффектов. Это свободное действие с триггером: начало хода союзника. После этого ваша песня заканчивается, и союзник не может снова воспользоваться этой способностью в течение 10 минут. Это эффект с признаками @Trait[Auditory]{слуховой} и @Trait[Mental]{ментальный}.</p>"
+  },
+  "Peerless under Heaven": {
+   "id": "1I85hvg8k1aVrj5c",
+   "pack": "pf2e.classfeatures",
+   "name": "Непревзойденный под небесами",
+   "description": "<p>Сколько существует богов, столько они и воюют, и вы стремитесь занять первое место, когда бой закончится. Когда вы критически попадаете \"Ударом\", божественное умение направляет ваше оружие, давая вам эффект критической специализации для данной группы оружия. Если у вас уже был доступ к эффекту критической специализации для этого оружия, ваше оружие получает дополнительный эффект критической специализации от @UUID[Compendium.pf2e.equipment-srd.Item.qUnDHEXteUQGE8yp]{Мучающей руны}.</p><p>После того, как вы высечете \"Трансцендентность искры\", ваша безупречная боевая форма наводит страх. Враг по вашему выбору в радиусе 30 футов должен совершить спасбросок @Check[will|against:class|traits:emotion,fear,mental,visual]{Воли} против вашего КС класса, иначе станет @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Напуган 1}. Это существо получает временный иммунитет к этому эффекту на 10 минут. Это эффект @Trait[Emotion]{эмоций}, @Trait[Fear]{страха}, @Trait[Mental]{ментальный} и @Trait[Visual]{визуальный}.</p>"
+  },
+  "Plunderer of the Hive’s Riches": {
+   "id": "YL3yActlXBpXrSBl",
+   "pack": "pf2e.classfeatures",
+   "name": "Расхититель богатств улья",
+   "description": "<p>Вы забираете то, что принадлежит вам, даже если на вашем пути встанет армия. Вы получаете способность героя @UUID[Compendium.pf2e.feats-srd.Item.9rHQn9Hn8JhY2e4V] для звука или яда, по вашему выбору. Когда вы критически попадаете \"Ударом\", вкус мёда наполняет ваш рот, и вы забираете часть жизненной силы противника себе, получая временные ОЗ, равные половине уровня существа, действующих в течение 1 минуты.</p><p>Когда вы высекаете <em>\"Трансцендентность искры\"</em>, воздух вокруг вас наполняется множеством жужжащих насекомых, обеспечивающих вам @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Сокрытие} до начала вашего следующего хода. Вы не можете использовать это сокрытие, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{Прятаться} или @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Красться}, как обычно для сокрытия, когда ваше положение все равно очевидно.</p>"
+  },
+  "Teacher of Heroes": {
+   "id": "zovmBa6cipFsg8GA",
+   "pack": "pf2e.classfeatures",
+   "name": "Учитель героев",
+   "description": "<p>Те, кто прославился как герой, призваны обучать тех, кто идет по их стопам - такова ваша судьба: вас будут помнить не по вашим собственным деяниям, а по потомкам, которые, как вы надеетесь, однажды превзойдут вас. После того как вы высечете \"Трансцендентность искры\", вы можете попытаться \"Вспомнить информацию\" об одном враге, которого вы можете видеть, свободным действием и мгновенно передать все полученные в результате знания каждому союзнику в радиусе 60 футов. Первым знанием, которое вы получаете, \"Вспоминая информацию\" таким образом, всегда является иммунитет противника. Если у врага нет иммунитета, вы узнаете его наибольшое сопротивление; если у него также нет сопротивления, вы узнаете его наибольшую слабость; если у него нет ничего из вышеперечисленного, вы узнаете его самый низкий спасбросок.</p>"
+  },
+  "The Brave": {
+   "id": "pa3Q4L7YwYGksuQK",
+   "pack": "pf2e.classfeatures",
+   "name": "Храбрый",
+   "description": "<p>Ваши поступки свидетельствуют о бесстрашии: когда появляется зверь, вы готовы с ним сразиться, когда кто-то теряется в темноте, вы первым приходите на помощь. Вы обучены Атлетике. После того, как вы высечете <em>\"Трансцендентность искры\"</em>, ваше тело несёт вас вперёд, позволяя свободным действием (@Glyph[Free]) совершить \"Перемещение\", вплоть до половины вашей Скорости, по прямой в сторону одного врага по вашему выбору. Если вы использовали эту способность против одного врага, вы не можете использовать её снова против него в течение 10 минут.</p>"
+  },
+  "The Cunning": {
+   "id": "HkN5OePNW60bce77",
+   "pack": "pf2e.classfeatures",
+   "name": "Хитрый",
+   "description": "<p>Зачем гонять зайца по лугу или лосося по водопаду? Зачем противостоять титану в испытании на прочность? Не лучше ли одолеть врага, проявив немного креативности? В конце концов, в историях, которые эхом разносятся по свету, всегда побеждает ум и хитрость, а не талант или сила. Вы обучены Обману. После того, как вы высечете <em>\"Трансцендентность искры\"</em>, вы можете @UUID[Compendium.pf2e.actionspf2e.Item.GkmbTGfg8KcgynOA]{Отвлечь внимание} или совершить @UUID[Compendium.pf2e.actionspf2e.Item.QNAVeNKtHA0EUw4X]{Финт} свободным действием (@Glyph[Free]).</p>"
+  },
+  "The Deft": {
+   "id": "Mu89z7bsdXfZTUwb",
+   "pack": "pf2e.classfeatures",
+   "name": "Ловкий",
+   "description": "<p>Скорость, тонкость и точность. Ваши ноги мчатся быстро, как шторм, но пальцы касаются легко, как ветерок. Вы обучены Воровству. Когда вы высекаете <em>\"Трансцендентность искры\"</em>, вы можете \"Взаимодействовать\" свободным действием (@Glyph[Free]), чтобы перезарядить или вытащить ипостась-оружие, либо непосредственно до, либо непосредственно после <em>\"Трансцендентности искры\"</em>. Оружие должно быть оружием дальнего боя с признаком @Trait[Reload]{перезарядка} или одноручным оружием ближнего боя с признаком @Trait[Thrown]{метательное}.</p>"
+  },
+  "The Last Ruler": {
+   "id": "HRtspa4zHLD5cw8v",
+   "pack": "pf2e.classfeatures",
+   "name": "Последний правитель",
+   "description": "<p>Будь ваша судьба монархом или богом, дух всех правителей прошлого и будущего наделяет вас непревзойденным властным присутствием. После того, как вы высечете \"Трансцендентность искры\" вы можете излучать атмосферу власти до начала вашего следующего хода. Если в течение этого времени любой враг провалит бросок атаки против вас, вы можете совершить проверку Запугивания, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Деморализовать} этого врага, свободным действием, упрекая его за глупую попытку противостоять вашей власти.</p>"
+  },
+  "The Mournful": {
+   "id": "t74H8o9zHFx43Bdg",
+   "pack": "pf2e.classfeatures",
+   "name": "Скорбящий",
+   "description": "<p>Быть героем — значит переносить бесчисленные трудности и стоять там, где пали другие, неся вместо них мечты и судьбы. Хотя эта тяжесть может доходить до ваших глаз, вы несете это бремя, чтобы те, кто под вами, могли жить улыбаясь. Вы обучены Дипломатии. После того, как вы высечете <em>\"Трансцендентность искры\"</em>, ваш поступок наполняется горько-сладкой остротой, заставляя одного врага в радиусе 30 футов, бывшего свидетелем этого поступка, @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Ослепнуть} из-за слёз или воспоминаний, пляшущих в его глазах. Это эффект @Trait[Mental]{ментальный} и @Trait[Emotion]{эмоций}. Враг остаётся @Condition[Dazzled]{ослеплённым} до начала вашего следующего хода, а затем временно иммунен к этому эффекту на 10 минут.</p>"
+  },
+  "The Proud": {
+   "id": "GF9uIGA947DiC2dR",
+   "pack": "pf2e.classfeatures",
+   "name": "Гордый",
+   "description": "<p>Из самоуверенности, желания защитить товарищей или неукротимой жажды славы вы приглашаете соперников сразить вас. Вы обучены Запугиванию. После того, как вы высечете <em>\"Трансцендентность искры\"</em>, вы можете похвастаться одному врагу в радиусе 30 футов, чтобы привлечь его внимание; этот эффект имеет признаки @Trait[Mental]{ментальный}, @Trait[Auditory]{слуховой}, @Trait[Emotion]{эмоция} и @Trait[Linguistic]{языковой}. До начала вашего следующего хода цель получает штраф состояния −1 к броскам атаки, броскам урона и проверкам навыков против существ, отличных от вас, и получает бонус состояния +1 к этим броскам, нацеленным на вас.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.2JnREGOAqZCZPfdK]</p>"
+  },
+  "The Radiant": {
+   "id": "orqLdCTvno0mx2j8",
+   "pack": "pf2e.classfeatures",
+   "name": "Лучезарный",
+   "description": "<p>Лидеры должны жить больше, чем все остальные, сияя так ярко, чтобы привлекать последователей, вдохновлять войска и менять ход развития королевств. Вы обучены Дипломатии. После того, как вы высечете <em>\"Трансцендентность искры\"</em>, вы вдохновляете союзника в радиусе 30 футов двигаться дальше, восстанавливая ему @Damage[(2*(1+@actor.level))[healing]|traits:emotion,mental]{2 + ваш удвоенный уровень ОЗ}; это эффект @Trait[Mental]{ментальный} и @Trait[Emotion]{эмоций}. Затем союзник становится временно иммунен к этому эффекту на 10 минут.</p>"
+  },
+  "Thief of Moonlight": {
+   "id": "hNBYP7FbvIBoS9CV",
+   "pack": "pf2e.classfeatures",
+   "name": "Вор лунного света",
+   "description": "<p>Хотя ваши сказки не поют вслух, они все еще живут в виде предостережений, шёпота, небылиц и полуправдивых слухов. Вы бродите, скрываясь за звёздами, и можете похитить всё, что вам угодно; даже небесные светила не защищены от вашей алчности. После того, как вы высечете \"Трансцендентность искры\", вы можете свободным действием (@Glyph[Free]) использовать @UUID[Compendium.pf2e.actionspf2e.Item.ijZ0DDFpMkWqaShd] или попытаться @UUID[Compendium.pf2e.actionspf2e.Item.RDXXE7wMrSPCLv5k] предмет у врага в радиусе 30 футов. Перемещённые предметы просто исчезают и появляются в вашей руке.</p>"
+  },
+  "Trespasser in Death’s Realm": {
+   "id": "rNsdp5wDGQT5SZgf",
+   "pack": "pf2e.classfeatures",
+   "name": "Нарушитель границ царства смерти",
+   "description": "<p>Вы проскальзываете через царство смерти, не заботясь о том, что смерть завидует тем, кто бежит от неё. Вы получаете способность героя @UUID[Compendium.pf2e.feats-srd.Item.9rHQn9Hn8JhY2e4V] для жизненности или пустоты, по вашему выбору. Когда вы критически попадаете \"Ударом\", вы приближаете свою цель к смерти из-за украденной связи. Цель должна совершить спасбросок @Check[will|against:class|traits:curse]{Воли} против вашего КС класса. При провале она становится @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Ослаблена 1} на 1 минуту. Этот эффект имеет признак @Trait[Curse]{проклятия}.</p><p>Когда вы высекаете \"Трансцендентность искры\", ваша искра божественности притягиват к вам частичку смерти. До начала вашего следующего хода, любой живой противник начинающий свой ход рядом с вами или входящий в пространство рядом с вами, получает @Damage[1d6[void]].</p>"
+  },
+  "Whose Cry is Thunder": {
+   "id": "pgqhlWAJ18FXaHeO",
+   "pack": "pf2e.classfeatures",
+   "name": "Чей крик гром",
+   "description": "<p>Вы можете повелевать небом над головой, когда молния поражает вашу душу. Вы получаете способность героя @UUID[Compendium.pf2e.feats-srd.Item.9rHQn9Hn8JhY2e4V] для электричества или звука, на ваш выбор. Когда вы критически попадаете \"Ударом\", раздается раскат грома! Цель должна преуспеть в спасброске @Check[fortitude|against:exemplar|traits:sonic]{Стойкости} против вашего КС класса. При провале цель падает @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Ничком} и получает @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{Глухоту} на 1 минуту. Это эффект @Trait[Sonic]{звука}.</p><p>Когда вы высекаете <em>\"Трансцендентность искры\"</em>, вы можете выбрать стать электрически заряженным до начала вашего следующего хода. Любое существо, которое коснется вас или нанесет вам урон безоружной атакой или атакой оружием без признака @Trait[Reach]{досягаемость}, пока вы заряжены, получает @Damage[1d6[electricity]] в виде молнии, что летит ему в ответ.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.nP3k4N52NzrR3KKf]</p>"
+  },
+  "Restless as the Tides": {
+   "id": "ViXWZMvWWYkVj0cQ",
+   "pack": "pf2e.classfeatures",
+   "name": "Беспокойный как прилив",
+   "description": "<p>Ваше господство над океаном, великим источником и забирающим жизни. Вы получаете способность героя @UUID[Compendium.pf2e.feats-srd.Item.9rHQn9Hn8JhY2e4V] для воды или холода, по вашему выбору. Когда вы критически попадаете \"Ударом\", вода захлестывает цель и тех, кто находится рядом. При этом цель и все существа в радиусе 10 футов от нее получают урон брызгами, равный количеству костей урона оружия. Этот эффект имеет признак @Trait[Water]{воды}.</p><p>Когда вы высекаете \"Трансцендентность искры\", вы можете \"Шагнуть\", и ваше тело несет приливная волна. Если трансценденция затронула врага, вы можете переместить его на 5 футов в выбранном вами направлении, если он не преуспеет в спасброске @Check[fortitude|against:class]{Стойкости} против вашего КС класса. Если вы перемещаете врага, начавшего движение в соседнем с вами пространстве, вы можете сделать \"Шаг\" в освободившееся пространство.</p>"
+  }
+ },
+ "feats": [
+  {
+   "id": "9rHQn9Hn8JhY2e4V",
+   "slug": "energized-spark",
+   "name": "Энергичная искра",
+   "nameEn": "Energized Spark",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "exemplar"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Энергия вашего духа проявляется в виде трещащих молний, холода зимы или силы стихии. Выберите одну из следующих стихий: @Trait[Water]{вода} (дробящий), @Trait[Air]{воздух} (рубящий), @Trait[Wood]{дерево} (колющий), @Trait[Vitality]{жизненность}, @Trait[Sonic]{звук}, @Trait[Earth]{земля} (дробящий), @Trait[Metal]{металл} (рубящий), @Trait[Fire]{огонь}, @Trait[Void]{пустота}, @Trait[Cold]{холод}, @Trait[Electricity]{электричество} или @Trait[Poison]{яд}. Вы можете выбрать для любого урона духа, наносимого вашими способностями героя, признак и наносить соответствующий урон.</p><hr /><p><strong>Особенность:</strong> Вы можете выбрать эту способность несколько раз, каждый раз выбирая другой тип урона.</p>"
+  },
+  {
+   "id": "qV9sAyHN90uYu4OO",
+   "slug": "sanctified-soul",
+   "name": "Освященная душа",
+   "nameEn": "Sanctified Soul",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "exemplar"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы провели черту на песке в космической борьбе между добром и злом и выбрали сторону. Вы получаете либо признак @Trait[Holy]{святой}, либо признак @Trait[Unholy]{нечестивый}. Все ваши умения героя, наносящие духовный урон, получают признак @Trait[Sanctified]{освященный}, позволяя вам применить к ним признак @Trait[Holy]{святой} или @Trait[Unholy]{нечестивый}, чтобы лучше воздействовать на выбранных вами врагов.</p>"
+  },
+  {
+   "id": "pJaJUmTrQkXW2s9G",
+   "slug": "twin-stars",
+   "name": "Парные звезды",
+   "nameEn": "Twin Stars",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "exemplar",
+    "ikon"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Использование:</strong> наполняет одноручное ипостась оружия</p><hr /><p>Ваша божественная искра воплощает первозданную двойственность, и ваша ипостась распадается на две соответствующие половины. Вы можете использовать действие \"Взаимодействовать\", чтобы разделить наполненную ипостась оружия на две копии, которые получают признак @Trait[Twin]{парное}; эти копии идентичны, за исключением одной зеркальной особенности, например солнечного мотива на одной копии и лунный на другой. Вы можете использовать эту способность снова, чтобы соединить две половинки в их первоначальную форму. Поскольку это оба проявления одного и того же объекта, ваша божественная искра наделяет обе половинки силой, как если бы они были одной ипостасью.</p>"
+  },
+  {
+   "id": "KFM6XeDnQoYQsIM5",
+   "slug": "vow-of-mortal-defiance",
+   "name": "Клятва смертного неповиновения",
+   "nameEn": "Vow of Mortal Defiance",
+   "level": 1,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "auditory",
+    "concentrate",
+    "exemplar",
+    "linguistic",
+    "mental"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Вы не освящены ни признаком нечестивый, ни признаком святой"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Насмотревшись на обломки, оставленные богами и их служителями в ходе их великой войны добра и зла, вы пришли к единственному разумному выводу: все они должны быть сброшены со своих шелковых тронов.</p><p>Вы даете обет победить одно существо в радиусе 60 футов, обладающего признаком @Trait[Holy]{святой} или @Trait[Unholy]{нечестивый}. Каждый раунд, когда вы в первый раз наносите урон этому существу, вы наносите дополнительно 1d6 духовного урона.</p><p>Вы не можете использовать \"Клятву смертного неповиновения\" снова, пока вы или цель не будете побеждены, не убежите или столкновение не закончится.</p><hr /><p><strong>Особенность:</strong> Если вы взяли эту способность, вы не можете стать освященным с признаками @Trait[Holy]{святой} или @Trait[Unholy]{нечестивый}. Переобучение этой способности обычно требует серьезной смены философии.</p>"
+  },
+  {
+   "id": "VTmRh5FJTxo4btKO",
+   "slug": "hurl-at-the-horizon",
+   "name": "Метать к горизонту",
+   "nameEn": "Hurl at the Horizon",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "exemplar",
+    "ikon"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Использование:</strong> наполняет ипостась оружия ближнего боя или с признаком @Trait[Thrown]{метательное}</p><hr /><p>Ваше оружие вылетает из руки, словно приводимое в движение собственной силой. Наполненная ипостась приобретает следующую способность.</p><p><strong>Имманентность:</strong> Ваше оружие получает признак @Trait[Thrown]{метательное 15 футов}, или увеличивает дистанцию метания на 10 футов, если уже обладает признаком @Trait[Thrown]{метательное}.</p>"
+  },
+  {
+   "id": "U13oe5dQFLvgNkUG",
+   "slug": "leap-the-falls",
+   "name": "Перепрыгнуть через водопад",
+   "nameEn": "Leap the Falls",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "exemplar",
+    "ikon"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Использование:</strong> наполняет телесную ипостась</p><hr /><p>Укрепив свои ноги божественной энергией, вы можете прыгать по полю боя так же мощно, как лосось, преодолевающий водопад. Наполненная ипостась приобретает следующее умение.</p><p><strong>Имманентность:</strong> Вы получаете способности навыков @UUID[Compendium.pf2e.feats-srd.Item.HJYQlmGTdtyGWr6a] и @UUID[Compendium.pf2e.feats-srd.Item.ZBhvJ9O8MvBFAlhq], позволяющие прыгать дальше и быстрее, даже если вы не соответствуете их предварительным условиям.</p>"
+  },
+  {
+   "id": "657SMUB2N9VZOgYp",
+   "slug": "lightning-swap",
+   "name": "Молниеносный обмен",
+   "nameEn": "Lightning Swap",
+   "level": 2,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "exemplar",
+    "fighter",
+    "flourish"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Воин:</strong> Вы практиковались быстро переключаться между стилями боя и необходимым для них снаряжением. Вы @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Взаимодействуете}, чтобы убрать любое количество предметов из своих рук, а затем достать до двух видов оружия или щит и оружие.</p><p><strong>Герой:</strong> Вы тренировались быстро переключаться между стилями боя и необходимым для них снаряжением, особенно если вы владеете более чем одной ипостасью-оружием. Вы @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Взаимодействуете}, чтобы убрать любое количество предметов из своих рук, а затем достать до двух видов оружия или щит и оружие.</p>"
+  },
+  {
+   "id": "zpeIbe0nQG52YU7a",
+   "slug": "red-gold-mortality",
+   "name": "Красно-золотая смертность",
+   "nameEn": "Red-Gold Mortality",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "exemplar",
+    "ikon",
+    "void"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Использование:</strong> наполняет ипостась оружия</p><hr /><p>Направив свою божественность в существо вместе с ударом, вы можете нарушить его способность восстанавливаться. Наполненная ипостась приобретает следующую способность.</p><p><strong>Имманентность:</strong> Когда вы успешно наносите врагу урон ипостасью, вокруг раны появляется метка, окрашенная в красный цвет смертной крови и золотой цвет божественного ихора. Когда цель восстанавливает ОЗ, например от эффекта @Trait[Healing]{исцеления} или способности вроде быстрого исцеления или регенерации, она должна совершить спасбросок @Check[will|against:exemplar]{Воли} против вашего КС класса, чтобы определить эффект, а затем метка исчезает. В противном случае метка исчезает спустя 1 минуту.</p><hr /><p><strong>Успех:</strong> Существо восстанавливает полное количество ОЗ, которые были исцелены.</p><p><strong>Провал:</strong> Существо восстанавливает только половину количества ОЗ, так как в нём бурлят противоречивые энергии.</p><p><strong>Критический провал:</strong> Существо не восстанавливает ни одного ОЗ.</p>"
+  },
+  {
+   "id": "KlqL2QCGvcf6vbta",
+   "slug": "follow-the-threads-of-fate",
+   "name": "Следовать за нитями судьбы",
+   "nameEn": "Follow the Threads of Fate",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "exemplar",
+    "fortune",
+    "ikon"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Использование:</strong> наполняет носимую ипостась, сделанную из ткани, или ипостась оружия с кисточкой, лентой или чем-то подобным.</p><hr /><p>Нить норны, сплетенная из самой судьбы, проходит через вашу ипостась или обвивается вокруг неё.</p><p><strong>Трансцендентность—@UUID[Compendium.pf2e.actionspf2e.Item.TIIM35m8aDUEU4gF]:</strong> @Glyph[Action 1] (@Trait[Fortune]{удача}, @Trait[Transcendence]{трансцендентность})</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.TIIM35m8aDUEU4gF inline]</p>"
+  },
+  {
+   "id": "OoEkGGDBoNOJ9XFP",
+   "slug": "only-the-worthy",
+   "name": "Только достойные",
+   "nameEn": "Only the Worthy",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "exemplar",
+    "ikon"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете назначить своим ипостасям подвижность только своей рукой, оставив их на месте так же прочно, как если бы они были заставшими в камне. Каждый раз, когда вы @UUID[Compendium.pf2e.actionspf2e.Item.wQYmDStjdjn0I26t]{Отпускаете} ипостась, вы можете потратить действие, чтобы приказать ему оставаться неподвижным. Пока ипостась неподвижна, её можно сдвинуть с места, только приложив к ней давление в @Unit[Pound|8000]{8,000 фунтов} или если существо использует Атлетику, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.SjmKHgI7a5Z9JzBx] ипостась с КС равным вашему КС класса. Вы можете \"Отпустить\" ипостась над лежащим @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60] рядом с вами врагом, чтобы удержать его неподвижностью. Пока ипостась \"Отпущена\", вы не можете её использовать, но враг должен преуспеть в проверке Атлетики, чтобы \"Встать\" или двигаться. Ипостась автоматически возвращается в вашу руку, когда эффект прерывается или если вы тратите действие \"Взаимодействие\", чтобы протянуть руку и притянуть его обратно.</p>"
+  },
+  {
+   "id": "0WKTvyN5nkNRed6e",
+   "slug": "steel-on-steel",
+   "name": "Сталь к стали",
+   "nameEn": "Steel on Steel",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "exemplar",
+    "ikon"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Использование:</strong> наполняет ипостась оружия ближнего боя или носимую ипостась, сделанную из металла, камня или аналогичного твёрдого материала</p><hr /><p>Кольцо из стали, наделенное божественной силой, поражает ваших врагов. Наполненная ипостась приобретает следующее умение.</p><p><strong>Трансцендентность—@UUID[Compendium.pf2e.actionspf2e.Item.mBqZ2IahMT9Jvo7k]:</strong> @Glyph[Action 2] (@Trait[Spirit]{дух}, @Trait[Sonic]{звук}, @Trait[Transcendence]{трансцендентность})</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.mBqZ2IahMT9Jvo7k inline]</p>"
+  },
+  {
+   "id": "qrATFcnSEmEcD6bJ",
+   "slug": "through-the-needles-eye",
+   "name": "Сквозь игольное ушко",
+   "nameEn": "Through the Needle's Eye",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "exemplar",
+    "ikon"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Использование:</strong> наполняет ипостась оружия</p><hr /><p>Ваше оружие поражает с тем совершенством, которого требует ваша воля. Наполненная ипостась приобретает следующее умение.</p><p><strong>Трансцендентность—@UUID[Compendium.pf2e.actionspf2e.Item.Y6ee2ZvIE2fzzvAY]:</strong> @Glyph[Action 2] (@Trait[Transcendence]{трансцендентность})</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.Y6ee2ZvIE2fzzvAY inline]</p>"
+  },
+  {
+   "id": "F8V4dN91JmHIOQCv",
+   "slug": "topple-the-titans",
+   "name": "Свергнуть титанов",
+   "nameEn": "Topple The Titans",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "exemplar"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "PT1M"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в минуту</p><p><strong>Требования:</strong> Ваше предыдущее действием было успешным или критически успешным @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Опрокидыванием} существа, минимум на один размер больше вас, и враг упал @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Ничком}.</p><hr /><p>Даже величайщих титанов мира легче убить, когда они лежат на земле. Вы поставили перед собой задачу свергнуть таких гигантов и можете повергнуть других с силой, от которой содрогнется сама земля. Падающее тело спровоцировавшего существа сотрясает землю, вызываяс землетрясение в @Template[type:emanation|distance:10]{10-футовой эманации} от места, где оно находится. Примените результат спровоцировавшей проверки Атлетики против КС Рефлекса каждого существа в эманации, чтобы также \"Опрокинуть\" их. Вам не нужны свободные руки, и вы не потеряете равновесие, если какая-либо из этих попыток \"Опрокидывания\" окажется критическим провалом.</p>"
+  },
+  {
+   "id": "lJ9j4mtNEjXoKvei",
+   "slug": "binding-serpents-celestial-arrow",
+   "name": "Связующий змей небесной стрелы",
+   "nameEn": "Binding Serpents Celestial Arrow",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "exemplar",
+    "ikon"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Использование:</strong> наполняет ипостась оружия дальнего боя или ипостась оружия ближнего боя с признаком @Trait[Thrown]{метательное}</p><hr /><p>Когда вы готовитесь выстрелить из своего оружия, вы вызываете божественных змей, связывающих ваших врагов. Наполненная ипостась приобретает следующее умение.</p><p><strong>Трансцендентность—@UUID[Compendium.pf2e.actionspf2e.Item.mbOa48mQCqj86lVw]:</strong> @Glyph[Action 2] (@Trait[Transcendence]{трансцендентность})</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.mbOa48mQCqj86lVw inline]</p>"
+  },
+  {
+   "id": "yqspSW7eEQVvuYrC",
+   "slug": "flow-of-war",
+   "name": "Прилив войны",
+   "nameEn": "Flow of War",
+   "level": 6,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "exemplar"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "PT1H"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в час</p><p><strong>Триггер:</strong> Начинается ваш ход.</p><hr /><p>Божественные боевые инстинкты овладевают вашим телом, позволяя двигаться и наносить удары с инстинктивной скоростью. Вы становитесь @UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{Ускорены} до конца вашего хода и можете использовать дополнительное действие только для \"Удара\" или \"Перемещения\".</p>"
+  },
+  {
+   "id": "W2nSF326oSkAaDjw",
+   "slug": "motionless-cutter",
+   "name": "Неподвижный резчик",
+   "nameEn": "Motionless Cutter",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "exemplar",
+    "ikon"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Использование:</strong> наполняет ипостась оружия ближнего боя, наносящего рубящий урон</p><hr /><p>Ваше оружие настолько острое, что даже насекомое, садящееся на его неподвижное лезвие, будет разрублено. Ваша ипостась оружия приобретает следующее умение.</p><p><strong>Трансцендентность—@UUID[Compendium.pf2e.actionspf2e.Item.XFdTDDAPO7U0r4Et]:</strong> @Glyph[Action 3] (@Trait[Transcendence]{трансцендентность})</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.XFdTDDAPO7U0r4Et inline]</p>"
+  },
+  {
+   "id": "NMWXHGWUcZGoLDKb",
+   "slug": "reactive-strike",
+   "name": "Реагирующий удар",
+   "nameEn": "Reactive Strike",
+   "level": 6,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "barbarian",
+    "champion",
+    "commander",
+    "exemplar",
+    "guardian",
+    "magus",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Существо в вашей досягаемости совершает действие @Trait[Manipulate]{воздействия} или @Trait[Move]{движения}, атаку дальнего боя, или покидает квадрат во время используемого действия @Trait[Move]{движения}.</p><hr /><p>Вы набрасываетесь на врага, который открылся для удара. Совершите @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} ближнего боя по спровоцировавшему существу. Если ваша атака является критическим попаданием, и спровоцировавшее действие имело признак @Trait[Manipulate]{воздействие}, то вы прерываете это действие. Штраф множественных атак не применяется к этому \"Удару\", а сам он не учитывается при подсчёте вашего штрафа множественных атак.</p>"
+  },
+  {
+   "id": "iyZC5hdOpfQhQQhn",
+   "slug": "riddle-the-sphinx",
+   "name": "Загадка сфинкса",
+   "nameEn": "Riddle The Sphinx",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "exemplar",
+    "ikon"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Использование:</strong> наполняет телесную ипостась</p><hr /><p>Вы узнали секреты загадок сфинксов и наделили ими свою ипостась. Вы можете озвучивать эти загадки, заставляя других преодолевать их так же, как это делали вы.</p><p><strong>Трансцендентность—@UUID[Compendium.pf2e.actionspf2e.Item.cGCQkCz14sF238gE]:</strong> @Glyph[Action 1] (@Trait[Mental]{ментальный}, @Trait[Auditory]{слуховой}, @Trait[Transcendence]{трансцендентность})</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.cGCQkCz14sF238gE inline]</p>"
+  },
+  {
+   "id": "6piAFd27zoIXvM9Q",
+   "slug": "shield-of-stone",
+   "name": "Каменный щит",
+   "nameEn": "Shield of Stone",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "exemplar",
+    "ikon"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Использование:</strong> наполняет @UUID[Compendium.pf2e.classfeatures.Item.lJAQPRT2t8IABR4v]{Зеркальную эгиду}</p><hr /><p>Вы украли взгляд горгоны и заперли его в своей ипостаси. Вы научились использовать его в своих интересах, подавляя ярость запертого взгляда, обращая его на своих врагов.</p><p><strong>Трансцендентность—@UUID[Compendium.pf2e.actionspf2e.Item.5VbPhxZYfagIqE1z]:</strong> @Glyph[Action 1] (@Trait[Visual]{визуальный}, @Trait[Earth]{земля}, @Trait[Transcendence]{трансцендентность})</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.5VbPhxZYfagIqE1z inline]</p>"
+  },
+  {
+   "id": "z8ZtBvlXQ4VGCpJr",
+   "slug": "additional-ikon",
+   "name": "Дополнительная ипостась",
+   "nameEn": "Additional Ikon",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "exemplar"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваша история стала настолько богатой, что три ипостаси не могут вместить всю её сложность. Вы получаете четвёртую ипостась, которая может быть любого типа.</p>"
+  },
+  {
+   "id": "CrpntCPdBZMGhE9z",
+   "slug": "as-a-thousand-soldiers",
+   "name": "Как тысяча солдат",
+   "nameEn": "As a Thousand Soldiers",
+   "level": 8,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "concentrate",
+    "divine",
+    "exemplar",
+    "polymorph"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Расхититель богатств улья"
+   ],
+   "frequency": {
+    "max": 1,
+    "per": "PT1H"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в час</p><hr /><p>Хотя вы, возможно, и украли что-то из улья, вы не испытываете ничего, кроме уважения к армии, охраняющей его, и вы заимствуете их силу, чтобы сокрушить ваших врагов. Ваше тело превращается в рой пчёл. Вы \"Летите\" вплоть до вашей удвоенной Скорости; во время этого движения вы можете пролетать через любое пространство, которое было бы достаточно просторным для одного насекомого, и ваше движение не провоцирует реакции. Если вы проходите через пространство противника, вы можете совершить ураган жалящих укусов, наносящих @Damage[(floor((@actor.level - 2)/ 2)d4)[piercing],(floor((@actor.level - 2)/ 2)d4)[poison]], с простым спасброском @Check[reflex|against:exemplar|basic]{Рефлекса} против вашего КС класса. В конце вашего перемещения, вы возвращаетесь к своей первоначальной форме. На 10-м уровне и каждые два уровня после этого, урон увеличивается на 1d4 колющего урона и 1d4 урона ядом.</p>"
+  },
+  {
+   "id": "UZwIVbrXuaYSJ9FS",
+   "slug": "battle-hymn-to-the-lost",
+   "name": "Боевой гимн потерянных",
+   "nameEn": "Battle Hymn to the Lost",
+   "level": 8,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "concentrate",
+    "divine",
+    "exemplar"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Из неразрывных стихов или Непревзойденный под небесами"
+   ],
+   "frequency": {
+    "max": 1,
+    "per": "PT1H"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в час</p><hr /><p>Ваши движения в бою — художественный гимн тем духам, которые не смогли сражаться, чтобы увидеть новый день. Вы наносите \"Удар\". Независимо от того, был ли \"Удар\" успешным, духи воинов, славно погибших в бою, вырываются вперед, чтобы атаковать вместе с вами. Они появляются в @Template[type:cone|distance:30]{30-футовом конусе}, если вы наносите \"Удар\" ближнего боя, или в @Template[type:emanation|distance:10]{10-футовой эманации} вокруг цели, если вы наносите \"Удар\" дальнего боя. Каждый враг в этой области получает @Damage[(floor(@actor.level/4))d10[untyped]|options:area-damage|shortLabel] с простым спасброском @Check[reflex|against:exemplar|basic|options:area-effect]{Рефлекса} против вашего КС класса; вы выбираете каким будет урон — дробящим, колющим или рубящим. На 12-м уровне и каждые 4 уровня после этого урон увеличивается на 1d10.</p><p>Вступив в бой, духи призывают ваших павших союзников обратно в бой. Все ваши союзники, находящиеся поблизости и @UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1]{При смерти} восстанавливают ОЗ, равные нанесенному урону. Это эффект с признаками @Trait[Divine]{сакральный}, @Trait[Healing]{исцеление} и @Trait[Vitality]{жизненность}.</p>"
+  },
+  {
+   "id": "ix1fhe9ttnvFLgmi",
+   "slug": "forward-gaze-into-life",
+   "name": "Устремленный в жизнь взгляд",
+   "nameEn": "Forward Gaze Into Life",
+   "level": 8,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "concentrate",
+    "divine",
+    "exemplar",
+    "vitality",
+    "void"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Нарушитель границ царства смерти"
+   ],
+   "frequency": {
+    "max": 1,
+    "per": "PT1H"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в час</p><hr /><p>Несмотря на постоянный холод смерти за спиной, вы продолжаете смотреть вперед, в царство жизни. Вы выпускаете два @Template[type:cone|distance:15]{15-футовых конуса}, направленных точно друг против друга, один впереди вас, наносящий @Damage[5d10[vitality]|options:area-damage], а другой позади вас, наносящий @Damage[5d10[void]|options:area-damage], каждый с простым спасброском @Check[reflex|against:exemplar|basic|options:area-effect]{Рефлекса} против вашего КС класса. Существа, критически провалившие спасбросок, также получают 5 продолжительного урона того же типа, что у урона конуса (@Damage[5[persistent,vitality]] или @Damage[5[persistent,void]]).</p>"
+  },
+  {
+   "id": "7ZPm0P6vY9FlVtoy",
+   "slug": "raise-island",
+   "name": "Поднять остров",
+   "nameEn": "Raise Island",
+   "level": 8,
+   "actionType": "action",
+   "actions": 3,
+   "traits": [
+    "concentrate",
+    "divine",
+    "exemplar"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Рождённый из костей земли или Беспокойный как прилив"
+   ],
+   "frequency": {
+    "max": 1,
+    "per": "PT1H"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в час</p><hr /><p>Вы будоражите море и вылавливаете камень, чтобы ваши враги могли вместе понести наказание. Каждый враг в @Template[type:emanation|distance:30]{30-футовой эманации} должен преуспеть в спасброске @Check[fortitude|against:exemplar]{Стойкости} против вашего КС класса, иначе будет переброшен на 15 футов в другое место по вашему выбору в радиусе области и станет @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg] до начала вашего следующего хода. Затем, если вы находитесь на поверхности, под вами поднимается столб земли и держится 1 минуту. Столб имеет высоту 10 футов, его поверхность включает ваше пространство и @Template[type:emanation|distance:5]{5-футовую эманацию} вокруг вас. После того как столб поднимется, вы можете совершить \"Удар\" ближнего боя против одного врага в досягаемости.</p>"
+  },
+  {
+   "id": "LFS9M737RCt0Jq8r",
+   "slug": "rejoice-in-solstice-storm",
+   "name": "Ликование бури солнцестояния",
+   "nameEn": "Rejoice in Solstice Storm",
+   "level": 8,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "concentrate",
+    "divine",
+    "exemplar",
+    "manipulate"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Чей крик гром или Танцор сезонов"
+   ],
+   "frequency": {
+    "max": 1,
+    "per": "PT1H"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в час</p><hr /><p>Вы протягиваете руки, и ярость времен года слетается в ваши ликующие объятия. От вас исходит спираль бури, наносящая 5d8 урона(см. ниже) каждому существу в @Template[type:emanation|distance:30]{30-футовой эманации}, с простым спасброском @Check[reflex|against:exemplar|basic|options:area-effect]{Рефлекса} против вашего КС класса. На 10-м уровне и каждые 2 уровня впоследствии, урон увеличивается на 1d8.</p><p>Эманация разбивается на четыре непересекающийся конуса, каждый из них соответствует сезону и должен располагаться по часовой стрелке: весна, лето, осень, зима. У каждого конуса свои признаки, тип урона и свой эффект для существа, критически провалившего спасбросок; существо, достаточно большое, чтобы находиться в нескольких сезонах, может выбрать, какой из них его затронет.</p><ul><li><strong>Весна:</strong> (@Trait[Electricity]{электричество}) Весенняя молния наносит @Damage[(ceil((1+@actor.level)/2))d8[electricity]|options:area-damage|traits:electricity]. Тела существ, получивших критический урон, немеют и они получают состояние @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Неуклюжесть 2} до конца своего следующего хода.</li><li><strong>Лето:</strong> (@Trait[Water]{вода}) Летний муссон наносит @Damage[(ceil((1+@actor.level)/2))d8[bludgeoning]|options:area-damage|traits:water]. Существа, получившие критический урон, сбиты с ног @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60] ураганными ветрами.</li><li><strong>Осень:</strong> (@Trait[Emotion]{эмоция}, @Trait[Mental]{ментальный}, @Trait[Wood]{дерево}) Падающие листья наносят @Damage[(ceil((1+@actor.level)/2))d8[slashing]|options:area-damage|traits:emotion,mental,wood]. Существа получившие критический урон, погружаются в меланхолию и становятся @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg] до конца своего следующего хода.</li><li><strong>Зима:</strong> (@Trait[Cold]{холод}) Вьюга наносит @Damage[(ceil((1+@actor.level)/2))d8[cold]|options:area-damage|traits:cold]. Существа получившие критический урон, становятся @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Одурманены 2} до конца своего следующего хода, так как холод лишает их чувств.</li></ul>"
+  },
+  {
+   "id": "5p6WWNOSZ7spNCNP",
+   "slug": "breath-of-vital-ash",
+   "name": "Дыхание живого пепла",
+   "nameEn": "Breath of Vital Ash",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "exemplar",
+    "ikon"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Использование:</strong> наполняет телесную ипостась</p><hr /><p>Красноватый пепел окрашивает вашу ипостась, и его невозможно отмыть. Каждый раз, когда вы выдыхаете, в вашем дыхании появляется красноватый оттенок и аромат пряного дыма. Наполненная ипостась получает следующее умение.</p><p><strong>Трансцендентность—@UUID[Compendium.pf2e.actionspf2e.Item.jD8RW5PdLI6snlsO]:</strong> @Glyph[Action 1] (@Trait[Transcendence]{трансцендентность})</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.jD8RW5PdLI6snlsO inline]</p>"
+  },
+  {
+   "id": "7k8ZR72NzcTdpmz6",
+   "slug": "exult-in-violence",
+   "name": "Ликование в насилии",
+   "nameEn": "Exult in Violence",
+   "level": 10,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "concentrate",
+    "divine",
+    "exemplar",
+    "light",
+    "spirit"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы критически попали по врагу в этом ходу.</p><hr /><p>Вы издаете боевой клич, когда ваш удар попадает точно в цель, и на врага обрушивается кара. Столб света наносит @Damage[ternary(gte(@actor.level,17),10,ternary(gte(@actor.level,12),7,4))d6[spirit]] с простым спасброском @Check[reflex|against:exemplar|basic]{Рефлекса} против вашего КС класса другому врагу, выбранному наугад в радиусе 30 футов от затронутой цели. Этот урон увеличивается до 7d6 на 12-м уровне и 10d6 на 17-м уровне.</p>"
+  },
+  {
+   "id": "tv0TX0DiDg2lDMOl",
+   "slug": "fish-from-the-falls-edge",
+   "name": "Рыба с краю водопада",
+   "nameEn": "Fish From the Falls' Edge",
+   "level": 10,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "divine",
+    "exemplar",
+    "healing",
+    "vitality"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "day"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в день</p><p><strong>Триггер:</strong> Живое существо в радиусе 30 футов должно умереть.</p><p><strong>Требования:</strong> Ваша божественная искра наделяет силой одну из ваших ипостасей.</p><hr /><p>Увидев, что ваш союзник падает, вы издаёте крик, временно посылая в него свою божественную искру, чтобы не дать ему скатиться в Реку Душ. Вы предотвращаете смерть спровоцировавшего существа и восстанавливаете ему @Damage[5d8[vitality,healing]]. Союзник оживляется от прикосновения вашей божественной силы, получая бонус состояния +1 к спасброскам и КБ на 1 раунд.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.UNq3f2ALPG1b67ar]</p><p>Ваша божественная искра остаётся с вашим союзником, не позволяя вам получить ни одного эффекта имманентности ваших ипостасей до начала вашего следующего хода, когда она возвращается в выбранную вами ипостась.</p>"
+  },
+  {
+   "id": "zxP9xHpChl9y8wNW",
+   "slug": "journey-of-the-sky-chariot",
+   "name": "Путешествие небесной колесницы",
+   "nameEn": "Journey of the Sky Chariot",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "exemplar",
+    "ikon"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Использование:</strong> наполняет телесную ипостась или носимую ипостась</p><hr /><p>Маленькие крылья, пылающие колеса или другой знак полета прорастает из вашей ипостаси, когда она обретает силу поднимать вас с земли. Наполненная ипостась получает следующие эффекты.</p><p><strong>Имманентность:</strong> Ваша ипостась поддерживает вас в парящем состоянии даже без сознательного усилия. Вы можете оставаться в воздухе до конца этого хода, даже если не использовали действие @UUID[Compendium.pf2e.actionspf2e.Item.cS9nfDRGD83bNU1p].</p><p><strong>Трансцендентность—@UUID[Compendium.pf2e.actionspf2e.Item.MrTULCUsE9naPxXg]:</strong> @Glyph[Action 1] (@Trait[Concentrate]{концентрация}, @Trait[Transcendence]{трансцендентность})</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.MrTULCUsE9naPxXg inline]</p>"
+  },
+  {
+   "id": "fIjEjQYRgKr8QUEL",
+   "slug": "mated-birds-in-paired-flight",
+   "name": "Слившиеся в парном полете птицы",
+   "nameEn": "Mated Birds in Paired Flight",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "exemplar",
+    "ikon"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Использование:</strong> наполняет одну или две ипостаси оружия, оба имеющие признаки @Trait[Thrown]{метательный} (см. текст)</p><hr /><p>Ваши ипостаси соединяются, как пара однокрылых птиц. Эта способность может наполнить одну ипостась с несколькими копиями, созданных с помощью @UUID[Compendium.pf2e.classfeatures.Item.ktgzHtKoeUZ5H8KA] или с помощью способности @UUID[Compendium.pf2e.feats-srd.Item.pJaJUmTrQkXW2s9G], или в две отдельные ипостаси (в обход обычного ограничения на одну ипостась от способности).</p><p><strong>Имманентность:</strong> Пока вы держите одну ипостась, другая возвращается, чтобы найти своего партнёра. Обе ипостаси получают возвращающуюся руну.</p><p><strong>Трансцендентность—@UUID[Compendium.pf2e.actionspf2e.Item.I08t3hnpMZSRX5Ug]:</strong> @Glyph[Action 2] (@Trait[Transcendence]{трансцендентность})</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.I08t3hnpMZSRX5Ug inline]</p>"
+  },
+  {
+   "id": "HMbpWNqksPhaxDHM",
+   "slug": "compliant-gold",
+   "name": "Податливый золотой стандарт",
+   "nameEn": "Compliant Gold",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "exemplar",
+    "ikon"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Использование:</strong> наполняет ипостась оружия ближнего боя</p><hr /><p>Вы можете приказывать своему оружию уменьшаться или увеличиваться, для удобства или силы. Даже если ваша ипостась не наделена силой, вы можете уменьшить её до миниатюрного размера (с незначительной силой) и держать её за ухом, в волосах, или в другом подобном незаметном месте. Вы можете уменьшить своё оружие или вырастить его до нормального размера, когда достаете его, убираете, меняете или берёте в руки.</p><p><strong>Имманентность:</strong> Ваша ипостась приобретает признак @Trait[Reach]{досягаемость}. Если у неё уже есть признак @Trait[Reach]{досягаемость}, то вместо обычных 5 футов она увеличивает вашу досягаемость на 10 футов.</p><p><strong>Трансцендентность—@UUID[Compendium.pf2e.actionspf2e.Item.Ypwa9HIw7uXdt25D]:</strong> @Glyph[Action 2] (@Trait[Transcendence]{трансцендентность})</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.Ypwa9HIw7uXdt25D inline]</p>"
+  },
+  {
+   "id": "6YXQT1a2C03u75zW",
+   "slug": "extract-vow-of-nonviolence",
+   "name": "Добыть обет ненасилия",
+   "nameEn": "Extract Vow of Nonviolence",
+   "level": 12,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "auditory",
+    "concentrate",
+    "exemplar"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы заманиваете или угрожаете оружию, заставляя его поклясться не причинять вам вреда. Совершите проверку Дипломатии для совершения @UUID[Compendium.pf2e.actionspf2e.Item.DCb62iCBrJXy0Ik6]{Просьбы} или проверку Запугивания, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Деморализовать} одно оружие в радиусе 60 футов — хотя большинство оружия неодушевленное и неразумное, ваши слова каким-то образом все равно могут повлиять на него, как если бы оно было живым и вы говорили на одном языке. КС для этой проверки — КС Воли существа, владеющего оружием или умеренный КС для уровня оружия, если оно без присмотра. Если оружие является разумным предметом, используйте его КС Воли. Независимо от результата спасброска, оружие временно иммунно к \"Добыче обета ненасилия\" на 1 день.</p><hr /><p><strong>Критический успех:</strong> Объект клянется не причинять вам вреда. Вы получаете сопротивление всему урону, наносимому атаками конкретным оружием, пока оно пытается смягчить причиняемый вам вред. Сопротивление равно половине вашего уровня и длится 10 минут.</p><p><strong>Успех:</strong> Как критический успех, но оставшаяся продолжительность снижается на 1 минуту каждый раз, когда оружие попадает по вам (даже если оно не наносит урона).</p><hr /><p><strong>Особенность:</strong> Когда вы получаете эту способность, выберите рассветное серебро, @UUID[Compendium.pf2e-ru.journals.JournalEntry.Vu0ZL4Lp4mxLAZHJ.JournalEntryPage.JqvMkGQ7pqdLpGwN#serebro]{Серебро}, @UUID[Compendium.pf2e-ru.journals.JournalEntry.Vu0ZL4Lp4mxLAZHJ.JournalEntryPage.JqvMkGQ7pqdLpGwN#sumerechnoe-derevo]{Сумеречное дерево} или @UUID[Compendium.pf2e-ru.journals.JournalEntry.Vu0ZL4Lp4mxLAZHJ.JournalEntryPage.JqvMkGQ7pqdLpGwN#holodnoe-zhelezo]{Холодное железо}. По какой-то причине, возможно, потому что вы недооцениваете этот материал или потому, что считаете его своим другом — вы навсегда лишаетесь возможности использовать \"Добыть обет ненасилия\" на предметах, состоящих из выбранного материала.</p>"
+  },
+  {
+   "id": "yR413t9x7poTHOCH",
+   "slug": "rapid-spark",
+   "name": "Быстрая искра",
+   "nameEn": "Rapid Spark",
+   "level": 12,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "exemplar"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "day"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Ваш ход начинается.</p><p><strong>Частота:</strong> Раз в день</p><hr /><p>Ваша искра перемещается туда, где она должна быть. Вы совершаете @UUID[Compendium.pf2e.actionspf2e.Item.9cGJBXSJW6EpgibP].</p>"
+  },
+  {
+   "id": "qsvtm35vkbB4wdUr",
+   "slug": "warped-by-rage",
+   "name": "Искаженный яростью",
+   "nameEn": "Warped by Rage",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "exemplar",
+    "ikon",
+    "morph"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Использование:</strong> наполняет телесную ипостась или носимую ипостась</p><hr /><p>Ярость проходит через ваше тело, превращая вас в боевого зверя. Наполненная ипостась получает следующие умения.</p><p><strong>Имманентность:</strong> Вы получаете эффекты заклинания @UUID[Compendium.pf2e.spells-srd.Item.wzctak6BxOW8xvFV] 4-го ранга. Вы можете отказаться от этого эффекта, когда ваша телесная ипостась обретает силу.</p><p><strong>Трансцендентность—@UUID[Compendium.pf2e.actionspf2e.Item.tHHpBREXDaafK3TF]:</strong> @Glyph[Action 1] (@Trait[Transcendence]{трансцендентность})</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.tHHpBREXDaafK3TF inline]</p>"
+  },
+  {
+   "id": "XUzuDFiQwYqL1dWc",
+   "slug": "complete-the-heros-journey",
+   "name": "Завершить путь героя",
+   "nameEn": "Complete the Hero's Journey",
+   "level": 14,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "exemplar",
+    "healing",
+    "transcendence"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "PT10M"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в 10 минут</p><p><strong>Требования:</strong> За последние 10 минут, вы высекли \"Трансцендентность искры\" как минимум из двух разных ипостасей, и в данный момент ваша божественная искра обитает в третьей ипостаси.</p><hr /><p>По мере того, как ваша божественная искра проходит через каждую из ваших ипостасей, она набирает силу и достигает кульминации своего пути, когда попадает в третью ипостась. Вы высекаете \"Трансцендентность искры\" из своей последней ипостаси, но вместо обычного эффекта она сотворяет версию за 3 действия @UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs] или @UUID[Compendium.pf2e.spells-srd.Item.wdA52JJnsuQWeyqz], усиленное до половины вашего уровня, округленного вверх.</p>"
+  },
+  {
+   "id": "Q0A9V0zoY7MMXEqE",
+   "slug": "destined-victory",
+   "name": "Предначертанная победа",
+   "nameEn": "Destined Victory",
+   "level": 14,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "exemplar",
+    "ikon"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Использование:</strong> наполняет носимую ипостась</p><hr /><p>Вы требуете сражения с выбранным врагом. Наполненная ипостась приобретает следующие умения.</p><p><strong>Имманентность:</strong> Когда враг попадает по вам \"Ударом\" оружия ближнего боя, вы получаете бонус состояния +2 к вашему КБ против следующей атаки этого противника до начала вашего следующего хода.</p><p><strong>Трансцендентность—@UUID[Compendium.pf2e.actionspf2e.Item.8r9ePG6BnrnO6YE1]:</strong> @Glyph[Action 1] (@Trait[Concentrate]{концентрация}, @Trait[Transcendence]{трансцендентность})</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.8r9ePG6BnrnO6YE1 inline]</p>"
+  },
+  {
+   "id": "h5JQvV8LEooQ5hvq",
+   "slug": "infinite-blades-celestial-arrow",
+   "name": "Бесконечные лезвия небесной стрелы",
+   "nameEn": "Infinite Blades Celestial Arrow",
+   "level": 14,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "exemplar",
+    "ikon"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Использование:</strong> наполняет ипостась оружия дальнего боя</p><hr /><p>Каждый ваш выстрел умножает духовные лезвия, кольца и другие снаряды, которые обрушиваются на ваших врагов. Наполненная ипостась приобретает следующие умения.</p><p><strong>Имманентность:</strong> Каждый раз, когда вы попадаете \"Ударом\" по врагу своей ипостасью-оружием, до двух врагов, находящихся рядом с целью, получают духовный урон, равный костям урона ипостаси оружия, так как они поражены дублированными снарядами.</p><p><strong>Трансцендентность—@UUID[Compendium.pf2e.actionspf2e.Item.JtEzSceixS0WA8wn]:</strong> @Glyph[Action 3] (@Trait[Transcendence]{трансцендентность})</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.JtEzSceixS0WA8wn inline]</p>"
+  },
+  {
+   "id": "WT8d5pjPVnh2LPxu",
+   "slug": "crown-of-rule",
+   "name": "Корона правления",
+   "nameEn": "Crown of Rule",
+   "level": 16,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "exemplar",
+    "ikon"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Использование:</strong> наполняет носимую ипостась или телесную ипостась</p><hr /><p>Этот знак отличия провозглашает ваш суверенитет. Наполненная ипостась получает следующее умение.</p><p><strong>Трансцендентность—@UUID[Compendium.pf2e.actionspf2e.Item.CJnA1wEg2kA5BXfe]:</strong> @Glyph[Action 2] (@Trait[Spirit]{дух}, @Trait[Concentrate]{концентрация}, @Trait[Mental]{ментальный}, @Trait[Transcendence]{трансцендентность})</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.CJnA1wEg2kA5BXfe inline]</p>"
+  },
+  {
+   "id": "IqaVsxjR2bsR4OU2",
+   "slug": "gift-of-the-immortal-herb",
+   "name": "Дар бессмертной травы",
+   "nameEn": "Gift of the Immortal Herb",
+   "level": 16,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "exemplar",
+    "healing",
+    "ikon",
+    "light",
+    "vitality"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Использование:</strong> наполняет телесную ипостась</p><hr /><p>Ваша кровь превращается в божественное золото, сияющее в моменты её пролития и порождающее новую жизнь. Наполненная ипостась получает следующие эффекты.</p><p><strong>Имманентность:</strong> Если божественная искра остаётся в вашей телесной ипостаси в течение 10 непрерывных минут, вы отращиваете одну повреждённую или разрушенную конечность или орган.</p><p><strong>Трансцендентность—@UUID[Compendium.pf2e.actionspf2e.Item.rU3CE5niG8vHc5x4]:</strong> @Glyph[Action 1] (@Trait[Vitality]{жизненность}, @Trait[Healing]{исцеление}, @Trait[Light]{свет}, @Trait[Transcendence]{трансцендентность})</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.rU3CE5niG8vHc5x4 inline]</p>"
+  },
+  {
+   "id": "8VSMh11XydSm8DbP",
+   "slug": "mark-of-the-sage",
+   "name": "Знак мудреца",
+   "nameEn": "Mark of the Sage",
+   "level": 16,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "exemplar",
+    "ikon"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Использование:</strong> наполняет носимую ипостась</p><hr /><p>Ваша ипостась приобретает булавку, полоску или подобную метку, показывающую, что вы мастер своего дела. Наполненная ипостась получает следующее умение.</p><p><strong>Трансцендентность—@UUID[Compendium.pf2e.actionspf2e.Item.c40APnn4a7bWhtcZ]:</strong> @Glyph[Action 2] (@Trait[Spirit]{дух}, @Trait[Concentrate]{концентрация}, @Trait[Mental]{ментальный}, @Trait[Transcendence]{трансцендентность})</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.c40APnn4a7bWhtcZ inline]</p>"
+  },
+  {
+   "id": "KnKptBcTwN9yr4GT",
+   "slug": "shroud-of-ghosts",
+   "name": "Саван призраков",
+   "nameEn": "Shroud of Ghosts",
+   "level": 16,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "exemplar",
+    "ikon"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Использование:</strong> наполняет носимую ипостась</p><hr /><p>Ваша ипостась связана с миром духов, позволяя вам частично раствориться в их мире. Наполненная ипостась получает следующее умение.</p><p><strong>Трансцендентность—@UUID[Compendium.pf2e.actionspf2e.Item.exuTl8tvVlewxVGJ]:</strong> @Glyph[Action 2] (@Trait[Illusion]{иллюзия}, @Trait[Concentrate]{концентрация}, @Trait[Incapacitation]{недееспособность}, @Trait[Transcendence]{трансцендентность})</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.exuTl8tvVlewxVGJ inline]</p>"
+  },
+  {
+   "id": "O3vj6p7K49gKKVWM",
+   "slug": "strike-rivers-seize-winds",
+   "name": "Ударим по рекам, захватим ветра",
+   "nameEn": "Strike Rivers, Seize Winds",
+   "level": 16,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "exemplar"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "PT1H"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в час; см. текст</p><hr /><p>С помощью физической силы вы можете одолеть реку, завладеть ветрами, пробить дыру в расплавленном центре планеты или создать другие нарушения окружающей среды, не используя ничего, кроме собственной силы.</p><p>Вы можете создать каждый из следующих эффектов заклинания указанного ранга, но вы не можете создавать эффекты чаще, чем раз в час, и не можете создать каждый эффект чаще, чем раз в день: <strong>4-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.Y3G6Y6EDgCY0s3fq], <strong>5-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.zfn5RqAdF63neqpP], <strong>6-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.xxWhyl81w3ckslAU], <strong>7-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.O7ZEqWjwdKyo2CUv], <strong>8-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.wi405lBjPcbF1DeR].</p><p>Создание эффектов требует того же типа и количества действий, что и для \"Сотворения этого заклинания\" и вы используете более высокий КС из КС заклинаний или КС класса, если это необходимо. Поскольку вы создаете эти эффекты с помощью своей божественной мощи, а не \"Сотворяете заклинание\" их нельзя развеять или противодействовать им.</p>"
+  },
+  {
+   "id": "dfQdJIqngKIX24UV",
+   "slug": "branched-tree-of-pain",
+   "name": "Ветвистое дерево боли",
+   "nameEn": "Branched Tree of Pain",
+   "level": 18,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "exemplar",
+    "ikon"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Использование:</strong> наполняет ипостась оружия, наносящего колющий или рубящий урон</p><hr /><p>На лезвии вашей ипостаси появляется одна или несколько зазубрин, способных причинять смертельную боль вашим врагам.</p><p><strong>Имманентность:</strong> При совершении \"Удара\" ипостасью вы получаете критический успех, если выпало 19, если результат должен быть обычным успехом. Это не влияет на 19, если результат был бы провалом.</p><p><strong>Трансцендентность—@UUID[Compendium.pf2e.actionspf2e.Item.cfQb0mBbyrjhyGf5]:</strong> @Glyph[Action 1] (@Trait[Death]{смерть}, @Trait[Transcendence]{трансцендентность})</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.cfQb0mBbyrjhyGf5 inline]</p>"
+  },
+  {
+   "id": "qv5tqbukVm49kaxn",
+   "slug": "eternity-incinerating-blaze",
+   "name": "Пламя, испепеляющее вечность",
+   "nameEn": "Eternity-Incinerating Blaze",
+   "level": 18,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "exemplar",
+    "ikon",
+    "void"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Использование:</strong> наполняет ипостась оружия</p><hr /><p>Пламя вашей божественной искры настолько горячо, что сжигает не только настоящее, но и прошлое и будущее. Каждый раз, когда вы критически попадаете ипостасью, цель становится @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{Обречена 1} или увеличивает состояние @Condition[Doomed]{обречён} на 1. Если максимальное значение @Condition[Dying]{при смерти} цели снижается до 0 благодаря этому эффекту, она немедленно умирает во вспышке духовного пламени, превращающего её тело в пепел. Этот эффект действует, даже если ипостась не наделена силой. Наполненная ипостась получает следующее умение.</p><p><strong>Трансцендентность—@UUID[Compendium.pf2e.actionspf2e.Item.ZhVJ7EUTJngrIO2Z]:</strong> @Glyph[Action 2] (@Trait[Spirit]{дух}, @Trait[Void]{пустота}, @Trait[Transcendence]{трансцендентность})</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.ZhVJ7EUTJngrIO2Z inline]</p>"
+  },
+  {
+   "id": "3JDumHt2R62HFQFI",
+   "slug": "seven-colored-cosmic-bridge",
+   "name": "Семицветный космический мост",
+   "nameEn": "Seven-Colored Cosmic Bridge",
+   "level": 18,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "exemplar",
+    "ikon"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Использование:</strong> наполняет ипостась оружия ближнего боя</p><hr /><p>Ваша божественная искра сияет в буйстве переливающихся цветов, способных нести вас сквозь мир так же быстро, как сам свет. Наполненная ипостась получает следующие умения.</p><p><strong>Имманентность:</strong> (@Trait[Light]{свет}, @Trait[Teleportation]{телепортация}) Ваше оружие рассеивает радужный свет по окрестностям, каждое из них способно стать местом назначения. Когда вы успешно \"Ударяете\" врага, вы можете свободным действием (@Glyph[Free]) телепортироваться в свободное пространство в радиусе 10 футов.</p><p><strong>Трансцендентность—@UUID[Compendium.pf2e.actionspf2e.Item.ObFY26oKlreyVIUm]:</strong> @Glyph[Action 3] (@Trait[Spirit]{дух}, @Trait[Light]{свет}, @Trait[Teleportation]{телепортация}, @Trait[Transcendence]{трансцендентность})</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.ObFY26oKlreyVIUm inline]</p>"
+  },
+  {
+   "id": "9h4EmcrN4xrRydeG",
+   "slug": "sunwrecker",
+   "name": "Крушитель солнца",
+   "nameEn": "Sunwrecker",
+   "level": 18,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "exemplar",
+    "ikon"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Использование:</strong> наполняет ипостась любого оружия</p><hr /><p>Ваше оружие обладает мощью легенд, способной выстрелить или поразить любой свет с неба. Наполненная ипостась получает следующие умения.</p><p><strong>Имманентность:</strong> (@Trait[Darkness]{тьма}) При успешном критическом попадании, оружие сотворяет @UUID[Compendium.pf2e.spells-srd.Item.4GE2ZdODgIQtg51c]{Тьму} 2 ранга с центром на цели атаки.</p><p><strong>Трансцендентность—@UUID[Compendium.pf2e.actionspf2e.Item.Y9XUwC8ihxZCfndG]:</strong> @Glyph[Action 2] (@Trait[Concentrate]{концентрация}, @Trait[Transcendence]{трансцендентность}, @Trait[Darkness]{тьма}, @Trait[Cold]{холод})</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.Y9XUwC8ihxZCfndG inline]</p>"
+  },
+  {
+   "id": "yyFEWQRO91CI4lut",
+   "slug": "cutting-without-blade",
+   "name": "Разрезать без лезвия",
+   "nameEn": "Cutting Without Blade",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "exemplar"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Хотя рассказы о ваших божественных ипостасях распространились далеко и широко, вы поняли, что поскольку все они являются проявлением вашей души, сам предмет не нужен. Ваши ипостаси распадаются на золотой свет. Все взятые вами способности @Trait[Ikon]{ипостаси} теперь применяются ко всем имеющимся у вас ипостасям, а не только к одному, и вы можете немедленно переобучить все способности @Trait[Ikon]{ипостаси}, выбранные вами более одного раза.</p><p>Каждый день во время ежедневных приготовлений вы можете выбрать одну способность @Trait[Ikon]{ипостаси} 16-го уровня или ниже и временно получить её на этот день. Вы можете поместить свою божественную искру в любой предмет, находящийся в вашем распоряжении, даже в такой неопасный, как одна прядь травы, чтобы превратить её в полнофункциональную копию вашей ипостаси, созданную из чистого божественного сияния. Вы можете сделать это как свободное действие (@Glyph[Free]) непосредственно перед или после нанесения \"Удара\" или иного использования ипостаси.</p>"
+  },
+  {
+   "id": "gNxV9fd0fh10CYj4",
+   "slug": "reach-for-immortality",
+   "name": "Достичь бессмертия",
+   "nameEn": "Reach for Immortality",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "exemplar"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "day"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в день</p><hr /><p>Ваша божественная искра теперь горит в вашей душе, приближая вас к порогу бессмертия. Вы перестаете стареть. Когда вы умираете по какой-либо причине, вы можете высечь \"Трансцендентность искры\" свободным действием, которое можно совершить в любой момент, независимо от вашего текущего состояния. Вы тянетесь к своей божественной искре и хватаете её в руку, чтобы выжить с 0 ОЗ, очистившись от всех негативных состояний. Вдохновленный эти возвращением к жизни, вы затем исцеляете себя на половину максимальных ОЗ, \"Встаете\", мгновенно призываете все имеющиеся у вас ипостаси в руку и \"Переносите имманентность\" в любую из ваших ипостасей.</p>"
+  },
+  {
+   "id": "FwWbCQ34i2EN5or1",
+   "slug": "remake-the-world",
+   "name": "Переделать мир",
+   "nameEn": "Remake the World",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "divine",
+    "exemplar"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Ударим по рекам, захватим ветра"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>На кратчайшие мгновения вы можете проникнуть в мир истинных богов, обретя силу изменять реальность по своему желанию. Раз в день вы можете вызвать эффект сакрального заклинания 8-го ранга или ниже. Заклинание должно быть обычным или таким, к которому у вас есть доступ, и оно требует столько же действий, сколько обычно требуется для его сотворения. Используйте ваш КС класса вместо любого необходимого КС заклинаний или КС класса минус 10 вместо любого необходимого модификатора противодействия или модификатора атаки заклинания.</p><p>Поскольку вы создаете эти эффекты с помощью своей божественной мощи, их нельзя развеять или противодействовать им, также как у @UUID[Compendium.pf2e.feats-srd.Item.O3vj6p7K49gKKVWM].</p>"
+  }
+ ]
+}

@@ -1,0 +1,2409 @@
+{
+ "source": "https://roll34.bayracraft.co.in",
+ "system": "8.7.2",
+ "babele": "2.9.1",
+ "pack": "pf2e.feats-srd",
+ "className": "rogue",
+ "fetchedAt": "2026-12-15T17:26:26.853Z",
+ "traitNames": {
+  "rogue": "Rogue",
+  "flourish": "Flourish",
+  "ranger": "Ranger",
+  "exploration": "Exploration",
+  "stance": "Stance",
+  "swashbuckler": "Swashbuckler",
+  "concentrate": "Concentrate",
+  "manipulate": "Manipulate",
+  "secret": "Secret",
+  "investigator": "Investigator",
+  "fighter": "Fighter",
+  "emotion": "Emotion",
+  "fear": "Fear",
+  "mental": "Mental",
+  "occult": "Occult",
+  "bard": "Bard",
+  "magical": "Magical",
+  "move": "Move",
+  "extradimensional": "Extradimensional",
+  "incapacitation": "Incapacitation",
+  "gunslinger": "Gunslinger",
+  "commander": "Commander"
+ },
+ "links": {
+  "Compendium.pf2e.spells-srd.Item.gpzpAAAJ1Lza2JVl": "Обнаружение магии",
+  "Compendium.pf2e.spells-srd.Item.uqlxMQQeSGWEVjki": "Истинное зрение",
+  "Compendium.pf2e.spells-srd.Item.LQzlKbYjZSMFQawP": "Обнаружение",
+  "Compendium.pf2e.spells-srd.Item.r784cIz17eWujtQj": "Видение",
+  "Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W": "Скрыт",
+  "Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60": "Ничком",
+  "Compendium.pf2e.actionspf2e.Item.OdIUybJ3ddfL7wzj": "Встать",
+  "Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4": "Красться",
+  "Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo": "Вспомнить информацию",
+  "Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB": "Шаг",
+  "Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR": "Удар",
+  "Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg": "Застигнут врасплох",
+  "Compendium.pf2e.classfeatures.Item.hmShTfPOcTaKgbf4": "Реагирующий удар",
+  "Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz": "Сотворение заклинания",
+  "Compendium.pf2e.actionspf2e.Item.QNAVeNKtHA0EUw4X": "Финт",
+  "Compendium.pf2e.feats-srd.Item.ALbosSUygdq4T1Yk": "Отравленное оружие",
+  "Compendium.pf2e.actionspf2e.Item.ZXvJGxMJc0HRpcQh": "Вдохновленная уловка",
+  "Compendium.pf2e.feat-effects.Item.ed9iJxdHuft6bDFF": "Эффект: Смертельное отравленное оружие",
+  "Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6": "Отключение устройства",
+  "Compendium.pf2e.actionspf2e.Item.bp0Up04x3dzGK5bB": "Ослабляющий удар",
+  "Compendium.pf2e.feat-effects.Item.emSh1VxHVtTmt925": "Эффект: Методичные ослабления (Взятие в тиски)",
+  "Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm": "Поднять щит",
+  "Compendium.pf2e.actionspf2e.Item.ust1jJSCZQUhBZIz": "Укрыться",
+  "Compendium.pf2e.feat-effects.Item.4HNPQ6pnMDRe8jaN": "Эффект: Методичные ослабления (Укрытие)",
+  "Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6": "Перемещение",
+  "Compendium.pf2e.feats-srd.Item.dNH8OHEvx3vI9NBQ": "Ловкое уклонение",
+  "Compendium.pf2e.spells-srd.Item.V8wXOsoejQhe6CyG": "Форма пара",
+  "Compendium.pf2e.classfeatures.Item.j1JE61quDxdge4mg": "Внезапная атака",
+  "Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf": "Необнаружен",
+  "Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa": "Спрятаться",
+  "Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC": "Спрятан",
+  "Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML": "Невидимый",
+  "Compendium.pf2e.spells-srd.Item.0qaqksrGGDj74HXE": "Разоблачающий свет",
+  "Compendium.pf2e.spells-srd.Item.jwK43yKsHTkJQvQ9": "Увидеть невидимое",
+  "Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ": "Поиск",
+  "Compendium.pf2e.feats-srd.Item.MjhCcwGKyI5dpNIY": "Идеальное отвлечение",
+  "Compendium.pf2e.conditionitems.Item.1wQY3JYyhMYeeV2G": "Замечен",
+  "Compendium.pf2e.spells-srd.Item.WPXzPl7YbMEIGWfi": "Обманка",
+  "Compendium.pf2e.actionspf2e.Item.kV3XM0YJeS2KCSOb": "Разведывать",
+  "Compendium.pf2e.feat-effects.Item.RxDDXK52lwyHXl7v": "Эффект: Предупреждение разведчика",
+  "Compendium.pf2e.feats-srd.Item.RsNvCSrCN7czHC0G": "Рикошетящая стойка (Плут)",
+  "Compendium.pf2e.feat-effects.Item.JUgx48XHMz4QM4Ir": "Эффект: Тактические ослабления (Без взятия в тиски)",
+  "Compendium.pf2e.feats-srd.Item.bh2jHyyYrkLMsIdX": "Дальновидный планировщик",
+  "Compendium.pf2e.feats-srd.Item.lHFz4MmebvPqTb0A": "Предусмотрительный расходник",
+  "Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F": "Взаимодействовать",
+  "Compendium.pf2e.actionspf2e.Item.qVNVSmsgpKFGk9hV": "Скрыть объект",
+  "Compendium.pf2e.actionspf2e.Item.1xRFPTFtWtGJ9ELw": "Понять намерение",
+  "Compendium.pf2e.feat-effects.Item.5v0ndPPMfZwhiVZF": "Эффект: Предсказуемо!",
+  "Compendium.pf2e.actionspf2e.Item.RDXXE7wMrSPCLv5k": "Украсть",
+  "Compendium.pf2e.feats-srd.Item.9XALeVNcmlIxf3tJ": "Двойной финт",
+  "Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei": "Схвачен",
+  "Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM": "Сдерживаем",
+  "Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9": "Вырваться",
+  "Compendium.pf2e.classfeatures.Item.3KPZ7svIO6kmmEKH": "Головорез",
+  "Compendium.pf2e.equipment-srd.Item.jaEEvuQ32GjAa8jy": "Просторная сумка (Вид 1)",
+  "Compendium.pf2e.actionspf2e.Item.ijZ0DDFpMkWqaShd": "Ловкость рук",
+  "Compendium.pf2e.equipment-srd.Item.HEvuhktgeFXdlDKm": "Межпространственный тайник",
+  "Compendium.pf2e.feat-effects.Item.7hRgBo0fRQBxMK7g": "Эффект: Отвлекающий финт",
+  "Compendium.pf2e.feats-srd.Item.AbgHCPWOKULeXrJ2": "Коварный удар",
+  "Compendium.pf2e.feat-effects.Item.ahkqz1fpSBM3BSdn": "Эффект: Коварный захват",
+  "Compendium.pf2e.feats-srd.Item.F6ZAceuDpiM9bUiF": "Ловкий перекат",
+  "Compendium.pf2e.action-macros.Macro.v3dlDjFlOmT5T2gC": "Прыжок в высоту: Атлетика",
+  "Compendium.pf2e.action-macros.Macro.QPsV0qi2zXm7syt6": "Прыжок в длину: Атлетика",
+  "Compendium.pf2e.feat-effects.Item.ZZXIUvZqqIxkMfYa": "Эффект: Точные ослабления",
+  "Compendium.pf2e.feat-effects.Item.ttIvoQUl1yG5K62o": "Эффект: Берегись",
+  "Compendium.pf2e.feat-effects.Item.Rgt9hH3W1oh9dvku": "Эффект: Жестокие ослабления",
+  "Compendium.pf2e.actionspf2e.Item.Rlp7ND33yYfxiEWi": "Мастерский удар",
+  "Compendium.pf2e.classfeatures.Item.wAh2riuFRzz0edPl": "Вор",
+  "Compendium.pf2e.classfeatures.Item.ZvfxtUMtfIOLYHyg": "Негодяй",
+  "Compendium.pf2e.classfeatures.Item.RyOkmu0W9svavuAB": "Тайный лидер",
+  "Compendium.pf2e.feats-srd.Item.qgn9YpmmmnB17mzD": "Посвящение мстителя",
+  "Compendium.pf2e.classfeatures.Item.w6rMqmGzhUahdnA7": "Неожиданная атака",
+  "Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm": "Выслеживать добычу",
+  "Compendium.pf2e.classfeatures.Item.pZYkb12t5DSwtts7": "Опыт с лёгкими доспехами",
+  "Compendium.pf2e.classfeatures.Item.SHpjmM4A3Sw4GgDz": "Мастерство лёгких доспехов"
+ },
+ "rolls": {
+  "@Damage[2d4[poison]]": "2d4 урона ядом",
+  "@Damage[4d4[poison]]": "4d4 урона ядом",
+  "@Damage[3d6[bleed]]": "3d6 продолжительного урона кровотечением"
+ },
+ "features": {
+  "Sneak Attack": {
+   "id": "j1JE61quDxdge4mg",
+   "pack": "pf2e.classfeatures",
+   "name": "Внезапная атака",
+   "description": "<p>Когда ваш враг не может должным образом защитить себя, вы используете преимущество, чтобы нанести дополнительный урон. Если вы наносите @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR] по @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg] существу @Trait[Agile]{быстрым} или @Trait[Finesse]{точным} оружием ближнего боя, @Trait[Agile]{быстрой} или @Trait[Finesse]{точной} безоружной атакой, дистанционной атакой оружием или дистанционной безоружной атакой, то наносите дополнительные 1d6 точного урона. Для дистанционной атаки метательным оружием ближнего боя, это оружие также должно быть @Trait[Agile]{быстрым} или @Trait[Finesse]{точным}.</p><p>По мере увеличение вашего уровня, также увеличивается количество костей урона внезапной атаки. Увеличьте количество костей на одну на 5-м, 11-м и 17-м уровнях.</p>"
+  },
+  "Surprise Attack": {
+   "id": "w6rMqmGzhUahdnA7",
+   "pack": "pf2e.classfeatures",
+   "name": "Неожиданная атака",
+   "description": "<p>Вы вступаете в бой быстрее, чем враги могут отреагировать. В первый раунд боя, если вы для инициативы использовали Обман или Скрытность, существа, которые еще не действовали считаются для вас @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнутыми врасплох}.</p>"
+  },
+  "Deny Advantage": {
+   "id": "PNpmVmD21zViDtGC",
+   "pack": "pf2e.classfeatures",
+   "name": "Лишить преимущества",
+   "description": "<p>Как тот, кто использует чужие уязвимости себе во благо, вы не позволяете другим такой роскоши. Вы не @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнуты врасплох} для @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Спрятанных}, @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Необнаруженных}, или берущих в тиски существ, если они вашего уровня или меньше, или существ, совершающих @UUID[Compendium.pf2e.classfeatures.Item.w6rMqmGzhUahdnA7]{Неожиданную атаку}, которые вашего уровня или меньше. Однако, они могут помочь взять вас в тиски своим союзникам.</p>"
+  },
+  "Weapon Tricks": {
+   "id": "v8UNEJR5IDKi8yqa",
+   "pack": "pf2e.classfeatures",
+   "name": "Трюки с оружием",
+   "description": "<p>Вы досконально знакомы с используемым оружием. Вы становитесь экспертом обращения с простым и воинским оружием, а также экспертом безоружных атак. Когда вы совершаете критически успешный бросок атаки по @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнутому врасплох} противнику, используя @Trait[Agile]{быстрое} или @Trait[Finesse]{точное} оружие или безоружную атаку, то применяете эффект критической специализации использованного оружия или безоружной атаки.</p>"
+  },
+  "Evasive Reflexes": {
+   "id": "oa3TJpPnvL98EUHh",
+   "pack": "pf2e.classfeatures",
+   "name": "Рефлексы уклонения",
+   "description": "<p>Вы научились быстро двигаться, чтобы избегать взрывов, дыхания дракона или чего похуже. Ваше мастерство спасбросков Рефлекса улучшается до мастера. Когда при спасброске Рефлекса вы получаете успех, результат считается критическим успехом.</p>"
+  },
+  "Debilitating Strike": {
+   "id": "9SruVg2lZpNaYLOB",
+   "pack": "pf2e.classfeatures",
+   "name": "Ослабляющий удар",
+   "description": "<p>Пользуясь открывшимся для удара врагом, вы одновременно мешаете и вредите своему врагу. Вы получаете свободное действие @UUID[Compendium.pf2e.actionspf2e.Item.bp0Up04x3dzGK5bB].</p>"
+  },
+  "Master Tricks": {
+   "id": "myvcir1LEkaVxOlE",
+   "pack": "pf2e.classfeatures",
+   "name": "Мастерские трюки",
+   "description": "<p>Вы отточили плутовское мастерство боя. Ваше мастерство безоружных атак, а также обращения с простым и воинским оружием, улучшается до мастера.</p>"
+  },
+  "Double Debilitation": {
+   "id": "W1FkMHYVDg3yTU5r",
+   "pack": "pf2e.classfeatures",
+   "name": "Двойное ослабление",
+   "description": "<p>Ваши преимущественные атаки влияют особенно пагубно. Когда вы используете @UUID[Compendium.pf2e.actionspf2e.Item.bp0Up04x3dzGK5bB]{Ослабляющий удар}, то можете одновременно применить 2 ослабления; избавление от одного снимает и второе.</p>"
+  },
+  "Master Strike": {
+   "id": "SUUdWG0t33VKa5q4",
+   "pack": "pf2e.classfeatures",
+   "name": "Мастерский удар",
+   "description": "<p>Вы можете одним ударом вывести из строя неосторожного противника. Ваше мастерство КС класса плута улучшается до мастера. Вы получаете свободное действие @UUID[Compendium.pf2e.actionspf2e.Item.Rlp7ND33yYfxiEWi].</p>"
+  },
+  "Rogue's Racket": {
+   "id": "uGuCGQvUmioFV2Bd",
+   "pack": "pf2e.classfeatures",
+   "name": "Род деятельности",
+   "description": "<p>Когда вы вступили на путь плута, вы начали развивать свой собственный стиль, чтобы осуществлять свою незаконную деятельность. Ваш род деятельности формирует ваши мошеннические методы и то, как вы подходите к работе, формируя свою репутацию в преступном мире для определенного типа работы. Клиент с тугими карманами может даже нанять команду воров для конкретного ограбления, каждый из которых специализируется на разных задачах, чтобы покрыть все аспекты. Выберите род деятельности.</p><ul><li>@UUID[Compendium.pf2e.classfeatures.Item.wAh2riuFRzz0edPl]</li><li>@UUID[Compendium.pf2e.classfeatures.Item.3KPZ7svIO6kmmEKH]</li><li>@UUID[Compendium.pf2e.classfeatures.Item.ZvfxtUMtfIOLYHyg]</li><li>@UUID[Compendium.pf2e.classfeatures.Item.RyOkmu0W9svavuAB]</li></ul>"
+  }
+ },
+ "options": {
+  "Avenger": {
+   "id": "ONKUKCdsbGwhVoUb",
+   "pack": "pf2e.classfeatures",
+   "name": "Мститель",
+   "description": "<p>Обучаясь вдали от посторонних глаз, вы используете скрытность, запугивание и смертоносные клинки, чтобы искоренить угрозы для своей церкви. Вы должны выбрать @UUID[Compendium.pf2e.feats-srd.Item.qgn9YpmmmnB17mzD] в качестве способности класса 2-го уровня.</p><p><strong>Предварительные условия:</strong> Вы должны быть плутом.</p><p><strong>Корректировки мстителя:</strong> Вы должны выбрать божество, последователем которого будете.</p><p>Вы обучены Запугиванию, Религии, Скрытности, божественному навыку даруемому вашим родом деятельности и дополнительным навыкам в количестве, равном 3 + ваш модификатор Интеллекта, вместо своего обычного мастерства навыков.</p><p>Вы должны выбрать род деятельности мстителя, в качестве рода деятельности плута.</p><p>Вы не получаете особенность класса @UUID[Compendium.pf2e.classfeatures.Item.w6rMqmGzhUahdnA7]. Вы получаете действие @UUID[Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm].</p><h2>Род деятельности — Мститель</h2><p>Жрецы вашей веры обучили вас быть точным, но жестоким оружием, и вы отказались от сложной хитрости ради быстрой и смертоносной эффективности. Тонкость и обман имеют своё применение, но когда фальшивая улыбка не срабатывает, ваши клинки по-своему докапываются до истины.</p><p>Вы обучены обращению с предпочитаемым оружием божества. Каждый раз, когда вы получаете особенность класса, дающую вам экспертное или более высокое мастерство обращения с простым или воинским оружием, вы также получаете этот ранг мастерства для обращения с предпочитаемым оружием вашего божества.</p><p>Вы можете наносить внезапную атаку по своей добыче, используя предпочитаемое оружие божества, в дополнение к оружию, указанному в особенности класса @UUID[Compendium.pf2e.classfeatures.Item.j1JE61quDxdge4mg]. Когда вы получаете критический успех броска атаки с помощью предпочитаемого оружия божества и цель имеет состояние @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg], вы также применяете эффект критической специализации оружия.</p><p>Вы обучены божественному навыку и ношению средних доспехов; если вы уже обучены божественному навыку своего божества, вместо него вы обучены другому навыку на ваш выбор. В качестве ключевого атрибута вы можете выбрать Силу. Когда вы получаете @UUID[Compendium.pf2e.classfeatures.Item.pZYkb12t5DSwtts7], вы также становитесь экспертом ношения средних доспехов, а когда вы получаете @UUID[Compendium.pf2e.classfeatures.Item.SHpjmM4A3Sw4GgDz], вы также становитесь мастером ношения средних доспехов.</p>"
+  },
+  "Eldritch Trickster": {
+   "id": "D8qtAo2w4jsqjBrM",
+   "pack": "pf2e.classfeatures",
+   "name": "Таинственный трикстер",
+   "description": "<p>Когда речь заходит о крупном ограблении, каждый уважающий себя плут знает, что магия может привнести хаос в тщательные планы, будь то в виде арканных защит или надоедливых прорицаний. Вы балуетесь магией ровно настолько, чтобы было проще справиться с этими проблемами, используя вспомогательные заклинания и добавляя немного своей собственной магии. Вы можете быть одиноким вором, совершающим кражи со взломом, которые не могут быть объяснены только мастерством, или специалистом, вызванным другими мошенниками, чтобы иметь дело с магическими мерами безопасности. Вы даже можете быть законно наняты для тестирования магической защиты или сами создавать такие.</p><p>Выберите мультиклассовый архетип, у которого есть способности простого, экспертного и мастерского колдовства. Вы получаете способность посвящения этого архетипа в качестве бонусной способности, даже если не соответствуете ее предварительному условию по уровню, однако вы должны соответствовать ее другим предварительным условиям. Для вас способность плута @UUID[Compendium.pf2e.feats-srd.Item.mxO7u59ms58q7zyj]{Магический трикстер} имеет предварительное условие 2-го уровня, а не 4-го. В качестве ключевого атрибута вы можете выбрать атрибут колдовства выбранного мультиклассового архетипа.</p>"
+  },
+  "Mastermind": {
+   "id": "RyOkmu0W9svavuAB",
+   "pack": "pf2e.classfeatures",
+   "name": "Тайный лидер",
+   "description": "<p>Там, где другие могут использовать ловкость рук или красноречие для достижения своих целей, вы полагаетесь на свой интеллект, чтобы придумывать сложные схемы. Вы скорее видите свои действия как шахматную игру, всегда планируя 10 ходов наперед, когда другие планируют только 3. Вы можете быть детективом, решившим раскрыть преступление, или мастером шпионажа на службе у могущественной семьи или нации. Если вы действуете вне закона, то можете быть начинающим криминальным авторитетом или информационным брокером, отлично направляющим других на подходящую работу.</p><p>Если вы успешно идентифицируете существо используя @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo], то до начала вашего следующего хода оно @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg] для ваших атак; при критическом успехе оно @Condition[Off-guard]{застигнуто врасплох} для ваших атак на 1 минуту.</p><p>Вы обучены Обществу и одному из следующих навыков на свой выбор: Аркана, Природа, Оккультизм или Религия. Вы можете выбрать Интеллект в качестве ключевого атрибута.</p>"
+  },
+  "Ruffian": {
+   "id": "3KPZ7svIO6kmmEKH",
+   "pack": "pf2e.classfeatures",
+   "name": "Головорез",
+   "description": "<p>Вы предпочитаете применять грубую силу или запугивать других, а не полагаться на хитрости или причудливые трюки. Вы можете быть головорезом в организованной преступности, бандитом с большой дороги или дворянином, который запугивает других, угрожая влиянием вашей семьи. Или, вы можете использовать свои навыки по честному, в частной службе безопасности или в качестве охранника в городе с правильными нравами.</p><p>Вы используете любые инструменты, которые у вас есть под рукой, чтобы сделать свою работу. Вы можете наносить внезапные атаки с любым оружием, а не только оружием перечисленным в @UUID[Compendium.pf2e.classfeatures.Item.j1JE61quDxdge4mg]. Это преимущество не распространяется на простое оружие с костью урона больше d8, а также воинским или продвинутым оружием с костью урона больше d6 (Учитывая способности, изменяющие размер кости урона). Когда вы совершаете критически успешный бросок атаки используя это оружие и цель @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg], то вы еще применяете эффект критической специализации для оружия которым владеете.</p><p>Вы обучены Запугиванию и ношению средних доспехов. Вы можете выбрать Силу в качестве ключевого атрибута. Когда вы становитесь экспертом ношения лёгких доспехов, то еще становитесь экспертом средних доспехов, а когда становитесь мастером ношения лёгких доспехов, вы также становитесь мастером ношения средних доспехов.</p>"
+  },
+  "Scoundrel": {
+   "id": "ZvfxtUMtfIOLYHyg",
+   "pack": "pf2e.classfeatures",
+   "name": "Негодяй",
+   "description": "<p>Вы быстро болтаете, льстите и остры на язык, дабы избежать опасности и выпутаться из сложных ситуаций. Вы можете быть шулером или мошенником, путешествующим с места на место придумывая новую историей или схему. Ваш род деятельности также идеально подходит для некоторых уважаемых профессий, таких как адвокат, дипломат или политик.</p><p>Когда вы успешно делаете @UUID[Compendium.pf2e.actionspf2e.Item.QNAVeNKtHA0EUw4X], цель до конца вашего следующего хода @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg] для ваших атак ближнего боя. При критическом успехе до конца вашего следующего хода цель @Condition[Off-guard]{застигнута врасплох} для всех атак ближнего боя, а не только для ваших. Если вы делаете \"Финт\" @Trait[Agile]{быстрым} или @Trait[Finesse]{точным} оружием ближнего боя, вы можете сделать \"Шаг\" сразу после \"Финта\" свободным действием.</p><p>Вы обучены Обману и Дипломатии. Вы можете выбрать Харизму в качестве ключевого атрибута.</p>"
+  },
+  "Thief": {
+   "id": "wAh2riuFRzz0edPl",
+   "pack": "pf2e.classfeatures",
+   "name": "Вор",
+   "description": "<p>Ничто не сравнится с трепетом от того, чтобы взять что-то принадлежащее другому. Вы можете быть карманником, работающим на улицах, грабителем, пробирающимся через окна, или консультантом, проверяющим защиту клиентов.</p><p>Когда вспыхивает драка, вы предпочитаете быстрое, лёгкое оружие, и бьёте по уязвимым местам. Когда вы наносите \"Удар\" ближнего боя @Trait[Finesse]{точным} оружием ближнего боя или @Trait[Finesse]{точной} безоружной атакой ближнего боя, то к броскам урона можете добавлять свой модификатор Ловкости, вместо модификатора Силы как обычно.</p><p>Вы обучены Воровству.</p>"
+  }
+ },
+ "feats": [
+  {
+   "id": "dNH8OHEvx3vI9NBQ",
+   "slug": "nimble-dodge",
+   "name": "Ловкое уклонение",
+   "nameEn": "Nimble Dodge",
+   "level": 1,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Существо целится в вас атакой, и вы можете видеть атакующего.</p><p><strong>Требования:</strong> Вы не @UUID[Compendium.pf2e.conditionitems.Item.D5mg6Tc7Jzrj6ro7]{Перегружены}.</p><hr /><p>Вы ловко уворачиваетесь, получая против спровоцировавшей атаки бонус обстоятельства +2 к КБ.</p>"
+  },
+  {
+   "id": "9CaaU5szcf3mtJXD",
+   "slug": "overextending-feint",
+   "name": "Рассредотачивающий финт",
+   "nameEn": "Overextending Feint",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Обучен Обману"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Когда вы одурачиваете противника, вместо того, чтобы застать его врасплох, вы заставляете его переусердствовать при следующей атаке. При успешном @UUID[Compendium.pf2e.actionspf2e.Item.QNAVeNKtHA0EUw4X], вы можете использовать следующие эффекты успеха и критического успеха, вместо других эффектов, которые произойдут при \"Финте\". Вы можете выбрать другой эффект каждый раз, когда используете \"Финт\" против врага.</p><hr /><p><strong>Критический успех:</strong> Цель получает штраф обстоятельства −2 ко всем броскам атаки по вам до конца её следующего хода.</p><p><strong>Успех:</strong> Цель получает штраф обстоятельства −2 к своему следующему броску атаки по вам до конца её следующего хода.</p>"
+  },
+  {
+   "id": "eww9tuiXPnZFZ3DU",
+   "slug": "plant-evidence",
+   "name": "Подкладывание улики",
+   "nameEn": "Plant Evidence",
+   "level": 1,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Карманник"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете подложить человеку один предмет легкой или незначительной массы, который держите в руках, так, чтобы он не заметил, преуспев в проверке @Check[thievery|defense:perception]{Воровства} против его КС Восприятия. Если у вас есть род деятельности @UUID[Compendium.pf2e.classfeatures.Item.3KPZ7svIO6kmmEKH], то можете сделать это свободным действием (@Glyph[Free]) когда успешно @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Толкаете} цель.</p>"
+  },
+  {
+   "id": "oA866uVEFu1OrAX0",
+   "slug": "trap-finder",
+   "name": "Искатель ловушек",
+   "nameEn": "Trap Finder",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "investigator",
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>У вас есть интуитивное чутьё, которое предупреждает вас об опасности и наличии ловушек. Вы получаете бонус обстоятельства +1 к проверкам Восприятия, чтобы искать ловушки, к КБ против атак от ловушек, и к спасброскам против ловушек. Даже если вы не @UUID[Compendium.pf2e.actionspf2e.Item.TiNDYUGlMmxzxBYU]{Ищете}, вы получаете проверку обнаружения ловушек, которые обычно требуют активного поиска. Вам всё ещё необходимо удовлетворять любым другим требованиям для поиска ловушки.</p><p>Вы можете обезвреживать ловушки, которые требуют быть мастером Воровства. Если вы являетесь мастером Воровства, то можете обезвреживать ловушки, которые требуют ранга легенды, и ваш бонус обстоятельства против ловушек повышается до +2.</p>"
+  },
+  {
+   "id": "YKqMuuC8j35NFh92",
+   "slug": "tumble-behind-rogue",
+   "name": "Проскочить за спину (Плут)",
+   "nameEn": "Tumble Behind (Rogue)",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы проскакиваете под врагом, оказываясь за спиной, чтобы застигнуть его врасплох. Когда вам успешно удается [[/act tumble-through]], то враг, через чьё пространство вы проскочили, @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg] для вашей следующей атаки до конца вашего хода.</p>"
+  },
+  {
+   "id": "9XALeVNcmlIxf3tJ",
+   "slug": "twin-feint",
+   "name": "Двойной финт",
+   "nameEn": "Twin Feint",
+   "level": 1,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете двумя оружиями ближнего боя, по одному в каждой руке</p><hr /><p>Вы совершаете ошеломляющую серию атак обоими оружиями, используя первую атаку, чтобы сбить противника с толку, для второй атаки под другим углом. Сделайте один @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR] по существу каждым из ваших двух оружий ближнего боя, оба по одной цели. Цель автоматически @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg] для второй атаки. Примените ваш штраф множественных атак к \"Ударам\" как обычно.</p>"
+  },
+  {
+   "id": "gjec0ts3wkFbjvHN",
+   "slug": "youre-next",
+   "name": "Ты — следующий",
+   "nameEn": "You're Next",
+   "level": 1,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "emotion",
+    "fear",
+    "mental",
+    "rogue",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Обучен Запугиванию"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы снизили ОЗ врага до 0.</p><hr /><p><strong>Плут:</strong> Убив врага, вы угрожаете другому. Попытайтесь @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Деморализовать} существо в радиусе 60 футов с бонусом обстоятельства +2. Если вы являетесь легендой Запугивания, то можете использовать эту способность свободным действием (@Glyph[Free]) с тем же триггером.</p><p><strong>Сорвиголова:</strong> Убив врага, вы угрожающе обещаете другому, что он — следующий. Совершите проверку Запугивания с бонусом обстоятельства +2, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Деморализовать} одно существо, которое вы можете видеть, и которое может видеть вас. Если вы являетесь легендой Запугивания, то можете использовать эту способность свободным действием (@Glyph[Free]) с тем же триггером.</p>"
+  },
+  {
+   "id": "DYUlMxh7TDgEh9xB",
+   "slug": "brutal-beating",
+   "name": "Жестокое избиение",
+   "nameEn": "Brutal Beating",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "emotion",
+    "fear",
+    "mental",
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Род деятельности головореза"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Жестокость ваших критических ударов подрывает уверенность врагов. Всякий раз, когда ваш @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR] критически попадает и наносит урон, цель получает состояние @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Напуган 1}.</p>"
+  },
+  {
+   "id": "D1o7GUraoFFzjaub",
+   "slug": "clever-gambit",
+   "name": "Умная уловка",
+   "nameEn": "Clever Gambit",
+   "level": 2,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Род деятельности тайного лидера"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Ваш @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR] критически попадает и наносит урон существу, которое вы идентифицировали с помощью @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]</p><hr /><p>Ваши тактики боя основаны на оценке возможностей противников, что позволяет вам быстро и максимально выгодно подстраивать свои движения. Вы делаете @UUID[Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB] или @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]; это движение не провоцирует реакции от спровоцировавшего существа.</p>"
+  },
+  {
+   "id": "hLYoIjH8gPEVXyWG",
+   "slug": "distracting-feint",
+   "name": "Отвлекающий финт",
+   "nameEn": "Distracting Feint",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Род деятельности негодяя"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваши @UUID[Compendium.pf2e.actionspf2e.Item.QNAVeNKtHA0EUw4X] отвлекают сильнее чем обычно, дезориентируя врагов и позволяя вашим союзникам получить большее преимущество. Пока существо @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg] вашим \"Финтом\", оно ещё получает штраф обстоятельства −2 к проверкам Восприятия и спасброскам Рефлекса.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.7hRgBo0fRQBxMK7g]</p>"
+  },
+  {
+   "id": "80CEAB05TP5ki9iW",
+   "slug": "fanes-fourberie",
+   "name": "Проделки Фейн",
+   "nameEn": "Fane's Fourberie",
+   "level": 2,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "rogue",
+    "stance",
+    "swashbuckler"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Стелла Фейн усовершенствовала технику использования игральных карт в качестве оружия, которая состоящей отчасти из ловкости рук, отчасти из магии.</p><p>Когда вы войдете в эту стойку, относитесь к @UUID[Compendium.pf2e.equipment-srd.Item.EsqFTJXcmzfngRgL]{Игральным картам} как к кинжалам или дротикам; вы можете использовать игральную карту любыми способами в качестве выбранного оружия, пока стойка не закончится. Пока большая часть колоды остаётся в вашем распоряжении, все потерянные или брошенные карты можно найти за 1 минуту. В противном случае оставшиеся карты скорее всего, будут потеряны или уничтожены.</p><p>Персонаж, имеющий эту способность, может зачаровать одну колоду игральных карт в качестве магического оружия, гравируя на нее основные руны и руны свойств непосредственно на колоду карт.</p>"
+  },
+  {
+   "id": "FrlhErsjR6fEn6kX",
+   "slug": "minor-magic",
+   "name": "Простая магия",
+   "nameEn": "Minor Magic",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы баловались небольшими магическими умениями. Выберите арканную, сакральную, оккультную или природную магию, и получите 2 простых чар доступных этому обычаю. Вы получаете активность @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz], ваш ключевой атрибут колдовства — Харизма, и вы становитесь обучены атакам заклинаниями и КС заклинаний.</p>"
+  },
+  {
+   "id": "RAymYRO2SLNNzKVk",
+   "slug": "mobility",
+   "name": "Подвижность",
+   "nameEn": "Mobility",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы двигаетесь таким образом, что не даете врагам возможности для ответного удара. Когда вы совершаете @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6], чтобы пройти половину своей Скорости или меньше, то это действие не провоцирует реакции. Вы можете использовать <em>\"Подвижность\"</em> когда @UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{Карабкаетесь}, @UUID[Compendium.pf2e.actionspf2e.Item.cS9nfDRGD83bNU1p]{Летите} или @UUID[Compendium.pf2e.actionspf2e.Item.c8TGiZ48ygoSPofx]{Плывете} вместо \"Перемещения\", если у вас есть соответствующий вид движения.</p>"
+  },
+  {
+   "id": "qFt6zyWVX1njJf1l",
+   "slug": "quick-draw",
+   "name": "Быстрый выхват",
+   "nameEn": "Quick Draw",
+   "level": 2,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "gunslinger",
+    "ranger",
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы достаете оружие и атакуете одним движением. Вы используете @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F], чтобы достать оружие, и потом совершаете @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR] этим оружием.</p>"
+  },
+  {
+   "id": "OiY0L3WvjwlQQ4iG",
+   "slug": "strong-arm",
+   "name": "Сильная рука",
+   "nameEn": "Strong Arm",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Когда вы совершаете @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR] метательным оружием, шаг дистанции оружия увеличивается на 10 футов.</p>"
+  },
+  {
+   "id": "4f65nrWVzTG8Njj8",
+   "slug": "unbalancing-blow",
+   "name": "Дисбалансирующий удар",
+   "nameEn": "Unbalancing Blow",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Род деятельности вора"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Запутывая свои атаки в изящной последовательности, вы выводите своих врагов из равновесия. Всякий раз, когда ваш @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR] критически попадает и наносит урон, до конца вашего следующего хода цель @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg] для ваших атак.</p>"
+  },
+  {
+   "id": "eoDDjIGAA67Z7rQt",
+   "slug": "underhanded-assault",
+   "name": "Коварное нападение",
+   "nameEn": "Underhanded Assault",
+   "level": 2,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Обучен Скрытности"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы извлекаете выгоду из отвлечения, которое обеспечивает союзник. Вы [[/act sneak options=underhanded-assault]]{Крадётесь} к противнику рядом с одним из ваших союзников. Вы можете совершить проверку @Check[stealth]{Скрытности} против врага, к которому подкрадываетесь, как если бы были @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC], даже если вы @UUID[Compendium.pf2e.conditionitems.Item.1wQY3JYyhMYeeV2G] им. Вы получаете штраф −2 к проверке Скрытности. Если ваша проверка Скрытности против выбранного врага успешна, то в конце подкрадывания можете сделать по нему @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR] ближнего боя.</p>"
+  },
+  {
+   "id": "B6jXVgfPuPWWLx2K",
+   "slug": "battle-assessment",
+   "name": "Анализ битвы",
+   "nameEn": "Battle Assessment",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "rogue",
+    "secret"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>При тщательном наблюдении во время боя, вы определяете сильные и слабые стороны противника. Совершите @Trait[Secret]{тайную} проверку @Check[perception|traits:secret]{Восприятия} против КС Обмана или Скрытности (в зависимости от того, что больше) выбранного вами врага, который вовлечен в бой и который не имеет для вас состояния @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Скрыт}, @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Спрятан} или @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Необнаружен}. Мастер может применить штраф за дистанцию между вами и врагом. После этого, враг временно иммунен на 1 день к вашему <em>\"Анализу битвы\"</em>.</p><hr /><p><strong>Критический успех:</strong> Мастер выбирает 2 пункта информации которые рассказывает вам: какая из слабостей самая большая, спасбросок с наименьшим модификатором, один имеющийся у врага иммунитет, или какое из сопротивлений наибольшее. В случае равенства параметров, Мастер должен выбрать один случайным образом.</p><p><strong>Успех:</strong> Мастер сообщает вам 1 пункт из информации о враге перечисленной выше</p><p><strong>Критический провал:</strong> Мастер дает вам ложную информацию (Мастер придумывает информацию).</p>"
+  },
+  {
+   "id": "woQhda2ZoO1GMYNz",
+   "slug": "devrins-dazzling-diversion",
+   "name": "Ослепительное отвлечение Деврина",
+   "nameEn": "Devrin's Dazzling Diversion",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "rogue",
+    "swashbuckler"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Обучен Обману"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>У Деврина Арлоса есть привычка использовать всё, что попадется под руку, чтобы временно ослепить других в бою. Копируя его технику, вы используете свой плащ, свет, отражающийся от вашего оружия, горсть цветочных лепестков или другой физический отвлекающий маневр, оставляя противника на мгновение без зрения. Когда вы успешно применяете @UUID[Compendium.pf2e.actionspf2e.Item.QNAVeNKtHA0EUw4X]{Финт} к существу, оно становится @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Ослеплено} до конца вашего хода. Если вы получили критический успех, существо будет @Condition[Dazzled]{ослеплено} до начала вашего следующего хода. Существо может использовать @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Взаимодействовать}, чтобы снять состояние @Condition[Dazzled]{ослеплён}. Как обычно, вы можете ослепить только тех существ, которые используют зрение или аналогичное чувство, по решению Мастера.</p>"
+  },
+  {
+   "id": "9SYnbjFgyucjhN5e",
+   "slug": "dread-striker",
+   "name": "Боязнь нападения",
+   "nameEn": "Dread Striker",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы используете страх врагов, чтобы пробить их защиту. Любое существо, которое имеет состояние @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Напуган} становится @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg] для ваших атак.</p>"
+  },
+  {
+   "id": "pKNnFOuHBkJEvmS1",
+   "slug": "haft-striker-stance",
+   "name": "Стойка бьющего древком",
+   "nameEn": "Haft Striker Stance",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter",
+    "ranger",
+    "rogue",
+    "stance"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете двуручным молотом, копьем или древковым оружием.</p><hr /><p>Вы переходите в стойку, позволяющую вам использовать древко оружия в качестве эффективного и пугающе действенного оружия. Вы обращаетесь с древком оружия, как с простым оружием, наносящим 1d4 дробящего урона. Древко относится к группе `дубинка` и имеет признаки @Trait[Agile]{быстрое} и @Trait[Finesse]{точное}. Древко использует все основные руны, прикреплённые к оружию древка, пока соответствует их требованиям.</p><p>Находясь в <em>\"Стойке бьющего древком\"</em>, вы можете использовать способности и умения, которые обычно требуют, чтобы вы владели двумя оружиями ближнего боя в разных руках, считая древко вторым оружием, но вы не можете использовать умения, которые требуют, чтобы вы владели двуручным оружием.</p>"
+  },
+  {
+   "id": "agfosPInBLQXNQfa",
+   "slug": "head-stomp",
+   "name": "Ударить лежачего",
+   "nameEn": "Head Stomp",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Совершите безоружную атаку ближнего боя по цели, лежащей @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60] на земле. В случае попадания, цель становится @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Одурманена 1} (@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Одурманена 2} при критическом попадании) и @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg] до конца вашего следующего хода.</p>"
+  },
+  {
+   "id": "mxO7u59ms58q7zyj",
+   "slug": "magical-trickster",
+   "name": "Магический трикстер",
+   "nameEn": "Magical Trickster",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Независимо от того, используете ли вы магические предметы, владеете врожденной магией или балуетесь заклинаниями, вы можете пробивать защиту своих врагов магией так же легко, как любым клинком. Когда вы успешно совершаете атаку заклинанием против КБ @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнутого врасплох} врага, и заклинание наносит урон, то можете добавить урон от @UUID[Compendium.pf2e.classfeatures.Item.j1JE61quDxdge4mg]{Внезапной атаки} к броску урона. Если ваше заклинание требует совершить несколько отдельных бросков урона, применяйте ваш урон внезапной атаки к цели только один раз.</p>"
+  },
+  {
+   "id": "KMVXUgFArcftg1jQ",
+   "slug": "masquerade-of-seasons-stance",
+   "name": "Стойка маскарада сезонов",
+   "nameEn": "Masquerade of Seasons Stance",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "bard",
+    "rogue",
+    "stance",
+    "swashbuckler"
+   ],
+   "rarity": "rare",
+   "prerequisites": [
+    "Обучен Выступлению"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы освоили первые шаги Маскарада Сезонов — танца, который пропитан силой весны, лета, зимы и осени. Выберите один из следующих признаков: @Trait[Water]{вода}, @Trait[Fire]{огонь}, @Trait[Void]{пустота} или @Trait[Cold]{холод}. Вы получаете сопротивление 5 урону, наносимому эффектами с выбранным признаком. Вы можете в любое время использовать действие, чтобы снова принять эту стойку, изменив предоставляемый ей тип сопротивления на любой другой из доступных вариантов. Если вы 12-го уровня или выше, предоставляемое стойкой сопротивление увеличивается и становится равным половине вашего уровня.</p>"
+  },
+  {
+   "id": "htOsE4hnSj2gzKdi",
+   "slug": "mug",
+   "name": "Грабёж",
+   "nameEn": "Mug",
+   "level": 4,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы делаете быструю атаку и во время этого грабите своего врага. Совершите @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR] ближнего боя по врагу рядом с вами. Если вы попадаете и наносите урон внезапной атакой, то еще можете попытаться [[/act steal]] у цели, даже если она в бою.</p>"
+  },
+  {
+   "id": "ALbosSUygdq4T1Yk",
+   "slug": "poison-weapon",
+   "name": "Отравленное оружие",
+   "nameEn": "Poison Weapon",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "manipulate",
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "day"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете оружием.</p><hr /><p>Вы применяете контатный или ранящий яд к требуемому оружию; если у вас есть свободная рука, то как часть этого действия вы можете @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Взаимодействовать}, чтобы достать яд. Этот яд может быть одним из простых ранящих ядов, которые вы можете создать, благодаря этой способности, или другой приобретённый вами контактный или ранящий яд.</p><hr /><p><strong>Особенность:</strong> Во время ваших дневных приготовлений, вы можете подготовить простых ранящих ядов, в количестве, равном вашему уровню. Эти яды действуют по правилам @Trait[Injury]{ранящих} ядов, за исключением того, что они наносят 1d4 урона ядом без спасброска. Только вы можете правильно использовать эти яды, и они приходят в негодность при следующем ежедневном приготовлении.</p>"
+  },
+  {
+   "id": "cErltcAC7OVnIyO1",
+   "slug": "predictable",
+   "name": "Предсказуемо!",
+   "nameEn": "Predictable!",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Наблюдая за противником, вы можете понять его следующий ход и устоять или подготовить что-то в ответ. Выберите одну цель и совершите проверку @Check[perception|traits:secret]{Восприятия}, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.1xRFPTFtWtGJ9ELw] с КС Обмана врага или трудным КС по уровню врага, в зависимости от того, что больше.</p><hr /><p><strong>Критический успех:</strong> Вы точно понимаете стратегию цели, до начала вашего следующего хода получая бонус обстоятельства +2 к КБ против существа, и бонус обстоятельства +2 к вашему следующему спасброску против существа, тоже до начала вашего следующего хода.</p><p><strong>Успех:</strong> Вы делаете вывод о сути стратегии цели; как критический успех, но лишь с бонусом обстоятельства +1.</p><p><strong>Провал:</strong> Вы не можете распознать стратегию цели и не получаете никакого преимущества.</p><p><strong>Критический провал:</strong> Вы неправильно понимаете стратегию цели, до начала вашего следующего хода получая штраф обстоятельства −1 к КБ против существа, и штраф обстоятельства −1 к вашему следующему спасброску против существа, тоже до начала вашего следующего хода.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.5v0ndPPMfZwhiVZF]</p>"
+  },
+  {
+   "id": "VVsYBmVi2E1u9E5Z",
+   "slug": "reactive-pursuit",
+   "name": "Ответное преследование",
+   "nameEn": "Reactive Pursuit",
+   "level": 4,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Враг, находящийся рядом с вами, отходит от вас, и вы при помощи действия \"Перемещение\" можете достигнуть хотя бы одного квадрата пространства рядом с ним.</p><hr /><p>Вы идете в ногу с отступающим врагом. Вы @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Перемещаетесь}, но должны закончить свое передвижение рядом со спровоцировавшим врагом. Ваше передвижение не провоцирует реакции от этого спровоцировавшего врага. Вы можете использовать <em>\"Ответное преследование\"</em>, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.cS9nfDRGD83bNU1p]{Лететь}, @UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{Карабкаться}, @UUID[Compendium.pf2e.actionspf2e.Item.c8TGiZ48ygoSPofx]{Плыть} или @UUID[Compendium.pf2e.actionspf2e.Item.H6v1VgowHaKHnVlG]{Рыть}, вместо \"Перемещения\", если у вас есть соответствующий вид движения.</p>"
+  },
+  {
+   "id": "vDeG0N4kzTBDTC2b",
+   "slug": "sabotage",
+   "name": "Саботаж",
+   "nameEn": "Sabotage",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "incapacitation",
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> У вас есть свободная рука</p><hr /><p>Вы незаметно повреждаете чье-то снаряжение. Выберите один предмет, которым находящееся в вашей досягаемости существо владеет или, которое оно переносит. Предмет должен иметь подвижные части, которые можно испортить (короткий лук подходит, но не длинный меч). Совершите проверку @Check[thievery|against:reflex]{Воровства} против КС Рефлекса существа. Урон нанесенный <em>\"Саботажем\"</em> не может поломать предмет больше, чем до Предела Поломки.</p><hr /><p><strong>Критический успех:</strong> Вы наносите урон, равный вашему учетверенному бонусу мастерства Воровства.</p><p><strong>Успех:</strong> Вы наносите урон, равный вашему удвоенному бонусу мастерства Воровства.</p><p><strong>Критический провал:</strong> Временный иммунитет к вашему <em>\"Саботажу\"</em> на 1 день.</p>"
+  },
+  {
+   "id": "c1R8qAUsJmhVsq4B",
+   "slug": "scoundrels-surprise",
+   "name": "Сюрприз негодяя",
+   "nameEn": "Scoundrel's Surprise",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы сбрасываете маскировку в нужный момент и удивляете свою цель. После того как вы @UUID[Compendium.pf2e.actionspf2e.Item.AJstokjdG6iDjVjE]{Перевоплотились} с помощью гримерного набора, вы можете снять маскировку драматическим жестом. Все существа, не сумевшие разглядеть вашу маскировку @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg] против вашей следующей атаки, совершенной до конца вашего хода.</p>"
+  },
+  {
+   "id": "Tpcq3Lk7qEOZ3LDP",
+   "slug": "scouts-warning",
+   "name": "Предупреждение разведчика",
+   "nameEn": "Scout's Warning",
+   "level": 4,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "ranger",
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы готовы совершить бросок инициативы инициативу используя Восприятие, Выживание или Скрытность.</p><hr /><p>Вы визуально или звуком предупреждаете своих союзников об опасности, давая им бонус обстоятельства +1 к броскам инициативы, или бонус обстоятельства +2, если вы используете активность исследования @UUID[Compendium.pf2e.actionspf2e.Item.kV3XM0YJeS2KCSOb]. В зависимости от того, используете вы жест или крик, это действие получает признак @Trait[Visual]{визуальный} или @Trait[Auditory]{слуховой}, соответственно.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.RxDDXK52lwyHXl7v]</p>"
+  },
+  {
+   "id": "k4QU2edqSoB23foo",
+   "slug": "the-harder-they-fall",
+   "name": "Тем выше падать",
+   "nameEn": "The Harder They Fall",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Когда вы опрокидываете врагов, то заставляете их больно падать. Когда вы успешно @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Опрокидываете} @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнутого врасплох} врага, ваша цель получает 1d6 дробящего урона. При критическом успехе цель получает 1d6 дробящего урона + урон вашей внезапной атаки.</p>"
+  },
+  {
+   "id": "eXuCYDzj0UJOxNu9",
+   "slug": "twin-distraction",
+   "name": "Двойное отвлечение",
+   "nameEn": "Twin Distraction",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Двойной финт"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете двумя оружиями ближнего боя, по одному в каждой руке</p><hr /><p>Ваши движения с двумя оружиями настолько стремительные и дезориентирующие, что сбивают противника с толку. Когда используете @UUID[Compendium.pf2e.feats-srd.Item.9XALeVNcmlIxf3tJ], если оба \"Удара\" наносят урон цели, то цель должна преуспеть в спасброске @Check[will|against:rogue]{Воли} с вашим КС класса, иначе получит состояние @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Одурманен 1} до конца вашего следующего хода.</p>"
+  },
+  {
+   "id": "3PHHiZjX16Dwyt65",
+   "slug": "analyze-weakness",
+   "name": "Анализировать уязвимость",
+   "nameEn": "Analyze Weakness",
+   "level": 6,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Внезапная атака 2d6"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы должны идентифицировать существо с помощью @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo].</p><hr /><p>Ваше знание физиологии существа и понимание тактики помогает вам атаковать с предельной точностью. Вы тщательно изучаете существо, которое вы идентифицировали, чтобы выявить особенно слабые места его физической формы или расположения. Следующий раз, до окончания своего хода, когда вы @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Ударом} наносите выбранному существу урон @UUID[Compendium.pf2e.classfeatures.Item.j1JE61quDxdge4mg]{Внезапной атакой}, добавьте дополнительные 2d6 точного урона.</p><p>Если ваш дополнительный урон от внезапной атаки увеличивается на 11-м и 17-м уровнях, то увеличьте дополнительный урон от <em>\"Анализировать уязвимость\"</em> до 3d6 на 11-м уровне и 4d6 на 17-м.</p>"
+  },
+  {
+   "id": "5N6rLz4mdJg0NrQH",
+   "slug": "anticipate-ambush",
+   "name": "Предугадать засаду",
+   "nameEn": "Anticipate Ambush",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "exploration",
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Эксперт Скрытности"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Используя свои обширные знания тактик засады, двигаясь с половиной вашей @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.DUOb8QrlC5t0adkL]{Скорости путешествия}, вы высматриваете любых спрятанных существ или опасные места.</p><p>Если вы <em>\"Предугадываете засаду\"</em> в начале столкновения, то бросаете проверку Восприятия для инициативы, а все враги бросающие для инициативы Скрытность получают к своим проверкам штраф обстоятельства −2.</p>"
+  },
+  {
+   "id": "VYilg64xX9XpHeJr",
+   "slug": "far-throw",
+   "name": "Дальний бросок",
+   "nameEn": "Far Throw",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Когда вы совершаете @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} метательным оружием, то за каждый дополнительный шаг дистанции между вами и целью получаете лишь штраф -1, вместо обычного штрафа -2.</p>"
+  },
+  {
+   "id": "imc9XdlVYRGFRXYp",
+   "slug": "fog-cloak",
+   "name": "Туманный плащ",
+   "nameEn": "Fog Cloak",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Если вы сокрыты туманом или дымкой, вы @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Спрятаны}, пока какое-нибудь существо не преуспеет в \"Поиске\", обнаруживая вас.</p>"
+  },
+  {
+   "id": "XRahcvEPEAEdGUn8",
+   "slug": "gang-up",
+   "name": "Сговориться",
+   "nameEn": "Gang Up",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы и ваши союзники сообща изводите врага. Любой враг @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg] для ваших атак ближнего боя, как при взятии в тиски, пока он находится в вашей досягаемости и досягаемости вашего союзника. Это преимущество получают и ваши союзники, но только если они берут врага в тиски с вами, а не друг с другом. Другие требования для взятия в тиски должны быть выполнены как обычно.</p>"
+  },
+  {
+   "id": "4o9g5g12yyrfZ3Xd",
+   "slug": "light-step",
+   "name": "Лёгкий шаг",
+   "nameEn": "Light Step",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вас не беспокоит сложная поверхность. Когда вы совершаете @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Перемещение} или @UUID[Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB]{Шаг} то можете игнорировать @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#mestnostь]{Сложную местность}.</p>"
+  },
+  {
+   "id": "RlKGaxQWWLa7xJSc",
+   "slug": "pirouette",
+   "name": "Пируэт",
+   "nameEn": "Pirouette",
+   "level": 6,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "bard",
+    "rogue",
+    "swashbuckler"
+   ],
+   "rarity": "rare",
+   "prerequisites": [
+    "Стойка маскарада сезонов"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы в Стойке Маскарада Сезонов.</p><p><strong>Триггер:</strong> Враг целится в вас @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Ударом}.</p><hr /><p>Вы грациозно прокручиваетесь на одной ноге, чтобы уклониться от атаки противника. Вы получаете бонус обстоятельства +2 к КБ против спровоцировавшей атаки. Если атака промахивается по вам, то вы сразу можете сделать @UUID[Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB]{Шаг}. Если атака всё равно попадает по вам, уменьшите наносимый ею урон на величину, равную половине вашего уровня; это снижение урона применяется после подсчёта иммунитетов, сопротивлений и слабостей.</p>"
+  },
+  {
+   "id": "z5fUX9jeqfAViOd8",
+   "slug": "shove-down",
+   "name": "Пихнуть",
+   "nameEn": "Shove Down",
+   "level": 6,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Обучен Атлетике"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Ваше последним действием был успешный @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Толчок}.</p><hr /><p>Вы используете свой вес, чтобы опрокинуть отталкиваемых врагов. Вы пытаетесь [[/act trip]]{Опрокинуть} цель, даже если она больше не в вашей досягаемости.</p>"
+  },
+  {
+   "id": "4I1Kq53Qfzrrmg2E",
+   "slug": "skirmish-strike",
+   "name": "Удар в стычке",
+   "nameEn": "Skirmish Strike",
+   "level": 6,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "flourish",
+    "ranger",
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваши ноги и оружие двигаются в связке. Либо сделайте @UUID[Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB] а потом @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR], либо \"Удар\" а потом \"Шаг\".</p>"
+  },
+  {
+   "id": "cTQMtd2IVlvgJwAn",
+   "slug": "slice-and-swipe",
+   "name": "Резануть и умыкнуть",
+   "nameEn": "Slice and Swipe",
+   "level": 6,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "flourish",
+    "manipulate",
+    "rogue"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Доступ:</strong> Помочь либо Псам Уошборда, либо Подметальщикам Диобеля уничтожить своего соперника.</p><p><strong>Требования:</strong> Вы владеете оружием ближнего боя, наносящим рубящий урон и у вас есть свободная рука.</p><hr /><p>Вы совершаете \"Удар\" ближнего боя требуемым оружием. Если вы попали и нанесли урон, а результат атаки превысил КС Восприятия цели, вы @UUID[Compendium.pf2e.actionspf2e.Item.RDXXE7wMrSPCLv5k] у цели небольшой предмет (как если бы вам удалось преуспеть в проверке Воровства). В зависимости от предмета, цель может понять, что его украли, а зрители могут понять, что вы украли предмет, если результат броска атаки не превысит их КС Восприятия.</p>"
+  },
+  {
+   "id": "C9QVzHuUznMfFQ7C",
+   "slug": "sly-disarm",
+   "name": "Коварное разоружение",
+   "nameEn": "Sly Disarm",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете @UUID[Compendium.pf2e.actionspf2e.Item.Dt6B1slsBy8ipJu9]{Разоружить} существо с помощью ловкости рук, а не грубой силы. Вы можете использовать [[/act disarm skill=thievery]]{Воровство} вместо Атлетики для проверок \"Разоружения\". Когда вы используете Воровство для проверок \"Разоружения\" и добиваетесь успеха, цель становится @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg] против вашей следующей атаки совершенной до конца вашего хода.</p>"
+  },
+  {
+   "id": "IEbnal1VJySrhxFR",
+   "slug": "stellas-stab-and-snag",
+   "name": "Удар с подрезанием Стеллы",
+   "nameEn": "Stella's Stab and Snag",
+   "level": 6,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "rogue",
+    "swashbuckler"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Эксперт Воровства"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете колющим или рубящим оружием ближнего боя.</p><hr /><p>Вы бросаетесь к своему противнику, стремясь ударить его ножом и перерезать его кошельки одним движением. @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Переместитесь} вплоть до своей Скорости; это движение не провоцирует реакций, провоцируемых движением. В любой момент во время этого движения вы можете нанести \"Удар\" по противнику в досягаемости. Если этот \"Удар\" будет успешным, вы можете совершить проверку Воровства, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.RDXXE7wMrSPCLv5k]{Украсть} у цели.</p>"
+  },
+  {
+   "id": "5Jc2ySGLVi053qpz",
+   "slug": "twist-the-knife",
+   "name": "Провернуть нож",
+   "nameEn": "Twist the Knife",
+   "level": 6,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вашим последним действием был \"Удар\" ближнего боя, который нанёс урон от <em>\"Внезапной атаки\"</em> по @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнутой врасплох} цели.</p><hr /><p>После удара в слабое место врага, вы разрываете рану. Вы наносите цели @Damage[(@actor.flags.system.sneakAttackDamage.number)[bleed]]{продолжительный урон кровотечением}, равный количеству костей урона у @UUID[Compendium.pf2e.classfeatures.Item.j1JE61quDxdge4mg]{Внезапной атаки}.</p>"
+  },
+  {
+   "id": "zZCyJhsaugHB6mZW",
+   "slug": "watch-your-back",
+   "name": "Берегись",
+   "nameEn": "Watch Your Back",
+   "level": 6,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "emotion",
+    "fear",
+    "mental",
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Обучен Запугиванию"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы угрожаете цели, подогревая её страхи и привлекая её внимание. Совершите проверку @Check[intimidation|against:will]{Запугивания} против КС Воли цели в радиусе 30 футов от вас. При успехе цель на 1 минуту получает против вас бонус состояния +2 к проверкам Восприятия, но получает штраф состояния −2 к спасброскам Воли против эффектов @Trait[Fear]{страха}.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.ttIvoQUl1yG5K62o]</p>"
+  },
+  {
+   "id": "ffdXSxl4lVFrOvyQ",
+   "slug": "ambushing-knockdown",
+   "name": "Нокдаун из засады",
+   "nameEn": "Ambushing Knockdown",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Плут головорез"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Доступ:</strong> Встать на сторону Псов Уошборда в конфликте банд.</p><p><strong>Требования:</strong> Вы владеете оружием ближнего боя, наносящим дробящий урон и вы @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC] или @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf] противником.</p><hr /><p>Вы выходите из укрытия и наносите удар, способный повалить противника на землю. Вы \"Перемещаетесь\" вплоть до половины своей Скорости, но должны закончить свое движение рядом с врагом, от которого вы @Condition[Hidden]{спрятаны} или @Condition[Undetected]{необнаружены}. Затем вы наносите \"Удар\" по врагу; если вы попадаете, цель падает @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60].</p>"
+  },
+  {
+   "id": "y2XeMe1F18lIyo59",
+   "slug": "blind-fight",
+   "name": "Бой вслепую",
+   "nameEn": "Blind-Fight",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "fighter",
+    "investigator",
+    "ranger",
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Мастер Восприятия"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Воин, Плут, Сыщик:</strong> Ваши боевые инстинкты делают вас более осведомлёнными о @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Скрытых} и @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Невидимых} противниках.</p><p><strong>Рейнджер:</strong> Ваши усиленные чувства позволяют вам инстинктивно обнаруживать невидимых противников.</p><hr /><p>Вам не надо делать чистую проверку, чтобы целиться в существ с состоянием @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]. Вы не @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнуты врасплох} для существ, которые имеют для вас состояние @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC] (если только вы не @Condition[Off-Guard]{застигнуты врасплох} для них по другим причинам, нежели только состояние @Condition[Hidden]{спрятан}), а чтобы целиться в существо с состоянием @Condition[Hidden]{спрятан}, вам нужно лишь преуспеть в @Check[flat|showDC:all|dc:5]{Чистой проверке}.</p><p>Пока вы находитесь рядом с @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Необнаруженным} существом вашего уровня или ниже, то для вас оно всего лишь @Condition[Hidden]{спрятано}.</p>"
+  },
+  {
+   "id": "0XGLdVbEIISOOuuO",
+   "slug": "bullseye",
+   "name": "В яблочко",
+   "nameEn": "Bullseye",
+   "level": 8,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы тщательно прицеливаетесь перед атакой, чтобы избежать укрытия или скрытия вашего врага.</p><p>До конца вашего хода, для следующего @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удара} метательным оружием, вы получаете бонус обстоятельства +1 к своему броску атаки и игнорируете состояние цели @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W] а также @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#ukrytie]{Небольшое и стандартное укрытие} цели; если цель имеет большое укрытие, то против этого \"Удара\" у нее лишь обычное укрытие.</p>"
+  },
+  {
+   "id": "Ar6W97iun6yYI8Df",
+   "slug": "delay-trap",
+   "name": "Замедлить ловушку",
+   "nameEn": "Delay Trap",
+   "level": 8,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> В вашей досягаемости сработала ловушка</p><hr /><p>Вы можете приостановить срабатывание ловушки, чтобы отсрочить её эффекты. Совершите проверку @Check[thievery]{Воровства} на @UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6] против ловушки со следующими результатами вместо обычных для активности:</p><hr /><p><strong>Критический успех:</strong> Вы предотвращаете срабатывание ловушки, либо откладываете активацию до начала или конца вашего следующего хода (на ваш выбор).</p><p><strong>Успех:</strong> Как критический успех, но Мастер выбирает что хуже для вас</p><p><strong>Провал:</strong> Нет эффекта</p><p><strong>Критический провал:</strong> Вы @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg] до начала вашего следующего хода</p>"
+  },
+  {
+   "id": "gYcmow7HM8J3giwL",
+   "slug": "grand-dance",
+   "name": "Великий танец",
+   "nameEn": "Grand Dance",
+   "level": 8,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "bard",
+    "rogue",
+    "swashbuckler"
+   ],
+   "rarity": "rare",
+   "prerequisites": [
+    "Стойка маскарада сезонов"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы в Стойке Маскарада Сезонов.</p><hr /><p>Вы можете призвать всю магию великого танца Бопана. @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Переместитесь} вплоть до своей Скорости; во время этого \"Перемещения\" вы можете ходить по воздуху, как если бы это была твёрдая земля. Таким образом, вы можете подниматься и спускаться под углом не более 45 градусов. Вы должны закончить своё \"Перемещение\" на поверхности, которая способна удержать вас, иначе вы упадёте.</p>"
+  },
+  {
+   "id": "9Eufa07qvXG41QmG",
+   "slug": "improved-poison-weapon",
+   "name": "Улучшенное отравление оружия",
+   "nameEn": "Improved Poison Weapon",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Отравленное оружие"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы используете яды такими способами, которые максимизируют их вредное воздействие. Когда вы применяете простой яд со способностью @UUID[Compendium.pf2e.feats-srd.Item.ALbosSUygdq4T1Yk], яд наносит @Damage[2d4[poison]] вместо 1d4. Вы не тратите яд примененный с помощью \"Отравленного оружия\" при критическом провале броска атаки.</p>"
+  },
+  {
+   "id": "9pTQrhbeF348bYky",
+   "slug": "inspired-stratagem",
+   "name": "Вдохновленная уловка",
+   "nameEn": "Inspired Stratagem",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Во время ежедневных приготовлений вы можете повторить уловки с пятью союзниками. Позже, вы можете быстро проконсультировать их по поводу ваших планов, используя следующую реакцию: @UUID[Compendium.pf2e.actionspf2e.Item.ZXvJGxMJc0HRpcQh].</p>"
+  },
+  {
+   "id": "80DU0IvIzOIBGuUa",
+   "slug": "loaner-spell",
+   "name": "Займ заклинания",
+   "nameEn": "Loaner Spell",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Обучен Аркане, Оккультизму, Природе или Религии"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Во время своих ежедневных приготовлений вы можете получить помощь союзного подготавливающегося заклинателя, чтобы на день подготовить одно заклинание. Заклинание может быть вплоть до 3-го ранга. Ваш союзник должен быть способен подготавливать и сотворять его, а заклинание должно иметь записи \"Цели\" или \"Область\". Ваш союзник теряет слот заклинания соответствующего ранга и вы получаете умение сотворять подготовленное заклинание 1 раз в этот день. Когда вы используете @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz], используйте ваш КС класса для любых требуемых заклинанием спасбросков, и ваш КС класса − 10 в качестве модификатора атаки заклинанием.</p>"
+  },
+  {
+   "id": "F6ZAceuDpiM9bUiF",
+   "slug": "nimble-roll",
+   "name": "Ловкий перекат",
+   "nameEn": "Nimble Roll",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Ловкое уклонение"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы перекатываетесь, чтобы избежать неминуемой опасности. В дополнение к оригинальному триггеру, вы можете использовать @UUID[Compendium.pf2e.feats-srd.Item.dNH8OHEvx3vI9NBQ] до совершения спасброска Рефлекса. Если вы так делаете, то бонус обстоятельства применяется к вашему спасброску Рефлекса против спровоцировавшего эффекта.</p><p>Когда вы используете @UUID[Compendium.pf2e.feats-srd.Item.dNH8OHEvx3vI9NBQ] и спровоцировавшая атака проваливается или критически проваливается, либо когда вы получаете успех или критический успех при спасброске Рефлекса, в рамках этой реакции вы можете @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Переместиться} на расстояние вплоть до 10 футов. Если вы так делаете, то реакция получает признак @Trait[Move]{движение}. Вы можете использовать <em>\"Ловкое уклонение\"</em>, когда @UUID[Compendium.pf2e.actionspf2e.Item.cS9nfDRGD83bNU1p]{Летите} или @UUID[Compendium.pf2e.actionspf2e.Item.c8TGiZ48ygoSPofx]{Плывёте} вместо \"Перемещения\", если у вас есть соответствующий вид движения.</p>"
+  },
+  {
+   "id": "PuyvasWeofGMrhpu",
+   "slug": "opportune-backstab",
+   "name": "Предательская возможность",
+   "nameEn": "Opportune Backstab",
+   "level": 8,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Один из ваших союзников попал атакой ближнего боя, по существу, в досягаемости вашей атаки ближнего боя</p><hr /><p>Пока враг отвлечен из-за успешного попадания вашего союзника, вы используете этот шанс. Совершите @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR] по спровоцировавшему существу.</p>"
+  },
+  {
+   "id": "Yw0qVCDu94Y5TgxQ",
+   "slug": "predictive-purchase-rogue",
+   "name": "Предусмотрительная покупка (Плут)",
+   "nameEn": "Predictive Purchase (Rogue)",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы каким-то образом умудряетесь иметь именно то, что нужно в данной ситуации. Вы получаете способности @UUID[Compendium.pf2e.feats-srd.Item.bh2jHyyYrkLMsIdX] и @UUID[Compendium.pf2e.feats-srd.Item.lHFz4MmebvPqTb0A]. Когда вы используете <em>\"Дальновидного планировщика\"</em>, можете снять рюкзак (или подобный контейнер) и достать предмет активностью в 2 действия (@Glyph[Action 2]), вместо 1 минуты.</p>"
+  },
+  {
+   "id": "RsNvCSrCN7czHC0G",
+   "slug": "ricochet-stance-rogue",
+   "name": "Рикошетящая стойка (Плут)",
+   "nameEn": "Ricochet Stance (Rogue)",
+   "level": 8,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "rogue",
+    "stance"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы принимаете стойку, чтобы брошенное оружие отскочило к вам. Пока вы в этой стойке, любое метательное оружие, которое вы используете для @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удара} дальнего боя, чтобы нанести дробящий или рубящий урон, мгновенно возвращаются в вашу руку, что позволяет вам использовать их для дополнительных \"Ударов\". Вы должны быть в радиусе 1-го шага дистанции оружия и иметь свободную руку, чтобы поймать оружие. Если вы совершаете \"Удар\" дальнего боя метательным оружием за пределы его 1-го шага дистанции, то оно возвращается обратно к вам на расстояние, равное его указанному шагу дистанции и падает на землю.</p>"
+  },
+  {
+   "id": "cISZPoI675He4aNh",
+   "slug": "sawtooth-grapple",
+   "name": "Зазубренный захват",
+   "nameEn": "Sawtooth Grapple",
+   "level": 8,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Обучен владению зазубренными саблями"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> вы владеете двумя оружиями, и хотя бы одно из них - зазубренная сабля.</p><hr /><p>Обучению владению зазубренной саблей позволяют вам сразить противника двумя клинками. Нанесите \"Удар\" каждым оружием по одному и тому же существу. Если вы наносите урон @UUID[Compendium.pf2e.classfeatures.Item.j1JE61quDxdge4mg]{Внезапной атаки}, вы можете немедленно попытаться [[/act grapple]]{Схватить} существо, даже если у вас нет свободной руки. Если вы нанесли урон обоими \"Ударами\", ваш штраф множественных атак не применяется к этому \"Захвату\".</p>"
+  },
+  {
+   "id": "5d4AyZ0Y6Ht1OwIa",
+   "slug": "sidestep",
+   "name": "Шаг в сторону",
+   "nameEn": "Sidestep",
+   "level": 8,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Бросок атаки целящегося в вас @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удара} промахивается или критически промахивается.</p><hr /><p>Вы ловко уходите от атаки и перенаправляете её. Вы перенаправляете спровоцировавшую атаку на существо по вашему выбору, находящееся рядом с вами и в досягаемости этой атаки или в пределах максимальной дистанции. Атакующий перебрасывает бросок атаки \"Удара\" по новой цели.</p>"
+  },
+  {
+   "id": "AbgHCPWOKULeXrJ2",
+   "slug": "sly-striker",
+   "name": "Коварный удар",
+   "nameEn": "Sly Striker",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Внезапная атака"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваши атаки наносят больше урона даже по существам, которые не @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнуты врасплох}. Когда вы совершаете успешный или критически успешный @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR] по существу, которое не @Condition[Off-guard]{застигнуто врасплох}, вы также наносите 1d6 точного урона. Это применимо только, если вы используете оружие или безоружную атаку, которую может использоваться вместе с @UUID[Compendium.pf2e.classfeatures.Item.j1JE61quDxdge4mg]{Внезапной атакой}.</p><p>На 14-м уровне, если вы обычно наносите <em>\"Внезапной атакой\"</em> 3d6 или больше урона по @Condition[Off-guard]{застигнутому врасплох} существу, то наносите 2d6 точного урона по существу, которое не @Condition[Off-guard]{застигнуто врасплох}.</p>"
+  },
+  {
+   "id": "ZdL8pPPV0QCkBML1",
+   "slug": "subtle-shank",
+   "name": "Коварный нож",
+   "nameEn": "Subtle Shank",
+   "level": 8,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "flourish",
+    "rogue"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Доступ:</strong> Помочь либо Псам Уошборда, либо Подметальщикам Диобеля уничтожить своего соперника.</p><p><strong>Требования:</strong> Вы владеете оружием ближнего боя с легкой Массой, @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Сокрытое} на вас с помощью навыка Скрытности, и цель не знает о нем.</p><hr /><p>Вы выхватываете спрятанное оружие, атакуете им, а затем снова прячете его одним плавным движением. @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F] чтобы выхватить оружие, нанесите \"Удар\" этим оружием, а затем @UUID[Compendium.pf2e.actionspf2e.Item.qVNVSmsgpKFGk9hV] его с помощью проверки Скрытности. Цель @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg] для этой атаки.</p>"
+  },
+  {
+   "id": "efDtyZhdNjxt50PD",
+   "slug": "swipe-souvenir",
+   "name": "Прихватить сувенир",
+   "nameEn": "Swipe Souvenir",
+   "level": 8,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei] или @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM] существом.</p><hr /><p>Когда вы вырываетесь из хватки врага, вы забираете с собой что-то из его вещей. Вы совершаете проверку @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9] будучи <em>схваченным</em> или <em>сдерживаемым</em> существом. При успехе вы также можете попытаться @UUID[Compendium.pf2e.actionspf2e.Item.RDXXE7wMrSPCLv5k] у существа, даже если оно находится в бою.</p>"
+  },
+  {
+   "id": "MhoGCLKI5zxQ4SFD",
+   "slug": "tactical-entry",
+   "name": "Тактическое начало",
+   "nameEn": "Tactical Entry",
+   "level": 8,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Мастер Скрытности"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> В этом столкновении вы использовали Скрытность для броска инициативы, и ни вы, ни кто-либо из противников еще не действовали в столкновении</p><hr /><p>Вы @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Перемещаетесь}. Это движение не провоцирует никакие реакции.</p>"
+  },
+  {
+   "id": "lk80TBn933RECRD7",
+   "slug": "dazzling-display",
+   "name": "Ослепительное зрелище",
+   "nameEn": "Dazzling Display",
+   "level": 10,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter",
+    "ranger",
+    "rogue",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Эксперт Запугивания"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы демонстрируете ошеломляющее мастерство, например, крутитесь и сверкаете оружием, что нервирует противников. Совершите проверки Запугивания, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Деморализовать} каждого врага в радиусе 30 футов. Если ваше последнее действие было критическим попаданием по врагу или снизило его ОЗ до 0, вы получаете бонус обстоятельства +1 к проверкам Запугивания. Независимо от результатов проверки, каждое существо становится временно иммунно к <em>\"Ослепительному зрелищу\"</em> на 1 минуту.</p>"
+  },
+  {
+   "id": "SYVM6Z3sS50e5Vbd",
+   "slug": "deny-support",
+   "name": "Отказ в поддержке",
+   "nameEn": "Deny Support",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Доступ:</strong> Помочь либо Псам Уошборда, либо Подметальщикам Диобеля уничтожить своего соперника.</p><hr /><p>Когда вы успешно или критически выполняете проверку Обмана, для @UUID[Compendium.pf2e.actionspf2e.Item.QNAVeNKtHA0EUw4X]{Финта} против противника, эта цель не может брать никого в тиски вместе со своими союзниками до начала вашего следующего хода.</p>"
+  },
+  {
+   "id": "kUv9eiP8Zhck70WZ",
+   "slug": "eldritch-debilitations",
+   "name": "Таинственные ослабления",
+   "nameEn": "Eldritch Debilitations",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Ослабляющий удар",
+    "Род деятельности таинственный трикстер"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы знаете как применять ослабления, которые особенно проблематичны для заклинателей. Добавьте следующие ослабления к списку тех, что вы можете выбирать при использовании @UUID[Compendium.pf2e.actionspf2e.Item.bp0Up04x3dzGK5bB]{Ослабляющего удара}.</p><ul><li><strong>Ослабление:</strong> Цель получает состояние @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Одурманен 1}.</li><li><strong>Ослабление:</strong> Цель не может сделать @UUID[Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB]{Шаг}.</li></ul>"
+  },
+  {
+   "id": "Csvjt2GiDhzBwhkb",
+   "slug": "haft-beatdown",
+   "name": "Избиение древком",
+   "nameEn": "Haft Beatdown",
+   "level": 10,
+   "actionType": "action",
+   "actions": 3,
+   "traits": [
+    "fighter",
+    "ranger",
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Стойка бьющего древком"
+   ],
+   "frequency": {
+    "max": 1,
+    "per": "PT1M"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в минуту</p><p><strong>Требования:</strong> Вы в <em>\"Стойке бьющего древком\"</em>.</p><hr /><p>Импульс каждой вашей атаки передается следующему удару, создавая жесткий ритм, который позволяет вам наносить цели непрерывные удары. Совершите два \"Удара\", один — оружием, а другой — древком. Каждая атака засчитывается в штраф множественных атак, но штраф не увеличивается, пока вы не совершите обе атаки. Затем совершите ещё два \"Удара\", один — оружием, а другой — древком.</p>"
+  },
+  {
+   "id": "30iI5riJ2E2UHyhL",
+   "slug": "heartless-debilitations",
+   "name": "Бессердечные ослабления",
+   "nameEn": "Heartless Debilitations",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы ослабляете своих врагов с безжалостной и ужасающей эффективностью. Добавьте следующие ослабления к списку тех, что вы можете выбирать при использовании @UUID[Compendium.pf2e.actionspf2e.Item.bp0Up04x3dzGK5bB]{Ослабляющего удара}.</p><ul><li><strong>Ослабление:</strong> Цель получает слабость 5 кровотечению и урону ядом.</li><li><strong>Ослабление:</strong> Цель становится @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Напуганной 1}.</li></ul>"
+  },
+  {
+   "id": "CkK7WwaWnrLXK9sW",
+   "slug": "methodical-debilitations",
+   "name": "Методичные ослабления",
+   "nameEn": "Methodical Debilitations",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Ослабляющий удар",
+    "Род деятельности тайного лидера"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы стратегически продумываете свои ослабления, чтобы уменьшить или свести на нет тактические преимущества противника. Добавьте следующие ослабления к списку тех, что вы можете выбирать при использовании @UUID[Compendium.pf2e.actionspf2e.Item.bp0Up04x3dzGK5bB].</p><ul><li><strong>Ослабление:</strong> Цель не может взять в тиски других существ и помочь своим союзникам взять в тиски @UUID[Compendium.pf2e.feat-effects.Item.emSh1VxHVtTmt925]</li><li><strong>Ослабление:</strong> Цель не получает бонус обстоятельства к КБ от @UUID[Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm], @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#ukrytie]{Небольшого укрытия или стандартного укрытия}; она получает только бонус обстоятельства +2 к КБ от большого укрытия или действия @UUID[Compendium.pf2e.actionspf2e.Item.ust1jJSCZQUhBZIz]. @UUID[Compendium.pf2e.feat-effects.Item.4HNPQ6pnMDRe8jaN]</li></ul>"
+  },
+  {
+   "id": "mrmPbgX3trgnkXQU",
+   "slug": "nimble-strike",
+   "name": "Ловкий удар",
+   "nameEn": "Nimble Strike",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы достаточно ловки, чтобы найти брешь в атаке противника. Когда вы используете реакцию @UUID[Compendium.pf2e.feats-srd.Item.dNH8OHEvx3vI9NBQ], вы можете совершить \"Удар\" ближнего боя против спровоцировавшего его существа. Этот \"Удар\" не учитывается при начислении штрафа за множественные атаки, и ваш штраф множественных атак не применяется к этому \"Удару\". Если вы используете способность @UUID[Compendium.pf2e.feats-srd.Item.F6ZAceuDpiM9bUiF], вы можете нанести \"Удар\" в любой момент во время кувырка.</p>"
+  },
+  {
+   "id": "wvJBIzgS298ZRp6w",
+   "slug": "precise-debilitations",
+   "name": "Точные ослабления",
+   "nameEn": "Precise Debilitations",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Ослабляющий удар",
+    "Род деятельности вора"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы тщательно прицеливаетесь и изящно причиняете ослабления. Добавьте следующие ослабления к списку тех, что вы можете выбирать при использовании @UUID[Compendium.pf2e.actionspf2e.Item.bp0Up04x3dzGK5bB].</p><ul><li><strong>Ослабление:</strong> Цель получает от ваших атак дополнительные 2d6 точного урона @UUID[Compendium.pf2e.feat-effects.Item.ZZXIUvZqqIxkMfYa].</li><li><strong>Ослабление:</strong> Цель становится @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg].</li></ul>"
+  },
+  {
+   "id": "2Nu4ZdKQM8hx8x5D",
+   "slug": "sneak-adept",
+   "name": "Адепт подкрадывания",
+   "nameEn": "Sneak Adept",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Мастер Скрытности"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вас почти невозможно заметить. Когда вы проваливаете проверку @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4], результат считается успехом. Это не влияет на критический провал.</p>"
+  },
+  {
+   "id": "Xdmz09kzLjIxWz9C",
+   "slug": "tactical-debilitations",
+   "name": "Тактические ослабления",
+   "nameEn": "Tactical Debilitations",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Ослабляющий удар",
+    "Род деятельности негодяя"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы учитесь новым ослаблениям, которые дают вам тактические преимущества против врагов. Добавьте следующие ослабления к списку тех, что вы можете выбирать при использовании @UUID[Compendium.pf2e.actionspf2e.Item.bp0Up04x3dzGK5bB].</p><ul><li><strong>Ослабление:</strong> Цель не может использовать реакции.</li><li><strong>Ослабление:</strong> Цель не может брать в тиски или участвовать во взятии в тиски для своих союзников. @UUID[Compendium.pf2e.feat-effects.Item.JUgx48XHMz4QM4Ir]</li></ul>"
+  },
+  {
+   "id": "zt5CWn3UrPViwaB3",
+   "slug": "vicious-debilitations",
+   "name": "Жестокие ослабления",
+   "nameEn": "Vicious Debilitations",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Ослабляющий удар",
+    "Род деятельности головореза"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ослабления, которые вы наносите, серьёзно вредят вашим врагам. Добавьте следующие ослабления к списку тех, что вы можете выбирать при использовании @UUID[Compendium.pf2e.actionspf2e.Item.bp0Up04x3dzGK5bB]{Ослабляющего удара}.</p><ul><li><strong>Ослабление:</strong> Цель получает на ваш выбор слабость 5 к дробящему, колющему или рубящему урону. @UUID[Compendium.pf2e.feat-effects.Item.Rgt9hH3W1oh9dvku]</li><li><strong>Ослабление:</strong> Цель становится @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Неуклюжа 1}.</li></ul>"
+  },
+  {
+   "id": "QicYF43HqgpOBLzo",
+   "slug": "bloody-debilitation",
+   "name": "Кровавые ослабления",
+   "nameEn": "Bloody Debilitation",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Обучен Медицине",
+    "Ослабляющий удар"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваши атаки режут артерии и вены. Добавьте следующие ослабления к списку тех, что вы можете выбирать при использовании @UUID[Compendium.pf2e.actionspf2e.Item.bp0Up04x3dzGK5bB].</p><ul><li><strong>Ослабление:</strong> Цель получает @Damage[3d6[bleed]].</li></ul>"
+  },
+  {
+   "id": "XyQpqznuO5LGFvhz",
+   "slug": "coordinated-distraction",
+   "name": "Скоординированное отвлечение",
+   "nameEn": "Coordinated Distraction",
+   "level": 12,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "concentrate",
+    "rogue"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Доступ:</strong> Помочь либо Псам Уошборда, либо Подметальщикам Диобеля уничтожить своего соперника.</p><hr /><p>Резким свистом или взмахом руки вы отвлекаете противника от того, что один из ваших союзников собирается атаковать его. Выберите цель и союзника, оба должны быть в радиусе 30 футов. Цель становится @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg] против первого \"Удара\" выбранного союзника в его следующий ход; если союзник не нанесет \"Удар\" по цели, эффект пропадает. В зависимости от того, как вы описываете свое отвлечение, это действие получает либо @Trait[Auditory]{слуховой}, либо @Trait[Visual]{визуальный} признак.</p>"
+  },
+  {
+   "id": "lPTcPIshChHWz4J6",
+   "slug": "critical-debilitation",
+   "name": "Критические ослабления",
+   "nameEn": "Critical Debilitation",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "incapacitation",
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Ослабляющий удар"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваши ослабления особенно эффективны при самых мощных атаках. Всякий раз, когда вы критически успешно совершаете бросок атаки по противнику и используете @UUID[Compendium.pf2e.actionspf2e.Item.bp0Up04x3dzGK5bB], добавьте следующее ослабление к списку тех из которых вы можете выбирать.</p><hr /><p><strong>Ослабление:</strong> Цель совершает спасбросок @Check[fortitude|against:rogue]{Стойкости} с вашим КС класса и следующими эффектами</p><hr /><p><strong>Критический успех:</strong> Цель невредима</p><p><strong>Успех:</strong> Цель получает состояние @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Замедлен 1} до конца вашего следующего хода</p><p><strong>Провал:</strong> Цель получает состояние @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Замедлен 2} до конца вашего следующего хода.</p><p><strong>Критический провал:</strong> Цель получает состояние @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Парализован} до конца вашего следующего хода</p>"
+  },
+  {
+   "id": "AYXherMu9gFTyXjp",
+   "slug": "deadly-poison-weapon",
+   "name": "Смертельное отравленное оружие",
+   "nameEn": "Deadly Poison Weapon",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Улучшенное отравление оружия"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваши яды обладают разрушительной силой. Когда вы применяете простой яд с помощью @UUID[Compendium.pf2e.feats-srd.Item.ALbosSUygdq4T1Yk], яд наносит @Damage[4d4[poison]] вместо 1d4 урона ядом. Когда вы применяете ранящий яд к своему оружию, КС для сопротивления этому яду увеличивается на 2, максимум до вашего КС класса.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.ed9iJxdHuft6bDFF]</p>"
+  },
+  {
+   "id": "qI5ZyuNVME95iXhJ",
+   "slug": "fantastic-leap",
+   "name": "Невероятный прыжок",
+   "nameEn": "Fantastic Leap",
+   "level": 12,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы прыгаете на врага. Сделайте @UUID[Compendium.pf2e.action-macros.Macro.v3dlDjFlOmT5T2gC] или @UUID[Compendium.pf2e.action-macros.Macro.QPsV0qi2zXm7syt6]. Если вы делаете \"Прыжок в высоту\", то рассчитывайте дистанцию, которую вы можете преодолеть, как для \"Прыжка в длину\". В конце своего прыжка, вы можете сделать @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR] ближнего боя.</p><p>Если после \"Удара\" вы в воздухе, то @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.QnqlEgRJdEsrdM9q]{Падаете} на землю. Если расстояние вашего падения не больше высоты прыжка, то вы приземляетесь на ноги не получаете урона.</p>"
+  },
+  {
+   "id": "Ij6BBPzZvOFZ3prs",
+   "slug": "felling-shot",
+   "name": "Сбивающий выстрел",
+   "nameEn": "Felling Shot",
+   "level": 12,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваши атаки дальнего боя могут сбить неподготовленного врага в воздухе. Совершите @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} дальнего боя дистанционным оружием или метательным оружием по @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнутому врасплох} существу. Если \"Удар\" успешен и наносит урон, то цель должна совершить спасбросок @Check[reflex|against:rogue]{Рефлекса} с вашим КС класса и следующими эффектами.</p><hr /><p><strong>Успех:</strong> Цель невредима</p><p><strong>Провал:</strong> Цель падает вплоть до 120 футов. Если она падает на землю, то не получает урона от падения.</p><p><strong>Критический провал:</strong> Как провал, и до конца вашего следующего хода цель не может летать, прыгать, левитировать или другим способом оторваться от земли</p>"
+  },
+  {
+   "id": "zzMugLCUkQQPa2qT",
+   "slug": "preparation",
+   "name": "Подготовка",
+   "nameEn": "Preparation",
+   "level": 12,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "flourish",
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы изучаете поле боя, высчитывая возможности. Вы получаете 1 дополнительную реакцию, которую можете использовать до начала своего следующего хода для любой реакции плута.</p>"
+  },
+  {
+   "id": "xBqDeQFzvuDfqhZC",
+   "slug": "reactive-interference",
+   "name": "Ответное вмешательство",
+   "nameEn": "Reactive Interference",
+   "level": 12,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "commander",
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Находящийся рядом враг начинает использовать реакцию.</p><hr /><p><strong>Командующий:</strong> Ваш собственный тактический опыт позволяет вам быстро определить и предотвратить реакцию врага. Если уровень спровоцировавшего существа равен или ниже вашего, то вы прерываете спровоцировавшую реакцию. Если уровень спровоцировавшего существа больше вашего, совершите бросок атаки против его КБ. При успехе вы прерываете эту реакцию.</p><p><strong>Плут:</strong> Хватая за рукав, ударяя своим оружием или создавая другое препятствие, вы рефлекторно срываете ответную реакцию противника. Если уровень спровоцировавшего существа равен или ниже вашего, то вы прерываете спровоцировавшую реакцию. Если уровень спровоцировавшего существа больше вашего, то вы должны совершить бросок атаки против его КБ. При успехе вы прерываете эту реакцию.</p>"
+  },
+  {
+   "id": "VIjI8PtkTFjeAA6a",
+   "slug": "ricochet-feint",
+   "name": "Рикошетяющий финт",
+   "nameEn": "Ricochet Feint",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Рикошетящая стойка"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Когда вы в @UUID[Compendium.pf2e.feats-srd.Item.RsNvCSrCN7czHC0G], то можете заставить отскочить оружие от противника, чтобы отвлечь его. Вы можете сделать @UUID[Compendium.pf2e.actionspf2e.Item.QNAVeNKtHA0EUw4X] против существа в пределах 1-го шага дистанции метательного оружия которым владеете, а не только против существа в досягаемости ближнего боя.</p>"
+  },
+  {
+   "id": "emjWa77ltL5FytvA",
+   "slug": "spring-from-the-shadows",
+   "name": "Выскочить из теней",
+   "nameEn": "Spring from the Shadows",
+   "level": 12,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "flourish",
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Скрытно выскочив, вы нападаете на свою цель, когда она меньше всего этого ожидает. Вы @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Перемещаетесь} вплоть до своей Скорости, но должны закончить передвижение рядом с врагом для которого вы @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Спрятаны} или @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Необнаружены}. Потом вы наносите этому противнику @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар}; вы остаетесь @Condition[Hidden]{спрятаны} или @Condition[Undetected]{необнаружены} этим существом до окончания \"Удара\". Вы можете <em>\"Выскочить из теней\"</em> когда @UUID[Compendium.pf2e.actionspf2e.Item.H6v1VgowHaKHnVlG]{Роете}, @UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{Карабкаетесь}, @UUID[Compendium.pf2e.actionspf2e.Item.cS9nfDRGD83bNU1p]{Летите} или @UUID[Compendium.pf2e.actionspf2e.Item.c8TGiZ48ygoSPofx]{Плывете} вместо \"Перемещения\", если у вас есть соответствующий вид передвижения.</p>"
+  },
+  {
+   "id": "aPt0WfFoeLTzyQRA",
+   "slug": "defensive-roll",
+   "name": "Защитный перекат",
+   "nameEn": "Defensive Roll",
+   "level": 14,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "PT10M"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в 10 минут</p><p><strong>Триггер:</strong> Физическая атака снизит ваши ОЗ до 0</p><hr /><p>Вы можете частично уклониться от летальной атаки перекатившись, чтобы рассеять силу удара и остаться в сознании. Вы получаете половину урона от спровоцировавшей атаки.</p>"
+  },
+  {
+   "id": "9zH7IOsmhRBEqXAV",
+   "slug": "instant-opening",
+   "name": "Мгновенная возможность",
+   "nameEn": "Instant Opening",
+   "level": 14,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "concentrate",
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы отвлекаете своего противника несколькими отборными словами или грубым жестом. Выберите цель в радиусе 30 футов. Она @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg] для ваших атак до конца вашего следующего хода. В зависимости от способа, которым вы описываете отвлечение противника, это действие получает либо признак @Trait[Visual]{визуальный}, либо @Trait[Auditory]{слуховой}.</p>"
+  },
+  {
+   "id": "5dAFkOYPz8PPdFrw",
+   "slug": "leave-an-opening",
+   "name": "Дать возможность атаковать",
+   "nameEn": "Leave an Opening",
+   "level": 14,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Когда вы попадаете достаточно сильно, то даете союзнику благоприятную возможность вмешаться. Когда вы критически попадаете атакой ближнего боя и наносите урон @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg] противнику, то цель провоцирует реакцию @UUID[Compendium.pf2e.classfeatures.Item.hmShTfPOcTaKgbf4] от одного союзника по вашему выбору, у которого она есть, как если бы враг использовал действие с признаком @Trait[Manipulate]{воздействие}.</p>"
+  },
+  {
+   "id": "DM9rjXZrmx2MFX7k",
+   "slug": "sense-the-unseen",
+   "name": "Почувствовать незримое",
+   "nameEn": "Sense the Unseen",
+   "level": 14,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "investigator",
+    "ranger",
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы провалили проверку @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Поиска}.</p><hr /><p>Когда вы выискиваете врагов, то можете уловить даже самые незначительные сигналы, такие как их мельчайшие движения или почувствовать изменение воздушных потоков на вашей коже. Даже несмотря на то, что вы провалили спровоцировавшую проверку, вы автоматически чувствуете всех @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Необнаруженных} существ в той области, где вы \"Ищете\", что делает их просто @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Спрятанными} для вас.</p><hr /><p data-visibility=\"owner\"><em><strong>Заметка:</strong> Мастера должны дать знать персонажу с этой способностью о том, что триггер их умения сработал, чтобы они могли использовать способность, если хотят.</em></p>"
+  },
+  {
+   "id": "2KBKXkRthBXpw48X",
+   "slug": "stay-down",
+   "name": "Лежать!",
+   "nameEn": "Stay Down!",
+   "level": 14,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Мастер Атлетики"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> @UUID[Compendium.pf2e.actionspf2e.Item.OdIUybJ3ddfL7wzj]{Встает} враг, лежащий @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Ничком} в вашей досягаемости</p><hr /><p>У вас есть способы не дать своему противнику подняться. Совершите проверку @Check[athletics|against:fortitude]{Атлетики} против КС Стойкости спровоцировавшего противника. В случае успеха, он не встает и остается лежать @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]. При критическом успехе он не может @UUID[Compendium.pf2e.actionspf2e.Item.OdIUybJ3ddfL7wzj] до своего следующего хода.</p>"
+  },
+  {
+   "id": "05k4nkjazjjEUoGu",
+   "slug": "blank-slate",
+   "name": "Чистый лист",
+   "nameEn": "Blank Slate",
+   "level": 16,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Легенда Обмана"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваши уловки ставят в тупик даже самую могущественную шпионящую магию смертных. Эффекты @Trait[Detection]{обнаружения}, @Trait[Revelation]{откровения} и @Trait[Scrying]{видения} проходят мимо вас, ваших вещей и ваших аур, ничего не обнаруживая, если только этот обнаруживающий эффект не имеет ранг @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.E4Q7EiSG18sIvFwg]{Противодействия} 10 или выше.</p><p>Например, эффект @UUID[Compendium.pf2e.spells-srd.Item.gpzpAAAJ1Lza2JVl] всё ещё будет обнаруживать другую магию в области, но не магию от вас, @UUID[Compendium.pf2e.spells-srd.Item.uqlxMQQeSGWEVjki] не раскроет вас, @UUID[Compendium.pf2e.spells-srd.Item.LQzlKbYjZSMFQawP] или @UUID[Compendium.pf2e.spells-srd.Item.r784cIz17eWujtQj] не найдет вас и т.п.</p>"
+  },
+  {
+   "id": "r7FGPKl5e0xB4tuj",
+   "slug": "cloud-step",
+   "name": "Невесомый шаг",
+   "nameEn": "Cloud Step",
+   "level": 16,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Легенда Акробатики"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Используя фантастический акробатические навыки, вы можете на короткое расстояние ходить по непрочным поверхностям. Когда вы делаете @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6] то можете двигаться через воду, воздух и твердые поверхности, которые могут выдержать только ограниченный вес, как если бы они были обычной землей. Если вы \"Перемещаетесь\" по ловушке с нажимной плитой, чувствительной к весу, то не провоцируете её. В конце вашего хода вы @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.OiRwxbfLNUniLg15#tonutь-i-zadyhatьsya]{Тонете}, @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.QnqlEgRJdEsrdM9q]{Падаете}, проламываете хрупкие поверхности или провоцируете ловушки, как обычно для вашего текущего местоположения.</p>"
+  },
+  {
+   "id": "wPJFEUOXwf7y5jN3",
+   "slug": "cognitive-loophole",
+   "name": "Когнитивная лазейка",
+   "nameEn": "Cognitive Loophole",
+   "level": 16,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Ваш ход завершается</p><p><strong>Требования:</strong> На вас воздействует ментальный эффект, который вы получили провалив спасбросок, но не критически провалив</p><hr /><p>Вы можете найти лазейку в ментальном эффекте, чтобы временно преодолеть его. До конца своего следующего хода, вы игнорируете 1 ментальный эффект, который соответствует требованиям. Вы можете только один раз подавить конкретный эффект используя <em>\"Когнитивную лазейку\"</em>. Вы не можете использовать \"Когнитивную лазейку\" для подавления эффекта, который вы сами выбрали.</p><hr /><p><strong>Особенность:</strong> Вы можете использовать эту реакцию даже если @Trait[Mental]{ментальный} эффект препятствует использованию вами реакций.</p>"
+  },
+  {
+   "id": "mpuWLBCw1dUKivRO",
+   "slug": "cutthroat-grapple",
+   "name": "Коварный захват",
+   "nameEn": "Cutthroat Grapple",
+   "level": 16,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Зазубренный захват"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Существо пытается @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Вырваться} из вашего @UUID[Compendium.pf2e.feats-srd.Item.cISZPoI675He4aNh]{Зазубренного захвата}.</p><hr /><p>Вы можете наказать существо, пытающееся вырваться из ваших клинков. Совершите @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} ближнего боя по спровоцировавшему существу. При попадании существо получает штраф обстоятельства −4 к своей попытке \"Вырваться\" и 1d6 урона кровотечением.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.ahkqz1fpSBM3BSdn]</p>"
+  },
+  {
+   "id": "6AXAJuMEMpxU27PJ",
+   "slug": "dispelling-slice",
+   "name": "Разрушающий магию порез",
+   "nameEn": "Dispelling Slice",
+   "level": 16,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваша внезапная атака прорезает нити связывающие магию с целью. Сделайте @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR] по @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg] существу. Если ваш \"Удар\" наносит урон от внезапной атаки, то вы @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.E4Q7EiSG18sIvFwg]{Противодействуйте} одному активному заклинанию у цели (на свой выбор). Ваш ранг противодействия равен половине вашего уровня, округленного до большего целого, а модификатор проверки противодействия равен вашему КС класса — 10.</p>"
+  },
+  {
+   "id": "MjhCcwGKyI5dpNIY",
+   "slug": "perfect-distraction",
+   "name": "Идеальное отвлечение",
+   "nameEn": "Perfect Distraction",
+   "level": 16,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Легенда Обмана"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы используете умные тактики, чтобы запутать ваших врагов, когда крадетесь. Вы @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Крадетесь} оставляя за собой приманку. Приманка действует как заклинание @UUID[Compendium.pf2e.spells-srd.Item.WPXzPl7YbMEIGWfi], однако вы не @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Невидимы}, а только @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Необнаружены}. Вы можете продолжить концентрироваться, чтобы двигать свою приманку как заклинанием, независимо от того остаетесь ли вы @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Спрятаны} на время продолжительности. Как только вы использовали <em>\"Идеальное отвлечение\"</em>, вам надо потратить 10 минут, чтобы подготовить другую приманку, перед тем как сможете снова использовать эту способность.</p>"
+  },
+  {
+   "id": "Bp02C07s4RTS4vsV",
+   "slug": "reconstruct-the-scene",
+   "name": "Воссоздание места преступления",
+   "nameEn": "Reconstruct the Scene",
+   "level": 16,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "concentrate",
+    "investigator",
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы тратите 1 минуту на осмотр небольшой локации (такой как, одна комната), чтобы получить представление о событиях, произошедших там за последний день. Это включает в себя перемещение по местности и изучение следов, расположения объектов, пролитых напитков или крови, и так далее.</p><p>Вы получаете смутное мысленное впечатление о значительных событиях, которые там произошли. Это дает вам улики и детали прошлого, включая общие события и их временные рамки, но это не идеальное представление произошедшего. Также, этого недостаточно, чтобы определить, кто был вовлечен в эти события, если вы еще не знали, что эта персона был там.</p><p>На усмотрение Мастера вы подмечаете различные, казалось бы, мелкие детали, которые могут служить важными уликами для @UUID[Compendium.pf2e.actionspf2e.Item.xTK2zsWFyxSJvYbX]{Расследования дела} — например, запоминающееся оружие, которое кто-то использовал для убийства, или вид плаща, который кто-то носил, проходя мимо.</p>"
+  },
+  {
+   "id": "xjwlP306nuda2z03",
+   "slug": "steal-spell",
+   "name": "Кража заклинания",
+   "nameEn": "Steal Spell",
+   "level": 16,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "magical",
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Займ заклинания",
+    "Легендарный вор"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Когда вы используете @UUID[Compendium.pf2e.feats-srd.Item.IZbjUaZI5zHTd1Vp]{Легендарный вор}, чтобы украсть что-то невозможное, вы можете украсть у врага подготовленное или спонтанное заклинание. Заклинание случайно выбирается из заклинаний наивысшего уровня, которые знает враг и которое имеет записи \"Цели\" или \"Область\", вплоть до максимального 8-го ранга заклинаний; цель теряет соответствующий слот заклинания, как если бы она сама израсходовала его. В течение следующих [[/gmr 1d4 #раунды]]{1d4 раундов}, вы можете один раз совершить @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz], после чего мимолетная магия теряется; в остальном, это работает так же, как сотворение от @UUID[Compendium.pf2e.feats-srd.Item.80DU0IvIzOIBGuUa]{Займа заклинания}.</p>"
+  },
+  {
+   "id": "TqODgJL1VS3eokhX",
+   "slug": "swift-elusion",
+   "name": "Быстрое ускользание",
+   "nameEn": "Swift Elusion",
+   "level": 16,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Легенда Акробатики"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Враг заканчивает свое передвижение рядом с вами</p><hr /><p>Совершите проверку @Check[acrobatics|against:reflex]{Акробатики} против КС Рефлекса врага. При успехе либо сделайте @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6] в другое место рядом с этим врагом, либо переместите врага на другое место рядом с вами.</p>"
+  },
+  {
+   "id": "fLrwddS607eRFfHA",
+   "slug": "implausible-infiltration",
+   "name": "Невозможное проникновение",
+   "nameEn": "Implausible Infiltration",
+   "level": 18,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "magical",
+    "move",
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Быстро протиснуться",
+    "Легенда Акробатики"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы рядом с полом или вертикальной стеной</p><hr /><p>Вы находите крошечные отверстия или дефекты, которые никто другой не мог бы увидеть, и пытаетесь каким-то образом пролезть через них, возможно, двигаясь прямо через стену или пол с одной стороны на другую. Ваша попытка движения проваливается, если стена или пол сделаны из чего-то, отличного от дерева, штукатурки или камня; толще 10 футов; или содержит даже тонкий слой металла. Если у вас есть Скорость карабканья, то вы можете использовать это умение, чтобы попытаться пройти через потолок.</p>"
+  },
+  {
+   "id": "zCASpQconMmtJKQN",
+   "slug": "implausible-purchase-rogue",
+   "name": "Невероятная покупка (Плут)",
+   "nameEn": "Implausible Purchase (Rogue)",
+   "level": 18,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Предусмотрительная покупка"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Даже когда это невозможно, у вас всегда есть именно то, что вам нужно. Вы можете использовать способность @UUID[Compendium.pf2e.feats-srd.Item.bh2jHyyYrkLMsIdX], даже если уже использовали её после покупки вещей, и можете сделать это одиночным действием (@Glyph[Action 1]) вместо активности в 2 действия (@Glyph[Action 2]), во время которого вы @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Взаимодействуете}, чтобы достать предмет. Дополнительно вы можете 5 раз в день использовать способность <em>\"Дальновидный планировщик\"</em>, чтобы доставать @Trait[Common]{обычный} @Trait[Consumable]{расходуемый} предмет вплоть до 6 уровней ниже вашего уровня.</p>"
+  },
+  {
+   "id": "Hzzf7bi8xBMi6DCL",
+   "slug": "powerful-sneak",
+   "name": "Действенная внезапная атака",
+   "nameEn": "Powerful Sneak",
+   "level": 18,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы научились использовать ослабленную оборону ваших врагов. Ваша @UUID[Compendium.pf2e.classfeatures.Item.j1JE61quDxdge4mg] игнорирует любой иммунитет или сопротивление цели к точному урону. Кроме того, когда вы @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Крадетесь}, вы можете указать одно существо, для которого вы @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf] в конце этого действия. При следующей атаке, которую вы совершите против этого существа до конца вашего следующего хода, любая брошенная кость урона \"Внезапной атаки\" выпавшая меньше 3 считается за 3. Это преимущество не работает, если ваша следующая атака против этого существа не наносит урона от \"Внезапной атаки\", а если вы назначаете новое существо, то теряете преимущество против предыдущего.</p>"
+  },
+  {
+   "id": "GsAWfDt2Cq3FkYBL",
+   "slug": "sanguine-evasion",
+   "name": "Кровавое уклонение",
+   "nameEn": "Sanguine Evasion",
+   "level": 18,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "occult",
+    "rogue"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы снижены до 0 ОЗ и в данный момент не @Condition[Wounded]{ранены}.</p><hr /><p>Вы избегаете смерти превращаясь в струйку красного тумана. Вы остаётесь с 1 ОЗ и трансформируетесь в парообразное состояние с эффектами заклинания @UUID[Compendium.pf2e.spells-srd.Item.V8wXOsoejQhe6CyG], за исключением того, что ваша Скорость полёта равна наземной Скорости, и вы можете занимать то же пространство, что и другое существо. Существа находящиеся в занимаемом вами пространстве в этой форме, @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Скрыты} для других.</p><p>Вы можете @UUID[Compendium.pf2e.actionspf2e.Item.AjLSHZSWQ90exdLo]{Развеять} эту форму, вернувшись к своей обычной форме с 1 ОЗ и став @UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{Ранен 1}. Если вы не \"Развеете\" эту форму в течение 1 минуты, вы вернетесь к своей обычной форме с 0 ОЗ и будете @UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1]{При смерти 1}.</p>"
+  },
+  {
+   "id": "POrE3ZgBRdBL9MsW",
+   "slug": "tricksters-ace",
+   "name": "Туз в рукаве",
+   "nameEn": "Trickster's Ace",
+   "level": 18,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "concentrate",
+    "investigator",
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы определяете триггер во время ежедневных приготовлений (см. Требования далее)</p><p><strong>Требования:</strong> Когда вы делаете свои ежедневные приготовления, то должны указать триггер для этой реакции, используя те же ограничения, что и для триггеров действия @UUID[Compendium.pf2e.actionspf2e.Item.dLgAMt3TbkmLkUqE]{Приготовиться}. Еще вы выбираете 1 заклинание 4-го ранга или ниже из списка арканных, сакральных, оккультных или природных. Заклинание не может иметь стоимость или время сотворения более 10 минут. Заклинание должно быть способно выбирать целью одно существо и вы должны быть для него допустимой целью.</p><hr /><p>Будь то фальшивые магические предметы, дедукция от изучения магических взаимодействий или другие средства, но на непредвиденные ситуации у вас есть запасной вариант в заднем кармане. Когда происходит триггер, вы заставляете сработать заклинание. Заклинание использует целью только вас, независимо от того на какое количество существ оно бы обычно действовало. На усмотрение Мастера, триггер может провалиться, если вы определяете особенно сложные условия. Как только случается эта внезапная ситуация, заклинание тратится до ваших следующих дневных приготовлений.</p>"
+  },
+  {
+   "id": "RzfWrOqHL2GcK0rr",
+   "slug": "enduring-debilitation",
+   "name": "Стойкое ослабление",
+   "nameEn": "Enduring Debilitation",
+   "level": 20,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Ослабляющий удар"
+   ],
+   "frequency": {
+    "max": 1,
+    "per": "PT1M"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы накладываете ослабление на существо.</p><p><strong>Частота:</strong> Раз в минуту</p><hr /><p>Вы можете сделать так, чтобы ослабление длилось исключительно долго. Спровоцировавшее ослабление длится 1 минуту, а не до конца вашего следующего хода.</p>"
+  },
+  {
+   "id": "flRXjabqedf6GjuU",
+   "slug": "extradimensional-stash",
+   "name": "Межпространственный тайник",
+   "nameEn": "Extradimensional Stash",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "extradimensional",
+    "rogue"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Легенда Воровства"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Когда вы используете ловкость рук, вы сворачиваете пространство так, что предметы действительно исчезают. Вы создаете внутри своей одежды небольшое межпространственное пространство, которое может вместить до 5 Масс предметов. Пространство функционирует как @UUID[Compendium.pf2e.equipment-srd.Item.jaEEvuQ32GjAa8jy], но вмещает в себя только до 5 Масс, не имеет собственной Массы и с ним можно взаимодействовать только одной рукой.</p><p>Кроме того, когда вы @UUID[Compendium.pf2e.actionspf2e.Item.ijZ0DDFpMkWqaShd], вы можете поместить его прямо в это межпространственное пространство, если в нем достаточно свободного места, чтобы вместить предмет.</p><p>@UUID[Compendium.pf2e.equipment-srd.Item.HEvuhktgeFXdlDKm]</p>"
+  },
+  {
+   "id": "Kl1O0WK37KMTumv1",
+   "slug": "hidden-paragon",
+   "name": "Совершенно скрытный",
+   "nameEn": "Hidden Paragon",
+   "level": 20,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Легенда Скрытности"
+   ],
+   "frequency": {
+    "max": 1,
+    "per": "PT1H"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в час</p><p><strong>Триггер:</strong> Вы успешно используете Скрытность, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa] и стать @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC] от всех текущих врагов, или используете Скрытность, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4] и стать @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf] для всех ваших текущих врагов</p><hr /><p>Когда ваш разум ускользает из поля зрения, то вы полностью пропадаете. Вы становитесь @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML] на 1 минуту, даже если используете враждебное действие. Даже @UUID[Compendium.pf2e.spells-srd.Item.0qaqksrGGDj74HXE], @UUID[Compendium.pf2e.spells-srd.Item.jwK43yKsHTkJQvQ9] или подобные эффекты не могут обнаружить вас, однако, чтобы обнаружить вас, существа все еще могут использовать действие @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ] как обычно.</p>"
+  },
+  {
+   "id": "mSqzGGttJvj4LxK9",
+   "slug": "impossible-striker",
+   "name": "Невозможные удары",
+   "nameEn": "Impossible Striker",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Коварный удар"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваши быстрые и смертоносные атаки не поддаются никакому объяснению. Ничто не может препятствовать вам, чтобы нанести \"Внезапную атаку\", даже если ваш противник может видеть каждый наносимый удар. Вместо нанесения урона от @UUID[Compendium.pf2e.feats-srd.Item.AbgHCPWOKULeXrJ2], вы можете наносить цели ваш полный урон от \"Внезапной атаки\", даже если она не @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнута врасплох}.</p>"
+  },
+  {
+   "id": "LDIZtE7saDLSBduG",
+   "slug": "reactive-distraction",
+   "name": "Мгновенное отвлечение",
+   "nameEn": "Reactive Distraction",
+   "level": 20,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "concentrate",
+    "manipulate",
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Идеальное отвлечение",
+    "Легенда Обмана"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> В вас попадут атакой, или вы будете целью эффекта, или вы в области эффекта.</p><p><strong>Требования:</strong> У вас есть готовое к использованию @UUID[Compendium.pf2e.feats-srd.Item.MjhCcwGKyI5dpNIY].</p><hr /><p>Вы мгновенно оставляете на своем месте приманку, чтобы запутать вашего врага. Вы используете <em>\"Идеальное отвлечение\"</em>, даже если были @UUID[Compendium.pf2e.conditionitems.Item.1wQY3JYyhMYeeV2G], при условии, что заканчиваете своё движение, когда @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Крадётесь}, будучи @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Скрытым} или в месте со @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#ukrytie]{Стандартным или большим укрытием}. Ваша приманка становится целью атаки или эффекта вместо вас. В случае с эффектом по области, если вы \"Крадётесь\" и не можете выйти из области, то и вы и приманка вместе становитесь целями эффекта.</p>"
+  },
+  {
+   "id": "0VUx8g8GJzuxvLSa",
+   "slug": "steal-essence",
+   "name": "Украсть эссенцию",
+   "nameEn": "Steal Essence",
+   "level": 20,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "rogue"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Легенда Воровства или мастер Арканы, Оккультизма, Природы или Религии"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Магический предмет находится в вашей досягаемости.</p><p>Находясь в присутствии сфер эона, когда они разрушались, вы научились высасывать энергию, и вы делаете это с помощью требуемого магического предмета. КС кражи свойств магического предмета равен КС уровня предмета или обычному КС @UUID[Compendium.pf2e.actionspf2e.Item.RDXXE7wMrSPCLv5k]{Кражи} предмета, в зависимости от того, что больше. Затем выбранный предмет становится временно иммунным на 24 часа. Если предмет находится на существе, то существо также становится временно иммунным (что не позволит вам попытаться украсть сущность другого предмета на нем).</p><p>Если вы успешно украли свойства предмета, он теряет свои магические свойства на 24 часа, и вы можете перенести эти свойства на немагический предмет того же общего вида (например, переместить свойства шляпы на другой головной убор или переместить свойства оружия на другое оружие) на такой же срок. Если перемещенным свойствам противодействовать, они немедленно вернутся к исходному предмету. При <em>\"Краже сущности\"</em> артефакта, проклятого предмета или аналогичного предмета вы автоматически терпите неудачу.</p>"
+  }
+ ]
+}

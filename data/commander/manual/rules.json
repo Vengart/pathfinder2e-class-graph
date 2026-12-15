@@ -61,6 +61,11 @@
       "Legendary Tactician": "Легенда тактики"
     }
   },
+  "docFoundry": {
+    "feats": {
+      "Armor Regiment Training": "Armored Regiment Training"
+    }
+  },
   "themes": [
     "theme-banner",
     "theme-analysis",

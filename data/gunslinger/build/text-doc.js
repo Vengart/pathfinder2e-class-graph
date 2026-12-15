@@ -2,56 +2,49 @@
 (window.CLASS_TEXT = window.CLASS_TEXT || {})["doc"] = {
  "root": {
   "name": "Ганслингер",
-  "html": "A master of firearms and crossbows who relies on daring deeds and quick reloads. The way is chosen at 1st level (cards above the tree); some feats need a specific way.<hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=20\">Slinger's Precision</a></h4><p>You have steady precision with guns and crossbows and can use weapons that incorporate them effectively. You deal an extra +2 precision damage with Strikes made using <a href=\"https://2e.aonprd.com/WeaponGroups.aspx?ID=17\">crossbows</a> that don't have the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=374\">repeating</a> trait, and deal an extra 1d4 precision damage on Strikes with <a href=\"https://2e.aonprd.com/WeaponGroups.aspx?ID=16\">firearms</a> that don't have the repeating trait.</p><p>If you have gunslinging legend, you instead deal +3 additional precision damage with Strikes using crossbows that aren't repeating, and you deal an additional 1d6 precision damage with non-repeating firearm Strikes.</p><p>If you are using a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=417\">combination</a> weapon whose ranged form is a firearm or crossbow, you use your proficiency with firearms and crossbows for attacks made with the melee portion of that weapon.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=20\">Stubborn</a></h4><p>You don't like being told what to do, and you don't give up. Your proficiency rank for Will saves increases to expert. When you fail, but don't critically fail, a Will save against an effect that would give you the <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=6\">controlled</a> condition, you can attempt a second save against the effect at the start of your next turn. On a successful second save, the controlled condition ends, though any other effects remain. As normal, failing this second save doesn't allow you to attempt a third save on the subsequent turn.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=20\">Gunslinger Weapon Mastery</a></h4><p>You fully understand the best way to utilize your unique weapons. Your proficiency rank increases to master with simple and martial firearms and crossbows. Your proficiency rank for advanced firearms and crossbows, simple weapons, martial weapons, and unarmed attacks increases to expert. You gain access to the <a href=\"https://2e.aonprd.com/Rules.aspx?ID=235\">critical specialization effects</a> for firearms and crossbows.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=20\">Advanced Deed</a></h4><p>You've learned a powerful new technique of your chosen way. You gain the advanced deed ability of the way you chose at 1st level.</p><p>Gunslinger ways can be found <a href=\"https://2e.aonprd.com/Ways.aspx\">here</a>.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=20\">Blast Dodger</a></h4><p>You've learned to move quickly to avoid explosions, dragon's breath, and worse. Your proficiency rank for Reflex saves increases to master. When you roll a success on a Reflex save, you get a critical success instead.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=20\">Gunslinging Legend</a></h4><p>You've learned unique techniques for wielding firearms and crossbows that give you unmatched skill in their use.  Your proficiency rank increases to legendary with simple and martial firearms and crossbows and to master with advanced firearms and crossbows. Your proficiency rank for simple weapons, martial weapons, and unarmed attacks increases to master.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=20\">Greater Deed</a></h4><p>You've mastered the pinnacle technique of your chosen way. You gain the greater deed ability of the way you chose at 1st level.</p><p>Gunslinger ways can be found <a href=\"https://2e.aonprd.com/Ways.aspx\">here</a>.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=20\">Lead Constitution</a></h4><p>Your body has become accustomed to physical hazards and resistant to ailments. Your proficiency rank for Fortitude saves increases to master. When you roll a success on a Fortitude save, you get a critical success instead.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=20\">Shootist's Edge</a></h4><p>You make shots others find impossible. Your proficiency rank for your gunslinger class DC increases to master. When using a ranged weapon in which you have master or greater proficiency, you ignore the penalty for attacking within the weapon's second and third range increments.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=20",
-  "note": "Описание есть только в оригинале Archives of Nethys."
+  "html": "<h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Точность стрелка</a></h4><p>Вы наносите дополнительные 2 точного урона \"Ударами\", используя не-многозарядные арбалеты, и дополнительные 1d4 точного урона \"Ударами\", используя не-многозарядное огнестрельное оружие.</p><p>Если у вас есть особенность класса <i>Стрелковая легенда</i>, этот дополнительный точный урон увеличивается до +3 для не-многозарядных арбалетов и до 1d6 для не-многозарядного огнестрельного оружия.</p><p>Если вы используете комбинированное оружие, дистанционной формой которого является арбалет или огнестрельное оружие, вы можете использовать своё мастерство обращения с арбалетами и огнестрельным оружием для атак, совершаемых этим оружием в форме ближнего боя.</p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Упрямство</a></h4><p>Вам не нравится, когда вам указывают что делать, и вы не сдаетесь. Ваше мастерство спасбросков Воли улучшается до эксперта. При провале, но не критическом, спасброска Воли против эффекта, дающего вам состояние <i>Под контролем</i>, вы можете в начале своего следующего хода совершить второй спасбросок против этого эффекта. В случае успеха второго спасброска состояние под контролем заканчивается, однако любые другие эффекты остаются. Как обычно, провал этого второго спасброска не позволяет вам совершить третий спасбросок в следующий ход.</p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Оружейное мастерство стрелка</a></h4><p>Вы полностью понимаете лучший способ применять свои уникальные оружия. Ваше мастерство обращения с простым и воинским огнестрельным оружием и арбалетами улучшается до мастера. Ваше мастерство безоружных атак, а также обращения с продвинутым огнестрельным оружием и арбалетами, простым оружием и воинским оружием улучшается до эксперта. Вы получаете доступ к эффектам критической специализации огнестрельного оружия и арбалетов.</p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Продвинутый приём</a></h4><p>Вы овладели новой мощной техникой выбранного пути. Вы получаете продвинутый приём пути стрелка, выбранного на 1-м уровне.</p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Уклонение от взрывов</a></h4><p>Ваши рефлексы необычайно остры. Ваше мастерство спасбросков Рефлекса улучшается до мастера. Когда при спасброске Рефлекса вы получаете успех, результат считается критическим успехом.</p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Стрелковая легенда</a></h4><p>Вы научились уникальным приемам владения огнестрельным оружием и арбалетами, что даёт вам непревзойденное мастерство в их использовании. Ваше мастерство обращения с простым и воинским огнестрельным оружием и арбалетами улучшается до легенды. Ваше мастерство обращения с продвинутым огнестрельным оружием и арбалетами улучшается до мастера. Ваше мастерство безоружных атак, а также обращения с простым и воинским оружием, улучшается до мастера.</p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Выдающийся приём</a></h4><p>Вы овладели исключительной техникой выбранного пути. Вы получаете выдающийся приём пути стрелка, выбранного на 1-м уровне.</p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Свинцовое тело</a></h4><p>По вашим венам течёт порох. Ваше мастерство спасбросков Стойкости улучшается до мастера. Когда при спасброске Стойкости вы получаете успех, результат считается критическим успехом.</p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Преимущество стрелка</a></h4><p>Вы совершаете выстрелы, которые другие считают невозможными. Ваше мастерство КС класса стрелка улучшается до мастера. При использовании дистанционного оружия с которым вы мастер или лучше, вы игнорируете штраф атаки оружия во 2-м и 3-м шагах дистанции оружия.</p>",
+  "url": "https://2e.aonprd.com/Classes.aspx?ID=20"
  },
  "group-way": {
   "name": "Путь",
-  "html": "<p>All gunslingers have a particular way they follow, a combination of philosophy and combat style that defines both how they fight and the weapons they excel with. At 1st level, your way grants you an initial deed, a unique reload action called a slinger's reload, and proficiency with a particular skill. You also gain advanced and greater deeds at later levels, as well as access to way-specific feats.</p><p>Gunslinger ways can be found <a href=\"https://2e.aonprd.com/Ways.aspx\">here</a>.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=20"
+  "html": "<p>У всех стрелков есть свой конкретный путь, которому они следуют - сочетание философии и боевого стиля, определяющее как они сражаются, и оружие, которым они в совершенстве владеют. На 1-м уровне ваш путь даёт вам начальный приём - уникальное действие перезарядки, называемое перезарядкой стрелка, и мастерство определенного навыка. На последующих уровнях вы получаете продвинутый и выдающийся приёмы, а также доступ к уникальным способностям вашего пути.</p><p><strong><i>Путь скитальца</i></strong> Вы бродите по полю боя, чувствуя себя одинаково комфортно как в бою, так и вне его.</p><p><strong><i>Путь пистолеро</i></strong> Вы тщательно держите дистанцию в 10 шагов с пистолетом в руке.</p><p><strong><i>Путь снайпера</i></strong> Вы практикуете методичный стиль стрельбы, совершая выстрелы из дальних укрытий.</p><p><strong><i>Путь авангарда</i></strong> Вы полагаетесь на брутальный боевой стиль, в котором используется тяжёлое оружие и взрывные атаки.</p><p><strong><i>Путь триггербранда</i></strong> Вы предпочитаете огнестрельное оружие, хорошо работающее как в ближнем, так и в дальнем бою</p><p><strong><i>Путь магического стрелка</i></strong> Вы дополняете свое стрелковое искусство магическими приемами. Этот путь относится к классовому архетипу <i>Магический стрелок</i></p>",
+  "url": "https://pf2e.ru"
  },
  "way-way-of-the-drifter": {
-  "name": "Way of the Drifter",
-  "html": "<p>You're a wanderer traveling from land to land with your gun and a melee weapon as company. Maybe you learned to fight with blade and pistol as a Shackles pirate, mastered the hand cannon and katana in Minkai, or practiced with a hatchet and clan pistol in Dongun Hold. You win battles by relying on mobility and flexible use of your weapons.</p><p><b>Way Skill</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=1\">Acrobatics</a></p>",
+  "name": "Путь скитальца",
+  "html": "<p>Вы — странник, путешествующий по землям в компании со своим пистолетом и оружием ближнего боя. Возможно, вы учились сражаться клинком и пистолетом, будучи пиратом из Кандалов, осваивали ручницу и катану в Минкае или тренировались с топором и клановым пистолетом в Донган Холде. Вы выигрываете сражения, полагаясь на мобильность и гибкое использование своего оружия.</p><p><strong>Перезарядка стрелка:</strong> <i>Перезаряжающий удар</i></p><p><strong>Приёмы:</strong> <em>Начальный:</em> <i>В бой</i>; <em>Продвинутый:</em> <i>Завершить начатое</i>; <em>Великий:</em> <i>Пробуждение скитальца</i></p><p><strong>Навык пути:</strong> Акробатика</p>",
   "url": "https://2e.aonprd.com/Ways.aspx?ID=1",
-  "source": "Guns & Gears (Remastered)",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered)"
  },
  "way-way-of-the-pistolero": {
-  "name": "Way of the Pistolero",
-  "html": "<p>Whether you're a professional duelist or a pistol-twirling entertainer, you have quick feet and quicker hands that never seem to let you down, and an equally sharp wit and tongue that jab your foes. You might leave a hand free or cultivate the ambidexterity for twin weapons. Either way, you stay close enough to your enemies to leverage your superior reflexes while leaving enough space to safely fire.</p><p><b>Way Skill</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=5\">Deception</a> or <a href=\"https://2e.aonprd.com/Skills.aspx?ID=7\">Intimidation</a></p>",
+  "name": "Путь пистолеро",
+  "html": "<p>Будь вы профессиональным дуэлянтом или артистом вертящим пистолетом, у вас шустрые ноги и быстрые руки, которые никогда вас не подводят, а также не менее острый ум и язык, чтобы подколоть ваших врагов. Вы можете держать одну руку свободной или выработать амбидекстрию для парных оружий. В любом случае, вы держитесь достаточно близко к врагам, чтобы использовать свои превосходные рефлексы, оставляя при этом достаточно пространства для безопасной стрельбы.</p><p><strong>Перезарядка стрелка:</strong> <i>Перезарядка балагура</i></p><p><strong>Приёмы:</strong> <em>Начальный:</em> <i>Десять шагов</i>; <em>Продвинутый:</em> <i>Ответный огонь пистолеро</i>; <em>Великий:</em> <i>Мрачное самодовольство</i></p><p><strong>Навык пути:</strong> выберите Запугивание или Обман</p>",
   "url": "https://2e.aonprd.com/Ways.aspx?ID=2",
-  "source": "Guns & Gears (Remastered)",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered)"
  },
  "way-way-of-the-sniper": {
-  "name": "Way of the Sniper",
-  "html": "<p>You practice a style of shooting that relies on unerring accuracy and perfect placement of your first shot. You keep hidden or at a distance, staying out of the fray and bringing unseen death to your foes.</p><p><b>Way Skill</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=15\">Stealth</a></p>",
+  "name": "Путь снайпера",
+  "html": "<p>Вы практикуете стиль стрельбы, основанный на безошибочной точности и идеальном попадании с первого выстрела. Вы прячетесь или находитесь на расстоянии, оставаясь в стороне от боя и неся незримую смерть своим врагам.</p><p><strong>Перезарядка стрелка:</strong> <i>Перезарядка в укрытии</i></p><p><strong>Приёмы:</strong> <em>Начальный:</em> <i>Один выстрел — один труп</i>; <em>Продвинутый:</em> <i>Роковой выстрел</i>; <em>Великий:</em> <i>Призрачный выстрел</i></p><p><strong>Навык пути:</strong> Скрытность</p>",
   "url": "https://2e.aonprd.com/Ways.aspx?ID=3",
-  "source": "Guns & Gears (Remastered)",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered)"
  },
  "way-way-of-the-spellshot": {
-  "name": "Way of the Spellshot",
-  "html": "<p>Prerequisites: Must be a <a href=\"https://2e.aonprd.com/Classes.aspx?ID=20\">gunslinger</a>.</p><p>You've learned the intricacies of magic and technology, blending the two together with deadly results. You combine a knowledge of arcane theories with a strong connection to your chosen weapon that allows you to manifest unique effects, though your knowledge doesn't extend as far as actual spellcasting. You can imbue energy into your weapon and conjure bullets from thin air. As you progress, you eventually learn to phase bullets through walls or even to teleport yourself along the path of your bullets.</p><p>You must select <a href=\"https://2e.aonprd.com/Feats.aspx?ID=3267\">Spellshot Dedication</a> from the <a href=\"https://2e.aonprd.com/Archetypes.aspx?ID=122\">Spellshot</a> archetype as your 2nd-level class feat.</p><p><b>Way Skill</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=2\">Arcana</a></p>",
+  "name": "Путь магического стрелка",
+  "html": "<p>Вы изучили тонкости магии и технологии, смешивая их вместе для смертоносных результатов. Вы совмещаете знание арканных теорий с сильной связью к избранному вами оружию, что позволяет вам проявлять уникальные эффекты, сочетая смертоносные навыки владения огнестрельным оружием с некоторым количеством заклинаний. Вы можете насыщать энергией своё оружие и создавать пули из воздуха. По мере развития вы научитесь фазировать пули сквозь стены или даже телепортироваться туда, куда летят ваши пули. При выборе этого классового архетипа, вы должны выбрать <i>Посвящение магического стрелка</i> в качестве классовой способности 2-го уровня.</p><p><strong>Предварительные условия:</strong> Вы должны быть стрелком.</p><p><strong>Изменения магического стрелка:</strong> Вместо выбора пути из вариантов, представленных в классе стрелка, у вас путь магического стрелка. Он обладает следующим навыком пути, перезарядкой стрелка и действиями. Вы получаете эти умения на тех же уровнях, что и ваш класс, как обычно. Вы используете Интеллект для своего КС класса.</p><p><strong>Навык пути:</strong> Аркана</p><p><strong>Перезарядка стрелка:</strong> <i>Вдумчивая перезарядка</i></p><p><strong>Приёмы</strong> <em>Начальный:</em> <i>Энергетический выстрел</i>; <em>Продвинутый:</em> <i>Возврат амуниции</i>; <em>Великий:</em> <i>Рассеивающая пуля</i></p>",
   "url": "https://2e.aonprd.com/Ways.aspx?ID=5",
-  "source": "Guns & Gears (Remastered)",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered)"
  },
  "way-way-of-the-triggerbrand": {
-  "name": "Way of the Triggerbrand",
-  "html": "<p>You prefer firearms that work well as weapons in both melee and ranged combat, particularly those that allow you to exercise a bit of style and flair. You might be a survivor who cobbled your weapon together from the City of Smog's street scrap or a noble wielder of a master smith's bespoke commission for duels among Alkenstar's elite. In addition to the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=417\">combination</a> weapons presented in <i>Pathfinder Guns &amp; Gears</i>, you gain access to the <a href=\"https://2e.aonprd.com/Weapons.aspx?ID=257\">triggerbrand</a> combination weapon.</p><p><b>Way Skill</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=17\">Thievery</a></p>",
+  "name": "Путь триггербранда",
+  "html": "<p>Вы предпочитаете огнестрельное оружие, которое хорошо работает как в ближнем, так и в дальнем бою, особенно такое, которое позволяет вам проявить немного стиля и изящества. Вы можете быть выжившим, собравшим свое оружие из уличного металлолома Города Смога, или знатным обладателем заказного оружия от мастера-кузнеца для дуэлей среди элиты Алкенстара. Вы получаете доступ к комбинированному оружию.</p><p><strong>Перезарядка стрелка:</strong> <i>На волоске</i></p><p><strong>Приёмы:</strong> <em>Начальный:</em> <i>Поймать в ловушку</i>; <em>Продвинутый:</em> <i>Развести</i>; <em>Великий:</em> <i>Сломить</i></p><p><strong>Навык пути:</strong> Воровство</p>",
   "url": "https://2e.aonprd.com/Ways.aspx?ID=6",
-  "source": "Impossible Lands",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Lands"
  },
  "way-way-of-the-vanguard": {
-  "name": "Way of the Vanguard",
-  "html": "<p>You practice a unique combat style originated by dwarven siege engineers, using heavy weapons with wide attack areas to blast holes through enemy lines, clear an opening for your allies, and defend the conquered territory.</p><p><b>Way Skill</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=3\">Athletics</a></p>",
+  "name": "Путь авангарда",
+  "html": "<p>Вы практикуете уникальный стиль боя, зарождённый дварфийскими осадными инженерами, используя тяжёлое оружие с широкими зонами поражения, чтобы пробивать бреши в рядах противника, расчищать проход для своих союзников и защищать завоёванную территорию.</p><p><strong>Перезарядка стрелка:</strong> <i>Расчистить путь</i></p><p><strong>Приёмы:</strong> <em>Начальный:</em> <i>Живое укрепление</i>; <em>Продвинутый:</em> <i>Вращающееся сокрушение</i>; <em>Великий:</em> <i>Осадный разрушитель</i></p><p><strong>Навык пути:</strong> Атлетика</p>",
   "url": "https://2e.aonprd.com/Ways.aspx?ID=4",
-  "source": "Guns & Gears (Remastered)",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered)"
  },
  "theme-shot": {
   "name": "Выстрелы",
@@ -70,12 +63,12 @@
   "html": "Diving for cover, juking and enduring; the Greenwatch feats."
  },
  "feat-3154": {
-  "name": "Blast Lock",
-  "html": "<p>Sometimes taking the shortest distance between two points involves removing an obstacle or two. You shoot your firearm at a lock within 10 feet. Make an attack roll against the DC required to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=70\">Pick the Lock</a>.</p><p><b>Critical Success</b> You open the lock, or you achieve two successes toward opening a complex lock.</p><p><b>Success</b> You open the lock, or you achieve one success toward opening a complex lock.</p><p><b>Failure</b> You fail to open the lock, and your shot makes it harder to open. Future attempts to Pick the Lock or Blast the Lock take a –2 circumstance penalty.</p><p><b>Critical Failure</b> You fail to open the lock, and your shot makes it much harder to open. Future attempts to Pick the Lock or Blast the Lock take a –4 circumstance penalty.</p>",
+  "name": "Прострелить замок",
+  "html": "<p>Иногда для преодоления кратчайшего расстояния между двумя точками необходимо устранить одно-два препятствия. Вы стреляете из своего огнестрельного оружия в замок в радиусе 10 футов. Совершите бросок атаки против его КС для <i>Вскрытия замка</i>.</p><hr><p><strong>Критический успех:</strong> Вы открываете замок или получаете 2 успеха в открытии сложного замка.</p><p><strong>Успех:</strong> Вы открываете замок, или получаете 1 успех в открытии сложного замка.</p><p><strong>Провал:</strong> Вам не удается открыть замок и из-за вашего выстрела его сложнее открыть. Дальнейшие попытки \"Вскрыть замок\" или <em>\"Прострелить замок\"</em> получают штраф обстоятельства −2.</p><p><strong>Критический провал:</strong> Вам не удается открыть замок и из-за вашего выстрела его намного сложнее открыть. Дальнейшие попытки \"Вскрыть замок\" или <em>\"Прострелить замок\"</em> получают штраф обстоятельства −4.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding a loaded firearm."
+   "Требования": "Вы владеете заряженным огнестрельным оружием"
   },
   "traits": [
    {
@@ -84,115 +77,101 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3154",
-  "source": "Guns & Gears (Remastered) pg. 111",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 111"
  },
  "feat-3155": {
-  "name": "Cover Fire",
-  "html": "<p>You lay down suppressive fire to protect allies by forcing foes to take cover from your wild attacks. Make a firearm or crossbow Strike; the target must decide before you roll your attack whether it will duck out of the way. If the target ducks, it gains a +2 circumstance bonus to AC against your attack, or a +4 circumstance bonus to AC if it has cover. It also takes a –2 circumstance penalty to ranged attack rolls until the end of its next turn. If the target chooses not to duck, you gain a +1 circumstance bonus to your attack roll for that Strike.</p>",
+  "name": "Огневая поддержка",
+  "html": "<p>Вы открываете огонь на подавление, чтобы защитить союзников, заставляя врагов укрываться от ваших диких атак. Совершите <i>Удар</i> с помощью арбалета или огнестрельного оружия; перед вашим броском атаки цель должна решить будет ли она уклоняться от него. Если цель уклоняется, то получает бонус обстоятельства +2 к КБ против вашей атаки, или бонус обстоятельства +4 к КБ если у нее есть <i>Укрытие</i>. Еще она до конца своего следующего хода получает штраф обстоятельства −2 к броскам атаки дальнего боя. Если цель решает не уклоняться, то вы получаете бонус обстоятельства +1 к своему броску атаки этого \"Удара\".</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding a loaded firearm or crossbow.",
-   "Frequency": "once per round"
+   "Частота": "Раз в раунд",
+   "Требования": "Вы владеете заряженным арбалетом или огнестрельным оружием"
   },
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3155",
-  "source": "Guns & Gears (Remastered) pg. 111",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 111"
  },
  "feat-3156": {
-  "name": "Crossbow Crack Shot",
-  "html": "<p>You’re exceptionally skilled with the <a href=\"https://2e.aonprd.com/WeaponGroups.aspx?ID=17\">crossbow</a>. The first time each round that you Interact to reload a crossbow you are wielding, including Interact actions as part of your slinger’s reload and similar effects, you increase the range increment for your next Strike with that weapon by 10 feet and deal 1 additional precision damage per weapon damage die with that Strike. If your crossbow has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=544\">backstabber</a> trait and you are attacking an <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> target, instead of the normal benefits of this feat backstabber deals 2 additional precision damage per weapon damage die in place of its normal effects.</p>",
+  "name": "Арбалетный знаток",
+  "html": "<p>Вы исключительно искусны в обращении с арбалетами. Первый раз в раунд, когда вы <i>Взаимодействуете</i>, чтобы перезарядить арбалет, которым владеете, включая действия \"Взаимодействовать\" в рамках перезарядки стрелка и подобные эффекты, вы увеличиваете шаг дистанции для следующего <i>Удара</i> этим оружием на 10 футов и наносите дополнительные 1 точного урона за кость урона оружия этим \"Ударом\". Если у вашего арбалета есть признак предательское и вы атакуете <i>Застигнутую врасплох</i> цель, то вместо обычных преимуществ этой способности признак предательское наносит дополнительные 2 точного урона за каждую кость урона оружия.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3156",
-  "source": "Guns & Gears (Remastered) pg. 111",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 111"
  },
  "feat-3294": {
-  "name": "Dual-Weapon Reload (Gunslinger)",
-  "html": "<p>You carry your ammunition in a way that allows you to reload while holding two weapons. While you’re wielding two one-handed weapons, each in a different hand, you don’t need a free hand to reload a one-handed ranged weapon you’re wielding.</p>",
-  "prereqText": "",
+  "name": "Перезарядка с двумя оружиями",
+  "html": "<p>Вы носите свои боеприпасы таким образом, чтобы можно было заряжать их, удерживая два оружия. Если вы владеете двумя одноручными оружиями, каждое из которых находится в отдельной руке, вам не нужна свободная рука для перезарядки одноручного оружия дальнего боя, которым вы владеете.</p>",
+  "prereqText": "Стрелок или Посвящение воина с двойным оружием",
   "prereqHtml": "",
-  "fields": {
-   "Requirements": "You are wielding two one-handed weapons, each in a different hand, one of which is a ranged weapon."
-  },
+  "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3294",
-  "source": "Guns & Gears (Remastered) pg. 111",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 111"
  },
  "feat-3157": {
-  "name": "Hit the Dirt!",
-  "html": "<p>You fling yourself out of harm's way. You <a href=\"https://2e.aonprd.com/Actions.aspx?ID=81\">Leap</a>. Your movement gives you a +2 circumstance bonus to AC against the triggering attack. Regardless of whether or not the triggering attack hits, you land <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=31\">prone</a> after completing your Leap.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=3179\">Leap and Fire</a></p>",
+  "name": "На землю!",
+  "html": "<p>Вы уклоняетесь от опасности. Вы делаете <i>Прыжок</i>. Ваше движение дает вам бонус обстоятельства +2 к КБ против спровоцировавшей атаки. Независимо от попадания или промаха спровоцировавшей атаки, вы падаете <i>Ничком</i> после завершения \"Прыжка\".</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "A creature you can see attempts a ranged Strike against you."
+   "Триггер": "Существо, которое вы можете видеть, совершает по вам <i>Удар</i> дальнего боя"
   },
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3157",
-  "source": "Guns & Gears (Remastered) pg. 111",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 111"
  },
  "feat-3158": {
-  "name": "Munitions Crafter",
-  "html": "<p>Bullets and bombs can be scarce in some parts, so you’ve learned to make your own. You become trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=37\">Crafting</a> and gain the advanced alchemy benefits. You can use the <a href=\"https://2e.aonprd.com/Rules.aspx?ID=3282\">advanced alchemy benefits</a> to create a number of daily consumables equal to 4 + half your level (rounded up); these consumables must be bombs or alchemical ammunition.</p><p>You gain a <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2724\">formula book</a> that includes the formula for black powder and four 1st-level types of common or uncommon alchemical ammunition or bombs of your choice.</p><p>When crafting alchemical ammunition, including black powder in doses or rounds, using advanced alchemy, you create the ammunition in batches of 4 (meaning that if you were 4th level and used all of your advanced alchemy consumables to create alchemical ammunition, you could create a maximum of 24 rounds). You cannot use advanced alchemy to Craft horns or kegs of black powder.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=3172\">Munitions Machinist</a></p>",
+  "name": "Изготовитель боеприпасов",
+  "html": "<p>В некоторых местах пули и бомбы могут быть дефицитом, поэтому вы научились делать свои собственные. Вы становитесь обучены Ремеслу и получаете <i>Преимущества продвинутой алхимии</i>. Вы можете использовать их для создания ежедневных расходуемых предметов в количестве, равном 4 + половина вашего уровня (округлённой до большего целого); эти расходуемые предметы должны быть бомбами или алхимической амуницией.</p><p>Вы также получаете <i>Книгу формул</i> с формулами <i>Чёрного пороха</i> и 4 обычных или необычных типов алхимической амуниции или бомб 1-го уровня на ваш выбор.</p><p>Создавая алхимическую амуницию (в том числе патроны с чёрным порохом или порции чёрного пороха) с помощью продвинутой алхимии, вы изготавливаете их партиями по 4 (это значит, что если вы 4-го уровня и использовали все свои расходуемые предметы от быстрой алхимии на создание алхимической амуниции, вы можете создать максимум до 24 боеприпасов). Вы не можете использовать продвинутую алхимию, чтобы создавать <i>Рожки</i> и <i>Бочонки</i> чёрного пороха.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3158",
-  "source": "Guns & Gears (Remastered) pg. 111",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 111"
  },
  "feat-3159": {
-  "name": "Sword and Pistol",
-  "html": "<p>You're comfortable wielding a firearm or crossbow in one hand and a melee weapon in the other, combining melee attacks with shots from the firearm. When you make a successful ranged Strike against an enemy within your reach with your one-handed firearm or one-handed crossbow, that enemy is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> against your next melee attack with a one-handed melee weapon.</p><p>When you make a successful melee Strike against an enemy with your one-handed melee weapon, the next ranged Strike you make against that enemy with a one-handed firearm or one-handed crossbow doesn't trigger reactions that would trigger on a ranged attack but not a melee attack, such as <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2256\">Reactive Strike</a>. Either of these benefits is lost if not used by the end of your next turn.</p>",
+  "name": "Меч и пистолет",
+  "html": "<p>Вам комфортно владеть арбалетом или огнестрельным оружием в одной руке и оружием ближнего боя в другой, совмещая атаки ближнего боя с выстрелами. Когда вы совершаете успешный <i>Удар</i> дальнего боя по противнику в вашей досягаемости, своим одноручным огнестрельным оружием или одноручным арбалетом, этот враг <i>Застигнут врасплох</i> против вашей следующей атаки ближнего боя одноручным оружием ближнего боя.</p><p>Когда вы совершаете успешный \"Удар\" по врагу своим одноручным оружием ближнего боя, то ваш следующий \"Удар\" дальнего боя по противнику одноручным огнестрельным оружием или одноручным арбалетом не провоцирует реакции, которые бы сработали на атаку дальнего боя, но не на ближний бой, как например <i>Реагирующий удар</i>. Любое из этих преимуществ пропадает, если не использовано до конца вашего следующего хода.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3159",
-  "source": "Guns & Gears (Remastered) pg. 111",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 111"
  },
  "feat-9021": {
-  "name": "Bullet and a Broadside",
-  "html": "<p>You’re familiar with ranged weapons of all sizes, and can efficiently move to use them in tandem. If you spent one action, you <a href=\"https://2e.aonprd.com/Rules.aspx?ID=1626\">Launch</a> the siege weapon and <a href=\"https://2e.aonprd.com/Actions.aspx?ID=1167\">Strike</a> with your firearm or crossbow in any order, using the same multiple attack penalty for both attacks. If you spent two actions, you <a href=\"https://2e.aonprd.com/Rules.aspx?ID=1625\">Load</a> the siege engine and <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2297\">Interact</a> to reload your firearm or crossbow in any order, and don’t need a free hand to do so.</p>",
+  "name": "Пуля и бортовой залп",
+  "html": "<p><span class=\"action-icon\">1</span> или <span class=\"action-icon\">2</span></p><p><strong>Требования:</strong> Вы владеете арбалетом или огнестрельным оружием и стоите рядом с осадным орудием.</p><hr><p>Вы знакомы с оружием дальнего боя всех размеров и можете эффективно использовать его в паре. Если вы потратили одно действие, вы <i>Стреляете</i> из осадного оружия и \"Ударяете\" своим арбалетом или огнестрельным оружием, в любом порядке, используя один и тот же штраф множественных атак для обеих атак. Если вы потратили два действия, вы <i>Заряжаете</i> осадную машину и \"Взаимодействуете\", чтобы перезарядить арбалет или огнестрельное оружие, в любом порядке, и вам не нужна свободная рука для этого.</p>",
   "prereqText": "",
   "prereqHtml": "",
-  "fields": {
-   "Requirements": "You’re wielding a <a href=\"https://2e.aonprd.com/WeaponGroups.aspx?ID=16\">firearm</a> or <a href=\"https://2e.aonprd.com/WeaponGroups.aspx?ID=17\">crossbow</a> and are adjacent to a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=1622\">siege weapon</a>.",
-   "Access": "You're from the Shackles"
-  },
+  "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9021",
-  "source": "High Seas pg. 92",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "High Seas pg. 92"
  },
  "feat-3160": {
-  "name": "Defensive Armaments",
-  "html": "<p>You use bulky firearms or crossbows to shield your body. Any two-handed firearms and two-handed crossbows you wield gain the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=667\">parry</a> trait. If an appropriate weapon already has the parry trait, increase the circumstance bonus to AC it grants when used to parry from +1 to +2. While parrying with your weapon, you are immune to splash damage.</p>",
+  "name": "Защитное вооружение",
+  "html": "<p>Вы используете увесистое арбалеты или огнестрельное оружие, чтобы защищаться. Любое двуручное огнестрельное оружие и двуручные арбалеты, которыми вы владеете, получают признак парирование. Если подходящее оружие уже имеет признак парирование, то увеличьте даваемый им бонус обстоятельства к КБ с +1 до +2. Пока вы парируете этим оружием, вы иммунны к урону брызгами.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3160",
-  "source": "Guns & Gears (Remastered) pg. 111",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 111"
  },
  "feat-3161": {
-  "name": "Fake Out",
-  "html": "<p>With a skilled flourish of your weapon, you force an enemy to acknowledge you as a threat. Make an attack roll to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=75\">Aid</a> the triggering attack. If you dealt damage to that enemy with the same weapon since the start of your last turn, you gain a +1 circumstance bonus to this roll.</p>",
+  "name": "Одурачить",
+  "html": "<p>Умелым взмахом своего оружия, вы заставляете врага признать вас угрозой. Совершите бросок атаки, чтобы <i>Помочь</i> спровоцировавшей атаке. Если вы с начала своего прошлого хода, нанесли урон этому врагу, этим же оружием, то получаете к этому броску бонус обстоятельства +1.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding a loaded firearm or crossbow.",
-   "Trigger": "An ally is about to use an action that requires an attack roll, targeting a creature within your weapon's first range increment."
+   "Триггер": "Союзник готов использовать действие требующее броска атаки, целясь в существо в пределах 1-го шага дистанции вашего оружия",
+   "Требования": "Вы владеете заряженным арбалетом или огнестрельным оружием"
   },
   "traits": [
    {
@@ -201,25 +180,23 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3161",
-  "source": "Guns & Gears (Remastered) pg. 112",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 112"
  },
  "feat-3162": {
-  "name": "Pistol Twirl",
-  "html": "<p>Your quick gestures and flair for performance distract your opponent, leaving it vulnerable to your follow-up attacks. You <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2390\">Feint</a> against an opponent within the required weapon’s first range increment, rather than an opponent within melee reach. If you succeed, the foe is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> against your melee and ranged attacks, rather than only your melee attacks. On a critical failure, you’re off-guard against the target’s melee and ranged attacks, rather than only its melee attacks.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=3202\">Showstopper</a></p>",
-  "prereqText": "Trained in Deception",
-  "prereqHtml": "Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=5\">Deception</a>",
+  "name": "Крутить пистолетом",
+  "html": "<p>Ваши быстрые жесты и талант к выступлению отвлекают противника, делая его уязвимым для ваших последующих атак. Вы делаете <i>Финт</i> против противника в пределах 1-го шага дистанции требуемого оружия, а не в досягаемости ближнего боя. При успехе он <i>Застигнут врасплох</i> для ваших атак ближнего и дальнего боя. При критическом провале вы застигнуты врасплох для атак ближнего и дальнего боя этого противника.</p>",
+  "prereqText": "Обучен Обману",
+  "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding a loaded one-handed ranged weapon."
+   "Требования": "Вы владеете заряженным одноручным дистанционным оружие"
   },
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3162",
-  "source": "Guns & Gears (Remastered) pg. 112",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 112"
  },
  "feat-4869": {
-  "name": "Quick Draw",
-  "html": "<p>You draw your weapon and attack with the same motion. You Interact to draw a weapon, then Strike with that weapon.</p>",
+  "name": "Быстрый выхват",
+  "html": "<p>Вы достаете оружие и атакуете одним движением. Вы используете <i>Взаимодействовать</i>, чтобы достать оружие, и потом совершаете <i>Удар</i> этим оружием.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -234,16 +211,15 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4869",
-  "source": "Player Core pg. 159",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 159"
  },
  "feat-3163": {
-  "name": "Risky Reload",
-  "html": "<p>You've practiced a technique for rapidly reloading your firearm, but attempting to use this technique is a dangerous gamble with your firearm's functionality. Interact to reload a firearm, then make a Strike with that firearm. If the Strike fails, the firearm <a href=\"https://2e.aonprd.com/Rules.aspx?ID=1649\">misfires</a>.</p>",
+  "name": "Рискованная перезарядка",
+  "html": "<p>Вы практиковали технику быстрой перезарядки своего огнестрельного оружия, но её применение опасно для его функциональности. <i>Взаимодействуйте</i> для перезарядки огнестрельного оружия, а затем совершите из него <i>Удар</i>. Если этот \"Удар\" промахивается, оружие даёт осечку.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding a firearm."
+   "Требования": "Вы владеете огнестрельным оружием"
   },
   "traits": [
    {
@@ -252,53 +228,49 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3163",
-  "source": "Guns & Gears (Remastered) pg. 112",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 112"
  },
  "feat-3164": {
-  "name": "Warning Shot",
-  "html": "<p>Who needs words when the roar of a gun is so much more succinct? You attempt to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=53\">Demoralize</a> a foe by firing your weapon into the air, using the firearm's maximum range rather than the usual range of 30 feet. This check doesn't take the –4 circumstance penalty if the target doesn't share a language with you.</p>",
-  "prereqText": "Trained in Intimidation",
-  "prereqHtml": "Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=7\">Intimidation</a>",
+  "name": "Предупредительный выстрел",
+  "html": "<p>Кому нужны слова, когда грохот выстрела гораздо лаконичнее? Вы пытаетесь <i>Деморализовать</i> противника, стреляя в воздух, используя максимальную дистанцию огнестрельного оружия вместо обычных 30 футов. Эта проверка не получает штраф обстоятельства –4, если цель не имеет с вами общего языка.</p>",
+  "prereqText": "Обучен Запугиванию",
+  "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding a loaded firearm."
+   "Требования": "Вы владеете заряженным огнестрельным оружием"
   },
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3164",
-  "source": "Guns & Gears (Remastered) pg. 112",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 112"
  },
  "feat-3165": {
-  "name": "Alchemical Shot",
-  "html": "<p>You've practiced a technique for mixing alchemical bombs with your loaded shot. You Interact to retrieve the bomb (if it's not already in your hand) and pour its contents onto your ammunition, consuming the bomb, then resume your grip on the required weapon. Next, Strike with your firearm. The Strike deals damage of the same type as the bomb (for instance, fire damage for <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=75\">alchemist's fire</a>), and it deals an additional 1d6 <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent damage</a> of the same type as the bomb. If the Strike is a failure, you take 1d6 damage of the same type as the bomb you used, and the firearm <a href=\"https://2e.aonprd.com/Rules.aspx?ID=1649\">misfires</a>.</p><p>The persistent damage increases to 2d6 if the bomb is 11th level or higher, or 3d6 if it's 17th level or higher.</p>",
+  "name": "Алхимический заряд",
+  "html": "<p>Вы отработали технику смешивания алхимических бомб с заряженным патроном. Вы <i>Взаимодействуете</i>, чтобы достать бомбу (если она ещё не в руке) и выливаете её содержимое в амуницию, расходуя бомбу — затем вы возвращаете руку на требуемое оружие. Далее делаете <i>Удар</i> огнестрельным оружием. Этот \"Удар\" наносит урон того же типа, что и бомба (например, огненный для <i>Алхимического огня</i>) и дополнительные 1d6 продолжительного урона того же типа что и бомба. Если \"Удар\" проваливается, вы получаете 1d6 урона типа использованной бомбы, а огнестрельное оружие даёт осечку.</p><p>Продолжительный урон увеличивается до 2d6 продолжительного урона если бомба 11-го уровня или выше, или 3d6 продолжительного урона, если она 17-го уровня или выше.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You have an alchemical <a href=\"https://2e.aonprd.com/Equipment.aspx?Category=6&amp;amp;Subcategory=7\">bomb</a> worn or in one hand, and are wielding a firearm or crossbow."
+   "Требования": "У вас есть надетая или находящаяся в руке алхимическая бомба, и вы владеете арбалетом или огнестрельным оружием"
   },
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3165",
-  "source": "Guns & Gears (Remastered) pg. 112",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 112"
  },
  "feat-3166": {
-  "name": "Black Powder Boost",
-  "html": "<p>You fire your weapon as you jump, using the kickback to go farther. You <a href=\"https://2e.aonprd.com/Actions.aspx?ID=81\">Leap</a> and discharge your firearm to add a +10-foot status bonus to the distance traveled. If you spend 2 actions for Black Powder Boost, you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=36\">High Jump</a> or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=37\">Long Jump</a> instead.</p><p><b>Special</b> An ability that allows you to High Jump or Long Jump as a single action (like the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=825\">Quick Jump</a> skill feat) lets you use Black Powder Boost as a single action for those jumps as well.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=3237\">Black Powder Blaze</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=3211\">Reach for the Stars</a></p>",
+  "name": "Ускорение чёрным порохом",
+  "html": "<p>Вы стреляете из своего оружия во время прыжка, используя отдачу, чтобы пролететь дальше. Вы делаете <i>Прыжок</i> и разряжаете своё огнестрельное оружие, чтобы добавить бонус состояния +10 футов к преодолеваемому расстоянию. Если вы тратите 2 действия на <em>\"Ускорение чёрным порохом\"</em> то вы вместо этого делаете <i>Прыжок в высоту</i> или <i>Прыжок в длину</i>.</p><hr><p><strong>Особенность:</strong> Умение, позволяющее вам \"Прыгать\" в длину или в высоту за 1 действие (как способность навыка <i>Быстрый прыжок</i> тоже дают вам использовать <em>\"Ускорение чёрным порохом\"</em> для этих прыжков за одно действие.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding a loaded firearm."
+   "Требования": "Вы владеете заряженным огнестрельным оружием"
   },
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3166",
-  "source": "Guns & Gears (Remastered) pg. 112",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 112"
  },
  "feat-4053": {
-  "name": "Greenwatch Initiate",
-  "html": "<p>You've received the basic training developed for all Greenwatch recruits. You become an expert in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=16\">Survival</a> and gain the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=780\">Experienced Tracker</a> and <a href=\"https://2e.aonprd.com/Feats.aspx?ID=849\">Survey Wildlife</a> skill feats.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4054\">Defy Fey</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4055\">Fey Tracker</a></p>",
-  "prereqText": "Trained in Survival",
-  "prereqHtml": "Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=16\">Survival</a>",
+  "name": "Посвящение Зеленой Стражи",
+  "html": "<p>Вы прошли базовую подготовку для рекрутов Зеленой Стражи. Вы становитесь экспертом Выживания и получаете способности навыков <i>Опытный следопыт</i> и <i>Изучение дикой природы</i>.</p>",
+  "prereqText": "Обучен Выживанию",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
@@ -315,30 +287,27 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4053",
-  "source": "Impossible Lands pg. 129",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Lands pg. 129"
  },
  "feat-3167": {
-  "name": "Instant Backup",
-  "html": "<p>Even as your firearm <a href=\"https://2e.aonprd.com/Rules.aspx?ID=1649\">misfires</a>, you quickly draw a backup. Release the misfired weapon and Interact to draw a different weapon that requires the same number of hands or fewer.</p>",
+  "name": "Мгновенный резерв",
+  "html": "<p>Даже если ваше огнестрельное оружие даёт осечку, вы быстро достаёте запасное. Если хотите, то <i>Отпустите</i> давшее осечку оружие и <i>Взаимодействуете</i>, чтобы достать оружие, требующее для использования такое же или меньшее количество рук.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "Your attack with a firearm misfires."
+   "Триггер": "Ваша атака огнестрельным оружием даёт осечку"
   },
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3167",
-  "source": "Guns & Gears (Remastered) pg. 112",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 112"
  },
  "feat-4127": {
-  "name": "Ostentatious Reload",
-  "html": "<p>Every good Firebrand knows that style can be as important as substance—so long as you don't screw up the delivery.  Make a Performance check against an <a href=\"https://2e.aonprd.com/Rules.aspx?ID=555\">easy</a> <a href=\"https://2e.aonprd.com/Rules.aspx?ID=554\">DC for your level</a> as you spin your guns around and juggle ammunition to reload them.</p><p><b>Critical Success</b> You Interact to reload up to two firearms you are currently wielding.</p><p><b>Success</b> You Interact to reload a single firearm you are currently wielding.</p><p><b>Failure</b> You drop one of the required firearms and a round of ammunition on the ground in your space.</p><p><b>Critical Failure</b> You drop both firearms and two rounds on the ground in your space.</p>",
-  "prereqText": "Trained in Performance",
-  "prereqHtml": "Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=12\">Performance</a>",
+  "name": "Показная перезарядка",
+  "html": "<p>Каждый хороший Смутьян знает, что стиль может быть так же важен, как и суть, если только вы не испортите подачу. Совершите проверку Выступления с легким КС для вашего уровня, пока вы крутитесь вокруг своего оружия и жонглируете боеприпасами, чтобы перезарядить его.</p><hr><p><strong>Критический успех:</strong> Вы <i>Взаимодействовать</i> чтобы перезарядить до двух огнестрельных оружий, которым вы владеете в данный момент.</p><p><strong>Успех:</strong> Вы <i>Взаимодействовать</i> чтобы перезарядить одно огнестрельное оружие, которым вы владеете в данный момент.</p><p><strong>Провал:</strong> Вы роняете одно из требуемых огнестрельных оружий и патрон на землю в своем пространстве.</p><p><strong>Критический провал:</strong> Вы роняете оба огнестрельных оружия и два патрона на землю в вашем пространстве.</p>",
+  "prereqText": "Обучен Выступлению",
+  "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding two one-handed firearms.",
-   "Access": "Members of the Firebrands at the rank of second mark or higher have access to this feat."
+   "Требования": "Вы владеете двумя одноручными огнестрельными оружиями"
   },
   "traits": [
    {
@@ -347,25 +316,23 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4127",
-  "source": "Firebrands pg. 76",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Firebrands pg. 76"
  },
  "feat-3168": {
-  "name": "Paired Shots",
-  "html": "<p>Your shots hit simultaneously. Make two Strikes, one with each of your two ranged weapons, each using your current multiple attack penalty. Both Strikes must have the same target.</p><p>If both attacks hit, combine their damage and then add any applicable effects from both weapons. You add any precision damage, only once, to the attack of your choice. Combine the damage from both Strikes and apply resistances and weaknesses only once. This counts as two attacks when calculating your multiple attack penalty.</p>",
+  "name": "Парные выстрелы",
+  "html": "<p>Ваши выстрелы попадают одновременно. Сделайте 2 <i>Удара</i>, по одному из обоих дистанционных оружий, каждый используя ваш текущий штраф множественных атак. Оба \"Удара\" должны быть по одной цели.</p><p>Если обе атаки попадают, объедините их урон и потом добавьте любые применимые эффекты обоих оружий. Вы добавляете любой точный урон только 1 раз, к атаке на свой выбор. Сложите урон обоих \"Ударов\" и примените сопротивления и слабости только 1 раз. При расчете вашего штрафа множественных атак это считается двумя атаками.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding two weapons, each of which can be either a loaded one-handed firearm or loaded one-handed crossbow."
+   "Требования": "Вы владеете двумя оружиями, каждое из которых может быть либо заряженным одноручным огнестрельным либо заряженным одноручным арбалетом"
   },
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3168",
-  "source": "Guns & Gears (Remastered) pg. 112",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 112"
  },
  "feat-4875": {
-  "name": "Running Reload",
-  "html": "<p>You can reload your weapon on the move. You <a href=\"https://2e.aonprd.com/Actions.aspx?ID=88\">Stride</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=87\">Step</a>, or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=63\">Sneak</a>, then <a href=\"https://2e.aonprd.com/Actions.aspx?ID=80\">Interact</a> to reload.</p>",
+  "name": "Перезарядка в движении",
+  "html": "<p>Вы можете перезаряжать свое оружие во время движения. Вы <i>Перемещаетесь</i>, <i>Шагаете</i> или <i>Крадетесь</i>, после чего <i>Взаимодействуете</i> для перезарядки оружия.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -376,27 +343,25 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4875",
-  "source": "Player Core pg. 159",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 159"
  },
  "feat-3169": {
-  "name": "Advanced Shooter",
-  "html": "<p>You’ve dedicated your training to mastering even the most complex and weird firearms and crossbows from across the world. You gain proficiency with all advanced firearms as if they were martial firearms and with all advanced crossbows as if they were martial crossbows.</p>",
+  "name": "Продвинутый стрелок",
+  "html": "<p>Вы посвятили свою тренировку наиболее сложному и странному огнестрельному оружию и арбалетам со всего мира. Вы считаете продвинутое огнестрельное оружие и арбалеты воинским оружием.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3169",
-  "source": "Guns & Gears (Remastered) pg. 113",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 113"
  },
  "feat-3170": {
-  "name": "Cauterize",
-  "html": "<p>You use the smoking barrel of your firearm to sear shut a bleeding wound. Make a Strike with your firearm. You then press the heated barrel to the wounds of you or an ally within reach that is taking persistent bleed damage, giving an immediate flat check to end the bleed with the lower DC for <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">particularly effective assistance</a>.</p>",
+  "name": "Прижигание",
+  "html": "<p>Вы используете дымящийся ствол своего оружия, чтобы прижечь кровоточащую рану. Совершите <i>Удар</i> своим огнестрельным оружием. После этого вы прижимаете нагретый ствол к своим ранами или своего союзника в досягаемости, получающего продолжительный урон кровотечения, что дает мгновенную чистую проверку для завершения кровотечения со сниженным КС за особенно эффективную помощь (см. Помощь в восстановлении).</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You're wielding a loaded firearm and you or an adjacent ally are taking <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent bleed damage</a>."
+   "Требования": "Вы владеете заряженным огнестрельным оружием и, вы или соседний союзник получаете продолжительный урон кровотечением"
   },
   "traits": [
    {
@@ -405,14 +370,13 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3170",
-  "source": "Guns & Gears (Remastered) pg. 113",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 113"
  },
  "feat-4054": {
-  "name": "Defy Fey",
-  "html": "<p>You are keen to the wiles of the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=69\">fey</a> and can usually shake off their magic. Whenever you fail, but don't critically fail, a save against a spell with a duration of at least 1 round cast by a fey creature, you can attempt a second save against the original DC at the start of your next turn to end any lingering effects the spell might have. This can end <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent damage</a> caused by a spell but can't reverse any effects that have been resolved already (such as damage dealt when the spell was cast).</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4058\">Greenwatcher</a></p>",
-  "prereqText": "Greenwatch Initiate",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4053\">Greenwatch Initiate</a>",
+  "name": "Вызов феям",
+  "html": "<p>Вы хорошо разбираетесь в уловках фей и обычно можете избавиться от эффектов их магии. Когда вы получаете провал (но не критический провал) при спасброске против заклинания продолжительностью не менее 1 раунда, сотворенного существом с признаком фея, вы можете совершить новый спасбросок против изначального КС в начале вашего следующего хода, чтобы закончить любые продолжительные эффекты, которые может иметь заклинание. Эта способность может окончить продолжительный урон, вызванный заклинанием, но не может отменить никакие эффекты, которые уже произошли (например, урон нанесенный при сотворении заклинания).</p>",
+  "prereqText": "Посвящение Зеленой Стражи",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
@@ -429,16 +393,15 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4054",
-  "source": "Impossible Lands pg. 129",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Lands pg. 129"
  },
  "feat-3171": {
-  "name": "Drifter's Juke",
-  "html": "<p>You move in and out of range to complement your attacks. You Step, make a Strike, Step, and make another Strike. One Strike must be a ranged Strike using your firearm or crossbow, and the other must be a melee Strike using your melee weapon or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=199\">unarmed</a> attack. You can choose not to take one or both Steps.</p>",
-  "prereqText": "way of the drifter",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Ways.aspx?ID=1\">way of the drifter</a>",
+  "name": "Зиг-заг скитальца",
+  "html": "<p>Вы перемещаетесь в досягаемости, дополняя свои атаки. Вы <i>Шагаете</i>, делаете <i>Удар</i>, \"Шагаете\" и делаете другой \"Удар\". Один \"Удар\" должен быть дальнего боя с использованием вашего арбалета или огнестрельного оружия, а другой \"Удар\" оружием ближнего боя или безоружной атакой. Если хотите, то вы можете не делать один или оба \"Шага\".</p>",
+  "prereqText": "Путь скитальца",
+  "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding a firearm or crossbow in one hand, and your other hand is either wielding a melee weapon or is empty."
+   "Требования": "Вы владеете арбалетом или огнестрельным оружием в одной руке, а другая рука пуста, либо владеет одноручным оружием ближнего боя"
   },
   "traits": [
    {
@@ -447,14 +410,13 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3171",
-  "source": "Guns & Gears (Remastered) pg. 113",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 113"
  },
  "feat-4055": {
-  "name": "Fey Tracker",
-  "html": "<p>You are exceptionally skilled at noticing the subtle techniques fey use to avoid notice. You gain a +2 circumstance bonus to <a href=\"https://2e.aonprd.com/Skills.aspx?ID=16\">Survival</a> checks to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=66\">Track</a> <a href=\"https://2e.aonprd.com/Traits.aspx?ID=69\">fey</a> creatures, to Perception checks to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=84\">Seek</a> for hidden fey, and to your Perception DC to resist a fey creature's attempt to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=45\">Create a Diversion</a>.</p>",
-  "prereqText": "Greenwatch Initiate",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4053\">Greenwatch Initiate</a>",
+  "name": "Фейский следопыт",
+  "html": "<p>Вы невероятно искусны в обнаружении хитрых уловок, которые феи используют, чтобы скрываться. Вы получаете бонус обстоятельства +2 к проверкам Выживания, чтобы <i>Выслеживать</i> фей, к проверкам Восприятия, чтобы <i>Искать</i> <i>Спрятанных</i> фей, и вашему КС Восприятия, чтобы противостоять попыткам фей <i>Отвлечь внимание</i>.</p>",
+  "prereqText": "Посвящение Зеленой Стражи",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
@@ -471,17 +433,15 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4055",
-  "source": "Impossible Lands pg. 129",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Lands pg. 129"
  },
  "feat-9024": {
-  "name": "Fight or Flight",
-  "html": "<p>You’ve learned to make use of the surge of adrenaline that comes with fear. You can make a melee <a href=\"https://2e.aonprd.com/Actions.aspx?ID=1167\">Strike</a> against a creature that gave you the frightened condition if it’s within range, or you can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2305\">Stride</a> up to your speed away from the effect or creature that gave you the frightened condition.</p>",
+  "name": "Бей или беги",
+  "html": "<p>Вы научились использовать прилив адреналина, приходящий со страхом. Вы можете нанести \"Удар\" ближнего боя по существу, вызвавшему состояние напуган в вашей досягаемости или \"Переместиться\" вплоть до вашей Скорости от эффекта или существа вызвавшего у вас состояние напуган.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You gain the <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=76\">frightened</a> condition.",
-   "Access": "You're from the Shackles"
+   "Триггер": "Вы получаете состояние Напуган"
   },
   "traits": [
    {
@@ -490,28 +450,24 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9024",
-  "source": "High Seas pg. 93",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "High Seas pg. 93"
  },
  "feat-3172": {
-  "name": "Munitions Machinist",
-  "html": "<p>You're adept at crafting ammunition. You gain the <a href=\"https://2e.aonprd.com/Rules.aspx?ID=3282\">Quick Alchemy benefits</a>, creating up to 4 versatile vials during your daily preparations. You can use Quick Alchemy only to create bombs or alchemical ammunition. Using Quick Alchemy to create alchemical ammunition also counts as 1 action toward activating that ammunition.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=3185\">Precious Munitions</a></p>",
-  "prereqText": "Munitions Crafter; Expert in Crafting",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=3158\">Munitions Crafter</a>; Expert in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=4\">Crafting</a>",
+  "name": "Умелый сборщик боеприпасов",
+  "html": "<p>Вы получаете преимущества <i>Преимущества быстрой алхимии</i>, создавая до 4 <i>Универсальных склянок</i> во время своих ежедневных приготовлений. Вы можете использовать <i>Быструю алхимию</i> только для создания бомб или алхимической амуниции. Использование <em>\"Быстрой алхимии\"</em> для создания алхимической амуниции также считается использованием 1 действия для активации этой амуниции.</p>",
+  "prereqText": "Изготовитель боеприпасов; Эксперт Ремесла",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3172",
-  "source": "Guns & Gears (Remastered) pg. 113",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 113"
  },
  "feat-4128": {
-  "name": "Nightwave Springing Reload",
-  "html": "<p>Training with the crew of the Nightwave has taught you their technique for reloading while leaping to board another ship. You <a href=\"https://2e.aonprd.com/Actions.aspx?ID=81\">Leap</a> and then Interact to reload, or Interact to reload and then Leap. You can perform this ability as a 2-action activity to use your Leap to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=36\">High Jump</a> or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=37\">Long Jump</a> without needing to Stride at least 10 feet first.</p>",
+  "name": "Пружинная перезарядка Ночной волны",
+  "html": "<p>Тренируясь с экипажем \"Ночной волны\" вы научились их технике перезарядки при прыжке на борт другого корабля. Вы <i>Прыгаете</i> и <i>Взаимодействуете</i>, чтобы перезарядиться, или \"Взаимодействуете\" чтобы перезарядиться а затем \"Прыгаете\". Вы можете использовать эту способность как активность за 2 действия, чтобы использовать \"Прыжок\" для <i>Прыжка в высоту</i> или <i>Прыжка в длину</i> без необходимости сначала \"Перемещаться\" на 10 футов.</p>",
   "prereqText": "",
   "prereqHtml": "",
-  "fields": {
-   "Access": "Members of the Firebrands at the rank of second mark or higher have access to this feat."
-  },
+  "fields": {},
   "traits": [
    {
     "slug": "uncommon",
@@ -519,27 +475,25 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4128",
-  "source": "Firebrands pg. 77",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Firebrands pg. 77"
  },
  "feat-3173": {
-  "name": "Phalanx Breaker",
-  "html": "<p>You know that to take out an enemy formation, you must punch a hole through its center. Make a ranged Strike with the required weapon against a target within the weapon's first range increment. The target is <a href=\"https://2e.aonprd.com/Rules.aspx?ID=451\">pushed</a> directly back 10 feet (20 feet on a critical hit), and if this pushes the target into an obstacle, the target takes bludgeoning damage equal to half your level.</p>",
-  "prereqText": "way of the vanguard",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Ways.aspx?ID=4\">way of the vanguard</a>",
+  "name": "Разбиватель фаланг",
+  "html": "<p>Вы знаете, что для уничтожения вражеского формирования необходимо пробить дыру в его центре. Совершите <i>Удар</i> требуемым оружием по цели в пределах 1-го шага дистанции оружия. Цель отталкивается назад на 10 футов по прямой (на 20 футов при критическом попадании), и если это толкает цель в препятствие, то цель получает дробящий урон равный половине вашего уровня.</p>",
+  "prereqText": "Путь авангарда",
+  "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding a two-handed firearm or a two-handed crossbow."
+   "Требования": "Вы владеете двуручным огнестрельным оружием или двуручным арбалетом"
   },
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3173",
-  "source": "Guns & Gears (Remastered) pg. 113",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 113"
  },
  "feat-3174": {
-  "name": "Pistolero's Challenge",
-  "html": "<p>With a stern call, carefully chosen barb, or some other challenging declaration, you demand your foe's attention in a duel. Choose an opponent within 30 feet who you can perceive and can hear you, and make your choice of a <a href=\"https://2e.aonprd.com/Skills.aspx?ID=5\">Deception</a> or <a href=\"https://2e.aonprd.com/Skills.aspx?ID=7\">Intimidation</a> check against the target's Will DC. No matter the result of the check, the foe is temporarily immune to your Pistolero's Challenge until noon the next day.</p><p><b>Success</b> Both you and the opponent gain a +2 status bonus to damage rolls with Strikes made against each other. If you're a master in the skill you used for the check, the status bonus to damage rolls increases to +3, and if you're legendary, it increases to +4. You can have only one challenge in effect at a time; challenging a new opponent ends this effect on any current target. Otherwise, the effect lasts until one of you is defeated, flees, or the encounter ends.</p><p><b>Critical Failure</b> You become <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=19\">frightened 1</a> and can't use this ability again for 1 minute.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=3198\">Come at Me!</a></p>",
-  "prereqText": "way of the pistolero",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Ways.aspx?ID=2\">way of the pistolero</a>",
+  "name": "Вызов пистольеро",
+  "html": "<p>Суровым призывом, тщательно подобранной колкостью или другим вызывающим заявлением вы требуете внимания своего противника на дуэли. Выберите противника в радиусе 30 футов, которого вы можете воспринимать и который может слышать вас, и сделайте на свой выбор проверку Обмана или Воли против его КС Воли. Вне зависимости от результата этой проверки, враг временно иммунен вашему <em>\"Вызову пистольеро\"</em> до полудня следующего дня.</p><p><strong>Успех:</strong> Оба, вы и оппонент получаете бонус состояния +2 к броскам урона <i>Ударами</i> друг по другу. Если вы являетесь мастером навыка, использованного для проверки, то бонус состояния к броскам урона увеличивается до +3, а если легенда, то до +4.</p><p><i>Эффект: Вызов пистольеро</i></p><p>У вас одновременно может быть только 1 вызов; вызов нового оппонента заканчивает этот эффект для текущей цели. В противном случае, эффект длится пока один из вас не будет побеждён, сбежит или не закончится столкновение.</p><p><strong>Критический провал:</strong> Вы становитесь <i>Напуганы 1</i> и не можете снова использовать это умение 1 минуту.</p>",
+  "prereqText": "Путь пистолеро",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
@@ -560,30 +514,27 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3174",
-  "source": "Guns & Gears (Remastered) pg. 114",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 114"
  },
  "feat-3175": {
-  "name": "Scatter Blast",
-  "html": "<p>You pack your weapon with additional shot and powder, creating a risky but devastating wave of destruction. Make a ranged Strike with the firearm. The firearm's range increment increases by 20 feet and the radius of its scatter increases by 20 feet. The Strike gains the following failure conditions.</p><p><b>Failure</b> The firearm <a href=\"https://2e.aonprd.com/Rules.aspx?ID=1649\">misfires</a>, but it doesn't cause the other critical failure effects listed below.</p><p><b>Critical Failure</b> The firearm misfires and also explodes. It becomes <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=2\">broken</a>, and it deals its normal weapon damage to all creatures in a 20-foot burst centered on the firearm, with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. This damage includes any from the weapon's fundamental and property runes.</p>",
+  "name": "Рассеянный взрыв",
+  "html": "<p>Вы начиняете свое оружие дополнительным снарядом и порохом, создавая рискованную, но разрушительно опустошающую волну. Совершите <i>Удар</i> огнестрельным оружием. Шаг дистанции оружия увеличивается на 20 футов, и радиус его разброса увеличивается на 20 футов. Этот \"Удар\" получает следующие условия провала.</p><p><strong>Провал:</strong> Огнестрельное оружие даёт осечку, но это не вызывает других эффектов критической неудачи, перечисленных ниже.</p><p><strong>Критический провал:</strong> Огнестрельное оружие даёт осечку, а также взрывается. Оно становится <i>Сломано</i> и наносит свой обычный урон оружия всем существам в 20-футовом взрыве с центром на огнестрельном оружии, с простым спасброском Рефлекса против вашего КС класса. Этот урон включает в себя любой урон от основных рун и рун свойств оружия.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding a loaded firearm that has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=413\">scatter</a> trait."
+   "Требования": "Вы владеете заряженным огнестрельным оружием с признаком разброс"
   },
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3175",
-  "source": "Guns & Gears (Remastered) pg. 114",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 114"
  },
  "feat-9025": {
-  "name": "Seize an Advantage",
-  "html": "<p>You take any momentary advantage you can when fighting dirty. You make a ranged <a href=\"https://2e.aonprd.com/Actions.aspx?ID=1167\">Strike</a> or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2297\">Interact</a> to <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2196\">Reload</a>; doing so does not trigger any reactions from the required foe. If you succeeded or critically succeeded on your Dirty Trick, making ranged attacks and Interacting to Reload do not trigger reactions from that foe for as long as they remain <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=61\">clumsy</a> because of your Dirty Trick.</p>",
-  "prereqText": "Dirty Trick",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=6472\">Dirty Trick</a>",
+  "name": "Воспользоваться преимуществом",
+  "html": "<p>В грязном бою вы используете любое возможное временное преимущество. Вы наносите \"Удар\" дальнего боя или \"Взаимодействуете\" чтобы перезарядить оружие; это не вызывает никакой реакции со стороны противника, против которого вы пытались использовать требуемый \"Грязный трюк\". Если вы преуспели или критически преуспели в \"Грязном трюке\", нанесение \"Ударов\" дальнего боя или \"Взаимодействие\" чтобы перезарядить оружие не спровоцирует реакции у этого врага, пока он остаётся <i>Неуклюжим</i> из-за вашего \"Грязного трюка\".</p>",
+  "prereqText": "Грязный трюк",
+  "prereqHtml": "",
   "fields": {
-   "Requirements": "Your last action this turn was to attempt a <a href=\"https://2e.aonprd.com/Feats.aspx?ID=6472\">Dirty Trick</a> against a foe.",
-   "Access": "You're from the Shackles"
+   "Требования": "Вашим последним действием в этом ходу была попытка использования <i>Грязного трюка</i> против врага"
   },
   "traits": [
    {
@@ -592,14 +543,13 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9025",
-  "source": "High Seas pg. 93",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "High Seas pg. 93"
  },
  "feat-3176": {
-  "name": "Sniper's Aim",
-  "html": "<p>You take an extra moment to carefully sync your aim and breathing, then fire a shot with great accuracy. Make a ranged weapon Strike. You gain a +2 circumstance bonus to this Strike's attack roll and ignore the target's concealment. If you're using a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=409\">kickback</a> firearm, you don't take the normal circumstance penalty on this Strike for not having the required Strength score or firing without using a stabilizer.</p>",
-  "prereqText": "way of the sniper",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Ways.aspx?ID=3\">way of the sniper</a>",
+  "name": "Меткость снайпера",
+  "html": "<p>Вы тратите дополнительное время, чтобы аккуратно синхронизировать прицеливание и дыхание, а затем производите выстрел с большой точностью. Совершите <i>Удар</i> дальнего боя оружием. Вы получаете бонус обстоятельства +2 к броску атаки этого \"Удара\", и игнорируете сокрытие цели. Если вы используете огнестрельное оружие с отдачей, то не получаете при этом \"Ударе\" обычный штраф обстоятельства за отсутствие требуемого модификатора Силы или стрельбу без стабилизатора.</p>",
+  "prereqText": "Путь снайпера",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
@@ -608,16 +558,15 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3176",
-  "source": "Guns & Gears (Remastered) pg. 114",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 114"
  },
  "feat-4038": {
-  "name": "Triggerbrand Salvo",
-  "html": "<p>You slice, stab, or batter your opponent with the melee portion of your combination weapon before pulling the trigger at point-blank range. Make a melee Strike with your combination weapon. If the Strike is successful, you can immediately make a ranged Strike against the same target with that combination weapon, and you get a +2 circumstance bonus to the attack roll. This counts as two attacks toward your multiple attack penalty, but you don't apply the multiple attack penalty until after making both attacks.</p>",
-  "prereqText": "way of the triggerbrand",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Ways.aspx?ID=6\">way of the triggerbrand</a>",
+  "name": "Залп триггербранда",
+  "html": "<p>Вы режете, колете или бьете противника частью своего комбинированного оружия для ближнего боя, прежде чем нажать на курок в упор. Нанесите <i>Удар</i> ближнего боя своим комбинированным оружием. Если \"Удар\" успешный, вы можете мгновенно совершить \"Удар\" дальнего боя по той же цели данным комбинированным оружием и получаете бонус обстоятельства +2 к этому броску атаки. Это считается 2 атаками для штрафа множественных атак, но он не применяется пока вы не совершите обе атаки.</p>",
+  "prereqText": "Путь триггербранда",
+  "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=417\">combination</a> weapon."
+   "Требования": "Вы владеете комбинированным оружием"
   },
   "traits": [
    {
@@ -626,16 +575,15 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4038",
-  "source": "Impossible Lands pg. 108",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Lands pg. 108"
  },
  "feat-3177": {
-  "name": "Bullet Split",
-  "html": "<p>You carefully align your weapon with the edge of your blade, splitting the projectile in two as you fire to attack two different targets. Make two Strikes, one each against two separate targets. The targets must be adjacent to each other and within your weapon's maximum range. Each of these attacks takes a –2 penalty to the attack roll, but the two count as only one attack when calculating your multiple attack penalty.</p>",
+  "name": "Разделение пули",
+  "html": "<p>Вы аккуратно равняете свое оружие по краю клинка, в момент выстрела разделяя снаряд на 2 части, чтобы атаковать две разные цели. Совершите два <i>Удара</i>, каждый по разным целям. Цели должны находиться рядом друг с другом и в пределах максимальной дистанции вашего оружия. Каждая из этих атак получает штраф −2 к броску атаки, но при расчёте штрафа множественных атак они вместе считаются лишь как 1 атака.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding a firearm or crossbow in one hand and a slashing (or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=200\">versatile S</a>) melee weapon in the other."
+   "Требования": "Вы владеете арбалетом или огнестрельным оружием в одной руке и рубящим (или универсальным Р) оружием ближнего боя в другой"
   },
   "traits": [
    {
@@ -644,18 +592,14 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3177",
-  "source": "Guns & Gears (Remastered) pg. 114",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 114"
  },
  "feat-9026": {
-  "name": "Cannonball Fall",
-  "html": "<p>You’ve learned how to make a quick descent with a sudden stop—directly on an enemy. You intentionally fall onto an enemy within 10 feet of you horizontally and can accurately target them from up to a height equal to 5 feet times your level. You take damage as <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2352\">normal</a>; the enemy must attempt a Reflex save against your class DC with the following results, instead of the usual rules for <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2353\">falling on a creature</a>. If an ability reduces the amount of damage you take from falling, the enemy’s damage is based on the damage you would have taken before that reduction. In addition, if you have a means of controlling your descent, such as holding onto a rope or sliding down an adjacent wall, you do not land <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=88\">prone</a> even if you take damage from the fall.</p><p><b>Critical Success</b> The enemy takes no damage.</p><p><b>Success</b> The enemy takes bludgeoning damage equal to one quarter the falling damage you took.</p><p><b>Failure</b> The creature takes bludgeoning damage equal to half the falling damage you took and is knocked <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=88\">prone</a>.</p><p><b>Critical Failure</b> The creature takes the same amount of bludgeoning damage you took from the fall, is knocked prone, and is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=93\">stunned</a> 1.</p>",
-  "prereqText": "Trained in Acrobatics or Trained in Athletics",
-  "prereqHtml": "Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=34\">Acrobatics</a> or Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=36\">Athletics</a>",
-  "fields": {
-   "Requirements": "You are above an enemy.",
-   "Access": "You're from the Shackles"
-  },
+  "name": "Падение пушечным ядром",
+  "html": "<p><strong>Требования:</strong> Вы выше противника.</p><p>Вы научились быстро снижаться с внезапной остановкой - прямо на врага. Вы намеренно падаете на врага, находящегося в радиусе 10 футов от вас по горизонтали, и можете точно прицелиться в него с высоты равной (5 * ваш уровень) футов. Вы получаете урон как обычно; враг должен совершить спасбросок СпасбросокРефлекса против вашего КС класса, со следующими результатами, вместо обычных правил падения на существо. Если способность уменьшает количество получаемого вами урона при падении, урон противника зависит от урона, которое вы получили бы до этого уменьшения. Кроме того, если у вас есть возможность контролировать свой спуск, например держась за веревку или сползая по находящейся рядом стене, вы не падаете ничком, даже если получаете урон от падения.</p><hr><p><strong>Критический успех:</strong> Враг не получает урона.</p><p><strong>Успех:</strong> Враг получает четверть дробящего урона, от того сколько вы получили бы при падении.</p><p><strong>Провал:</strong> Враг получает половину дробящего урона, от того сколько вы получили бы при падении, и падает <i>Ничком</i>.</p><p><strong>Критический провал:</strong> Существо получает столько же дробящего урона, сколько вы получили бы при падении, падает <i>Ничком</i> и <i>Ошеломлено 1</i>.</p>",
+  "prereqText": "Обучен Акробатике или Атлетике",
+  "prereqHtml": "",
+  "fields": {},
   "traits": [
    {
     "slug": "fighter",
@@ -667,16 +611,15 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9026",
-  "source": "High Seas pg. 93",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "High Seas pg. 93"
  },
  "feat-4056": {
-  "name": "Greenwatch Veteran",
-  "html": "<p>Your time spent tracking your target allows you to quickly identify its weaknesses and relay them to your allies. Attempt a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=26\">Recall Knowledge</a> check against the creature you were Tracking. On a success, you always know the creature's greatest weakness and highest resistance or immunity, in addition to any other information the check would typically provide. You immediately use a quick series of hand gestures to signal this information to any allies who can see you.</p>",
+  "name": "Ветеран Зелёной Стражи",
+  "html": "<p>Время, потраченное на выслеживание цели, позволяет вам быстро определить её слабости и сообщить о них своим союзникам. Совершите проверку <i>Вспомнить информацию</i> против существа, которое вы \"Выслеживали\". При успехе вы всегда узнаёте сильнейшую слабость существа и самое высокое сопротивление или иммунитет, в дополнение к любой другой информации, которую обычно раскрывает проверка. Вы немедленно используете серию быстрых жестов руками, чтобы передать эту информацию всем союзникам, которые могут вас видеть.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "Your turn starts, and you're in combat against a creature you spent at least 10 minutes <a href=\"https://2e.aonprd.com/Actions.aspx?ID=66\">Tracking</a>."
+   "Триггер": "Начинается ваш ход и вы находитесь в бою против существа, которое вы <i>Выслеживали</i> хотя бы 10 минут"
   },
   "traits": [
    {
@@ -693,17 +636,16 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4056",
-  "source": "Impossible Lands pg. 129",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Lands pg. 129"
  },
  "feat-3178": {
-  "name": "Grit and Tenacity",
-  "html": "<p>You call upon deep reserves of toughness and mental fortitude to power through an otherwise debilitating effect. Reroll the triggering save with a +2 circumstance bonus; you must use the second result.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=3196\">Unshakable Grit</a></p>",
+  "name": "Смелость и упорство",
+  "html": "<p>Вы используете глубокие резервы живучести и ментальной стойкости, чтобы преодолеть изнуряющий эффект. Перебросьте спровоцировавший спасбросок с бонусом обстоятельства +2; вы должны использовать второй результат.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You fail a Fortitude or Will save.",
-   "Frequency": "once per hour"
+   "Частота": "Раз в час",
+   "Триггер": "Вы проваливаете спасбросок Стойкости или Воли"
   },
   "traits": [
    {
@@ -712,40 +654,37 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3178",
-  "source": "Guns & Gears (Remastered) pg. 115",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 115"
  },
  "feat-3179": {
-  "name": "Leap and Fire",
-  "html": "<p>You're quick enough to line up a shot even while diving to the ground. When you use your Hit the Dirt! reaction, at any point during your <a href=\"https://2e.aonprd.com/Actions.aspx?ID=81\">Leap</a> you can also make a ranged Strike with a loaded firearm or crossbow, targeting the creature whose attack triggered the reaction.</p>",
-  "prereqText": "Hit the Dirt!",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=3157\">Hit the Dirt!</a>",
+  "name": "Прыжок с выстрелом",
+  "html": "<p>Вы достаточно быстры, чтобы прицелиться выстрелом, даже когда падаете на землю. Когда вы используете реакцию <i>На землю!</i>, то в любой момент во время <i>Прыжка</i> вы еще можете совершить <i>Удар</i> дальнего боя заряженным арбалетом или огнестрельным оружием, целясь в существо, спровоцировавшее эту реакцию.</p>",
+  "prereqText": "На землю!",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3179",
-  "source": "Guns & Gears (Remastered) pg. 115",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 115"
  },
  "feat-3180": {
-  "name": "Smoke Curtain",
-  "html": "<p>You load an extra dose of powder into your shot, causing it to belch a cloud of smoke. You make a Strike with your firearm and create a cloud of smoke in a 20-foot emanation centered on your location. Creatures are <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=4\">concealed</a> while within the smoke, and creatures outside the area are concealed to creatures within the smoke. The smoke dissipates at the start of your next turn. If your Strike is a critical failure, your firearm <a href=\"https://2e.aonprd.com/Rules.aspx?ID=1649\">misfires</a>.</p>",
+  "name": "Дымовая завеса",
+  "html": "<p>Вы заряжаете в свой выстрел дополнительную порцию пороха, из-за чего вырывается облако дыма. Вы совершаете <i>Удар</i> своим огнестрельным оружием и создаете облако в 20-футовой эманации с центром в вашем месте. Существа, находящиеся внутри дыма <i>Скрыты</i>, а существа за пределами области скрыты для существ в дыму. Дым развеивается в начале вашего следующего хода. Если ваш \"Удар\" критически промахивается, оружие дает осечку.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding a loaded firearm and are wearing or holding a dose of black powder."
+   "Требования": "Вы владеете заряженным огнестрельным оружием и носите или держите порцию черного пороха"
   },
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3180",
-  "source": "Guns & Gears (Remastered) pg. 115",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 115"
  },
  "feat-3181": {
-  "name": "Stab and Blast",
-  "html": "<p>You slice or smash your opponent with the melee portion of your weapon before pulling the trigger at point-blank range. Make a melee Strike with the required weapon. If the Strike is successful, you can immediately make a ranged Strike against the same target with a +2 circumstance bonus to the attack roll. This counts as two attacks toward your multiple attack penalty, but you don't apply the multiple attack penalty until after making both attacks.</p>",
+  "name": "Удар и взрыв",
+  "html": "<p>Вы режете или бьете противника с помощью части оружия для ближнего боя, прежде чем в упор спустить курок. Совершите <i>Удар</i> ближнего боя требуемым оружием. Если этот \"Удар\" успешен, то вы можете мгновенно совершить \"Удар\" дальнего боя по той же цели с бонусом обстоятельства +2 к броску атаки. Это считается 2 атаками для вашего штрафа множественных атак, но вы не применяете его, пока не совершите обе атаки.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding a firearm with an attached <a href=\"https://2e.aonprd.com/Weapons.aspx?ID=186\">bayonet</a> or <a href=\"https://2e.aonprd.com/Weapons.aspx?ID=187\">reinforced stock</a>, a <a href=\"https://2e.aonprd.com/Weapons.aspx?ID=190\">fire lance</a>, or a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=417\">combination</a> weapon."
+   "Требования": "Вы владеете огнестрельным оружием с прикрепленным <i>Штыком</i> или <i>Усиленным прикладом</i>, <i>Огненным копьем</i> или Комбинированным оружием"
   },
   "traits": [
    {
@@ -754,16 +693,15 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3181",
-  "source": "Guns & Gears (Remastered) pg. 115",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 115"
  },
  "feat-4057": {
-  "name": "Unseen Passage",
-  "html": "<p>You have mastered a magical technique for moving through dangerous woodlands unseen. You can cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=215\"><i>pass without trace</i></a> as an innate primal spell heightened to a spell level equal to half your level rounded up.</p>",
+  "name": "Незримый проход",
+  "html": "<p>Вы освоили магическую технику незаметного перемещения по опасным лесам. Вы можете сотворять <i>Исчезающие следы</i> как врождённое природное заклинание, усиленное до ранга заклинания, равного половине вашего уровня, округленного до большего целого.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Frequency": "once per day"
+   "Частота": "Раз в день"
   },
   "traits": [
    {
@@ -780,12 +718,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4057",
-  "source": "Impossible Lands pg. 129",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Lands pg. 129"
  },
  "feat-3182": {
-  "name": "Called Shot",
-  "html": "<p>You target a specific area of your foe's anatomy to debilitating effect. Declare a part of your foe's anatomy to target and make a ranged weapon Strike. If you hit and deal damage, the target takes one of the following effects, based on the body part you targeted. The GM should use the stated effects as a guideline when attacking creatures with stranger anatomy—for instance, applying the “arms” effect to a creature's tentacles if those are what the creature uses to attack. <ul><li><b>Arms</b> The target is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=13\">enfeebled 2</a> until the end of your next turn. On a critical hit, it's also enfeebled 1 for 1 minute.</li><li><b>Head</b> The target is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=37\">stupefied 2</a> until the end of your next turn. On a critical hit, it's also stupefied 1 for 1 minute.</li><li><b>Legs</b> The target takes a –10-foot status penalty to its Speeds until the end of your next turn. On a critical hit, it also takes a –5-foot penalty to its Speeds for 1 minute.</li><li><b>Wings</b> If the target is flying using its wings, it immediately falls 20 feet, or 40 feet on a critical hit. The fall is gradual enough that if the target hits the ground, it takes no damage from the fall.</li></ul></p>",
+  "name": "Прицельный выстрел",
+  "html": "<p>Вы целитесь в определенную область анатомии противника для ослабляющего эффекта. Обозначьте часть анатомии противника как цель и совершите <i>Удар</i> дальнего боя. Если вы попадаете и наносите урон, цель получает один из следующих эффектов, в зависимости от части тела в которую вы целились. Мастер должен использовать обозначенные эффекты в качестве руководства при атаке существ со странной анатомией — например, применять эффект для \"рук\" к щупальцам существа, если оно использует их для атаки.</p><ul><li><strong>Голова:</strong> Цель <i>Одурманена 2</i> до конца вашего следующего хода. При критическом попадании она еще <i>Одурманена 1</i> на 1 минуту.</li><li><strong>Крылья:</strong> Если цель летает при помощи крыльев, она мгновенно падает на 20 футов, или на 40 футов при критическом попадании. Падение достаточно постепенное, поэтому если цель ударится о землю, то не получает урон от падения.</li><li><strong>Ноги:</strong> Цель получает штраф состояния −10 футов к своим Скоростям до конца вашего следующего хода. При критическом попадании она еще получает штраф состояния −5 футов к своим Скоростям на 1 минуту.</li><li><strong>Руки:</strong> Цель <i>Ослаблена 2</i> до конца вашего следующего хода. При критическом попадании она еще <i>Ослаблена 1</i> на 1 минуту.</li></ul><p><i>Эффект: Прицельный выстрел</i></p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -796,28 +733,26 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3182",
-  "source": "Guns & Gears (Remastered) pg. 115",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 115"
  },
  "feat-3183": {
-  "name": "Deflecting Shot",
-  "html": "<p>You're always ready to take a quick shot to deflect a weapon or distract a foe enough to render them off target. The ally gains a +2 circumstance bonus to their AC against the triggering attack. You use this reaction after the result of the attack roll is revealed, so you know whether the +2 will make a sufficient difference.</p>",
+  "name": "Отклоняющий выстрел",
+  "html": "<p>Вы всегда готовы сделать быстрый выстрел, чтобы отклонить оружие или отвлечь противника достаточно, чтобы сбить его с цели. Союзник получает бонус обстоятельства +2 к своему КБ против спровоцировавшей атаки. Вы используете эту реакцию после раскрытия результата броска атаки, поэтому вы знаете будет ли +2 достаточно для изменений результата.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding a loaded firearm or crossbow.",
-   "Trigger": "An ally within the first range increment of your firearm or crossbow is hit by an attack, and you can see the attacker."
+   "Триггер": "Союзник в пределах 1-го шага дистанции вашего арбалета или огнестрельного оружия поражен атакой, и вы можете видеть атакующего",
+   "Требования": "Вы владеете заряженным арбалетом или огнестрельным оружием"
   },
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3183",
-  "source": "Guns & Gears (Remastered) pg. 115",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 115"
  },
  "feat-4058": {
-  "name": "Greenwatcher",
-  "html": "<p>Your experience fighting against and alongside fey creatures is nearly unrivaled. Any weapon you wield or unarmed attack you make against a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=69\">fey</a> creature is treated as <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=375\">cold iron</a>. Whenever you critically fail a save against a spell cast by a fey creature, it's instead treated as a normal failure. Whenever you critically succeed on a Strike against a fey creature, the target is immediately subject to the effects of a <a href=\"https://2e.aonprd.com/Spells.aspx?ID=107\"><i>faerie fire</i></a> spell. For the purposes of <a href=\"https://2e.aonprd.com/Rules.aspx?ID=371\">counteracting</a> this effect, it's an innate 2nd-level primal spell.</p>",
-  "prereqText": "Defy Fey",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4054\">Defy Fey</a>",
+  "name": "Зелёный Страж",
+  "html": "<p>В том, что касается опыта борьбы против фей и вместе с ними, вам практически нет равных. Любое оружие, которым вы владеете, или любая безоружная атака, которую вы совершаете против существа с признаком фея, считаются <i>Холодным железом</i>. Всякий раз, когда вы критически проваливаете спасбросок против заклинания, сотворенного феей, результат считается обычным провалом. Всякий раз, когда вы критически попадаете <i>Ударом</i> по фее, цель немедленно подвергается эффектам заклинания <i>Фейское сияние [Legacy]</i>. Для <i>Противодействия</i> этому эффекту, он считается врождённым природным заклинанием 2-го ранга.</p>",
+  "prereqText": "Вызов феям",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
@@ -834,17 +769,15 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4058",
-  "source": "Impossible Lands pg. 129",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Lands pg. 129"
  },
  "feat-9028": {
-  "name": "Halyard Strike",
-  "html": "<p>You’ve learned to fight confidently while swinging from a line. You take hold of a nearby rope, throw a rope from your hand, or fire a grappling weapon at a solid surface, and then swing up to twice your Speed. You can make a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=1167\">Strike</a> using a one-handed weapon or unarmed attack at any point during this movement. If you critically fail on this Strike, your movement ends at the point you attempted the Strike.</p><p><b>Special</b> If you have <a href=\"https://2e.aonprd.com/Feats.aspx?ID=6378\">Pirate Dedication</a> and you boarded or disembarked from a boat or similar vehicle during this movement, the Strike deals one additional weapon damage die.</p>",
+  "name": "Фальная атака",
+  "html": "<p>Вы научились уверенно драться, раскачиваясь на веревке. Вы хватаетесь за ближайшую веревку, цепляетесь веревкой за подходящую поверхность или стреляете из абордажного орудия в твердую поверхность, а затем раскачиваетесь вплоть до вашей удвоенной Скорости. Вы можете нанести \"Удар\" используя одноручное оружие или безоружную атаку в любой момент этого движения. Если вы критически проваливаете этот \"Удар\", ваше движение заканчивается в том месте, где вы пытались его нанести.</p><hr><p><strong>Особенность:</strong> Если у вас есть <i>Посвящение пирата</i> и во время этого перемещения вы поднялись на борт или высадились с лодки или аналогичного транспорта, \"Удар\" наносит одну дополнительную кость урона оружия.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "A rope is within your reach, or you have a <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2748\">rope</a> or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=619\">grappling</a> weapon in your hand.",
-   "Access": "You're from the Shackles"
+   "Требования": "В вашей досягаемости находится верёвка, или у вас в руках есть верёвка или абордажное орудие"
   },
   "traits": [
    {
@@ -861,54 +794,50 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9028",
-  "source": "High Seas pg. 93",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "High Seas pg. 93"
  },
  "feat-3184": {
-  "name": "Penetrating Fire",
-  "html": "<p>You blast a bullet through one foe and into another. Choose two targets, one of which would give the other lesser cover against your ranged attacks. Make a single ranged Strike with the required weapon against both targets. This attack ignores any lesser cover the nearer target provides the other. Roll damage only once and apply it to each creature you hit. Penetrating Fire counts as two attacks for your multiple attack penalty.</p>",
+  "name": "Пробивающий выстрел",
+  "html": "<p>Вы пробиваете пулей одного врага и попадаете в другого. Выберите 2 цели, одна из которых будет давать другой <i>Небольшое укрытие</i> от ваших атак дальнего боя. Совершите один <i>Удар</i> требуемым оружием по обеим целям. Эта атака игнорирует любое небольшое укрытие, которая ближайшая цель дает другой. Киньте бросок урона только один раз и примените его к каждому существу по которому попали. <em>\"Пробивающий выстрел\"</em> считается 2 атаками для вашего штрафа множественных атак.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding a loaded firearm or crossbow."
+   "Требования": "Вы владеете заряженным арбалетом или огнестрельным оружием"
   },
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3184",
-  "source": "Guns & Gears (Remastered) pg. 115",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 115"
  },
  "feat-3185": {
-  "name": "Precious Munitions",
-  "html": "<p>You mix flecks of precious materials you've gathered on your journeys into your custom bullets to bring out those properties in your temporary ammunition. You can use advanced alchemy to create standard-grade <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=374\">adamantine</a>, <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=375\">cold iron</a>, or <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=379\">silver</a> ammunition, spending 1 batch of reagents per piece of ammunition. At 15th level, you can create high-grade adamantine, cold iron, or silver ammunition.</p>",
-  "prereqText": "Munitions Machinist",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=3172\">Munitions Machinist</a>",
+  "name": "Драгоценные боеприпасы",
+  "html": "<p>Вы смешиваете частички драгоценных материалов собранных во время приключений в специальные пули, чтобы дать эти свойства своей временной амуниции. Вы можете использовать продвинутую алхимию для создания стандартной амуниции из <i>Адамантина</i>, <i>Серебра</i> или <i>Холодного железа</i>, тратя 1 ежедневный расходуемый предмет. На 15-м уровне вы можете создавать высококачественную амуницию из адамантина, серебра или холодного железа.</p>",
+  "prereqText": "Умелый сборщик боеприпасов",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3185",
-  "source": "Guns & Gears (Remastered) pg. 115",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 115"
  },
  "feat-3186": {
-  "name": "Rebounding Assault",
-  "html": "<p>You hurl your melee weapon at an opponent, then fire a bullet into the weapon's hilt, making it bounce back to your grasp. Make a thrown ranged Strike with the melee weapon, then a ranged Strike with your firearm. Both Strikes use your current multiple attack penalty and this counts as two attacks when calculating your multiple attack penalty. If the melee weapon doesn't already have the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=711\">thrown</a> trait, it gains the thrown 10 feet trait during a Rebounding Assault.</p><p>If both attacks are successful, the bolt or bullet hits the thrown melee weapon instead of your target, adding its force into one attack. Combine the damage from both Strikes, using the thrown weapon's damage type, and add an additional 1d6 precision damage. The impact sends the melee weapon rebounding off the target and back to your hand.</p><p>In any circumstance other than both attacks hitting, carry out the individual Strikes normally. The thrown weapon doesn't rebound and remains in the target's space as normal for thrown weapons.</p>",
+  "name": "Атака с отскоком",
+  "html": "<p>Вы бросаете своё оружие ближнего боя в противника, затем стреляете в рукоять оружия, из-за чего оно наносит дополнительный урон и отскакивает обратно к вам. Совершите метательный <i>Удар</i> дальнего боя оружием ближнего боя, потом \"Удар\" огнестрельным оружием. Это считается 2 атаками при подсчёте вашего штрафа множественных атак, но вы не применяете этот штраф до завершения обеих атак. Если оружие ближнего боя ещё не имеет признака метательное, то получает метательное 10 фт на время <em>\"Атаки с отскоком\"</em>.</p><p>Если обе атаки попадают, болт или пуля попадает в брошенное оружие ближнего боя, а не в цель, добавляя свою силу к атаке. Объедините урон обеих атак используя тип урона брошенного оружия и добавив дополнительные 1d6 точного урона. Столкновение заставляет оружие ближнего боя отскочить от цели обратно к вам в руку.</p><p>В любой ситуации, кроме как когда обе атаки попадают, применяйте отдельные \"Удары\" как обычно. Брошенное оружие не отскакивает обратно и как обычно для метательного оружия остаётся в пространстве цели.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding a loaded firearm or loaded crossbow in one hand and a bludgeoning or slashing melee weapon in the other."
+   "Требования": "Вы владеете заряженным огнестрельным оружием или заряженным арбалетом в одной руке и дробящим или рубящим оружием ближнего боя в другой"
   },
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3186",
-  "source": "Guns & Gears (Remastered) pg. 115",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 115"
  },
  "feat-3187": {
-  "name": "Redirecting Shot",
-  "html": "<p>Seeing your ally's attack about to go astray, you fire your weapon to right its course. Discharge your firearm and roll a d20. Your ally uses this roll instead of their own, and the attack ignores bonuses the target would gain against the attack from lesser or standard cover.</p>",
+  "name": "Перенаправляющий выстрел",
+  "html": "<p>Видя, что атака вашего союзника вот-вот сорвётся, вы стреляете из своего оружия, чтобы исправить её курс. Разрядите оружие и киньте d20. Ваш союзник использует этот бросок вместо своего собственного и эта атака игнорирует бонусы, которые бы получила цель от <i>Небольшого или стандартного укрытия</i>, а также чистую проверку, если цель <i>Скрыта</i>.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding a loaded firearm or crossbow.",
-   "Trigger": "An ally misses with a ranged attack that uses a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=195\">thrown</a> weapon or ammunition. The ally must be willing to accept your assistance, you must see the attack's target, and the attack's target must be within the first range increment of your firearm or crossbow."
+   "Триггер": "Союзник промахивается атакой дальнего боя метательным оружием или амуницией. Союзник должен быть согласен принять ваше содействие, вы должны видеть цель атаки, а цель атаки должна быть в пределах 1-го шага дистанции вашего арбалета или огнестрельного оружия",
+   "Требования": "Вы владеете заряженным арбалетом или огнестрельным оружием"
   },
   "traits": [
    {
@@ -917,42 +846,39 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3187",
-  "source": "Guns & Gears (Remastered) pg. 116",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 116"
  },
  "feat-3188": {
-  "name": "Trick Shot",
-  "html": "<p>You shoot not at your foe but at an object nearby. Make a Strike with your firearm against an AC equal to an easy DC for your level. On a success, instead of hitting your foe, your attack hits an object behind or to the side of your target, creating one of the following effects. The GM might determine that a different AC is appropriate or that a particular effect isn't a valid option, such as using the explosive barrel option when there's no such object on the battlefield. The GM should inform you if a Trick Shot is feasible before you spend your actions, since your trained eye can easily recognize loose or volatile objects. <ul><li><b>Dislodge Object</b> Your attack knocks an unattended object of no more than 2 Bulk out of position, moving it up to 10 feet in a direction of your choice. For example, the weapon could knock a wizard's crystal ball off a table.</li><li><b>Explosive Barrel</b> Your attack strikes a barrel of expensive rum, a vial of volatile alchemical fluids, a demonic pustule erupting from the earth, or some other explosive object. The object explodes in a 20-foot burst, and creatures in the area take 6d6 damage with a basic Reflex save against your class DC. The damage type is chosen by the GM, based on the exploding object. Increase the damage by 1d6 for every 2 levels you have above 10th.</li></ul></p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=3239\">Ranged Disarm</a></p>",
+  "name": "Трюковый выстрел",
+  "html": "<p>Вы стреляете не в своего противника, а в объект поблизости. Совершите <i>Удар</i> своим огнестрельным оружием против КБ, равного лёгкому КС вашего уровня (смотрите <i>Таблица 10-5-1: КС по уровню</i> и <i>Таблица 10-6: Корректировки КС</i>). В случае успеха, вместо попадания в противника, ваша атака попадет в объект позади него или рядом с целью, производя один из следующих эффектов. Мастер может решить, что другой КБ более подходящий или что определённый эффект не подходит, как например вариант \"взрывоопасная бочка\", в то время, как на поле боя нет такого объекта. Мастер должен сообщить вам, возможен ли <em>\"Трюковой выстрел\"</em>, прежде чем вы потратите свои действия, поскольку ваш натренированный глаз может легко распознать незакрепленные или взрывчатые объекты.</p><ul><li><strong>Высвободить объект:</strong> Ваша атака сбивает ничейный объект не более 2 Масс с его места, сдвигая его вплоть до 10 футов в направлении по вашему выбору. Например, оружие может сбить со стола хрустальный шар волшебника.</li><li><strong>Взрывоопасная бочка:</strong> Ваша атака бьет по бочке или дорогому рому, бутыльку горючей алхимической жидкости, демоническому наросту из земли или подобному взрывоопасному объекту. Объект взрывается 20-футовым взрывом, а существа в этой области получают  с простым спасброском Рефлекса против вашего КС класса. Тип урона выбирается Мастеров в зависимости от взрывающегося объекта. Увеличьте урон на 1d6 за каждые 2 уровня после 10-го.</li></ul>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding a loaded crossbow or firearm."
+   "Требования": "Вы владеете заряженным арбалетом или огнестрельным оружием"
   },
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3188",
-  "source": "Guns & Gears (Remastered) pg. 116",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 116"
  },
  "feat-3189": {
-  "name": "Twin Shot Knockdown",
-  "html": "<p>You fire at an enemy while targeting a part of its anatomy that will disrupt its balance. Make two Strikes against the same target, one with each of the required weapons. If both Strikes are successful, the target is also knocked <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=31\">prone</a>.</p>",
+  "name": "Нокдаун двойным выстрелом",
+  "html": "<p>Вы стреляете во врага, целясь в часть его анатомии, которая выбьет его из равновесия. Совершите 2 <i>Удара</i> по одной и той же цели, по одному каждым из требуемых оружий. Если оба \"Удара\" попадают, цель падает <i>Ничком</i>.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding a loaded crossbow or loaded firearm in each hand."
+   "Требования": "Вы владеете заряженным арбалетом или заряженным огнестрельным оружием в каждой руке"
   },
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3189",
-  "source": "Guns & Gears (Remastered) pg. 116",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 116"
  },
  "feat-3190": {
-  "name": "Blood in the Air",
-  "html": "<p>Once you've locked on to a target, little can obscure your aim. Make a ranged weapon Strike against the required target. This Strike ignores the target's concealed condition and reduces the flat check for the hidden condition from 11 to 5.</p>",
+  "name": "Кровь в воздухе",
+  "html": "<p>Как только вы навелись на цель, мало что может помешать вашей меткости. Совершите <i>Удар</i> дальнего боя оружием по требуемой цели. Этот \"Удар\" игнорирует у цели состояние скрыт и снижает КС чистой проверки состояния спрятан с 11 до 5.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "An enemy you've damaged with a ranged weapon during the last minute is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=4\">concealed</a> or <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=22\">hidden</a> from you."
+   "Требования": "Враг, которому вы за последнюю минуту нанесли урон дистанционным оружием, <i>Скрыт</i> или <i>Спрятан</i> от вас"
   },
   "traits": [
    {
@@ -961,12 +887,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3190",
-  "source": "Guns & Gears (Remastered) pg. 116",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 116"
  },
  "feat-3191": {
-  "name": "Deadeye",
-  "html": "<p>You relax your eyes, taking in the smallest movements of objects, stirring of grass and leaves, and other signs of the presence of hidden things, granting you the ability to locate <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=26\">invisible</a> creatures. Until the start of your next turn, you can see invisible creatures and objects as silhouettes defined by the movement of air, slight depressions in the ground, and other tells that less-keen eyes would overlook, which makes them merely <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=4\">concealed</a> from you.</p>",
+  "name": "Зоркий глаз",
+  "html": "<p>Вы расслабляете глаза, улавливая мельчайшие движения объектов, шевеление травы и листьев, и другие признаки присутствия чего-то скрытого, что дает вам способность обнаруживать невидимых существ.</p><p>До начала своего следующего хода вы можете видеть <i>Невидимых</i> существ и объекты в виде силуэтов очерчиваемых движением воздуха, небольшого прогиба земли и других знаков, которые проглядел бы проглядел менее зоркий глаз, что делает их для вас едва <i>Скрытыми</i>.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -977,23 +902,21 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3191",
-  "source": "Guns & Gears (Remastered) pg. 117",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 117"
  },
  "feat-3192": {
-  "name": "Flesh Wound",
-  "html": "<p>You fire to ensure that even if your shot doesn't land cleanly, it still lands close enough to deal some damage. Make a ranged Strike. It gains the following effect on a failure (though not a critical failure).</p><p><b>Failure</b> Though your attack misses, it still deals one die of damage plus any damage from your weapon specialization class feature. This uses your weapon's normal damage die and damage type. This attack doesn't add extra damage from any other sources or abilities.</p>",
+  "name": "Поверхностная рана",
+  "html": "<p>Вы стреляете наверняка, что даже если выстрел будет неточен, то он все равно пройдет достаточно близко, чтобы нанести немного урона. Совершите <i>Удар</i>. При провале он получает следующий эффект (но не при критическом провале).</p><p><strong>Провал:</strong> Хотя ваша атака промахивается, она все еще наносит одну кость урона + любой урон от вашей классовой особенности <i>Специализация в оружии</i>. Используется нормальная кость урона вашего оружия и его тип урона. Эта атака не добавляет дополнительный урон ни от какого другого источника или умения.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3192",
-  "source": "Guns & Gears (Remastered) pg. 117",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 117"
  },
  "feat-3193": {
-  "name": "Ricochet Shot",
-  "html": "<p>You bounce your shot off a nearby surface to strike your opponent from an unexpected angle. Attempt a Strike with a firearm or crossbow. When determining whether a target has cover from this Strike, you can choose one solid surface within your weapon’s first range increment to ricochet your shot off of. If you do, you determine the target’s cover from the point where you ricochet your shot instead of from you.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=3207\">Ricochet Master</a></p>",
+  "name": "Рикошетящий выстрел",
+  "html": "<p>Вы стреляете так, чтобы выстрел отскочил от ближайшей поверхности и попал в противника под неожиданным углом. Совершите по цели <i>Удар</i> с помощью арбалета или огнестрельного оружия. При определении наличия у цели <i>Укрытия</i> от этого удара, вы можете выбрать одну твёрдую поверхность в пределах 1-го шага дистанции оружия, чтобы срикошетить от неё выстрел. Если вы так делаете, то определяете наличие укрытия от точки рикошета выстрела, а не от себя.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -1004,76 +927,70 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3193",
-  "source": "Guns & Gears (Remastered) pg. 117",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 117"
  },
  "feat-3194": {
-  "name": "Shattering Shot",
-  "html": "<p>You fling a bomb into the air and then shoot it with your gun before it falls, raining destruction down over a wide area. If necessary, you Interact to draw the bomb and regrip your weapon. You throw your bomb to the corner of a square within your firearm's first range increment and shoot it with your firearm. All creatures in a 15-foot burst of the bomb take the bomb's normal damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. They don't take any <a href=\"https://2e.aonprd.com/Traits.aspx?ID=150\">splash</a> or <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent damage</a> the bomb would deal normally.</p>",
+  "name": "Разбивающий выстрел",
+  "html": "<p>Вы подбрасываете бомбу в воздух и прежде, чем она упадет, стреляете в неё из своего оружия, осыпая область под ней. При необходимости, вы <i>Взаимодействуете</i>, чтобы достать бомбу и правильно перехватить оружие. Вы метаете бомбу в угол квадрата в пределах 1-го шага дистанции оружия и стреляете в неё. Все существа в 15-футовом взрыве бомбы получают её нормальный урон с простым спасброском Рефлекса против вашего КС класса. Они не получают никакого урона брызгами или продолжительного урона, которые обычно нанесла бы бомба.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding a loaded firearm or loaded crossbow and are wearing or holding an alchemical <a href=\"https://2e.aonprd.com/Equipment.aspx?Category=6&amp;amp;Subcategory=7\">bomb</a>."
+   "Требования": "Вы владеете заряженным огнестрельным оружием или заряженным арбалетом, и держите или носите алхимическую бомбу"
   },
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3194",
-  "source": "Guns & Gears (Remastered) pg. 117",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 117"
  },
  "feat-3195": {
-  "name": "Shooter's Camouflage",
-  "html": "<p>You specialize in blending into a particular type of environment, able to disappear after taking your shot. Choose either natural or urban terrain. In the chosen terrain, you can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=62\">Hide</a> and <a href=\"https://2e.aonprd.com/Actions.aspx?ID=63\">Sneak</a> even without cover or being <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=4\">concealed</a>.</p>",
-  "prereqText": "Master in Stealth",
-  "prereqHtml": "Master in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=15\">Stealth</a>",
+  "name": "Камуфляж стрелка",
+  "html": "<p>Вы специализируетесь на том, чтобы сливаться с определенным типом окружения, способные исчезать после выстрела. Выберите натуральную или городскую местность. Вы можете <i>Спрятаться</i> и <i>Красться</i> в выбранной местности, даже без <i>Укрытия</i> или не будучи <i>Скрытыми</i>.</p>",
+  "prereqText": "Мастер Скрытности",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3195",
-  "source": "Guns & Gears (Remastered) pg. 117",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 117"
  },
  "feat-3196": {
-  "name": "Unshakable Grit",
-  "html": "<p>You've become hardened by conflict after everything you've faced, and you possess a certain intractable stubbornness. If the reroll granted to you by your Grit and Tenacity reaction is a success, you get a critical success instead; if it's a critical failure, you get a failure instead.</p>",
-  "prereqText": "Grit and Tenacity",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=3178\">Grit and Tenacity</a>",
+  "name": "Непоколебимая смелость",
+  "html": "<p>После всего, с чем вам пришлось столкнуться, вы закалились в конфликтах и обладаете определенным непреодолимым упрямством. Если данный вам от реакции <i>Смелость и упорство</i> переброс успешен, результат считается критическим успехом; а если это критический провал, результат считается обычным провалом.</p>",
+  "prereqText": "Смелость и упорство",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3196",
-  "source": "Guns & Gears (Remastered) pg. 117",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 117"
  },
  "feat-3197": {
-  "name": "Blast Tackle",
-  "html": "<p>You throw yourself at an enemy, bracing your weapon against it and pulling it close before releasing a destructive shot. Attempt to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=35\">Grapple</a>; if you're wielding your weapon in both hands, you Release one hand to do so. If your Grapple succeeds, you can immediately Strike the target of the Grapple with the required weapon, even if it's a two-handed weapon you're holding in one hand. This Strike deals an additional 3d6 precision damage.</p><p>As long the creature remains <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=20\">grabbed</a> or <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=33\">restrained</a>, you can use just one hand to reload the weapon and Strike that creature with it.</p>",
-  "prereqText": "way of the vanguard",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Ways.aspx?ID=4\">way of the vanguard</a>",
+  "name": "Взрывной захват",
+  "html": "<p>Вы бросаетесь на врага, упираясь в него своим оружием и прижимаясь вплотную, прежде чем выпустить разрушительный выстрел. Выполните <i>Захват</i>; если вы владеете оружием обеими руками, то <i>Отпускаете</i> для этого одну руку. Если ваш \"Захват\" успешен, вы можете мгновенно совершить <i>Удар</i> требуемым оружием по цели \"Захвата\", даже если это двуручное оружие, удерживаемое одной рукой. Этот выстрел наносит дополнительные 3d6 точного урона.</p><p>Пока существо остается <i>Схваченным</i> или <i>Сдерживаемым</i>, вы можете использовать одну руку для перезарядки оружия и совершать \"Удары\" ею по этому существу.</p>",
+  "prereqText": "Путь авангарда",
+  "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding a two-handed crossbow or a firearm that has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=409\">kickback</a> or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=413\">scatter</a> trait."
+   "Требования": "Вы владеете двуручным арбалетом или огнестрельным оружием с признаком отдача или разброс"
   },
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3197",
-  "source": "Guns & Gears (Remastered) pg. 117",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 117"
  },
  "feat-3198": {
-  "name": "Come at Me!",
-  "html": "<p>You're a legendary duelist, welcoming all challengers, enabling you to challenge many foes even while other challenges are active. There is no longer a limit to the number of Pistolero's Challenges you can have in effect at one time.</p>",
-  "prereqText": "Pistolero's Challenge",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=3174\">Pistolero's Challenge</a>",
+  "name": "Иди сюда!",
+  "html": "<p>Вы легендарный дуэлянт, приветствующий все вызовы, что позволяет вам вызывать много врагов, даже пока продолжаются другие вызовы. Теперь больше нет ограничения на количество одновременных <i>Вызовов пистолеро</i>.</p>",
+  "prereqText": "Вызов пистольеро",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3198",
-  "source": "Guns & Gears (Remastered) pg. 117",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 117"
  },
  "feat-3199": {
-  "name": "Dance of Thunder",
-  "html": "<p>Your steps echo with the thunderous retort of exploding black powder as you dance a dance of death. Take any of the following actions you choose in any order: Step, Strike against a target within your firearm's first range increment, and Interact to reload. If you attempted a Strike and it succeeded, you can repeat these three actions again in any order. If you attempted a Strike in the second set and succeeded, you can repeat the actions one last time.</p><p>After using Dance of Thunder, you become fatigued for 1 minute.</p>",
+  "name": "Танец грома",
+  "html": "<p>Ваши шаги отдаются грохочущим эхом взрывающегося черного пороха, когда вы пляшете танец смерти. Совершите любые из следующих действий на свой выбор в любом порядке: <i>Шаг</i>, <i>Удар</i> по цели в 1-м шаге дистанции оружия, и <i>Взаимодействие</i> для перезарядки. Если вы совершили \"Удар\" и он успешен, то можете снова повторить эти 3 действия в любом порядке. Если ваш \"Удар\" во второй серии успешен, то можете повторить эти действия в последний раз.</p><p>После использования <em>\"Танца грома\"</em> вы становитесь <i>Утомлены</i> на 1 минуту.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding a loaded firearm or crossbow and are not <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=15\">fatigued</a>.",
-   "Frequency": "once per minute"
+   "Частота": "Раз в минуту",
+   "Требования": "Вы владеете заряженным арбалетом или огнестрельным оружием и не <i>Утомлены</i>"
   },
   "traits": [
    {
@@ -1082,27 +999,25 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3199",
-  "source": "Guns & Gears (Remastered) pg. 117",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 117"
  },
  "feat-3200": {
-  "name": "Disruptive Blur",
-  "html": "<p>You use cacophonous blasts from your gun or distracting shots from your crossbow to cause momentary diversions, letting you move about the battlefield with impunity. After you make a Strike with a firearm or crossbow, creatures can't take reactions that would be triggered by your movement for the rest of your turn.</p>",
-  "prereqText": "way of the drifter",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Ways.aspx?ID=1\">way of the drifter</a>",
+  "name": "Разрушительное помутнение",
+  "html": "<p>Вы используете какофонию пистолетного грохота или отвлекающие выстрелы из арбалета, на мгновение отвлекающих внимание, что позволяет вам безнаказанно передвигаться по полю боя. После совершения вами <i>Удара</i> арбалетом или огнестрельным оружием, существа не могут до конца вашего хода использовать реакции, которые были бы спровоцированы вашим движением.</p>",
+  "prereqText": "Путь скитальца",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3200",
-  "source": "Guns & Gears (Remastered) pg. 118",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 118"
  },
  "feat-3201": {
-  "name": "Headshot",
-  "html": "<p>You attempt to finish your target with a final, well-placed shot. Make a crossbow or firearm Strike. If you've damaged the target within the last minute with the same weapon and you get a critical success on your attack roll, the target must succeed at a Fortitude save against your class DC or die; this is a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=40\">death</a> and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=93\">incapacitation</a> effect. A creature that survives is temporarily immune for 1 day. Creatures with no head (such as <a href=\"https://2e.aonprd.com/Monsters.aspx?ID=171\">dullahans</a> or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=122\">oozes</a>) are immune to this ability, and creatures with redundant heads (such as <a href=\"https://2e.aonprd.com/Monsters.aspx?ID=204\">ettins</a>) might survive the destruction of a head.</p>",
-  "prereqText": "way of the sniper",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Ways.aspx?ID=3\">way of the sniper</a>",
+  "name": "Выстрел в голову",
+  "html": "<p>Вы пытаетесь прикончить свою цель последним точным выстрелом. Совершите <i>Удар</i> с помощью арбалета или огнестрельного оружия. Если вы за последнюю минуту нанесли цели урон тем же оружием и получили критический успех броска атаки, то цель должна преуспеть в спасброске Стойкости против вашего КС класса, иначе умрёт; это эффект недееспособности и смерти. Выжившее существо временно иммунно к <em>\"Выстрелу в голову\"</em> на 1 день. Существа без головы (такие как дуллаханы или слизи) иммунны к этому умению, а существа с дополнительными головами (такие как эттины) могут пережить уничтожение головы.</p>",
+  "prereqText": "Путь снайпера",
+  "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding a loaded firearm or crossbow."
+   "Требования": "Вы владеете заряженным арбалетом или огнестрельным оружием"
   },
   "traits": [
    {
@@ -1111,28 +1026,25 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3201",
-  "source": "Guns & Gears (Remastered) pg. 118",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 118"
  },
  "feat-3202": {
-  "name": "Showstopper",
-  "html": "<p>Your twirling weapons create a grand distraction that's difficult to look away from. When using Pistol Twirl to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=48\">Feint</a>, you can target all enemies within your weapon's first range increment who you can perceive and who can see you. You roll one <a href=\"https://2e.aonprd.com/Skills.aspx?ID=5\">Deception</a> check and compare it against each target's Perception DC.</p>",
-  "prereqText": "Pistol Twirl; Master in Deception",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=3162\">Pistol Twirl</a>; Master in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=5\">Deception</a>",
+  "name": "Шоу-стоппер",
+  "html": "<p>Ваше кручение оружия так сильно отвлекает, что от него тяжело отвести взгляд. При использовании <i>Крутить пистолетом</i> для <i>Финта</i>, вы можете выбрать целями в 1-м шаге дистанции своего оружия, всех врагов, которых вы можете воспринимать и которые могут видеть вас. Вы совершаете одну проверку Обмана и сравниваете её с КС Восприятия каждой цели.</p>",
+  "prereqText": "Крутить пистолетом; Мастер Обмана",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3202",
-  "source": "Guns & Gears (Remastered) pg. 118",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 118"
  },
  "feat-9029": {
-  "name": "Think Twice",
-  "html": "<p>You make a sudden threat toward a creature about to attack you that makes them flinch, throwing off their aim. You gain a +4 circumstance bonus to AC against the triggering attack. This reaction can’t be triggered by the same creature again for 1 day.</p><p><b>Special</b> If you have <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5162\">Intimidating Glare</a>, when you use this feat, you can have it lose the auditory trait and gain the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=727\">visual</a> trait.</p>",
-  "prereqText": "Expert in Intimidation",
-  "prereqHtml": "Expert in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=40\">Intimidation</a>",
+  "name": "Подумай дважды",
+  "html": "<p>Вы внезапно угрожаете существу, собирающемуся атаковать вас, что заставляет его вздрогнуть и сбить прицел. Вы получаете бонус обстоятельства +4 к КБ против спровоцировавшей атаки. Эту реакцию можно использовать против одного и того же существа лишь раз в день.</p><hr><p><strong>Особенность:</strong> Если у вас есть способность <i>Запугивающий взгляд</i>, при использовании этой способности, вы можете убрать признак слуховой, заменив его признаком визуальный.</p>",
+  "prereqText": "Эксперт Запугивания",
+  "prereqHtml": "",
   "fields": {
-   "Trigger": "A creature that’s <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=76\">frightened</a> targets you with an attack.",
-   "Access": "You're from the Shackles"
+   "Триггер": "Напуганное существо нацеливается на вас атакой"
   },
   "traits": [
    {
@@ -1161,30 +1073,28 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9029",
-  "source": "High Seas pg. 93",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "High Seas pg. 93"
  },
  "feat-4039": {
-  "name": "Triggerbrand Blitz",
-  "html": "<p>You dance through your foes, stabbing and shooting. You Stride, making up to three Strikes with your combination weapon at any point during your movement, each against a different target. You can make any combination of melee and ranged attacks without needing to change modes to do so, though typically you can't make more than one ranged attack because of the need to reload. This counts as three attacks toward your multiple attack penalty, but you don't apply the multiple attack penalty until after making all three attacks.</p><p>After using Triggerbrand Blitz, you become <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=15\">fatigued</a> for 1 minute.</p>",
-  "prereqText": "way of the triggerbrand",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Ways.aspx?ID=6\">way of the triggerbrand</a>",
+  "name": "Блиц триггербранда",
+  "html": "<p>Вы танцуете сквозь врагов, нанося удары и стреляя. Вы <i>Перемещаетесь</i>, нанося вплоть до 3 <i>Ударов</i> своим комбинированным оружием в любой момент своего передвижения, каждый по разным целям. Вы можете совершить любую комбинацию атак ближнего и дальнего боя без необходимости менять режим, хотя обычно вы не можете совершить более одной атаки дальнего боя из-за необходимости перезарядки. Это считается 3 атаками для штрафа множественных атак, но он не применяется пока вы не совершите все три атаки.</p><p>После использования \"Блица триггербранда\" вы <i>Утомлены</i> на 1 минуту.</p>",
+  "prereqText": "Путь триггербранда",
+  "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=417\">combination</a> weapon.",
-   "Frequency": "once per minute"
+   "Частота": "Раз в минуту",
+   "Требования": "Вы владеете комбинированным оружием"
   },
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4039",
-  "source": "Impossible Lands pg. 108",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Lands pg. 108"
  },
  "feat-3203": {
-  "name": "Two-Weapon Fusillade",
-  "html": "<p>You attack with both your weapons in a furious barrage. Strike twice, once with each weapon.</p>",
+  "name": "Пальба из двух оружий",
+  "html": "<p>Вы атакуете яростным шквалом из обоих оружий. <i>Ударьте</i> дважды, по разу каждым оружием.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding two weapons, each in a different hand. At least one of these weapons must be a loaded firearm or loaded crossbow."
+   "Требования": "Вы владеете двумя оружиями, каждым в отдельной руке. Хотя бы одно из этих оружий должно быть заряженным огнестрельным оружием или заряженным арбалетом"
   },
   "traits": [
    {
@@ -1193,133 +1103,121 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3203",
-  "source": "Guns & Gears (Remastered) pg. 118",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 118"
  },
  "feat-3204": {
-  "name": "Fatal Bullet",
-  "html": "<p>You're especially talented at striking your enemies in their most vulnerable areas. When you critically hit with a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=178\">fatal</a> firearm, you deal an additional die of the appropriate size and damage type for the fatal trait after doubling the weapon's damage. For example, after getting a critical hit with a fatal d12 weapon, you add an additional 1d12 damage to the attack after doubling its damage.</p>",
+  "name": "Фатальная пуля",
+  "html": "<p>Вы особенно талантливы в стрельбе по уязвимым местам противника. Когда вы критически попадаете фатальным огнестрельным оружием, то после удвоения урона оружия, вы наносите дополнительную кость и тип урона соответствующие этому признаку. Например, добившись критического попадания фатальным d12 оружием, после удвоения урона оружия, вы добавляете к атаке суммарно 2d12 урона.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3204",
-  "source": "Guns & Gears (Remastered) pg. 118",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 118"
  },
  "feat-3205": {
-  "name": "Hair Trigger",
-  "html": "<p>No one can react faster than you can pull your trigger. When using your initial deed, instead of <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2297\">Interacting</a> to draw a weapon, you can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=1167\">Strike</a> with a <a href=\"https://2e.aonprd.com/WeaponGroups.aspx?ID=16\">firearm</a> or <a href=\"https://2e.aonprd.com/WeaponGroups.aspx?ID=17\">crossbow</a> you’re already wielding. If this Strike hits, the target is also <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> until the end of your first turn of the encounter.</p><p><b>Special</b> If your <a href=\"https://2e.aonprd.com/Ways.aspx\">initial deed</a> allows you to Interact to draw a weapon more than once, this feat allows you to replace one of these Interact actions and use the other one to draw a weapon. You can't replace both Interact actions with Strikes, but you can draw a loaded firearm or crossbow with one of the actions and immediately shoot it with the other.</p>",
-  "prereqText": "initial deed that allows you to Interact to draw a weapon",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=20\">initial deed</a> that allows you to Interact to draw a weapon",
+  "name": "Чувствительный курок",
+  "html": "<p>Никто не среагирует быстрее, чем вы можете нажать на курок. При использовании своего начального действия, вместо <i>Взаимодействия</i> для выхвата оружия, вы можете совершить <i>Удар</i> с помощью арбалета или огнестрельного оружия, которым уже владеете. Если этот \"Удар\" попадает, то цель ещё <i>Застигнута врасплох</i> до конца вашего первого хода этого столкновения.</p><hr><p><strong>Особенность:</strong> Если ваше начальное действие позволяет вам \"Взаимодействовать\", чтобы выхватить оружие более одного раза, то эта способность позволяет заменить одно из этих \"Взаимодействий\" и использовать другое для выхвата оружия. Вы не можете заменить оба \"Взаимодействия\" на \"Удары\", но вы можете выхватить заряженный арбалет или огнестрельное оружие одним из этих действий и сразу выстрелить другим.</p>",
+  "prereqText": "Начальное действие, которое позволяет вам \"Взаимодействовать\" чтобы выхватить оружие",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3205",
-  "source": "Guns & Gears (Remastered) pg. 118",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 118"
  },
  "feat-3206": {
-  "name": "Instant Return",
-  "html": "<p>With a single fluid gesture, you catch a projectile out of the air, load it in your weapon, and shoot it back at the attacker. Interact to load the projectile into your weapon, then make a Strike with the required weapon against the triggering opponent. Since you're using the foe's ammunition, this Strike applies any special effects that ammunition would have (for instance, if it was <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=162\"><i>explosive ammunition</i></a>, it would explode in a burst of fire if your Strike hits).</p>",
+  "name": "Мгновенный возврат",
+  "html": "<p>Одним плавным жестом вы хватаете снаряд в воздухе, заряжаете в свое оружие и стреляете обратно в атакующего. <i>Взаимодействуете</i>, чтобы зарядить снаряд в свое оружие, затем совершаете <i>Удар</i> требуемым оружием по спровоцировавшему оппоненту. Так как вы используете амуницию противника, этот \"Удар\" применяет любые специальные эффекты, которые имела бы амуниция (например, если это была <i>Взрывающаяся амуниция</i>, то она взорвется если ваш \"Удар\" попадет).</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding an unloaded firearm or crossbow.",
-   "Trigger": "An enemy misses you with a ranged attack using a type of ammunition appropriate to your weapon (a bullet if you're wielding a firearm)."
+   "Триггер": "Враг промахивается по вам атакой дальнего боя с использованием вида амуниции подходящего для вашего оружия (пули, если вы владеете огнестрельным оружием)",
+   "Требования": "Вы владеете разряженным арбалетом или огнестрельным оружием"
   },
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3206",
-  "source": "Guns & Gears (Remastered) pg. 119",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 119"
  },
  "feat-3207": {
-  "name": "Ricochet Master",
-  "html": "<p>You have an eye for angles and can find shots that others believe are impossible. When using Ricochet Shot, you can bounce your bullet off up to two solid surfaces within your weapon's first range increment instead of just one.</p><p>In addition, a creature is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=16\">off-guard</a> the first time you attack it with a Ricochet Shot during an encounter.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=3213\">Ricochet Legend</a></p>",
-  "prereqText": "Ricochet Shot",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=3193\">Ricochet Shot</a>",
+  "name": "Мастер рикошетов",
+  "html": "<p>У вас талант к высчитыванию углов и вы можете находить такие выстрелы, которые другие считают невозможными. При использовании <i>Рикошетящего выстрела</i> вы можете срикошетить пулю от вплоть до 2 твёрдых поверхностей в пределах 1-го шага дистанции своего оружия. Ещё существо <i>Застигнуто врасплох</i> для вашей первой атаки по нему <em>\"Рикошетящим выстрелом\"</em> в столкновении.</p>",
+  "prereqText": "Рикошетящий выстрел",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3207",
-  "source": "Guns & Gears (Remastered) pg. 119",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 119"
  },
  "feat-3208": {
-  "name": "Final Shot",
-  "html": "<p>You jam a triple charge of black powder into your weapon to unleash a devastating but risky and inaccurate attack. Interact to reload, expending three doses of black powder in addition to your normal black powder or ammunition, then Strike with your firearm against a creature within the weapon's first range increment. If you roll a success, the attack is instead a critical success, but if you roll a failure, the weapon <a href=\"https://2e.aonprd.com/Rules.aspx?ID=1649\">misfires</a>. Regardless of your roll, after the attack you're <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=16\">flat-footed</a> until the start of your next turn and <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=36\">stunned 1</a>.</p>",
+  "name": "Финальный выстрел",
+  "html": "<p>Вы заряжаете тройной заряд черного пороха в свое оружие, чтобы сделать разрушительную, но рисковую и неточную атаку. <i>Взаимодействуете</i> для перезарядки, тратя 3 порции черного пороха в дополнение к обычному количеству черного пороха или амуниции, затем <i>Стреляете</i> своим огнестрельным оружием в существо в пределах 1-го шага дистанции оружия. Если вы при броске получаете успех, то он становится критическим успехом, но если при броске получаете провал, то оружие дает осечку. Вне зависимости от вашего броска, после этой атаки, вы <i>Застигнуты врасплох</i> до начала своего следующего хода и <i>Ошеломлены 1</i>.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding an unloaded firearm."
+   "Требования": "Вы владеете разряженным огнестрельным оружием"
   },
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3208",
-  "source": "Guns & Gears (Remastered) pg. 119",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 119"
  },
  "feat-3209": {
-  "name": "Piercing Critical",
-  "html": "<p>Your attacks with your preferred weapons deal especially devastating wounds. When you Strike with a firearm or crossbow for which you have legendary proficiency, you critically succeed if you roll a 19 on the die, as long as that result is a success.</p>",
+  "name": "Пронзающий крит",
+  "html": "<p>Атаки вашим излюбленным оружием наносят особенно разрушительные раны. Когда вы совершаете <i>Удар</i>, используя арбалет или огнестрельное оружие, ваше мастерство обращения с которым - легенда, при натуральной 19 на кости результат считается критическим успехом, если итоговый результат оказывается успехом.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3209",
-  "source": "Guns & Gears (Remastered) pg. 119",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 119"
  },
  "feat-3211": {
-  "name": "Reach for the Stars",
-  "html": "<p>The sky's the limit, as long as you've got enough black powder. When you use Black Powder Boost, you can expend additional black powder or ammunition to boost yourself farther. For each dose of black powder or piece of firearm ammunition you spend in addition to your shot, you add another 10 feet to the height or distance of your <a href=\"https://2e.aonprd.com/Actions.aspx?ID=81\">Leap</a>, to a maximum of 5 boosts (a +50-foot status bonus). You must be wearing a dose of black powder or piece of ammunition, or have it in hand, to detonate it for a boost.</p><p>You can choose at which points in your Leap you detonate each boost, allowing you to change direction each time. You must then move in a straight line until you boost again or end your Leap.</p>",
-  "prereqText": "Black Powder Boost",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=3166\">Black Powder Boost</a>",
+  "name": "Дотянуться до звёзд",
+  "html": "<p>Нет ничего невозможного, пока у вас есть достаточно чёрного пороха. При использовании <i>Ускорение чёрным порохом</i> или вы можете израсходовать дополнительный черный порох или амуницию, чтобы ускориться еще сильнее. За каждую, дополнительно потраченную на выстрел, порцию черного пороха или единицу огнестрельной амуниции, вы добавляете еще 10 футов к высоте или расстоянию своего <i>Прыжка</i>, до максимума в 5 ускорений (бонус состояния +50 футов). Вы должны носить порцию черного пороха или единицы амуниции, либо держать их в руке, чтобы детонировать их для ускорения.</p><p>Вы можете выбирать в какой момент своего \"Прыжка\" детонировать каждый заряд, что позволяет вам каждый раз менять направление. Потом вы должны двигаться по прямой линии, пока не ускоритесь снова или не закончите свой \"Прыжок\".</p>",
+  "prereqText": "Ускорение чёрным порохом",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3211",
-  "source": "Guns & Gears (Remastered) pg. 119",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 119"
  },
  "feat-3210": {
-  "name": "Unerring Shot",
-  "html": "<p>Your senses are finely tuned to the slightest variations in the air, so much that you can place your shot exactly where you intend to aim it from any range possible with your weapon. When attacking with a ranged weapon in which you have master or greater proficiency, ignore the penalty from its range increment. (The weapon's maximum range is unchanged.) In addition, if your target has cover against your attack with such a weapon, it doesn't gain the bonus to AC if it has lesser cover, gets only the bonus of lesser cover if it has standard cover, or gains only the bonus of standard cover if it has greater cover.</p>",
+  "name": "Безошибочный выстрел",
+  "html": "<p>Ваши чувства так точно настроены на мельчайшие изменения воздуха, что вы можете стрелять именно туда, куда целитесь, с любого расстояния, возможного с вашим оружием. При атаке дистанционным оружием с которым вы мастер или лучше, игнорируйте штраф от его шага дистанции (максимальная дистанция оружия не меняется). Дополнительно, если цель имеет <i>Укрытие</i> от вашей атаки таким оружием, она не получает бонус КБ от небольшого укрытия, получает только бонус небольшого укрытия от стандартного, или только бонус стандартного укрытия от большого.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3210",
-  "source": "Guns & Gears (Remastered) pg. 119",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 119"
  },
  "feat-3212": {
-  "name": "Perfect Readiness",
-  "html": "<p>You prepare to fire with an instinctive speed and muscle memory that go beyond your conscious thoughts. You're permanently <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=32\">quickened</a>. You can use your extra action only to Step or Interact to reload.</p>",
+  "name": "Идеальная готовность",
+  "html": "<p>Вы готовы стрелять с инстинктивной скоростью и мышечной памятью, которые выходят за рамки ваших сознательных мыслей. Вы постоянно <i>Ускорены</i>. Вы можете использовать это дополнительное действие только на <i>Шаг</i> или <i>Взаимодействие</i> для перезарядки.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3212",
-  "source": "Guns & Gears (Remastered) pg. 119",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 119"
  },
  "feat-3213": {
-  "name": "Ricochet Legend",
-  "html": "<p>The more obstacles between you and your target, the deadlier your shots become, as you ricochet off multiple surfaces to hit them. When using Ricochet Shot, your shot can bounce off of any surface within your weapon's first three range increments and the target can't benefit from cover unless they have total cover on all sides.</p><p>In addition, a creature must attempt a Will save against your class DC the first time in an encounter you attack it with a Ricochet Shot. If it fails, it's <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=36\">stunned 2</a> and is unable to determine where your shot originated.</p>",
-  "prereqText": "Ricochet Master",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=3207\">Ricochet Master</a>",
+  "name": "Легенда рикошетов",
+  "html": "<p>Чем больше препятствий между вами и целью, тем смертельнее становится выстрел, пока вы рикошетите его от нескольких поверхностей для попадания. При использовании <i>Рикошетящего выстрела</i> ваш выстрел может отскочить от любой поверхности в пределах первых 3-х шагов дистанции оружия и цель не может получать преимущества от <i>Укрытия</i>, если только у нее не абсолютное укрытие со всех сторон. Дополнительно, существо должно совершить спасбросок Воли с вашим КС класса, когда вы первый раз за столкновение атакуете его <em>\"Рикошетящим выстрелом\"</em>. Если оно проваливает, то <i>Ошеломлено 2</i> и не может определить откуда был сделан ваш выстрел.</p>",
+  "prereqText": "Мастер рикошетов",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3213",
-  "source": "Guns & Gears (Remastered) pg. 119",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 119"
  },
  "feat-3214": {
-  "name": "Slinger's Reflexes",
-  "html": "<p>Your ability to react to unexpected circumstances is preternaturally sharp. At the start of each creature's turn, you gain an additional reaction you can use on only that turn to use a gunslinger reaction.</p>",
+  "name": "Рефлексы стрелка",
+  "html": "<p>Вы обладаете необычно тонким умением реагировать на неожиданные обстоятельства. В начале хода каждого существа вы получаете дополнительную реакцию, которую можете использовать только в этот ход на реакцию стрелка.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3214",
-  "source": "Guns & Gears (Remastered) pg. 119",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Guns & Gears (Remastered) pg. 119"
  }
 };

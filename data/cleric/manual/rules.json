@@ -87,6 +87,11 @@
       "Miraculous Spell": "Чудесное заклинание"
     }
   },
+  "docFoundry": {
+    "features": {
+      "Sanctification": ""
+    }
+  },
   "themes": [
     "theme-font",
     "theme-spellshape",

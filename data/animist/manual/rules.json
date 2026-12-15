@@ -66,6 +66,16 @@
       "Supreme Incarnation": "Высшее воплощение"
     }
   },
+  "docFoundry": {
+    "feats": {
+      "Whisper of Warning": "Whispers of Warning"
+    },
+    "features": {
+      "Animist Spellcasting": "Animist & Apparition Spellcasting",
+      "Apparition Spellcasting": "",
+      "Vessel Spells": ""
+    }
+  },
   "themes": [
     "theme-apparition",
     "theme-wandering",

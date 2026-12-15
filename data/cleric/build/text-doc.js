@@ -2,40 +2,36 @@
 (window.CLASS_TEXT = window.CLASS_TEXT || {})["doc"] = {
  "root": {
   "name": "Жрец",
-  "html": "A divine spellcaster devoted to a deity: prepared divine spells, a divine font of healing or harming, and a doctrine — cloistered cleric, warpriest or battle creed. The doctrine, font and sanctification are chosen at 1st level (cards above the tree).<hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=33\">Deity</a></h4><p>As a cleric, you are a mortal servitor of a deity you revere above all others. The most common <a href=\"https://2e.aonprd.com/Deities.aspx\">deities</a> in Pathfinder have edicts, areas of concern, and the benefits you get for being a cleric of that deity. Your deity grants you the trained proficiency rank in one skill and with the deity's favored weapon. If the favored weapon is uncommon, you also get access to that weapon. Your deity also adds spells to your spell list. You can prepare these just like you can any spell on the divine spell list once you can prepare spells of their rank as a cleric. Any of these spells that aren't normally on the divine list are still divine spells if you prepare them this way.</p><p>Depending on your deity, their sanctification can make you holy or unholy. This gives you the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=517\">holy</a> or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=521\">unholy</a> trait, which commits you to one side of a struggle over the souls of the planes and may be referenced in other abilities. If you “can be” holy or unholy according to your deity, you make that choice, and if you “must be” holy or unholy you gain the trait automatically. If you gain the opposing trait in some way, you lose the previous trait until you complete an <a href=\"https://2e.aonprd.com/Rituals.aspx?ID=2\"><i>atone</i></a> ritual.</p><p>Acts fundamentally opposed to your deity's ideals are anathema to your faith. Learning or casting spells, committing acts, and using items that are anathema to your deity remove you from your deity's good graces.</p><p>Casting spells with the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=521\">unholy</a> trait is almost always anathema to deities who don't allow unholy sanctification, and casting <a href=\"https://2e.aonprd.com/Traits.aspx?ID=517\">holy</a> spells is likewise anathema to those who don't allow holy sanctification. Similarly, casting spells that are anathema to the tenets or goals of your faith could interfere with your connection to your deity. For example, casting a spell to create <a href=\"https://2e.aonprd.com/Traits.aspx?ID=160\">undead</a> would be anathema to <a href=\"https://2e.aonprd.com/Deities.aspx?ID=14\">Pharasma</a>, the goddess of death. Many actions that are anathema don't appear in any deity's formal list. For borderline cases, you and your GM determine which acts are anathema.</p><p>If you perform enough acts that are anathema to your deity, you lose the magical abilities that come from your connection to your deity. The class features that you lose are determined by the GM, but they likely include your divine font and all cleric spellcasting. These abilities can be regained only if you repent by conducting an <a href=\"https://2e.aonprd.com/Rituals.aspx?ID=2\"><i>atone</i></a> ritual.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=33\">Cleric Spellcasting</a></h4><p>Your deity bestows on you the power to cast divine spells. You are a spellcaster, and you can cast spells of the divine tradition using the <a href=\"https://2e.aonprd.com/Actions.aspx?ID=72\">Cast a Spell</a> activity. As a cleric, your chants generally invoke your deity and their powerful servants by name or title, while your gestures are followed by sacred symbols or other representations of your deity</p><p>At 1st level, you can prepare two 1st-rank spells and five cantrips each morning from the common spells on the <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=2\">divine</a> spell list or from other divine spells to which you gain access and learn via <a href=\"https://2e.aonprd.com/Actions.aspx?ID=25\">Learn a Spell</a>. Prepared spells remain available to you until you cast them or until you prepare your spells again. The number of spells you can prepare each day is called your spell slots.</p><p>As you increase in level as a cleric, the number of spells you can prepare each day increases, as does the highest rank of spell you can cast, as shown in Cleric Spells per Day table above.</p><p>Some of your spells require you to attempt a spell attack to see how effective they are or for your enemies to roll against your spell DC (typically by attempting a saving throw). Since your key attribute is Wisdom, your spell attack modifier and spell DC use your Wisdom modifier.</p><p>When you get spell slots of 2nd rank and higher, you can fill those slots with stronger versions of lower-rank spells. This increases the spell's rank, heightening it to match the spell slot. Many spells have specific improvements when they are heightened to certain ranks.</p><p>Some of your spells are cantrips. A cantrip is a special type of spell that doesn't use spell slots. You can cast a cantrip at will, any number of times per day. A cantrip is always automatically heightened to half your level rounded up—this is usually equal to the highest rank of cleric spell slot you have. For example, as a 1st-level cleric, your cantrips are 1st-rank spells, and as a 5th-level cleric, your cantrips are 3rd-rank spells.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=33\">Resolute Faith</a></h4><p>Belief provides a bulwark against insidious thoughts. Your proficiency rank for Will saves increases to master. When you roll a success at a Will save, you get a critical success instead.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=33\">Divine Defense</a></h4><p>Your training and your deity protect you from harm. Your proficiency rank in unarmored defense increases to expert.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=33\">Miraculous Spell</a></h4><p>You're exalted by your deity and gain truly incredible spells. You gain a single 10th-rank spell slot and can prepare a spell in that slot using cleric spellcasting. Unlike with other spell slots, you can't use 10-rank slots with abilities that give you more spell slots or that let you cast spells without expending spell slots. You don't gain more 10th-rank spells as you level up, but you can take the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=309\">Maker of Miracles</a> feat to gain a second slot.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=33",
-  "note": "Описание есть только в оригинале Archives of Nethys."
+  "html": "<h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Божество (Жрец)</a></h4><p>Как жрец, вы являетесь смертным служителем божества, которое вы почитаете превыше других. Наиболее общепринятые божества в Pathfinder представлены в разделе Религия, вместе с их эдиктами, сферами интереса, и преимуществами которые вы получаете будучи жрецами этих божеств. Выбор божества делает вас обученным одному навыку, а так же обученным обращению с его предпочитаемым оружием. Если оружие необычное, вы также получаете к нему доступ.</p><p>Ваше божество также добавляет заклинания в ваш список заклинаний. Вы можете подготавливать их так же, как и любые другие заклинания из списка сакральных заклинаний, как только сможете как жрец готовить заклинания их ранга. Некоторые из этих заклинаний обычно не числятся в списке сакральных, но они являются такими, если вы подготавливаете их таким образом.</p><p><strong>Освящение</strong></p><p>В зависимости от вашего божества, его освящение может сделать вас святым или нечестивым. Это дает вам признак святой или нечестивый, обязывающий вас принять одну из сторон в борьбе за душами на планах и может быть использовано в других ваших способностях. Если вы \"можете быть\" святым или нечестивым в соответствии с вашим божеством, вы делаете этот выбор, а если вы \"должны быть\" святым или нечестивым, вы получаете этот признак автоматически. Если вы получаете противоположный признак, вы теряете предыдущий признак пока не совершите ритуал <i>Искупление</i>.</p><p><strong>Анафема</strong></p><p>Действия, в корне противоречащие идеалам вашего божества, являются анафемой для вашей веры. Изучение или сотворение заклинаний, совершение деяний и использование предметов, которые являются анафемой для вашего божества, лишают вас его благосклонности.</p><p>Сотворение заклинаний с признаком нечестивый почти всегда является анафемом для божеств, не допускающих нечестивого освящения, а сотворение заклинаний с признаком святой также предается анафеме теми, кто не допускает святого освящения. Аналогично, использование предметов, заклинаний или действий, являющихся анафемой для догматов или целей вашей веры, может нарушить вашу связь с божеством. Например, помощь в ритуале, поднимающем нежить, будет анафемой для богини смерти <i>Фаразмы</i>. Многие действия, являющиеся анафемой, не фигурируют в формальном списке божества. В спорных случаях вы и ваш Мастер определяете, какие действия являются анафемой.</p><p>Если вы совершаете достаточно поступков, являющихся анафемой вашего божества, вы теряете магические умения, полученные от связи с вашим богом. Теряемые особенности класса определяются Мастером, но скорее всего они будут включать <i>Божественная сила</i> и <i>Колдовство жреца</i>. Эти умения могут быть получены вновь только если вы продемонстрируете свое раскаяние проведя ритуал <i>Искупление</i>.</p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Колдовство жреца</a></h4><p>Ваше божество наделяет вас силой использовать сакральные заклинания. Вы заклинатель, и можете сотворять сакральные заклинания используя активность <i>Сотворение заклинания</i>. Как жрец, в своих напевах вы обычно обращаетесь к своему божеству и его могущественным слугам по имени или титулу, а ваши жесты сопровождаются священными символами или другими изображениями вашего божества.</p><p>На 1-м уровне, вы каждое утро можете подготовить 2 заклинания 1-го ранга и 5 чар из числа обычных заклинаний сакрального списка или из числа других сакральных заклинаний к которым вы получаете доступ и изучаете с помощью <i>Выучить заклинание</i>. Подготовленные заклинания остаются доступными пока вы не используете их или пока вы снова не подготовите заклинания. Количество заклинаний, которые вы можете подготовить, называется слотами заклинаний.</p><p>По мере того как вы повышаетесь в уровне как жрец, увеличивается количество заклинаний, которые вы можете подготавливать каждый день, как и высший ранг заклинаний, которые вы можете сотворять, как показано в <i>Таблице заклинаний жреца в день</i>.</p><p>Чтобы узнать насколько ваши заклинания эффективны, некоторые из них требуют совершить атаку заклинанием, или заставить вашего врага совершать бросок против вашего КС заклинаний (обычно совершая спасбросок). Так как ваш ключевой атрибут — Мудрость, атаки заклинаниями и КС заклинаний используют модификатор Мудрости.</p><p><strong>Усиление заклинаний</strong></p><p>Когда вы получаете слоты заклинаний 2-го ранга и выше, то можете заполнить их усиленными версиями заклинаний низкого ранга. Это увеличивает ранг заклинания, усиливая его, чтобы он соответствовал рангу слота. Многие заклинания имеют определенные улучшения, когда усиливаются до определенного ранга.</p><p><strong>Чары</strong></p><p>Чары это особый вид заклинаний, которые не используют слоты. Вы можете сотворять чары по желанию, сколько угодно раз в день. Чары всегда автоматически усиливаются до половины вашего уровня, округленного до большего целого, что обычно равняется самому высокому имеющемуся рангу слота заклинания жреца. Например, как у жреца 1-го уровня, ваши чары имеют 1-й ранг, а как жрец 5-го уровня, вы обладаете чарами 3-го ранга.</p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Решительная вера</a></h4><p>Вера — оплот против коварных мыслей. Ваше мастерство спасбросков Воли улучшается до мастера. Когда при спасброске Воли вы получаете успех, результат считается критическим успехом.</p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Божественная защита</a></h4><p>Ваши тренировки и божество защищают вас от ранений. Вы становитесь экспертом защиты без доспехов.</p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Чудотворное заклинание</a></h4><p>Вы вознесены своим божеством и получаете поистине невероятные заклинания. Вы получаете один слот заклинания 10-го ранга и можете подготовить в этом слоте заклинание используя сакральное колдовство. Вы не можете использовать этот слот заклинаний для умений, которые позволяют вам сотворять заклинания без траты слотов, или тех, которые дают вам больше слотов заклинаний. Вы не получаете больше слотов заклинаний 10-го ранга при повышении уровня, однако вы можете взять способность <i>Чудотворец</i>, чтобы получить второй слот.</p>",
+  "url": "https://2e.aonprd.com/Classes.aspx?ID=33"
  },
  "group-doctrine": {
   "name": "Доктрина",
-  "html": "<p>Even among followers of the same deity, approaches vary. At 1st level, you select cloistered cleric or warpriest and gain the benefits of its first doctrine. At 3rd level and every four levels thereafter, you gain another benefit from your doctrine.</p><p>Doctrines can be found <a href=\"https://2e.aonprd.com/Doctrines.aspx\">here</a>.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=33"
+  "html": "<p>Даже среди последователей одного божества, подходы к вере могут отличаться. На 1-м уровне, вы выбираете священнослужителя или боевого жреца, и получаете преимущества первого учения. На 3-м уровне и каждые 4 уровня после, вы получаете дополнительное преимущество от учения.</p><ul><li><i>Боевой жрец</i></li><li><i>Священнослужитель</i></li></ul>",
+  "url": "https://pf2e.ru"
  },
  "doctrine-battle-creed": {
-  "name": "Battle Creed",
-  "html": "<p>The doctrine can only be selected by <a href=\"https://2e.aonprd.com/Archetypes.aspx?ID=304\">battle harbingers</a>.</p><p>You've undergone a special training to focus your body toward combat. While you still adhere to the teachings of your faith, you also know that you serve as an instrument of your church. More so than any warpriest, the physical rigors that come with battle are key to your training. You've dedicated yourself to the battle creed, a specific approach that puts combat prowess first, even at the expense of a cleric's typical spellcasting and restorative abilities. Defeating one's enemies is more important than healing an ally in the heat of battle; the time for healing comes after. As you abide by the battle creed, your physical and martial capabilities grow stronger. You must select <a href=\"https://2e.aonprd.com/Feats.aspx?ID=7505\">Battle Harbinger Dedication</a> as your 2nd-level class feat.</p><p><b>Prerequisites</b>: You must be a <a href=\"https://2e.aonprd.com/Classes.aspx?ID=33\">cleric</a>.</p><p>You don't gain the Resolute Faith class feature.</p><p>You don't gain the Miraculous Spell class feature.</p><p><b>Spellcasting Adjustment:</b> Your spellcasting capabilities are more restricted. At 1st level, you can prepare one 1st-rank spell and five cantrips. As you increase in level, your number of spell slots and the highest rank of spells you can cast from spell slots increases, shown in Battle Harbinger Spells per Day. Because of your focus on your physical training at the expense of magical aptitude, you have no more than two spell slots of your highest rank and, if you can cast 2nd-rank spells or higher, two spell slots of 1 rank lower than your highest spell rank. For anything that requires the ability to cast spells of a certain rank that's lower than the highest slots you have, you still qualify even if you no longer have spell slots at those ranks.</p><p><b>Divine Font Adjustment:</b> Instead of preparing heal or harm spells with your divine font, you instead gain the battle font, which allows you to prepare battle aura spells. You gain 4 additional spell slots each day at your highest rank of cleric spell slots. You can prepare only <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1447\"><i>bane</i></a> or <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1451\"><i>bless</i></a> in these slots. Any feats and effects that refer to a battle aura refers to these spells, regardless of whether they were cast with your standard spell slots or your divine font spell slots. At 5th level, the number of additional slots increases to 5, and at 15th level, the total number of additional slots increases to 6. Your battle auras use your class DC instead of your spell DC.</p><p><b>Doctrine Adjustment:</b> Instead of choosing a doctrine, you follow the battle creed. At 1st level, you gain the benefits of the initial creed. You gain additional benefits from your creed at the listed levels.</p><p><b>Initial Creed (1st):</b>You're trained in light and medium armor, and you have expert proficiency in Fortitude saves. You're trained in martial weapons. If your deity's favored weapon is a simple weapon or an unarmed attack, you gain the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4642\">Deadly Simplicity</a> cleric feat. At 13th level when you gain the Divine Defense class feature, you also gain expert proficiency in light and medium armor. <b>Lesser Creed (5th):</b> You gain expert proficiency with your deity's favored weapon, martial weapons, simple weapons, and unarmed attacks. When you critically succeed at an attack roll using your deity's favored weapon, you apply the weapon's <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2203\">critical specialization</a> effect. Your proficiency rank for your class DC increases to expert. <b>Moderate Creed (9th):</b> You gain <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5832\">Reactive Strike</a> as a cleric feat. <b>Greater Creed (11th):</b> Your proficiency ranks for the spell attack modifier and spell DC statistics increase to expert. <b>Major Creed (13th):</b>You gain master proficiency with your deity's favored weapon. Your proficiency rank for Fortitude saves increases to master. When you roll a success on a Fortitude save, you get a critical success instead. <b>True Creed (15th):</b>Your proficiency rank for your class DC increases to master. Your proficiency rank for Will saves increases to master. <b>Final Creed (19th):</b>Your proficiency ranks for light and medium armor, as well as for unarmed defense, increase to master. Your proficiency rank for your class DC increases to legendary.</p><ul><li><b>First Doctrine (1st)</b></li><li><b>Second Doctrine (3rd)</b></li><li><b>Third Doctrine (7th)</b></li><li><b>Fourth Doctrine (11th)</b></li><li><b>Fifth Doctrine (15th)</b></li><li><b>Final Doctrine (19th)</b></li></ul>",
+  "name": "Боевое кредо",
+  "html": "<p>Вы прошли особую подготовку, чтобы подготовить своё тело к бою. Вы придерживаетесь учений своей веры, но также знаете, что служите инструментов своей церкви. Физические тяготы битвы служат основой ваших тренировок, больше чем для любого боевого жреца. Вы посвятили себя боевому кредо, особому учению, в котором боевая подготовка важнее всего остального, включая обычное жреческое колдовство и целительные силы. Повергнуть своих врагов для вас важнее, чем исцелить союзника в пылу битвы; время для исцеления придёт потом. Продолжая следовать путём праведной битвы, вы всё больше развиваете свои физические и воинские умения. Вы должны выбрать <i>Посвящение предвестника битвы</i> в качестве классовой способности 2-го уровня.</p><p><strong>Предварительные условия:</strong></p><ul><li>Вы должны быть жрецом.</li><li>Вы не получаете особенность класса <i>Решительная вера</i>.</li><li>Вы не получаете особенность класса <i>Чудотворное заклинание</i>.</li></ul><p><strong>Изменения колдовства:</strong> Ваши способности колдовства более ограничены, чем у других жрецов. На 1-м уровне вы можете подготавливать одно заклинание 1-го ранга и 5 чар. По мере увеличения вашего уровня количество ваших слотов заклинаний и наивысший доступный вам для сотворения ранг увеличиваются, как показано в Таблице заклинаний предвестника битвы в день. Из-за вашей концентрации на физической тренировки в ущерб склонности к магии, у вас не может быть больше двух слотов заклинаний наивысшего ранга, и, если вы можете сотворять заклинания 2-го ранга или выше, ещё двух слотов на 1 ранг ниже наивысшего доступного вам. Для всего, что требовало бы умения сотворять заклинания определённого ранга, меньшего чем ваш высший ранг слотов заклинаний, вы всё равно соответствуете требованиям и предварительным условиям, даже если у вас больше нет слотов заклинаний этого ранга.</p><table class=\"pf2e lost-omens\"><thead><tr><th>Ваш уровень</th><th>Чары</th><th>1-й</th><th>2-й</th><th>3-й</th><th>4-й</th><th>5-й</th><th>6-й</th><th>7-й</th><th>8-й</th><th>9-й</th></tr></thead><tbody><tr><td>1</td><td>5</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>2</td><td>5</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>3</td><td>5</td><td>2</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>4</td><td>5</td><td>2</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>5</td><td>5</td><td>—</td><td>2</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>6</td><td>5</td><td>—</td><td>2</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>7</td><td>5</td><td>—</td><td>—</td><td>2</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>8</td><td>5</td><td>—</td><td>—</td><td>2</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>9</td><td>5</td><td>—</td><td>—</td><td>—</td><td>2</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>10</td><td>5</td><td>—</td><td>—</td><td>—</td><td>2</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>11</td><td>5</td><td>—</td><td>—</td><td>—</td><td>—</td><td>2</td><td>2</td><td>—</td><td>—</td><td>—</td></tr><tr><td>12</td><td>5</td><td>—</td><td>—</td><td>—</td><td>—</td><td>2</td><td>2</td><td>—</td><td>—</td><td>—</td></tr><tr><td>13</td><td>5</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>2</td><td>2</td><td>—</td><td>—</td></tr><tr><td>14</td><td>5</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>2</td><td>2</td><td>—</td><td>—</td></tr><tr><td>15</td><td>5</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>2</td><td>2</td><td>—</td></tr><tr><td>16</td><td>5</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>2</td><td>2</td><td>—</td></tr><tr><td>17</td><td>5</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>2</td><td>2</td></tr><tr><td>18</td><td>5</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>2</td><td>2</td></tr><tr><td>19</td><td>5</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>2</td><td>2</td></tr><tr><td>20</td><td>5</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>2</td><td>2</td></tr></tbody></table><p><strong>Корректировка божественной силы:</strong> Вместо подготовки заклинаний <i>Исцеление</i> или <i>Нанесение ран</i> благодаря божественной силе, вы получаете силу битвы, что позволяет вам подготавливать заклинания, являющиеся боевыми аурами. Каждый день вы получаете 4 дополнительные слота заклинаний максимального ранга доступных вам слотов заклинаний жреца. Вы можете подготовить только заклинания <i>Проклятие</i> или <i>Благословение</i> в этих слотах. На 5-м уровне количество слотов увеличивается до 5, а на 15-м уровне — до 6. Боевые ауры используют в качестве КС ваш КС класса, а не КС заклинаний.</p><p><strong>Корректировка доктрины:</strong> Вместо выбора доктрины вы следуете боевому кредо. На 1-м уровне вы получаете преимущества начального кредо. Вы получаете дополнительные преимущества своего кредо на указанных уровнях.</p><p><i>Начальное кредо</i> (1-й): Вы обучены ношению лёгких и средних доспехов, а также являетесь экспертом спасбросков Стойкости. Вы обучены обращению с воинским оружием. Если предпочитаемым оружием вашего божества является простое оружие или безоружная атака, вы получаете способность жреца <i>Убийственная простота</i>. На 13-м уровне, когда вы получаете особенность класса <i>Божественная защита</i>, вы также становитесь экспертом ношения лёгких и средних доспехов.</p><p><i>Малое кредо</i> (5-й): Ваше мастерство безоружных атак, а также обращения с предпочитаемым оружием вашего божества, воинским оружием и простым оружием улучшается до эксперта. Когда вы получаете критический успех при броске атаки предпочитаемым оружием своего божества, вы применяете эффект критической специализации оружия. Ваше мастерство КС класса улучшается до эксперта.</p><p><i>Среднее кредо</i> (9-й): Вы получаете <i>Реагирующий удар</i> в качестве способности жреца.</p><p><i>Великое кредо</i> (11-й): Ваше мастерство атак заклинаниями и КС заклинаний улучшается до эксперта.</p><p><i>Высшее кредо</i> (13-й): Ваше мастерство обращения с предпочитаемым оружием божества улучшается до мастера. Ваше мастерство спасбросков Стойкости улучшается до мастера. Когда при спасброске Стойкости вы получаете успех, результат считается критическим успехом.</p><p><i>Истинное кредо</i> (15-й): Ваше мастерство КС класса улучшается до мастера. Ваше мастерство спасбросков Воли улучшается до мастера.</p><p><i>Финальное кредо</i> (19-й): Ваше мастерство ношения лёгких и средних доспехов, а также защиты без доспехов улучшается до мастера. Ваше мастерство КС класса улучшается до легенды.</p>",
   "url": "https://2e.aonprd.com/Doctrines.aspx?ID=6",
-  "source": "Divine Mysteries",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Divine Mysteries"
  },
  "doctrine-cloistered-cleric": {
-  "name": "Cloistered Cleric",
-  "html": "<p>You are a cleric of the cloth, focusing on divine magic and your connection to your deity’s <a href=\"https://2e.aonprd.com/Domains.aspx\">domains</a>.</p><ul><li><b>First Doctrine (1st)</b> You gain the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4644\">Domain Initiate</a> cleric feat.</li><li><b>Second Doctrine (3rd)</b> Your proficiency rank for Fortitude saves increases to expert.</li><li><b>Third Doctrine (7th)</b> Your proficiency ranks for the spell</li></ul><p>attack modifier and spell DC statistics increase to expert.</p><ul><li><b>Fourth Doctrine (11th)</b> You gain expert proficiency with your deity's favored weapon, simple weapons, and unarmed attacks. When you critically succeed at an attack roll using your deity's favored weapon, you apply the weapon's <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2203\">critical specialization</a> effect; use your spell DC in place of your class DC.</li><li><b>Fifth Doctrine (15th)</b> Your proficiency ranks for the spell attack modifier and spell DC statistics increase to master.</li><li><b>Final Doctrine (19th)</b> Your proficiency ranks for the spell attack modifier and spell DC statistics increase to legendary.</li></ul>",
+  "name": "Священнослужитель",
+  "html": "<p>Вы жрец священнослужитель, сосредотачивающийся на сакральной магии и вашей связи с доменами божества.</p><p><strong>Первое учение (1-й):</strong> Вы получаете способность жреца <i>Посвящение домена</i>.</p><p><strong>Второе учение (3-й):</strong> Ваше мастерство спасбросков Стойкости улучшается до эксперта.</p><p><strong>Третье учение (7-й):</strong> Ваше мастерство атак заклинаниями и КС заклинаний улучшается до эксперта.</p><p><strong>Четвёртое учение (11-й):</strong> Вы становитесь экспертом обращения с предпочитаемым оружием божества, простым оружием и безоружных атаках. Когда вы совершаете критически успешный бросок атаки предпочитаемым оружием божества, то применяете эффект критической специализации оружия; вы можете использовать свой КС заклинаний вместо КС класса.</p><p><strong>Пятое учение (15-й):</strong> Ваше мастерство атак заклинаниями и КС заклинаний улучшается до мастера.</p><p><strong>Последнее учение (19-й):</strong> Ваше мастерство атак заклинаниями и КС заклинаний улучшается до легенды.</p>",
   "url": "https://2e.aonprd.com/Doctrines.aspx?ID=4",
-  "source": "Player Core",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core"
  },
  "doctrine-warpriest": {
-  "name": "Warpriest",
-  "html": "<p>You have trained in the more militant doctrine of your church, focusing on both spells and battle.</p><ul><li><b>First Doctrine (1st)</b> You’re trained in light and medium armor, and you have expert proficiency in Fortitude saves. You gain the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5212\">Shield Block</a> general feat, a reaction to reduce damage with a shield. If your deity’s weapon is a simple weapon or an unarmed attack, you gain the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4642\">Deadly Simplicity</a> cleric feat. At 13th level, if you gain the divine defense class feature, you also gain expert proficiency in light and medium armor.</li><li><b>Second Doctrine (3rd)</b> You’re trained in martial weapons.</li><li><b>Third Doctrine (7th)</b> You gain expert proficiency with your deity's favored weapon, martial weapons, simple weapons, and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=199\">unarmed</a> attacks. When you critically succeed at an attack roll using your deity's favored weapon, you apply the weapon's <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2203\">critical specialization</a> effect; You can use your spell DC in place of your class DC.</li><li><b>Fourth Doctrine (11th)</b> Your proficiency ranks for the spell attack modifier and spell DC statistics increase to expert.</li><li><b>Fifth Doctrine (15th)</b> Your proficiency rank for Fortitude saves increases to master. When you roll a success at a Fortitude save, you get a critical success instead.</li><li><b>Final Doctrine (19th)</b> You gain master proficiency with your deity's favored weapon, spell attack modifier, and spell DC.</li></ul>",
+  "name": "Боевой жрец",
+  "html": "<p>Вас тренировали в более воинственном учении вашего храма, сосредоточившись как на заклинаниях, так и на сражениях.</p><p><strong>Первое учение (1-й):</strong> Вы обучены ношению лёгких и средних доспехов, а также являетесь экспертом спасбросков Стойкости. Вы получаете общую способность <i>Блок щитом</i>, это реакция для уменьшения урона с помощью щита. Если предпочитаемое оружие вашего божества является простым или безоружной атакой, вы получаете способность жреца <i>Убийственная простота</i>. На 13-м уровне, если вы получаете особенность класса <i>Божественная защита</i>, вы также становитесь экспертом ношения лёгких и средних доспехов.</p><p><strong>Второе учение (3-й):</strong> Вы становитесь обучены обращению с воинским оружием.</p><p><strong>Третье учение (7-й):</strong> Вы становитесь экспертом обращения с предпочитаемым оружием божества, воинским оружием, простым оружием и безоружных атаках. Когда вы совершаете критически успешный бросок атаки предпочитаемым оружием божества, то применяете эффект критической специализации оружия; вы можете использовать свой КС заклинаний вместо КС класса.</p><p><strong>Четвёртое учение (11-й):</strong> Ваше мастерство атак заклинаниями и КС заклинаний улучшается до эксперта.</p><p><strong>Пятое учение (15-й):</strong> Ваше мастерство спасбросков Стойкости улучшается до мастера. Когда при спасброске Стойкости вы получаете успех, результат считается критическим успехом.</p><p><strong>Последнее учение (19-й):</strong> Ваше мастерство обращения с предпочитаемым оружием божества улучшается до мастера. Ваше мастерство атак заклинаниями и КС заклинаний улучшается до мастера.</p>",
   "url": "https://2e.aonprd.com/Doctrines.aspx?ID=5",
-  "source": "Player Core",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core"
  },
  "group-font": {
   "name": "Божественный источник",
-  "html": "<p>Through your deity's blessing, you gain additional spells that channel either the life force called vitality or its counterforce, the void. When you prepare your spells each day, you can prepare additional <a href=\"https://2e.aonprd.com/Spells.aspx?ID=148\"><i>heal</i></a> or <a href=\"https://2e.aonprd.com/Spells.aspx?ID=146\"><i>harm</i></a> spells, depending on your deity. The divine font spell your deity provides is listed in the Divine Font entry for your <a href=\"https://2e.aonprd.com/Deities.aspx\">deity</a>; if both are listed, you can choose between heal or harm. Once you choose, you can't change your choice short of divine intervention.</p><p><b>Healing Font</b>: You gain 4 additional spell slots each day at your highest rank of cleric spell slots. You can prepare only <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1554\"><i>heal</i></a> spells in these slots. At 5th level, the number of additional slots increases to 5, and at 15th level, the total number of additional slots increases to 6.</p><p><b>Harmful Font</b>: You gain 4 additional spell slots each day at your highest rank of cleric spell slots. You can prepare only <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1552\"><i>harm</i></a> spells in these slots. At 5th level, the number of additional slots increases to 5, and at 15th level, the total number of additional slots increases to 6.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=33"
+  "html": "<p>Благодаря благословению вашего божества вы получаете дополнительные заклинания, которые направляют либо жизненную энергию, либо ее противоположную силу - энергию пустоты. Когда вы каждый день подготавливаете свои заклинания, вы можете подготовить дополнительные заклинания <i>Исцеление</i> или <i>Нанесение ран</i>, в зависимости от божества. Заклинание божественной силы, дарованные вашим божеством указаны в строке \"Божественная сила\" в записи о божестве, в разделе Религия; если перечислены обе силы, вы можете выбирать между <em>исцелением</em> и <em>нанесением ран</em>. После того, как вы выбрали, вы не можете изменить свой выбор без изменения морали или божественного вмешательства.</p><p><strong>Исцеляющая сила:</strong> Каждый день вы получаете 4 дополнительные слота заклинаний, равные максимальному рангу доступных слотов заклинаний жреца. Вы можете подготовить только заклинания <i>Исцеление</i> в этих слотах. На 5-м уровне количество слотов увеличивается до 5, а на 15-м уровне до 6.</p><p><strong>Ранящая сила:</strong> Каждый день вы получаете 4 дополнительные слота заклинаний, равные максимальному рангу доступных слотов заклинаний жреца. Вы можете подготовить только заклинания <i>Нанесение ран</i> в этих слотах. На 5-м уровне количество слотов увеличивается до 5, а на 15-м уровне до 6.</p>",
+  "url": "https://pf2e.ru"
  },
  "font-healing": {
   "name": "Healing Font",
@@ -52,7 +48,8 @@
  "group-sanct": {
   "name": "Освящение",
   "html": "<p>Depending on your deity, their sanctification can make you holy or unholy. This gives you the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=517\">holy</a> or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=521\">unholy</a> trait, which commits you to one side of a struggle over the souls of the planes and may be referenced in other abilities. If you “can be” holy or unholy according to your deity, you make that choice, and if you “must be” holy or unholy you gain the trait automatically. If you gain the opposing trait in some way, you lose the previous trait until you complete an <a href=\"https://2e.aonprd.com/Rituals.aspx?ID=2\"><i>atone</i></a> ritual.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=33"
+  "url": "https://2e.aonprd.com/Classes.aspx?ID=33",
+  "note": "Описание есть только в оригинале Archives of Nethys."
  },
  "sanct-holy": {
   "name": "Святое",
@@ -101,78 +98,72 @@
   "html": "Faith itself: false and splintered faiths, the mind of the devout, miracles and the avatar of a god."
  },
  "feat-4642": {
-  "name": "Deadly Simplicity",
-  "html": "<p>When you are wielding your deity’s favored weapon, increase the damage die size of that weapon by one step.</p><p>If your deity’s favored weapon is an unarmed attack (such as a fist, if you worship Irori) and its damage die is smaller than d6, instead increase its damage die size to d6.</p>",
-  "prereqText": "deity with a simple or unarmed attack favored weapon, trained with your deity's favored weapon",
-  "prereqHtml": "deity with a simple or unarmed attack favored weapon, trained with your deity's favored weapon",
+  "name": "Убийственная простота",
+  "html": "<p>Оружие вашего божества становится особенно сильно в ваших руках. Когда вы владеете предпочитаемым оружием своего божества, увеличьте размер кости урона на одну ступень.</p><p>Если предпочитаемое оружие божества — безоружная атака (как например кулаки, если поклоняетесь <i>Ирори</i>) и кость урона меньше d6, вместо этого увеличьте кость урона до d6.</p>",
+  "prereqText": "Божество с простым предпочитаемым оружием или безоружной атакой; Обучен обращению с предпочитаемым оружием своего божества",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4642",
-  "source": "Player Core pg. 113",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 113"
  },
  "feat-4643": {
-  "name": "Divine Castigation",
-  "html": "<p>Your deity’s grace doesn’t extend to your sworn enemies. When you cast a harm or heal spell, you can add your holy or unholy trait to it. If you do, the spell deals damage to creatures with the opposing trait, even if it wouldn’t normally damage them. The spell deals spirit damage when used this way. For example, if you are holy, you could add the holy trait to a heal spell and deal spirit damage to a fiend that has the unholy trait.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4675\">Castigating Weapon</a></p>",
-  "prereqText": "holy or unholy trait",
-  "prereqHtml": "holy or unholy trait",
+  "name": "Божественное наказание",
+  "html": "<p>Милость вашего божества не распространяется на ваших заклятых врагов. Когда вы сотворяете заклинание <i>Исцеление</i> или <i>Нанесение ран</i>, вы можете добавить к нему признак святой или нечестивый. Если вы это сделаете, заклинание наносит урон существам с противоположным признаком, даже если обычно оно им не вредит. Заклинание наносит духовный урон при таком использовании. Например, если вы святой, вы можете добавить признак святой к заклинанию <em>исцеления</em> и нанести духовный урон бесу, обладающему признак нечестивый.</p>",
+  "prereqText": "Святой или нечестивый признак",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4643",
-  "source": "Player Core pg. 113",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 113"
  },
  "feat-4644": {
-  "name": "Domain Initiate",
-  "html": "<p>Your deity bestows a special spell related to their powers. Select one <a href=\"https://2e.aonprd.com/Domains.aspx\">domain</a>—a subject of particular interest to you within your religion—from your deity’s list. You gain an initial domain spell for that domain, a spell unique to the domain and not available to other clerics.</p><p>Domain spells are a type of focus spell. It costs 1 Focus Point to cast a focus spell, and you start with a focus pool of 1 Focus Point. You refill your focus pool during your daily preparations, and you can regain 1 Focus Point by spending 10 minutes using the Refocus activity to pray to your deity or do service toward their causes.</p><p>Focus spells are automatically heightened to half your level rounded up, much like cantrips. Focus spells don’t require spell slots, and can’t be cast using spell slots. Your focus pool can hold one Focus Point for each focus spell you have, up to 3 points. The full rules for focus spells appear <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2228\">here.</a></p><p><b>Special</b> You can select this feat multiple times, selecting a different domain each time and gaining its domain spell.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4666\">Advanced Domain</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4679\">Shield of Faith</a></p>",
+  "name": "Посвящение домена",
+  "html": "<p>Ваше божество дарует специальное заклинание относящееся к его силам. Выберите один домен, из описания вашего божества, который является предметом особого интереса для вас в вашей религии. Вы получаете начальное доменное заклинание этого домена, оно уникально для домена и недоступно другим жрецам. Все домены и доменные заклинания описаны в <i>Домены</i>.</p><p>Доменные заклинания это вид заклинаний фокусировки. Сотворение заклинания фокусировки стоит 1 Очко Фокусировки, и вы начинаете с 1 очком в запасе. Вы восполняете свой запас очков фокусировки во время ежедневных приготовлений, и можете восстановить 1 Очко Фокусировки тратя 10 минут на использование активности <i>Сфокусироваться</i>, чтобы помолиться божеству или послужить его целям.</p><p>Заклинания фокусировки автоматически усиливаются до половины вашего уровня, округленного до большего целого. Они не требуют слоты заклинаний, и вы не можете сотворять их используя слоты заклинаний. Определенные способности могут давать вам больше заклинаний фокусировки и увеличивать запас очков фокусировки, однако запас ОФ не может быть более 3 очков. Полные правила по заклинаниям фокусировки описаны в разделе Заклинания фокусировки.</p><hr><p><strong>Особенность:</strong> Вы можете выбрать эту способность несколько раз, каждый раз выбирая другой домен и получая его доменное заклинание.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4644",
-  "source": "Player Core pg. 113",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 113"
  },
  "feat-1144": {
-  "name": "False Faith",
-  "html": "<p>Droskar knows you may need to disguise yourself in societies that oppose your faith. After spending 1 hour in prayer to Droskar, you can cast spells using the religious symbol of a different deity as your divine focus, and you can address verbal prayers to that deity. Droskar intercepts your prayers and answers them without the named god knowing.</p><p>This ability applies to the religious symbol of only one god at a time—making a different religious symbol work in this fashion requires another hour of prayer and causes the old one to cease functioning. You can always use a religious symbol of Droskar without affecting this ability.</p>",
-  "prereqText": "worshipper of Droskar",
-  "prereqHtml": "worshipper of <a href=\"https://2e.aonprd.com/Deities.aspx?ID=28\">Droskar</a>",
+  "name": "Ложная вера",
+  "html": "<p>Дроскар знает, что вам может понадобиться замаскироваться в обществах, выступающих против вашей веры. Проведя 1 час в молитве Дроскару, вы сможете сотворять заклинания, используя религиозный символ другого божества в качестве своей сакральной фокусировки, и вы можете обращаться с устными молитвами к этому божеству. Дроскар перехватывает ваши молитвы и отвечает на них без ведома названного бога.</p><p>Эта способность применима к религиозному символу только одного бога в одно и то же время, чтобы заставить работать другой религиозный символ, чтобы другой религиозный символ работал таким образом, требуется еще один час молитвы, а старый символ перестает работать. Вы всегда можете использовать религиозный символ Дроскара без влияния этой способности.</p>",
+  "prereqText": "Поклоняющийся Дроскару",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=1144",
-  "source": "Pathfinder #148: Fires of the Haunted City pg. 63",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Pathfinder #148: Fires of the Haunted City pg. 63"
  },
  "feat-4645": {
-  "name": "Harming Hands",
-  "html": "<p>The mordant power of your void energy grows. When you cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1552\"><i>harm</i></a>, you roll d10s instead of d8s.</p>",
-  "prereqText": "harmful font",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=5\">harmful font</a>",
+  "name": "Ранящие руки",
+  "html": "<p>Растет разъедающая сила вашей энергии пустоты. Когда вы сотворяете <i>Нанесение ран</i>, вы бросаете d10 вместо d8.</p>",
+  "prereqText": "Ранящая божественная сила",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4645",
-  "source": "Player Core pg. 114",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 114"
  },
  "feat-4646": {
-  "name": "Healing Hands",
-  "html": "<p>Your vitality is even more vibrant and restorative. When you cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1554\"><i>heal</i></a>, you roll d10s instead of d8s.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4664\">Magic Hands</a></p>",
-  "prereqText": "healing font",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=5\">healing font</a>",
+  "name": "Исцеляющие руки",
+  "html": "<p>Ваша энергия жизненности сильнее восстанавливает и наполняет жизнью. Когда вы сотворяете <i>Исцеление</i>, вы бросаете d10 вместо d8.</p>",
+  "prereqText": "Исцеляющая божественная сила",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4646",
-  "source": "Player Core pg. 114",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 114"
  },
  "feat-4647": {
-  "name": "Premonition of Avoidance",
-  "html": "<p>Your deity grants you a moment’s foresight. You gain a +2 circumstance bonus to the triggering saving throw.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4678\">Shared Avoidance</a></p>",
+  "name": "Предотвращающее предостережение",
+  "html": "<p>Ваше божество дает вам небольшое прозрение, предупреждая вас об опасностях сразу до того как они случатся. Вы получаете бонус обстоятельства +2 к спровоцировавшему спасброску.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You are about to roll a saving throw against a hazard"
+   "Триггер": "Вы совершаете спасбросок против опасности, но еще не сделали бросок"
   },
   "traits": [
    {
@@ -185,8 +176,7 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4647",
-  "source": "Player Core pg. 114",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 114"
  },
  "feat-4577": {
   "name": "Досягаемое заклинание",
@@ -196,8 +186,16 @@
   "fields": {},
   "traits": [
    {
+    "slug": "bard",
+    "name": "Бард"
+   },
+   {
     "slug": "concentrate",
     "name": "Концентрация"
+   },
+   {
+    "slug": "druid",
+    "name": "Друид"
    },
    {
     "slug": "oracle",
@@ -214,6 +212,10 @@
    {
     "slug": "witch",
     "name": "Ведьма"
+   },
+   {
+    "slug": "wizard",
+    "name": "Wizard"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4577",
@@ -221,7 +223,7 @@
  },
  "feat-7596": {
   "name": "Расщепленная вера",
-  "html": "<p>Ваша вера в божество представлена крайне необычным образом, который некоторые могут назвать еретическим. Когда вы выбираете эту способность, вы должны детально описать основные принципы вашей изменённой веры, хотя это не должно влиять на эдикты или анафему божества. Выберите 4 домена. Эти домены должны быть выбраны из числа доменов божества, его альтернативных доменов, и вплоть до 1 домена, который не относится к божеству но и не является его анафемой. Любое сотворяемое доменное заклинание, которое не относится к доменам вашего божества, всегда усилено на 1 ранг ниже, чем обычные заклинания фокусировки. Для умений, которые зависят от доменов вашего божества, эти выбранные 4 домена считаются доменами вашего божества, а любые невыбранные вами домены божества числятся альтернативными.</p><hr><p><b>Особенность:</b> Если только вы не брали эту способность на 1-м уровне, изменение вашего отношения к божеству требует переобучения, как описано в разделе Изменение веры. Если вы берёте эту способность и ранее получали преимущества от любого эффекта, который требует домена, не включенного в вашу расщепленную веру, как например доменное заклинание от Посвящения домену, то вы теряете этот эффект.</p><p>На усмотрение Мастера, вы можете выбрать эту способность для других классов или архетипов, которые получают доступ к доменам через божество.</p>",
+  "html": "<p>Ваша вера в божество представлена крайне необычным образом, который некоторые могут назвать еретическим. Когда вы выбираете эту способность, вы должны детально описать основные принципы вашей изменённой веры, хотя это не должно влиять на эдикты или анафему божества. Выберите 4 домена. Эти домены должны быть выбраны из числа доменов божества, его альтернативных доменов, и вплоть до 1 домена, который не относится к божеству но и не является его анафемой. Любое сотворяемое доменное заклинание, которое не относится к доменам вашего божества, всегда усилено на 1 ранг ниже, чем обычные заклинания фокусировки. Для умений, которые зависят от доменов вашего божества, эти выбранные 4 домена считаются доменами вашего божества, а любые невыбранные вами домены божества числятся альтернативными.</p><hr><p><strong>Особенность:</strong> Если только вы не брали эту способность на 1-м уровне, изменение вашего отношения к божеству требует переобучения, как описано в разделе Изменение веры. Если вы берёте эту способность и ранее получали преимущества от любого эффекта, который требует домена, не включенного в вашу расщепленную веру, как например доменное заклинание от <i>Посвящения домену</i>, то вы теряете этот эффект.</p><p>На усмотрение Мастера, вы можете выбрать эту способность для других классов или архетипов, которые получают доступ к доменам через божество.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -235,23 +237,30 @@
   "source": "Divine Mysteries pg. 9"
  },
  "feat-1186": {
-  "name": "Syncretism",
-  "html": "<p>You have come to see the overlap between two deities’ teachings. Choose a second deity. You must meet their alignment requirements, and you are subject to their edicts and anathema. If you are a cloistered cleric, select one of that deity’s domains, gaining the benefits of the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1172\">Expanded Domain Initiate</a> feat with that domain. If you are a warpriest, you gain the favored weapon of that deity as a second favored weapon, and it gains the benefits of feats and abilities you have that affect your deity’s favored weapon, such as <a href=\"https://2e.aonprd.com/Feats.aspx?ID=264\">Deadly Simplicity</a>. If you have a different doctrine than cloistered cleric or warpriest, either apply whichever of the above options is most appropriate for your doctrine, or, at the GM’s discretion, add a benefit from the second deity more closely tied to your doctrine.</p>",
-  "prereqText": "you follow a deity",
-  "prereqHtml": "you follow a deity",
+  "name": "Синкретизм",
+  "html": "<p>Вы увидели пересечение между учениями двух божеств. Выберите второе божество. Вы должны соответствовать требованиям мировоззрения и подчиняетесь их эдиктам и анафеме. Если вы жрец <i>Священнослужитель</i>, выберите один из доменов этого божества, получая преимущества <i>Расширенное посвящение домену</i> для этого домена. Если вы <i>Боевой жрец</i>, то получаете предпочитаемое оружие этого божества как второе предпочитаемое оружиее, и оно получает преимущества от имеющихся у вас способностей и умений, влияющих на предпочитаемое оружие божества, как например <i>Убийственная простота</i>. Если у вас другое учение, отличное от перечисленных, либо применяйте наиболее подходящий из представленных вариантов для своего учения, или на усмотрение Мастера, добавьте преимущества второго божества более подходящее вашему учению.</p><hr><p data-visibility=\"owner\"><em><strong>Заметка (PFS):</strong> Последнее предложение (о других учениях) будет пересмотрено, когда появятся новые учения жрецов.</em></p>",
+  "prereqText": "Вы последователь божества",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=1186",
-  "source": "Gods & Magic pg. 105",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Gods & Magic pg. 105"
  },
  "feat-4580": {
   "name": "Расширение чар",
-  "html": "<p><b>Бард, Оракул, Чародей:</b> Обучение расширило ваш арсенал простых заклинаний.</p><p><b>Ведьма:</b> Ваш покровитель понимает вашу нужду в гибкости и выразительности, и даёт вам силу подготавливать большее количество простых заклинаний.</p><p><b>Жрец:</b> Вы изучаете более широкий диапазон простых заклинаний.</p><p><b>Волшебник, Магус:</b> Специализированное обучение позволяет вам подготавливать более широкий диапазон простых заклинаний для любой ситуации.</p><p><b>Экстрасенс:</b> Вы расширяете возможности своего ума.</p><hr><p><b>Подготовленные:</b> Вы можете приготавливать 2 дополнительных чар каждый день.</p><p><b>Спонтанные:</b> Вы добавляете 2 дополнительных чар в свой репертуар заклинаний.</p>",
+  "html": "<p><strong>Бард, Оракул, Чародей:</strong> Обучение расширило ваш арсенал простых заклинаний.</p><p><strong>Ведьма:</strong> Ваш покровитель понимает вашу нужду в гибкости и выразительности, и даёт вам силу подготавливать большее количество простых заклинаний.</p><p><strong>Жрец:</strong> Вы изучаете более широкий диапазон простых заклинаний.</p><p><strong>Волшебник, Магус:</strong> Специализированное обучение позволяет вам подготавливать более широкий диапазон простых заклинаний для любой ситуации.</p><p><strong>Экстрасенс:</strong> Вы расширяете возможности своего ума.</p><hr><p><strong>Подготовленные:</strong> Вы можете приготавливать 2 дополнительных чар каждый день.</p><p><strong>Спонтанные:</strong> Вы добавляете 2 дополнительных чар в свой репертуар заклинаний.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
+   {
+    "slug": "bard",
+    "name": "Бард"
+   },
+   {
+    "slug": "magus",
+    "name": "Магус"
+   },
    {
     "slug": "oracle",
     "name": "Оракул"
@@ -267,14 +276,18 @@
    {
     "slug": "witch",
     "name": "Ведьма"
+   },
+   {
+    "slug": "wizard",
+    "name": "Wizard"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4580",
   "source": "Player Core pg. 101"
  },
  "feat-4648": {
-  "name": "Communal Healing",
-  "html": "<p>You’re an exceptional conduit for vitality and, as you channel it through you, you can divert some to heal yourself or another creature. When you cast the heal spell to heal a single creature, choose another willing living creature within range of your heal to regain Hit Points equal to the heal spell’s rank.</p>",
+  "name": "Совместное исцеление",
+  "html": "<p>Вы являетесь проводником энергии жизненности, и когда вы проводите её через себя, вы можете направить её часть на исцеление себя или другого существа. Когда вы сотворяете заклинание <i>Исцеление</i>, чтобы исцелить 1 существо, выберите другое согласное живое существо в пределах дистанции вашего <em>исцеления</em>, чтобы оно восстановило ОЗ в количестве, равном рангу сотворённого заклинания <em>исцеления</em>.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -289,12 +302,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4648",
-  "source": "Player Core pg. 115",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 115"
  },
  "feat-4649": {
-  "name": "Emblazon Armament",
-  "html": "<p>Carefully etching a sacred image into a physical object, you steel yourself for battle. You can spend 10 minutes emblazoning a symbol of your deity upon a weapon or shield. The symbol doesn’t fade until 1 year has passed, but if you Emblazon an Armament, any symbol you previously emblazoned, and any symbol already emblazoned on that item instantly disappears. The emblazoned item is a religious symbol of your deity in addition to its normal purpose, and it gains another benefit determined by the type of item. The benefit applies only to followers of the deity the symbol represents, but others can use the item normally.</p><p><ul><li><b>Shield</b> The shield gains a +1 status bonus to its Hardness. (This causes it to reduce more damage with the Shield Block reaction.).</li><li><b>Weapon</b> The wielder gains a +1 status bonus to damage rolls with the weapon.</li></ul></p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4682\">Emblazon Antimagic</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4668\">Emblazon Energy</a></p>",
+  "name": "Символ на вооружении",
+  "html": "<p>Тщательно вытравливая священный образ на физическом объекте, вы готовитесь к битве. Вы можете потратить 10 минут, на то, чтобы украсить оружие или щит символом вашего божества. Символ не блекнет в течение 1 года, но если вы используете эту способность, то любой предыдущий символ и любой символ уже нанесенный на этом предмете мгновенно пропадает.</p><p>Этот предмет становится религиозным символом вашего божества и получает еще одно преимущество, определяемое видом предмета. Это преимущество распространяется только на последователей божества, которое представленно этим символом, но другие могут использовать предмет в обычном режиме.</p><ul><li><strong>Щит:</strong> Щит получает бонус состояния +1 к своей Твердости (благодаря этому он сильнее снижает урон с помощью реакции <i>Блок щитом</i>)</li><li><strong>Оружие:</strong> Владелец получает бонус состояния +1 к броскам урона</li></ul><p><i>Эффект: Символ на вооружении</i></p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -305,12 +317,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4649",
-  "source": "Player Core pg. 115",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 115"
  },
  "feat-4650": {
-  "name": "Panic the Dead",
-  "html": "<p>Vitality strikes terror in the undead. When you use a heal spell to damage undead, any undead that fails its saving throw is also frightened 1. If it critically failed, the creature also gains the fleeing condition until the start of your next turn. Mindless undead are not immune to this effect due to being mindless.</p>",
+  "name": "Паника мертвецов",
+  "html": "<p>Нежить, пострадавшая от вашей энергии жизненности, может сбежать, из-за врожденного отвращения к силе, противоположной неживой. Когда вы используете заклинание <i>Исцеление</i> чтобы нанести урон нежити, любая нежить провалившая спасбросок становится <i>Напугана 1</i>. При критическом провале существо также получает состояние <i>Бегство</i> до начала вашего следующего хода. Неразумная нежить не имеет невосприимчивости к этому эффекту, только потому что она неразумна.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -329,30 +340,26 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4650",
-  "source": "Player Core pg. 115",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 115"
  },
  "feat-4651": {
-  "name": "Rapid Response",
-  "html": "<p>You work quickly in emergencies. You Stride towards the triggering ally. You gain a +10-foot circumstance bonus to your Speed during this movement.</p>",
+  "name": "Быстрое реагирование",
+  "html": "<p>Во время опасности, вы действуете быстро и эффективно, чтобы предоставить необходимую помощь. Вы делаете <i>Перемещение</i> к спровоцировавшему союзнику. Во время этого движения, вы получаете бонус обстоятельства +10 футов Скорости.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "An ally is reduced to 0 Hit Points"
+   "Триггер": "ОЗ союзника снижено до 0"
   },
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4651",
-  "source": "Player Core pg. 115",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 115"
  },
  "feat-3625": {
   "name": "Стойкий разум",
   "html": "<p>Вы тверды в своих убеждениях и оградили свой разум от постороннего влияния. Вы получаете бонус обстоятельства +1 к спасброскам против ментальных эффектов. Этот бонус увеличивается до +2 против ментальных эффектов, исходящих от нежити.</p>",
   "prereqText": "",
   "prereqHtml": "",
-  "fields": {
-   "Access": "Knights of Lastwall have access to this feat."
-  },
+  "fields": {},
   "traits": [
    {
     "slug": "uncommon",
@@ -367,8 +374,8 @@
   "source": "Knights of Lastwall pg. 82"
  },
  "feat-4652": {
-  "name": "Sap Life",
-  "html": "<p>You draw the life force out of your enemies. When you cast a <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1552\"><i>harm</i></a> spell and damage at least one living creature, you regain Hit Points equal to the spell rank of your harm spell. If you aren't a living creature, you gain no benefit from this feat.</p>",
+  "name": "Истощить жизнь",
+  "html": "<p>Вы вытягивате жизненную силу из врагом, чтобы исцелить свои раны. Когда вы сотворяете заклинание <i>Нанесение ран</i> и наносите урон хотя бы одному живому существу, то восстанавливаете Очки Здоровья равные рангу заклинания нанесение ран. Если вы неживое существо, вы не получаете преимущества от этой способности.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -379,38 +386,35 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4652",
-  "source": "Player Core pg. 115",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 115"
  },
  "feat-4653": {
-  "name": "Versatile Font",
-  "html": "<p>As you explore your deity’s aspects, you move beyond restrictions on healing or harming. You can prepare either harm or heal in the spell slots gained from the harmful font or healing font.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4688\">Ebb and Flow</a></p>",
-  "prereqText": "harmful font or healing font; deity that allows clerics to have both fonts",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=5\">harmful font or healing font</a>; deity that allows clerics to have both fonts",
+  "name": "Разносторонняя сила",
+  "html": "<p>Когда вы исследуете аспекты своего божества, вы выходите за рамки ограничений на <em>исцеление</em> или <em>нанесение ран</em>. Вы можете подготавливать в слотах заклинаний, полученных от исцеляющей или ранящей божественной силы как <i>Нанесение ран</i>, так и <i>Исцеление</i>.</p>",
+  "prereqText": "Божество, позволяющее жрецам иметь обе божественные силы; Исцеляющая или ранящая божественная сила",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4653",
-  "source": "Player Core pg. 115",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 115"
  },
  "feat-4654": {
-  "name": "Warpriest’s Armor",
-  "html": "<p>Your training has helped you adapt to ever-heavier armor. You are trained in heavy armor. Whenever you gain a class feature that grants you expert or greater proficiency in medium armor, you also gain that proficiency in heavy armor. You treat armor you wear of 2 Bulk or higher as though it were 1 Bulk lighter (to a minimum of 1 Bulk).</p>",
-  "prereqText": "warpriest doctrine",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Doctrines.aspx?ID=5\">warpriest doctrine</a>",
+  "name": "Доспехи боевого жреца",
+  "html": "<p>Ваши тренировки помогли вам приспособиться ко все более тяжелым доспехам. Вы становитесь обучены ношению тяжелых доспехов. Каждый раз, когда вы получаете особенность класса, дающую вам экспертное или более высокое мастерство ношения средних доспехов, вы также получаете это мастерство для ношения тяжелых доспехов. Носимые доспехи с Массой 2 или более, воспринимаются так, будто они на 1 Массу легче (минимум до 1 Массы).</p>",
+  "prereqText": "Учение боевого жреца",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4654",
-  "source": "Player Core pg. 116",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 116"
  },
  "feat-4655": {
-  "name": "Channel Smite",
-  "html": "<p>You siphon the energies of life and death through a melee attack and into your foe. Make a melee Strike. On a hit, you cast the 1-action version of the expended spell to damage the target, in addition to the normal damage from your Strike. The target automatically gets a failure on its save (or a critical failure if your Strike was a critical hit). The spell doesn’t have the manipulate trait when cast this way.</p><p>The spell is expended with no effect if your Strike fails or hits a creature that isn’t damaged by that energy type (such as if you hit a non-undead creature with a heal spell).</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4695\">Rebounding Smite</a></p>",
+  "name": "Сокрушающая энергия",
+  "html": "<p>Вы пропускаете разрушительные силы энергии жизни или смерти в противника, используя атаку ближнего боя. Совершите <i>Удар</i> ближнего боя. При попадании вы сотворяете версию за 1 действие израсходованного заклинания, чтобы нанести урон цели, в дополнение к обычному урону от вашего \"Удара\". Цель автоматически получает провал при спасброске (или критический провал, если ваш \"Удар\" был критическим попаданием). При таком применении заклинание не имеет признака воздействие.</p><p>Заклинание расходуется без эффекта, если \"Удар\" не попал по цели, или попал по существу, которому нельзя нанести урон этим типом энергии (например, если вы попадёте по живым, с исцелением жизненностью, с помощью заклинания <em>исцеление</em>).</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Cost": "Expend a harm or heal spell"
+   "Стоимость": "Израсходовать заклинание <i>Исцеление</i> или <i>Нанесение ран</i>"
   },
   "traits": [
    {
@@ -419,14 +423,13 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4655",
-  "source": "Player Core pg. 116",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 116"
  },
  "feat-277": {
-  "name": "Command Undead",
-  "html": "<p>You grasp the animating force within an undead creature and bend it to your will. If the next action you use is to cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=146\"><i>harm</i></a> targeting one undead creature, you transform the effects of that <i>harm</i> spell. Instead of <i>harm’s</i> normal effects, the target becomes controlled by you if its level is equal to or lower than your level – 3. It can attempt a Will saving throw to resist being controlled by you. If the target is already under someone else’s command, the controlling creature also rolls a saving throw, and the undead uses the better result.</p><p><b>Critical Success</b> The target is unaffected and is temporarily immune for 24 hours.</p><p><b>Success</b> The target is unaffected.</p><p><b>Failure</b> The undead creature becomes a minion under your control. The spell gains a duration of 1 minute, but it is dismissed if you or an ally attacks the minion undead.</p><p><b>Critical Failure</b> As failure, but the duration is 1 hour.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=292\">Improved Command Undead</a></p><p>Controlled undead gain the minion trait. Minions can use 2 actions per turn and can’t use reactions. A minion acts on your turn in combat when you spend an action to issue it verbal commands (this action has the auditory and concentrate traits). If given no commands, undead minions use no actions except to defend themselves or to escape obvious harm. If left unattended for at least 1 minute, mindless undead minions don’t act, and intelligent ones act as they please. You can’t have more than four undead minions at a time.</p>",
-  "prereqText": "harmful font; evil alignment",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=5\">harmful font</a>; evil alignment",
+  "name": "Повелевать нежитью",
+  "html": "<p>Вы захватываете силу, оживляющую нежить и подчиняете её своей воле.</p><p>Если вашим следующим действием будет \"Сотворение\" заклинания <i>Нанесение ран</i>, выбрав целью 1 существо-нежить, вы изменяете эффекты заклинания <em>нанесение ран</em>. Вместо обычного эффекта <em>нанесения ран</em>, цель становится <i>Контролируемой</i> вами, если ее уровень равен вашему или ниже вашего уровня−3. Оно может совершить спасбросок Воли, чтобы сопротивляться вашему контролю. Если цель уже находится под чьим-то управлением, контролирующее существо тоже совершает спасбросок Воли, а нежить использует лучший результат.</p><hr><p><strong>Критический успех:</strong> Цель невредима и временно иммунна на 24 часа.</p><p><strong>Успех:</strong> Цель невредима.</p><p><strong>Провал:</strong> Нежить становится контролируемым вами миньоном. Заклинание получает продолжительность 1 минуту, но оно развеивается, если вы или ваш союзник атакуете миньона-нежить.</p><p><strong>Критический провал:</strong> Как провал, но продолжительность составляет 1 час.</p>",
+  "prereqText": "Злое мировоззрение; Ранящая божественная сила",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
@@ -439,23 +442,21 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=277",
-  "source": "Core Rulebook pg. 123",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Core Rulebook pg. 123"
  },
  "feat-4656": {
-  "name": "Directed Channel",
-  "html": "<p>You can shape the energy you channel in a single direction. When you cast a version of harm or heal that has an area, you can make its area a 60-foot cone instead of a 30-foot emanation.</p>",
+  "name": "Направленная энергия",
+  "html": "<p>Вы можете формировать проводимую вами энергию в одном направлении, достигая дальше и более направленно. Когда вы сотворяете версию заклинания <i>Нанесение ран</i> или <i>Исцеление</i> с областью, то можете сделать его область 60-футовый конус вместо 30-футовой эманации.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4656",
-  "source": "Player Core pg. 116",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 116"
  },
  "feat-4657": {
-  "name": "Divine Infusion",
-  "html": "<p>You pour energy into the subject of your healing to empower its attacks. If the next action you use is to cast harm or heal to restore Hit Points to a single creature, the target then deals an additional 1d6 damage with its melee weapons and unarmed attacks until the end of its next turn. The damage type is void if you cast harm and vitality if you cast heal.</p><p>If the spell cast is at least 5th rank, this damage increases to 2d6, and if the spell is at least 8th rank, the damage increases to 3d6.</p>",
+  "name": "Божественное вливание",
+  "html": "<p>Вы вливаете энергию в цель вашего исцеления, чтобы усилить его атаки. Если следующим вашим действием будет сотворение <i>Нанесение ран</i> или <i>Исцеление</i> чтобы восстановить ОЗ одному существу, цель наносит дополнительные 1d6 урона своими атаками оружием ближнего боя и безоружными атаками до конца своего следующего хода. Тип урона — пустота, если вы сотворяете <em>нанесение ран</em> и жизненность, если вы сотворяете <em>исцеление</em>.</p><p>Если заклинание не ниже 5-го ранга, урон увеличивается до 2d6, а если заклинание не ниже 8-го ранга, урон увеличивается до 3d6.</p><p><i>Эффект: Божественное вливание</i></p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -470,29 +471,26 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4657",
-  "source": "Player Core pg. 116",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 116"
  },
  "feat-7595": {
-  "name": "Expanded Domain Initiate",
-  "html": "<p>You have long venerated one of your deity's lesser-known aspects. Select one domain from your deity's alternate domains. You gain access to that domain and an initial domain spell for that domain.</p>",
-  "prereqText": "",
+  "name": "Расширенное посвящение домену",
+  "html": "<p>Вы давно почитаете один из менее известных аспектов вашего божества. Выберите 1 из альтернативных доменов вашего божества. Вы получаете доступ к этому домену и его начальному доменному заклинанию.</p>",
+  "prereqText": "Посвящение домена",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=7595",
-  "source": "Divine Mysteries pg. 9",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Divine Mysteries pg. 9"
  },
  "feat-3631": {
-  "name": "Prayer-Touched Weapon",
-  "html": "<p>You coat a weapon you're wielding in prayers and the divine power given to you by your deity. Until the end of your turn, the weapon deals an extra 1d6 positive damage. As usual for positive damage, this damage harms only <a href=\"https://2e.aonprd.com/Traits.aspx?ID=160\">undead</a> and creatures with <a href=\"https://2e.aonprd.com/MonsterAbilities.aspx?ID=42\">negative healing</a>.</p>",
-  "prereqText": "divine spells, you follow a good-aligned deity",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=2\">divine</a> spells, you follow a good-aligned deity",
+  "name": "Освящённое оружие",
+  "html": "<p>Вы усиливаете оружие, которым владеете, молитвами и сакральной силой, данной вам вашим божеством. До конца вашего хода оружие наносит дополнительно 1d6 урона жизненностью. Как обычно, урон жизненностью вредит только нежити и существам с <i>Исцелением пустотой</i>.</p><p><i>Эффект: Освящённое оружие</i></p>",
+  "prereqText": "Вы последователь доброго божества; Сакральные заклинания",
+  "prereqHtml": "",
   "fields": {
-   "Requirements": "Your most recent action was to cast a non-cantrip divine spell.",
-   "Frequency": "once per turn",
-   "Access": "Knights of Lastwall have access to this feat."
+   "Частота": "Раз в ход",
+   "Требования": "Вашим последним действием было <i>Сотворение заклинания</i>, не являющегося чарами"
   },
   "traits": [
    {
@@ -505,42 +503,39 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3631",
-  "source": "Knights of Lastwall pg. 83",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Knights of Lastwall pg. 83"
  },
  "feat-4658": {
-  "name": "Raise Symbol",
-  "html": "<p>You present your religious symbol emphatically. You gain a +2 circumstance bonus to saving throws until the start of your next turn. While it’s raised, if you roll a success at a saving throw against a vitality or void effect, you get a critical success instead.</p><p>If the religious symbol you’re raising is a shield, such as with Emblazon Armaments, you gain the effects of Raise a Shield when you use this action and the effects of this action when you Raise a Shield.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4684\">Sapping Symbol</a></p>",
+  "name": "Поднять символ",
+  "html": "<p>Вы преподносите свой религиозный символ с особенной страстью. Вы получаете бонус обстоятельства +2 к спасброскам до начала вашего следующего хода. Пока он поднят, если вы делаете успешный спасбросок против эффекта жизненности или пустоты, результат считается критическим успехом.</p><p>Если религиозный символ, который вы поднимаете, является щитом, как в случае с <i>Символ на вооружении</i>, вы получаете эффекты <i>Поднять щит</i>, когда используете это действие, и эффекты этого действия, когда \"Поднимаете щит\".</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding a religious symbol"
+   "Требования": "Вы держите в руке религиозный символ"
   },
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4658",
-  "source": "Player Core pg. 116",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 116"
  },
  "feat-4659": {
-  "name": "Restorative Strike",
-  "html": "<p>You balance both sides of the scales, restoring yourself while striking a foe. Cast a 1-action <i>harm</i> or <i>heal</i> spell to heal yourself, expending the spell normally. It loses the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=645\">manipulate</a> trait when cast this way. Then make a melee Strike. If you make this Strike with your deity's favored weapon, you gain a +1 status bonus to the attack roll.</p><p>If the Strike hits, you can target a second willing creature to heal the same amount from the spell. This creature can be outside of the spell's range, provided it's adjacent to the enemy you hit.</p>",
+  "name": "Восстановительный удар",
+  "html": "<p>Вы уравновешиваете обе стороны весов, восстанавливая себя и одновременно поражая противника. Сотворите <em>нанесение ран</em> или <em>исцеление</em> за 1 действие, чтобы исцелить себя, расходуя заклинание обычным образом. При этом заклинание теряет признак воздействие. Затем нанесите \"Удар\" ближнего боя. Если вы наносите \"Удар\" предпочитаемым оружием божества, вы получаете бонус состояния +1 к броску атаки.</p><p>Если \"Удар\" попадет, вы можете выбрать второе согласное существо, которое получит также же исцеление от заклинания. Это существо может находиться вне досягаемости заклинания, если оно находится рядом с врагом, по которому вы попали.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You have a <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1552\">harm</a> or <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1554\">heal</a> spell you can cast"
+   "Требования": "У вас есть слот <i>Исцеление</i> или <i>Нанесение ран</i>, которое вы можете сотворить"
   },
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4659",
-  "source": "Player Core pg. 116",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 116"
  },
  "feat-4660": {
-  "name": "Sacred Ground",
-  "html": "<p>You pray continuously for 1 minute to call a subtle shadow of your deity’s realm over a 30-foot burst centered on you. It lasts for 10 minutes, and a creature that remains in the area for the entire 10 minutes regains Hit Points equal to your level. If you have a healing font, this activity has the healing and vitality traits and heals living creatures.</p><p>If you have a harmful font, this activity has the healing and void traits and heals undead creatures (or other creatures with void healing). Clerics with Versatile Font can choose either or both. It can’t damage creatures in any case.</p>",
-  "prereqText": "harmful font or healing font",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=5\">harmful font or healing font</a>",
+  "name": "Священная земля",
+  "html": "<p>Вы непрерывно молитесь в течение 1 минуты, чтобы призвать тонкую тень царства вашего божества в 30-футовом взрыве сосредоточенном на вас. Это длится 10 минут, и существо находящееся в этой области в течение всех 10 минут, восстанавливает количество ОЗ, равное вашему уровню.</p><p>Если у вас исцеляющая божественная сила, это действие получает признак исцеление и жизненность и исцеляет живых существ. Если у вас ранящая божественная сила, это действие получает признак исцеление и пустота и исцеляет нежить (или других существ с пустотным исцелением). Жрецы с <i>Разносторонняя сила</i> могут выбрать один из этих вариантов. В любом случае эта активность не может нанести урон существам.</p>",
+  "prereqText": "Исцеляющая или ранящая божественная сила",
+  "prereqHtml": "",
   "fields": {
-   "Frequency": "once per 10 minutes"
+   "Частота": "Раз в 10 минут"
   },
   "traits": [
    {
@@ -557,13 +552,12 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4660",
-  "source": "Player Core pg. 116",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 116"
  },
  "feat-3483": {
   "name": "Бессмертная уверенность",
-  "html": "<p>Ваше присутствие оказывает укрепляющее воздействие на ваших <u>миньонов</u>-нежить. Существа-<u>нежить</u> под вашим контролем и в <i>30-футовой эманации</i> от вас получают бонус состояния +2 к спасброскам против урона жизненности и к спасброскам Воли, чтобы сопротивляться эффектам, которые сделают их <i>Под контролем</i>.</p><p><b>Особенность:</b> Эта способность обладает признаком, соответствующим вашему магическому обучаю.</p>",
-  "prereqText": "жрец с наносящей раны божественной силой, оракул костей или волшебник-некромант; умение создавать или контролировать нежить",
+  "html": "<p>Ваше присутствие оказывает укрепляющее воздействие на ваших миньонов-нежить. Существа-нежить под вашим контролем и в 30-футовой эманации от вас получают бонус состояния +2 к спасброскам против урона жизненности и к спасброскам Воли, чтобы сопротивляться эффектам, которые сделают их <i>Под контролем</i>.</p><p><i>Эффект: Под контролем</i></p><p><strong>Особенность:</strong> Эта способность обладает признаком, соответствующим вашему магическому обучаю.</p>",
+  "prereqText": "Жрец с наносящей раны божественной силой, оракул костей или волшебник-некромант; Умение создавать или контролировать нежить",
   "prereqHtml": "",
   "fields": {},
   "traits": [
@@ -578,15 +572,23 @@
    {
     "slug": "necromancy",
     "name": "Некромантия"
+   },
+   {
+    "slug": "oracle",
+    "name": "Оракул"
+   },
+   {
+    "slug": "wizard",
+    "name": "Wizard"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3483",
   "source": "Book of the Dead pg. 33"
  },
  "feat-4661": {
-  "name": "Cast Down",
-  "html": "<p>The sheer force of your faith can bring a foe crashing down. If the next action you use is to cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1552\"><i>harm</i></a> or <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1554\"><i>heal</i></a> to damage one creature, the target is knocked <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=88\">prone</a> if it takes any damage from the spell. If the target critically fails its save against the spell, it also takes a –10-foot status penalty to its Speed for 1 minute.</p>",
-  "prereqText": "",
+  "name": "Низвержение",
+  "html": "<p>Чистая сила вашей веры может обрушить вашего врага.</p><p>Если вашим следующим действием будет \"Сотворение\" <i>Исцеления</i> или <i>Нанесения ран</i>, чтобы нанести урон одному существу, то цель падает <i>Ничком</i>, если получает любой урон от этого заклинания. Если цель критически проваливает спасбросок против этого заклинания, она также получает штраф состояния −10 футов к своей Скорости на 1 минуту.</p><p><i>Эффект: Низвержение</i></p>",
+  "prereqText": "Исцеляющая или ранящая божественная сила",
   "prereqHtml": "",
   "fields": {},
   "traits": [
@@ -600,12 +602,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4661",
-  "source": "Player Core pg. 116",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 116"
  },
  "feat-3632": {
   "name": "Взрывное заклинание",
-  "html": "<p>Ваше заклинание становится нестабильным и взрывоопасным. Если вашим следующим действием будет «Сотворение» заклинания, наносящего урон одной цели, и это заклинание успешно наносит урон этой цели, то оно взрывается, нанося соседним существам урон <u>брызгами</u>, равный рангу сотворённого заклинания. В отличие от обычного урона брызгами, этот урон не наносится самой цели. Тип урона брызгами соответствует типу урону самого заклинания.</p>",
+  "html": "<p>Ваше заклинание становится нестабильным и взрывоопасным. Если вашим следующим действием будет \"Сотворение\" заклинания, наносящего урон одной цели, и это заклинание успешно наносит урон этой цели, то оно взрывается, нанося соседним существам урон брызгами, равный рангу сотворённого заклинания. В отличие от обычного урона брызгами, этот урон не наносится самой цели. Тип урона брызгами соответствует типу урону самого заклинания.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -623,21 +624,33 @@
     "name": "Форма заклинаний"
    },
    {
+    "slug": "oracle",
+    "name": "Оракул"
+   },
+   {
     "slug": "sorcerer",
     "name": "Чародей"
+   },
+   {
+    "slug": "witch",
+    "name": "Ведьма"
+   },
+   {
+    "slug": "wizard",
+    "name": "Wizard"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3632",
   "source": "Knights of Lastwall pg. 83"
  },
  "feat-4662": {
-  "name": "Divine Rebuttal",
-  "html": "<p>You strive against magical threats physically and spiritually. You can Strike the adjacent creature with your deity’s favored weapon. If you are holy or unholy, the Strike gains that trait. If your Strike hits, all your allies gain a +2 circumstance bonus to the triggering saving throw (or a +3 circumstance bonus on a critical hit).</p>",
+  "name": "Божественная отповедь",
+  "html": "<p>Вы боретесь с магическими угрозами физически и духовно. Вы можете \"Ударить\" соседнее существо предпочитаемым оружием вашего божества. Если вы святой или нечестивый, \"Удар\" приобретает этот признак. Если ваш \"Удар\" попадает в цель, все ваши союзники получают бонус обстоятельства +2 к спровоцировавшему спасброску (или бонус обстоятельства +3 при критическом попадании).</p><p><i>Эффект: Божественная отповедь</i></p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding your deity’s favored weapon",
-   "Trigger": "Your ally is about to roll a saving throw against a magical ability of a creature you’re adjacent to"
+   "Триггер": "Ваш союзник собирается совершить спасбросок против магической способности существа, рядом с которым вы стоите",
+   "Требования": "Вы держите в руке предпочитаемое оружие божества"
   },
   "traits": [
    {
@@ -646,52 +659,56 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4662",
-  "source": "Player Core pg. 116",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 116"
  },
  "feat-4663": {
-  "name": "Divine Weapon",
-  "html": "<p>You siphon residual spell energy into a weapon you’re wielding. Until the end of your turn, the weapon deals an additional 1d4 spirit damage. If you are holy or unholy, Strikes with the weapon also gain that trait, and the additional damage increases to 2d4 against creatures of the opposing trait.</p>",
+  "name": "Божественное оружие",
+  "html": "<p>Вы перекачиваете остаточную энергию заклинания в оружие которым владеете. До конца вашего хода, оружие наносит дополнительные 1d4 духовного урона. Если вы святой или нечестивый, то \"Удары\" этим оружием также приобретают этот признак, а дополнительный урон увеличивается до 2d4 против существ с противоположным признаком.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You finish Casting a Spell using one of your divine spell slots on your turn",
-   "Frequency": "once per turn"
+   "Частота": "Раз в ход",
+   "Триггер": "Вы заканчиваете <i>Сотворение заклинания</i> используя один из ваших сакральных слотов заклинаний в этом ходу"
   },
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4663",
-  "source": "Player Core pg. 117",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 117"
  },
  "feat-4664": {
-  "name": "Magic Hands",
-  "html": "<p>The blessing of your deity heightens your healing ability, integrating magical healing with the mundane. When you succeed at a Medicine check to Treat Wounds, you can roll d10s instead of d8s for the healing and add a status bonus to the healing equal to your level.</p>",
-  "prereqText": "Healing Hands",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4646\">Healing Hands</a>",
+  "name": "Магические руки",
+  "html": "<p>Благословение вашего божества усиливает ваши исцеляющие способности, заставляя ваше обычное лечение работать как по волшебству. Когда вы преуспеваете в проверке Медицины для <i>Лечение ран</i>, вы можете бросать d10 вместо d8 для исцеления и добавляете бонус состояния к исцелению, равный вашему уровню.</p>",
+  "prereqText": "Исцеляющие руки",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4664",
-  "source": "Player Core pg. 117",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 117"
  },
  "feat-4665": {
-  "name": "Selective Energy",
-  "html": "<p>As you call down divine power, you can prevent some enemies from benefiting or some allies from being hurt. When you cast a version of harm or heal that has an area, you can designate up to 5 creatures in the area. They are not targeted by the spell.</p>",
+  "name": "Избирательная энергия",
+  "html": "<p>По мере того, как вы призываете божественную силу, вы можете помешать некоторым врагам извлечь из этого выгоду или не навредить некоторым союзникам. Когда вы сотворяете версию заклинаний <i>Нанесение ран</i> или <i>Исцеление</i> которая имеет область действия, то можете указать до 5 существ в этой области. На них это заклинание не действует.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4665",
-  "source": "Player Core pg. 117",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 117"
  },
  "feat-4602": {
   "name": "Стойкое колдовство",
-  "html": "<p>Вы уверены в своих колдовских приёмах и не теряете заклинания так просто. Если реакция должна прервать ваше колдовское действие, совершите <i>DC 15 Чистую проверку</i>. При успехе ваше действие не прерывается.</p>",
+  "html": "<p>Вы уверены в своих колдовских приёмах и не теряете заклинания так просто. Если реакция должна прервать ваше колдовское действие, совершите Чистую проверку. При успехе ваше действие не прерывается.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
+   {
+    "slug": "bard",
+    "name": "Бард"
+   },
+   {
+    "slug": "druid",
+    "name": "Друид"
+   },
    {
     "slug": "necromancer",
     "name": "Некромант"
@@ -711,48 +728,49 @@
    {
     "slug": "witch",
     "name": "Ведьма"
+   },
+   {
+    "slug": "wizard",
+    "name": "Wizard"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4602",
   "source": "Player Core pg. 103"
  },
  "feat-4666": {
-  "name": "Advanced Domain",
-  "html": "<p>Your prayers have unlocked deeper secrets of your deity’s domain. You gain an advanced domain spell from one of your <a href=\"https://2e.aonprd.com/Domains.aspx\">domains</a> for which you have an initial domain spell.</p><p><b>Special</b> You can select this feat multiple times. Each time, you must select a different advanced domain spell.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4687\">Deity's Protection</a></p>",
-  "prereqText": "Domain Initiate",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4644\">Domain Initiate</a>",
+  "name": "Совершенствование в домене",
+  "html": "<p>Ваше обучение или молитвы открыли более глубокие секреты домена вашего божества. Вы получаете улучшенное заклинание одного домена, который вы знаете (как описано в <i>Домены</i>).</p><hr><p><strong>Особенность:</strong> Вы можете выбрать эту способность несколько раз. Каждый раз, вы должны выбрать другое улучшенное заклинание из другого домена, в котором у вас есть начальное заклинание.</p>",
+  "prereqText": "Посвящение домена",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4666",
-  "source": "Player Core pg. 117",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 117"
  },
  "feat-4667": {
-  "name": "Cremate Undead",
-  "html": "<p>Your overwhelming vitality sets undead alight. When you use a heal spell to damage undead, each undead that takes damage also takes persistent fire damage equal to the spell’s rank.</p>",
+  "name": "Испепеление нежити",
+  "html": "<p>Ваша непреодолимая жизненная сила поджигает нежить. Когда вы используете заклинание <i>Исцеление</i>, чтобы нанести урон нежити, то каждая нежить, получающая урон, также получает продолжительный урон огнём, равный рангу этого заклинания.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4667",
-  "source": "Player Core pg. 117",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 117"
  },
  "feat-4668": {
-  "name": "Emblazon Energy",
-  "html": "<p>With elemental forces, you make your emblazoned symbols more potent. When you Emblazon an Armament, you can choose from the following effects instead of the effects listed in that feat. These effects have the same restrictions as the base options.</p><p><ul><li><b>Shield</b> Choose acid, cold, electricity, fire, or sonic. The wielder gains the shield’s circumstance bonus to saving throws against that damage type and can use Shield Block against damage of that type. The shield also gains resistance to that damage type equal to half your level if you have a domain spell with a trait matching that type (such as fire ray).</li><li><b>Weapon</b> Choose acid, cold, electricity, fire, or sonic. The weapon deals an extra 1d4 damage of that type. Increase this extra damage to 1d6 if you have a domain spell with a trait matching that type (such as fire ray).</li></ul></p>",
-  "prereqText": "Emblazon Armament",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4649\">Emblazon Armament</a>",
+  "name": "Символ энергии",
+  "html": "<p>С помощью силы стихий вы делаете свой символ божества более мощными. Когда вы используете <i>Символ на вооружении</i>, то можете выбрать из следующих эффектов, вместо обычных эффектов способности. Эти эффекты имеют те же ограничения что и базовые варианты.</p><ul><li><strong>Щит:</strong> Выберите звук, кислоту, огонь, холод или электричество. Владеющий щитом получает бонус обстоятельства щита к спасброскам против этого типа урона, и может использовать <i>Блок щитом</i> против этого типа урона. Еще щит получает сопротивление этому типу урона, равное половине вашего уровня, если у вас есть доменное заклинание с соответствующим признаком стихии (например <i>Огненный луч</i>).</li><li><strong>Оружие:</strong> Выберите звук, кислоту, огонь, холод или электричество. Оружие наносит дополнительные 1d4 урона этого типа. Увеличьте этот дополнительный урон до 1d6 если у вас есть доменное заклинание с соответствующим признаком стихии (например <i>Огненный луч</i>).</li></ul><p><i>Эффект: Символ энергии</i></p>",
+  "prereqText": "Символ на вооружении",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4668",
-  "source": "Player Core pg. 117",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 117"
  },
  "feat-4669": {
-  "name": "Martyr",
-  "html": "<p>You go to extreme lengths to support your allies, even when it means bringing harm to yourself. If your next action is to cast harm or heal to restore Hit Points to a single ally, you can channel your own vitality along with the spell. You lose 1d8 Hit Points per rank of the spell, which can’t be reduced or mitigated in any way, and your ally regains an equal number of Hit Points</p>",
-  "prereqText": "",
+  "name": "Мученик",
+  "html": "<p>Вы идёте на крайние меры, чтобы поддержать своих союзников, даже если это означает причинение вреда самому себе. Если вашим следующим действием будет \"Сотворение\" <i>Исцеления</i> или <i>Нанесения ран</i> для восстановления ОЗ одному союзнику, то вы можете через заклинание направить свою собственную жизненную силу. Вы теряете 1d8 ОЗ за ранг заклинания, которые никак не могут быть снижены или ослаблены, а ваш союзник восстанавливает ОЗ, равные этому количеству.</p>",
+  "prereqText": "Божественная сила",
   "prereqHtml": "",
   "fields": {},
   "traits": [
@@ -762,25 +780,23 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4669",
-  "source": "Player Core pg. 117",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 117"
  },
  "feat-4670": {
-  "name": "Restorative Channel",
-  "html": "<p>You can remove conditions with divine grace. You can sacrifice one heal spell you've prepared in your extra slots from your healing font to cast one of the following spells instead: <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1467\"><i>cleanse affliction</i></a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1469\"><i>clear mind</i></a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1679\"><i>sound body</i></a>, or <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1708\"><i>sure footing</i></a>. The spell is heightened to the same rank as the spell you sacrificed.</p>",
-  "prereqText": "healing font",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=5\">healing font</a>",
+  "name": "Восстановительный канал",
+  "html": "<p>С помощью божьей милости вы можете убирать состояния. Вы можете пожертвовать одно подготовленное заклинание <i>Исцеление</i> из дополнительных слотов полученных от <i>Божественная сила</i>, чтобы вместо него сотворить одно из следующих заклинаний: <i>Очищение от недуга</i>, <i>Ясный ум</i>, <i>Здоровое тело</i> или <i>Уверенность в ногах</i>. Заклинание усиливается до того же уровня, что и пожертвованное исцеление.</p>",
+  "prereqText": "Исцеляющая божественная сила",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4670",
-  "source": "Player Core pg. 117",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 117"
  },
  "feat-4671": {
-  "name": "Sanctify Armament",
-  "html": "<p>You touch a weapon and bring it into concordance with your deity. For 1 round, that weapon gains your holy or unholy trait. It also deals an additional 2d6 spirit damage to creatures of the opposed trait. For example, if you are holy, the weapon would deal an extra 2d6 spirit damage to unholy creatures.</p><p>If you use Sanctify Armament again, any previous use of it expires.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4690\">Lasting Armament</a></p>",
-  "prereqText": "holy or unholy trait",
-  "prereqHtml": "holy or unholy trait",
+  "name": "Освятить вооружение",
+  "html": "<p>Вы прикасаетесь к оружию и приводите оружие в метафизическое соответствие с убеждениями вашего божества. На 1 раунд это оружие получает признак святой или нечестивый. Оно также наносит дополнительные 2d6 духовного урона существам с противоположным признаком. Например, если вы святой, оружие будет наносить дополнительные 2d6 духовного урона нечестивым существам.</p><p>Если вы снова используете <em>\"Освящение вооружения\"</em>, предыдущее использование истекает.</p><p><i>Эффект: Освятить вооружение</i></p>",
+  "prereqText": "Святой или нечестивый признак",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
@@ -789,66 +805,59 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4671",
-  "source": "Player Core pg. 117",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 117"
  },
  "feat-4672": {
-  "name": "Surging Focus",
-  "html": "<p>When an ally you can see falls in battle, your surge of righteous indignation allows you to draw upon untapped reserves of divine power. You instantly regain 1 Focus Point.</p>",
+  "name": "Прилив сосредоточения",
+  "html": "<p>Когда союзник, которого вы можете видеть, падает в битве, всплеск праведного негодования позволяет вам использовать неиспользованные резервы божественный силы. Вы мгновенно восстанавливаете 1 Очко Фокусировки.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "An ally you can see falls to 0 Hit Points",
-   "Frequency": "once per day"
+   "Частота": "Раз в день",
+   "Триггер": "ОЗ союзника, которого вы можете видеть, снизились до 0"
   },
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4672",
-  "source": "Player Core pg. 117",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 117"
  },
  "feat-4673": {
-  "name": "Void Siphon (Cleric)",
-  "html": "<p>The raw energy of the Void saps the essence of the living. Any living creature that critically fails its save against a harm spell you cast is drained 1.</p>",
+  "name": "Поглощение пустотой",
+  "html": "<p>Чистая энергия Пустоты высасывает сущность живых. Любое живое существо, критически провалившее спасбросок против сотворённого вами заклинания <i>Нанесение ран</i>, становится <i>Истощено 1</i>.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4673",
-  "source": "Player Core pg. 117",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 117"
  },
  "feat-4674": {
-  "name": "Zealous Rush",
-  "html": "<p>You bless yourself on the move. Stride up to 10 feet. If the spell took 2 or more actions, you can Stride up to your full Speed instead.</p>",
+  "name": "Ревностный порыв",
+  "html": "<p>Вы благословляете себя в движении. \"Переместитесь\" до 10 футов. Если заклинание потребовало 2 действия или больше, вместо этого вы можете <i>Переместиться</i> со скоростью, равной вашей полной Скорости.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You cast a divine spell that takes 1 action or more to cast and that affects only you or your equipment"
+   "Триггер": "Вы сотворяете сакральное заклинание требующее 1 действие или больше и действующее только на вас или ваше снаряжение"
   },
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4674",
-  "source": "Player Core pg. 118",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 118"
  },
  "feat-4675": {
-  "name": "Castigating Weapon",
-  "html": "<p>The force of your deity’s castigation strengthens your body so you can strike down the enemy and its allies. After you deal spirit damage due to Divine Castigation, your weapon or unarmed Strikes gain your holy or unholy trait and deal additional spirit damage until the end of your turn. The spirit damage is equal to the rank of harm or heal you dealt spirit damage with, and is in addition to any spirit damage the weapon already deals (such as from a holy rune).</p>",
-  "prereqText": "Divine Castigation",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4643\">Divine Castigation</a>",
+  "name": "Наказывающее оружие",
+  "html": "<p>Сила наказания вашего божества укрепляет ваше тело, чтобы вы могли сразить врага и его союзников. После того, как вы наносите духовный урон от <i>Божественное наказание</i>, ваше оружие или безоружные <i>Удары</i> приобретают признак святой или нечестивый и наносят дополнительный духовный урон до конца вашего следующего хода. Духовный урон равен рангу <em>нанесения ран</em> или <em>исцеления</em>, которым вы нанесли духовный урон до этого, и прибавляется к духовному урону, который уже наносит оружие (например от <i>Святая руна</i>).</p>",
+  "prereqText": "Божественное наказание",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4675",
-  "source": "Player Core pg. 118",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 118"
  },
  "feat-3637": {
-  "name": "Consecrate Spell",
-  "html": "<p>You infuse a spell with the power of your faith, consecrating it. If the next action you use is to Cast a Spell that targets a single <a href=\"https://2e.aonprd.com/Traits.aspx?ID=160\">undead</a>, you can expend a Focus Point, channeling the power of your focus spells into the primary spell. If you do, the spell you cast deals additional good or positive damage (your choice) equal to the level of your focus spells. As normal for additional damage, this additional damage is doubled if the spell cast requires an attack roll and the result of the attack roll is a critical hit, or if the spell cast requires a saving throw and the result of the saving throw is a critical failure.</p>",
-  "prereqText": "ability to cast focus spells, divine spells",
-  "prereqHtml": "ability to cast focus spells, <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=2\">divine</a> spells",
-  "fields": {
-   "Access": "Knights of Lastwall have access to this feat."
-  },
+  "name": "Освящённое заклинание",
+  "html": "<p>Вы наполняете заклинание силой своей веры, освящая его. Если следующим вашим действием будет <i>Сотворение заклинания</i>, целью которого является одно существо-нежить, вы можете потратить Очко Фокусировки, направив силу ваших заклинаний фокусировки в основное заклинание. При этом сотворённое заклинание наносит дополнительный духовный урон или урон жизненностью (на ваш выбор), равный рангу вашего заклинания фокусировки. Как обычно для дополнительного урона, этот дополнительный урон удваивается, если заклинание требует броска атаки и результат броска атаки — критическое попадание, или если заклинание требует спасброска и результат броска спасброска — критический провал.</p>",
+  "prereqText": "Сакральные заклинания; Умение сотворять заклинания фокусировки",
+  "prereqHtml": "",
+  "fields": {},
   "traits": [
    {
     "slug": "uncommon",
@@ -872,14 +881,13 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3637",
-  "source": "Knights of Lastwall pg. 84",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Knights of Lastwall pg. 84"
  },
  "feat-4676": {
-  "name": "Heroic Recovery",
-  "html": "<p>The restorative power of your healing invigorates the recipient. If the next action you use is to cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1554\"><i>heal</i></a> targeting a single living creature and the target regains Hit Points from the spell, the target also gains three bonuses until the end of its next turn: a +5-foot status bonus to its Speed, a +1 status bonus to attack rolls, and a +1 status bonus to damage rolls. In addition, if the target is prone, it can immediately Stand as a free action that doesn’t trigger reactions.</p>",
-  "prereqText": "healing font",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=5\">healing font</a>",
+  "name": "Героическое восстановление",
+  "html": "<p>Ваша восстанавливающая сила бодрит исцеленного. Если ваше следующее действие — сотворять <i>Исцеление</i> выбрав целью 1 живое существо и цель восстанавливает ОЗ от заклинания, она еще получает три бонуса до конца своего следующего хода: бонус состояния 5 футов к Скорости, бонус состояния +1 к броскам атаки, бонус состояния +1 к броскам урона. Кроме того, если цель лежит <i>Ничком</i>, она может немедленно <i>Встать</i> свободным действием, не провоцируя реакции.</p><p><i>Эффект: Героическое восстановление</i></p>",
+  "prereqText": "Исцеляющая божественная сила",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
@@ -892,17 +900,14 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4676",
-  "source": "Player Core pg. 118",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 118"
  },
  "feat-3639": {
   "name": "Священный свет",
-  "html": "<p>Вы вскидываете руки к небу и рьяно молитесь, окружая себя лучом святого света. Луч излучает яркий свет в 30-футовом взрыве с 100-футовой высотой сосредоточенном на вас, до начала вашего следующего хода. Нечестивые существа в области, должны преуспеть в спасброске Воли против вашего КС заклинаний или КС класса (в зависимости от того, что больше), или будут Ослеплены на 1 раунд.</p>",
-  "prereqText": "вы последователь доброго божества",
-  "prereqHtml": "you follow a good-aligned deity",
-  "fields": {
-   "Access": "Knights of Lastwall have access to this feat."
-  },
+  "html": "<p>Вы вскидываете руки к небу и рьяно молитесь, окружая себя лучом святого света. Луч излучает яркий свет в 30-футовом взрыве с 100-футовой высотой сосредоточенном на вас, до начала вашего следующего хода. Нечестивые существа в области, должны преуспеть в спасброске Воли против вашего КС заклинаний или КС класса (в зависимости от того, что больше), или будут <i>Ослеплены</i> на 1 раунд.</p>",
+  "prereqText": "Вы последователь доброго божества",
+  "prereqHtml": "",
+  "fields": {},
   "traits": [
    {
     "slug": "uncommon",
@@ -933,52 +938,48 @@
   "source": "Knights of Lastwall pg. 85"
  },
  "feat-292": {
-  "name": "Improved Command Undead",
-  "html": "<p>Undead creatures find it all but impossible to resist your commands. When you use Command Undead, if the undead succeeds at its save but doesn’t critically succeed, it is your minion for 1 round. If the undead fails its save, it is your minion for 10 minutes. If it critically fails, it is your minion for 24 hours.</p>",
-  "prereqText": "harmful font; Command Undead; evil alignment",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=5\">harmful font</a>; <a href=\"https://2e.aonprd.com/Feats.aspx?ID=277\">Command Undead</a>; evil alignment",
+  "name": "Улучшенное повелеванье нежитью",
+  "html": "<p>Существа-нежить находят почти невозможным сопротивляться вашим командам. При использовании <i>Повелевания нежитью</i>, если нежить успешно прошла спасбросок, но это не был критический успех, она становится вашим миньоном на 1 раунд. Если нежить проваливает спасбросок, то становится вашим миньоном на 10 минут. Если она критически проваливает, то становится вашим миньоном на 24 часа.</p>",
+  "prereqText": "Злое мировоззрение; Повелевать нежитью; Ранящая божественная сила",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=292",
-  "source": "Core Rulebook pg. 125",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Core Rulebook pg. 125"
  },
  "feat-4677": {
-  "name": "Replenishment of War",
-  "html": "<p>Striking out against your enemies draws praise and protection from your deity. When you damage a creature with a Strike using your deity’s favored weapon, you gain a number of temporary Hit Points equal to half your level, or equal to your level if the Strike was a critical hit. These temporary Hit Points last until the start of your next turn.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4685\">Shared Replenishment</a></p>",
-  "prereqText": "expert in your deity’s favored weapon",
-  "prereqHtml": "expert in your deity’s favored weapon",
+  "name": "Наполнение войной",
+  "html": "<p>Сражение с врагами дает похвалу и защиту от вашего божества. Когда вы наносите урон существу <i>Ударом</i> предпочитаемым оружием вашего божества, вы получаете временные ОЗ, равные половине вашего уровня, или равные вашему уровню, если это было критическим попаданием. Эти временные ОЗ длятся до начала вашего следующего хода.</p><p><i>Эффект: Наполнение войной</i></p>",
+  "prereqText": "Эксперт обращения с предпочитаемым оружием своего божества",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4677",
-  "source": "Player Core pg. 118",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 118"
  },
  "feat-4678": {
-  "name": "Shared Avoidance",
-  "html": "<p>You can project your premonitions of danger to your allies. When you use Premonition of Avoidance, allies within 20 feet of you who are rolling the same saving throw against the same hazard also gain a +2 circumstance bonus to their saving throws.</p>",
-  "prereqText": "Premonition of Avoidance",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4647\">Premonition of Avoidance</a>",
+  "name": "Общее предостережение",
+  "html": "<p>Вы можете проецировать свои предчувствия опасности на ваших союзников. Когда вы используете <i>Предотвращающее предостережение</i>, союзники в радиусе 20 футов от вас, которые бросают тот же спасбросок против той же опасности, также получают бонус обстоятельства +2 к своему спасброску.</p><p><i>Эффект: Общее предостережение</i></p>",
+  "prereqText": "Предотвращающее предостережение",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4678",
-  "source": "Player Core pg. 118",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 118"
  },
  "feat-4679": {
-  "name": "Shield of Faith",
-  "html": "<p>Residual energy from your domain spells bolsters your defenses. When you spend a Focus Point to cast a domain spell, you gain a +1 status bonus to your AC until the start of your next turn.</p>",
-  "prereqText": "Domain Initiate",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4644\">Domain Initiate</a>",
+  "name": "Щит веры",
+  "html": "<p>Остаточная энергия ваших доменных заклинаний укрепляет вашу защиту. Когда вы тратите Очко Фокусировки, чтобы сотворять доменное заклинание, вы до начала своего следующего хода получаете бонус состояния +1 к КБ.</p><p><i>Эффект: Щит веры</i></p>",
+  "prereqText": "Посвящение домена",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4679",
-  "source": "Player Core pg. 118",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 118"
  },
  "feat-1705": {
-  "name": "Through Spell",
-  "html": "<p>Spells you cast can transform briefly into vital essence, traveling harmlessly through living and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=160\">undead</a> creatures between you and your target, blocked only by solid objects. If the next action you use is to Cast a Spell that requires a spell attack roll, your targets don't benefit from cover provided by living or undead creatures.</p>",
+  "name": "Сквозное заклинание",
+  "html": "<p>Заклинания, которые вы произносите, могут ненадолго трансформироваться в жизненную сущность, безвредно перемещаясь между вами и вашей целью сквозь живых существ и нежить, блокируясь только твердыми объектами. Если вашим следующим действием будет <i>Сотворение заклинания</i>, которое требует совершить бросок атаки заклинанием, то ваши цели не получают преимуществ от <i>Укрытия</i> предоставляемого живыми или неживыми существами.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -993,12 +994,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=1705",
-  "source": "Advanced Player's Guide pg. 122",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Advanced Player's Guide pg. 122"
  },
  "feat-4680": {
-  "name": "Defensive Recovery",
-  "html": "<p>Your faith provides temporary protection in addition to healing. If the next action you use is to cast harm or heal on a single target and the target regains Hit Points from the spell, it also gains a +2 status bonus to AC and saving throws for 1 round.</p>",
+  "name": "Защитное восстановление",
+  "html": "<p>В дополнение к исцелению, ваша вера дает временную защиту. Если ваше следующее действие — сотворять <i>Нанесение ран</i> или <i>Исцеление</i> выбрав целью 1 существо и цель восстанавливает ОЗ от заклинания, она еще получает бонус состояния +2 к КБ и спасброскам на 1 раунд.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -1013,34 +1013,31 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4680",
-  "source": "Player Core pg. 119",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 119"
  },
  "feat-4681": {
-  "name": "Domain Focus",
-  "html": "<p>Your devotion to your deity’s domains grows greater, and so does the power granted to you. Whenever you Refocus, completely refill your focus pool.</p>",
-  "prereqText": "",
+  "name": "Сосредоточение домена",
+  "html": "<p>Возрастает ваша преданность доменам божества, как и сила, дарованная вам. Каждый раз, когда вы <i>Фокусируетесь</i>, вы полностью восстанавливаете Запас Фокусировки.</p>",
+  "prereqText": "Хотя бы одно заклинание домена",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4681",
-  "source": "Player Core pg. 119",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 119"
  },
  "feat-4682": {
-  "name": "Emblazon Antimagic",
-  "html": "<p>Your deity’s symbol protects against offensive magic. When you Emblazon an Armament, you can choose from the following effects instead of the effects listed in that feat. These effects have the same restrictions as the base options.</p><p><ul><li><b>Shield</b> When the wielder has the shield raised, they gain the shield’s circumstance bonus to saving throws against magic, and they can use Shield Block against damage from their enemies’ spells.</li><li><b>Weapon</b> When the weapon’s wielder critically hits with the weapon, they can attempt to counteract a spell on their target, using half their level, rounded up, as the counteract rank. After the attempt, the emblazoned symbol immediately disappears.</li></ul></p>",
-  "prereqText": "Emblazon Armament",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4649\">Emblazon Armament</a>",
+  "name": "Символ антимагии",
+  "html": "<p>Символ вашего божества защищает от атакующей магии. Когда вы используете <i>Символ на вооружении</i>, то можете выбрать из следующих эффектов, вместо обычных эффектов способности. Эти эффекты имеют те же ограничения что и базовые варианты.</p><ul><li><strong>Щит:</strong> Когда владеющий щитом поднимает его, то получает бонус обстоятельства щита к спасброскам против магии и может использовать <i>Блок щитом</i> против урона от заклинаний врагов.</li><li><strong>Оружие:</strong> Когда владеющий оружием критически попадает им, то может попытаться <i>Противодействовать</i> заклинанию на цели, используя в качестве ранга противодействия половину своего уровня, округленную до большего целого. Если он это делает, то вытравленный символ божества мгновенно пропадает.</li></ul><p><i>Эффект: Символ антимагии</i></p>",
+  "prereqText": "Символ на вооружении",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4682",
-  "source": "Player Core pg. 119",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 119"
  },
  "feat-4683": {
-  "name": "Fortunate Relief",
-  "html": "<p>Your god favors your attempts to remove afflictions and conditions. When you cast a healing spell that attempts to <a href=\"https://2e.aonprd.com/Rules.aspx?ID=371\">counteract</a> an effect, you can roll the counteract check twice and take the higher value.</p>",
+  "name": "Счастливое облегчение",
+  "html": "<p>Ваш бог благоволит вашим попыткам убрать недуги и состояния. Когда вы сотворяете исцеляющее заклинание, пытающееся <i>Противодействовать</i> эффекту, вы можете бросить проверку противодействия дважды и взять высший результат.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -1051,8 +1048,7 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4683",
-  "source": "Player Core pg. 119",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 119"
  },
  "feat-3640": {
   "name": "Чудесное вмешательство",
@@ -1060,7 +1056,7 @@
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Триггер": "Находящийся рядом бес или нежить начинают использовать реакцию."
+   "Триггер": "Находящийся рядом бес или нежить начинают использовать реакцию"
   },
   "traits": [
    {
@@ -1077,8 +1073,8 @@
  },
  "feat-3484": {
   "name": "Облик некроманта",
-  "html": "<p>Некромантическая энергия демонстрирует вашу власть над нежитью, создавая образ, вызывающий у них страх и уважение. Существа-<u>нежить</u> могут мгновенно почувствовать ваш <i>«Облик некроманта»</i> и склонны действовать соответственно. Если вы совершаете враждебное действие против существа-<u>нежити</u>, оно становится навсегда иммунным к вашему <i>«Облику некроманта»</i>, и действие вашего <i>«Облика некроманта»</i> заканчивается. Вы можете потратить 10 минут, чтобы восстановить свой <i>«Облик некроманта»</i>, но любые существа, ставшие навсегда иммунными, остаются таковыми.</p><p>Каждый раз, когда вас атакует существо-нежить на 2 или более уровней ниже вас, оно должно совершить спасбросок <i>Воли</i> против вашего КС заклинаний. Если на вас еще действует <i>Убежище</i> или аналогичный эффект, то на атакующего подействует только 1 из них (вы выбираете, какой).</p><hr><p><b>Критический успех:</b> Существо навсегда иммунно к вашему <i>«Облику некроманта»</i>.</p><p><b>Успех:</b> Существо может совершить свою атаку и любые другие атаки по вам в этом ходу.</p><p><b>Провал:</b> Существо не может атаковать вас и впустую тратит свое действие. Оно не может пытаться наносить вам дальнейшие атаки в этом ходу.</p><p><b>Критический провал:</b> Существо впустую расходует это действие и не может атаковать вас пока действует ваш <i>«Облик некроманта»</i>.</p><p><b>Особенность:</b> Эта способность обладает признаком, соответствующим вашему магическому обучаю.</p>",
-  "prereqText": "жрец с наносящей раны божественной силой, оракул костей или волшебник-некромант; умение создавать или контролировать нежить",
+  "html": "<p>Некромантическая энергия демонстрирует вашу власть над нежитью, создавая образ, вызывающий у них страх и уважение. Существа-нежить могут мгновенно почувствовать ваш <em>\"Облик некроманта\"</em> и склонны действовать соответственно. Если вы совершаете враждебное действие против существа-нежити, оно становится навсегда иммунным к вашему <em>\"Облику некроманта\"</em>, и действие вашего <em>\"Облика некроманта\"</em> заканчивается. Вы можете потратить 10 минут, чтобы восстановить свой <em>\"Облик некроманта\"</em>, но любые существа, ставшие навсегда иммунными, остаются таковыми.</p><p>Каждый раз, когда вас атакует существо-нежить на 2 или более уровней ниже вас, оно должно совершить спасбросок Воли против вашего КС заклинаний. Если на вас еще действует <i>Убежище</i> или аналогичный эффект, то на атакующего подействует только 1 из них (вы выбираете, какой).</p><hr><p><strong>Критический успех:</strong> Существо навсегда иммунно к вашему <em>\"Облику некроманта\"</em>.</p><p><strong>Успех:</strong> Существо может совершить свою атаку и любые другие атаки по вам в этом ходу.</p><p><strong>Провал:</strong> Существо не может атаковать вас и впустую тратит свое действие. Оно не может пытаться наносить вам дальнейшие атаки в этом ходу.</p><p><strong>Критический провал:</strong> Существо впустую расходует это действие и не может атаковать вас пока действует ваш <em>\"Облик некроманта\"</em>.</p><p><strong>Особенность:</strong> Эта способность обладает признаком, соответствующим вашему магическому обучаю.</p>",
+  "prereqText": "Жрец с наносящей раны божественной силой, оракул костей или волшебник-некромант; Умение создавать или контролировать нежить",
   "prereqHtml": "",
   "fields": {},
   "traits": [
@@ -1089,18 +1085,26 @@
    {
     "slug": "necromancy",
     "name": "Некромантия"
+   },
+   {
+    "slug": "oracle",
+    "name": "Оракул"
+   },
+   {
+    "slug": "wizard",
+    "name": "Wizard"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3484",
   "source": "Book of the Dead pg. 33"
  },
  "feat-4684": {
-  "name": "Sapping Symbol",
-  "html": "<p>Your religious symbol glows with sacred energy, turning the attacker’s strength to weakness. Attempt a Religion check against the triggering creature’s Will DC. Regardless of the result, the creature is temporarily immune for 1 minute.</p><p><b>Critical Success</b> The creature is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=13\">enfeebled 2</a> until it spends at least 1 action moving away from you.</p><p><b>Success</b> As critical success, but enfeebled 1.</p>",
-  "prereqText": "Raise Symbol",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4658\">Raise Symbol</a>",
+  "name": "Истощающий символ",
+  "html": "<p>Ваш религиозный символ светится священной энергией, превращая силу атакующего в слабость. Совершите проверку Религии против КС Воли спровоцировавшего существа. Независимо от результата, существо временно иммунно к <em>\"Истощающему символу\"</em> на 1 минуту.</p><hr><p><strong>Критический успех:</strong> Существо <i>Ослаблено 2</i> пока не потратит хотя бы 1 действие, чтобы отойти от вас.</p><p><strong>Успех:</strong> Как критический успех, но <i>Ослаблено 1</i>.</p>",
+  "prereqText": "Поднять символ",
+  "prereqHtml": "",
   "fields": {
-   "Trigger": "While you have your symbol raised, you are about to take damage from a melee attack"
+   "Триггер": "Пока ваш символ поднят, вы вот-вот получите урон от атаки ближнего боя"
   },
   "traits": [
    {
@@ -1109,47 +1113,43 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4684",
-  "source": "Player Core pg. 119",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 119"
  },
  "feat-4685": {
-  "name": "Shared Replenishment",
-  "html": "<p>When your deity blesses your warlike acts, you can extend that favor to your allies. You can grant the temporary Hit Points from Replenishment of War to an ally within 10 feet instead of gaining them yourself. You can grant these temporary Hit Points to a different ally each time, meaning you might be able to grant them to multiple creatures in a single turn.</p>",
-  "prereqText": "Replenishment of War",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4677\">Replenishment of War</a>",
+  "name": "Совместное наполнение",
+  "html": "<p>Когда ваше божество благословляет ваши воинственные действия, вы можете поделиться этой милостью со своими союзниками. Вы можете передать временные ОЗ, полученные от <i>Наполнения войной</i> своему союзнику, находящемуся в радиусе 10 футов, вместо того, чтобы получать их самому. Вы можете каждый раз давать эти временные ОЗ другому союзнику, таким образом вы можете дать их нескольким существам за один ход.</p>",
+  "prereqText": "Наполнение войной",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4685",
-  "source": "Player Core pg. 119",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 119"
  },
  "feat-4686": {
-  "name": "Channeling Block",
-  "html": "<p>You pour divine energy into a desperate block. When you Shield Block, you can expend a harm or heal spell. Roll 1d8 for each rank of the spell, and increase the shield’s Hardness by the total for this block.</p>",
-  "prereqText": "Shield Block",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=5212\">Shield Block</a>",
+  "name": "Направленный блок",
+  "html": "<p>Вы вливаете божественную энергию в отчаянный блок. Когда вы <i>Блокируете щитом</i>, вы можете потратить заклинание <i>Нанесение ран</i> или <i>Исцеление</i>. Бросьте 1d8 за каждый ранг заклинания и увеличьте Твёрдость щита для этого блокирования на выпавший результат.</p>",
+  "prereqText": "Блок щитом",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4686",
-  "source": "Player Core pg. 119",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 119"
  },
  "feat-4687": {
-  "name": "Deity's Protection",
-  "html": "<p>When you call upon your deity’s power to fulfill the promise of their domain, you gain divine protection. After you cast a domain spell, you gain resistance to all damage until the start of your next turn. The amount of resistance is equal to the rank of the domain spell you cast.</p>",
-  "prereqText": "Advanced Domain",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4666\">Advanced Domain</a>",
+  "name": "Защита божества",
+  "html": "<p>Когда вы взываете к силе своего божества, чтобы исполнить волю его домена, то получаете божественную защиту. После сотворения вами доменного заклинания, до начала вашего следующего хода, вы получаете сопротивление всему урону. Величина сопротивления равна рангу сотворенного доменного заклинания.</p><p><i>Эффект: Защита божества</i></p>",
+  "prereqText": "Совершенствование в домене",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4687",
-  "source": "Player Core pg. 119",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 119"
  },
  "feat-4688": {
-  "name": "Ebb and Flow",
-  "html": "<p>You can pull forth both vitality and the void simultaneously to harm your enemies and heal your allies. If your next action is to cast a 1-action or 2-action heal or harm spell, choose one creature in range that would be harmed by the spell, and choose another creature within range that would be healed by the spell. Your heal or harm targets both creatures.</p>",
-  "prereqText": "Versatile Font",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4653\">Versatile Font</a>",
+  "name": "Прилив и отлив",
+  "html": "<p>Вы можете одновременно извлекать как жизненность, так и пустоту, чтобы ранить ваших врагов и исцелять союзников. Если ваше следующее действие — сотворять версию <i>Исцеление</i> или <i>Нанесение ран</i> за 1 или 2 действия (<span class=\"action-icon\">1</span> или <span class=\"action-icon\">2</span>), выберите в радиусе дистанции 1 существо, которое получит от заклинания урон и другое существо, которое исцелится от заклинания. Ваше заклинание <em>исцеление</em> или <em>нанесение ран</em> целится в обоих существ.</p>",
+  "prereqText": "Разносторонняя сила",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
@@ -1162,39 +1162,36 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4688",
-  "source": "Player Core pg. 119",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 119"
  },
  "feat-4689": {
-  "name": "Fast Channel",
-  "html": "<p>Divine power is always at your fingertips, swiftly responding to your call. When you cast harm or heal by spending 2 actions, you can get the effects of the 3-action version instead of the 2-action version.</p><p>You can do this with harm if you have harmful font or heal if you have healing font (or both if you have Versatile Font).</p>",
-  "prereqText": "harmful font or healing font",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=5\">harmful font or healing font</a>",
+  "name": "Быстрая энергия",
+  "html": "<p>Божественная сила всегда рядом с вами и быстро откликается на зов. Когда вы сотворяете <i>Нанесение ран</i> или <i>Исцеление</i> тратя 2 действия (<span class=\"action-icon\">2</span>), вы можете получить эффекты версии за 3 действия.</p><p>Вы можете делать это с <em>нанесением ран</em>, если у вас есть ранящая божественная сила или с <em>исцелением</em>, если у вас есть исцеляющая божественная сила (или с обоими, если у вас есть <i>Разносторонняя сила</i>).</p>",
+  "prereqText": "Исцеляющая или ранящая божественная сила",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4689",
-  "source": "Player Core pg. 119",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 119"
  },
  "feat-4690": {
-  "name": "Lasting Armament",
-  "html": "<p>When you sanctify a weapon, it remains sanctified for an extended period. The duration of Sanctify Armament is increased to 1 hour, but it still ends if you use Sanctify Armament on another weapon.</p>",
-  "prereqText": "Sanctify Armament",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4671\">Sanctify Armament</a>",
+  "name": "Долговечное вооружение",
+  "html": "<p>Когда вы освящаете оружие, оно остается освященным в течение длительного времени. Продолжительность <i>Освятить вооружение</i> увеличивается до 1 часа, но оно все равно заканчивается, если вы используете \"Освящение вооружения\" на другом оружии.</p>",
+  "prereqText": "Освятить вооружение",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4690",
-  "source": "Player Core pg. 119",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 119"
  },
  "feat-4691": {
-  "name": "Premonition of Clarity",
-  "html": "<p>Your deity sends you a vision of faith to steel you against mental attacks. Reroll the triggering saving throw with a +2 circumstance bonus. You must use the second result, even if it’s worse.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4703\">Shared Clarity</a></p>",
+  "name": "Предчувствие ясности",
+  "html": "<p>Ваше божество отправляет вам видение судьбы, чтобы закалить вас против ментальных атак. Перебросьте спровоцировавший спасбросок с бонусом обстоятельства +2. Вы должны использовать второй результат, даже если он хуже.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You fail a saving throw against a mental effect",
-   "Frequency": "once per hour"
+   "Частота": "Раз в час",
+   "Триггер": "Вы проваливаете спасбросок против ментального эффекта"
   },
   "traits": [
    {
@@ -1203,17 +1200,15 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4691",
-  "source": "Player Core pg. 120",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 120"
  },
  "feat-3643": {
-  "name": "Purifying Breeze",
-  "html": "<p>You transfer the divine essence of your magic to the air around you, cleansing it of toxins. Attempt a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=371\">counteract</a> check against each airborne <a href=\"https://2e.aonprd.com/Traits.aspx?ID=46\">disease</a> or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=126\">poison</a> effect in a 15-foot radius around you. Regardless of your success or failure, until the beginning of your next turn, all creatures in the purified area gain a +1 status bonus to Fortitude saving throws.</p>",
-  "prereqText": "divine spells",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=2\">divine</a> spells",
+  "name": "Очищающий бриз",
+  "html": "<p>Вы наделяете божественной природой своей магии окружающий вас воздух, очищая его от токсинов. Совершите проверку <i>Противодействия</i> каждому эффекту болезни или яда, передающихся по воздуху, в 15-футовой эманации вокруг вас. Независимо от успеха или провала, до начала вашего следующего хода все существа, находящиеся в очищенной области, получают бонус состояния +1 к спасброскам Стойкости.</p><p><i>Эффект: Очищающий бриз</i></p>",
+  "prereqText": "Сакральные заклинания",
+  "prereqHtml": "",
   "fields": {
-   "Requirements": "Your most recent action was to cast a non-cantrip spell with the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=89\">healing</a> trait.",
-   "Access": "Knights of Lastwall have access to this feat."
+   "Требования": "Вашим последним действием было сотворение заклинания с признаком исцеление, не являющегося чарами"
   },
   "traits": [
    {
@@ -1230,16 +1225,15 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3643",
-  "source": "Knights of Lastwall pg. 85",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Knights of Lastwall pg. 85"
  },
  "feat-3485": {
   "name": "Замогильное очищение",
-  "html": "<p>Вы в мгновение ока перерабатываете энергию пустоты, протекающую через ваших миньонов. Мгновенно уничтожьте 1 <u>миньона</u>-<u>нежить</u> в радиусе 60 футов, который постоянно находится под вашим контролем. Если ваше следующее действие — сотворение заклинания некромантии из слота заклинания, то вы не тратите этот слот. Уровень этого заклинания должен быть хотя бы в 2 раза ниже уровня уничтоженного миньона, и заклинание не может иметь продолжительности.</p><p><b>Особенность:</b> Эта способность обладает признаком, соответствующим вашему магическому обучаю.</p>",
-  "prereqText": "жрец с наносящей раны божественной силой, оракул костей или волшебник-некромант; умение навсегда создавать или контролировать нежить",
+  "html": "<p>Вы в мгновение ока перерабатываете энергию пустоты, протекающую через ваших миньонов. Мгновенно уничтожьте 1 миньона-нежить в радиусе 60 футов, который постоянно находится под вашим контролем. Если ваше следующее действие — сотворение заклинания <s>`некромантии`</s> из слота заклинания, то вы не тратите этот слот. Уровень этого заклинания должен быть хотя бы в 2 раза ниже уровня уничтоженного миньона, и заклинание не может иметь продолжительности.</p><p><strong>Особенность:</strong> Эта способность обладает признаком, соответствующим вашему магическому обучаю.</p>",
+  "prereqText": "Жрец с наносящей раны божественной силой, оракул костей или волшебник-некромант; Умение навсегда создавать или контролировать нежить",
   "prereqHtml": "",
   "fields": {
-   "Требования": "У вас есть хотя бы 1 <u>миньон</u>-<u>нежить</u> которого вы постоянно контролируете"
+   "Требования": "У вас есть хотя бы 1 миньон-нежить которого вы постоянно контролируете"
   },
   "traits": [
    {
@@ -1257,67 +1251,71 @@
    {
     "slug": "necromancy",
     "name": "Некромантия"
+   },
+   {
+    "slug": "oracle",
+    "name": "Оракул"
+   },
+   {
+    "slug": "wizard",
+    "name": "Wizard"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=3485",
   "source": "Book of the Dead pg. 33"
  },
  "feat-4692": {
-  "name": "Swift Banishment",
-  "html": "<p>The force of your blow sends your victim back to its home plane. You expend a <a href=\"https://2e.aonprd.com/Spells.aspx?ID=19\"><i>banishment</i></a> spell you have prepared, affecting the creature you critically hit without needing to cast the spell. The creature can attempt to resist the spell as normal.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4700\">Improved Swift Banishment</a></p>",
+  "name": "Быстрое изгнание",
+  "html": "<p>Сила вашего удара отправляет жертву обратно на её родной план бытия. Вы тратите подготовленное заклинание <em>изгнание</em>, воздействуя на существо по которому вы критически попали, без необходимости сотворять это заклинание. Существо, как обычно может попытаться сопротивляться заклинанию.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You have a banishment spell prepared",
-   "Trigger": "You critically hit a creature that is not on its home plane"
+   "Триггер": "Вы критически попали по существу, которое не на своем домашнем плане",
+   "Требования": "У вас есть подготовленное заклинание <i>Изгнание</i>"
   },
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4692",
-  "source": "Player Core pg. 120",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 120"
  },
  "feat-4693": {
-  "name": "Eternal Bane",
-  "html": "<p>Your life has made you a nexus for your deity’s vile power. You’re continuously surrounded by a bane spell, with a spell rank equal to half your level (rounded up). The radius is 15 feet, and you can’t increase it. You can Dismiss the spell; if you do, it returns automatically after 1 minute.</p>",
-  "prereqText": "unholy",
-  "prereqHtml": "unholy",
+  "name": "Вечное проклятие",
+  "html": "<p>Ваша жизнь сделала вас связующим звеном мерзкой силы вашего божества. Вы постоянно окружены заклинанием <i>Проклятие</i> ранга равного половине вашего уровня (округленного до большего целого). Радиус 15 футов, и вы не можете увеличить его. Вы можете <i>Развеять</i> это заклинание; если вы это делаете, оно автоматически возвращается через 1 минуту.</p>",
+  "prereqText": "Нечестивый",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4693",
-  "source": "Player Core pg. 120",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 120"
  },
  "feat-4694": {
-  "name": "Eternal Blessing",
-  "html": "<p>Your deeds have brought your deity’s grace to you for all of eternity. You’re continuously surrounded by a bless spell, with a spell rank equal to half your level (rounded up). The radius is 15 feet, and you can’t increase it. You can Dismiss the spell; if you do, it returns automatically after 1 minute.</p>",
-  "prereqText": "holy",
-  "prereqHtml": "holy",
+  "name": "Вечное благословение",
+  "html": "<p>Ваши поступки навечно принесли благодать вашего божества. Вы постоянно окружены заклинанием <i>Благословение</i> ранга равного половине вашего уровня (округленного до большего целого). Радиус 15 футов, и вы не можете увеличить его. Вы можете <i>Развеять</i> это заклинание; если вы это делаете, оно автоматически возвращается через 1 минуту.</p>",
+  "prereqText": "Святой",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4694",
-  "source": "Player Core pg. 120",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 120"
  },
  "feat-4695": {
-  "name": "Rebounding Smite",
-  "html": "<p>The energy from your smite persists for a moment, allowing you to pass it to a new target. Cast the 1-action version of the harm or heal spell you expended, targeting a creature other than the target of your Strike.</p>",
-  "prereqText": "Channel Smite",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4655\">Channel Smite</a>",
+  "name": "Отскакивающее сокрушение",
+  "html": "<p>Энергия от вашего сокрушения сохраняется на мгновение, позволяя вам передать её новой цели. Сотворите версию за 1 действие заклинания <i>Исцеление</i> или <i>Нанесение ран</i>, которое вы потратили, нацелив его на существо, отличное от цели вашего \"Удара\".</p>",
+  "prereqText": "Сокрушающая энергия",
+  "prereqHtml": "",
   "fields": {
-   "Trigger": "You miss with your Strike during Channel Smite"
+   "Триггер": "Вы промахиваетесь своим \"Ударом\" во время <i>Сокрушающая энергия</i>"
   },
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4695",
-  "source": "Player Core pg. 120",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 120"
  },
  "feat-4696": {
-  "name": "Remediate",
-  "html": "<p>If your next action is to use your divine font to cast a 3-action heal or harm spell, you can harness the residual energy to counterbalance opposing forces. In addition to its normal effects, you use your heal or harm spell to attempt to counteract one divine effect in the spell’s area.</p>",
+  "name": "Устранение",
+  "html": "<p>Если ваше следующее действие — использовать свою <i>Божественная сила</i>, чтобы сотворять версию заклинания <i>Исцеление</i> или <i>Нанесение ран</i> за 3 действия (<span class=\"action-icon\">3</span>) для нанесения урона существам, то вы можете взять остаточную энергию, для уравновешивания противоположных сил. Вы используете ваше заклинание <em>исцеление</em> или <em>нанесение ран</em>, чтобы попытаться <i>Противодействовать</i> одному сакральному эффекту в области заклинания.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Frequency": "once per hour"
+   "Частота": "Раз в час"
   },
   "traits": [
    {
@@ -1330,36 +1328,33 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4696",
-  "source": "Player Core pg. 120",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 120"
  },
  "feat-4697": {
-  "name": "Resurrectionist",
-  "html": "<p>You can cause a creature you bring back from the brink of death to thrive and continue healing. When you restore Hit Points to a dying creature or bring a dead creature back to life and restore Hit Points to it, you grant that creature fast healing 5 for 1 minute. This fast healing ends if the creature is knocked unconscious.</p>",
+  "name": "Воскреситель",
+  "html": "<p>Вы можете заставить существо, возвращенное с грани смерти, жить и продолжать исцеляться. Когда вы восстанавливаете ОЗ существу с состоянием <i>При смерти</i> или возвращаете мертвое существо к жизни и восстанавливаете ему ОЗ, то на 1 минуту даете такому существу быстрое исцеление 5. Это быстрое исцеление заканчивается, если существо <i>Теряет сознание</i>.</p><p><i>Эффект: Воскреситель</i></p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4697",
-  "source": "Player Core pg. 121",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 121"
  },
  "feat-4698": {
-  "name": "Divine Apex",
-  "html": "<p>You can pour divine power into an item, letting the wearer exceed their limits. When you complete your daily preparations, you can touch one worn magical item that doesn't have the apex trait. It gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=532\">apex</a> trait until your next preparations, and you choose one of your deity's <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2071\">divine attributes</a>. The item increases that attribute modifier by 1 or to +4, whichever is higher. A character can benefit from only one apex item at a time, as normal.</p>",
+  "name": "Божественная вершина",
+  "html": "<p>Вы можете влить божественную силу в предмет, позволяя владельцу предмета выйти за пределы своих возможностей. Когда вы завершаете ежедневную подготовку, вы можете коснуться одного носимого магического предмета, не имеющего признака наивысший. Он приобретает признак наивысший до следующих ежедневных приготовлений и вы выбираете один из божественных атрибутов вашего божества. Предмет увеличивает модификатор этого атрибута на 1 или до +4, в зависимости от того, что больше. Персонаж может одновременно использовать только один наивысший предмет, как обычно.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4698",
-  "source": "Player Core pg. 121",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 121"
  },
  "feat-4699": {
-  "name": "Echoing Channel",
-  "html": "<p>When you pull forth vitality or void energy, you also create a smaller pocket of that energy. If the next action you use is to cast a 2-action harm or heal to heal or damage a single creature, choose one additional creature in range. Target that creature with a 1-action version of the same spell. This spell is the same rank as the 2-action harm or heal you cast and doesn’t cost another spell slot.</p><p><b>Special</b> When taken by an <a href=\"https://2e.aonprd.com/Classes.aspx?ID=64\">animist</a>, this feat has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=837\">apparition</a> trait.</p>",
-  "prereqText": "[Animist] Embodiment Of The Balance",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=64\">[Animist</a>] <a href=\"https://2e.aonprd.com/Feats.aspx?ID=7124\">Embodiment Of The Balance</a>",
+  "name": "Перекликающаяся энергия",
+  "html": "<p><strong>Анимист:</strong> Когда вы проводите энергии жизни и смерти, ваше явление поглощает и усиливает духовную энергию, перенося её на ближайшего союзника.</p><p><strong>Жрец:</strong> Когда вы выпускаете энергию пустоты или жизненности, вы также создаёте небольшой карман этой энергии.</p><hr><p>Если вашим следующим действием будет сотворение <i>Исцеление</i> или <i>Нанесение ран</i>, тратя 2 действия (<span class=\"action-icon\">2</span>), чтобы исцелить или нанести урон 1 существу, выберите 1 дополнительное существо в радиусе дистанции заклинания. Это существо становится целью такого же заклинания, но версией за 1 действие (<span class=\"action-icon\">1</span>). Это заклинание такого же ранга, как и заклинание <em>исцеления</em> или <em>нанесения ран</em> за 2 действия, и не тратит другой слот заклинания.</p>",
+  "prereqText": "Воплощение равновесия или Жрец",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
@@ -1376,85 +1371,78 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4699",
-  "source": "Player Core pg. 121",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 121"
  },
  "feat-4700": {
-  "name": "Improved Swift Banishment",
-  "html": "<p>You easily banish creatures with your weapon. You can use Swift Banishment as long as you have a spell slot of 5th rank or higher remaining, even if you don’t have banishment prepared. You must sacrifice a prepared spell of 5th rank or higher, and the banishment effect you create is heightened to the rank of that spell. The target takes a –2 circumstance penalty to its save as though you’d paid the extra cost for banishment.</p>",
-  "prereqText": "Swift Banishment",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4692\">Swift Banishment</a>",
+  "name": "Улучшенное быстрое изгнание",
+  "html": "<p>Вы с легкостью изгоняете существо при помощи оружия. Вы можете использовать <i>Быстрое изгнание</i> пока у вас есть доступный слот заклинания 5-го ранга или выше, даже если у вас нет подготовленного заклинания <i>Изгнание</i>. Вы должны пожертвовать подготовленное заклинание 5-го ранга или выше, и создаваемый эффект <em>изгнания</em> усиливается до ранга этого заклинания. Цель получает штраф обстоятельства −2 к спасброску, как если бы вы заплатили дополнительную стоимость за <em>изгнание</em>.</p>",
+  "prereqText": "Быстрое изгнание",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4700",
-  "source": "Player Core pg. 121",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 121"
  },
  "feat-4701": {
-  "name": "Inviolable",
-  "html": "<p>Your deity punishes creatures that harm you. Creatures that hit you with an attack take 3d6 spirit damage every time they do. If you have the holy or unholy trait, you can apply it to this damage.</p>",
+  "name": "Неприкосновенный",
+  "html": "<p>Ваше божество наказывает существ, причиняющих вам вред. Существа, поражающие вас атакой, получают 3d6 духовного урона каждый раз, когда они это делают. Если у вас есть признак святой или нечестивый, вы можете применить его к этому урону.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4701",
-  "source": "Player Core pg. 121",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 121"
  },
  "feat-4702": {
-  "name": "Miraculous Possibility",
-  "html": "<p>Your deity empowers you to perform minor miracles, allowing you to readily adapt to the fluctuating needs of your duties. Once during your daily preparations, you can use a spell slot to hold sheer divine potential, rather than using it to prepare a spell. You can use this spell slot to cast any spell you know from the divine spell list that’s at least 2 ranks lower than the slot you designate. The spell acts in all ways as a spell of 2 ranks lower. You don’t have any particular spell prepared in that slot until you cast it.</p>",
+  "name": "Чудесная возможность",
+  "html": "<p>Ваше божество наделяет вас способностью совершать небольшие чудеса, позволяя легко приспосабливаться к изменяющимся потребностям ваших обязанностей. Один раз в течение ваших ежедневных приготовлений вы можете использовать слот заклинания, чтобы удерживать чистый божественный потенциал, а не использовать его для подготовки заклинания. Вы можете использовать этот слот, чтобы сотворить любое известное вам заклинание из сакрального списка, которое как минимум на 2 ранга ниже выбранного слота. Заклинание работает так же, как если бы оно было на 2 ранга ниже. Вам не надо подготавливать в этом слоте никакое конкретное заклинание, пока вы не будете его колдовать.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4702",
-  "source": "Player Core pg. 121",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 121"
  },
  "feat-4703": {
-  "name": "Shared Clarity",
-  "html": "<p>You can project your premonitions of clarity to your allies. When you use Premonition of Clarity, allies within 15 feet of you who failed the same saving throw against the same mental effect can also spend their reactions to reroll the failed saving throw with a +2 circumstance bonus.</p>",
-  "prereqText": "Premonition of Clarity",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4691\">Premonition of Clarity</a>",
+  "name": "Общая ясность",
+  "html": "<p>Вы можете проецировать ваше предчувствие ясности на своих союзников. Когда вы используете <i>Предчувствие ясности</i>, союзники в радиусе 15 футов от вас, которые провалили тот же спасбросок против того же ментального эффекта, тоже могут потратить свою реакцию, чтобы перебросить провалившийся спасбросок с бонусом обстоятельства +2.</p><p><i>Эффект: Общая ясность</i></p>",
+  "prereqText": "Предчувствие ясности",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4703",
-  "source": "Player Core pg. 121",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 121"
  },
  "feat-4704": {
-  "name": "Avatar's Audience",
-  "html": "<p>Your extensive service affords you certain divine privileges. First, any creature you encounter knows instinctively that you speak for your deity. Second, if you conduct the commune ritual to contact your deity, you don’t have to pay any cost, and you automatically get a critical success. Third, once per day, you can cast interplanar teleport as a divine innate spell, but only to travel to the realm of your deity. When you cast it this way, its casting time is 1 minute, your religious symbol is a sufficient planar key for this spell, and you appear exactly where you want to be. If you’re in your deity’s realm due to this spell, you can return to the point you left when you cast it by spending a single action, which has the concentrate and divine traits.</p>",
+  "name": "Аудиенция аватара",
+  "html": "<p>Ваше значительное служение сделало вас низшим вестником вашего божества, что дает вам определенные привилегии. Во-первых, любое существо, с которым вы сталкиваетесь, инстинктивно знает, что вы говорите от имени своего божества. Во-вторых, если вы проводите ритуал <i>Причащение</i> чтобы связаться со своим божеством, вам не нужно платить стоимость, и вы автоматически получаете критический успех. В-третьих, раз в день вы можете сотворять <i>Межпланарный телепорт</i> как врождённое сакральное заклинание, но только для путешествия в царство вашего божества. Когда вы сотворяете его подобным образом, время использования равно 1 минуте, ваш религиозный символ является достаточным камертоном для этого заклинания, и вы появляетесь именно там, где хотите быть. Если вы в царстве своего божества благодаря этому заклинанию, то можете вернуться в место которое вы покинули когда сотворяли его, потратив одиночное действие (<span class=\"action-icon\">1</span>), которое имеет признаки сакральный и концентрация.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4704",
-  "source": "Player Core pg. 121",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 121"
  },
  "feat-4705": {
-  "name": "Avatar's Protection",
-  "html": "<p>In moments of danger, you can call upon your god’s form in an instant. You cast avatar from your spell slots. The triggering critical hit is reduced to a normal hit, and its damage is applied after gaining the avatar spell’s temporary Hit Points.</p>",
+  "name": "Защита аватара",
+  "html": "<p>В минуты опасности, вы можете мгновенно призвать облик своего бога. Вы сотворяете <em>аватар</em> из слотов заклинаний. Спровоцировавшое критическое попадание уменьшается до обычного попадания, а его урон наносится после получения ВОЗ от заклинания <em>аватар</em>.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You have an avatar spell prepared",
-   "Trigger": "You are critically hit by an enemy"
+   "Триггер": "Враг критически попадает по вам",
+   "Требования": "У вас подготовлено заклинание <i>Аватар</i>"
   },
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4705",
-  "source": "Player Core pg. 121",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 121"
  },
  "feat-2745": {
-  "name": "Dance of Intercession",
-  "html": "<p>You either performed in or stood witness to the dance used to invoke the Celestial Dragon and can harness a sliver of their power. You Stride in a dance up to half your Speed, attempting a DC 35 Performance check. You can perform this dance up to three times per day. The second time you do so in the same day, use the degree of success one worse than your actual roll on the Performance check. The third time in a day, use the degree of success two lower than your actual roll.</p><p><b>Critical Success</b> You perform the movements of the Dance of Intercession so gracefully that you evoke a glimmer of the memory of the Celestial Dragon's awesome power. You cast the 3-action version of either 9th-level <a href=\"https://2e.aonprd.com/Spells.aspx?ID=146\"><i>harm</i></a> or <a href=\"https://2e.aonprd.com/Spells.aspx?ID=148\"><i>heal</i></a> at any point during your Stride. This does not use any spell slots.</p><p><b>Success</b> As critical success, but the spell is 7th level instead of 9th as you stumble through the movements.</p><p><b>Failure</b> As critical success, but the spell is 5th level instead of 9th as you stumble through the movements.</p><p><b>Critical Failure</b> You fail to remember the steps of the dance. You gain no additional effect beyond Striding half your Speed, and you can't attempt the Dance of Intercession again until your next daily preparations.</p><p><b>Source</b> <a href=\"https://2e.aonprd.com/Sources.aspx?ID=87\">Pathfinder #168: King of the Mountain</a> pg. 75</p><p>Player characters can select one of the following new class feats for their 20th-level class feat upon entering the <i>Glass Lighthouse</i> or by meditating on the cushion in area H4.</p><p><b>Related Feats</b>: <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2744\">All the Time in the World</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2746\">Demon's Hair</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2747\">Everdistant Defense</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2748\">Extradimensional Stash</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2749\">Head of the Night Parade</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2750\">Heart of the Kaiju</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2751\">Plum Deluge</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2752\">Ruby Resurrection</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2753\">Scapegoat Parallel Self</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2754\">Sever Space</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2755\">Time Dilation Cascade</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2756\">Vitality-Manipulating Stance</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2757\">Vivacious Afterimage</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2758\">Whirlwind Toss</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2759\">Worldsphere Gravity</a></p>",
-  "prereqText": "Expert in Performance",
-  "prereqHtml": "Expert in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=12\">Performance</a>",
+  "name": "Танец заступничества",
+  "html": "<p>Вы исполняли или были свидетелем танца, используемого для призыва Небесного дракона, и можете использовать частицу его силы. Вы двигаетесь в танце со Скоростью, равной половине вашей Скорости, и совершаете проверку Выступления. Вы можете исполнить этот танец не более трех раз в день. Второй раз в тот же день вы используете степень успеха на один хуже, чем ваш реальный бросок Выступления. В третий раз в день, используйте степень успеха на два шага ниже, чем ваш реальный бросок.</p><hr><p><strong>Критический успех:</strong> Вы выполняете движения \"Танца заступничества\" так грациозно, что вызываете в памяти отблеск воспоминаний о потрясающей силе Небесного дракона. В любой момент этого движения, вы сотворяете <i>Исцеление</i> или <i>Нанесение ран</i> 9-го ранга за 3-действия. При этом не используется ни один слот заклинаний.</p><p><strong>Успех:</strong> Как критический успех, но заклинание 7-го ранга, а не 9-го, поскольку вы спотыкаетесь во время движений.</p><p><strong>Провал:</strong> Как критический успех, но заклинание 5-го ранга, вместо 9-го, так как вы спотыкаетесь во время движений.</p><p><strong>Критический провал:</strong> Вы не можете вспомнить шаги танца. Вы не получаете никакого дополнительного эффекта, кроме \"Перемещения\" на половину Скорости, и не можете повторить \"Танец заступничества\" до своих следующих ежедневных приготовлений.</p>",
+  "prereqText": "Эксперт Выступления",
+  "prereqHtml": "",
   "fields": {
-   "Frequency": "three times a day"
+   "Частота": "Три раза в день"
   },
   "traits": [
    {
@@ -1463,17 +1451,16 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=2745",
-  "source": "Pathfinder #168: King of the Mountain pg. 75",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Pathfinder #168: King of the Mountain pg. 75"
  },
  "feat-1243": {
-  "name": "Denier of Destruction",
-  "html": "<p>You can manipulate the same energies that the <i>aeon orbs</i> use to sustain life. You cast <i>heal</i> on the triggering target. Instead of its normal effects, the <i>heal</i> spell reduces the triggering damage by an amount equal to the Hit Points a 1-action <i>heal</i> spell of that level would have recovered. As usual, if this reduces the damage to 0, it might also remove additional effects of the triggering attack, such as <a href=\"https://2e.aonprd.com/Traits.aspx?ID=97\">injury</a> poisons.</p><p><b>Source</b> <a href=\"https://2e.aonprd.com/Sources.aspx?ID=36\">Pathfinder #156: The Apocalypse Prophet</a> pg. 72</p><p>Characters who have reached 20th level can choose from the following feats, representing the pinnacle of mortal power influenced by their triumphs.</p><p><b>Related Feats</b>: <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1240\">Annihilating Swing</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1241\">Astonishing Explosion</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1242\">Banishing Blow</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1244\">Endurance of the Rooted Tree</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1245\">Mimic Protections</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1246\">Reclaim Spell</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1247\">Reflecting Riposte</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1248\">Ringmaster's Introduction</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1249\">Steal Essence</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1250\">Tenacious Blood Magic</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1251\">Verdant Presence</a></p>",
-  "prereqText": "healing font",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=5\">healing font</a>",
+  "name": "Отрицание разрушения",
+  "html": "<p>Вы можете манипулировать теми же энергиями, которые используют <em>сферы эона</em> для поддержания жизни. Вы сотворяете заклинание <i>Исцеление</i> на спровоцировавшую цель. Вместо обычных эффектов заклинание уменьшает урон, нанесенный спровоцировавшим заклинанием, на количество равное количеству ОЗ, которое восстановила бы версия заклинания за 1 действие. Как обычно, если при этом урон снижается до 0, то могут быть сняты и дополнительные эффекты спровоцировавшей атаки, например ранящие яды.</p>",
+  "prereqText": "Исцеляющая божественная сила",
+  "prereqHtml": "",
   "fields": {
-   "Requirements": "You have a <a href=\"https://2e.aonprd.com/Spells.aspx?ID=148\"><i>heal</i></a> spell prepared and you aren't <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=16\">flat-footed</a> to the source of the damage.",
-   "Trigger": "Any ally within 30 feet that you can heal with your <i>heal</i> spell would take damage from an attack or effect from a source you can observe."
+   "Требования": "У вас подготовлено заклинание <i>Исцеление</i>, и вы не <i>Застигнут врасплох</i> источником урона",
+   "Триггер": "Любой союзник в радиусе 30 футов, которого вы можете исцелить своим заклинанием <i>Исцеление</i> получил бы урон от атаки или эффекта из источника, который вы можете наблюдать"
   },
   "traits": [
    {
@@ -1482,14 +1469,13 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=1243",
-  "source": "Pathfinder #156: The Apocalypse Prophet pg. 72",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Pathfinder #156: The Apocalypse Prophet pg. 72"
  },
  "feat-1164": {
-  "name": "Emblazon Divinity",
-  "html": "<p>Your sacred etchings imbue objects with power. It takes you only 1 minute to emblazon a symbol using <a href=\"https://2e.aonprd.com/Feats.aspx?ID=272\">Emblazon Armament</a>, and you can have up to four symbols emblazoned at a time. Each item can still have only one symbol emblazoned upon it, and if you exceed the limit of four, the oldest symbol disappears. These symbols can benefit even those who don’t follow the deity, provided they aren’t directly opposed (as determined by the GM).</p><p>You can select a different benefit for each emblazoned symbol, chosen from any you have from Emblazon Armament or other feats such as <a href=\"https://2e.aonprd.com/Feats.aspx?ID=289\">Emblazon Energy</a> or <a href=\"https://2e.aonprd.com/Feats.aspx?ID=296\">Emblazon Antimagic</a>.</p><p><b>Source</b> <a href=\"https://2e.aonprd.com/Sources.aspx?ID=15\">Pathfinder #150: Broken Promises</a> pg. 75</p><p>The citizens of Promise represent some of the most capable experts, greatest minds, and powerful warriors on Golarion—ideal teachers and trainers for PCs who want to maximize their own potential. If the PCs secure Visitor’s Pins or an alliance with Mengkare, their access to Promise’s trainers and records unlock all of the following uncommon class feats.</p><p><b>Related Feats</b>: <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1160\">Apex Companion</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1161\">Aura of Unbreakable Virtue</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1162\">Bloodline Metamorphosis</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1163\">Efficient Alchemy (Paragon)</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1165\">Enduring Debilitation</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1166\">Golden Body</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1168\">Song of the Fallen</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1843\">Spell Mastery</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1170\">Superior Sight</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1732\">Ultimate Flexibility</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=1631\">Unstoppable Juggernaut</a></p>",
-  "prereqText": "Emblazon Armament",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=272\">Emblazon Armament</a>",
+  "name": "Воплощенная божественность",
+  "html": "<p>Ваши священные гравюры наделяют предметы силой. На нанесении символа использованного <i>Символ на вооружении</i>, и одновременно можно нанести до четырех символов. При этом на каждом предмете может быть нанесен только один символ, а если вы превысите лимит в четыре символа, то самый старый символ исчезнет. Эти символы могут принести пользу даже тем, кто не поклоняется божеству, при условии, что они не находятся в прямом противостоянии (по решению Мастера).</p><p>Вы можете выбрать для каждого символа разное преимущество, выбирая его из тех, что есть у вас в <i>Символ на вооружении</i> или от других способностей, таких как <i>Символ энергии</i> или <i>Символ антимагии</i>.</p>",
+  "prereqText": "Символ на вооружении",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
@@ -1498,23 +1484,21 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=1164",
-  "source": "Pathfinder #150: Broken Promises pg. 76",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Pathfinder #150: Broken Promises pg. 76"
  },
  "feat-4706": {
-  "name": "Maker of Miracles",
-  "html": "<p>You are a conduit for truly deific power. You gain an additional 10th-rank spell slot.</p>",
-  "prereqText": "miraculous spell",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=5\">miraculous spell</a>",
+  "name": "Чудотворец",
+  "html": "<p>Вы являетесь проводником поистине божественной силы. Вы получаете дополнительный слот заклинания 10-го ранга.</p>",
+  "prereqText": "Чудотворное заклинание",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4706",
-  "source": "Player Core pg. 121",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 121"
  },
  "feat-4707": {
-  "name": "Spellshape Channel",
-  "html": "<p>Deep understanding of divine revelations into the nature of vital essence allows you to freely manipulate the energy of life and death. Use one spellshape action you can perform that normally takes 1 action and can be applied to the harm or heal spell. If you use it in this way, its effects apply only to a harm or heal spell.</p>",
+  "name": "Формирующая заклинания энергия",
+  "html": "<p>Глубокое понимание божественных откровений о природе жизненной сущности, позволяет вам свободно манипулировать эффектами вашей энергий жизненности или пустоты. Используйте 1 формирующее заклинание действие, которое вы можете выполнять и обычно занимающее 1 действие (<span class=\"action-icon\">1</span>), и применимое к заклинанию <i>Нанесение ран</i> или <i>Исцеление</i>. Если вы используете его таким образом, то эффекты применяются только к <em>исцелению</em> или <em>нанесению ран</em>.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -1525,7 +1509,6 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4707",
-  "source": "Player Core pg. 121",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Player Core pg. 121"
  }
 };

@@ -1,0 +1,1726 @@
+{
+ "source": "https://roll34.bayracraft.co.in",
+ "system": "8.7.2",
+ "babele": "2.9.1",
+ "pack": "pf2e.feats-srd",
+ "className": "swashbuckler",
+ "fetchedAt": "2026-12-15T17:44:41.845Z",
+ "traitNames": {
+  "swashbuckler": "Swashbuckler",
+  "flourish": "Flourish",
+  "rogue": "Rogue",
+  "stance": "Stance",
+  "finisher": "Finisher",
+  "bravado": "Bravado",
+  "fortune": "Fortune",
+  "bard": "Bard",
+  "barbarian": "Barbarian",
+  "champion": "Champion",
+  "commander": "Commander",
+  "exemplar": "Exemplar",
+  "guardian": "Guardian",
+  "magus": "Magus",
+  "gunslinger": "Gunslinger",
+  "fighter": "Fighter",
+  "death": "Death",
+  "move": "Move",
+  "auditory": "Auditory",
+  "concentrate": "Concentrate",
+  "emotion": "Emotion",
+  "linguistic": "Linguistic",
+  "mental": "Mental",
+  "fear": "Fear",
+  "illusion": "Illusion",
+  "occult": "Occult",
+  "visual": "Visual",
+  "ranger": "Ranger"
+ },
+ "links": {
+  "Compendium.pf2e.feats-srd.Item.5eNKs6738aykAhK2": "Грязный трюк",
+  "Compendium.pf2e.feat-effects.Item.EgOcWruvNdVIpNAC": "Эффект: Оживляющий финишер",
+  "Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg": "Застигнут врасплох",
+  "Compendium.pf2e.feat-effects.Item.paKKHPds77fq5VTH": "Эффект: Кураж (Временный)",
+  "Compendium.pf2e.feat-effects.Item.se36qcZiG3T0ps5U": "Эффект: Прицельный финишер",
+  "Compendium.pf2e.feats-srd.Item.TnYHtN9gQASqOnii": "Эффектное уклонение",
+  "Compendium.pf2e.spells-srd.Item.ZxHC7V7HtjUsB8zH": "Пылающая стрела",
+  "Compendium.pf2e.feats-srd.Item.LQw0yIMDUJJkq1nD": "Кошачье падение",
+  "Compendium.pf2e.actionspf2e.Item.XiiR6WwfTcwIUvHG": "Отвесный перекат",
+  "Compendium.pf2e.feat-effects.Item.4USRFNH06dwOlgL5": "Эффект: Наслаждайтесь зрелищем",
+  "Compendium.pf2e.feat-effects.Item.v2HDcrxQF2Dncjbs": "Эффект: Броская жестокость",
+  "Compendium.pf2e.feat-effects.Item.w6X7io56B2HHTOvs": "Эффект: Отражение защитника",
+  "Compendium.pf2e.classfeatures.Item.LzYi0OuOoypNb6jd": "Кураж",
+  "Compendium.pf2e.feat-effects.Item.SLXhPgaeKB0W3k1D": "Эффект: Чем они больше...",
+  "Compendium.pf2e.feat-effects.Item.ctiTtuRWFjAnWdYQ": "Эффект: Стойкость истребителя нежити (Ниже уровнем)",
+  "Compendium.pf2e.feat-effects.Item.3WzaQKb10AYLdTsQ": "Эффект: Стойкость истребителя нежити",
+  "Compendium.pf2e.feat-effects.Item.rflbFzV44Fd6aBLE": "Эффект: Подстрекающий финт",
+  "Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP": "Опрокинуть",
+  "Compendium.pf2e.actionspf2e.Item.Dt6B1slsBy8ipJu9": "Разоружить",
+  "Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731": "Толкнуть",
+  "Compendium.pf2e.feat-effects.Item.uBJsxCzNhje8m8jj": "Эффект: Кураж",
+  "Compendium.pf2e.actionspf2e.Item.K878asDgf1EF0B9S": "Уверенный финишер",
+  "Compendium.pf2e.actionspf2e.Item.EfjoIuDmtUn4yiow": "Своевременная контратака",
+  "Compendium.pf2e.feat-effects.Item.cu10OjQUdY0a9gpj": "Эффект: Превосходный финишер (Остряк)",
+  "Compendium.pf2e.feat-effects.Item.fgz7lwg1xHsVW4dX": "Эффект: Превосходный финишер (Пройдоха)",
+  "Compendium.pf2e.feats-srd.Item.7LB00jkh6JaJr3vS": "Завораживающее выступление",
+  "Compendium.pf2e.feats-srd.Item.0GF2j54roPFIDmXf": "Остро́та"
+ },
+ "rolls": {
+  "@Check[reflex|against:class]": "СпасбросокРефлекса"
+ },
+ "features": {
+  "Panache": {
+   "id": "LzYi0OuOoypNb6jd",
+   "pack": "pf2e.classfeatures",
+   "name": "Кураж",
+   "description": "<p>Вас заботит не только то, <strong>что</strong> вы делаете, но ещё и то, <strong>как</strong> вы это делаете. Когда вы совершаете какое-либо действие особенно стильно, то можете использовать этот момент воодушевления для выполнения эффектных смертоносных манёвров. Это состояние называется куражом.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.uBJsxCzNhje8m8jj]</p><p>Вы получаете кураж, успешно совершая действия с признаком @Trait[Bravado]{бравада}. Действие @UUID[Compendium.pf2e.actionspf2e.Item.21WIfSu7Xd7uKqV8]{Проскочить} и дополнительные действия, определяемые вашим стилем сорвиголовы, получают признак @Trait[Bravado]{бравада}, когда вы их используете. На усмотрение Мастера, проверка для совершения особенно дерзкого действия, такого как раскачивание на люстре или скольжение по портьере, также получает признак @Trait[Bravado]{бравада}. Такие проверки обычно требуют хотя бы одного действия и имеют не-тривиальный КС. Обычно вы получаете и используете кураж только в боевых столкновениях; когда столкновение завершается, вы теряете кураж.</p><p>Мощные действия-@Trait[Finisher]{финишеры} — в том числе @UUID[Compendium.pf2e.actionspf2e.Item.K878asDgf1EF0B9S]{Уверенный финишер} — могут быть использованы только когда у вас есть кураж, и лишают вас его после использования.</p>"
+  },
+  "Precise Strike": {
+   "id": "RQH6vigvhmiYKKjg",
+   "pack": "pf2e.classfeatures",
+   "name": "Точный удар",
+   "description": "<p>Когда вы совершаете @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} оружием ближнего боя с признаком @Trait[Agile]{быстрое} или @Trait[Finesse]{точное}, либо безоружной атаки с признаком @Trait[Agile]{быстрое} или @Trait[Finesse]{точное}, то вы наносите дополнительные 2 точного урона. Если этот \"Удар\" является частью финишера, то дополнительный точный урон увеличивается до 2d6.</p><p>По мере увеличения вашего уровня сорвиголовы, увеличивается и ваш дополнительный урон для <em>\"Точного удара\"</em>. Увеличьте значение дополнительного урона при \"Ударе\" на 1, а для финишера — на 1d6, на 5-м, 9-м, 13-м и 17-м уровнях.</p>"
+  },
+  "Stylish Combatant": {
+   "id": "TALz3cU06Hb14Key",
+   "pack": "pf2e.classfeatures",
+   "name": "Стильный боец",
+   "description": "<p>Пока вы находитесь в боевом столкновении, вы получаете бонус обстоятельства +1 к проверкам навыков с признаком @Trait[Bravado]{бравада}. Пока у вас есть кураж, вы получаете бонус состояния +5 футов к своим Скоростям.</p>"
+  },
+  "Confident Finisher": {
+   "id": "pyo0vmxUFIFX2GNl",
+   "pack": "pf2e.classfeatures",
+   "name": "Уверенный финишер",
+   "description": "<p>Вы получаете элегантную финишную атаку, которую можете делать когда у вас есть кураж. Признак @Trait[Finisher]{финишер} описан далее. Вы получаете действие @UUID[Compendium.pf2e.actionspf2e.Item.K878asDgf1EF0B9S].</p><hr /><p><strong>Финишер:</strong> Финишеры — это эффектные завершающие движения, которые используют ваш кураж. Вы можете использовать финишер только когда у вас есть кураж, и вы теряете свой кураж сразу же после выполнения финишера. После использования финишера вы до конца своего хода не можете использовать действия с признаком @Trait[Attack]{атака}.</p><p>Некоторые действия с признаком @Trait[Finisher]{финишер} также дают эффект при провале. Эффекты, добавляемые при провале, не применяются при критическом провале. Если ваше действие-финишер успешное, вы всё равно можете выбрать эффект провала. Например, вы можете сделать это когда атака не наносит урона из-за сопротивления.</p>"
+  },
+  "Opportune Riposte": {
+   "id": "Jtn7IugykXDlIoZq",
+   "pack": "pf2e.classfeatures",
+   "name": "Своевременная контратака",
+   "description": "<p>Вы оборачиваете ситуацию против совершившего ошибку врага. Вы получаете реакцию @UUID[Compendium.pf2e.actionspf2e.Item.EfjoIuDmtUn4yiow].</p>"
+  },
+  "Stylish Tricks": {
+   "id": "pthjQIK9pDxnbER6",
+   "pack": "pf2e.classfeatures",
+   "name": "Стильные приёмы",
+   "description": "<p>На 3-м, 7-м и 15-м уровнях вы получаете дополнительное улучшение навыка, которое вы можете использовать только для Акробатики или для навыка вашего стиля сорвиголовы. Также на этих уровнях вы получаете дополнительную способность навыка. Эта должна быть способность Акробатики или навыка, которому вы стали обучены благодаря своему стилю сорвиголовы.</p>"
+  },
+  "Vivacious Speed": {
+   "id": "8BOFeRE7ZfJ02N0O",
+   "pack": "pf2e.classfeatures",
+   "name": "Энергичная скорость",
+   "description": "<p>Успев произвести впечатление, вы двигаетесь даже быстрее, чем обычно, носясь по полю боя с невероятной скоростью. Когда у вас есть кураж, увеличьте бонус состояния к своим Скоростям от @UUID[Compendium.pf2e.classfeatures.Item.TALz3cU06Hb14Key]{Стильного бойца} до +10 футов; этот бонус увеличивается на 5 футов на 7-м, 11-м, 15-м и 19-м уровнях. Когда у вас нет куража, вы всё равно получаете половину этого бонуса состояния к своим Скоростям, округленную в меньшую сторону до ближайшего кратного 5 футам целого.</p>"
+  },
+  "Confident Evasion": {
+   "id": "HBTLwREPKK3H4xVD",
+   "pack": "pf2e.classfeatures",
+   "name": "Уверенное уклонение",
+   "description": "<p>Вы научились быстро двигаться, чтобы избегать взрывов, дыхания дракона или чего похуже. Ваше мастерство спасбросков Рефлекса улучшается до мастера. Когда при спасброске Рефлекса вы получаете успех, результат считается критическим успехом.</p>"
+  },
+  "Exemplary Finisher": {
+   "id": "KxpaxUSuBC7hr4F7",
+   "pack": "pf2e.classfeatures",
+   "name": "Превосходный финишер",
+   "description": "<p>Вы выполняете свои завершающие приемы с эффектностью и изяществом, добавляя своим финишерам особые эффекты. Если @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар}, который вы совершаете в рамках финишера, попадает по врагу, то добавляете к нему один из следующих эффектов, в зависимости от вашего стиля сорвиголовы.</p><ul><li><strong>Боевой танцор:</strong> Сразу после финишера вы можете сделать @UUID[Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB]{Шаг} свободным действием (@Glyph[Free]).</li><li><strong>Гимнаст:</strong> Если враг @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Схвачен}, @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Сдерживается} или лежит @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Ничком}, вы получаете бонус обстоятельства к броску урона, равный удвоенному количеству костей урона оружия.</li><li><strong>Остряк:</strong> До начала вашего следующего хода враг получает штраф обстоятельства −2 к броскам атаки по вам. @UUID[Compendium.pf2e.feat-effects.Item.cu10OjQUdY0a9gpj]</li><li><strong>Пройдоха:</strong> До начала вашего следующего хода враг получает штраф обстоятельства −10 футов к своей Скорости. @UUID[Compendium.pf2e.feat-effects.Item.fgz7lwg1xHsVW4dX]</li><li><strong>Фехтовальщик:</strong> Враг становится @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнут врасплох} до вашего следующего хода.</li><li><strong>Хвастун:</strong> Если враг был временно иммунен к вашей @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Деморализации}, его временный иммунитет заканчивается.</li></ul>"
+  },
+  "Continuous Flair": {
+   "id": "13QpCrR8a8XULbJa",
+   "pack": "pf2e.classfeatures",
+   "name": "Постоянное изящество",
+   "description": "<p>Хоть это и не может сравниться с вашим куражом в бою, вас окружает драматическое изящество в любой ситуации. Бонус обстоятельства от @UUID[Compendium.pf2e.classfeatures.Item.TALz3cU06Hb14Key]{Стильного бойца} действует и в режиме исследования.</p>"
+  },
+  "Assured Evasion": {
+   "id": "syEkISIi0F9946zo",
+   "pack": "pf2e.classfeatures",
+   "name": "Надёжное уклонение",
+   "description": "<p>Ваша способность избегать опасности не имеет себе равных. Ваше мастерство спасбросков Рефлекса улучшается до легенды. Когда при спасброске Рефлекса вы получаете критический провал, результат считается обычным провалом. При провале спасброска Рефлекса против наносящего урон эффекта вы получаете только половину урона.</p>"
+  },
+  "Keen Flair": {
+   "id": "Pk3Ht0KZyFxSeL07",
+   "pack": "pf2e.classfeatures",
+   "name": "Изящная острота",
+   "description": "<p>Вы наносите особенно разрушительные удары даже по хорошо защищенным врагам. Когда вы совершаете @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} оружием или безоружной атакой, мастером обращения с которыми являетесь, то критически преуспеваете при результате 19 на кости, если бы обычно этот результат был успехом.</p>"
+  },
+  "Reinforced Ego": {
+   "id": "5cjr4uwygBp6vihP",
+   "pack": "pf2e.classfeatures",
+   "name": "Укреплённое эго",
+   "description": "<p>Вы закалили свой разум решимостью. Ваше мастерство спасбросков Воли улучшается до мастера. Когда при спасброске Воли вы получаете успех, результат считается критическим успехом.</p>"
+  },
+  "Eternal Confidence": {
+   "id": "ypfT3iybew6ZSIUl",
+   "pack": "pf2e.classfeatures",
+   "name": "Вечная уверенность",
+   "description": "<p>Будучи сорвиголовой на пике своего мастерства, вы преисполняетесь уверенностью и бравадой при каждой атаке. Ваше мастерство КС класса сорвиголовы улучшается до мастера.</p><p>Когда вы совершаете @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} в рамках @Trait[Finisher]{финишера} или @UUID[Compendium.pf2e.actionspf2e.Item.EfjoIuDmtUn4yiow]{Своевременной контратаки}, то можете дать этому \"Удару\" эффект провала действия @UUID[Compendium.pf2e.actionspf2e.Item.K878asDgf1EF0B9S]{Уверенный финишер}, включая увеличение от способности @UUID[Compendium.pf2e.feats-srd.Item.qeLpqH2cMSmIrILV]{Точный финишер}, если она у вас есть.</p><p>Вы можете сделать это, только если для \"Удара\" используется оружие или безоружная атака, которую вы можете использовать для <em>\"Уверенного финишера\"</em>.</p>"
+  },
+  "Swashbuckler’s Style": {
+   "id": "beW1OqibVQ3fBvRw",
+   "pack": "pf2e.classfeatures",
+   "name": "Стиль сорвиголовы",
+   "description": "<p>Ваш собственный отличительный стиль позволяет вам изящно справиться с любой ситуацией. Выберите стиль сорвиголовы. Этот стиль определяет дополнительные действия, которые вы можете использовать для получения куража, и делает вас обученным навыку, связанному с этим действием.</p>"
+  }
+ },
+ "options": {
+  "Battledancer": {
+   "id": "5HoEwzLDJGTCZtFa",
+   "pack": "pf2e.classfeatures",
+   "name": "Боевой танцор",
+   "description": "<p>Для вас бой — это своего рода выступление, и вы привлекаете внимание врагов завораживающими движениями. Вы обучены Выступлению и получаете способность навыка @UUID[Compendium.pf2e.feats-srd.Item.7LB00jkh6JaJr3vS]. Когда вы @UUID[Compendium.pf2e.actionspf2e.Item.EEDElIyin4z60PXx]{Выступаете}, это действие получает признак @Trait[Bravado]{бравада}.</p>"
+  },
+  "Braggart": {
+   "id": "KBhwFjdptrKyN5EM",
+   "pack": "pf2e.classfeatures",
+   "name": "Хвастун",
+   "description": "<p>Вы бахвалитесь, насмехаетесь и психологически подкалываете своих врагов. Вы обучены Запугиванию. Когда вы @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Деморализуете}, это действие получает признак @Trait[Bravado]{бравада}.</p>"
+  },
+  "Fencer": {
+   "id": "Jgid6Ja6Y879COlN",
+   "pack": "pf2e.classfeatures",
+   "name": "Фехтовальщик",
+   "description": "<p>Вы двигаетесь осторожно, делая финты и являя ложные бреши в защите, чтобы вынудить своих врагов совершать неудачные атаки. Вы обучены Обману. Когда вы @UUID[Compendium.pf2e.actionspf2e.Item.GkmbTGfg8KcgynOA]{Отвлекаете внимание} или совершаете @UUID[Compendium.pf2e.actionspf2e.Item.QNAVeNKtHA0EUw4X]{Финт}, это действие получает признак @Trait[Bravado]{бравада}.</p>"
+  },
+  "Gymnast": {
+   "id": "B7RMnrHwQHlezlJT",
+   "pack": "pf2e.classfeatures",
+   "name": "Гимнаст",
+   "description": "<p>Вы смещаетесь, маневрируете и сбиваете с толку своих врагов дерзкими силовыми приёмами. Вы обучены Атлетике. Когда вы @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Захватываете}, @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Опрокидываете}, @UUID[Compendium.pf2e.actionspf2e.Item.lOE4yjUnETTdaf2T]{Переставляете} или @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Толкаете}, это действие получает признак @Trait[Bravado]{бравада}.</p>"
+  },
+  "Rascal": {
+   "id": "XKhg55V7WmpLrvqL",
+   "pack": "pf2e.classfeatures",
+   "name": "Пройдоха",
+   "description": "<p>Вы не боитесь использовать нечестные приёмы, чтобы получить преимущество над противниками. Вы обучены Воровству и получаете общую способность @UUID[Compendium.pf2e.feats-srd.Item.5eNKs6738aykAhK2]. Когда вы используете <em>\"Грязный трюк\"</em>, это действие получает признак @Trait[Bravado]{бравада}.</p>"
+  },
+  "Wit": {
+   "id": "4lGhbEjlEoGP4scl",
+   "pack": "pf2e.classfeatures",
+   "name": "Остряк",
+   "description": "<p>Вы дружелюбны, умны, имеете хорошее чувство юмора и всегда знаете, что сказать. Ваши остроты оставляют врагов раскрывают врагов для ваших атак. Вы обучены Дипломатии и получаете способность навыка @UUID[Compendium.pf2e.feats-srd.Item.0GF2j54roPFIDmXf]. Когда вы используете <em>\"Остро́ту\"</em>, это действие получает признак @Trait[Bravado]{бравада}.</p>"
+  }
+ },
+ "feats": [
+  {
+   "id": "1MWL2uEmyiOfYtJn",
+   "slug": "disarming-flair",
+   "name": "Талант разоружения",
+   "nameEn": "Disarming Flair",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы умело выбиваете оружие из рук противников. Когда вы @UUID[Compendium.pf2e.actionspf2e.Item.Dt6B1slsBy8ipJu9]{Разоружаете}, это действие получает признак @Trait[Bravado]{бравада}.</p>"
+  },
+  {
+   "id": "C5tSxOwDILefw4zq",
+   "slug": "elegant-buckler",
+   "name": "Элегантный баклер",
+   "nameEn": "Elegant Buckler",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы научились гибко выставлять свой @UUID[Compendium.pf2e.equipment-srd.Item.1k3AsSW7lpU0kEpY]{Баклер}, чтобы обеспечить большую защиту. Когда вы используете @UUID[Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm]{Поднять щит} для получения бонуса обстоятельства к КБ от баклера, увеличьте бонус с +1 до +2.</p><p>Пока у вас поднят баклер, если существо критически промахивается по вам \"Ударом\", вы получаете кураж до конца вашего следующего хода.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.paKKHPds77fq5VTH]</p>"
+  },
+  {
+   "id": "WcY7H7mRiK2VDquV",
+   "slug": "extravagant-parry",
+   "name": "Экстравагантное парирование",
+   "nameEn": "Extravagant Parry",
+   "level": 1,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете одним или несколькими одноручными оружиями</p><hr /><p>Вы используете одноручное оружие для стильного парирования. Вы получаете бонус обстоятельства +1 к КБ до начала вашего следующего хода или бонус обстоятельства +2, если ваша вторая рука свободна или вы владеете оружием с признаком @Trait[Parry]{парирование}. Вы теряете этот бонус обстоятельства, если больше не соответствуете требованиям этой способности. Если существо промахивается по вам \"Ударом\", пока у вас есть этот бонус, вы получаете кураж до конца своего следующего хода.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.paKKHPds77fq5VTH]</p>"
+  },
+  {
+   "id": "TnYHtN9gQASqOnii",
+   "slug": "flashy-dodge",
+   "name": "Эффектное уклонение",
+   "nameEn": "Flashy Dodge",
+   "level": 1,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Существо, которое вы видите, целится по вам атакой.</p><p><strong>Требования:</strong> Вы не @UUID[Compendium.pf2e.conditionitems.Item.D5mg6Tc7Jzrj6ro7]{Перегружены}.</p><hr /><p>Вы ловко уворачиваетесь, получая против спровоцировавшей атаки бонус обстоятельства +2 к КБ. Если \"Удар\" промахивается, вы получаете кураж до конца вашего следующего хода.</p>"
+  },
+  {
+   "id": "qgNc5XwjsaWET0Op",
+   "slug": "flying-blade",
+   "name": "Летающий клинок",
+   "nameEn": "Flying Blade",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Точный удар"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы также легко применяете свои яркие приемы к метательному оружию, как и к атакам ближнего боя. Вы применяете свой урон @UUID[Compendium.pf2e.classfeatures.Item.RQH6vigvhmiYKKjg]{Точного удара} для @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Ударов} дальнего боя, совершаемых метательным оружием в пределах его 1-го шага дистанции. Метательное оружие должно иметь признак @Trait[Agile]{быстрое} или @Trait[Finesse]{точное}. Это также позволяет вам совершать \"Удар\" дальнего боя метательным оружием для @UUID[Compendium.pf2e.actionspf2e.Item.K878asDgf1EF0B9S]{Уверенного финишера} и любого другого финишера, который включает в себя \"Удар\", который может получить преимущество от точного удара.</p>"
+  },
+  {
+   "id": "5GqjEM22n78Vmdpe",
+   "slug": "focused-fascination",
+   "name": "Сосредоточенное заворожение",
+   "nameEn": "Focused Fascination",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Завораживающее выступление"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Когда вы используете @UUID[Compendium.pf2e.feats-srd.Item.7LB00jkh6JaJr3vS]{Завораживающее выступление} во время боевого столкновения, то чтобы @UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{Заворожить} свою цель, вам достаточно преуспеть в проверке вместо критического успеха. Это работает только если вы пытаетесь @Condition[Fascinated]{заворожить} 1 цель. Например, если вы являетесь экспертом Выступления, то можете как обычно выбрать целями несколько существ, или 1 существо и @Condition[Fascinated]{заворожить} его успешной проверкой.</p>"
+  },
+  {
+   "id": "hXYnwpi95E77qfAu",
+   "slug": "goading-feint",
+   "name": "Подстрекающий финт",
+   "nameEn": "Goading Feint",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Обучен Обману"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваши трюки заставляют противников переусердствовать в своих атаках. При использовании [[/act feint options=goading-feint]]{Финта}, вы можете использовать следующие эффекты успеха и критического успеха, вместо любых других эффектов, которые вы бы получили при \"Финте\"; если вы это делаете, то другие умения, которые меняют обычные эффекты вашего \"Финта\", не применяются. Каждый раз, когда используете \"Финт\" на врага, вы можете выбрать использовать ли обычные преимущества или преимущества <em>\"Подстрекающего финта\"</em>.</p><hr /><p><strong>Критический успех:</strong> До конца своего следующего хода, цель получает штраф обстоятельства −2 ко всем броскам атаки по вам.</p><p><strong>Успех:</strong> До конца своего следующего хода, цель получает штраф обстоятельства −2 к своему следующему броску атаки по вам.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.rflbFzV44Fd6aBLE]</p>"
+  },
+  {
+   "id": "bCizH4ByTwbLcYA1",
+   "slug": "one-for-all",
+   "name": "Один за всех",
+   "nameEn": "One for All",
+   "level": 1,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "auditory",
+    "concentrate",
+    "emotion",
+    "linguistic",
+    "mental",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Обучен Дипломатии"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Точно подобранными словами ободрения вы поддерживаете усилия союзника. Обозначьте союзника в радиусе 30 футов; это действие считается достаточным приготовлением для @UUID[Compendium.pf2e.actionspf2e.Item.HCl3pzVefiv9ZKQW]{Помощи} этому союзнику. Когда вы используете реакцию \"Помощи\", чтобы помочь этому союзнику, то вместо обычной проверки можете сделать бросок @Check[diplomacy|traits:action:aid,bravado]{Дипломатии}, и это действие получает признак @Trait[Bravado]{бравада}.</p>"
+  },
+  {
+   "id": "I9m5XxKzazrqDKu6",
+   "slug": "plummeting-roll",
+   "name": "Отвесный перекат",
+   "nameEn": "Plummeting Roll",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Обучен Акробатике"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Благодаря ловким движениям, изящному приземлению и небольшой удаче вам удаётся падать с впечатляющей высоты без единой царапины. Вы получаете способность навыка @UUID[Compendium.pf2e.feats-srd.Item.LQw0yIMDUJJkq1nD] и реакцию @UUID[Compendium.pf2e.actionspf2e.Item.XiiR6WwfTcwIUvHG].</p>"
+  },
+  {
+   "id": "gjec0ts3wkFbjvHN",
+   "slug": "youre-next",
+   "name": "Ты — следующий",
+   "nameEn": "You're Next",
+   "level": 1,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "emotion",
+    "fear",
+    "mental",
+    "rogue",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Обучен Запугиванию"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы снизили ОЗ врага до 0.</p><hr /><p><strong>Плут:</strong> Убив врага, вы угрожаете другому. Попытайтесь @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Деморализовать} существо в радиусе 60 футов с бонусом обстоятельства +2. Если вы являетесь легендой Запугивания, то можете использовать эту способность свободным действием (@Glyph[Free]) с тем же триггером.</p><p><strong>Сорвиголова:</strong> Убив врага, вы угрожающе обещаете другому, что он — следующий. Совершите проверку Запугивания с бонусом обстоятельства +2, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Деморализовать} одно существо, которое вы можете видеть, и которое может видеть вас. Если вы являетесь легендой Запугивания, то можете использовать эту способность свободным действием (@Glyph[Free]) с тем же триггером.</p>"
+  },
+  {
+   "id": "3kH0fGOIoYvPNQsq",
+   "slug": "after-you",
+   "name": "После вас",
+   "nameEn": "After You",
+   "level": 2,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы собираетесь бросать инициативу.</p><hr /><p>Демонстрируя невероятную уверенность, вы позволяете своим противникам ходить первыми. Вы не бросаете инициативу; вместо этого, вы добровольно ходите последним. Вы получаете кураж. Если более одного персонажа использует это умение, или другое умение ходить последним, то используйте обычные правила для решения ничьей: НИПы и монстры ходят перед игровыми персонажами, а в пределах этих групп существа могут сами решить в каком порядке они хотят ходить.</p>"
+  },
+  {
+   "id": "Wx12NUjqTOjFrEoW",
+   "slug": "antagonize",
+   "name": "Настроить против себя",
+   "nameEn": "Antagonize",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваши насмешки и угрозы вызывают гнев врагов. Когда вам удается успешно @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Деморализовать} существо, его состояние @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Напуган} не может снизиться ниже 1 в конце его хода, либо пока оно не применит против вас враждебное действие, либо не сможет больше видеть или сенсорно ощущать вас в течение как минимум 1 раунда.</p>"
+  },
+  {
+   "id": "E25gWBCsDm3DbJdO",
+   "slug": "brandishing-draw",
+   "name": "Выхват с размахом",
+   "nameEn": "Brandishing Draw",
+   "level": 2,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы выхватываете оружие и атакуете одним движением. Вы @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Взаимодействуете}, чтобы выхватить оружие, а затем либо наносите \"Удар\", либо совершаете финишер стоимостью в одно действие (@Glyph[Action 1]). Вы всё ещё должны удовлетворять остальным требованиям использования финишера, и любой \"Удар\" должен быть сделать выхваченным оружием.</p>"
+  },
+  {
+   "id": "DkoxNw9tsFFXrfJY",
+   "slug": "charmed-life",
+   "name": "Очарованная жизнь",
+   "nameEn": "Charmed Life",
+   "level": 2,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Харизма +2"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы готовы совершить спасбросок, но еще не бросили кости.</p><hr /><p>Когда опасность зовёт, у вас есть странная способность оставаться победителем. Вы получаете бонус обстоятельства +2 к спровоцировавшему спасброску. Если спровоцировавший спасбросок успешен, вы получаете кураж до конца вашего следующего хода.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.paKKHPds77fq5VTH]</p>"
+  },
+  {
+   "id": "Igt8Ml5YIdxueMlF",
+   "slug": "enjoy-the-show",
+   "name": "Наслаждайтесь зрелищем",
+   "nameEn": "Enjoy the Show",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы обращаетесь к союзнику или любому зрителю, наблюдающему за вашим боем, демонстрируя врагам, как мало внимания им уделяется. Когда вы @Check[performance|traits:action:perform,bravado]{Выступаете}, вы можете выбрать одно существо в радиусе 30 футов, и использовать следующие эффекты успеха, критического успеха и критического провала вместо обычных; если вы там делаете, \"Выступление\" получает признак @Trait[Bravado]{бравада}, а также @Trait[Auditory]{слуховой} и @Trait[Linguistic]{языковой} признак как обычно для ораторства.</p><hr /><p><strong>Критический успех:</strong> До конца своего следующего хода, цель получает штраф обстоятельства −2 к броскам атаки по другим существам, кроме вас.</p><p><strong>Успех:</strong> До конца своего следующего хода, цель получает штраф обстоятельства −1 к броскам атаки по другим существам, кроме вас.</p><p><strong>Критический провал:</strong> До конца своего следующего хода, цель получает бонус обстоятельства +1 ко всем броскам атаки по вам.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.4USRFNH06dwOlgL5]</p>"
+  },
+  {
+   "id": "80CEAB05TP5ki9iW",
+   "slug": "fanes-fourberie",
+   "name": "Проделки Фейн",
+   "nameEn": "Fane's Fourberie",
+   "level": 2,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "rogue",
+    "stance",
+    "swashbuckler"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Стелла Фейн усовершенствовала технику использования игральных карт в качестве оружия, которая состоящей отчасти из ловкости рук, отчасти из магии.</p><p>Когда вы войдете в эту стойку, относитесь к @UUID[Compendium.pf2e.equipment-srd.Item.EsqFTJXcmzfngRgL]{Игральным картам} как к кинжалам или дротикам; вы можете использовать игральную карту любыми способами в качестве выбранного оружия, пока стойка не закончится. Пока большая часть колоды остаётся в вашем распоряжении, все потерянные или брошенные карты можно найти за 1 минуту. В противном случае оставшиеся карты скорее всего, будут потеряны или уничтожены.</p><p>Персонаж, имеющий эту способность, может зачаровать одну колоду игральных карт в качестве магического оружия, гравируя на нее основные руны и руны свойств непосредственно на колоду карт.</p>"
+  },
+  {
+   "id": "DY6pNO3GzHeKSxmQ",
+   "slug": "finishing-follow-through",
+   "name": "Финишное продолжение",
+   "nameEn": "Finishing Follow-Through",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Убивая врага, вы сохраняете свой важный вид. Когда ваш финишер опускает ОЗ цели до 0, вы получаете @UUID[Compendium.pf2e.feat-effects.Item.uBJsxCzNhje8m8jj]{Кураж}.</p>"
+  },
+  {
+   "id": "HxMkvkxd8QMXcQ67",
+   "slug": "retreating-finisher",
+   "name": "Отступающий финишер",
+   "nameEn": "Retreating Finisher",
+   "level": 2,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "finisher",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы совершаете расчётливую атаку, не теряя бдительности. Совершите @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} ближнего боя со следующим эффектом провала.</p><p><strong>Провал:</strong> Вы \"Шагаете\" свободным действием (@Glyph[Free]).</p>"
+  },
+  {
+   "id": "UwsQi1YLzU66Txy9",
+   "slug": "swan-dive",
+   "name": "Прыжок лебедем",
+   "nameEn": "Swan Dive",
+   "level": 2,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "bravado",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы взмываете в воздух и опускаетесь в воду, используя свой импульс для продвижения вперед. Вы намеренно [[/act leap]] или иным образом падаете в водоём, не получая при падении никакого урона, независимо от расстояния, а затем \"Плывёте\" со вплоть до вашей Скорости. До конца своего хода, когда вы преуспели в броске Атлетики чтобы \"Плыть\", он считается критическим успехом, а критический провал считается обычным провалом.</p>"
+  },
+  {
+   "id": "fU7d5P6WrfAirgip",
+   "slug": "tumble-behind-swashbuckler",
+   "name": "Проскочить за спину (Сорвиголова)",
+   "nameEn": "Tumble Behind (Swashbuckler)",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваш кувырок застает врага врасплох. Когда вам успешно удается @UUID[Compendium.pf2e.actionspf2e.Item.21WIfSu7Xd7uKqV8]{Проскочить}, то враг, через чье пространство вы проскочили, @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнут врасплох} для вашей следующей атаки до конца вашего хода.</p>"
+  },
+  {
+   "id": "VXA50vhIRCBt4vvP",
+   "slug": "unbalancing-finisher",
+   "name": "Выводящий из равновесия финишер",
+   "nameEn": "Unbalancing Finisher",
+   "level": 2,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "finisher",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы нападаете эффектной атакой, которая выводит вашу цель из равновесия. Сделайте @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} ближнего боя. Если вы попадаете и наносите урон, цель становится @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнутой врасплох} до конца вашего следующего хода.</p>"
+  },
+  {
+   "id": "5My8JBXkQru8m2n1",
+   "slug": "dastardly-dash",
+   "name": "Подлый рывок",
+   "nameEn": "Dastardly Dash",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "flourish",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы мчитесь мимо противника, сбивая его с толку хитрыми приёмами. @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Переместитесь} вплоть до половины своей Скорости. Вы можете попытаться [[/act trip]]{Опрокинуть} или совершить @UUID[Compendium.pf2e.feats-srd.Item.5eNKs6738aykAhK2] (если у вас есть это действие) против одного противника, мимо которого вы проходите в досягаемости в любой момент своего движения.</p>"
+  },
+  {
+   "id": "woQhda2ZoO1GMYNz",
+   "slug": "devrins-dazzling-diversion",
+   "name": "Ослепительное отвлечение Деврина",
+   "nameEn": "Devrin's Dazzling Diversion",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "rogue",
+    "swashbuckler"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Обучен Обману"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>У Деврина Арлоса есть привычка использовать всё, что попадется под руку, чтобы временно ослепить других в бою. Копируя его технику, вы используете свой плащ, свет, отражающийся от вашего оружия, горсть цветочных лепестков или другой физический отвлекающий маневр, оставляя противника на мгновение без зрения. Когда вы успешно применяете @UUID[Compendium.pf2e.actionspf2e.Item.QNAVeNKtHA0EUw4X]{Финт} к существу, оно становится @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Ослеплено} до конца вашего хода. Если вы получили критический успех, существо будет @Condition[Dazzled]{ослеплено} до начала вашего следующего хода. Существо может использовать @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Взаимодействовать}, чтобы снять состояние @Condition[Dazzled]{ослеплён}. Как обычно, вы можете ослепить только тех существ, которые используют зрение или аналогичное чувство, по решению Мастера.</p>"
+  },
+  {
+   "id": "5HDBvVbfoaXljbch",
+   "slug": "even-the-odds",
+   "name": "Сравняем шансы",
+   "nameEn": "Even the Odds",
+   "level": 4,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "PT10M"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в 10 минут</p><p><strong>Триггер:</strong> Начинается ваш ход.</p><p><strong>Требования:</strong> Вас взяли в тиски.</p><hr /><p>В отчаянные моменты вы блистаете ярче всего. Вы демонстрируете уверенную улыбку или позу, и до конца своего хода получаете кураж.</p>"
+  },
+  {
+   "id": "tmGsnUkPv8SIhBgn",
+   "slug": "flamboyant-athlete",
+   "name": "Броский атлет",
+   "nameEn": "Flamboyant Athlete",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Эксперт Атлетики"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваш кураж позволяет вам совершать невероятные трюки: карабкаться, плавать и прыгать дальше чем обычно. Пока у вас есть кураж, вы получаете следующие преимущества.</p><ul><li>Вы получаете Скорость карабканья и плавания, равную половине вашей наземной Скорости.</li><li>КС для @UUID[Compendium.pf2e.actionspf2e.Item.2HJ4yuEFY1Cast4h]{Прыжков в высоту} и @UUID[Compendium.pf2e.actionspf2e.Item.JUvAvruz7yRQXfz2]{Прыжков в длину} снижается на 10. Это не складывается с другими умениями, которые снижают эти КС.</li><li>Расстояние, которое вы можете преодолеть вертикальным @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Прыжком} увеличивается до 5 футов. Ваше расстояние горизонтального \"Прыжка\" увеличивается до 15 футов если ваша Скорость хотя бы 15 футов, или до 20 футов если ваша Скорость хотя бы 30 футов.</li></ul>"
+  },
+  {
+   "id": "YJIzE2RhGRGfbt9j",
+   "slug": "guardians-deflection-swashbuckler",
+   "name": "Отражение защитника (Сорвиголова)",
+   "nameEn": "Guardian's Deflection (Swashbuckler)",
+   "level": 4,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> По союзнику в вашей досягаемости ближнего боя попали атакой, вы можете видеть атакующего, а для союзника, получающего бонус обстоятельства +2 к КБ, это превратит критическое попадание в обычное попадание или обычное попадание в промах.</p><p><strong>Требования:</strong> Вы владеете одним одноручным оружием ближнего боя и имеете хотя бы одну свободную руку.</p><hr /><p>Вы используете своё оружие, чтобы отразить атаку по вашему союзнику, давая ему бонус обстоятельства +2 КБ против спровоцировавшей атаки. Это делает спровоцировавшее критическое попадание простым попаданием, или делает простое попадание промахом. Вы получаете кураж до конца своего следующего хода.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.w6X7io56B2HHTOvs]</p><p>@UUID[Compendium.pf2e.feat-effects.Item.paKKHPds77fq5VTH]</p>"
+  },
+  {
+   "id": "Qfn7lmOeXfBtpG4O",
+   "slug": "impaling-finisher",
+   "name": "Прокалывающий финишер",
+   "nameEn": "Impaling Finisher",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "finisher",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы колете двух врагов одним выпадом или бьете их вместе одним ударом.</p><p>Сделайте дробящий или колющий @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} ближнего боя и сравните результат броска атаки с КБ вплоть до 2 противников. Один враг должен быть рядом с вами, а другой рядом с первым и стоять сразу за ним на прямой линии, проведённой из вашего пространства.</p><p>Сделайте один бросок урона и примените к каждому существу, в которое попали. <em>\"Прокалывающий финишер\"</em> считается как 2 атаки при расчёте вашего штрафа множественных атак.</p>"
+  },
+  {
+   "id": "ZHPSASbvbbshq1zG",
+   "slug": "leading-dance",
+   "name": "Ведущий танец",
+   "nameEn": "Leading Dance",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "bravado",
+    "move",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Обучен Выступлению"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы рядом с врагом.</p><hr /><p>Вы вовлекаете врага в свой танец. Совершите проверку @Check[performance|against:will]{Выступления} против КС Воли врага, находящегося рядом.</p><hr /><p><strong>Критический успех:</strong> Враг вовлечён в ваш танец. Вы оба двигаетесь вплоть до 10 футов в одном направлении, оставаясь рядом друг с другом. Ваше передвижение не провоцирует реакции от цели (а передвижение цели не провоцирует реакции, потому что это @UUID[Compendium.pf2e-ru.journals.JournalEntry.TE5vtCwJvYQ6Lcjk.JournalEntryPage.IUMmAe6m8ilq2OQ3]{Принудительное передвижение}).</p><p><strong>Успех:</strong> Как критический успех, но вы оба двигаетесь только 5 футов.</p><p><strong>Провал:</strong> Враг не следует за вами. Если хотите, вы можете переместиться на 5 футов, но это движение провоцирует реакции как обычно.</p><p><strong>Критический провал:</strong> Вы запинаетесь, падая @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Ничком} на землю в своем пространстве.</p>"
+  },
+  {
+   "id": "KMVXUgFArcftg1jQ",
+   "slug": "masquerade-of-seasons-stance",
+   "name": "Стойка маскарада сезонов",
+   "nameEn": "Masquerade of Seasons Stance",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "bard",
+    "rogue",
+    "stance",
+    "swashbuckler"
+   ],
+   "rarity": "rare",
+   "prerequisites": [
+    "Обучен Выступлению"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы освоили первые шаги Маскарада Сезонов — танца, который пропитан силой весны, лета, зимы и осени. Выберите один из следующих признаков: @Trait[Water]{вода}, @Trait[Fire]{огонь}, @Trait[Void]{пустота} или @Trait[Cold]{холод}. Вы получаете сопротивление 5 урону, наносимому эффектами с выбранным признаком. Вы можете в любое время использовать действие, чтобы снова принять эту стойку, изменив предоставляемый ей тип сопротивления на любой другой из доступных вариантов. Если вы 12-го уровня или выше, предоставляемое стойкой сопротивление увеличивается и становится равным половине вашего уровня.</p>"
+  },
+  {
+   "id": "NHheDmNB7L4REmlr",
+   "slug": "swaggering-initiative",
+   "name": "Хвастливая инициатива",
+   "nameEn": "Swaggering Initiative",
+   "level": 4,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы собираетесь бросать инициативу.</p><hr /><p>Вы с готовностью ввязываетесь в любую драку. Вы получаете бонус обстоятельства +2 к броску инициативы и можете @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Взаимодействовать}, чтобы вынуть оружие. Если вы действуете первым в бою, вы получаете @UUID[Compendium.pf2e.feat-effects.Item.uBJsxCzNhje8m8jj]{Кураж}.</p>"
+  },
+  {
+   "id": "WGGLlrhV8cKFn1v0",
+   "slug": "twirling-throw",
+   "name": "Закрученный бросок",
+   "nameEn": "Twirling Throw",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "finisher",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Летающий клинок"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваше метательное оружие словно бросает вызов физике, взмывая в воздух и возвращаясь к вам после удара. Совершите \"Удар\" метательным оружием, игнорируя штраф при совершении атаки дальнего боя во 2-м и 3-м шаге дистанции. Это оружие возвращается в вашу руку после этой атаки, если только вы не критически провалили бросок атаки.</p>"
+  },
+  {
+   "id": "Ba6SLqAghsZgqhua",
+   "slug": "agile-maneuvers",
+   "name": "Быстрые манёвры",
+   "nameEn": "Agile Maneuvers",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Эксперт Атлетики"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы легко совершаете манёвры против своих врагов. Ваши действия @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Захватить}, @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Опрокинуть}, @UUID[Compendium.pf2e.actionspf2e.Item.lOE4yjUnETTdaf2T]{Переставить}, @UUID[Compendium.pf2e.actionspf2e.Item.Dt6B1slsBy8ipJu9]{Разоружить} и @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Толкнуть} имеют сниженный штраф множественных атак. Даже если у вашего оружия или безоружной атаки нет признака @Trait[Agile]{быстрое}, штраф −4 если действие является второй атакой, или −8, если это ваша третья или последующая атака. Если ваше оружие или безоружная атака @Trait[Agile]{быстрая} и у вас есть кураж, штраф уменьшается больше, до −3 для второй атаки, и до −6 для третьей и последующих.</p>"
+  },
+  {
+   "id": "7KT4huf0iPaBGD7R",
+   "slug": "combination-finisher",
+   "name": "Совмещённый финишер",
+   "nameEn": "Combination Finisher",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы объединяете серию атак с мощным завершающим ударом. @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удары} ваших финишеров имеют сниженный штраф множественных атак: −4 (или −3 для оружия с признаком @Trait[Agile]{быстрое}) для второй атаки в ваш ход, или −8 (−6 для оружия с признаком @Trait[Agile]{быстрое}) для третьей и последующих атак в ваш ход, вместо −5 и −10, соответственно.</p>"
+  },
+  {
+   "id": "SVcaYXIj8rmvg096",
+   "slug": "fight-or-flight",
+   "name": "Бей или беги",
+   "nameEn": "Fight or Flight",
+   "level": 6,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "gunslinger",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы получаете состояние @Condition[Frightened]{Напуган}.</p><hr /><p>Вы научились использовать прилив адреналина, приходящий со страхом. Вы можете нанести \"Удар\" ближнего боя по существу, вызвавшему состояние @Condition[Frightened]{напуган} в вашей досягаемости или \"Переместиться\" вплоть до вашей Скорости от эффекта или существа вызвавшего у вас состояние @Condition[Frightened]{напуган}.</p>"
+  },
+  {
+   "id": "RlKGaxQWWLa7xJSc",
+   "slug": "pirouette",
+   "name": "Пируэт",
+   "nameEn": "Pirouette",
+   "level": 6,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "bard",
+    "rogue",
+    "swashbuckler"
+   ],
+   "rarity": "rare",
+   "prerequisites": [
+    "Стойка маскарада сезонов"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы в Стойке Маскарада Сезонов.</p><p><strong>Триггер:</strong> Враг целится в вас @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Ударом}.</p><hr /><p>Вы грациозно прокручиваетесь на одной ноге, чтобы уклониться от атаки противника. Вы получаете бонус обстоятельства +2 к КБ против спровоцировавшей атаки. Если атака промахивается по вам, то вы сразу можете сделать @UUID[Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB]{Шаг}. Если атака всё равно попадает по вам, уменьшите наносимый ею урон на величину, равную половине вашего уровня; это снижение урона применяется после подсчёта иммунитетов, сопротивлений и слабостей.</p>"
+  },
+  {
+   "id": "qeLpqH2cMSmIrILV",
+   "slug": "precise-finisher",
+   "name": "Точный финишер",
+   "nameEn": "Precise Finisher",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Уверенный финишер"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Даже когда ваш противник избегает вашего @UUID[Compendium.pf2e.actionspf2e.Item.K878asDgf1EF0B9S]{Уверенного финишера}, вы всё равно можете попасть в жизненно важное место. При провале <em>\"Уверенного финишера\"</em>, вместо половины урона, вы применяете свой полный урон <em>\"Точного удара\"</em>.</p>"
+  },
+  {
+   "id": "NMWXHGWUcZGoLDKb",
+   "slug": "reactive-strike",
+   "name": "Реагирующий удар",
+   "nameEn": "Reactive Strike",
+   "level": 6,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "barbarian",
+    "champion",
+    "commander",
+    "exemplar",
+    "guardian",
+    "magus",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Существо в вашей досягаемости совершает действие @Trait[Manipulate]{воздействия} или @Trait[Move]{движения}, атаку дальнего боя, или покидает квадрат во время используемого действия @Trait[Move]{движения}.</p><hr /><p>Вы набрасываетесь на врага, который открылся для удара. Совершите @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} ближнего боя по спровоцировавшему существу. Если ваша атака является критическим попаданием, и спровоцировавшее действие имело признак @Trait[Manipulate]{воздействие}, то вы прерываете это действие. Штраф множественных атак не применяется к этому \"Удару\", а сам он не учитывается при подсчёте вашего штрафа множественных атак.</p>"
+  },
+  {
+   "id": "IEbnal1VJySrhxFR",
+   "slug": "stellas-stab-and-snag",
+   "name": "Удар с подрезанием Стеллы",
+   "nameEn": "Stella's Stab and Snag",
+   "level": 6,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "rogue",
+    "swashbuckler"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Эксперт Воровства"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете колющим или рубящим оружием ближнего боя.</p><hr /><p>Вы бросаетесь к своему противнику, стремясь ударить его ножом и перерезать его кошельки одним движением. @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Переместитесь} вплоть до своей Скорости; это движение не провоцирует реакций, провоцируемых движением. В любой момент во время этого движения вы можете нанести \"Удар\" по противнику в досягаемости. Если этот \"Удар\" будет успешным, вы можете совершить проверку Воровства, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.RDXXE7wMrSPCLv5k]{Украсть} у цели.</p>"
+  },
+  {
+   "id": "9CXQhg4YprPhqzoL",
+   "slug": "vexing-tumble",
+   "name": "Раздражающие кувырки",
+   "nameEn": "Vexing Tumble",
+   "level": 6,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "bravado",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы кувыркаетесь вокруг своих врагов, умело избегая их реакций. Сделайте @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Перемещение} вплоть до половины своей Скорости и киньте проверку @Check[acrobatics]{Акробатики}. Последовательно сравните результат с КС Рефлекса каждого врага, в чьей досягаемости вы были в начале или в которую попадали во время движения.</p><hr /><p><strong>Критический успех:</strong> Это передвижение не провоцирует реакции от этого врага, до конца вашего хода этот враг для вас @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]</p><p><strong>Успех:</strong> Это передвижение не провоцирует реакции от этого врага.</p><p><strong>Критический провал:</strong> Ваше передвижение мгновенно завершается когда вы входите в досягаемость существа; если вы начинали в досягаемости этого существа, то не двигаетесь.</p>"
+  },
+  {
+   "id": "dxujgA0NgiEvA0H8",
+   "slug": "bleeding-finisher",
+   "name": "Кровоточащий финишер",
+   "nameEn": "Bleeding Finisher",
+   "level": 8,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "finisher",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваш удар вызывает обильное кровотечение. Сделайте рубящий или колющий @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар}. Если вы попадаете, цель также получает @UUID[Compendium.pf2e.conditionitems.Item.lDVqvLKA6eF3Df60]{Продолжительный урон} кровотечением, равный урону финишера от <em>\"Точного удара\"</em>.</p>"
+  },
+  {
+   "id": "pBlmJIHlSyt4zpHv",
+   "slug": "cannonball-fall",
+   "name": "Падение пушечным ядром",
+   "nameEn": "Cannonball Fall",
+   "level": 8,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter",
+    "gunslinger",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Обучен Акробатике или Атлетике"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы выше противника.</p><p>Вы научились быстро снижаться с внезапной остановкой - прямо на врага. Вы намеренно падаете на врага, находящегося в радиусе 10 футов от вас по горизонтали, и можете точно прицелиться в него с высоты равной (5 * ваш уровень) футов. Вы получаете урон как обычно; враг должен совершить спасбросок @Check[reflex|against:class] против вашего КС класса, со следующими результатами, вместо обычных правил падения на существо. Если способность уменьшает количество получаемого вами урона при падении, урон противника зависит от урона, которое вы получили бы до этого уменьшения. Кроме того, если у вас есть возможность контролировать свой спуск, например держась за веревку или сползая по находящейся рядом стене, вы не падаете @Condition[Prone]{ничком}, даже если получаете урон от падения.</p><hr /><p><strong>Критический успех:</strong> Враг не получает урона.</p><p><strong>Успех:</strong> Враг получает четверть дробящего урона, от того сколько вы получили бы при падении.</p><p><strong>Провал:</strong> Враг получает половину дробящего урона, от того сколько вы получили бы при падении, и падает @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Ничком}.</p><p><strong>Критический провал:</strong> Существо получает столько же дробящего урона, сколько вы получили бы при падении, падает @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Ничком} и @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ошеломлено 1}.</p>"
+  },
+  {
+   "id": "lGuoGim7J8Z97kor",
+   "slug": "distracting-toss",
+   "name": "Отвлекающий бросок",
+   "nameEn": "Distracting Toss",
+   "level": 8,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "bravado",
+    "flourish",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы подбрасываете одно оружие в воздух, чтобы отвлечь внимание, и бросаете другое. Выберите существо в радиусе 30 футов и сделайте [[/act feint traits=bravado]]{Финт} против него; вы можете пытаться совершить этот \"Финт\", даже если цель не в вашей досягаемости ближнего боя, и если она станет @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнута врасплох}, это также применяется для ваших метательных атак на время продолжительности.</p><p>Независимо от результата, вы можете @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Взаимодействовать}, чтобы выхватить метательное оружие и совершить @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} по цели. Если у вас есть свободная рука, вы ловите подброшенное оружие, если только вы не критически провалили попытку \"Финта\", и в этом случае оно падает на землю у ваших ног.</p>"
+  },
+  {
+   "id": "PP1gfRCc1YwnQGxp",
+   "slug": "dual-finisher",
+   "name": "Двойной финишер",
+   "nameEn": "Dual Finisher",
+   "level": 8,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "finisher",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете двумя оружиями ближнего боя, по одному в каждой руке.</p><hr /><p>Вы разделяете свои атаки. Сделайте 2 @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удара} ближнего боя, по одному каждым требуемым оружием, каждый по разному противнику. Если второй \"Удар\" сделан оружием без признака @Trait[Agile]{быстрое}, он получает штраф −2.</p><p>Увеличьте ваш штраф множественных атак только после совершения обоих \"Ударов\".</p>"
+  },
+  {
+   "id": "SAOtGk9k8veaX3Ww",
+   "slug": "flamboyant-cruelty",
+   "name": "Броская жестокость",
+   "nameEn": "Flamboyant Cruelty",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "swashbuckler"
+   ],
+   "rarity": "rare",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы любите пинать своих врагов, когда они упали, и когда вы это делаете, вы выглядите потрясающе. Когда вы совершаете @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} оружием ближнего боя по врагу, который имеет хотя бы 2 из следующих состояний, то вы получаете бонус обстоятельства к броску урона, равный количеству имеющихся у врага состояний. Считаются следующие состояния: @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Истощён}, @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Напуган}, @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Неуклюжесть}, @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Одурманен}, @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Ослаблен} и @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Тошнота}. Если вы попадаете по такому врагу, то до конца своего хода получаете бонус обстоятельства +1 к проверкам навыков, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.21WIfSu7Xd7uKqV8]{Проскочить}, и выполнения действий, дающих кураж вашему стилю сорвиголовы.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.v2HDcrxQF2Dncjbs]</p>"
+  },
+  {
+   "id": "DfSe0BFocS9AuJTP",
+   "slug": "flashy-roll",
+   "name": "Эффектный перекат",
+   "nameEn": "Flashy Roll",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Эффектное уклонение"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете использовать @UUID[Compendium.pf2e.feats-srd.Item.TnYHtN9gQASqOnii] до совершения спасброска Рефлекса. Если вы так делаете, то бонус обстоятельства применяется к вашему спасброску Рефлекса против спровоцировавшего эффекта.</p><p>Когда вы используете <em>\"Эффектное уклонение\"</em> и спровоцировавшая атака проваливается или критически проваливается, либо когда вы получаете успех или критический успех при спасброске Рефлекса, то в рамках этой реакции вы можете @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Переместиться} на расстояние вплоть до 10 футов. Если вы так делаете, то реакция получает признак @Trait[Move]{движение}. Вы можете использовать <em>\"Эффектное уклонение\"</em> когда @UUID[Compendium.pf2e.actionspf2e.Item.cS9nfDRGD83bNU1p]{Летите} или @UUID[Compendium.pf2e.actionspf2e.Item.c8TGiZ48ygoSPofx]{Плывёте} вместо \"Перемещения\", если у вас есть соответствующий вид движения.</p>"
+  },
+  {
+   "id": "gYcmow7HM8J3giwL",
+   "slug": "grand-dance",
+   "name": "Великий танец",
+   "nameEn": "Grand Dance",
+   "level": 8,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "bard",
+    "rogue",
+    "swashbuckler"
+   ],
+   "rarity": "rare",
+   "prerequisites": [
+    "Стойка маскарада сезонов"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы в Стойке Маскарада Сезонов.</p><hr /><p>Вы можете призвать всю магию великого танца Бопана. @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Переместитесь} вплоть до своей Скорости; во время этого \"Перемещения\" вы можете ходить по воздуху, как если бы это была твёрдая земля. Таким образом, вы можете подниматься и спускаться под углом не более 45 градусов. Вы должны закончить своё \"Перемещение\" на поверхности, которая способна удержать вас, иначе вы упадёте.</p>"
+  },
+  {
+   "id": "jZy91ekcS9ZqmdEH",
+   "slug": "knights-retaliation",
+   "name": "Возмездие рыцаря",
+   "nameEn": "Knight's Retaliation",
+   "level": 8,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "fighter",
+    "swashbuckler"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Обучен Атлетике"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Существо-@Trait[Undead]{нежить} в вашей досягаемости критически промахивается по вам \"Ударом\".</p><hr /><p>Вы отбиваете удар противника в сторону и поворачиваетесь, выводя противника из равновесия. Вы пытаетесь @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP], @UUID[Compendium.pf2e.actionspf2e.Item.Dt6B1slsBy8ipJu9] или @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731] спровоцировавшее существо.</p>"
+  },
+  {
+   "id": "jkBzlMB4TS1sS2Fm",
+   "slug": "stunning-finisher",
+   "name": "Ошеломляющий финишер",
+   "nameEn": "Stunning Finisher",
+   "level": 8,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "finisher",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы пытаетесь нанести вызывающий головокружение удар. Сделайте @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} ближнего боя. Если вы попадаете, ваш враг должен совершить спасбросок @Check[fortitude|against:swashbuckler|traits:incapacitation]{Стойкости} против вашего КС класса со следующими результатами; спасбросок имеет признак @Trait[Incapacitation]{недееспособность}.</p><hr /><p><strong>Критический успех:</strong> Цель невредима.</p><p><strong>Успех:</strong> Цель не может использовать реакции до своего следующего хода.</p><p><strong>Провал:</strong> Цель @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ошеломлена 1}.</p><p><strong>Критический провал:</strong> Цель @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ошеломлена 3}.</p>"
+  },
+  {
+   "id": "2MHzEh1KUQEbhjUf",
+   "slug": "vivacious-bravado",
+   "name": "Энергичная бравада",
+   "nameEn": "Vivacious Bravado",
+   "level": 8,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы получили кураж в этом ходу.</p><hr /><p>Ваше эго раздувается, давая вам временную передышку от боли. Вы получаете временные ОЗ, равные вашему уровню + модификатор Харизмы, которые длятся до начала вашего следующего хода.</p>"
+  },
+  {
+   "id": "tDWc2LQNl0Op1Auq",
+   "slug": "buckler-dance",
+   "name": "Танец с баклером",
+   "nameEn": "Buckler Dance",
+   "level": 10,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "stance",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете @UUID[Compendium.pf2e.equipment-srd.Item.1k3AsSW7lpU0kEpY]{Баклером}.</p><hr /><p>Вы крутите своим баклером, защищаясь от каждой атаки. У вас постоянно поднят баклер, как если бы вы использовали @UUID[Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm]{Поднять щит}. Это работает пока вы удовлетворяете требованиям действия (и как следствие стойки).</p>"
+  },
+  {
+   "id": "fzERYW7BJQoxlvoD",
+   "slug": "corpse-killers-defiance",
+   "name": "Стойкость истребителя нежити",
+   "nameEn": "Corpse-Killer's Defiance",
+   "level": 10,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "barbarian",
+    "swashbuckler"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы уничтожаете противника-@Trait[Undead]{нежить}.</p><hr /><p>Вы бросаете вызов Тар-Бафону с каждым уничтоженным противником-нежитью, используя свою победу для сплочения союзников. Союзники, которые могут вас видеть, получают бонус состояния +1 к атакам и броскам урона против нежити на 1 раунд или бонус состояния +2 к атакам и броскам урона против нежити на 2 раунда, если уничтоженный противник-нежить был существом вашего уровня или выше.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.ctiTtuRWFjAnWdYQ]</p><p>@UUID[Compendium.pf2e.feat-effects.Item.3WzaQKb10AYLdTsQ]</p>"
+  },
+  {
+   "id": "lk80TBn933RECRD7",
+   "slug": "dazzling-display",
+   "name": "Ослепительное зрелище",
+   "nameEn": "Dazzling Display",
+   "level": 10,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter",
+    "ranger",
+    "rogue",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Эксперт Запугивания"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы демонстрируете ошеломляющее мастерство, например, крутитесь и сверкаете оружием, что нервирует противников. Совершите проверки Запугивания, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Деморализовать} каждого врага в радиусе 30 футов. Если ваше последнее действие было критическим попаданием по врагу или снизило его ОЗ до 0, вы получаете бонус обстоятельства +1 к проверкам Запугивания. Независимо от результатов проверки, каждое существо становится временно иммунно к <em>\"Ослепительному зрелищу\"</em> на 1 минуту.</p>"
+  },
+  {
+   "id": "SlMkuKMny7hWdNxL",
+   "slug": "derring-do",
+   "name": "Безрассудство",
+   "nameEn": "Derring-Do",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "fortune",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Когда вы объединяете свой кураж с ещё большей безрассудностью, это имеет тенденцию каким-то образом работать. Когда у вас уже есть @UUID[Compendium.pf2e.classfeatures.Item.LzYi0OuOoypNb6jd]{Кураж}, то для проверок, к которым применяется бонус @UUID[Compendium.pf2e.classfeatures.Item.TALz3cU06Hb14Key]{Стильного бойца}, вы можете бросить дважды и использовать наибольший результат (@UUID[Compendium.pf2e.actionspf2e.Item.21WIfSu7Xd7uKqV8]{Проскочить} и любые действия навыков с признаком @Trait[Bravado]{бравада}).</p>"
+  },
+  {
+   "id": "9VGmE7X4aK2W8YWj",
+   "slug": "dueling-dance-swashbuckler",
+   "name": "Дуэльный танец (Сорвиголова)",
+   "nameEn": "Dueling Dance (Swashbuckler)",
+   "level": 10,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "stance",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Экстравагантное парирование"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете только одним одноручным оружием ближнего боя и имеете хотя бы одну свободную руку.</p><hr /><p>Используя вашу свободную руку для опоры и равновесия, вы одновременно атакуете и защищаетесь оружием.</p><hr /><p>Когда вы в этой стойке, то постоянно получаете преимущества от @UUID[Compendium.pf2e.feats-srd.Item.WcY7H7mRiK2VDquV]{Экстравагантного парирования}.</p>"
+  },
+  {
+   "id": "SlwgsFXscR49tRio",
+   "slug": "halyard-strike",
+   "name": "Фальная атака",
+   "nameEn": "Halyard Strike",
+   "level": 10,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "fighter",
+    "flourish",
+    "gunslinger",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> В вашей досягаемости находится верёвка, или у вас в руках есть верёвка или абордажное орудие.</p><hr /><p>Вы научились уверенно драться, раскачиваясь на веревке. Вы хватаетесь за ближайшую веревку, цепляетесь веревкой за подходящую поверхность или стреляете из абордажного орудия в твердую поверхность, а затем раскачиваетесь вплоть до вашей удвоенной Скорости. Вы можете нанести \"Удар\" используя одноручное оружие или безоружную атаку в любой момент этого движения. Если вы критически проваливаете этот \"Удар\", ваше движение заканчивается в том месте, где вы пытались его нанести.</p><hr /><p><strong>Особенность:</strong> Если у вас есть @UUID[Compendium.pf2e.feats-srd.Item.l1eCHNahsBb7rUkT]{Посвящение пирата} и во время этого перемещения вы поднялись на борт или высадились с лодки или аналогичного транспорта, \"Удар\" наносит одну дополнительную кость урона оружия.</p>"
+  },
+  {
+   "id": "uotQ9yqetPoAWrfW",
+   "slug": "reflexive-riposte",
+   "name": "Рефлекторная контратака",
+   "nameEn": "Reflexive Riposte",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Своевременная контратака"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете контратаковать почти не задумываясь. В начале каждого своего хода, когда вы восстанавливаете действия, вы получаете дополнительную реакцию, которую можете использовать только для @UUID[Compendium.pf2e.actionspf2e.Item.EfjoIuDmtUn4yiow]{Своевременной контратаки}.</p>"
+  },
+  {
+   "id": "gHkRvvdjNv6nfh9Y",
+   "slug": "stumbling-finisher",
+   "name": "Спотыкающийся финишер",
+   "nameEn": "Stumbling Finisher",
+   "level": 10,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "finisher",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваша великолепная демонстрация боевого мастерства заставляет противника пятиться назад. Сделайте @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар}. При попадании цель отталкивается назад на 5 футов (на 10 футов при критическом попадании).</p>"
+  },
+  {
+   "id": "RG6PAQuPho2MWdmZ",
+   "slug": "switcheroo",
+   "name": "Подмена",
+   "nameEn": "Switcheroo",
+   "level": 10,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы являетесь целью атаки дальнего боя.</p><p><strong>Требования:</strong> Вы рядом с врагом и у вас есть кураж.</p><hr /><p>Вы пытаетесь ловко поменяться местами с соседним врагом, чтобы избежать атаки. Выберите соседнего врага и попытайтесь [[/act reposition]]{Переставить} его. Вместо обычных результатов \"Перестановки\", используйте следующие.</p><hr /><p><strong>Критический успех:</strong> Вы меняетесь местами с целевым врагом, и он становится целью спровоцировавшей атаки.</p><p><strong>Успех:</strong> Как критический успех, но цель получает @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#ukrytie]{Небольшое укрытие} от спровоцировавшей атаки, и вы теряете свой кураж.</p><p><strong>Провал:</strong> Вы теряете свой кураж.</p><p><strong>Критический провал:</strong> Вы становитесь @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнуты врасплох} для спровоцировавшей атаки, и теряете свой кураж.</p>"
+  },
+  {
+   "id": "DLkMoVb8qb4qxnx3",
+   "slug": "targeting-finisher",
+   "name": "Прицельный финишер",
+   "nameEn": "Targeting Finisher",
+   "level": 10,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "finisher",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваша атака вредит и мешает врагу. Выберите определённую часть врага из списка ниже и сделайте @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар}.</p><p>Если вы попадаете в цель и наносите урон, примените эффект, соответствующий выбранной части. Эта помеха длится до конца вашего следующего хода. При критическом попадании вы также применяете меньший эффект, длящийся в течение 1 минуты.</p><ul><li><strong>Голова:</strong> Цель @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Одурманена 2}. При критическом попадании она также @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Одурманена 1} на 1 минуту.</li><li><strong>Ноги:</strong> Цель получает штраф состояния −10 футов к своим Скоростям. При критическом попадании она еще получает штраф состояния −5 футов к своим Скоростям на 1 минуту.</li><li><strong>Рука (или другая конечность используемая для атаки, такая как щупальце):</strong> Цель @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Ослаблена 2}. При критическом попадании она также @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Ослаблена 1} на 1 минуту.</li></ul><p>@UUID[Compendium.pf2e.feat-effects.Item.se36qcZiG3T0ps5U]</p>"
+  },
+  {
+   "id": "D2KSVHPRlBEibrV8",
+   "slug": "cheat-death",
+   "name": "Обмануть смерть",
+   "nameEn": "Cheat Death",
+   "level": 12,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы получаете урон, который снизит ваши ОЗ до 0.</p><hr /><p>Каким-то образом вы всегда ускользаете, находясь на волосок от смерти. Вы избегаете потери сознания или смерти, оставаясь с 1 ОЗ и получая кураж, но также становитесь @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{Обречены 1} (или увеличиваете своё состояние @Condition[Doomed]{обречён} на 1, если оно у вас уже было).</p><p>Вы не можете снизить или игнорировать состояние @Condition[Doomed]{обречён} от <em>\"Обмануть смерть\"</em>. Состояние @Condition[Doomed]{обречён} от <em>\"Обмануть смерть\"</em> длится 10 минут, однако это не влияет на продолжительность любого другого имеющегося у вас состояния @Condition[Doomed]{обречён}.</p>"
+  },
+  {
+   "id": "IaJ91ilthFr6PA9q",
+   "slug": "get-used-to-disappointment",
+   "name": "Привыкай к разочарованию",
+   "nameEn": "Get Used to Disappointment",
+   "level": 12,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "bravado",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Эксперт Запугивания"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Начинается ваш ход, и одна цель в радиусе 30 футов в свой последний ход провалила бросок атаки или проверку навыка против вас.</p><hr /><p>Вы с самодовольством и развязностью используете неудачу противника, напоминая ему о пропасти в мастерстве между ним и вами. Вы пытаетесь [[/act demoralize traits=bravado]]{Деморализовать} врага. Независимо от результата, существо становится временно иммунным на 1 минуту.</p>"
+  },
+  {
+   "id": "Px1QZY0NdO9WAQQS",
+   "slug": "mobile-finisher",
+   "name": "Подвижный финишер",
+   "nameEn": "Mobile Finisher",
+   "level": 12,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "finisher",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы атакуете в движении. Сделайте @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Перемещение}, а затем @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар}.</p><p>Вы можете использовать <em>\"Подвижный финишер\"</em> когда @UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{Карабкаетесь}, @UUID[Compendium.pf2e.actionspf2e.Item.cS9nfDRGD83bNU1p]{Летите}, @UUID[Compendium.pf2e.actionspf2e.Item.c8TGiZ48ygoSPofx]{Плывёте} или @UUID[Compendium.pf2e.actionspf2e.Item.H6v1VgowHaKHnVlG]{Роете} вместо \"Перемещения\", если у вас есть соответствующий вид движения.</p>"
+  },
+  {
+   "id": "azF1RvMTwCPaJr1F",
+   "slug": "the-bigger-they-are",
+   "name": "Чем они больше...",
+   "nameEn": "The Bigger They Are",
+   "level": 12,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "bravado",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>С безрассудной стремительностью вы мчитесь, прыгаете и вертитесь вокруг существа, чтобы найти более уязвимое место. Попытайтесь [[/act tumble-through]]{Проскочить} мимо существа, хотя бы на один размер больше вас, со следующими эффектами.</p><hr /><p><strong>Критический успех:</strong> Вы двигаетесь через пространство существа, считая квадраты в его пространстве @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#mestnostь]{Сложной местностью} (каждые 5 футов требуют 10 футов движения). Если у вас недостаточно Скорости, чтобы передвинуться через всё пространство существа, эффект становится провалом. Если вы успешно проходите через квадрат цели, она получает слабость к вашему точному урону, равную половине вашего уровня, которая длится до конца вашего хода.</p><p><strong>Успех:</strong> Как успех, но слабость применяется только для следующей атаки, которую вы совершаете по цели.</p><p><strong>Провал:</strong> Ваше движение заканчивается, и вы провоцируете реакции, как если бы вы вышли из квадрата, в котором вы начали движение.</p><p><strong>Критический провал:</strong> Как провал, но вы падаете @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Ничком}.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.SLXhPgaeKB0W3k1D]</p>"
+  },
+  {
+   "id": "TdwC9rTGgtF4CQ25",
+   "slug": "flamboyant-leap",
+   "name": "Броский прыжок",
+   "nameEn": "Flamboyant Leap",
+   "level": 14,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Броский атлет",
+    "Мастер Атлетики"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы способны использовать финишер.</p><hr /><p>Вы стильно прыгаете и наносите мощный финишер. Сделайте @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Прыжок}, @UUID[Compendium.pf2e.actionspf2e.Item.2HJ4yuEFY1Cast4h]{Прыжок в высоту} или @UUID[Compendium.pf2e.actionspf2e.Item.JUvAvruz7yRQXfz2]{Прыжок в длину} и выполните 1 финишер за одиночное действие (@Glyph[Action 1]) в любой момент во время прыжка; этот финишер не может быть таким, который уже включает в себя другое перемещение, как, например, @UUID[Compendium.pf2e.feats-srd.Item.Px1QZY0NdO9WAQQS]{Подвижный финишер}. Сразу же после финишера, если вы находитесь в воздухе то @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.QnqlEgRJdEsrdM9q]{Падаете} на землю, даже если вы не достигли максимальной дистанции прыжка. Если расстояние, которое вы падаете, не превышает высоты вашего прыжка, то вы не получаете урона и приземляетесь на ноги.</p><p>Когда пытаетесь сделать \"Прыжок в высоту\" или \"Прыжок в длину\" во время <em>\"Броского прыжка\"</em>, определите КС, используя КС \"Прыжка в длину\", и увеличивайте вашу максимальную дистанцию до удвоенной Скорости.</p>"
+  },
+  {
+   "id": "HquaVwjOLSPzcJgB",
+   "slug": "impossible-riposte",
+   "name": "Невероятная контратака",
+   "nameEn": "Impossible Riposte",
+   "level": 14,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Своевременная контратака"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваши контратаки могут отразить удары туда, откуда они пришли. В дополнение к обычному триггеру, вы можете использовать @UUID[Compendium.pf2e.classfeatures.Item.Jtn7IugykXDlIoZq]{Своевременную контратаку} с триггером \"Враг вне вашей досягаемости критически проваливает бросок атаки по вам\".</p><p>Когда вы используете <em>\"Своевременную контратаку\"</em> с этим новым триггером против атаки дальнего боя, ваш @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} отражает часть спровоцировавшего эффекта обратно в его источник. Сравните результат своего броска атаки с КБ спровоцировавшего врага.</p><p>При попадании вы наносите нормальное количество урона вашего \"Удара\", но тип урона меняется на такой, какой был у спровоцировавшей атаки. Например, если вы использовали <em>\"Своевременную контратаку\"</em>, чтобы отразить @UUID[Compendium.pf2e.spells-srd.Item.ZxHC7V7HtjUsB8zH], ваш \"Удар\" нанесёт урон огнём вместо его обычного типа урона.</p>"
+  },
+  {
+   "id": "BuaTJxALqxM5EZav",
+   "slug": "perfect-finisher",
+   "name": "Идеальный финишер",
+   "nameEn": "Perfect Finisher",
+   "level": 14,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "finisher",
+    "fortune",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы фокусируете свой кураж на безупречной атаке. Выполните @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар}, сделав бросок атаки дважды и использовав лучший результат.</p>"
+  },
+  {
+   "id": "kTRGAST9J9ZxJZ4A",
+   "slug": "twinned-defense-swashbuckler",
+   "name": "Парная защита (Сорвиголова)",
+   "nameEn": "Twinned Defense (Swashbuckler)",
+   "level": 14,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "stance",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Парное парирование"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете двумя оружиями ближнего боя, по одному в каждой руке</p><hr /><p>Вы всегда готовы использовать своё второстепенное оружие, чтобы прервать нападения на вас. Пока находитесь в этой стойке, вы постоянно получаете преимущества от @UUID[Compendium.pf2e.feats-srd.Item.Y8LHfkzGyOhPlUou]{Парного парирования}.</p>"
+  },
+  {
+   "id": "e8ChYAaQ9Aa8aZES",
+   "slug": "deadly-grace",
+   "name": "Смертельная грация",
+   "nameEn": "Deadly Grace",
+   "level": 16,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваши грациозные атаки особенно мощны. Когда вы совершаете критическое попадание оружием ближнего боя с признаком @Trait[Agile]{быстрое} или @Trait[Finesse]{точное}, у которого есть признак @Trait[Deadly]{смертельное}, то вы удваиваете количество костей урона от этого признака. Когда вы владеете оружием ближнего боя с признаком @Trait[Agile]{быстрое} или @Trait[Finesse]{точное}, но без признака @Trait[Deadly]{смертельное}, вместо этого оно получает признак @Trait[Deadly d8]{смертельное d8}.</p>"
+  },
+  {
+   "id": "D71A2ZQfz9MVndqI",
+   "slug": "felicitous-riposte",
+   "name": "Удачная контратака",
+   "nameEn": "Felicitous Riposte",
+   "level": 16,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "fortune",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы пользуетесь открывшимися возможностями для атаки со сверхъестественными шансами. Когда вы выполняете @UUID[Compendium.pf2e.classfeatures.Item.Jtn7IugykXDlIoZq]{Своевременную контратаку}, сделайте бросок атаки дважды и используйте лучший результат.</p>"
+  },
+  {
+   "id": "83zzG4XBiL5I3NZv",
+   "slug": "revitalizing-finisher",
+   "name": "Оживляющий финишер",
+   "nameEn": "Revitalizing Finisher",
+   "level": 16,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "finisher",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваша развязность вселяет уверенность в вас и ваших союзников. Сделайте @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар}. При попадании вы и все союзники в радиусе 30 футов получаете временные ОЗ, равные половине вашего уровня.</p><p><strong>Провал:</strong> Вы получаете временные ОЗ в количестве, равном половине своего уровня.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.EgOcWruvNdVIpNAC]</p>"
+  },
+  {
+   "id": "uAdnQZSkUuxcpEwz",
+   "slug": "incredible-luck-swashbuckler",
+   "name": "Невероятная удача (Сорвиголова)",
+   "nameEn": "Incredible Luck (Swashbuckler)",
+   "level": 18,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "fortune",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Очарованная жизнь"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Кажется, вы всегда оправляетесь от самого худшего. Когда вы используете @UUID[Compendium.pf2e.feats-srd.Item.DkoxNw9tsFFXrfJY]{Очарованную жизнь}, сделайте спасбросок дважды (с учётом бонуса обстоятельства +2 от <em>\"Очарованной жизни\"</em>), и используйте лучший результат.</p>"
+  },
+  {
+   "id": "XfCPAoNdF2XMnH7K",
+   "slug": "lethal-finisher",
+   "name": "Летальный финишер",
+   "nameEn": "Lethal Finisher",
+   "level": 18,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "death",
+    "finisher",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Точный удар 6d6"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы бьете врага в жизненно важный орган, возможно убивая его на месте. Совершите @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар}. В случае успеха вы отказываетесь от урона точного удара финишера. Вместо этого, ваша цель получает дополнительный точный урон в зависимости от спасброска @Check[fortitude|against:swashbuckler]{Стойкости} против вашего КС класса. Если ваш \"Удар\" был критическим попаданием, то результат спасброска цели становится на одну степень хуже.</p><hr /><p><strong>Критический успех:</strong> Вы наносите 6 точного урона.</p><p><strong>Успех:</strong> Вы наносите 6d6 точного урона.</p><p><strong>Провал:</strong> Вы наносите 12d6 точного урона.</p><p><strong>Критический провал:</strong> Вы наносите 18d6 точного урона.</p>"
+  },
+  {
+   "id": "uIL1pbp7jhYMjYLS",
+   "slug": "parry-and-riposte",
+   "name": "Парирование и контратака",
+   "nameEn": "Parry and Riposte",
+   "level": 18,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Своевременная контратака"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваши парирования и финишеры позволяют вам произвести контратаку при малейшей провокации.</p><p>Вы можете использовать @UUID[Compendium.pf2e.actionspf2e.Item.EfjoIuDmtUn4yiow]{Своевременную контратаку} против врага, который провалил @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} по вам (а не только критически провалил), с учётом того, что вы нанесли этому существу урон финишером в свой прошлый ход и в данный момент имеете бонус обстоятельства к КБ от признака оружия @Trait[Parry]{парирование} или @UUID[Compendium.pf2e.feats-srd.Item.WcY7H7mRiK2VDquV]{Экстравагантного парирования}.</p>"
+  },
+  {
+   "id": "a5jZJPZO8RPQjqE7",
+   "slug": "illimitable-finisher",
+   "name": "Безграничный финишер",
+   "nameEn": "Illimitable Finisher",
+   "level": 20,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "finisher",
+    "flourish",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваши удары продолжаются бесконечно. Сделайте @UUID[Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB]{Шаг} и попытайтесь совершить финишер стоимостью в одно действие (@Glyph[Action 1]). Этот \"Удар\" получает признак @Trait[Bravado]{бравада}, потенциально восстанавливая ваш @UUID[Compendium.pf2e.classfeatures.Item.LzYi0OuOoypNb6jd]; если вы восстанавливаете кураж, вы можете мгновенно использовать другой финишер как часть этого действия, игнорируя ограничение на использование действий с признаком @Trait[Attack]{атака} после финишера.</p>"
+  },
+  {
+   "id": "jG9YwAAvNbCShumf",
+   "slug": "inexhaustible-countermoves",
+   "name": "Неиссякаемые контрудары",
+   "nameEn": "Inexhaustible Countermoves",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете реагировать всякий раз, когда враг оставляет брешь в своей защите. В начале хода каждого врага вы получаете дополнительную реакцию, которую вы можете использовать только во время этого хода, чтобы сделать @UUID[Compendium.pf2e.classfeatures.Item.Jtn7IugykXDlIoZq]{Своевременную контратаку}, или @UUID[Compendium.pf2e.classfeatures.Item.hmShTfPOcTaKgbf4]{Реагирующий удар} если у вас есть эта реакция.</p>"
+  },
+  {
+   "id": "Oo3yRbmrgqi8dmVs",
+   "slug": "panache-paragon",
+   "name": "Образчик куража",
+   "nameEn": "Panache Paragon",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы находите возможности совершать стильные трюки в моменты между ударами сердца других людей и морганием глаз. Вы постоянно @UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{Ускорены}. Вы можете использовать это дополнительное действие только на выполнение действий с признаком @Trait[Bravado]{бравада}.</p>"
+  },
+  {
+   "id": "k2hxQ9SPOM7aFWQZ",
+   "slug": "vivacious-afterimage",
+   "name": "Яркий образ",
+   "nameEn": "Vivacious Afterimage",
+   "level": 20,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "illusion",
+    "occult",
+    "swashbuckler",
+    "visual"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Энергичная скорость"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> У вас есть кураж.</p><hr /><p>Вы двигаетесь так быстро, что создаете недолговечный послеобраз, выглядящий точно так же, как вы, перед вами или за вами. Вы @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Перемещаетесь}. В любой момент своего движения вы оставляете позади себя послеобразы. Также вы можете прекратить своё движение и отправить послеобраз вперёд на оставшуюся часть вашей Скорости. Существо, тратящее действие на взаимодействие с послеобразом, может попытаться не поверить в него, совершив спасбросок @Check[will|against:swashbuckler]{Воли} против вашего КС класса. Если враг не поверил в один из ваших послеобразов, он временно иммунен для всех ваших послеобразов на 10 минут. Пока существо верит в послеобраз, послеобраз считается существом для взятия в тиски. Послеобраз длится до начала вашего следующего хода или до тех пор, пока вы не используете <em>\"Яркий образ\"</em> снова, в зависимости от того, что наступит раньше.</p>"
+  }
+ ]
+}

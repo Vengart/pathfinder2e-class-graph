@@ -1,0 +1,1152 @@
+{
+ "source": "https://roll34.bayracraft.co.in",
+ "system": "8.7.2",
+ "babele": "2.9.1",
+ "pack": "pf2e.feats-srd",
+ "className": "runesmith",
+ "fetchedAt": "2026-12-15T17:45:27.925Z",
+ "traitNames": {
+  "runesmith": "Runesmith",
+  "flourish": "Flourish",
+  "concentrate": "Concentrate",
+  "force": "Force",
+  "invocation": "Invocation",
+  "earth": "Earth",
+  "magical": "Magical",
+  "auditory": "Auditory",
+  "emotion": "Emotion",
+  "mental": "Mental",
+  "manipulate": "Manipulate",
+  "healing": "Healing",
+  "vitality": "Vitality"
+ },
+ "links": {
+  "Compendium.pf2e.spells-srd.Item.AUctDF2fqPZN2w4W": "Сигил",
+  "Compendium.pf2e.spells-srd.Item.EE7Q5BHIrfWNCPtT": "Руническое тело",
+  "Compendium.pf2e.spells-srd.Item.TFitdEOpQC4SzKQQ": "Руническое оружие",
+  "Compendium.pf2e.feat-effects.Item.nK4wH8cY2eF6jM0p": "Эффект: Песнь чудесного пробуждения",
+  "Compendium.pf2e.spells-srd.Item.VlNcjmYyu95vOUe8": "Смещение",
+  "Compendium.pf2e.spells-srd.Item.Oj1PJBMQD9vuwCv7": "Загадка",
+  "Compendium.pf2e.feats-srd.Item.r3fOPLERrcog5X6J": "Руническая татуировка",
+  "Compendium.pf2e.familiar-abilities.Item.ZHSzNt3NxkXbj1mI": "Летун",
+  "Compendium.pf2e.familiar-abilities.Item.5eqcXtPsYunphMOZ": "Конструкт",
+  "Compendium.pf2e.familiar-abilities.Item.Le8UWr5BU8rV3iBf": "Крепкий",
+  "Compendium.pf2e.feats-srd.Item.ybMeVTC8TG3rcgoU": "Укрепляющий стук",
+  "Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8": "Блок щитом",
+  "Compendium.pf2e.spells-srd.Item.eIQ86FOXK34HiNLs": "Вложить сообщение",
+  "Compendium.pf2e.actionspf2e.Item.WcpJPssJB98lsdI5": "Начертание руны",
+  "Compendium.pf2e.actionspf2e.Item.gP5oTU1Mh6GkuseX": "Пробуждение рун",
+  "Compendium.pf2e.feats-srd.Item.xWY5omyIcILNR7y1": "Магическое ремесло"
+ },
+ "rolls": {
+  "@Damage[10d4[force]]": "10d4 урона силой"
+ },
+ "features": {
+  "Runes": {
+   "id": "nTI9tKJ2yriFFL3h",
+   "pack": "pf2e.classfeatures",
+   "name": "Руны",
+   "description": "<p>Благодаря кропотливому изучению вы запечатлели знание тайных рун в своём разуме и теле. Вы можете наносить на предметы и существ особые руны рунотворца, которые наделяют их обладателя магическими эффектами. Чтобы использовать руну, вы должны её знать, а изучать руны вы можете с помощью особенности класса <em>\"Репертуар рун\"</em>.</p><h2>Нанесение рун</h2><p>Все руны можно наносить одним из двух способов: руну можно <strong>выгравировать</strong> или просто <strong>начертить</strong>. Выгравированная руна вырезается, наносится чернилами или выжигается; такой способ нанесения не наносит вреда существу или предмету. Для гравировки рун требуется набор инструментов ремесленника. Ваша магия может поддерживать до двух выгравированных рун единовременно, и этот максимум увеличивается по мере повышения вашего уровня. Вы можете выгравировать любое количество рун вплоть до своего максимума во время ежедневных приготовлений, либо проведя 10 минут в режиме исследования. Ваши выгравированные руны существуют бесконечно, пока не будут израсходованы или удалены, либо пока вы не выгравируете больше рун, чем позволяет ваш максимум, что приведёт к исчезновению самой старой руны.</p><p>Начертанная руна выводится в пыли, на свету или на подобном недолговечном веществе. Вы можете вычерчивать руны с помощью действия @UUID[Compendium.pf2e.actionspf2e.Item.WcpJPssJB98lsdI5].</p><h2>Пробуждение рун</h2><p>С магией на губах вы можете произнести истинное имя нанесённой руны, взывая к их силе с помощью действий @Trait[Invocation]{пробуждения}. Вы получаете действие @UUID[Compendium.pf2e.actionspf2e.Item.gP5oTU1Mh6GkuseX].</p><h2>Руническая магия</h2><p>Руны — это магические эффекты. Некоторые руны обладают признаком конкретного обычая; например, стихийная <em>\"Раншу, руна грома\"</em>, является @Trait[Primal]{природной} руной. Если руна обладает признаком @Trait[Magical]{магическая}, вы можете заменить его на признак конкретного обычая, при условии, что вы обучены навыку, который ему соответствует. Например, вы можете создать @Trait[Arcane]{арканную} <em>\"Плууну, руну просветления\"</em>, если вы обучены Аркане.</p><p>Хотя руны и не являются заклинаниями, некоторые факторы, влияющие на заклинания, воздействуют и на руны. Умения, которые ограничивают вашу способность сотворять заклинания (например, превращение в боевую форму) или защищают от заклинаний (например, заклинание, защищающее от других заклинаний, или бонус существа к спасброскам против заклинаний), также применяются к начертанию и пробуждению рун, хотя вы по-прежнему можете пользоваться эффектами уже нанесённых рун</p><p>Для всех рун, требующих совершения спасброска, используется ваш КС класса рунотворца. Руны, которые вы гравируете и чертите, имеют тот же уровень, что и вы, даже если это увеличивает начальный уровень руны. Например, если вы 5-го уровня, ваши руны будут 5-го уровня (а их ранг противодействия будет 3), даже если вы получили эту руну на 1-м уровне. Подобно заклинаниям, многие руны становятся более мощными по мере повышения вашего уровня. В таких случаях в описании руны указывается один или несколько \"Уровней\". Это может быть либо перечень уровней, на которых руна получает улучшение, либо запись со знаком \"+\", описывающая преимущество, которое улучшается с регулярной периодичностью. Например, руна 1-го уровня с записью \"Уровень (+4)\" будет становиться сильнее на 5-м, 9-м, 13-м и 17-м уровнях.</p>"
+  },
+  "Runic Repertoire": {
+   "id": "tWglojKfzQjwm4af",
+   "pack": "pf2e.classfeatures",
+   "name": "Рунический репертуар",
+   "description": "<p>Набор рун, которые вы знаете, называется вашим руническим репертуаром. На 1-м уровне вы изучаете четыре руны 1-го уровня на свой выбор. Вы выбираете их из @Trait[Common]{обычных} рун из соответствующего списка, а также из любых @Trait[Uncommon]{необычных} и более редких рун, к которым у вас есть доступ.</p><p>По мере повышения вашего уровня вы добавляете в свой репертуар больше рун. Вы можете добавить руну в репертуар, если она является @Trait[Common]{обычной} (или у вас есть к ней доступ), а её уровень не превышает ваш.</p><h3>Рунический репертуар рунотворца</h3><table class=\"pf2e remaster\"><thead><tr><th>Ваш уровень</th><th>Рунический репертуар</th><th>Максимум гравированных рун</th></tr></thead><tbody><tr><td>1</td><td>4</td><td>2</td></tr><tr><td>2</td><td>4</td><td>2</td></tr><tr><td>3</td><td>4</td><td>2</td></tr><tr><td>4</td><td>4</td><td>2</td></tr><tr><td>5</td><td>6</td><td>3</td></tr><tr><td>6</td><td>6</td><td>3</td></tr><tr><td>7</td><td>6</td><td>3</td></tr><tr><td>8</td><td>6</td><td>3</td></tr><tr><td>9</td><td>8</td><td>4</td></tr><tr><td>10</td><td>8</td><td>4</td></tr><tr><td>11</td><td>8</td><td>4</td></tr><tr><td>12</td><td>8</td><td>4</td></tr><tr><td>13</td><td>10</td><td>5</td></tr><tr><td>14</td><td>10</td><td>5</td></tr><tr><td>15</td><td>10</td><td>5</td></tr><tr><td>16</td><td>10</td><td>5</td></tr><tr><td>17</td><td>12</td><td>6</td></tr><tr><td>18</td><td>12</td><td>6</td></tr><tr><td>19</td><td>12</td><td>6</td></tr><tr><td>20</td><td>12</td><td>6</td></tr></tbody></table>"
+  },
+  "Runic Crafter": {
+   "id": "SQSq8uyENctclqew",
+   "pack": "pf2e.classfeatures",
+   "name": "Создатель рун",
+   "description": "<p>Изучая тайные руны, вы научились создавать их более распространенные вариации. Вы получаете способность навыка @UUID[Compendium.pf2e.feats-srd.Item.xWY5omyIcILNR7y1], даже если не соответствуете её предварительным условиям. Вы автоматически получаете формулы для основных рун доспехов (руны <em>мощи доспеха</em> и <em>стойкости</em>), основных рун щита (рун <em>упрочнения</em>) и основных рун оружия (рун <em>мощи оружия</em> и <em>разящих</em>), как только ваш уровень сравняется с уровнем каждого предмета. Вы практикуете нанесение своих рун так тщательно, что можете наносить их по памяти, и поэтому вам не нужна книга формул, чтобы записывать формулы всех рун, которые вы научились создавать.</p><p>На 4-м уровне и каждые 2 последующих уровня вы изучаете формулу руны свойства доспеха или оружия на свой выбор. Уровень этой руны должен быть не выше вашего, и она должны быть @Trait[Common]{обычной} — или другой, к которой у вас есть доступ.</p>"
+  },
+  "Expert Runes": {
+   "id": "C7RJqJNEs3sz1j1i",
+   "pack": "pf2e.classfeatures",
+   "name": "Экспертные руны",
+   "description": "<p>Ваш опыт в магическом письме придаёт дополнительную силу вашей рунической магии. Ваше мастерство КС класса рунотворца улучшается до эксперта.</p>"
+  },
+  "Runic Optimization": {
+   "id": "fEhjpcmxclOQVRYv",
+   "pack": "pf2e.classfeatures",
+   "name": "Руническая оптимизация",
+   "description": "<p>Вы научились использовать магию рун оружия, чтобы наносить больший урон. Вы наносите дополнительные 2 урона оружием с <em>разящей</em> руной. Этот урон увеличивается до 3, если на оружии есть <em>отличная разящая</em> руна, и на 4, если на оружии есть <em>превосходная разящая</em> руна.</p>"
+  },
+  "Assured Runic Crafter": {
+   "id": "p5FAn20HQcWNdS0A",
+   "pack": "pf2e.classfeatures",
+   "name": "Уверенный создатель рун",
+   "description": "<p>Вы так привыкли вычерчивать и гравировать руны в полевых условиях, так что в тишине и покое настоящей мастерской вам будет трудно ошибиться. Если во время отдыха вы совершаете проверку Ремесла для @UUID[Compendium.pf2e.actionspf2e.Item.rmwa3OyhTZ2i2AHl]{Создания} магического предмета, и этот предмет является постоянной руной, результат считается на одну степень успеха лучше, чем при броске.</p>"
+  },
+  "Forged Endurance": {
+   "id": "NtUXHcEzlfZsPkLy",
+   "pack": "pf2e.classfeatures",
+   "name": "Закалка выносливости",
+   "description": "<p>Ваше тело закалено долгими днями, проведёнными в ремесле без перерыва на пищу и питьё. Ваше мастерство спасбросков Стойкости улучшается до мастера. Когда при спасброске Стойкости вы получаете успех, результат считается критическим успехом.</p>"
+  },
+  "Greater Runic Optimization": {
+   "id": "CjNCG9BNXFCoXbBy",
+   "pack": "pf2e.classfeatures",
+   "name": "Отличная руническая оптимизация",
+   "description": "<p>Руны вашего оружия гармонично резонируют с вашей собственной врождённой магией, что ещё больше увеличивает их урон. Дополнительный урон от @UUID[Compendium.pf2e.classfeatures.Item.fEhjpcmxclOQVRYv]{Рунической оптимизации} увеличивается до 4 для оружия с <em>разящей</em> руной, до 6 для оружия с <em>отлично разящей руной</em> и до 8 для оружия с <em>превосходной разящей руной</em>.</p>"
+  },
+  "Masterful Runes": {
+   "id": "q8NjjXLLhKq9Sub7",
+   "pack": "pf2e.classfeatures",
+   "name": "Мастерские руны",
+   "description": "<p>Вы — настоящий мастер волшебной кисти, пера и гравера. Ваше мастерство КС класса рунотворца улучшается до мастера.</p>"
+  },
+  "Legendary Runes": {
+   "id": "ZUwcrAG9XNwRqbEi",
+   "pack": "pf2e.classfeatures",
+   "name": "Легендарные руны",
+   "description": "<p>Руны, которые вы гравируете, созданы легендарной рукой — каждый символ точен и при этом выполнен в собственном стиле. Ваше мастерство КС класса рунотворца улучшается до легенды.</p>"
+  }
+ },
+ "options": {},
+ "feats": [
+  {
+   "id": "R5TEEndpNd0kjP96",
+   "slug": "backup-runic-enhancement",
+   "name": "Резервное руническое усиление",
+   "nameEn": "Backup Runic Enhancement",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Обучен Аркане, Оккультизму, Природе или Религии"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Хоть вы и не являетесь заклинателем, вы обладаете рабочими знаниями самых основ рунической магии. Вы можете по желанию сотворять @UUID[Compendium.pf2e.spells-srd.Item.AUctDF2fqPZN2w4W] как врождённые чары. Также, выберите @UUID[Compendium.pf2e.spells-srd.Item.EE7Q5BHIrfWNCPtT] или @UUID[Compendium.pf2e.spells-srd.Item.TFitdEOpQC4SzKQQ]. Раз в день вы можете сотворять это заклинание как врождённое. Ранг этих заклинаний равен половине вашего уровня, с округлением вверх, а их обычай может быть любым, если вы обучены соответствующему навыку (Аркана для арканного, Оккультизм для оккультного, Природа для природного и Религия для сакрального).</p>"
+  },
+  {
+   "id": "lTBARjqQZc1duLIX",
+   "slug": "engraving-strike",
+   "name": "Начертающий удар",
+   "nameEn": "Engraving Strike",
+   "level": 1,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "flourish",
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете оружием ближнего боя.</p><hr /><p>Вы чертите руну на поверхности своего оружия в обратном направлении, и в момент попадания метка впивается в вашу цель. Совершите @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} ближнего боя оружием. При успехе вы @UUID[Compendium.pf2e.actionspf2e.Item.WcpJPssJB98lsdI5]{Чертите руну} на цели вашего \"Удара\".</p>"
+  },
+  {
+   "id": "jabzOhd6ltoiQLpz",
+   "slug": "glyph-familiar",
+   "name": "Глиф-фамильяр",
+   "nameEn": "Glyph Familiar",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы взяли живую руну в качестве фамильяра, чтобы она помогала вам в приключениях. Вы получаете фамильяра. Вместо двух способностей фамильяра или хозяина в день вы можете выбрать только одну, но ваш фамильяр всегда обладает тремя дополнительными способностями фамильяра: @UUID[Compendium.pf2e.familiar-abilities.Item.ZHSzNt3NxkXbj1mI], @UUID[Compendium.pf2e.familiar-abilities.Item.5eqcXtPsYunphMOZ] и @UUID[Compendium.pf2e.familiar-abilities.Item.Le8UWr5BU8rV3iBf].</p>"
+  },
+  {
+   "id": "JFb1euLOlFX2IBbp",
+   "slug": "remote-detonation",
+   "name": "Дистанционная детонация",
+   "nameEn": "Remote Detonation",
+   "level": 1,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "flourish",
+    "invocation",
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы шепчете пробуждение над амуницией в момент выстрела, и свист снаряда во время полёта звучит точно так же, как ваш приглушённый голос. Совершите @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} дальнего боя с использованием физической амуниции по цели в пределах первого шага дистанции вашего оружия. Если этот \"Удар\" попадает, вы также @UUID[Compendium.pf2e.actionspf2e.Item.gP5oTU1Mh6GkuseX]{Пробуждаете руны} на цели, поскольку шёпот, сопровождающий полёт снаряда, запускает их действие. Вы можете таким образом одновременно пробудить вплоть до двух рун, но все руны должны быть на цели вашего \"Удара\". При критическом попадании цель получает штраф обстоятельства −1 к любым спасброскам против рун, пробуждённых этой <em>\"Дистанционной детонацией\"</em>.</p>"
+  },
+  {
+   "id": "oryhR8LykA4oG4um",
+   "slug": "rune-ward",
+   "name": "Рунная защита",
+   "nameEn": "Rune Ward",
+   "level": 1,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы являетесь целью заклинания</p><p><strong>Требования:</strong> Вы обучены навыку, связанному с обычаем спровоцировавшего заклинания (Аркана для арканного, Оккультизм для оккультного, Природа для природного и Религия для сакрального).</p><hr /><p>Вы делаете быстрый набросок руны в воздухе, чтобы получить простейшую защиту от спровоцировавшей магии. Вы получаете бонус обстоятельства +1 к спасброску и КБ против этого заклинания.</p>"
+  },
+  {
+   "id": "tuIvSHCAGGehBOtM",
+   "slug": "rune-singer",
+   "name": "Рунопевец",
+   "nameEn": "Rune-Singer",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Обучен Выступлению"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы практикуете утраченное искусство использования музыки для управления процессом вырезания рун, не только создавая их обычным образом, но и воплощая в жизнь пением. Вы можете использовать Выступление вместо Ремесла, когда совершаете проверки Ремесла, связанные с рунами.</p><p>Раз в 10 минут вы можете @UUID[Compendium.pf2e.actionspf2e.Item.WcpJPssJB98lsdI5]{Начертать руну} одним лишь пением. Когда вы это делаете, вы тратите одно действие, чтобы использовать версию <em>\"Начертания руны\"</em>, которая обычно занимает два действия, без необходимости использовать <em>инструменты ремесленника</em>, и убирая у этого действия признак @Trait[Manipulate]{воздействие}. Вам не нужно иметь возможность двигать руками, когда вы <em>\"Чертите руну\"</em> при помощи пения, но нужно иметь возможность петь звучным голосом.</p>"
+  },
+  {
+   "id": "9PlSJSFVDP0RajZC",
+   "slug": "seek-the-hidden-glyphs",
+   "name": "Поиск сокрытых глифов",
+   "nameEn": "Seek the Hidden Glyphs",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы хорошо разбираетесь в применении магических рун в ловушках и опасных механизмах. Вы получаете бонус обстоятельства +1 к проверкам Восприятия для поиска магических ловушек. Вы автоматически совершаете проверки для обнаружения магических ловушек, как если бы осуществляли Поиск. Вам всё ещё нужно соответствовать любым другим требованиям для обнаружения ловушки. Пока вы удерживаете или носите @UUID[Compendium.pf2e.equipment-srd.Item.y34yjumCFakrbtdw]{Инструменты ремесленника}, вы можете использовать [[/act disable-device skill=crafting]]{Ремесло} вместо Воровства, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6]{Отключать} магические ловушки, используя своё мастерство Ремесла вместо Воровства для соответствия требованиям.</p><p>Кроме того, если ловушка сработала из-за критического провала при вашей попытке её \"Отключить\", вы можете в качестве реакции <em>\"Начертать\"</em> руну на себе, получив преимущества этой руны до того, как ловушка начнёт действовать на вас.</p>"
+  },
+  {
+   "id": "IAHE7GQvSeyHeYJa",
+   "slug": "smithing-weapons",
+   "name": "Оружие кузнеца",
+   "nameEn": "Smithing Weapons",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Хоть вы и ремесленник, вы хорошо умеете использовать инструменты своего ремесла, чтобы отбиваться от врагов. Пока вы владеете оружием из групп молотов, клевцов и ножей, вы можете использовать это оружие, чтобы гравировать руны без использования @UUID[Compendium.pf2e.equipment-srd.Item.y34yjumCFakrbtdw]{Инструментов ремесленника}. Кроме того, ваши @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удары} оружием из группы \"молотов\", \"клевцов\" или \"ножей\" наносят дополнительные 1 урона огнём по врагам, на которых начертана хотя бы одна ваша руна, высекая при попадании по ним искры, словно молот об наковальню.</p>"
+  },
+  {
+   "id": "5NqVe7QureZyf6Yq",
+   "slug": "enhanced-glyph-familiar",
+   "name": "Усиленный глиф-фамильяр",
+   "nameEn": "Enhanced Glyph Familiar",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Глиф-фамильяр"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваша живая руна наделена ещё большей магической силой. Вы можете выбирать две способности фамильяра или хозяина каждый день, вместо одной. Кроме того, когда вы @UUID[Compendium.pf2e.actionspf2e.Item.WcpJPssJB98lsdI5]{Чертите руну} одним действием, цель может быть рядом с вашим фамильяром, а не рядом с вами. Для получения этого преимущества ваш фамильяр должен быть в радиусе 30 футов от вас.</p>"
+  },
+  {
+   "id": "ybMeVTC8TG3rcgoU",
+   "slug": "fortifying-knock",
+   "name": "Укрепляющий стук",
+   "nameEn": "Fortifying Knock",
+   "level": 2,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "flourish",
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете щитом.</p><hr /><p>Ваш щит — холст для вашего искусства. Одним движением вы можете @UUID[Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm]{Поднять щит} и @UUID[Compendium.pf2e.actionspf2e.Item.WcpJPssJB98lsdI5]{Начертать руну} на своём щите.</p>"
+  },
+  {
+   "id": "vN2fG4T4KCyqAQ80",
+   "slug": "invisible-ink",
+   "name": "Невидимые чернила",
+   "nameEn": "Invisible Ink",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>После того как руна нарисована, она вспыхивает один раз, а затем исчезает, оставляя лишь едва заметный след. Когда вы накладываете руну на объект или существо, вы можете использовать @UUID[Compendium.pf2e.actionspf2e.Item.qVNVSmsgpKFGk9hV]{Сокрытие объекта} свободным действием (@Glyph[Free]), чтобы спрятать эту руну. Если у существа будет возможность попытаться обнаружить руну, Мастер использует ваш КС Ремесла вместо КС Скрытности.</p>"
+  },
+  {
+   "id": "KNPNjqMFd73Or8mV",
+   "slug": "pattern-flight",
+   "name": "Полёт по траектории",
+   "nameEn": "Pattern Flight",
+   "level": 2,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "flourish",
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы вкладываете частицу магии в физический снаряд, благодаря чему он, после того как вы его выпустите, летит по воздуху, описывая рунический узор. Совершите @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} дальнего боя по цели, находящейся в пределах первого шага дистанции вашего оружия. Из-за непредсказуемости полета снаряда, этот \"Удар\" игнорирует любые бонусы обстоятельства к КБ от укрытий. После этого \"Удара\" вы можете @UUID[Compendium.pf2e.actionspf2e.Item.WcpJPssJB98lsdI5]{Начертать руну} на одной цели, расположенной на прямой линии между вами и целью вашего \"Удара\" (включая исходную цель).</p>"
+  },
+  {
+   "id": "r3fOPLERrcog5X6J",
+   "slug": "runic-tattoo",
+   "name": "Руническая татуировка",
+   "nameEn": "Runic Tattoo",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Изобразив любимую руну на своей плоти, вы знаете, что никогда не останетесь без неё. Выберите одну известную вам руну, которую вы наносите на своё тело в качестве татуировки. Эта руна всегда считается выгравированной на вашем теле и не учитывается в вашем максимальном лимите выгравированных рун. Вы можете пробудить эту руну, как и любую другую, но после пробуждения руна значительно тускнеет и лишается силы до следующих ежедневных приготовлений.</p><p>Вы можете магическим образом изменить свою руническую татуировку, заменив её на другую известную вам руну (или вовсе удалив её) за один день отдыха.</p>"
+  },
+  {
+   "id": "3T5lAucs1Aud0t80",
+   "slug": "artists-attendance",
+   "name": "Присутствие мастера",
+   "nameEn": "Artist's Attendance",
+   "level": 4,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "flourish",
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваши руны побуждают вас лучше уделять внимание своему искусству. @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Переместитесь} дважды. Если в конце вашего движения в вашей досягаемости находится существо, являющееся носителем одной из ваших рун, вы можете @UUID[Compendium.pf2e.actionspf2e.Item.WcpJPssJB98lsdI5]{Начертать руну} на нём или на другой цели, находящейся рядом с вами. Вы можете использовать <em>\"Присутствие мастера\"</em> чтобы @UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{Карабкаться}, @UUID[Compendium.pf2e.actionspf2e.Item.cS9nfDRGD83bNU1p]{Лететь}, @UUID[Compendium.pf2e.actionspf2e.Item.c8TGiZ48ygoSPofx]{Плыть} или @UUID[Compendium.pf2e.actionspf2e.Item.H6v1VgowHaKHnVlG]{Рыть} вместо \"Перемещения\", если у вас есть соответствующий тип движения.</p>"
+  },
+  {
+   "id": "SSIZw4J3SDluv6Eh",
+   "slug": "ghostly-resonance",
+   "name": "Призрачный резонанс",
+   "nameEn": "Ghostly Resonance",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваши руны не просто черпают силу из мира духов — они позволяют даже самым обыкновенным предметам наносить духам вред. Когда вы гравируете или @UUID[Compendium.pf2e.actionspf2e.Item.WcpJPssJB98lsdI5]{Чертите} @Trait[Divine]{сакральную} или @Trait[Occult]{оккультную} руну на оружии или на существе, вы также можете наделить их @UUID[Compendium.pf2e.equipment-srd.Item.JQdwHECogcTzdd8R]{Руной призрачного касания}. Для оружия эта руна не учитывается при подсчёте максимального количества рун свойств. Для существа эта руна применяется ко всем совершаемым им безоружным @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Ударам}. Это преимущество длится до тех пор, пока руна не исчезнет.</p>"
+  },
+  {
+   "id": "W9neE7zrIl3tqRZW",
+   "slug": "song-of-glorious-invocation",
+   "name": "Песнь чудесного пробуждения",
+   "nameEn": "Song of Glorious Invocation",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "auditory",
+    "concentrate",
+    "emotion",
+    "mental",
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Рунопевец"
+   ],
+   "frequency": {
+    "max": 1,
+    "per": "PT10M"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в 10 минут</p><hr /><p>Вы вплетаете истинные имена нескольких изображённых вами рун в прекрасную песню, пробуждая их все одновременно. Выберите вплоть до трёх носителей рун в радиусе 30 футов, и @UUID[Compendium.pf2e.actionspf2e.Item.gP5oTU1Mh6GkuseX]{Пробудите} одну руну на каждом из них. Эта песнь также вдохновляет носителей рун, давая им бонус состояния +1 к проверкам навыков и спасброскам против эффектов @Trait[Fear]{страха} на 1 минуту.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.nK4wH8cY2eF6jM0p]</p>"
+  },
+  {
+   "id": "HZE37GeNGeBeutZk",
+   "slug": "terrifying-invocation",
+   "name": "Ужасающее пробуждение",
+   "nameEn": "Terrifying Invocation",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "invocation",
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы с рыком изрыгаете из себя кошмарное имя вашей руны. Вы пытаетесь @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Деморализовать} одну цель в радиусе 30 футов, и затем @UUID[Compendium.pf2e.actionspf2e.Item.gP5oTU1Mh6GkuseX]{Пробуждаете руну} на этой же цели. Вы не получаете штраф к этой проверке, если цель не понимает ваш язык.</p>"
+  },
+  {
+   "id": "v8nOsffb6mkdmBt3",
+   "slug": "transpose-etching",
+   "name": "Перенесение гравировки",
+   "nameEn": "Transpose Etching",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "manipulate",
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Щипковым движением вы подхватываете слово и переносите его. Вы можете переместить одну из своих рун в радиусе 30 футов на другую подходящую цель в радиусе 30 футов.</p>"
+  },
+  {
+   "id": "v2MEJI6jEchstnMN",
+   "slug": "writing-on-the-wall",
+   "name": "Настенные письмена",
+   "nameEn": "Writing On the Wall",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Эксперт Арканы, Оккультизма, Природы или Религии"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы скрываете сообщения при помощи рунного шифра вашего собственного изобретения. Вы можете сотворять @UUID[Compendium.pf2e.spells-srd.Item.eIQ86FOXK34HiNLs] раз в день как врождённое заклинание. Ранг этого заклинание равен половине вашего уровня, округлённой в большую сторону, а обычай может соответствовать любому навыку, экспертом которого вы являетесь (Аркана для арканного, Оккультизм для оккультного, Природа для природного и Религия для сакрального). Когда вы сотворяете <em>вложение сообщения</em>, вместо того, чтобы выбирать известный вам язык для речи и текста сообщения, вы можете сделать сообщение исключительно письменным, написанным рунным кодом, который знаете только вы. За 10 минут вы можете передать знания об этом коде 5 или менее существам; знания об этом коде остаются с ними, но вы можете разработать новый рунный код для последующих сообщений.</p><p>Существо может предпринять попытку @UUID[Compendium.pf2e.actionspf2e.Item.d9gbpiQjChYDYA2L]{Расшифровать} ваш рунный код, используя навык, соответствующий колдовскому обычаю вашего заклинания, против вашего КС класса.</p>"
+  },
+  {
+   "id": "7s0I9i0eyo8Gkapa",
+   "slug": "diacritic-fluency",
+   "name": "Диакритическое мастерство",
+   "nameEn": "Diacritic Fluency",
+   "level": 6,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "concentrate",
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Одна или несколько диакритических рун"
+   ],
+   "frequency": {
+    "max": 1,
+    "per": "PT10M"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в 10 минут</p><hr /><p>Когда вы фокусируете своё внимание, вы можете менять руны с огромной скоростью. В следующий раз, когда вы будете @UUID[Compendium.pf2e.actionspf2e.Item.WcpJPssJB98lsdI5]{Чертить руну} в этом ходу, вы также можете дополнительно <em>\"Начертать\"</em> на ней диакритическую руну.</p>"
+  },
+  {
+   "id": "eiEmU5Hy4sEYllJh",
+   "slug": "engraving-maneuver",
+   "name": "Гравирующий манёвр",
+   "nameEn": "Engraving Maneuver",
+   "level": 6,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "flourish",
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете оружием ближнего боя с признаком @Trait[Trip]{опрокидывание}, @Trait[Disarm]{разоружение} или @Trait[Shove]{толчок}.</p><hr /><p>После быстрого изображения руны на своём оружии, вы можете перенести её на врага, при этом сбив его с ног, оттолкнув, либо обезоружив. Совершите проверку Атлетики, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Опрокинуть}, @UUID[Compendium.pf2e.actionspf2e.Item.Dt6B1slsBy8ipJu9]{Разоружить} или @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Толкнуть} цель; ваше оружие должно обладать соответствующим признаком. Если ваша проверка успешна, вы можете @UUID[Compendium.pf2e.actionspf2e.Item.WcpJPssJB98lsdI5]{Начертать руну} на цели, даже если она была вытолкнута за пределы вашей досягаемости.</p>"
+  },
+  {
+   "id": "pP66vXd1vqfPSZXV",
+   "slug": "runic-reprisal",
+   "name": "Рунический отпор",
+   "nameEn": "Runic Reprisal",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "invocation",
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Укрепляющий стук"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Когда вы @UUID[Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm]{Поднимаете щит}, вы можете поместить на него рунную ловушку, которая срабатывает при ударе вражеского оружия. Когда вы используете @UUID[Compendium.pf2e.feats-srd.Item.ybMeVTC8TG3rcgoU], вы можете @UUID[Compendium.pf2e.actionspf2e.Item.WcpJPssJB98lsdI5]{Начертать руну}, пробуждение которой наносит урон, на своём щите, даже если обычно она не может быть нанесена на щит. Эта начертанная руна не имеет своего обычного эффекта, исчезая в вашем щите. Если вы используете @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8] против @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удара} ближнего боя, вы можете @UUID[Compendium.pf2e.actionspf2e.Item.gP5oTU1Mh6GkuseX]{Пробудить} эту в рамках этой реакции — при этом руна активируется вовне, накладывая свой эффект пробуждения на атакующее существо.</p>"
+  },
+  {
+   "id": "P2zDOD2fjepZPkc5",
+   "slug": "tracing-trance",
+   "name": "Начертательный транс",
+   "nameEn": "Tracing Trance",
+   "level": 6,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Начинается ваш ход.</p><hr /><p>Ваши руки движутся сами по себе, чертя руны словно по наитию. Вы становитесь @UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{Ускорены} до конца своего хода и можете использовать дополнительное действие только для @UUID[Compendium.pf2e.actionspf2e.Item.WcpJPssJB98lsdI5]{Начертания руны} (включая использование этого действия для варианта <em>\"Начертания руны\"</em> за 2 действия). Будучи сосредоточенным на акте созидания, вы не можете использовать действия @Trait[Invocation]{пробуждения} в этом же ходу.</p>"
+  },
+  {
+   "id": "icSHA9Bx0SfIuqRo",
+   "slug": "vital-compound-invocation",
+   "name": "Составное жизненное пробуждение",
+   "nameEn": "Vital Compound Invocation",
+   "level": 6,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "healing",
+    "invocation",
+    "runesmith",
+    "vitality"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете пробуждать руны обычаев, которые манипулируют витальными энергиями, чтобы восстанавливать плоть. Вы @UUID[Compendium.pf2e.actionspf2e.Item.gP5oTU1Mh6GkuseX]{Пробуждаете} две руны — одна из них должна быть @Trait[Divine]{сакральной}, а другая — @Trait[Primal]{природной}. В дополнение к обычным эффектам рун, одно существо в радиусе 30 футов от обеих пробужденных рун восстанавливает количество ОЗ, равное 5 + ваш удвоенный уровень (@Damage[((@actor.level*2)+5)[healing]]).</p>"
+  },
+  {
+   "id": "iFalS8jTlNgp3hP5",
+   "slug": "words-fly-free",
+   "name": "Слова, летите свободно!",
+   "nameEn": "Words, Fly Free",
+   "level": 6,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "manipulate",
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Руническая татуировка"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Ваша @UUID[Compendium.pf2e.feats-srd.Item.r3fOPLERrcog5X6J] не потускнела.</p><hr /><p>То, что руны вытатуированы на вашем теле, не означает, что они должны оставаться там. Вы вытягиваете руку и руна из вашей <em>\"Рунической татуировки\"</em> стекает по ней, устремляясь в воздух по траектории полумесяца. Вы @UUID[Compendium.pf2e.actionspf2e.Item.WcpJPssJB98lsdI5]{Чертите} эту руну на всех существах или объектах в @Template[type:cone|distance:15]{15-футовом конусе}, соответствующих требованиям использования руны. После этого руна возвращается к вам и тускнеет.</p>"
+  },
+  {
+   "id": "2XezSBe1jVsfYoDc",
+   "slug": "drawn-in-vital-ink",
+   "name": "Рисование чернилами жизни",
+   "nameEn": "Drawn In Vital Ink",
+   "level": 8,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вашим прошлым действием был успешный @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} ближнего боя, нанёсший физический урон существу, которое может кровоточить.</p><hr /><p>Попав по цели, вы проводите кистью или пальцем по оружию, чтобы собрать немного её крови. В течение следующей минуты, когда вы @UUID[Compendium.pf2e.actionspf2e.Item.WcpJPssJB98lsdI5]{Чертите руну}, выбрав целью это существо, вы можете делать это на дистанции 60 футов — даже если вы <em>\"Чертите руну\"</em> одиночным действием (@Glyph[Action 1]). Для использования <em>\"Рисования чернилами жизни\"</em> против другого существа требуется стереть или иным образом избавиться от крови предыдущего существа, завершая эффект для него.</p>"
+  },
+  {
+   "id": "SCIczsxMTcwD5I4e",
+   "slug": "edifying-trace",
+   "name": "Просвещающее начертание",
+   "nameEn": "Edifying Trace",
+   "level": 8,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "flourish",
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Руны даруют вам знания о врагах, на которых вы их наложили. @UUID[Compendium.pf2e.actionspf2e.Item.WcpJPssJB98lsdI5]{Начертите руну} на находящемся рядом с вами враге, а затем совершите проверку навыка для @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Вспоминания информации} о нём. При успехе вы используете эти знания, когда вы пробуждаете любую из своих рун на этой цели; цель получает штраф состояния −1 к спасброскам против ваших пробуждений на 1 минуту.</p><p>Как только вы используете <em>\"Просвещающее начертание\"</em> на другом враге, для предыдущего врага этот эффект завершается.</p>"
+  },
+  {
+   "id": "7NQM5dJfOJ7J7pVA",
+   "slug": "elemental-revision",
+   "name": "Стихийная переработка",
+   "nameEn": "Elemental Revision",
+   "level": 8,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете выцарапать и переписать часть стихийной руны, чтобы временно изменить тип силы, которую она использует. Коснувшись находящейся рядом @UUID[Compendium.pf2e.equipment-srd.Item.dTxbaa7HSiJbIuNN]{Грохочущей}, @UUID[Compendium.pf2e.equipment-srd.Item.M5M1WJ5KzbYfRGsY]{Морозной}, @UUID[Compendium.pf2e.equipment-srd.Item.XszNvxnymWYRaoTp]{Огненной}, @UUID[Compendium.pf2e.equipment-srd.Item.Wm0X7Pfd1bfocPSv]{разъедающей} или @UUID[Compendium.pf2e.equipment-srd.Item.NVst7e69agGG9Qwd]{Шоковой} руны на ничейном, удерживаемом согласным существом или надетом на согласное существо предмете, вы меняете её на любую другую руну из этого списка. Вы можете изменить отличную версию руны на другую отличную версию из этого списка (например, @UUID[Compendium.pf2e.equipment-srd.Item.vQUIUAFOTOWj3ohh]{Отличную разъедающую} на @UUID[Compendium.pf2e.equipment-srd.Item.Sexud7FdxIrg50vU]{Отличную морозную}). Переработка длится одну минуту, после чего изначальная магия руны восстанавливается.</p>"
+  },
+  {
+   "id": "f88lisILiPrOQv2r",
+   "slug": "swiping-trace",
+   "name": "Размашистое начертание",
+   "nameEn": "Swiping Trace",
+   "level": 8,
+   "actionType": "action",
+   "actions": 3,
+   "traits": [
+    "flourish",
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы помещаете руну на острие или навершии вашего оружия так, чтобы она попадала на ваших врагов. Совершите @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} ближнего боя и сравните бросок атаки с КБ вплоть одного или двух существ в свой досягаемости. Сделайте лишь один бросок урона и примените его к каждому существу, по которому вы попали. Вы можете @UUID[Compendium.pf2e.actionspf2e.Item.WcpJPssJB98lsdI5]{Начертать руну} на каждом существе, по которому вы попали и которому нанесли урон, но это должна быть одна и та же руна. <em>\"Размашистое начертание\"</em> считается двумя атаками при подсчёте вашего штрафа множественных атак.</p><p>Если вы используете оружие с признаком @Trait[Sweep]{размашистое}, его модификатор применяется для всех атак <em>\"Размашистого начертания\"</em>.</p>"
+  },
+  {
+   "id": "AhrwKAPb1LyRxpG4",
+   "slug": "chain-of-words",
+   "name": "Цепь из слов",
+   "nameEn": "Chain of Words",
+   "level": 10,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "force",
+    "invocation",
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "PT10M"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в 10 минут</p><hr /><p>Вы видите тонкие линии магии между своими творениями и можете использовать эти связи при помощи небольшого смещения силы от одной руны к другой. Вы @UUID[Compendium.pf2e.actionspf2e.Item.gP5oTU1Mh6GkuseX]{Пробуждаете} две руны в радиусе 60 футов. В дополнение к обычным эффектам, между этими рунами вспыхивает буквенная вязь, нанося @Damage[max(5,(floor(@actor.level/2)))d6[force]|options:area-damage] всем существам на прямой линии между ними с простым спасброском @Check[reflex|against:runesmith|basic|options:area-effect,inflicts:immobilized]{Рефлекса}; существа, несущие эти руны, не считаются находящимися в области этой линии. Существо, которое критически проваливает свой спасбросок, также становится @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Обездвижено} на 1 раунд или до тех пор, пока @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Вырвется}, так как руны сковывают его движения. КС Освобождения равен вашему КС класса. На 12 уровне и каждые 2 уровня после этого урон увеличивается на 1d6.</p>"
+  },
+  {
+   "id": "R2rDg7sYfinBDKxs",
+   "slug": "clashing-compound-invocation",
+   "name": "Составное противоборствующее пробуждение",
+   "nameEn": "Clashing Compound Invocation",
+   "level": 10,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "invocation",
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Когда вы пробуждаете руны разных обычаев магии, их диаметрально противоположные эффекты отталкиваются друг от друга с разрушительной отдачей. Вы @UUID[Compendium.pf2e.actionspf2e.Item.gP5oTU1Mh6GkuseX]{Пробуждаете} две руны по своему выбору, которые должны относиться к противоположным обычаям: либо одна @Trait[Arcane]{арканная} и одна @Trait[Divine]{сакральная}, либо одна @Trait[Occult]{оккультная} и одна @Trait[Primal]{природная}. В дополнение к обычным эффектам рун, одно существо в радиусе 30 футов от обеих пробуждённых рун также должно совершить спасбросок @Check[fortitude|against:runesmith|options:inflicts:sickened]{Стойкости}, когда сталкиваются разрушительные магические колебания.</p><hr /><p><strong>Успех:</strong> Цель получает @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Тошноту 1}, но если она тратит действие на завершение состояния, то автоматически получает успех.</p><p><strong>Провал:</strong> Цель получает @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Тошноту 1}.</p><p><strong>Критический провал:</strong> Цель получает @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Тошноту 2}.</p>"
+  },
+  {
+   "id": "UWltFMJPs5negJrx",
+   "slug": "overloaded-ammunition",
+   "name": "Заряженные боеприпасы",
+   "nameEn": "Overloaded Ammunition",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете вложить силу в стрелы или пули для пращи, чтобы превратить их во взрывные снаряды. Во время ежедневных приготовлений вы можете нанести содержащие силу руны на две единицы амуниции, чтобы превратить их во @UUID[Compendium.pf2e.equipment-srd.Item.rKknk8odXDBpON5l]{Взрывающуюся амуницию}. КС <em>взрывающейся амуниции</em> равен вашему КС класса. Связующая магия на порохе нестабильна, и амуниция прогорает до пепла к вашим следующим ежедневным приготовлениям. При продаже она не имеет цены.</p><p>На 14-м уровне вы вместо этого создаёте @UUID[Compendium.pf2e.equipment-srd.Item.g27kK39Nzqphl1Tb]{Отличную взрывающуюся амуницию}.</p>"
+  },
+  {
+   "id": "R81Mg8dFAUPUY6HK",
+   "slug": "prodigal-rune-singer",
+   "name": "Одарённый рунопевец",
+   "nameEn": "Prodigal Rune-Singer",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Рунопевец",
+    "Эксперт Выступления"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы в совершенстве овладели искусством рунного пения. Вы можете @UUID[Compendium.pf2e.actionspf2e.Item.WcpJPssJB98lsdI5]{Начертать руну} песней раз в раунд, а не раз в 10 минут.</p>"
+  },
+  {
+   "id": "pTn7HRsdCoiKHm6F",
+   "slug": "runic-correspondence",
+   "name": "Руническая корреспонденция",
+   "nameEn": "Runic Correspondence",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Мастер Арканы, Оккультизма, Природы или Религии"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете написать сообщение, которое будет передаваться на большие расстояния со скоростью мысли. Один раз в день вы можете потратить 1 минуту на написание сообщения из 25 слов или менее в любом виде, который, пусть и на мгновение, может выглядеть как надпись (например, надпись на кусочке пергамента, чёрточки на песке, или поверхностные царапины на мягком металле). Когда закончите, мысленно представьте существо, которое вы хорошо знаете. Если выбранное целью существо находится на том же плане, что и вы, ваше сообщение появится в его поле зрения на любой поверхности, где можно писать. Его может увидеть только это существо, и оно сможет прочитать сообщение, даже если вы не говорите на одном языке. Сообщение исчезает, как только выбранное целью существо его прочитает, но оно может ответить, потратив 1 минуту на написание своего собственного сообщения из 25 или менее слов таким же образом. Вы немедленно получите это сообщение, когда оно будет готово, и сможете прочитать его, даже если вы не говорите на одном языке.</p><p>Если вместо этого вы тратите 10 минут на написание своего сообщение, вы можете включить в него руну из рунического репертуара. Если цель того пожелает, то после прочтения сообщения вы можете @UUID[Compendium.pf2e.actionspf2e.Item.WcpJPssJB98lsdI5]{Начертать руну} на цели, которая существует вплоть до 10 минут. Когда вы получаете ответ существа, вы можете @UUID[Compendium.pf2e.actionspf2e.Item.gP5oTU1Mh6GkuseX]{Пробудить} эту руну свободным действием (@Glyph[Free]).</p>"
+  },
+  {
+   "id": "v68xj9gPsXFsehQn",
+   "slug": "astral-compound-invocation",
+   "name": "Астральное составное пробуждение",
+   "nameEn": "Astral Compound Invocation",
+   "level": 12,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "invocation",
+    "mental",
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Когда вы взываете к рунам из двух школ магии, обе из которых управляют нематериальной сферой мысли, вы создаете волны ментального резонанса, ошеломляющие ваших врагов. Вы @UUID[Compendium.pf2e.actionspf2e.Item.gP5oTU1Mh6GkuseX]{Пробуждаете} две руны на свой выбор; одна должна быть @Trait[Arcane]{арканной}, а другая — @Trait[Occult]{оккультной}.</p><p>В дополнение к обычным эффектам рун, одно существо в радиусе 30 футов также должно совершить спасбросок @Check[will|against:runesmith|options:inflicts:stupefied]{Воли}.</p><hr /><p><strong>Критический успех:</strong> На цель не действует составное пробуждение.</p><p><strong>Успех:</strong> Цель становится @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Одурманена 1} до конца вашего следующего хода.</p><p><strong>Провал:</strong> Цель становится @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Одурманена 2} до конца вашего следующего хода.</p><p><strong>Критический провал:</strong> Цель становится @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Одурманена 3} до конца вашего следующего хода.</p>"
+  },
+  {
+   "id": "EgzWyjwD0Xl7ryVC",
+   "slug": "distant-invocation",
+   "name": "Пробуждение издалека",
+   "nameEn": "Distant Invocation",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваша связь с рунами распространяется на ещё большие расстояния. Вы добавляете 30 футов к дистанции любого умения @Trait[Invocation]{пробуждения} (обычно дистанция увеличивается с 30 до 60 футов).</p>"
+  },
+  {
+   "id": "whpgUz2YV7hWeIRY",
+   "slug": "expanded-glossary",
+   "name": "Расширенный глоссарий",
+   "nameEn": "Expanded Glossary",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы запомнили больше рун, чем многие адепты вашего ремесла. Добавьте две руны 9-го или более низкого уровня в свой рунический репертуар.</p>"
+  },
+  {
+   "id": "beGvN5LNWgaISMD8",
+   "slug": "orbiting-runestone",
+   "name": "Вращающийся рунный камень",
+   "nameEn": "Orbiting Runestone",
+   "level": 12,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "concentrate",
+    "earth",
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы создаете рунный камень который вращается вокруг вас, и @UUID[Compendium.pf2e.actionspf2e.Item.WcpJPssJB98lsdI5]{Чертите руну} с наносящим урон пробуждением на нём, даже если обычно руну нельзя наносить на объект. У рунного камня 10 ОЗ. Каждый раз, когда по вам попадают @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Ударом}, совершайте @Check[flat|dc:11|showDC:all]{Чистую проверку}. При успехе камень блокирует атаку, получая урон в первую очередь, после чего оставшийся урон получаете вы. Если этот урон уменьшает ОЗ рунного камня до 0, он взрывается в сторону атакующего. Если атакующий находится в радиусе 15 футов от вас, выгравированная на камне руна пробуждается автоматически, применяя свой эффект пробуждения против атакующего. Пробуждение применяется только против атакующего, даже если обычно может воздействовать на несколько существ.</p><p>Магия рунного камня способна поддерживать начертанную руну вплоть до 1 минуты, пока он вращается вокруг вас. После этого магия угасает и рунный камень рассыпается. Вы можете поддерживать только один вращающийся рунный камень таким образом. Если вы пытаетесь создать второй, то первый сразу же рассыпается.</p>"
+  },
+  {
+   "id": "YTT0ItN7JQE1gwda",
+   "slug": "dance-of-bloody-ink",
+   "name": "Танец кровавых чернил",
+   "nameEn": "Dance of Bloody Ink",
+   "level": 14,
+   "actionType": "action",
+   "actions": 3,
+   "traits": [
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете оружием ближнего боя, на которое нанесена руна.</p><hr /><p>Когда вы атакуете, оружие становится вашей кистью, а раны формируют слова силы на плоти вашей цели. Вы @UUID[Compendium.pf2e.actionspf2e.Item.gP5oTU1Mh6GkuseX]{Пробуждаете руну} на одном оружии ближнего боя, которым владеете, и совершаете @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} этим оружием. После этого вы можете сделать @UUID[Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB]{Шаг} и нанести ещё один \"Удар\" тем же оружием. Если второй \"Удар\" попадает, вы @UUID[Compendium.pf2e.actionspf2e.Item.WcpJPssJB98lsdI5]{Чертите руну} на цели этого \"Удара\". Обе атаки учитываются при подсчёте вашего штрафа множественных атак, но он не увеличивается, пока вы не завершите их все.</p>"
+  },
+  {
+   "id": "BDP3asvoFQihPaG9",
+   "slug": "define-the-canvas",
+   "name": "Формирование полотна",
+   "nameEn": "Define the Canvas",
+   "level": 14,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "earth",
+    "magical",
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "PT10M"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в 10 минут</p><hr /><p>Вы создаёте покрытые рунами камни, которые кружатся в воздухе, а затем отлетают для формирования периметра вашего рунического полотна. Полотно является @Template[type:burst|distance:20]{20-футовым взрывом} на земле с центром в одном из углов вашего пространства. Находясь в пределах полотна или рядом с ним, вы можете @UUID[Compendium.pf2e.actionspf2e.Item.WcpJPssJB98lsdI5]{Начертать руну} прямо на земле, что заставит её распространиться по всему пространству — таким образом она будет начертана на любом количестве подходящих целей в пределах этой области. Полотно существует 1 минуту.</p>"
+  },
+  {
+   "id": "QpLRaBnuAiVRJOXG",
+   "slug": "henge-gate",
+   "name": "Врата хенджа",
+   "nameEn": "Henge Gate",
+   "level": 14,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "earth",
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "PT10M"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в 10 минут</p><hr /><p>Вы держите руну в своём сердце и ударяете по земле, поднимая из земли два камня, на поверхности которых высечена выбранная вами руна, и она же пылает над ними. Каждый из камней появляется в свободном 5-футовом пространстве в радиусе 30 футов от вас и в радиусе 15 футов друг от друга. Когда вы воздвигаете врата хенджа, выберите одну руну, которая может быть нанесена на существо, чтобы вырезать её на камнях. Если вы или ваш союзник совершаете успешный @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} дальнего боя, используя физическую амуницию, и эта атака проходит через врата хенджа, боеприпасы получают эту руну в полёте и автоматически начертают её на цели. Врата хенджа существуют 1 минуту.</p>"
+  },
+  {
+   "id": "XXqVhmNeC7bRxQLI",
+   "slug": "unerring-runic-attraction",
+   "name": "Безошибочное руническое притяжение",
+   "nameEn": "Unerring Runic Attraction",
+   "level": 14,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "magical",
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Наложенные руны притягивают ваши стрелы и болты. Совершите @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} дальнего боя по противнику, о котором вы осведомлены, который носит на себе руну и который находится в пределах первого шага дистанции. Амуниция наводится на вашу цель, даже огибая углы. Этот \"Удар\" не требует линии обзора, а также игнорирует @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Сокрытие} цели и любые бонусы к КБ от @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#ukrytie]{Укрытия} и щитов.</p>"
+  },
+  {
+   "id": "iLFGrBeG2yas8cxm",
+   "slug": "by-your-name",
+   "name": "Вашим именем",
+   "nameEn": "By Your Name",
+   "level": 16,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "PT1H"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в час</p><p><strong>Требования:</strong> Вы должны знать имя цели.</p><hr /><p>В порыве вдохновения вы прекрасно понимаете цель, что позволяет вам создать руну, притягивающую к ней эффекты по самому её имени. Совершите проверку Ремесла против стандартного КС для уровня выбранного целью существа. Вне зависимости от результата, вы не можете использовать способность <em>\"Вашим именем\"</em> против этой цели в течение 24 часов.</p><hr /><p><strong>Критический успех:</strong> Вы понимаете руническое имя цели и временно обучаетесь писать его в виде особой диакритической руны. Эта диакритическая руна усиливает эффекты основной руны, когда её целью является существо с этим именем. При пробуждении этой руны цель получает штраф обстоятельства −2 к спасброску против эффектов основной руны. Кроме того, если основная руна наносит урон, она получает бонус состояния к урону, равный половине вашего уровня. Вдохновение, использованное для понимания этой диакритической руны, быстро истаивает, и вы забываете, как использовать эту диакритическую руну, спустя 1 минуту.</p><p><strong>Успех:</strong> Как критический успех, но руна не получает бонус к урону.</p>"
+  },
+  {
+   "id": "dyapTyfHVQ4n8kRn",
+   "slug": "maze-of-runes",
+   "name": "Лабиринт рун",
+   "nameEn": "Maze of Runes",
+   "level": 16,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Легенда Арканы, Оккультизма, Природы или Религии"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете заключить противника в извилистый межпространственный лабиринт из постоянно меняющихся рун. Раз в день вы можете сотворять @UUID[Compendium.pf2e.spells-srd.Item.Oj1PJBMQD9vuwCv7] как врождённое заклинание. Ранг этого заклинание равен половине вашего уровня, округлённой в большую сторону, а обычай может соответствовать любому навыку, легендой которого вы являетесь. Вместо обычных проверок навыков для решения вашей <em>загадки</em>, цель может совершить проверку @Check[perception|against:runesmith]{Восприятия}, проверку [[/act decipher-writing skill=society]]{Общества} для @UUID[Compendium.pf2e.actionspf2e.Item.d9gbpiQjChYDYA2L]{Расшифровки текста} или проверку навыка, соответствующего обычаю этого заклинания. Когда вы @UUID[Compendium.pf2e.actionspf2e.Item.3f5DMFu8fPiqHpRg]{Поддерживаете} это заклинание, вы также можете @UUID[Compendium.pf2e.actionspf2e.Item.WcpJPssJB98lsdI5]{Начертать} или @UUID[Compendium.pf2e.actionspf2e.Item.gP5oTU1Mh6GkuseX]{Пробудить} одну руну на цели, как если бы она была рядом с вами.</p>"
+  },
+  {
+   "id": "grA1PUgdYNTP66oG",
+   "slug": "return-unto-runes",
+   "name": "Разложение на руны",
+   "nameEn": "Return Unto Runes",
+   "level": 16,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "magical",
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "PT10M"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в 10 минут</p><p><strong>Триггер:</strong> Враг попадает по вам атакой заклинанием или другой магической атакой против вашего КБ.</p><hr /><p>Вы пытаетесь расплести заклинание на отдельные магические компоненты, временно сохраняя их в виде руны. Вы получаете бонус обстоятельства +4 к КБ против спровоцировавшей атаки. Если эта атака промахивается, заклинание возвращается в свою первоначальную форму, запечатанное в руну, которая парит вокруг вас. До конца своего следующего хода вы можете @UUID[Compendium.pf2e.actionspf2e.Item.WcpJPssJB98lsdI5]{Начертать} эту руну на существо, как обычно. Эту руна не оказывает никакого эффекта до своего пробуждения. Когда вы пробуждаете эту руну, её носитель подвергается действию заклинания или магической атаке, которые были запечатаны в руне. Совершите проверку, используя свой КС класса − 10 в качестве модификатора против КБ носителя руны, чтобы определить эффекты.</p>"
+  },
+  {
+   "id": "s3BptP81zelsJWos",
+   "slug": "runesight",
+   "name": "Рунный взор",
+   "nameEn": "Runesight",
+   "level": 16,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Тем, кто несёт на себе руны, невозможно укрыться от вас. Вы можете ощущать присутствие всех носителей рун в радиусе 60 футов — это точное чувство.</p>"
+  },
+  {
+   "id": "i6ZNmKmJi6UAHZcB",
+   "slug": "annihilating-compound-invocation",
+   "name": "Составное уничтожающее пробуждение",
+   "nameEn": "Annihilating Compound Invocation",
+   "level": 18,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "force",
+    "invocation",
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Каждый обычай магии управляет двумя из четырех эссенций, из которых состоит всё сущее, и поэтому, пробуждая руны каждого обычая, вы можете использовать все четыре аспекта магии, чтобы разрушить что угодно. Вы пробуждаете четыре руны на свой выбор — все они должны относиться к разным колдовским обычаям. В дополнение к обычным эффектам этих рун, одно существо в радиусе 30 футов от всех пробуждаемых рун должно преуспеть в простом спасброске @Check[fortitude|against:runesmith|basic]{Стойкости}, получая @Damage[10d4[force]] при провале, поскольку в его теле сталкиваются разрушительные магические колебания. Если этот урон или урон любой из пробуждённых рун уменьшает ОЗ этого существа до 0, его тело превращается в светящиеся письмена, описывающие его до мельчайших деталей, не оставляя останков, когда буквы истаивают. Снаряжение существа остаётся нетронутым.</p>"
+  },
+  {
+   "id": "C3Tt3ciAZiAFTyOe",
+   "slug": "living-lexicon",
+   "name": "Живой лексикон",
+   "nameEn": "Living Lexicon",
+   "level": 18,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваши знания о рунах не знают границ. Вы добавляете дополнительную руну любого уровня в свой рунический репертуар. Помимо этого, каждый день во время своих ежедневных приготовлений вы можете заменить одну любую руну из своего рунического репертуара на другую руну такого же уровня.</p>"
+  },
+  {
+   "id": "ddPz0ovzwmwvRkWl",
+   "slug": "unbounded-invocations",
+   "name": "Безграничное пробуждение",
+   "nameEn": "Unbounded Invocations",
+   "level": 18,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваши слова могут сотрясать саму основу мироздания. Когда вы @UUID[Compendium.pf2e.actionspf2e.Item.gP5oTU1Mh6GkuseX]{Пробуждаете руны}, вы можете пробудить любое количество рун в радиусе 30 футов вместо двух.</p>"
+  },
+  {
+   "id": "Y5yPsY9qhLiHE87e",
+   "slug": "forge-new-word",
+   "name": "Создание нового слова",
+   "nameEn": "Forge New Word",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>На вершине своего искусства, вы выковали новую великую руну силы, новое идеальное выражение или изречение, которое должно стать частью этого ремесла. Вы создаёте руну и добавляете её в свой рунический репертуар. Когда вы получаете эту способность, выберите одно заклинание 4-го или более низкого ранга. Это должно быть @Trait[Common]{обычное} заклинание, либо другое заклинание, к которому у вас есть доступ. Для его сотворения должно требоваться одно (@Glyph[Action 1]) или два (@Glyph[Action 2]) действия. Вы можете выбрать заклинание, которое можно сотворить за различное количество действий, решая при создании руны, использует ли она вариант за одно действие или за два. Назовите свою руну. У неё есть признак @Trait[Unique]{уникальный} и магический признак на ваш выбор (@Trait[Arcane]{арканный}, @Trait[Occult]{оккультный}, @Trait[Primal]{природный} или @Trait[Divine]{сакральный}).</p><p>Эту руну можно нанести на существо или на объект, вне зависимости от возможных целей заклинания. При пробуждении эта руна создаёт эффект выбранного заклинания. Носитель руны является источником заклинания для его эффекта: рассчитывайте дистанцию и @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#ukrytie]{Укрытие} от его пространства, а не от своего. Если у заклинания есть цели, вы определяете, на кого или на что оно воздействует, а носитель руны является возможной целью, если это применимо для заклинания. Если это заклинание может воздействовать только на вас (например, @UUID[Compendium.pf2e.spells-srd.Item.VlNcjmYyu95vOUe8]), пробуждение этой руны действует только на вас и не оказывает никакого эффекта, если её нанести на что-то или кого-то, кроме вас. Если для этого заклинания требуется совершить атаку заклинанием, используйте свой КС класса − 10 вместо модификатора атаки. Если у выбранного заклинания есть продолжительность, и она дольше 1 минуты, продолжительность для пробуждённой руны составляет 1 минуту.</p>"
+  },
+  {
+   "id": "hRj9eogD5kRlEmJW",
+   "slug": "generational-rune-singer",
+   "name": "Непревзойдённый рунопевец",
+   "nameEn": "Generational Rune-Singer",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Легенда Выступления",
+    "Одарённый рунопевец"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы из числа тех гениев, что рождаются лишь раз за поколение. Вы можете @UUID[Compendium.pf2e.actionspf2e.Item.WcpJPssJB98lsdI5]{Вычерчивать руны} песней по желанию и на дистанции 60 футов.</p>"
+  },
+  {
+   "id": "36JoI5dAnXQ1PrPb",
+   "slug": "shades-of-meaning",
+   "name": "Оттенки смысла",
+   "nameEn": "Shades of Meaning",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Диакритическое мастерство"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>По мере того, как разрыв между вашим намерением и словами становится практически нулевым, вы обнаруживаете, что вам не нужно сознательно рисовать диакритические знаки, которые бы украшали или изменяли ваши руны; когда вы вычерчиваете руну, она продолжает расти подобно живому существу, применяя именно тот знак ударения или подчёркивания, который вы хотели бы, чтобы она имела. Когда вы гравируете или вычерчиваете руну, вы можете применить к ней одну известную вам диакритическую руну в рамках того же действия.</p>"
+  },
+  {
+   "id": "uEOQ5PAJOqfkZxIb",
+   "slug": "stone-forge-of-the-first",
+   "name": "Каменная кузня Первого",
+   "nameEn": "Stone Forge of the First",
+   "level": 20,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "earth",
+    "magical",
+    "runesmith"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "day"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в день</p><hr /><p>Вы создаёте огромную каменную кузницу в радиусе 30 футов, занимающую 15-футовый куб в свободных пространствах на земле. Кузница существует в течение 1 минуты, после чего рассыпается в пыль. Кузница усиливает мощь рун в @Template[type:emanation|distance:60]{60-футовой эманации}. Продолжительность начертанной руны не уменьшается, пока она находится в этой эманации, но продолжает идти, как только руна покидает эту область. Кроме того, руны, пробуждённые в эманации кузницы, не исчезают, а лишь тускнеют. Потускневшие руны сохраняют свои пассивные эффекты, но их нельзя пробудить повторно.</p>"
+  }
+ ]
+}

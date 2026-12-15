@@ -1,0 +1,2190 @@
+{
+ "source": "https://roll34.bayracraft.co.in",
+ "system": "8.7.2",
+ "babele": "2.9.1",
+ "pack": "pf2e.feats-srd",
+ "className": "bard",
+ "fetchedAt": "2026-12-15T17:13:39.117Z",
+ "traitNames": {
+  "bard": "Bard",
+  "thaumaturge": "Thaumaturge",
+  "concentrate": "Concentrate",
+  "manipulate": "Manipulate",
+  "spellshape": "Spellshape",
+  "auditory": "Auditory",
+  "oracle": "Oracle",
+  "sorcerer": "Sorcerer",
+  "witch": "Witch",
+  "wizard": "Wizard",
+  "sonic": "Sonic",
+  "cleric": "Cleric",
+  "magus": "Magus",
+  "psychic": "Psychic",
+  "exploration": "Exploration",
+  "champion": "Champion",
+  "emotion": "Emotion",
+  "mental": "Mental",
+  "druid": "Druid",
+  "rogue": "Rogue",
+  "stance": "Stance",
+  "swashbuckler": "Swashbuckler",
+  "linguistic": "Linguistic",
+  "fortune": "Fortune",
+  "secret": "Secret",
+  "fear": "Fear",
+  "necromancer": "Necromancer",
+  "summoner": "Summoner",
+  "illusion": "Illusion"
+ },
+ "links": {
+  "Compendium.pf2e.spells-srd.Item.LTUaK3smfm5eDiFK": "Походная песня",
+  "Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo": "Вспомнить информацию",
+  "Compendium.pf2e.spells-srd.Item.lyJDBD9OFW11vLyT": "Фатальная ария",
+  "Compendium.pf2e.spells-srd.Item.IGXGs9PlqUCvODcH": "Песнь падших",
+  "Compendium.pf2e.spells-srd.Item.4YnON9JHYqtLzccu": "Призыв животного",
+  "Compendium.pf2e.actionspf2e.Item.Q5iIYCFdqJFM31GW": "Выучить заклинание",
+  "Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY": "Гимн отваги",
+  "Compendium.pf2e.feat-effects.Item.7AzGhIOx4Df5Cicr": "Эффект: Энергичный гимн",
+  "Compendium.pf2e.spells-srd.Item.bH0kPuf7UKxRvi2P": "Гимн сплочения",
+  "Compendium.pf2e.feats-srd.Item.ot0uyFtnC1Whz5bp": "Направленная аудитория",
+  "Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6": "Перемещение",
+  "Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR": "Удар",
+  "Compendium.pf2e.feat-effects.Item.oXG7eX26FmePmwUF": "Эффект: Диссонирующий голос",
+  "Compendium.pf2e.feats-srd.Item.H3I2X0f7v4EzwxuN": "Автоматическое знание",
+  "Compendium.pf2e.feats-srd.Item.iX5HEqRImhKzfPR2": "Сведущий",
+  "Compendium.pf2e.feat-effects.Item.WrWSieH9Acy6XuzV": "Эффект: Просвещение союзников",
+  "Compendium.pf2e.spells-srd.Item.irTdhxTixU9u9YUm": "Затяжная композиция",
+  "Compendium.pf2e.spells-srd.Item.kF0rs9mCPvJGfAZE": "Фортиссимо композиция",
+  "Compendium.pf2e.feat-effects.Item.qM4bQfcwZ0EOS2M9": "Эффект: Вдохновляющая стойкость",
+  "Compendium.pf2e.spells-srd.Item.c8R2fpk88fBwJ1ie": "Трехдольный размер",
+  "Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz": "Сотворение заклинания",
+  "Compendium.pf2e.spells-srd.Item.0873MWM0qKDDv81O": "Проецирование образа",
+  "Compendium.pf2e.spells-srd.Item.Xxdwkt0EEDgP1LGc": "Песня силы",
+  "Compendium.pf2e.feats-srd.Item.4HZTLPKPteEFsa7n": "Эзотерический эрудит",
+  "Compendium.pf2e.feats-srd.Item.yaxf1Tpk5iwPCSpW": "Эклектический эрудит",
+  "Compendium.pf2e.spells-srd.Item.0JigNJDRwevZOyjI": "Успокаивающая баллада",
+  "Compendium.pf2e.spells-srd.Item.CzMCiFbgLj1irnP4": "Зов певчей птицы",
+  "Compendium.pf2e.spells-srd.Item.tFKJCPvOQZxKq6ON": "Обезумевшие обезьяны",
+  "Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl": "Ускорен",
+  "Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF": "Деморализовать",
+  "Compendium.pf2e.actionspf2e.Item.QNAVeNKtHA0EUw4X": "Финт",
+  "Compendium.pf2e.actionspf2e.Item.EEDElIyin4z60PXx": "Выступить",
+  "Compendium.pf2e.spells-srd.Item.Um0aaJotqMKGmAlR": "Крысоловство",
+  "Compendium.pf2e.spells-srd.Item.ZAX0OOcKtYMQlquR": "Симфония раскрепощённого сердца",
+  "Compendium.pf2e.spells-srd.Item.5Pc55FGGqVpIAJ62": "Этюд хранителя тайн",
+  "Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg": "Застигнут врасплох",
+  "Compendium.pf2e.feats-srd.Item.uVXEZblPRuCyPRua": "Знания барда",
+  "Compendium.pf2e.spells-srd.Item.DgCS456mXKw97vNy": "Ода уроборосу",
+  "Compendium.pf2e.spells-srd.Item.PEfSofHm73IT3Khc": "Дом воображаемых стен",
+  "Compendium.pf2e.spells-srd.Item.f0Z5mqGA6Yu79B8x": "Бодрящая увертюра",
+  "Compendium.pf2e.spells-srd.Item.gSUQlTDYoLDGAsCP": "Гимн исцеления",
+  "Compendium.pf2e.actionspf2e.Item.GkmbTGfg8KcgynOA": "Отвлечь внимание",
+  "Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W": "Скрыт",
+  "Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC": "Спрятан",
+  "Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf": "Необнаружен",
+  "Compendium.pf2e.feat-effects.Item.ycalVFivloJ14yhA": "Эффект: Оглушительный финал",
+  "Compendium.pf2e.spells-srd.Item.xM35hJacTM1BSXUl": "Серебряный припев",
+  "Compendium.pf2e.feats-srd.Item.Asb0UsQqeATsxqFJ": "Храброе нападение",
+  "Compendium.pf2e.spells-srd.Item.IQchIYUwbsVTa9Mc": "Аллегро",
+  "Compendium.pf2e.spells-srd.Item.1xLVcA8Y1onw7toT": "Роковая панихида",
+  "Compendium.pf2e.spells-srd.Item.r7ihOgKv19eJQnik": "Дезинтеграция",
+  "Compendium.pf2e.classfeatures.Item.1RfnAiyQ5FR7vnuH": "Репертуар заклинаний",
+  "Compendium.pf2e.classfeatures.Item.VKRjmXxBFLrJK01c": "Коронные заклинания",
+  "Compendium.pf2e.actionspf2e.Item.OSefkMgojBLqmRDh": "Сфокусироваться",
+  "Compendium.pf2e.spells-srd.Item.WILXkjU5Yq3yw10r": "Ответное выступление",
+  "Compendium.pf2e.feats-srd.Item.a898miJnjgD93ZsX": "Многогранная муза",
+  "Compendium.pf2e.classfeatures.Item.N03BtRvjX9TeHRa4": "Воин",
+  "Compendium.pf2e.classfeatures.Item.4ripp6EfdVpS0d60": "Загадка",
+  "Compendium.pf2e.classfeatures.Item.jHOlcSnGyjCnwoPP": "Зоофония",
+  "Compendium.pf2e.classfeatures.Item.YMBsi4bndRAk5CX4": "Маэстро",
+  "Compendium.pf2e.classfeatures.Item.y0jGimYdMGDJWrEq": "Эрудит",
+  "Compendium.pf2e.spells-srd.Item.Gb7SeieEvd0pL2Eh": "Верный удар",
+  "Compendium.pf2e.feats-srd.Item.sVjATEo8eqkAosNp": "Затяжная композиция",
+  "Compendium.pf2e.spells-srd.Item.szIyEsvihc5e1w8n": "Успокоение",
+  "Compendium.pf2e.feats-srd.Item.jBp91q4uzwd4FeSX": "Разностороннее выступление",
+  "Compendium.pf2e.spells-srd.Item.xqmHD8JIjak15lRk": "Призрачный приспешник",
+  "Compendium.pf2e.feats-srd.Item.q1iP3SjAF5uceI0M": "Боевое выступление",
+  "Compendium.pf2e.spells-srd.Item.4koZzrnMXhhosn0D": "Страх",
+  "Compendium.pf2e.feats-srd.Item.VjQfJKeDc46cWtgk": "Зоофоническое общение"
+ },
+ "rolls": {
+  "@Check[will|against:performance]": "СпасбросокВоли"
+ },
+ "features": {
+  "Bard Spellcasting": {
+   "id": "fEOj0eOBe34qYdAa",
+   "pack": "pf2e.classfeatures",
+   "name": "Колдовство барда",
+   "description": "<p>Вы черпаете магию из эзотерических знаний. Вы можете сотворять оккультные заклинания, используя активность @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz].</p><p>Как бард, когда вы Сотворяете заклинание, ваши заклинания могут быть музыкальными риффами или умными лимериками, ваши жесты могут включать танцы и драматическую пантомиму, и вы можете сопровождать свои заклинания игрой на музыкальном инструменте.</p><p>Каждый день, вы можете сотворять вплоть до 2 заклинаний 1-го ранга. Чтобы сотворять заклинания, вы должны знать их, а изучаете вы их с помощью особенности класса @UUID[Compendium.pf2e.classfeatures.Item.1RfnAiyQ5FR7vnuH]. Количество заклинаний, которые вы можете сотворять каждый день называется слотами заклинаний.</p><p>По мере повышения уровней как бард, количество заклинаний в день увеличивается, как и наивысший ранг заклинаний, которые вы можете колдовать (@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.Tz0NWVqhZyt8EyUV#tablica-zaklinanij-barda-v-denь]{Таблица заклинаний барда в день}).</p><p>Чтобы узнать насколько ваши заклинания эффективны, некоторые из них требуют совершить атаку заклинанием, или заставить вашего врага совершать бросок против вашего КС заклинаний (обычно совершая спасбросок). Так как ваша ключевой атрибут это Харизма, атаки заклинаниями и КС заклинаний используют модификатор Харизмы.</p><h3>Усиление заклинаний</h3><p>Когда вы получаете слоты заклинаний 2-го ранга и выше, то можете заполнить их усиленными версиями заклинаний низкого ранга. Это увеличивает ранг заклинания, усиливая его, чтобы он соответствовал рангу слота. Чтобы усилить заклинание до желаемого ранга, вы должны иметь его в своём репертуаре с этим рангом. Многие заклинания имеют определённые улучшения, когда усиливаются до определённого ранга. Особенность класса @UUID[Compendium.pf2e.classfeatures.Item.VKRjmXxBFLrJK01c] позволяет вам свободно усиливать определённые заклинания.</p><h3>Чары</h3><p>Некоторые из ваших заклинаний — чары. Чары — это особый вид заклинаний, которые не используют слоты. Вы можете сотворять чары по желанию, сколько угодно раз в день. Чары всегда автоматически усиливаются до половины вашего уровня, округлённой в большую сторону, что обычно равняется самому высокому имеющемуся рангу слота заклинания барда. Например, как у барда 1-го уровня, ваши чары имеют 1-й ранг, а как бард 5-го уровня, вы обладаете чарами 3-го ранга.</p>"
+  },
+  "Spell Repertoire": {
+   "id": "1RfnAiyQ5FR7vnuH",
+   "pack": "pf2e.classfeatures",
+   "name": "Репертуар заклинаний",
+   "description": "<p><strong>Бард:</strong> @Localize[PF2E.SpecificRule.ClassFeatures.SpellRepertoire.bard.PartOne]</p><p>@Localize[PF2E.SpecificRule.ClassFeatures.SpellRepertoire.bard.PartTwo]</p><p>@Localize[PF2E.SpecificRule.ClassFeatures.SpellRepertoire.bard.PartThree]</p><p><strong>Замена заклинаний в вашем репертуаре</strong></p><p>@Localize[PF2E.SpecificRule.ClassFeatures.SpellRepertoire.bard.SpellSwapping]</p><hr /><p><strong>Оракул:</strong> @Localize[PF2E.SpecificRule.ClassFeatures.SpellRepertoire.oracle.PartOne]</p><p>@Localize[PF2E.SpecificRule.ClassFeatures.SpellRepertoire.oracle.PartTwo]</p><p>@Localize[PF2E.SpecificRule.ClassFeatures.SpellRepertoire.oracle.PartThree]</p><p><strong>Замена заклинаний в вашем репертуаре</strong></p><p>@Localize[PF2E.SpecificRule.ClassFeatures.SpellRepertoire.oracle.SpellSwapping]</p><hr /><p><strong>Экстрасенс:</strong> @Localize[PF2E.SpecificRule.ClassFeatures.SpellRepertoire.psychic.PartOne]</p><p>@Localize[PF2E.SpecificRule.ClassFeatures.SpellRepertoire.psychic.PartTwo]</p><p>@Localize[PF2E.SpecificRule.ClassFeatures.SpellRepertoire.psychic.PartThree]</p><p><strong>Замена заклинаний в вашем репертуаре</strong></p><p>@Localize[PF2E.SpecificRule.ClassFeatures.SpellRepertoire.psychic.SpellSwapping]</p><hr /><p><strong>Чародей:</strong> @Localize[PF2E.SpecificRule.ClassFeatures.SpellRepertoire.sorcerer.PartOne]</p><p>@Localize[PF2E.SpecificRule.ClassFeatures.SpellRepertoire.sorcerer.PartTwo]</p><p>@Localize[PF2E.SpecificRule.ClassFeatures.SpellRepertoire.sorcerer.PartThree]</p><p><strong>Замена заклинаний в вашем репертуаре</strong></p><p>@Localize[PF2E.SpecificRule.ClassFeatures.SpellRepertoire.sorcerer.SpellSwapping]</p><hr /><p><strong>Призыватель:</strong> @Localize[PF2E.SpecificRule.ClassFeatures.SpellRepertoire.summoner.PartOne]</p><p>@Localize[PF2E.SpecificRule.ClassFeatures.SpellRepertoire.summoner.PartTwo]</p><p>@Localize[PF2E.SpecificRule.ClassFeatures.SpellRepertoire.summoner.PartThree]</p><p><strong>Замена заклинаний в вашем репертуаре</strong></p><p>@Localize[PF2E.SpecificRule.ClassFeatures.SpellRepertoire.summoner.SpellSwapping]</p>"
+  },
+  "Composition Spells": {
+   "id": "s0VbbQJNlSgPocui",
+   "pack": "pf2e.classfeatures",
+   "name": "Заклинания-композиции",
+   "description": "<p>Вы можете наделить свои выступления магией, чтобы создать уникальные эффекты, называемые композициями. Композиции это особый вид заклинаний, которые часто требуют от вас использовать навык Выступление, при их сотворении. Заклинания-композиции — вид заклинаний фокусировки. Сотворение заклинания фокусировки стоит 1 Очко Фокусировки, и вы начинаете с 1 очком в запасе. Вы восполняете свой запас очков фокусировки во время ежедневных приготовлений, и можете восстановить 1 Очко Фокусировки, тратя 10 минут на использование активности @UUID[Compendium.pf2e.actionspf2e.Item.OSefkMgojBLqmRDh], во время которой вы выступаете, пишите новую композицию, или иным образом задействуйте свою музу.</p><p>Заклинания фокусировки автоматически усиливаются до половины вашего уровня, округленной в большую сторону. Они не требуют слоты заклинаний, и вы не можете сотворять их, используя слоты заклинаний. Определённые способности могут давать вам больше заклинаний фокусировки и увеличить ваш запас Очков Фокусировки, но он никогда не может превышать 3 Очков. Вы изучаете заклинание-композицию @UUID[Compendium.pf2e.spells-srd.Item.WILXkjU5Yq3yw10r], защищающее от @Trait[Visual]{визуальных} и @Trait[Auditory]{слуховых} эффектов.</p><h2>Чары-композиции</h2><p>Чары-композиции — особые заклинания-композиции, которые не стоят Очков Фокусировки, так что вы можете использовать их так часто, как захотите. Чары-композиции, идут в дополнение к чарам, которые вы выбирали из оккультного списка. В отличие от других чар, вы не можете заменять чары-композиции, полученные от способностей барда на поздних уровнях, если только вы не замените определенную способность при помощи переобучения (см <a href=https://clck.ru/SgMSX>Переобучение</a>).</p><p>Вы изучаете чары-композицию @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY], которая увеличивает союзникам атаку, урон, и защиту от страха.</p>"
+  },
+  "Signature Spells": {
+   "id": "VKRjmXxBFLrJK01c",
+   "pack": "pf2e.classfeatures",
+   "name": "Коронные заклинания",
+   "description": "<p>Вы научились более гибко сотворять некоторые из заклинаний. Для каждого доступного вам ранга заклинаний, выберите 1 заклинание этого ранга, которое будет коронным. Вам не надо отдельно учить усиленные версии коронных заклинаний; вместо этого, вы можете свободно усиливать их. Если вы выучили коронное заклинание на высоком ранге, вместо минимального, вы также можете колдовать все его версии пониженных рангов, не изучая их отдельно. Если вы меняете коронное заклинание, то можете выбрать на замену другое того же ранга, на котором выучили предыдущее. Вы также можете переобучиться, специально, чтобы выбрать другое коронное заклинание того же ранга, без замены заклинаний; это занимает столько же времени, сколько и обычное переизучение заклинания.</p>"
+  },
+  "Performer's Heart": {
+   "id": "nPwYSuMLkJWMB4CH",
+   "pack": "pf2e.classfeatures",
+   "name": "Сердце исполнителя",
+   "description": "<p>Величайшие выступления требуют понимания собственного разума и безупречной концентрации. Ваше мастерство спасбросков Воли улучшается до мастера. Когда при спасброске Воли вы получаете успех, результат считается критическим успехом.</p>"
+  },
+  "Greater Performer's Heart": {
+   "id": "mRobjNNsABQdUUZq",
+   "pack": "pf2e.classfeatures",
+   "name": "Великое сердце исполнителя",
+   "description": "<p>Ваши выступления искривляют сознание и вызывают бурные эмоции, а понимание того, как это делается, также формирует несравненное понимание вашего собственного разума. Ваше мастерство спасбросков Воли улучшается до легенды. Когда при спасброске Воли вы получаете успех, результат считается критическим успехом. Когда при спасброске Воли вы получаете критический провал, результат считается обычным провалом. При провале спасброска Воли против наносящего урон эффекта вы получаете только половину урона.</p>"
+  },
+  "Magnum Opus": {
+   "id": "NjsOpWbbzUY2Hpk3",
+   "pack": "pf2e.classfeatures",
+   "name": "Магнум опус",
+   "description": "<p>Вы настроили своё колдовство на высший уровень. Добавьте в свой репертуар 2 обычных оккультных заклинания 10-го ранга. Вы получаете 1 слот заклинания 10-го ранга, который вы можете использовать, чтобы, используя колдовство барда, сотворять одно из этих двух заклинаний. В отличие от других слотов заклинаний, вы не можете использовать слоты 10-го ранга с умениями, которые дают вам больше слотов заклинаний или теми, которые позволяют колдовать, не тратя слоты заклинаний. Вы не получаете больше заклинаний 10-го ранга по мере повышения уровня, но можете взять способность @UUID[Compendium.pf2e.feats-srd.Item.xhuXpOFOxDpJgngm]{Безупречный бис}, чтобы получить второй слот заклинания 10-го ранга.</p>"
+  },
+  "Muses": {
+   "id": "AIOBWGOS4nkfH3kW",
+   "pack": "pf2e.classfeatures",
+   "name": "Музы",
+   "description": "<p>Как бард, вы выбираете одну музу на 1-м уровне. Муза ведет вас к великим делам и может быть кем-то, кого вы знаете, сверхъестественным существом, местом, божеством, философией или пленительной тайной. В зависимости от вида получаемого вам вдохновения, ваша муза 1-го уровня даёт вам особую способность барда 1-го уровня и добавляет заклинание в ваш репертуар.</p><p>Кроме того, каждая муза открывает дверь для многих последующих способностей барда. Если для характеризации вашей музы недостаточно одного типа вдохновения, вас может заинтересовать способность @UUID[Compendium.pf2e.feats-srd.Item.a898miJnjgD93ZsX].</p><ul><li>@UUID[Compendium.pf2e.classfeatures.Item.N03BtRvjX9TeHRa4]</li><li>@UUID[Compendium.pf2e.classfeatures.Item.4ripp6EfdVpS0d60]</li><li>@UUID[Compendium.pf2e.classfeatures.Item.jHOlcSnGyjCnwoPP]</li><li>@UUID[Compendium.pf2e.classfeatures.Item.YMBsi4bndRAk5CX4]</li><li>@UUID[Compendium.pf2e.classfeatures.Item.y0jGimYdMGDJWrEq]</li></ul>"
+  }
+ },
+ "options": {
+  "Enigma": {
+   "id": "4ripp6EfdVpS0d60",
+   "pack": "pf2e.classfeatures",
+   "name": "Загадка",
+   "description": "<p>Ваша муза — загадка, побуждающая вас на раскрытие скрытых тайн жизни и вселенной. Такими музами могут быть личности, которых вы не можете полностью понять, тексты, наполненные глубоким символизмом или эмоциональные парадоксы, подчеркивающие работу всей жизни. Если ваша муза — потустороннее существо, то это может быть таинственный эон или оккультный дракон; если божество, то это может быть @UUID[Compendium.pf2e.deities.Item.qqqrbq4uCrelQvgH]{Ирори} или @UUID[Compendium.pf2e.deities.Item.9EKyWmjLUu42evxC]{Нэфис}. Искусство, вдохновленное музой загадки может быть загадочным, жутким или наполненным домыслами и заговорами.</p><p>Как бард с музой-загадкой вы поддерживаете своих союзников, предоставляя им знания, вдохновение и оккультную поддержку.</p><p><strong>Способность музы:</strong> @UUID[Compendium.pf2e.feats-srd.Item.uVXEZblPRuCyPRua]</p><p><strong>Заклинание музы:</strong> @UUID[Compendium.pf2e.spells-srd.Item.Gb7SeieEvd0pL2Eh]</p>"
+  },
+  "Maestro": {
+   "id": "YMBsi4bndRAk5CX4",
+   "pack": "pf2e.classfeatures",
+   "name": "Маэстро",
+   "description": "<p>Ваша муза постоянно вдохновляет вас на достижение великих свершений художественного мастерства. Для многих бардов эту роль играет учитель или соперник, но некоторые ставят перед собой более высокие цели и пытаются превзойти великих композиторов прошлого или проложить новую тропу. Если ваша муза это сверхъестественное существо, это может быть существо которое любит выступать, такое как хоровой ангел или лилленд азата; если божество, то это может быть @UUID[Compendium.pf2e.deities.Item.gxwmzxUWBOhdgFSN]{Шелин}. Искусство, вдохновлённое музой маэстро, отличается точностью и изобретательностью, это достижение формализма.</p><p>Как бард с музой маэстро, вы вдохновляете своих союзников и уверены в своих музыкальных и ораторских способностях.</p><p><strong>Способность музы:</strong> @UUID[Compendium.pf2e.feats-srd.Item.sVjATEo8eqkAosNp]</p><p><strong>Заклинание музы:</strong> @UUID[Compendium.pf2e.spells-srd.Item.szIyEsvihc5e1w8n]</p>"
+  },
+  "Polymath": {
+   "id": "y0jGimYdMGDJWrEq",
+   "pack": "pf2e.classfeatures",
+   "name": "Эрудит",
+   "description": "<p>Ваша муза — мастер на все руки, порхающий между навыками и увлечениями. Некоторых бардов постоянно посещают новые музы или они черпают вдохновение в идеализированной сущности, будь то реальная личность или чисто философское существо. Если ваша муза — отдельное существо, это может быть разностороннее существо вроде феи или тот, кто многому научился за долгую жизнь; если божество, это может быть @UUID[Compendium.pf2e.deities.Item.JgqH3BhuEuA4Zyqs]{Дезна} или @UUID[Compendium.pf2e.deities.Item.AlL9GtlTldbqNoVm]{Калистрия}. Искусство вдохновленное музой эрудита не знает покоя, в каждой композиции появляются новые техники и постоянно развивающийся стиль.</p><p>Как бард с эрудированной музой, вы интересуетесь широким спектром тем, но редко посвящаете себя какой-либо одной, и вы редко можете принять решение, так как хотите перепробовать всё.</p><p><strong>Способность музы:</strong> @UUID[Compendium.pf2e.feats-srd.Item.jBp91q4uzwd4FeSX]</p><p><strong>Заклинание музы:</strong> @UUID[Compendium.pf2e.spells-srd.Item.xqmHD8JIjak15lRk]</p>"
+  },
+  "Trickster": {
+   "id": "M8JLdBPl8jKGBzcI",
+   "pack": "pf2e.classfeatures",
+   "name": "Trickster",
+   "description": "<p>Inspiration comes from many places, including the perverse. Renowned wit can be beloved in many social circles provided it remains centered on appropriate targets, but a daring few poke and prod at the boundaries of society even further. A bored academic surrounded by those who can't keep up with her sets up puzzles and harmless traps in the restaurants she frequents. A charismatic charmer wonders just how much he can get away with before someone calls him out on his absurd lies. A daydreaming student hits upon a ridiculous idea and can't stop herself from wondering, \"What if...?\"</p>\n<p>Bards with these impulses are often driven to new heights by a trickster muse, a roguish agent of chaos who inspires them to pursue ever more outlandish ways to manipulate people and circumstances yet still leave them none the wiser. If your muse is a creature, they might be a legendary, rakish folk hero, a capricious and powerful fey, or an underground performer who uses sleight of hand to astonish audiences and stay ahead of the law. If your muse is a deity, it might be Calistria, Grandmother Spider, or Nyarlathotep. Art inspired by a trickster muse celebrates cleverness, ingenuity, and melodrama and is as likely to take the form of an elaborate scheme or public spectacle as it is to take a more traditional form of composition. If a bard's actions cause a stir in society, that's good, but if the bard slips away leaving their audience none the wiser for their involvement, then that's even better. Of course, cunning is a double-edged sword for many—a trickster who has no one to brag to might as well have done nothing at all, and even the most cunning of manipulators finds it hard not to perform a grand reveal when their plans unfurl.</p>\n<p>Tricksters can also be too clever for their own good, especially if they're not quite as skilled as they believe they are. Furthermore, the whims of fate might sometimes snatch a hard-planned victory out of a trickster's hands at the last second. When such things happen, there's little left for the trickster to do but to concede defeat with a smile: No one likes a sore loser, after all.</p>\n<p>For obvious reasons, the fey are often involved with trickster muses, either as the inspirer or inspired. Even fey who are too dour for jokes and japes are still bound by the First World's complex web of rules and laws, and knowing how to subvert them can give a fey a powerful and desirable advantage.</p>\n<p>As a bard with a trickster muse, you excel at using your silver tongue and razor-sharp wit to extract your allies from sticky situations—even those you got them into.</p>\n<p><strong>Muse Feat</strong> @UUID[Compendium.pf2e.feats-srd.Item.3z786H8IQzEqtSpq]{Bamboozling Performance}</p>\n<p><strong>Muse Spell</strong> @UUID[Compendium.pf2e.spells-srd.Item.yafsV0ni7rFgqJBj]{Biting Words}</p>"
+  },
+  "Warrior": {
+   "id": "N03BtRvjX9TeHRa4",
+   "pack": "pf2e.classfeatures",
+   "name": "Воин",
+   "description": "<p>Поле битвы - ваша сцена, лязг стали — ваша песня. Ваша муза участвует в бесчисленных битвах, наслаждаясь битвой либо смирившись с ее необходимостью. Вас может вдохновить отдельный солдат или генерал, но также может вдохновить поле боя или оружие с особенно глубокой историей. Если ваша муза — существо, то это может быть потусторонний воин, как архонт или дьявол. Если божество, то им может быть @UUID[Compendium.pf2e.deities.Item.88vRw2ZVPax4hhga]{Горум}. Искусство вдохновленное музой-воином, триумфальное и яростное, часто описывает эпические битвы.</p><p>Как бард с музой-воином, в дополнение к выступлению, вы обучены сражаться и готовите своих союзников к опасностям битвы. Вы даже можете забраться с ними в самую гущу событий.</p><p><strong>Способность музы:</strong> @UUID[Compendium.pf2e.feats-srd.Item.q1iP3SjAF5uceI0M]</p><p><strong>Заклинание музы:</strong> @UUID[Compendium.pf2e.spells-srd.Item.4koZzrnMXhhosn0D]</p>"
+  },
+  "Zoophonia": {
+   "id": "jHOlcSnGyjCnwoPP",
+   "pack": "pf2e.classfeatures",
+   "name": "Зоофония",
+   "description": "<p>Ваша муза — мастер пения птиц, волчьего воя, трубных звуков слонов и других видов общения животных, подталкивающий вас к новым высотам и поощряющий вашу связь с природой. Если ваша муза — существо, это может быть просветлённое животное или дух-проводник. Если это божество, то это может быть один из Стражей Дикой Природы (Wardens of the Wild), Гозрея или другого представителя природы.</p><p><strong>Способность музы:</strong> @UUID[Compendium.pf2e.feats-srd.Item.VjQfJKeDc46cWtgk]</p><p><strong>Заклинание музы:</strong> @UUID[Compendium.pf2e.spells-srd.Item.4YnON9JHYqtLzccu]</p>"
+  }
+ },
+ "feats": [
+  {
+   "id": "3z786H8IQzEqtSpq",
+   "slug": "bamboozling-performance",
+   "name": "Bamboozling Performance",
+   "nameEn": "Bamboozling Performance",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Trickster muse"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>You rely on the twisty nature of your performances to confuse and disorient. You can use Performance instead of Deception to [[/act create-a-diversion skill=performance]] or [[/act feint skill=performance]], and you can use an acting Performance instead of Deception to [[/act impersonate skill=performance]] or [[/act lie skill=performance]].</p>\n<p>In addition, when you use Performance to Create a Diversion, the creatures you attempted to divert gain only a +2 circumstance bonus to their Perception DCs against your other attempts to Create a Diversion with Performance for 1 minute. When you fail to Lie to a creature using Performance, they gain only a +2 circumstance bonus against further attempts to Lie to them with Performance for the remainder of the conversation.</p>"
+  },
+  {
+   "id": "uVXEZblPRuCyPRua",
+   "slug": "bardic-lore",
+   "name": "Знания барда",
+   "nameEn": "Bardic Lore",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Муза загадки"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваше обучение делает вас знающим по каждой теме. Вы обучены Знаниям барда (Bardic), особому навыку Знаний, который может быть использован только чтобы @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo], но по любой теме. Если вы являетесь легендой Оккультизма, то становитесь экспертом Знаний барда, но вы не можете улучшить своё мастерство этого навыка любыми другими способами.</p>"
+  },
+  {
+   "id": "jGTRRCqxn1FIBxE2",
+   "slug": "hymn-of-healing",
+   "name": "Гимн исцеления",
+   "nameEn": "Hymn of Healing",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы изучаете заклинание-композицию @UUID[Compendium.pf2e.spells-srd.Item.gSUQlTDYoLDGAsCP], которое наполняет вашу музыку богатыми мелодиями и помогают вашим союзникам восстанавливаться от вреда.</p>"
+  },
+  {
+   "id": "sVjATEo8eqkAosNp",
+   "slug": "lingering-composition",
+   "name": "Затяжная композиция",
+   "nameEn": "Lingering Composition",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Муза маэстро"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Добавляя нечто особенное в свои композиции, вы продлеваете их действие. Вы изучаете заклинание фокусировки @UUID[Compendium.pf2e.spells-srd.Item.irTdhxTixU9u9YUm].</p>"
+  },
+  {
+   "id": "q1iP3SjAF5uceI0M",
+   "slug": "martial-performance",
+   "name": "Боевое выступление",
+   "nameEn": "Martial Performance",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Муза воин"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваша муза научила вас, в отличие от большинства бардов, обращаться с более широким спектром оружия давая возможность без особых усилий сочетать свое мастерство в бою даже с самыми неэлегантными инструментами. Когда у вас активны чары-композиции @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY] и вы наносите урон врагу \"Ударом\", продолжительность заклинания увеличивается на 1 раунд. Вы можете продлить действие отдельного заклинания только один раз.</p><p>Если вы получили чары-композиции @UUID[Compendium.pf2e.spells-srd.Item.bH0kPuf7UKxRvi2P] или @UUID[Compendium.pf2e.spells-srd.Item.Xxdwkt0EEDgP1LGc], вы можете применить это преимущество к этим чарам.</p>"
+  },
+  {
+   "id": "BWomK7EVY0WXxWgh",
+   "slug": "reach-spell",
+   "name": "Досягаемое заклинание",
+   "nameEn": "Reach Spell",
+   "level": 1,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "bard",
+    "cleric",
+    "concentrate",
+    "druid",
+    "oracle",
+    "sorcerer",
+    "spellshape",
+    "witch",
+    "wizard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете увеличить дистанцию своих заклинаний. Если вашим следующим действием будет @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz], у которого есть дистанция, увеличьте дистанцию заклинания на 30 футов. Как обычно при увеличении дистанций заклинания, если оно имеет дистанцию касания, то вы увеличиваете его дистанцию до 30 футов.</p>"
+  },
+  {
+   "id": "jBp91q4uzwd4FeSX",
+   "slug": "versatile-performance",
+   "name": "Разностороннее выступление",
+   "nameEn": "Versatile Performance",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Муза эрудит"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете положиться на ваши великолепные выступления, а не на обычные социальные навыки. Вы можете использовать Выступление вместо Дипломатии, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.OX4fy22hQgUHDr0q]{Произвести впечатление} ([[/act make-an-impression skill=performance]]) и вместо Запугивания, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Деморализовать} ([[/act demoralize skill=performance]]). Еще вы можете использовать актёрское Выступление вместо Обмана, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.AJstokjdG6iDjVjE]{Перевоплотиться} ([[/act impersonate skill=performance]]).</p><p>Вы можете использовать своё мастерство Выступления, чтобы соответствовать требованиям способностей навыков, которые требуют определенного ранга мастерства Обмана, Дипломатии, или Запугивания.</p>"
+  },
+  {
+   "id": "iX5HEqRImhKzfPR2",
+   "slug": "well-versed",
+   "name": "Сведущий",
+   "nameEn": "Well-Versed",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы устойчивы к влиянию выступлений, которые не являются вашими собственными. Вы получаете бонус обстоятельства +1 к спасброскам против эффектов с признаками @Trait[Auditory]{слуховой}, @Trait[Visual]{визуальный}, @Trait[Linguistic]{языковой}, @Trait[Illusion]{иллюзия} или @Trait[Sonic]{звук}.</p>"
+  },
+  {
+   "id": "VjQfJKeDc46cWtgk",
+   "slug": "zoophonic-communication",
+   "name": "Зоофоническое общение",
+   "nameEn": "Zoophonic Communication",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Муза зоофонии"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваши исследования расширили ваши способности к переговорам и общению с животными. Вы можете @UUID[Compendium.pf2e.actionspf2e.Item.DCb62iCBrJXy0Ik6]{Просить} ([[/act request skill=performance]]) животных используя Выступление вместо Дипломатии, как если бы вы говорили на одном языке, хотя это не дает вам особых способностей понимать их ответы. Вы также можете использовать Выступление вместо Природы, для @UUID[Compendium.pf2e.actionspf2e.Item.q9nbyIF0PEBqMtYe]{Команды животному} ([[/act command-an-animal skill=performance]]).</p>"
+  },
+  {
+   "id": "nCmsylaV144Pr4TZ",
+   "slug": "bestial-snarling",
+   "name": "Звериный рык",
+   "nameEn": "Bestial Snarling",
+   "level": 2,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "auditory",
+    "bard",
+    "emotion",
+    "fear",
+    "mental"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Муза зоофонии"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете передать тонкую угрозу низкого рыка или хищного урчания. Совершите проверку @Check[nature|against:will|showDC:all]{Природы} или @Check[performance|against:will|showDC:all]{Выступления} против КС Воли каждого врага рядом с вами. Если у вас есть животное @Trait[Minion]{миньон}, например животное компаньон или призванное животное, вы также можете совершить проверку против каждого врага, находящегося рядом с ним. Каждое существо, против которого вы добились успеха, @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Напугано 1} (или @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Напугано 2}, если это животное). Независимо от результата, каждая цель временно иммунна к вашему \"Звериному рыку\" на 10 минут.</p>"
+  },
+  {
+   "id": "A7ofsoPva0UtjqrX",
+   "slug": "cantrip-expansion",
+   "name": "Расширение чар",
+   "nameEn": "Cantrip Expansion",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard",
+    "cleric",
+    "magus",
+    "oracle",
+    "psychic",
+    "sorcerer",
+    "witch",
+    "wizard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Бард, Оракул, Чародей:</strong> Обучение расширило ваш арсенал простых заклинаний.</p><p><strong>Ведьма:</strong> Ваш покровитель понимает вашу нужду в гибкости и выразительности, и даёт вам силу подготавливать большее количество простых заклинаний.</p><p><strong>Жрец:</strong> Вы изучаете более широкий диапазон простых заклинаний.</p><p><strong>Волшебник, Магус:</strong> Специализированное обучение позволяет вам подготавливать более широкий диапазон простых заклинаний для любой ситуации.</p><p><strong>Экстрасенс:</strong> Вы расширяете возможности своего ума.</p><hr /><p><strong>Подготовленные:</strong> Вы можете приготавливать 2 дополнительных чар каждый день.</p><p><strong>Спонтанные:</strong> Вы добавляете 2 дополнительных чар в свой репертуар заклинаний.</p>"
+  },
+  {
+   "id": "ot0uyFtnC1Whz5bp",
+   "slug": "directed-audience",
+   "name": "Направленная аудитория",
+   "nameEn": "Directed Audience",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете формировать область своих заклинаний-композиций. Всякий раз, когда вы колдуете заклинание-композицию, которое имеет область эманацию, вы можете изменить область заклинания на конус, размер которого на 10 футов больше, но максимум вплоть до удвоения изначальной области. Например, вы можете модифицировать заклинание-композицию, которое затрагивает @Template[emanation|distance:30]{30-футовую эманацию}, на @Template[cone|distance:40]{40-футовый конус}, но @Template[emanation|distance:5]{5-футовая эманация} может стать только @Template[cone|distance:10]{10-футовым конусом}.</p>"
+  },
+  {
+   "id": "Zgau1J17u6WOzNfV",
+   "slug": "double-take",
+   "name": "Double Take",
+   "nameEn": "Double Take",
+   "level": 2,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Trickster muse"
+   ],
+   "frequency": {
+    "max": 1,
+    "per": "day"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Frequency</strong> once per day</p>\n<p><strong>Trigger</strong> You fail, but don't critically fail, a saving throw against an effect with the visual trait.</p><hr /><p>You performatively throw a disinterested glance at danger before looking away. The triggering effect is suppressed until the beginning of your next turn, at which point you melodramatically return your attention to it. If you're no longer susceptible to the effect—for example, if you can no longer see its source or are no longer within range—you remain unaffected. Otherwise, you're immediately affected as if you'd critically failed at the triggering save.</p>"
+  },
+  {
+   "id": "WLFvgbP8aQRhNHgZ",
+   "slug": "emotional-push",
+   "name": "Эмоциональный толчок",
+   "nameEn": "Emotional Push",
+   "level": 2,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "bard",
+    "concentrate"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Противник, о котором вы знаете, проваливает спасбросок против заклинания @Trait[Emotion]{эмоции}.</p><hr /><p>Вы готовитесь воспользоваться внезапной сменой настроения. Цель оказывается @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg] против вашей следующей атаки до конца вашего следующего хода.</p>"
+  },
+  {
+   "id": "4HZTLPKPteEFsa7n",
+   "slug": "esoteric-polymath",
+   "name": "Эзотерический эрудит",
+   "nameEn": "Esoteric Polymath",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Муза эрудит"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы храните книгу оккультных заклинаний, подобную книге заклинаний волшебника, и можете использовать её заклинания, чтобы дополнить свой репертуар заклинаний. Бесплатно добавьте все заклинания из своего репертуара в эту книгу. Вы можете использовать навык Оккультизм, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.Q5iIYCFdqJFM31GW] и добавлять их в свою книгу заклинаний, платя соответствующую стоимость, подобно волшебнику.</p><p>Во время своих ежедневных приготовлений, выберите 1 любое заклинание из своей книги оккультных заклинаний. Если оно уже есть в вашем репертуаре, то вы можете считать его как дополнительное коронное заклинание на этот день. Если его нет в вашем репертуаре заклинаний, то вы можете считать, что оно в нем есть до ваших следующих ежедневных приготовлений.</p>"
+  },
+  {
+   "id": "VToVEOxiyy53AcEp",
+   "slug": "loremasters-etude",
+   "name": "Этюд хранителя тайн",
+   "nameEn": "Loremaster's Etude",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard",
+    "fortune"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Муза загадки"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы волшебным образом высвобождаете воспоминания, что позволяет их легче вспомнить. Вы изучаете заклинание-композицию @UUID[Compendium.pf2e.spells-srd.Item.5Pc55FGGqVpIAJ62].</p>"
+  },
+  {
+   "id": "a898miJnjgD93ZsX",
+   "slug": "multifarious-muse",
+   "name": "Многогранная муза",
+   "nameEn": "Multifarious Muse",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вашей музе чуждо навешивание ярлыков. Выберите вид музы отличный от вашей. Вы получаете способность 1-го уровня, требующую наличия этой музы, и ваша муза теперь также является музой этого типа, что позволяет брать способность с другой музой в качестве предварительного условия. Вы не получаете других эффектов от выбранной музы.</p><p><strong>Особенность:</strong> Вы можете выбрать эту способность несколько раз. Каждый раз, когда вы так делаете, вы должны выбрать другой вид музы, отличный от вашей.</p>"
+  },
+  {
+   "id": "cT18roxM5P5MWDRT",
+   "slug": "reliable-squire",
+   "name": "Надежный оруженосец",
+   "nameEn": "Reliable Squire",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard",
+    "champion"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы знаете, что победа не достигается в одиночку, и при любой возможности оказываете помощь своим спутникам. Вы получаете бонус обстоятельства +2 к проверкам @UUID[Compendium.pf2e.actionspf2e.Item.HCl3pzVefiv9ZKQW]{Помощи}. Если при проверке для \"Помощи\" вы получаете критический провал, результат считается обычным провалом.</p>"
+  },
+  {
+   "id": "FkN9QX1W2Iv56bkn",
+   "slug": "song-of-strength",
+   "name": "Песня силы",
+   "nameEn": "Song of Strength",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Муза воин"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваши выступления вселяют силу в ваших союзников. Вы изучаете чары-композицию @UUID[Compendium.pf2e.spells-srd.Item.Xxdwkt0EEDgP1LGc].</p>"
+  },
+  {
+   "id": "eUXgY8W3fShlW7pd",
+   "slug": "uplifting-overture",
+   "name": "Возвышающая увертюра",
+   "nameEn": "Uplifting Overture",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Муза маэстро"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы изучаете чары-композицию @UUID[Compendium.pf2e.spells-srd.Item.f0Z5mqGA6Yu79B8x], способствующую развитию навыков ваших союзников, благодаря вдохновляющей природе вашего выступления.</p>"
+  },
+  {
+   "id": "kqW6d3Dfk4nApd7y",
+   "slug": "combat-reading",
+   "name": "Боевое чтение",
+   "nameEn": "Combat Reading",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "bard",
+    "secret"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы используете техники холодного чтения, чтения ауры и другие уловки используемые исполнителем, чтобы раскрыть сильные и слабые стороны вашего врага. Совершите @Trait[Secret]{тайную} проверку @Check[occultism|traits:secret|defense:deception,stealth]{Оккультизма} против КС Обмана или КС Скрытности врага (в зависимости от того, что больше) по вашему выбору, который ввязан в бой и не имеет относительно вас состояния @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W], @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC] или @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]. Мастер может применить штраф в зависимости от дистанции между вами и врагом. Потом враг временно иммунен для вашего <em>\"Боевого чтения\"</em> на 1 день.</p><hr /><p><strong>Критический успех:</strong> Мастер выбирает 2 кусочка информации, которые рассказывает вам о враге: какая из слабостей самая большая, спасбросок с наименьшим модификатором, один имеющийся у врага иммунитет, или какое из сопротивлений наибольшее. В случае равенства параметров, Мастер должен выбрать один случайным образом.</p><p><strong>Успех:</strong> Мастер сообщает вам 1 пункт из информации о враге перечисленной выше</p><p><strong>Критический провал:</strong> Мастер дает вам ложную информацию (Мастер придумывает информацию)</p>"
+  },
+  {
+   "id": "sv3ywEHaab9oZ3Nj",
+   "slug": "courageous-advance",
+   "name": "Смелое наступление",
+   "nameEn": "Courageous Advance",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "auditory",
+    "bard",
+    "concentrate",
+    "spellshape"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Муза воин"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>С помощью воодушевляющего призыва вы побуждаете союзника к наступлению. Если ваше следующим действием будет сотворение чар-композиции @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY], то один союзник, который получает бонус состояния от этого заклинания, может мгновенно использовать реакцию, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Переместиться}.</p>"
+  },
+  {
+   "id": "6FCWkhOo9NqfLKqV",
+   "slug": "in-tune",
+   "name": "В такт",
+   "nameEn": "In Tune",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "bard",
+    "concentrate",
+    "spellshape"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Муза маэстро"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы настраиваете свое великое мастерство выступления на другого, даруя ему малую толику своего такта, как если бы ваше мастерство исходило от него. Если вашим следующим действием будет @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{Сотворение} заклинания-композиции с областью эманации, его область распространяется не от вас, а от выбранного вами согласного союзника в радиусе 60 футов от вас.</p><p>Если у вас есть способность @UUID[Compendium.pf2e.feats-srd.Item.ot0uyFtnC1Whz5bp], вы можете сделать так, чтобы этот конус исходил не от вас, а от союзника.</p>"
+  },
+  {
+   "id": "AbsqV1P8OAhChcRl",
+   "slug": "inspiring-resilience",
+   "name": "Вдохновляющая стойкость",
+   "nameEn": "Inspiring Resilience",
+   "level": 4,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "bard",
+    "champion",
+    "emotion",
+    "mental"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы и по крайней мере одно другое существо становитесь целью заклинания или эффекта с признаком @Trait[Emotion]{эмоция}, @Trait[Fear]{страх} или @Trait[Mental]{ментальный}, позволяющего совершить спасбросок, и вы еще не бросили его.</p><hr /><p>Вы проявляете непоколебимость в трудные времена и вдохновляете своих товарищей быть упорными. Союзники в радиусе 30 футов от вас получают бонус обстоятельства +1 к спасброску против спровоцировавшего эффекта, или бонус +2, если эффект исходит от @Trait[Undead]{нежити}.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.qM4bQfcwZ0EOS2M9]</p>"
+  },
+  {
+   "id": "KMVXUgFArcftg1jQ",
+   "slug": "masquerade-of-seasons-stance",
+   "name": "Стойка маскарада сезонов",
+   "nameEn": "Masquerade of Seasons Stance",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "bard",
+    "rogue",
+    "stance",
+    "swashbuckler"
+   ],
+   "rarity": "rare",
+   "prerequisites": [
+    "Обучен Выступлению"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы освоили первые шаги Маскарада Сезонов — танца, который пропитан силой весны, лета, зимы и осени. Выберите один из следующих признаков: @Trait[Water]{вода}, @Trait[Fire]{огонь}, @Trait[Void]{пустота} или @Trait[Cold]{холод}. Вы получаете сопротивление 5 урону, наносимому эффектами с выбранным признаком. Вы можете в любое время использовать действие, чтобы снова принять эту стойку, изменив предоставляемый ей тип сопротивления на любой другой из доступных вариантов. Если вы 12-го уровня или выше, предоставляемое стойкой сопротивление увеличивается и становится равным половине вашего уровня.</p>"
+  },
+  {
+   "id": "kh4bTBgi3C9CjwHK",
+   "slug": "melodious-spell",
+   "name": "Мелодичное заклинание",
+   "nameEn": "Melodious Spell",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "bard",
+    "concentrate",
+    "manipulate",
+    "spellshape"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы неуловимо вплетаете свое колдовство в выступление. Если вашим следующим действием будет @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz], заклинание приобретает признак @Trait[Subtle]{незаметный}, скрывая сияющие руны, искры магии и другие проявления, обычно выдающие ваши заклинания. Этот признак скрывает только заклинательские действия и проявления, а не его эффекты, так что наблюдатель все равно может увидеть исходящий от вас луч, или увидеть, как вы растворяетесь в воздухе.</p><p>При использовании \"Мелодичного заклинания\" вы можете выбрать @UUID[Compendium.pf2e.actionspf2e.Item.GkmbTGfg8KcgynOA], @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF], @UUID[Compendium.pf2e.actionspf2e.Item.EEDElIyin4z60PXx] или сделать @UUID[Compendium.pf2e.actionspf2e.Item.DCb62iCBrJXy0Ik6]{Просьбу}. Если вы это сделаете, то сотворенное заклинание должно иметь признак @Trait[Auditory]{слуховой}, @Trait[Emotion]{эмоция}, @Trait[Sonic]{звук} или @Trait[Visual]{визуальный}, чтобы получить признак @Trait[Subtle]{незаметный}.</p>"
+  },
+  {
+   "id": "0HoViOwAXOAb6uBy",
+   "slug": "misdirecting-composition",
+   "name": "Misdirecting Composition",
+   "nameEn": "Misdirecting Composition",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Trickster muse"
+   ],
+   "frequency": {
+    "max": 1,
+    "per": "PT1H"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Frequency</strong> once per hour</p>\n<p><strong>Requirements</strong> Your most recent action was to Cast a composition Spell.</p><hr /><p>You leverage a performance's most captivating moments to distract your foes and create an opening for your allies. You [[/act feint skill=performance]] using Performance instead of Deception against a target within 30 feet. Feinting this way gains the visual trait. If you succeed, you can choose an ally within reach of the target; the target is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard} to that ally's melee attacks instead of your own.</p>"
+  },
+  {
+   "id": "sahJHnojXO9eEXVE",
+   "slug": "rallying-anthem",
+   "name": "Гимн сплочения",
+   "nameEn": "Rallying Anthem",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы изучаете чары-композицию @UUID[Compendium.pf2e.spells-srd.Item.bH0kPuf7UKxRvi2P], которая защищает вас и союзников.</p>"
+  },
+  {
+   "id": "DUuCOQ9FiZf7vS5b",
+   "slug": "ritual-researcher",
+   "name": "Изучающий ритуалы",
+   "nameEn": "Ritual Researcher",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Муза загадки",
+    "Эксперт Оккультизма"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Тщательное изучение искусства ритуалов, помогло вам лучше их выполнять. Вы получаете бонус обстоятельства +2 ко всем первичным и вторичным проверкам, которые вы делаете, как часть выполнения ритуала.</p>"
+  },
+  {
+   "id": "B0T6p3kcrOfSvLqQ",
+   "slug": "triple-time",
+   "name": "Трехдольный размер",
+   "nameEn": "Triple Time",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы изучаете чары-композицию @UUID[Compendium.pf2e.spells-srd.Item.c8R2fpk88fBwJ1ie], которая на 1 раунд ускоряет вас и окружающих союзников.</p>"
+  },
+  {
+   "id": "toFhkS9QbObxg6cp",
+   "slug": "versatile-signature",
+   "name": "Многогранная натура",
+   "nameEn": "Versatile Signature",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Муза эрудит"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>В то время, как большинство бардов известны за определенные фирменные выступления и заклинания, вы всегда подстраиваете свой доступный репертуар. Во время ежедневных приготовлений, вы можете поменять 1 из своих коронных заклинаний на другое заклинание, такого же уровня имеющееся в репертуаре.</p>"
+  },
+  {
+   "id": "bVPsAMxvUsSPHC1D",
+   "slug": "zoophonic-composition",
+   "name": "Зоофоническая композиция",
+   "nameEn": "Zoophonic Composition",
+   "level": 4,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Муза зоофонии"
+   ],
+   "frequency": {
+    "max": 1,
+    "per": "day"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вашим последним действием было сотворение заклинания композиции.</p><hr /><p>Когда приходит вдохновение, вы можете вплетать в свои композиции послания для животных. Вы @UUID[Compendium.pf2e.actionspf2e.Item.3f5DMFu8fPiqHpRg]{Поддерживаете} заклинание @UUID[Compendium.pf2e.spells-srd.Item.4YnON9JHYqtLzccu] или @UUID[Compendium.pf2e.actionspf2e.Item.q9nbyIF0PEBqMtYe]{Командуете животному}.</p>"
+  },
+  {
+   "id": "c6CS97Zs0DPmInaI",
+   "slug": "assured-knowledge",
+   "name": "Гарантированное знание",
+   "nameEn": "Assured Knowledge",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Муза загадки"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете с уверенностью получать информацию. Всякий раз, когда вы используете @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo] с любым навыком (в том числе с @UUID[Compendium.pf2e.feats-srd.Item.uVXEZblPRuCyPRua]), вы можете не делать бросок, а получить результат 10 + ваш бонус мастерства (не применяйте любые другие бонусы, штрафы или модификаторы).</p><p>Пока вы эксперт навыка, то соответствуете предварительным условиям для способности навыка @UUID[Compendium.pf2e.feats-srd.Item.H3I2X0f7v4EzwxuN] с этим навыком, даже если у вас нет @UUID[Compendium.pf2e.feats-srd.Item.W6Gl9ePmItfDHji0]{Уверенности} для него.</p>"
+  },
+  {
+   "id": "515N9nl9ChZwLWKR",
+   "slug": "defensive-coordination",
+   "name": "Защитная координация",
+   "nameEn": "Defensive Coordination",
+   "level": 6,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "auditory",
+    "bard",
+    "concentrate",
+    "spellshape"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Гимн сплочения",
+    "Муза воин"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Подобно легендарным героям, которые стоят перед подавляющим большинством, вы и ваши союзники будете держать оборону. Если ваше следующее действие — сотворять чары-композицию @UUID[Compendium.pf2e.spells-srd.Item.bH0kPuf7UKxRvi2P] вы можете @UUID[Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm]{Поднять щит}, и один союзник, который получает от этого заклинания бонус состояния, может мгновенно использовать реакцию, чтобы тоже <em>\"Поднять щит\"</em>.</p>"
+  },
+  {
+   "id": "vWrGwqy4AhHMPz8V",
+   "slug": "dirge-of-doom",
+   "name": "Роковая панихида",
+   "nameEn": "Dirge of Doom",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы изучаете чары-композицию @UUID[Compendium.pf2e.spells-srd.Item.1xLVcA8Y1onw7toT], которая пугает ваших врагов и не даёт им полностью оправится от страха.</p>"
+  },
+  {
+   "id": "9cHQua33V35JPE3U",
+   "slug": "educate-allies",
+   "name": "Просвещение союзников",
+   "nameEn": "Educate Allies",
+   "level": 6,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "bard",
+    "concentrate"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Сведущий"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Союзник, получающий преимущество от одного из ваших заклинаний-композиций, подвергается эффекту с признаком @Trait[Auditory]{слуховой}, @Trait[Visual]{визуальный}, @Trait[Linguistic]{языковой}, @Trait[Illusion]{иллюзия} или @Trait[Sonic]{звук}</p><hr /><p>Вы настраиваете свойства своего заклинания-композиции, чтобы передать немного своих защитных знаний. Все союзники, на которых действует ваше заклинание-композиция, получают бонус обстоятельства +1 от @UUID[Compendium.pf2e.feats-srd.Item.iX5HEqRImhKzfPR2] до начала вашего следующего хода.</p><p>Еще обучение ваших союзников усиливает свои собственные навыки; также ваш личный бонус обстоятельства от <em>\"Сведущего\"</em> увеличивается до +2, до начала вашего следующего хода. @UUID[Compendium.pf2e.feat-effects.Item.WrWSieH9Acy6XuzV]</p>"
+  },
+  {
+   "id": "21YWBdoXGmj60vdI",
+   "slug": "harmonize",
+   "name": "Гармонизация",
+   "nameEn": "Harmonize",
+   "level": 6,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "bard",
+    "concentrate",
+    "manipulate",
+    "spellshape"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Муза маэстро"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете одновременно исполнять несколько композиций, как правило, исполняя их несколькими способами в одно и то же время, используя специальные вокальные техники, чтобы удвоить свой голос, или создавая оккультную магию, копирующую вашу песню или речь. Если вашим следующим действием будет \"Сотворение\" композиции, она становится гармонизированной композицией. В отличие от обычной композиции, гармонизированная не заканчивается, если вы сотворяете другую композицию, и вы можете сотворять другую композицию в тот же ход, что и гармонизированную. Сотворение другой гармонизированной композиции заканчивает любую гармонизированную композицию которая уже действует.</p>"
+  },
+  {
+   "id": "RlKGaxQWWLa7xJSc",
+   "slug": "pirouette",
+   "name": "Пируэт",
+   "nameEn": "Pirouette",
+   "level": 6,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "bard",
+    "rogue",
+    "swashbuckler"
+   ],
+   "rarity": "rare",
+   "prerequisites": [
+    "Стойка маскарада сезонов"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы в Стойке Маскарада Сезонов.</p><p><strong>Триггер:</strong> Враг целится в вас @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Ударом}.</p><hr /><p>Вы грациозно прокручиваетесь на одной ноге, чтобы уклониться от атаки противника. Вы получаете бонус обстоятельства +2 к КБ против спровоцировавшей атаки. Если атака промахивается по вам, то вы сразу можете сделать @UUID[Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB]{Шаг}. Если атака всё равно попадает по вам, уменьшите наносимый ею урон на величину, равную половине вашего уровня; это снижение урона применяется после подсчёта иммунитетов, сопротивлений и слабостей.</p>"
+  },
+  {
+   "id": "0zSoSPwC4cpqRewj",
+   "slug": "song-of-marching",
+   "name": "Походная песня",
+   "nameEn": "Song of Marching",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы изучаете чары-композицию @UUID[Compendium.pf2e.spells-srd.Item.LTUaK3smfm5eDiFK], которая позволяет вам и вашим союзникам не напрягаясь преодолевать огромные расстояния.</p>"
+  },
+  {
+   "id": "uiGsVmvRfujQQRlK",
+   "slug": "steady-spellcasting",
+   "name": "Стойкое колдовство",
+   "nameEn": "Steady Spellcasting",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard",
+    "cleric",
+    "druid",
+    "magus",
+    "necromancer",
+    "oracle",
+    "psychic",
+    "sorcerer",
+    "witch",
+    "wizard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы уверены в своих колдовских приёмах и не теряете заклинания так просто. Если реакция должна прервать ваше колдовское действие, совершите @Check[flat|showDC:all|dc:15]{Чистую проверку}. При успехе ваше действие не прерывается.</p>"
+  },
+  {
+   "id": "oTTddwzF9TPNkMyd",
+   "slug": "accompany",
+   "name": "Аккомпанировать",
+   "nameEn": "Accompany",
+   "level": 8,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "bard",
+    "concentrate",
+    "manipulate"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Союзник в радиусе 30 футов @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{Сотворяет заклинание}.</p><hr /><p>Вы используете свои выступления, чтобы дополнить заклинание союзника, обеспечивая магическую энергию для его заклинаний.</p><p>Совершите проверку @Check[performance]{Выступления}, используя @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.7zHsWW9q6YqiMIwy]{Очень тяжёлый} @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.pBS3DUjlzVuFgapv]{КС для уровня союзника}, и либо потратьте Очко Фокусировки (если спровоцировавшее заклинание — фокусное), либо израсходуйте слот заклинания хотя бы на 1 ранг выше, чем спровоцировавшее заклинание. Если вы успешно делаете проверку Выступления, то заклинание вашего союзника не стоит ему Очка Фокусировки или слота заклинания.</p>"
+  },
+  {
+   "id": "JOq4Xe49A04YycRz",
+   "slug": "call-and-response",
+   "name": "Посыл-ответ",
+   "nameEn": "Call and Response",
+   "level": 8,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "auditory",
+    "bard",
+    "concentrate",
+    "spellshape"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваша композиция принимает форму посыл-ответ, что позволяет вашим союзникам продолжать эффект без вас.</p><p>Если ваше следующее действие — колдовать чары-композицию, длительность которых 1 раунд, то оно становится посылом.</p><p>Пока заклинание активно, один союзник, на которого воздействовало заклинание, может ответить на ваш посыл за одиночное действие (@Glyph[Action 1]) с признаками @Trait[Concentrate]{концентрация} и @Trait[Auditory]{слуховой}, чтобы продлить продолжительность заклинания на 1 раунд. Только один союзник может ответить на данный посыл, и ответ на ответ союзника не имеет дополнительного эффекта.</p>"
+  },
+  {
+   "id": "5uny1fH9ybbO6ytR",
+   "slug": "chaotic-spell",
+   "name": "Хаотическое заклинание",
+   "nameEn": "Chaotic Spell",
+   "level": 8,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "bard",
+    "manipulate",
+    "oracle",
+    "sorcerer",
+    "spellshape",
+    "witch",
+    "wizard"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>В этом и заключается секрет хаотической магии — ваш противник вряд ли сможет предсказать и парировать ваши действия, если вы сами не знаете что произойдёт. Если следующим вашим действием будет @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{Сотворение заклинания}, наносящего урон звуком, кислотой, огнём, холодом или электричеством, бросьте [[/r 1d6]]{d6}. Тип урона меняется на тип, указанный ниже, в соответствие с результатом броска, и каждое существо, получившее урон от заклинания, получает перечисленный дополнительный эффект.</p><p><strong>1 (Кислота):</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Тошнота 1}</p><p><strong>2 (Холод):</strong> Штраф −10 футов ко всем Скоростям до конца вашего следующего хода</p><p><strong>3 (Электричество):</strong> @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнут врасплох} до конца вашего следующего хода</p><p><strong>4 (Огонь):</strong> Продолжительный урон огнём, равный рангу заклинания</p><p><strong>5 (Сила):</strong> Без дополнительного эффекта</p><p><strong>6 (Звук):</strong> @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{Глухота} на 2 раунда</p>"
+  },
+  {
+   "id": "M5LgVNEbJeMoTMd5",
+   "slug": "ears-of-the-forest",
+   "name": "Уши леса",
+   "nameEn": "Ears of the Forest",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Муза зоофонии"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Помимо того, что вы полагаетесь на собственные органы чувств, вы также прислушиваетесь к близлежащим существам, которые могут помочь вам в исследовании окрестностей. Когда вы @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Ищете}, если в выбранной области есть согласные животные, вы можете заимствовать их чувства. Это позволит вам использовать @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.q2chuQ4Am5puc9Cc#nyuh]{Нюх} и @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.q2chuQ4Am5puc9Cc#vibrochuvstvitelьnostь]{Виброчувствительность} в качестве @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.q2chuQ4Am5puc9Cc#netochnye-chuvstva]{Неточных чувств}, а также любые другие чувства, подходящие для животных в данной местности, по решению Мастера.</p>"
+  },
+  {
+   "id": "TOyqtUUnOkOLl1Pm",
+   "slug": "eclectic-skill",
+   "name": "Эклектический навык",
+   "nameEn": "Eclectic Skill",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Мастер Оккультизма",
+    "Муза эрудит"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваш обширный опыт преобразуется в ряд навыков. Ваш бонус мастерства, в проверках для нетренированных навыков, равен вашему уровню. Даже если вы нетренированы, то можете совершить любую проверку навыка, которая обычно требует быть обученным. Если вы являетесь легендой Оккультизма, даже если вы нетренированы или обучены, то можете совершить любую проверку навыка, которая обычно требует быть экспертом.</p>"
+  },
+  {
+   "id": "1UjbjLKStciBzeA7",
+   "slug": "faceless-trickster",
+   "name": "Faceless Trickster",
+   "nameEn": "Faceless Trickster",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Trickster muse"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Like the greatest tricksters of legend, you wear innumerable faces. You add @UUID[Compendium.pf2e.spells-srd.Item.gfPjmG6Fe6D3MFjl]{Pest Form} and @UUID[Compendium.pf2e.spells-srd.Item.wp09USMB3GIW1qbp]{Animal Form} to your spell repertoire as occult spells. These spells are also signature spells for you in addition to any signature spells you've already chosen, but you can't swap out or retrain them.</p>"
+  },
+  {
+   "id": "FjuuX0vUWlYchRNM",
+   "slug": "fortissimo-composition",
+   "name": "Фортиссимо композиция",
+   "nameEn": "Fortissimo Composition",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Муза маэстро"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваши гимны становятся все громче и мощнее, подкреплённые силой вашей музы. Вы изучаете @Trait[Spellshape]{формирующее} заклинание фокусировки @UUID[Compendium.pf2e.spells-srd.Item.kF0rs9mCPvJGfAZE].</p>"
+  },
+  {
+   "id": "gYcmow7HM8J3giwL",
+   "slug": "grand-dance",
+   "name": "Великий танец",
+   "nameEn": "Grand Dance",
+   "level": 8,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "bard",
+    "rogue",
+    "swashbuckler"
+   ],
+   "rarity": "rare",
+   "prerequisites": [
+    "Стойка маскарада сезонов"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы в Стойке Маскарада Сезонов.</p><hr /><p>Вы можете призвать всю магию великого танца Бопана. @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Переместитесь} вплоть до своей Скорости; во время этого \"Перемещения\" вы можете ходить по воздуху, как если бы это была твёрдая земля. Таким образом, вы можете подниматься и спускаться под углом не более 45 градусов. Вы должны закончить своё \"Перемещение\" на поверхности, которая способна удержать вас, иначе вы упадёте.</p>"
+  },
+  {
+   "id": "9tXGk4h9Bw3Wcnra",
+   "slug": "helts-spelldance",
+   "name": "Танец заклинаний Хельта",
+   "nameEn": "Helt's Spelldance",
+   "level": 8,
+   "actionType": "action",
+   "actions": 3,
+   "traits": [
+    "bard",
+    "sorcerer",
+    "witch",
+    "wizard"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Эксперт Выступления"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Раник Хельт знает особую технику, позволяющую скрывать свои заклинания во время выступления, и вы научились этой технике. Демонстративно выступая, вы перемещаетесь по полю боя, заставая врагов врасплох и создавая брешь для своего заклинания. Совершите проверку @Check[performance|against:perception]{Выступления} против КС Восприятия всех наблюдателей. Затем совершите @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Перемещение} один или два раза. Во время этого движения вы не провоцируете реакций, которые провоцируются вашим движением у существ, против которых вы преуспели в проверке Выступления.</p><p>Если вы использовали одно \"Перемещение\", вы можете @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{Сотворить заклинание} за 1 или 2 действия; если вы использовали два \"Перемещения\" вы можете \"Сотворить заклинание\" только за 1 действие. Если вы получили критический успех в проверке против существа, оно получает штраф обстоятельства −1 к любому спасброску против любого заклинания, сотворенного в рамках <em>\"Танца заклинания Хельта\"</em>, из-за вашего отвлекающего действия. Все существа, наблюдавшие за вами, становятся временно иммунны к <em>\"Танцу заклинания Хельта\"</em> на 10 минут.</p>"
+  },
+  {
+   "id": "1qJCMbs3zcPMWDux",
+   "slug": "know-it-all",
+   "name": "Всезнайка",
+   "nameEn": "Know-It-All",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard",
+    "thaumaturge"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Муза загадки"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Бард:</strong> При успехе проверки @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo], вы узнаёте дополнительную информацию или контекст. При критическом успехе проверки \"Вспомнить информацию\", вы получаете дополнительную информацию или контекст, либо задаёте последующий вопрос (на усмотрение Мастера).</p><p><strong>Тауматург:</strong> Выслушав и тщательно изучив каждый слух или историю, вы наверняка знаете, что если вы что-то и слышали, то, скорее всего, узнали об этом очень подробно. При успехе вашей проверки @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Вспомнить информацию}, вы получаете дополнительную информацию или контекст по данной теме. При критическом успехе вашей проверки \"Вспомнить информацию\", на усмотрение Мастера, вы можете получить даже больше дополнительной информации или контекста, чем обычно.</p>"
+  },
+  {
+   "id": "nEmaHLsZEBru1Jjv",
+   "slug": "reflexive-courage",
+   "name": "Рефлекторное мужество",
+   "nameEn": "Reflexive Courage",
+   "level": 8,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "auditory",
+    "bard",
+    "concentrate"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Муза воин"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Существо в вашей досягаемости использует @Trait[Auditory]{слуховой} эффект, действие с признаком @Trait[Manipulate]{воздействие} или действие с признаком @Trait[Move]{движение}; совершает атаку дальнего боя; или покидает квадрат во время своего действия движения</p><p><strong>Требования:</strong> Вы под действием @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY].</p><hr /><p>Вы выкрикиваете свирепый призыв к нападению, вдохновляя себя наброситься на врага. Сделайте \"Удар\" ближнего боя по спровоцировавшему существу. Если результатом атаки становится критическое попадание, а триггером являлось действие с признаком @Trait[Manipulate]{воздействие}, то это действие прервано.</p>"
+  },
+  {
+   "id": "NfZKocqIKG2Iychg",
+   "slug": "songbirds-call",
+   "name": "Зов певчей птицы",
+   "nameEn": "Songbird's Call",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Муза зоофонии"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы взываете к дикой природе голосом певчей птицы, тем самым вызывая облако её сородичей. Вы изучаете заклинание-композицию @UUID[Compendium.pf2e.spells-srd.Item.CzMCiFbgLj1irnP4].</p>"
+  },
+  {
+   "id": "DYc108IqRBP9N9W6",
+   "slug": "soulsight-bard",
+   "name": "Духовный взор (Бард)",
+   "nameEn": "Soulsight (Bard)",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваша муза, раскрыла ваши сенсорные чувства потустороннему миру. Вы получаете духовное чувство, как неточное сенсорное чувство с дальностью 60 футов. Духовное чувство позволяет вам в указанной дальности чувствовать духов существ, включая живых существ, большинство разумной нежити и @Trait[Haunt]{призраков}. Как в случае с вашим слухом и другими неточными чувствами, вам всё ещё надо делать [[/act seek]]{Поиск}, чтобы найти @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Необнаруженное} существо.</p><p>Так как духовное чувство обнаруживает духовную сущность, а не физические тела, оно может обнаруживать духов проецируемых заклинаниями, такими как @UUID[Compendium.pf2e.spells-srd.Item.0873MWM0qKDDv81O] или одержимости бездушных объектов. Оно не может обнаружить бездушные тела, конструктов или объекты, и как большинство чувств, оно не проникает сквозь сплошные объекты.</p>"
+  },
+  {
+   "id": "PIVC14saumGNKWbo",
+   "slug": "annotate-composition",
+   "name": "Записать композицию",
+   "nameEn": "Annotate Composition",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard",
+    "exploration",
+    "linguistic"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Помещая композицию на бумагу, вы можете создать источник волнующих слов или песню, которые другие могут прочитать и понять. Вы тратите 10 минут и 1 Очко Фокусировки, чтобы перенести заклинание-композицию на особый свиток, который позднее можете активировать вы или другое существо. Сотворение этого заклинания-композиции должно занимать одиночное действие (@Glyph[Action 1]). Если выбранное заклинание-композиция требует сделать проверку @Check[performance|traits:secret]{Выступления}, как часть колдовства, то совершите проверку тайно, когда вы записываете свое произведение.</p><p>Если у вас есть @UUID[Compendium.pf2e.spells-srd.Item.kF0rs9mCPvJGfAZE] или @UUID[Compendium.pf2e.spells-srd.Item.irTdhxTixU9u9YUm] и выбранное заклинание-композиция позволяет, то вы еще можете использовать одно из этих заклинаний, чтобы изменить записываемую композицию, и совершите @Trait[Secret]{тайную} проверку @Check[performance|traits:secret]{Выступления}. Если вы это делаете, то тратите дополнительное Очко Фокусировки, даже если тайная проверка проваливается.</p><p>Любое существо, которое может прочитать язык использованный вами для записи композиции, может <a href=https://clck.ru/ZTYM3>Активировать предмет</a> потратив одиночное действие (@Glyph[Action 1]), которое имеет признак @Trait[Concentrate]{концентрация}. Это воспроизводит эффекты композиции, как если бы активирующее существо делало @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz].</p><p>Композиция, создаваемая таким способом, теряет свою силу при ваших следующих дневных приготовлениях. Пока композиция находится в вашем распоряжении, вы можете сделать её инертной, используя одно действие (@Glyph[Action 1]), которое имеет признак @Trait[Concentrate]{концентрация}. Вы не можете восстановить Очко Фокусировки, которое потратили на создание записи композиции, пока она не будет активирована или не потеряет свою магию.</p>"
+  },
+  {
+   "id": "Asb0UsQqeATsxqFJ",
+   "slug": "courageous-assault",
+   "name": "Храброе нападение",
+   "nameEn": "Courageous Assault",
+   "level": 10,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "auditory",
+    "bard",
+    "concentrate",
+    "spellshape"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Муза воин"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Могучим криком вы можете заставить союзника атаковать. Если вашим следующим действием будет сотворение чар-композиции @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY], то один союзник, который получает бонус состояния от этого заклинания, может мгновенно использовать реакцию, чтобы совершить @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} ближнего боя.</p>"
+  },
+  {
+   "id": "dutiFC41YFllm8fM",
+   "slug": "house-of-imaginary-walls",
+   "name": "Дом воображаемых стен",
+   "nameEn": "House of Imaginary Walls",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы воздвигаете воображаемый барьер, который другие считают реальным. Вы изучаете чары-композицию @UUID[Compendium.pf2e.spells-srd.Item.PEfSofHm73IT3Khc].</p>"
+  },
+  {
+   "id": "e8Nj3C1k5i4K3rHe",
+   "slug": "just-a-flesh-wound",
+   "name": "Just a Flesh Wound",
+   "nameEn": "Just a Flesh Wound",
+   "level": 10,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "auditory",
+    "bard",
+    "linguistic",
+    "mental"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Trickster muse"
+   ],
+   "frequency": {
+    "max": 1,
+    "per": "day"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Frequency</strong> once per day</p>\n<p><strong>Trigger</strong> You are critically hit by an enemy's Strike or critically fail at a basic saving throw against an enemy's spell or effect.</p><hr /><p>You deny the extent of your injuries so convincingly that you fool not just your assailant but your own body. You attempt a Performance check to Lie against the triggering enemy's Perception DC.</p><hr /><p><strong>Critical Success</strong> The enemy's Strike is a success instead of a critical success, or your saving throw is a failure instead of a critical failure.</p>\n<p><strong>Success</strong> You take damage as if the Strike were a success instead of a critical success or the saving throw were a failure instead of a critical failure, but other effects apply as they normally would.</p>\n<p><strong>Failure</strong> The triggering effect applies to you as it normally would.</p>\n<p><strong>Critical Failure</strong> As a failure, but your protestations that you weren't harmed come across as particularly pathetic. You're @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard} to the triggering enemy until the end of their next turn.</p>"
+  },
+  {
+   "id": "cvo3DIL0BIRrDkQ6",
+   "slug": "ode-to-ouroboros",
+   "name": "Ода Уроборосу",
+   "nameEn": "Ode to Ouroboros",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы изучаете заклинание-композицию @UUID[Compendium.pf2e.spells-srd.Item.DgCS456mXKw97vNy], которое позволяет вам временно избавить своих союзников от смерти.</p>"
+  },
+  {
+   "id": "z2ptq23nNBOeEI7H",
+   "slug": "quickened-casting",
+   "name": "Ускоренное колдовство",
+   "nameEn": "Quickened Casting",
+   "level": 10,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "bard",
+    "concentrate",
+    "necromancer",
+    "oracle",
+    "sorcerer",
+    "spellshape",
+    "witch",
+    "wizard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "day"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в день</p><hr /><p><strong>Бард:</strong> Если вашим следующим действием будет сотворение чар барда или заклинания барда, которое хотя бы на 2 ранга ниже, чем наивысший слот заклинания барда, который вам доступен, снизьте количество действий, необходимых для его сотворения, на 1 (до минимума в 1 действие).</p><p><strong>Ведьма:</strong> Вы ускоряете своё колдовство. Если вашим следующим действием будет сотворение чар ведьмы или заклинания ведьмы, которое хотя бы на 2 ранга ниже, чем наивысший слот заклинания ведьмы, который вам доступен, снизьте количество действий, необходимых для его сотворения, на 1 (до минимума в 1 действие).</p><p><strong>Волшебник:</strong> Напрягая разум, вы сокращаете формулы заклинаний, как только можете, в результате чего получается более короткое, но гораздо более сложное заклинание. Если вашим следующим действием будет сотворение чар волшебника или заклинания волшебника, которое хотя бы на 2 ранга ниже, чем наивысший слот заклинания волшебника, который вам доступен, снизьте количество действий, необходимых для его сотворения, на 1 (до минимума в 1 действие).</p><p><strong>Остальные:</strong> Если вашим следующим действием будет сотворение чар класса или заклинания класса, которое хотя бы на 2 ранга ниже, чем наивысший слот заклинания класса, который вам доступен, снизьте количество действий, необходимых для его сотворения, на 1 (до минимума в 1 действие).</p>"
+  },
+  {
+   "id": "VJl2xHDKr0HxTUrs",
+   "slug": "symphony-of-the-unfettered-heart",
+   "name": "Симфония раскрепощённого сердца",
+   "nameEn": "Symphony of the Unfettered Heart",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы изучаете заклинание-композицию @UUID[Compendium.pf2e.spells-srd.Item.ZAX0OOcKtYMQlquR], которое позволяет вам защитить союзника от состояний недееспособности.</p>"
+  },
+  {
+   "id": "eaa8PAXbgRI2NWGo",
+   "slug": "theatrical-throwdown",
+   "name": "Theatrical Throwdown",
+   "nameEn": "Theatrical Throwdown",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Trickster muse"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Your ostentatious performances compel nearby creatures to try to one-up you. You learn the @UUID[Compendium.pf2e.spells-srd.Item.wZ4lIsrswCpyD7oI]{Theatrical Throwdown} composition spell.</p>"
+  },
+  {
+   "id": "tonJdHGheKZ16tMI",
+   "slug": "unusual-composition",
+   "name": "Необычная композиция",
+   "nameEn": "Unusual Composition",
+   "level": 10,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "bard",
+    "concentrate",
+    "manipulate",
+    "spellshape"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Муза эрудит"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете передать эмоции и силу композиции другими средствами. Если вашим следующим действием будет сотворение заклинания-композиции с признаком @Trait[Visual]{визуальный} или @Trait[Auditory]{слуховой}, вы сможете воздействовать на существ, наблюдающих его с помощью любых чувств, а не только тех, что указаны в признаках, включая даже особые чувства, такие как виброчувствительность. Вы можете исключить любые чувства по вашему выбору.</p>"
+  },
+  {
+   "id": "c6vqVL15nSP6lVAB",
+   "slug": "chorus-companion",
+   "name": "Хоровой компаньон",
+   "nameEn": "Chorus Companion",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Взрослый зверь-компаньон",
+    "Муза зоофонии"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Животные могут быть такими же музыкальными партнёрами, как и исполнители или зрители. Ваш зверь-компаньон становится обучено Выступлению (или экспертом, если уже было обучено). Когда вы сотворяете заклинание-композицию, оно может исходить либо от вас, либо от вашего зверя-компаньона, если ваш зверь-компаньон находится в радиусе 30 футов от вас.</p>"
+  },
+  {
+   "id": "yaxf1Tpk5iwPCSpW",
+   "slug": "eclectic-polymath",
+   "name": "Эклектический эрудит",
+   "nameEn": "Eclectic Polymath",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Эзотерический эрудит"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваш гибкий ум может быстро менять заклинания. Если вы добавляете заклинание в свой репертуар во время ежедневных приготовлений используя @UUID[Compendium.pf2e.feats-srd.Item.4HZTLPKPteEFsa7n], то при повторной подготовке, можете оставить новое заклинание <em>\"Эзотерического эрудита\"</em> в репертуаре, и вместо этого потерять доступ к другому заклинанию, того же уровня из репертуара.</p>"
+  },
+  {
+   "id": "8cbSVw8RnVzy5USe",
+   "slug": "enigmas-knowledge",
+   "name": "Знания загадки",
+   "nameEn": "Enigma's Knowledge",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Гарантированное знание"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>В нужное время ваша муза нашёптывает вам знания. Вы получаете преимущества способности навыка @UUID[Compendium.pf2e.feats-srd.Item.H3I2X0f7v4EzwxuN] с любым навыком, который вы можете использовать, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]. Как указано в особенности способности <em>\"Автоматическое знание\"</em>, вы всё ещё можете использовать его только раз в раунд.</p>"
+  },
+  {
+   "id": "UIRcjHxuSedoDOj4",
+   "slug": "inspirational-focus",
+   "name": "Вдохновляющее сосредоточение",
+   "nameEn": "Inspirational Focus",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваша связь с музой дает вам необычную фокусировку. Каждый раз, когда вы @UUID[Compendium.pf2e.actionspf2e.Item.OSefkMgojBLqmRDh]{Фокусируетесь}, вы полностью восстанавливаете Запас Фокусировки.</p>"
+  },
+  {
+   "id": "ecV3Nljvs4FOBS27",
+   "slug": "reverberate",
+   "name": "Реверберировать",
+   "nameEn": "Reverberate",
+   "level": 12,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Существо или опасность наносят вам урон звуком</p><hr /><p>Вы можете манипулировать акустикой вокруг вас, чтобы отразить урон звуком обратно в его источник. Совершите проверку @Check[performance]{Выступления} против КС Воли существа или КС Стойкости опасности. Если урон был получен от заклинания, используйте КС заклинаний существа, если он ниже.</p><hr /><p><strong>Критический успех:</strong> Вы снижаете спровоцировавший урон на значение, вплоть до своего учетверенного уровня. Заклинатель получает урон звуком, в количестве, на которое вы таким образом снизили урон.</p><p><strong>Успех:</strong> Как критический успех, но вы снижаете спровоцировавший урон на значение, вплоть до своего удвоенного уровня</p>"
+  },
+  {
+   "id": "oUcB71V1jVaM8SFx",
+   "slug": "shared-assault",
+   "name": "Совместное нападение",
+   "nameEn": "Shared Assault",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Храброе нападение"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>В торжестве битвы вы можете разделить славу с другим союзником. Когда союзник, которого вы выбрали для @UUID[Compendium.pf2e.feats-srd.Item.Asb0UsQqeATsxqFJ] критически успешно попадает @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Ударом} полученным от этого действия, другой союзник под действием ваших чар-композиции @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY] может мгновенно использовать реакцию, чтобы нанести \"Удар\" ближнего боя. Поскольку 2-й союзник не был тем, которого вы выбрали для <em>\"Храброго нападения\"</em>, этот эффект не продолжается на 3-го союзника, даже если 2-й союзник тоже критически успешно попал своим \"Ударом\".</p>"
+  },
+  {
+   "id": "vFa9crHKkNkPUjFl",
+   "slug": "shared-sight",
+   "name": "Общий взор",
+   "nameEn": "Shared Sight",
+   "level": 12,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "bard",
+    "concentrate",
+    "sorcerer",
+    "spellshape"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Духовный взор"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы передаёте мистическое видение, дарованное вам вашей музой, своим союзникам. Если следующим вашим действием будет @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz], не являющегося чарами и воздействующего на одного или нескольких ваших союзников, все затронутые союзники получат ваш @UUID[Compendium.pf2e.feats-srd.Item.DYc108IqRBP9N9W6]{Духовный взор} на 1 минуту.</p>"
+  },
+  {
+   "id": "mZcI1NKtQhteAQLn",
+   "slug": "silvers-refrain",
+   "name": "Серебряный припев",
+   "nameEn": "Silver's Refrain",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "rare",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы изучаете чары-композицию @UUID[Compendium.pf2e.spells-srd.Item.xM35hJacTM1BSXUl], помогающие вам в борьбе с дьяволами.</p>"
+  },
+  {
+   "id": "rOx7r8ygmPHPC6qF",
+   "slug": "allegro",
+   "name": "Аллегро",
+   "nameEn": "Allegro",
+   "level": 14,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете ускорить своих союзников при помощи быстрого выступления. Вы изучаете чары-композицию — @UUID[Compendium.pf2e.spells-srd.Item.IQchIYUwbsVTa9Mc].</p>"
+  },
+  {
+   "id": "AOLf6QX068LR9L9e",
+   "slug": "earworm",
+   "name": "Приставучая мелодия",
+   "nameEn": "Earworm",
+   "level": 14,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard",
+    "exploration"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Бесконечно повторяя мотив, вы заражаете союзников навязчивой песней, которая снова и снова повторяется в их головах, подготавливая их к ответу на нее позже. Выберите чары-композицию и потратьте 10 минут повторяя мелодию, напев, речь, последовательность движений или подобное выступление, которое эти чары воплощают. Эта активность получает признаки соответствующие виду выступления. Вы заражаете приставучей мелодией всех союзников, которые могут видеть или слышать вас (в зависимости от вида выступления), в течение всей активности.</p><p>Как только вы создали навязчивую мелодию, то можете активировать её, совершив проверку @Check[performance]{Выступления} свободным действием (@Glyph[Free]). Эта проверка использует наивысший КС Воли цели, присутствующей в момент активации. При успехе вы сотворяете эти чары на всех союзников, которые выучили приставучую мелодию и могут воспринимать ваше выступление; при провале приставучая мелодия испорчена и пропадает. Так как это основано на предварительной репетиции, вы не можете использовать дальнейшие свободные действия, такие как @UUID[Compendium.pf2e.spells-srd.Item.irTdhxTixU9u9YUm] или @UUID[Compendium.pf2e.spells-srd.Item.kF0rs9mCPvJGfAZE], чтобы модифицировать активированную мелодию. Союзники забывают навязчивую песенку после того как она активирована, если вы тратите 10 минут, чтобы заразить их другой навязчивой песней, или во время ваших следующих ежедневных приготовлений, в зависимости от того, что произойдёт раньше.</p>"
+  },
+  {
+   "id": "p4rNKaQJ8uCYRJZo",
+   "slug": "infectious-joke",
+   "name": "Infectious Joke",
+   "nameEn": "Infectious Joke",
+   "level": 14,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "auditory",
+    "bard",
+    "emotion",
+    "linguistic",
+    "mental"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Trickster muse"
+   ],
+   "frequency": {
+    "max": 1,
+    "per": "day"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Frequency</strong> once per day</p><hr /><p>Your jokes can get a whole battlefield laughing. A creature within 30 feet must attempt a @Check[will|against:performance] save against your Performance DC.</p><hr /><p><strong>Critical Success</strong> The target is unaffected, and Infectious Joke ends for all targets.</p>\n<p><strong>Success</strong> The target is plagued with uncontrollable laughter. It can't use reactions for the duration of the effect. The effect lasts until the end of your next turn, but you can Sustain it on each of your turns to extend the duration to the end of your next turn, up to a maximum of 1 minute. The first time each round that you Sustain the effect, choose a new creature or an already-affected creature within 30 feet to attempt the save.</p>\n<p><strong>Failure</strong> As success, but the target is also @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1}.</p>\n<p><strong>Critical Failure</strong> As failure, but the target also falls @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prone}.</p>"
+  },
+  {
+   "id": "4Gl55zsGU6TkSKOJ",
+   "slug": "musical-summons",
+   "name": "Музыкальный призыв",
+   "nameEn": "Musical Summons",
+   "level": 14,
+   "actionType": "action",
+   "actions": 3,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Муза зоофонии"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Благодаря своим занятиям вы стали лучше понимать животных и чудовищ, что позволяет вам призывать их к себе во время сотворения заклинания. Вы сотворяете @UUID[Compendium.pf2e.spells-srd.Item.4YnON9JHYqtLzccu] и заклинание-композицию за одно действие.</p>"
+  },
+  {
+   "id": "LmdOWCDffhBiyzM3",
+   "slug": "soothing-ballad",
+   "name": "Успокаивающая баллада",
+   "nameEn": "Soothing Ballad",
+   "level": 14,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы успокаиваете раны своих союзников силой вашего выступления. Вы изучаете заклинание-композицию @UUID[Compendium.pf2e.spells-srd.Item.0JigNJDRwevZOyjI].</p>"
+  },
+  {
+   "id": "RHLfM9NlIlHTH85w",
+   "slug": "triumphant-inspiration",
+   "name": "Триумфальное вдохновение",
+   "nameEn": "Triumphant Inspiration",
+   "level": 14,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Муза воин"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы критически попадаете по врагу с помощью @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удара} ближнего боя или безоружной атакой ближнего боя</p><hr /><p>Вы вдохновляете своих союзников победным криком. Вы сотворяете известные вам чары-композицию, которые обычно сотворяются за 1 действие (@Glyph[Action 1]).</p>"
+  },
+  {
+   "id": "Xk9inG3pln4UKbs3",
+   "slug": "true-hypercognition",
+   "name": "Истинная гиперкогнитивность",
+   "nameEn": "True Hypercognition",
+   "level": 14,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Муза загадки"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваш разум работает с невероятной скоростью. Вы мгновенно используете вплоть до 5 действий @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]. Если у вас есть любые специальные умения или свободные действия, которые обычно могут быть спровоцированы вашим использованием \"Вспомнить информацию\", то вы не можете использовать их с этими действиями.</p>"
+  },
+  {
+   "id": "4SKech3n0F38HrR5",
+   "slug": "vigorous-anthem",
+   "name": "Энергичный гимн",
+   "nameEn": "Vigorous Anthem",
+   "level": 14,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "auditory",
+    "bard",
+    "concentrate",
+    "spellshape"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Когда вдохновляете союзников на атаку, вы вселяете в них магическую энергию. Если вашим следующим действием будет сотворение чар-композиции @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY], вы и все союзники под действием гимна получаете временные ОЗ в количестве 3 + ваш модификатор Харизмы, которые длятся 1 минуту.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.7AzGhIOx4Df5Cicr]</p>"
+  },
+  {
+   "id": "8C9qo5LL9J0UTNGc",
+   "slug": "courageous-onslaught",
+   "name": "Храбрый натиск",
+   "nameEn": "Courageous Onslaught",
+   "level": 16,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "auditory",
+    "bard",
+    "concentrate",
+    "spellshape"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Смелое наступление",
+    "Храброе нападение"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы используете свое выступление, чтобы организовать нападение на ваших врагов. Если вашим следующим действием будет сотворение чар-композиции @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY], то один союзник, который получает бонус состояния от заклинания, может мгновенно использовать реакцию, чтобы сделать @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6] и потом @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR] ближнего боя.</p>"
+  },
+  {
+   "id": "rgs6OZJYCgi5At8J",
+   "slug": "effortless-concentration",
+   "name": "Непринуждённая концентрация",
+   "nameEn": "Effortless Concentration",
+   "level": 16,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "bard",
+    "druid",
+    "necromancer",
+    "sorcerer",
+    "summoner",
+    "witch",
+    "wizard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Начинается ваш ход.</p><hr /><p>Вы можете поддерживать заклинание, едва подумав об этом. Вы мгновенно получаете эффекты действия @UUID[Compendium.pf2e.actionspf2e.Item.3f5DMFu8fPiqHpRg]{Поддержание}, что позволяет вам продлить длительность одного из ваших активных заклинаний класса.</p>"
+  },
+  {
+   "id": "lhSqWHXK1JShUabF",
+   "slug": "resounding-finale",
+   "name": "Оглушительный финал",
+   "nameEn": "Resounding Finale",
+   "level": 16,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "bard",
+    "concentrate"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Муза маэстро"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы или союзник получите звуковой урон, получая преимущество от заклинания-композиции</p><hr /><p>Вы доводите свое выступление до внезапного, драматического конца, заглушая другие звуки. Ваше заклинание-композиция мгновенно заканчивается, и все союзники, которые получали преимущества от его эффектов, получают сопротивление звуку против спровоцировавшего урона, равное удвоенному рангу заклинания-композиции.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.ycalVFivloJ14yhA]</p>"
+  },
+  {
+   "id": "QGpcyvIezLMgmTia",
+   "slug": "studious-capacity",
+   "name": "Изумительная вместимость",
+   "nameEn": "Studious Capacity",
+   "level": 16,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Легенда Оккультизма",
+    "Муза загадки"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваше дальнейшее изучение оккультной магии увеличило ваши магические способности, позволяя вам сотворять заклинания даже тогда, когда это кажется невозможным. Каждый день, вы можете сотворять одно заклинание даже после того, как у вас закончились слоты заклинаний подходящего ранга, но вы не можете использовать эту способность, чтобы сотворять заклинание вашего наибольшего ранга.</p>"
+  },
+  {
+   "id": "wqAdzjRUOvTpKFKq",
+   "slug": "all-in-my-head",
+   "name": "Лишь мое воображение",
+   "nameEn": "All in My Head",
+   "level": 18,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "bard",
+    "illusion",
+    "mental"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы получите урон от @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удара} или заклинания, у которых нет признака @Trait[Death]{смерть} или они иным образом вызывают мгновенную смерть (как @UUID[Compendium.pf2e.spells-srd.Item.r7ihOgKv19eJQnik]).</p><hr /><p>Используя свои оккультные связи и невероятную силу убеждения, вы внушаете себе, что спровоцировавший урон — плод вашего воображения.</p><p>Урон, изменяет свой обычный тип урона на ментальный урон, и эффект наносящий урон получает признак @Trait[Nonlethal]{несмертельное}. Вы не можете использовать эту реакцию, если вы иммунны к ментальным эффектам или ментальному урону.</p>"
+  },
+  {
+   "id": "iTtnN49D8ZJ2Ilur",
+   "slug": "deep-lore",
+   "name": "Глубокие знания",
+   "nameEn": "Deep Lore",
+   "level": 18,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Легенда Оккультизма",
+    "Муза загадки"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваш репертуар огромен и содержит намного больше заклинаний, чем обычно. Добавьте одно заклинание к вашему репертуару на каждый ранг, который вы можете колдовать.</p>"
+  },
+  {
+   "id": "8JMOgtB3XG7o6ffW",
+   "slug": "discordant-voice",
+   "name": "Диссонирующий голос",
+   "nameEn": "Discordant Voice",
+   "level": 18,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard",
+    "sonic"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Гимн отваги"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваше <em>\"courageous anthem\"</em> выпускает диссонирующий вскрик, который наполняет атаки ваших союзников мощными звуковыми реверберациями. Пока ваши союзники под воздействием вашего @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY], их \"Удары\" оружием и безоружные атаки наносят дополнительные 1d6 урона звуком.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.oXG7eX26FmePmwUF]</p>"
+  },
+  {
+   "id": "yFoBVSOCnC2R2r8s",
+   "slug": "eternal-composition",
+   "name": "Вечная композиция",
+   "nameEn": "Eternal Composition",
+   "level": 18,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Муза маэстро"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Мир — это сцена, на которой вы всегда играете. Вы постоянно @UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]; вы можете использовать это дополнительное действие только чтобы сотворять чары-композицию, которая требует 1 действие. Во время режима исследования вы можете объявить, что исполняете подходящую чары-композицию используя тактику исследования. Даже до вашего первого хода в боевом столкновении, эти чары активны, как если бы вы колдовали их в ваш прошлый ход.</p>"
+  },
+  {
+   "id": "L5n4PvQYhpl2WM9e",
+   "slug": "impossible-polymath",
+   "name": "Невозможный эрудит",
+   "nameEn": "Impossible Polymath",
+   "level": 18,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Обучен Аркане, Природе или Религии",
+    "Эзотерический эрудит"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваши эзотерические формулы настолько необычны, что позволяют вам заниматься магией из различных обычаев, которые другие барды не понимают. Пока вы обучены Аркане, вы можете добавить арканные заклинания в вашу книгу от @UUID[Compendium.pf2e.feats-srd.Item.4HZTLPKPteEFsa7n]; пока вы обучены Природе, вы можете добавить природные заклинания в вашу книгу; пока вы обучены Религии, вы можете добавить сакральные заклинания в вашу книгу.</p><hr /><p>Как и свои другие заклинания в книге, вы каждый день можете добавлять 1 из этих заклинаний из другого обычая в свой репертуар как оккультное заклинание используя <em>\"Эзотерического эрудита\"</em>, но вы не можете оставить любое заклинание из другого обычая когда повторно подготавливаетесь, даже если у вас есть @UUID[Compendium.pf2e.feats-srd.Item.yaxf1Tpk5iwPCSpW].</p>"
+  },
+  {
+   "id": "CGvN4xaahJegFwnX",
+   "slug": "pack-performance",
+   "name": "Стайное выступление",
+   "nameEn": "Pack Performance",
+   "level": 18,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Муза зоофонии"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Существо противодейтсвует или прерывает сотворяемое вами заклинание.</p><p><strong>Требования:</strong> У вас есть животное-@Trait[Minion]{миньон} в радиусе 30 футов.</p><hr /><p>Когда вы поете вместе с животными, ваши слова звучат еще ярче и смелее, пробиваясь сквозь помехи. Животное, помогающее вам, может \"Переместиться\" и \"Ударить\" спровоцировавшее существо. Если атака успешна, ваше действие не будет противодействовано или прервано.</p>"
+  },
+  {
+   "id": "3w2SktSOZdG8f6Qr",
+   "slug": "fatal-aria",
+   "name": "Фатальная ария",
+   "nameEn": "Fatal Aria",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваши песни переполняют цель невыносимой эмоцией, возможно поражая их насмерть на месте. Вы изучаете заклинание-композицию @UUID[Compendium.pf2e.spells-srd.Item.lyJDBD9OFW11vLyT].</p>"
+  },
+  {
+   "id": "OYrcbyaV3v8ycksj",
+   "slug": "head-of-the-night-parade",
+   "name": "Начальник ночного парада",
+   "nameEn": "Head of the Night Parade",
+   "level": 20,
+   "actionType": "action",
+   "actions": 3,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы помните, как веселились участники Ночного Парада, и призываете их к себе на помощь в буйном представлении. Вы @UUID[Compendium.pf2e.actionspf2e.Item.EEDElIyin4z60PXx]{Выступаете} и трижды сотворяете @UUID[Compendium.pf2e.spells-srd.Item.tFKJCPvOQZxKq6ON] 8-го ранга, но при этом заклинание вызывает не обезьян, а различных духов, таких как танцующие цукумогами или пьющие они. Каждое заклинание может привести к разным бедам. Вы можете @UUID[Compendium.pf2e.actionspf2e.Item.3f5DMFu8fPiqHpRg]{Поддерживать} все три заклинания каждый раунд, используя одно действие \"Выступить\".</p>"
+  },
+  {
+   "id": "xhuXpOFOxDpJgngm",
+   "slug": "perfect-encore",
+   "name": "Безупречный бис",
+   "nameEn": "Perfect Encore",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Магнум опус"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы создаете еще одно невероятное творение. Вы получаете дополнительный слот заклинания 10-го ранга.</p>"
+  },
+  {
+   "id": "UOxDJt8Y7SiCR4xq",
+   "slug": "pied-piping",
+   "name": "Крысоловство",
+   "nameEn": "Pied Piping",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы изучаете заклинание-композицию @UUID[Compendium.pf2e.spells-srd.Item.Um0aaJotqMKGmAlR], которое позволяет вам контролировать действия слабоумных личностей.</p>"
+  },
+  {
+   "id": "OliKxFIqzky2o6vk",
+   "slug": "ringmasters-introduction",
+   "name": "Вступление директора манежа",
+   "nameEn": "Ringmaster's Introduction",
+   "level": 20,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "auditory",
+    "bard"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Союзник не действовал в текущем бою.</p><p><strong>Триггер:</strong> Начинается ход союзника.</p><hr /><p>Вы объявляете спровоцировавшего союзника, перечисляя его легендарные достижения и побуждаете его к действию. Цель @UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl] в этом ходу и может потратить дополнительное действие на @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6], @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR], @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF], @UUID[Compendium.pf2e.actionspf2e.Item.QNAVeNKtHA0EUw4X] или @UUID[Compendium.pf2e.actionspf2e.Item.EEDElIyin4z60PXx].</p>"
+  },
+  {
+   "id": "4E4121lbfWgxui4y",
+   "slug": "song-of-the-fallen",
+   "name": "Песнь падших",
+   "nameEn": "Song of the Fallen",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Запас очков фокусировки"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Трогательная сила ваших песен может пробудить духи мертвых, чтобы они вновь восстали и сражались вместе с вами. Вы изучаете заклинание композицию @UUID[Compendium.pf2e.spells-srd.Item.IGXGs9PlqUCvODcH].</p>"
+  },
+  {
+   "id": "sfxLo9kz2WkCQiy4",
+   "slug": "symphony-of-the-muse",
+   "name": "Симфония муз",
+   "nameEn": "Symphony of the Muse",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Гармонизация"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы способны переплетать бесчисленные выступления в одну симфонию с множеством эффектов. Вы больше не ограничены одной композицией каждый ход или одной композицией за раз; когда вы используете новую композицию, эффекты всех предыдущих композиций продолжаются в течение их оставшейся продолжительности.</p>"
+  },
+  {
+   "id": "QSBuAkJ5GMLcuZg9",
+   "slug": "ultimate-polymath",
+   "name": "Абсолютный эрудит",
+   "nameEn": "Ultimate Polymath",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Муза эрудит"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете гибко колдовать все свои заклинания, что дает вам головокружительный набор возможных вариантов. Все заклинания в вашем репертуаре становятся для вас коронными.</p>"
+  }
+ ]
+}

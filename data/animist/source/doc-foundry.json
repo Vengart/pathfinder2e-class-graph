@@ -1,0 +1,1214 @@
+{
+ "source": "https://roll34.bayracraft.co.in",
+ "system": "8.7.2",
+ "babele": "2.9.1",
+ "pack": "pf2e.feats-srd",
+ "className": "animist",
+ "fetchedAt": "2026-12-15T17:00:02.630Z",
+ "traitNames": {
+  "animist": "Animist",
+  "divine": "Divine",
+  "apparition": "Apparition",
+  "stance": "Stance",
+  "wandering": "Wandering",
+  "aura": "Aura",
+  "exploration": "Exploration",
+  "misfortune": "Misfortune",
+  "concentrate": "Concentrate",
+  "druid": "Druid",
+  "magus": "Magus",
+  "sorcerer": "Sorcerer",
+  "thaumaturge": "Thaumaturge",
+  "witch": "Witch",
+  "wizard": "Wizard",
+  "cleric": "Cleric",
+  "spellshape": "Spellshape",
+  "fire": "Fire",
+  "necromancer": "Necromancer",
+  "spirit": "Spirit"
+ },
+ "links": {
+  "Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs": "Исцеление",
+  "Compendium.pf2e.spells-srd.Item.wdA52JJnsuQWeyqz": "Нанесение ран",
+  "Compendium.pf2e.feat-effects.Item.K2hqRFjGMX0GCIUi": "Эффект: Ревущее сердце",
+  "Compendium.pf2e.spells-srd.Item.vLA0q0WOK2YPuJs6": "Очаровать",
+  "Compendium.pf2e.spells-srd.Item.aIHY2DArKFweIrpf": "Приказ",
+  "Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo": "Вспомнить информацию",
+  "Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB": "Шаг",
+  "Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR": "Удар",
+  "Compendium.pf2e.spells-srd.Item.NzXpEzcZAjuDTZjK": "Воздушная форма",
+  "Compendium.pf2e.spells-srd.Item.BhJtCTLbngvZm8EA": "Тёмная форма леса",
+  "Compendium.pf2e.classfeatures.Item.SNZ46g3u7U6x0XJj": "Улучшенная связь с фамильяром",
+  "Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf": "Без сознания",
+  "Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2": "Ранен",
+  "Compendium.pf2e.spells-srd.Item.8AMvNVOUEtxBCDvJ": "Чудовищная форма",
+  "Compendium.pf2e.spells-srd.Item.wTldMJx0vyBAehrI": "Пожирающая тёмная форма",
+  "Compendium.pf2e.feat-effects.Item.UookwOq46zEokGOM": "Эффект: Направленная защита",
+  "Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD": "Захватить",
+  "Compendium.pf2e.actionspf2e.Item.lOE4yjUnETTdaf2T": "Перестановка",
+  "Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731": "Толкнуть",
+  "Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP": "Опрокинуть",
+  "Compendium.pf2e.spells-srd.Item.wp09USMB3GIW1qbp": "Форма животного",
+  "Compendium.pf2e.spells-srd.Item.ckUOoqOM7Kg7VqxB": "Аватар",
+  "Compendium.pf2e.spells-srd.Item.D7ZEhTNIDWDLC2J4": "Дуновение яда",
+  "Compendium.pf2e.spells-srd.Item.6ZIKB0151LUR19Rw": "Дурная примета",
+  "Compendium.pf2e.spells-srd.Item.CQb8HtQ1BPeZmu9h": "Одурманивание",
+  "Compendium.pf2e.spells-srd.Item.ZYoC630tNGutgbE0": "Гиперкогнитивность",
+  "Compendium.pf2e.spells-srd.Item.wLWMswY7aBHEFTRb": "Змеиные клыки",
+  "Compendium.pf2e.spells-srd.Item.xFp4EwVcYwSG336t": "Гадюшник",
+  "Compendium.pf2e.spells-srd.Item.znv4ECL7ZtuiagtA": "Окаменеть",
+  "Compendium.pf2e.spells-srd.Item.O6VQC1Bs4aSYDa6R": "Маска ужаса",
+  "Compendium.pf2e.spells-srd.Item.y2cQYLr5mljDSu1G": "Неутомимое наблюдение",
+  "Compendium.pf2e.spells-srd.Item.FmNDwqMEjeTEGPrY": "Непостижимая песнь",
+  "Compendium.pf2e.spells-srd.Item.h2DLv8TQV0Z83tQp": "Корона пророков",
+  "Compendium.pf2e.spells-srd.Item.uZK2BYzPnxUBnDjr": "Оплетающая лоза",
+  "Compendium.pf2e.spells-srd.Item.Mt6ZzkVX8Q4xigFq": "Создание еды",
+  "Compendium.pf2e.spells-srd.Item.IihxWhRfpsBgQ5jS": "Захватывающая речь",
+  "Compendium.pf2e.spells-srd.Item.qwlh6aDgi86U3Q7H": "Внушение",
+  "Compendium.pf2e.spells-srd.Item.U58aQWJ47VrI36yP": "Галлюцинация",
+  "Compendium.pf2e.spells-srd.Item.OsOhx3TGIZ7AhD0P": "Подчинение",
+  "Compendium.pf2e.spells-srd.Item.Jvyy6oVIQsD34MHB": "Неудержимый танец",
+  "Compendium.pf2e.spells-srd.Item.SAmyaiVKTDrUNjot": "Изящество нимфы",
+  "Compendium.pf2e.spells-srd.Item.Qw3fnUlaUbnn7ipC": "Престидижитация",
+  "Compendium.pf2e.spells-srd.Item.UKsIOWmMx4hSpafl": "Головокружительные цвета",
+  "Compendium.pf2e.spells-srd.Item.tlSE7Ly8vi1Dgddv": "Приступ смеха",
+  "Compendium.pf2e.spells-srd.Item.K2WpC3FFoHrqX9Q5": "Гипноз",
+  "Compendium.pf2e.spells-srd.Item.LiGbewa9pO0yjbsY": "Замешательство",
+  "Compendium.pf2e.spells-srd.Item.Ucf8eynbZMfUucjE": "Иллюзорная сцена",
+  "Compendium.pf2e.spells-srd.Item.RQjSQVZRG497cJhX": "Яркий узор",
+  "Compendium.pf2e.spells-srd.Item.8kJbiBEjMWG4VUjs": "Искривление разума",
+  "Compendium.pf2e.spells-srd.Item.Oj1PJBMQD9vuwCv7": "Загадка",
+  "Compendium.pf2e.spells-srd.Item.FEsuyf203wTNE2et": "Стенания проклятых",
+  "Compendium.pf2e.spells-srd.Item.cuKVbWWNzJj1GDpZ": "Зеркала трикстера",
+  "Compendium.pf2e.spells-srd.Item.K9gI08enGtmih5X1": "Дерево-защитник",
+  "Compendium.pf2e.spells-srd.Item.C0D2eqzTAhiKm4j9": "Мягкий бриз",
+  "Compendium.pf2e.spells-srd.Item.IFuEzfmmWyNwVbhY": "Безопасный проход",
+  "Compendium.pf2e.spells-srd.Item.onjZCEHs3JJJRTD0": "Пузырь безмятежности",
+  "Compendium.pf2e.spells-srd.Item.SwUiVavHKMWG7t5K": "Истинная речь",
+  "Compendium.pf2e.spells-srd.Item.x5rGOmhDRDVQPrnW": "Поле жизни",
+  "Compendium.pf2e.spells-srd.Item.HES5jvGiNZZnJycK": "Клетка из живого дерева",
+  "Compendium.pf2e.spells-srd.Item.4MOew29Z1oCX8O28": "Момент обновления",
+  "Compendium.pf2e.spells-srd.Item.Tc5NLaMu71vrGTJQ": "Неприязнь природы",
+  "Compendium.pf2e.spells-srd.Item.w4M6Vqvq8k6MOFvj": "Сад исцеления",
+  "Compendium.pf2e.bestiary-ability-glossary-srd.Item.Tkd8sH4pwFIPzqTr": "Захват",
+  "Compendium.pf2e.spells-srd.Item.pwzdSlJgYqN7bs2w": "Телекинетическая рука",
+  "Compendium.pf2e.spells-srd.Item.XXqE1eY3w3z6xJCB": "Невидимость",
+  "Compendium.pf2e.spells-srd.Item.EoKBlgf6Smt8opaU": "Завеса уединения",
+  "Compendium.pf2e.spells-srd.Item.OM5NeD7a1CYNqy8S": "Лиминальный проем",
+  "Compendium.pf2e.spells-srd.Item.m4Mc5XbdML92BKOE": "Странная геометрия",
+  "Compendium.pf2e.spells-srd.Item.WPXzPl7YbMEIGWfi": "Обманка",
+  "Compendium.pf2e.spells-srd.Item.vPWMEyVTreMOoFnm": "Планарный дворец",
+  "Compendium.pf2e.spells-srd.Item.wfleiawxsfhpRRwf": "Исчезновение",
+  "Compendium.pf2e.spells-srd.Item.MJx7DmjsWYzDZ3a4": "Фантасмагория",
+  "Compendium.pf2e.spells-srd.Item.t1e3U2eluRsp2izf": "Дискомфортный шёпот",
+  "Compendium.pf2e.spells-srd.Item.6DfLZBl8wKIV03Iq": "Воспламенение",
+  "Compendium.pf2e.spells-srd.Item.HokKyQl5g655xx9U": "Выставить землю",
+  "Compendium.pf2e.spells-srd.Item.v89KwyaBd6g5rWVS": "Взрывающаяся земля",
+  "Compendium.pf2e.spells-srd.Item.sxQZ6yqTn0czJxVd": "Огненный шар",
+  "Compendium.pf2e.spells-srd.Item.IarZrgCeaiUqOuRu": "Огненная стена",
+  "Compendium.pf2e.spells-srd.Item.kOa055FIrO9Smnya": "Стена из камня",
+  "Compendium.pf2e.spells-srd.Item.O7ZEqWjwdKyo2CUv": "Извержение вулкана",
+  "Compendium.pf2e.spells-srd.Item.x7SPrsRxGb2Vy2nu": "Землетрясение",
+  "Compendium.pf2e.spells-srd.Item.jrBa9deU2ULFWvSl": "Падающие звёзды",
+  "Compendium.pf2e.spells-srd.Item.PrlR2sLWeiuTcPF2": "Желчь земли",
+  "Compendium.pf2e.spells-srd.Item.MPxbKoR54gkYkqLO": "Раздирающий коготь",
+  "Compendium.pf2e.spells-srd.Item.EE7Q5BHIrfWNCPtT": "Руническое тело",
+  "Compendium.pf2e.spells-srd.Item.cB17yFc9456Pyfec": "Отрыгнуть рой",
+  "Compendium.pf2e.spells-srd.Item.KsWhliKfUs3IpW3c": "Терновая стена",
+  "Compendium.pf2e.spells-srd.Item.VuPDHoVEPLbMfCJC": "Звериное проклятие",
+  "Compendium.pf2e.spells-srd.Item.YtesyvfAIwXOqISq": "Лунное безумие",
+  "Compendium.pf2e.spells-srd.Item.JbAcSLu62TU1OgNF": "Опутывающие лианы",
+  "Compendium.pf2e.spells-srd.Item.bVtkBJvGLP69qVGI": "Свободная стая",
+  "Compendium.pf2e.spells-srd.Item.yLJROsQtyrPIKcDx": "Гневный шторм",
+  "Compendium.pf2e.spells-srd.Item.zhDIiQlJmrd4UDNC": "Бодрящие брызги",
+  "Compendium.pf2e.spells-srd.Item.jfVCuOpzC6mUrf6f": "Водный толчок",
+  "Compendium.pf2e.spells-srd.Item.9XHmC2JgTUIQ1CCm": "Туман",
+  "Compendium.pf2e.spells-srd.Item.T4QKmtYPeCgYxVGe": "Обрушивающаяся волна",
+  "Compendium.pf2e.spells-srd.Item.Y3G6Y6EDgCY0s3fq": "Водный поток",
+  "Compendium.pf2e.spells-srd.Item.zfn5RqAdF63neqpP": "Управление водой",
+  "Compendium.pf2e.spells-srd.Item.K2bTUhucPyhXlzjw": "Личный океан",
+  "Compendium.pf2e.spells-srd.Item.smiVuoFMSgY2FTOO": "Танцующий фонтан",
+  "Compendium.pf2e.spells-srd.Item.0fjz8qc9NfkmWmJZ": "Водоворот",
+  "Compendium.pf2e.spells-srd.Item.ew4ToaTU3o8ahKio": "Река, высекающая горы",
+  "Compendium.pf2e.spells-srd.Item.thAHF1zxNplLCJPO": "Едкий взрыв",
+  "Compendium.pf2e.spells-srd.Item.k34hDOfIIMAxNL4a": "Мрачные щупальца",
+  "Compendium.pf2e.spells-srd.Item.9h9YCncqah6VNsKf": "Кислотная хватка",
+  "Compendium.pf2e.spells-srd.Item.oUDNCArkQTdhllxD": "Водяная сфера",
+  "Compendium.pf2e.spells-srd.Item.rwWtpZpkNYvypknx": "Хватка глубины",
+  "Compendium.pf2e.spells-srd.Item.R5FHRv7VqyRnxg2t": "Стена льда",
+  "Compendium.pf2e.spells-srd.Item.R5r4vtmlvOA8hDiF": "Морозный столб",
+  "Compendium.pf2e.spells-srd.Item.0EzLXIpPPH0LOKqt": "Голодные глубины",
+  "Compendium.pf2e.spells-srd.Item.C2GYCH3TtUFqPfdX": "Арктический разлом",
+  "Compendium.pf2e.spells-srd.Item.4WS7HrFjwNvTn8T2": "Имплозия",
+  "Compendium.pf2e.feats-srd.Item.0CjMvMLW6kL1TO6e": "Чувство явления",
+  "Compendium.pf2e.spells-srd.Item.vLzFcIaSXs7YTIqJ": "Сообщение",
+  "Compendium.pf2e.spells-srd.Item.Gb7SeieEvd0pL2Eh": "Верный удар",
+  "Compendium.pf2e.spells-srd.Item.hoR6w8BqX2F35Tdx": "Яростная брань",
+  "Compendium.pf2e.spells-srd.Item.JyxTmqjYYn63V5LY": "Сладкие слова",
+  "Compendium.pf2e.spells-srd.Item.Hnc7eGi7vyZenAIm": "Дыхание жизни",
+  "Compendium.pf2e.spells-srd.Item.MMCQsh12TPaDdPbV": "Священная форма",
+  "Compendium.pf2e.spells-srd.Item.WG91Z5TiR6oO5FOw": "Сопряжённость",
+  "Compendium.pf2e.spells-srd.Item.KPDHmmjJiw7PhTYF": "Великолепный особняк",
+  "Compendium.pf2e.spells-srd.Item.cYW9M2yE16dTTnCF": "Wish Market",
+  "Compendium.pf2e.spells-srd.Item.0zU8CPejjQFnhZFI": "Вымысел",
+  "Compendium.pf2e.spells-srd.Item.rerNA6YZsdxuJYt3": "Дежавю",
+  "Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG": "Рассеять магию",
+  "Compendium.pf2e.spells-srd.Item.B3eLlbaPxOYHcs1o": "Проклятие утраченного времени",
+  "Compendium.pf2e.spells-srd.Item.Jmxru8zMdYMRuO5n": "Видение смерти",
+  "Compendium.pf2e.spells-srd.Item.0XP2XOxT9VSiXFDr": "Призрачное бедствие",
+  "Compendium.pf2e.spells-srd.Item.rsZ5c0AUyywe5yoK": "Видение прошлого",
+  "Compendium.pf2e.spells-srd.Item.qsNeG9KZpODSACMq": "Предвидение",
+  "Compendium.pf2e.spells-srd.Item.FZMVLL7HvasjiM6D": "Сохранить время",
+  "Compendium.pf2e.feats-srd.Item.M8jbV0il124Ve5oV": "Круг духов",
+  "Compendium.pf2e.spells-srd.Item.1Yoipc5jNcMehtEW": "Хлёсткий ветер",
+  "Compendium.pf2e.spells-srd.Item.KcLVELhCUcKXxiKE": "Попутный ветер",
+  "Compendium.pf2e.spells-srd.Item.jlOAXuIOM3YxZKmn": "Продвигающий ветерок",
+  "Compendium.pf2e.spells-srd.Item.it4ZsAi6XgvGcodc": "Стена ветра",
+  "Compendium.pf2e.spells-srd.Item.V8wXOsoejQhe6CyG": "Форма пара",
+  "Compendium.pf2e.spells-srd.Item.Ek5XI0aEdZhBgm21": "Зоркий глаз",
+  "Compendium.pf2e.spells-srd.Item.kk7JKox6MdGAWmCH": "Вакуум",
+  "Compendium.pf2e.spells-srd.Item.wi405lBjPcbF1DeR": "Суровые ветры",
+  "Compendium.pf2e.spells-srd.Item.x2Gf3lt64eoMocMd": "Дар Анемоса",
+  "Compendium.pf2e.spells-srd.Item.AUctDF2fqPZN2w4W": "Сигил",
+  "Compendium.pf2e.spells-srd.Item.dINQzhqGmIsqGMUY": "Починка",
+  "Compendium.pf2e.spells-srd.Item.6Ot4N22t5tPD51BO": "Стук",
+  "Compendium.pf2e.spells-srd.Item.AMEu5zzLN7uCX645": "Призрачное оружие",
+  "Compendium.pf2e.spells-srd.Item.TUj8eugNqAvB1vVR": "Созидание",
+  "Compendium.pf2e.spells-srd.Item.oXeEbcUdgJGWHGEJ": "Пронзающий кол",
+  "Compendium.pf2e.spells-srd.Item.CB5TlGv5ZghtMifi": "Стена металла",
+  "Compendium.pf2e.spells-srd.Item.dKWc83KKiXoIJkhp": "Обезглавливающая пила",
+  "Compendium.pf2e.spells-srd.Item.89Hj5QuqvcwVXcqj": "Железная форма",
+  "Compendium.pf2e.spells-srd.Item.rzcXUF5YmJYxgxEa": "Походная мастерская",
+  "Compendium.pf2e.feats-srd.Item.N7dTFxpjXGn4ddq8": "Усиленный фамильяр",
+  "Compendium.pf2e.feats-srd.Item.Joy1e6pdqx6fN9mH": "Невероятный фамильяр",
+  "Compendium.pf2e.equipment-srd.Item.JQdwHECogcTzdd8R": "Руна призрачного касания",
+  "Compendium.pf2e.actionspf2e.Item.AjLSHZSWQ90exdLo": "Развеять",
+  "Compendium.pf2e.feats-srd.Item.Gw8tjM91F6i3fOnR": "Отказаться от контроля",
+  "Compendium.pf2e.classfeatures.Item.1MHXjNczVZfVvDP6": "Высшее явление",
+  "Compendium.pf2e.spells-srd.Item.TVKNbcgTee19PXZR": "Щит",
+  "Compendium.pf2e.spells-srd.Item.wzctak6BxOW8xvFV": "Увеличение",
+  "Compendium.pf2e.spells-srd.Item.8M03UxGXjYyDFAoy": "Оружейная буря",
+  "Compendium.pf2e.spells-srd.Item.hghGRzOSzEl4UXdS": "Вызов духов",
+  "Compendium.pf2e.spells-srd.Item.AlbpWWN87yGegoAF": "Истинная цель",
+  "Compendium.pf2e.spells-srd.Item.qlxM7Ik3uUeUIOcv": "Песнопение вечной скорби",
+  "Compendium.pf2e.spells-srd.Item.ZqmP9gijBmK7y8Xy": "Оружие суда",
+  "Compendium.pf2e.spells-srd.Item.X4On99Nti8gjWywG": "Воплощение битвы",
+  "Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe": "Обездвижен",
+  "Compendium.pf2e.actionspf2e.Item.OSefkMgojBLqmRDh": "Сфокусироваться"
+ },
+ "rolls": {
+  "@Damage[2d6[void]]": "2d6 урона пустотой",
+  "@Damage[2d6[vitality]]": "2d6 урона жизненностью",
+  "@Damage[(6d6+6)[piercing],(2d6)[persistent,poison]]": "6d6 + 6 колющего урона и 2d6 продолжительного урона ядом",
+  "@Damage[(6d6+3)[mental]]": "6d6 + 3 ментального урона",
+  "@Damage[(6d10+6)[mental]]": "6d10 + 6 ментального урона",
+  "@Damage[(6d6+6)[mental]]": "6d6 + 6 ментального урона",
+  "@Damage[(6d10+6)[slashing]]": "6d10 + 6 рубящего урона",
+  "@Damage[(6d6+6)[acid]]": "6d6 + 6 урона кислотой",
+  "@Damage[(6d6+6)[bludgeoning]]": "6d6 + 6 дробящего урона",
+  "@Damage[(6d10+6)[void]]": "6d10 + 6 урона пустотой",
+  "@Damage[(6d6+6)[void]]": "6d6 + 6 урона пустотой",
+  "@Damage[(6d10+6)[fire]]": "6d10 + 6 урона огнём",
+  "@Damage[(6d6+6)[fire]]": "6d6 + 6 урона огнём",
+  "@Damage[(6d10+6)[piercing]]": "6d10 + 6 колющего урона",
+  "@Damage[(6d10+6)[bludgeoning]]": "6d10 + 6 дробящего урона",
+  "@Damage[(6d6+6)[piercing]]": "6d6 + 6 колющего урона",
+  "@Damage[(6d8+6)[bludgeoning]]": "6d8 + 6 дробящего урона",
+  "@Damage[(6d6+3)[electricity]]": "6d6 + 3 урона электричеством",
+  "@Damage[(6d6+6)[slashing]]": "6d6 + 6 рубящего урона",
+  "@Damage[(6d8+6)[slashing]]": "6d8 + 6 рубящего урона"
+ },
+ "features": {
+  "Supreme Incarnation": {
+   "id": "1MHXjNczVZfVvDP6",
+   "pack": "pf2e.classfeatures",
+   "name": "Высшее явление",
+   "description": "<p>Вы становитесь связующим звеном между смертным и духовным, через которое ваше явление может воплотить всю свою мощь. Вы получаете слот заклинания явлений 10-го ранга. Помимо усиленных версий заклинаний явления, вы можете использовать этот слот для сотворения заклинания @UUID[Compendium.pf2e.spells-srd.Item.ckUOoqOM7Kg7VqxB]. При этом вы не становитесь <em>аватаром</em> божества; скорее, ваше первичное явление воплощается в вашем теле, превращая вас в аватара, описанного в записи вашего первичного явления.</p>"
+  },
+  "Master of Mind and Spirit": {
+   "id": "8LhwKWBxF2lgxEG5",
+   "pack": "pf2e.classfeatures",
+   "name": "Мастер разума и духа",
+   "description": "<p>Ваши явления защищают ваш разум от враждебного вторжения и ограждают вас от воздействия сущностей, стремящихся контролировать ваш разум. Ваше мастерство спасбросков Воли улучшается до мастера. Когда при спасброске Воли вы получаете успех, результат считается критическим успехом.</p>"
+  },
+  "Apparition Attunement": {
+   "id": "AHMjKkIx21AoMc9W",
+   "pack": "pf2e.classfeatures",
+   "name": "Гармонизация явлений",
+   "description": "<p>Анимисты обладают даром к сакральной магии, которая позволяет им служить проводниками или мостами для потусторонних сущностей, известных под общим названием явлений; через них эти сущности могут общаться и взаимодействовать с физическим миром в процессе называемом гармонизацией. Явления многочисленны и разнообразны: это могут быть человеческие духи, задерживающиеся на грани между превращением в фантомы или привидения, духи животных, имеющие особенно сильную связь с физическим миром, но не обладающие злобой, которая могла бы подстегнуть переход в настоящую смерть, проявления природных мест, которые со временем обрели мысль и цель, или же это могут быть совсем другие варианты. Некоторые анимисты гармонизируют на одно или несколько конкретных явлений, сопровождающих их в путешествиях, со временем устанавливая глубокие партнерские отношения, в то время как другие приспосабливаются к окружающей среде, подружившись с местными явлениями, обитающими там, куда их заносит путешествие анимиста.</p><p>Каждый день, во время ежедневных приготовлений выбирайте два явления из списка, чтобы гармонизировать с ними. Из них выберите одно, которое станет вашим первичным явлением. Гармонизирующие с вами явления дают вам знания в виде навыков Знания и репертуар дополнительных заклинаний, которые вы можете сотворять, используя колдовство явлений, а ваше первичное явление даёт вам еще больше силы в виде уникального заклинания фокусировки сосуда и, когда вы станете выше уровнем, уникальной формой аватара.</p><p>Когда вы @UUID[Compendium.pf2e.actionspf2e.Item.OSefkMgojBLqmRDh]{Фокусируетесь}, вы можете изменить какое из ваших текущих гармонизирующих явлений будет вашим первичным явлением, выбрав любое из явлений, с которыми вы гармонизировали во время ежедневных приготовлений. Все ваши явления обычно остаются гармонизирующими на вас до следующих ежедневных приготовлений, но некоторые способности анимистов могут временно рассеивать их, обычно в обмен на мощное преимущество. Если явление рассеивается, вы теряете доступ к его дарам — вы забываете его навыки, его заклинания удаляются из вашего репертуара заклинаний явлений, и вы не можете использовать его заклинание сосуда или форму аватара — пока не гармонизируете с ним снова. Когда вы рассеиваете свое первичное явление, одно из ваших оставшихся явлений становится вашим первичным явлением, выбранным вами в момент рассеивания.</p>"
+  },
+  "Animistic Practice": {
+   "id": "P3rO6yeGY7YbccRG",
+   "pack": "pf2e.classfeatures",
+   "name": "Практика анимиста",
+   "description": "<p>На 1-м уровне вы выбираете анимистическую практику, которая влияет на рост и развитие вашей силы, и получаете её первое воззвание. На 9-м уровне вы получаете второе воззвание, а на 17-м уровне — третье.</p>"
+  },
+  "Expert Protections": {
+   "id": "SgY4tejqWzTpEjfi",
+   "pack": "pf2e.classfeatures",
+   "name": "Эксперт защит",
+   "description": "<p>Духовные сущности, защищающие вас, предупреждают вас об опасности до того, как она может произойти, давая вам больше времени, чтобы среагировать и помогают нести бремя доспехов, когда это необходимо. Ваше мастерство ношения лёгких и средних доспехов, а также защиты без доспехов и спасбросков Рефлекса улучшается до эксперта.</p>"
+  },
+  "Fourth Apparition": {
+   "id": "avLo2Jl3mNWssp0W",
+   "pack": "pf2e.classfeatures",
+   "name": "Четвёртое явление",
+   "description": "<p>Вы по-настоящему любимы духами, и к вам стекаются явления из разных уголков мира. Когда вы гармонизируете с явлениями во время ежедневных приготовлений, вы выбираете четыре явления, одно из которых будет вашим первичным явлением. Количество Очков Фокусировки в вашем запасе фокусировки увеличивается на 1 (максимум 3).</p>"
+  },
+  "Third Apparition": {
+   "id": "bRAjde9LlavcOUuM",
+   "pack": "pf2e.classfeatures",
+   "name": "Третье явление",
+   "description": "<p>Вы научились давать кров большему количеству духов, получая доступ к большему количеству магии. Когда вы гармонизируете с явлениями во время ежедневных приготовлений, вы выбираете три явления, одно из которых будет вашим первичным явлением. Количество Очков Фокусировки в вашем запасе фокусировки увеличивается на 1 (максимум 3).</p>"
+  },
+  "Animist & Apparition Spellcasting": {
+   "id": "h825m7hd9qDO3369",
+   "pack": "pf2e.classfeatures",
+   "name": "Колдовство анимиста и явлений",
+   "description": "<p>Ваша роль духовного медиума, соединяющего смертную Вселенную с потусторонними мирами, позволяет вам использовать магию двумя разными способами: вы изучаете и подготавливаете заклинания из сакрального обычая самостоятельно, а также используете знания и силу своих гармонизированных явлений, получая от них слоты и репертуар заклинаний, которые вы можете сотворять спонтанно.</p><p>Независимо от того, из какого источника вы черпаете заклинания, вы являетесь заклинателем и можете сотворять заклинания, используя активность @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{Сотворить заклинание}. Как анимист, ваши заклинания могут принимать форму декламации соответствующих фрагментов легенд — историй, передаваемых из уста в уста — или же вы можете призывать близлежащих духов, чтобы исполнить древние обеты. Ваши жесты могут быть изящными танцами или конвульсиями всего тела, когда через вас проносятся поколения воспоминаний и потусторонних энергий, унаследованных от ваших духовных союзников.</p><p>Некоторые из ваших заклинаний требуют совершить атаку заклинанием или заставить вашего врага совершать бросок против вашего КС заклинаний (обычно совершая спасбросок). Так как ваш ключевой атрибут это Мудрость, то атаки заклинаний и КС заклинаний используют модификатор Мудрости.</p><p>Четко очерченное партнерство между анимистом и его явлениями означает, что вы не можете применять свои заклинания анимиста, используя слоты заклинаний явлений, или наоборот — ваши магии остаются взаимодополняющими и гармоничными, но такими же разными, как и два мира, из которых они происходят.</p><h3>Колдовство анимиста</h3><p>Как хранитель знаний, вы постоянно изучаете новые техники и заклинания. На 1-м уровне вы можете каждое утро подготавливать 1 заклинание 1-го ранга и 2 чары, из числа обычных заклинаний сакрального списка, или из числа других сакральных заклинаний, к которым вы получаете доступ и изучаете с помощью @UUID[Compendium.pf2e.actionspf2e.Item.Q5iIYCFdqJFM31GW]{Выучить заклинание}. Подготовленные заклинания остаются доступными пока вы не используете их или пока вы снова не подготовите заклинания. Количество заклинаний, которые вы можете подготовить называются слотами заклинаний.</p><p>По мере того, как вы повышаетесь в уровне как анимист, увеличивается количество заклинаний, которые вы можете подготовить каждый день, как и наивысший ранг заклинаний, которые вы можете сотворять, как показано в Таблице заклинаний Анимиста.</p><p>Вы являетесь подготавливающим заклинателем для целей определения того, как вы взаимодействуете с посохами и другими предметами или эффектами, которые различают подготавливающих и спонтанных заклинателей.</p><h3>Колдовство явлений</h3><p>Вы можете использовать гармонизирующие с вами явления как второй источник магических знаний и силы. Вы получаете дополнительные слоты спонтанных заклинаний и репертуар заклинаний от ваших явлений. На 1-м уровне вы можете сотворять вплоть до 1-го заклинания 1-го ранга и двух чар. Чтобы сотворять эти заклинания, оно должно быть в вашем репертуаре заклинаний явлений; это собрание заклинаний, полученных вами от явлений. Вы можете сотворять любое заклинание из своего репертуара явлений, используя слот заклинания явлений соответствующего ранга. Любые из этих заклинаний, которые обычно не входят в список сакральных, все равно становятся сакральными, если вы сотворяете их таким образом.</p><p>По мере повышения уровня, вы получаете дополнительные слоты для заклинаний явлений, а ваши явления дают вам заклинания более высокого ранга, как подробно описано в записи каждого явления.</p><h3>Усиление заклинаний</h3><p>Когда вы получаете слоты 2-го ранга и выше, вы можете заполнить эти слоты более сильными версиями заклинаний низкого ранга. Это повышает ранг заклинания, усиливая его в соответствии о слотом заклинания. Многие заклинания имеют особые улучшения, когда они повышаются до определенных рангов</p><p>Все ваши заклинания явлений являются коронными заклинаниями. Это означает, что если явление даёт вам заклинание, то вы можете свободно усиливать его, сотворяя его с помощью слота более высокого ранга, вплоть до максимального ранга заклинаний явления, который можете колдовать.</p><h3>Чары</h3><p>Некоторые из ваших заклинаний — чары. Чары — это особый вид заклинаний, которые не используют слоты. Вы можете сотворять чары по желанию, сколько угодно раз в день. Чары автоматически усиливаются до половины вашего уровня, округлённой в большую сторону, что обычно равняется самому высокому имеющемуся рангу слота заклинания анимиста. Например, как у анимиста 1-го уровня, ваши чары имеют 1-й ранг, а как анимист 5-го уровня, вы обладаете чарами 3-го ранга.</p><h3>Заклинания сосуда</h3><p>Ваше первичное гармонизирующее явление может использовать ваше тело в качестве проводника, позволяя вам сотворять уникальные заклинания сосуда. Заклинания сосуда — это разновидность заклинаний фокусировки. Поскольку заклинания сосуда являются проявлением конкретного явления, анимист не может сотворить или поддерживать заклинание сосуда в том же раунде, в котором он уже сотворил или поддержал его (например, анимист, сотворивший @UUID[Compendium.pf2e.spells-srd.Item.PrlR2sLWeiuTcPF2] в свой ход, не может затем сотворить или поддержать другой экземпляр <em>земляной желчи</em> в тот же ход).</p><p>Чтобы сотворить заклинание фокусировки, требуется 1 Очко Фокусировки, и вы начинаете с запасом в 1 Очко Фокусировки. Вы пополняете свой запас во время ежедневных приготовлений, и вы можете восстановить 1 Очко Фокусировки потратив 10 минут на действие @UUID[Compendium.pf2e.actionspf2e.Item.OSefkMgojBLqmRDh], чтобы пообщаться с близлежащими духами, помедитировать над решением проблемы, связанной с балансом духов и смертных или рассказать историю.</p><p>Заклинания фокусировки автоматически усиливаются до половины вашего уровня, округленного до большего целого, как чары. Они не требуют слоты заклинаний, и вы не можете сотворять их, используя слоты заклинаний. Максимальное количество Очков Фокусировки в вашем запасе равно количеству заклинаний фокусировки, которые у вас есть, хотя некоторые особенности или способности корректируют это число, оно никогда не может быть больше 3.</p>"
+  }
+ },
+ "options": {
+  "Speaker in Sibilance": {
+   "id": "2XlUg9JXtwnSbWOY",
+   "pack": "pf2e.classfeatures",
+   "name": "Говорящий с шипением",
+   "description": "<p>Будь то шипящие змеи или шепот едких паров, поднимающихся из заброшенной пещеры, Говорящий с шипением предлагает запретное знание и наслаждается муками неподготовленного ума. Эти явления часто принимают форму медуз, и каждая змея дает разные (и часто противоречивые) советы.</p><hr /><p><strong>Навыки явления:</strong> Знания гор (Mountain), Знания предсказания будущего (Fortune-Telling)</p><p><strong>Заклинания явления:</strong></p><ul><li><strong>Чары:</strong> @UUID[Compendium.pf2e.spells-srd.Item.D7ZEhTNIDWDLC2J4]</li><li><strong>1-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.6ZIKB0151LUR19Rw]</li><li><strong>2-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.CQb8HtQ1BPeZmu9h]</li><li><strong>3-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.ZYoC630tNGutgbE0]</li><li><strong>4-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.wLWMswY7aBHEFTRb]</li><li><strong>5-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.xFp4EwVcYwSG336t]</li><li><strong>6-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.znv4ECL7ZtuiagtA]</li><li><strong>7-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.O6VQC1Bs4aSYDa6R]</li><li><strong>8-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.y2cQYLr5mljDSu1G]</li><li><strong>9-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.FmNDwqMEjeTEGPrY]</li></ul><p><strong>Заклинание сосуда:</strong> @UUID[Compendium.pf2e.spells-srd.Item.h2DLv8TQV0Z83tQp]</p><p><strong>Аватар:<strong> <em>Медуза безжалостных тайн</em> Скорость 60 футов, Скорость карабканья 60 футов</p><p><strong>Ближний бой:</strong> @Glyph[Action 1] кусающие волосы (досягаемость 15 футов, @Trait[Poison]{яд}), <strong>Урон:</strong> @Damage[(6d6+6)[piercing],(2d6)[persistent,poison]]</p><p><strong>Дальний бой:</strong> @Glyph[Action 1] неприятное пророчество (дистанция 120 футов, @Trait[Mental]{ментальный}, @Trait[Versatile]{универсальный звук}), <strong>Урон:</strong> @Damage[(6d6+3)[mental]]</p>"
+  },
+  "Monarch of the Fey Courts": {
+   "id": "95maDg6AsCTLPAmS",
+   "pack": "pf2e.classfeatures",
+   "name": "Монарх фейских дворов",
+   "description": "<p>Монархи фейских дворов устраивают свои жилища вблизи мест с сильными связями с Первым Миром или в местах, где когда-то властвовали нимфы. Их привлекают анимисты, сочетающие в себе ценителей искусства и красоты природы с амбициями правителя. Монархи фейских дворов тщеславны, капризны и нелегко прощают обиды и плохие манеры.</p><hr /><p><strong>Навыки явления:</strong> Знания искусства (Art), Знания фей (Fey)</p><p><strong>Заклинания явления:</strong></p><ul><li><strong>Чары:</strong> @UUID[Compendium.pf2e.spells-srd.Item.uZK2BYzPnxUBnDjr]</li><li><strong>1-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.vLA0q0WOK2YPuJs6]</li><li><strong>2-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.Mt6ZzkVX8Q4xigFq]</li><li><strong>3-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.IihxWhRfpsBgQ5jS]</li><li><strong>4-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.qwlh6aDgi86U3Q7H]</li><li><strong>5-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.U58aQWJ47VrI36yP]</li><li><strong>6-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.OsOhx3TGIZ7AhD0P]</li><li><strong>7-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.O6VQC1Bs4aSYDa6R]</li><li><strong>8-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.Jvyy6oVIQsD34MHB]</li><li><strong>9-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.FmNDwqMEjeTEGPrY]</li></ul><p><strong>Заклинание сосуда:</strong> @UUID[Compendium.pf2e.spells-srd.Item.SAmyaiVKTDrUNjot]</p><p><strong>Аватар:</strong> <em>Королева Зимнего Двора</em> Скорость 50 футов, Скорость полёта 50 футов, Скорость плавания 50 футов</p><p><strong>Ближний бой:</strong> @Glyph[Action 1] ласка королевы (@Trait[Agile]{быстрое}, досягаемость 15 футов), <strong>Урон:</strong> @Damage[(6d10+6)[mental]]</p><p><strong>Дальний бой:</strong> @Glyph[Action 1] злоба монарха (дистанция 120 футов, @Trait[Mental]{ментальный}, @Trait[Versatile]{универсальное холод}), <strong>Урон:</strong> @Damage[(6d6+6)[mental]]</p>"
+  },
+  "Reveler in Lost Glee": {
+   "id": "9PYHXFMmbHyp4aTL",
+   "pack": "pf2e.classfeatures",
+   "name": "Упивающийся в утраченном ликовании",
+   "description": "<p>Упивающиеся в утраченном ликовании — это извращенные явления, возникающие в пустынных и заброшенных местах, где смертные когда-то находили великую радость. Им доставляет огромное удовольствие причинять вред или неудобства другим и они не любят, когда к ним присоединяются анимисты, которые не смеются над их выходками.</p><hr /><p><strong>Навыки явления:</strong> Цирковые знания (Circus), Знания предсказания будущего (Fortune-Telling)</p><p><strong>Заклинания явления:</strong></p><ul><li><strong>Чары:</strong> @UUID[Compendium.pf2e.spells-srd.Item.Qw3fnUlaUbnn7ipC]</li><li><strong>1-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.UKsIOWmMx4hSpafl]</li><li><strong>2-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.tlSE7Ly8vi1Dgddv]</li><li><strong>3-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.K2WpC3FFoHrqX9Q5]</li><li><strong>4-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.LiGbewa9pO0yjbsY]</li><li><strong>5-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.Ucf8eynbZMfUucjE]</li><li><strong>6-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.RQjSQVZRG497cJhX]</li><li><strong>7-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.8kJbiBEjMWG4VUjs]</li><li><strong>8-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.Oj1PJBMQD9vuwCv7]</li><li><strong>9-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.FEsuyf203wTNE2et]</li></ul><p><strong>Заклинание сосуда:</strong> @UUID[Compendium.pf2e.spells-srd.Item.cuKVbWWNzJj1GDpZ]</p><p><strong>Аватар:</strong> <em>Инспектор Манежа Тёмного Торжества</em> Скорость 50 футов, игнорирует сложную и очень сложную местность</p><p><strong>Ближний бой:</strong> @Glyph[Action 1] хлыст инспектора манежа (досягаемость 15 футов, @Trait[Trip]{опрокидывание}), <strong>Урон:</strong> @Damage[(6d10+6)[slashing]]</p><p><strong>Дальний бой:</strong> @Glyph[Action 1] пиршество потерянных (дистанция 120 футов, @Trait[Acid]{кислота}, @Trait[Versatile]{универсальное пустота}), <strong>Урон:</strong> @Damage[(6d6+6)[acid]]</p>"
+  },
+  "Custodian of Groves and Gardens": {
+   "id": "EyRHVD4h2eZYIsk5",
+   "pack": "pf2e.classfeatures",
+   "name": "Хранитель рощ и садов",
+   "description": "<p>Хранители рощ и садов часто присматривают за зелеными насаждениями и фермами, за которыми ухаживают любящие управляющие, а также за другими местами размышлений и восстановления, где растет зелень. Некоторые из этих явлений задерживаются в смертных мирах не потому, что сбились с пути, а потому, что считают, что уже нашли Элизиум. Другие — это культивированная духовная сущность самого места. Хранители рощ и садов мирны, спокойны и не склонны к конфликтам.</p><hr /><p><strong>Навыки явления:</strong> Фермерские знания (Farming), Знания травничества (Herbalism)</p><p><strong>Заклинания явления:</strong></p><ul><li><strong>Чары:</strong> @UUID[Compendium.pf2e.spells-srd.Item.uZK2BYzPnxUBnDjr]</li><li><strong>1-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.K9gI08enGtmih5X1]</li><li><strong>2-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.C0D2eqzTAhiKm4j9]</li><li><strong>3-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.IFuEzfmmWyNwVbhY]</li><li><strong>4-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.onjZCEHs3JJJRTD0]</li><li><strong>5-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.SwUiVavHKMWG7t5K]</li><li><strong>6-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.x5rGOmhDRDVQPrnW]</li><li><strong>7-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.HES5jvGiNZZnJycK]</li><li><strong>8-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.4MOew29Z1oCX8O28]</li><li><strong>9-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.Tc5NLaMu71vrGTJQ]</li></ul><p><strong>Заклинание сосуда:</strong> @UUID[Compendium.pf2e.spells-srd.Item.w4M6Vqvq8k6MOFvj]</p><p><strong>Аватар:</strong> <em>Мирные Тропы</em> Скорость 60 футов, игнорирует сложную и очень сложную местность</p><p><strong>Ближний бой:</strong> @Glyph[Action 1] колыбель сада (@Trait[Agile]{быстрое}, досягаемость 10 футов, @Trait[Nonlethal]{несмертельное}, @Trait[Trip]{опрокидывание}), <strong>Урон:</strong> @Damage[(6d6+6)[bludgeoning]] плюс @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.Tkd8sH4pwFIPzqTr]</p><p><strong>Дальний бой:</strong> @Glyph[Action 1] навязывание мира (дистанция 120 футов, @Trait[Nonlethal]{несмертельное}), <strong>Урон:</strong> @Damage[(6d6+6)[mental]]</p>"
+  },
+  "Impostor in Hidden Places": {
+   "id": "Gss5cYmRySgi1UxP",
+   "pack": "pf2e.classfeatures",
+   "name": "Самозванец в потаённых местах",
+   "description": "<p>Самозванцы в потаенных местах шепчутся в тихих уголках, где редко раздаются голоса смертных, хранят секреты и размышляют над непостижимыми истинами. Они часто приносят несчастье тем, кто их тревожит, хотя анимист заслуживший их доверие, обнаружит, что они становятся эффективными союзниками.</p><hr /><p><strong>Навыки явления:</strong> Знания предсказания будущего (Fortune-Telling), Знания преступного мира (Underworld)</p><p><strong>Заклинания явления:</strong></p><ul><li><strong>Чары:</strong> @UUID[Compendium.pf2e.spells-srd.Item.pwzdSlJgYqN7bs2w]</li><li><strong>1-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.6ZIKB0151LUR19Rw]</li><li><strong>2-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.XXqE1eY3w3z6xJCB]</li><li><strong>3-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.EoKBlgf6Smt8opaU]</li><li><strong>4-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.OM5NeD7a1CYNqy8S]</li><li><strong>5-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.m4Mc5XbdML92BKOE]</li><li><strong>6-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.WPXzPl7YbMEIGWfi]</li><li><strong>7-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.vPWMEyVTreMOoFnm]</li><li><strong>8-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.wfleiawxsfhpRRwf]</li><li><strong>9-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.MJx7DmjsWYzDZ3a4]</li></ul><p><strong>Заклинание сосуда:</strong> @UUID[Compendium.pf2e.spells-srd.Item.t1e3U2eluRsp2izf]</p><p><strong>Аватар:</strong> <em>Шёпот, Скрывающийся в Тенях</em> Скорость 50 футов, Скорость полёта 50 футов</p><p><strong>Ближний бой:</strong> @Glyph[Action 1] прикосновение тени (досягаемость 15 футов, @Trait[Versatile]{универсальное холод}), <strong>Урон:</strong> @Damage[(6d10+6)[void]]</p><p><strong>Дальний бой:</strong> @Glyph[Action 1] шёпот отчаяния (дистанция 120 футов, @Trait[Void]{пустота}), <strong>Урон:</strong> @Damage[(6d6+6)[void]]</p>"
+  },
+  "Steward of Stone and Fire": {
+   "id": "ILGq8LQBnwsAz2jK",
+   "pack": "pf2e.classfeatures",
+   "name": "Хранитель камня и огня",
+   "description": "<p>Хранители камня и огня обитают вблизи вулканов и глубоких мест в сердце земли, горячих источников, где вода слишком обжигающе горяча, чтобы позволить случайное наслаждение, и других мест, где барьер между огнем и землей тонок или вовсе отсутствует, хотя особенно старые скальные образования, каньоны и другие природные особенности земли также могут порождать или привлекать их. Хранители камня и огня быстро гневаются и медленно забывают.</p><hr /><p><strong>Навыки явления:</strong> Знания гор (Mountain), Знания вулканов (Volcano)</p><p><strong>Заклинания явления:</strong></p><ul><li><strong>Чары:</strong> @UUID[Compendium.pf2e.spells-srd.Item.6DfLZBl8wKIV03Iq]</li><li><strong>1-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.HokKyQl5g655xx9U]</li><li><strong>2-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.v89KwyaBd6g5rWVS]</li><li><strong>3-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.sxQZ6yqTn0czJxVd]</li><li><strong>4-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.IarZrgCeaiUqOuRu]</li><li><strong>5-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.kOa055FIrO9Smnya]</li><li><strong>6-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.znv4ECL7ZtuiagtA]</li><li><strong>7-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.O7ZEqWjwdKyo2CUv]</li><li><strong>8-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.x7SPrsRxGb2Vy2nu]</li><li><strong>9-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.jrBa9deU2ULFWvSl]</li></ul><p><strong>Заклинание сосуда:</strong> @UUID[Compendium.pf2e.spells-srd.Item.PrlR2sLWeiuTcPF2]</p><p><strong>Аватар:</strong> <em>Кровь Планеты</em> Скорость 50 футов, Скорость рытья 50 футов, игнорирует сложную и очень сложную местность</p><p><strong>Ближний бой:</strong> @Glyph[Action 1] лавина расплавленного камня (досягаемость 15 футов, @Trait[Versatile]{универсальное Д}), <strong>Урон:</strong> @Damage[(6d10+6)[fire]]</p><p><strong>Дальний бой:</strong> @Glyph[Action 1] очищающее извержение (дистанция 120 футов, @Trait[Fire]{огонь}), <strong>Урон:</strong> @Damage[(6d6+6)[fire]]</p>"
+  },
+  "Stalker in Darkened Boughs": {
+   "id": "ImJ09rEZW5WtS26L",
+   "pack": "pf2e.classfeatures",
+   "name": "Преследователь в потемневших ветвях",
+   "description": "<p>Преследователи в потемневших ветвях обитают в древних лесах и джунглях, недружелюбные к гуманоидам и тем, кто хочет контролировать или влиять на природные узоры. Эти явления тянутся к анимистам, вынашивающим жестокие мысли или порывы, но чаще всего задерживаются у анимистов, способных подавить их ненависть. Преследователи в потемневших ветвях угрюмы, импульсивны и склонны смотреть на вещи с наименее милосердной точки зрения.</p><hr /><p><strong>Навыки явления:</strong> Знания леса (Forest), Охотничьи знания (Hunting)</p><p><strong>Заклинания явления:</strong></p><ul><li><strong>Чары:</strong> @UUID[Compendium.pf2e.spells-srd.Item.MPxbKoR54gkYkqLO]</li><li><strong>1-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.EE7Q5BHIrfWNCPtT]</li><li><strong>2-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.cB17yFc9456Pyfec]</li><li><strong>3-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.KsWhliKfUs3IpW3c]</li><li><strong>4-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.VuPDHoVEPLbMfCJC]</li><li><strong>5-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.YtesyvfAIwXOqISq]</li><li><strong>6-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.JbAcSLu62TU1OgNF]</li><li><strong>7-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.bVtkBJvGLP69qVGI]</li><li><strong>8-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.8AMvNVOUEtxBCDvJ]</li><li><strong>9-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.yLJROsQtyrPIKcDx]</li></ul><p><strong>Заклинание сосуда:</strong> @UUID[Compendium.pf2e.spells-srd.Item.BhJtCTLbngvZm8EA]</p><p><strong>Аватар:</strong> <em>Зверь Ветвей</em> Скорость 70 футов, Скорость полёта 70 футов</p><p><strong>Ближний бой:</strong> @Glyph[Action 1] пожирающие челюсти (досягаемость 15 футов, @Trait[Deadly]{смертельное 3d10}), <strong>Урон:</strong> @Damage[(6d10+6)[piercing]]</p>"
+  },
+  "Vanguard of Roaring Waters": {
+   "id": "M3q0KIyuMvSgUZH7",
+   "pack": "pf2e.classfeatures",
+   "name": "Авангард ревущих вод",
+   "description": "<p>Авангарды ревущих вод встречаются там, где реки пробивают себе путь через горы, создавая страшные пороги. Их также можно встретить у заливов, где реки встречаются с морем, создавая бурные волнорезы и непредсказуемые подводные течения, у прибрежных рифов, которые отрывают днища у неосторожных кораблей и изолируют острова, или в любом другом месте, где вода становится бурной и сложной для безопасного плавания. Авангарды ревущих вод поощряют хаос и легко поддаются скуке.</p><hr /><p><strong>Навыки явления:</strong> Знания гор (Mountain), Знания рек (River)</p><p><strong>Заклинания явления:</strong></p><ul><li><strong>Чары:</strong> @UUID[Compendium.pf2e.spells-srd.Item.zhDIiQlJmrd4UDNC]</li><li><strong>1-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.jfVCuOpzC6mUrf6f]</li><li><strong>2-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.9XHmC2JgTUIQ1CCm]</li><li><strong>3-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.T4QKmtYPeCgYxVGe]</li><li><strong>4-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.Y3G6Y6EDgCY0s3fq]</li><li><strong>5-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.zfn5RqAdF63neqpP]</li><li><strong>6-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.K2bTUhucPyhXlzjw]</li><li><strong>7-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.smiVuoFMSgY2FTOO]</li><li><strong>8-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.0fjz8qc9NfkmWmJZ]</li><li><strong>9-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.yLJROsQtyrPIKcDx]</li></ul><p><strong>Заклинание сосуда:</strong> @UUID[Compendium.pf2e.spells-srd.Item.ew4ToaTU3o8ahKio]</p><p><strong>Аватар:</strong> <em>Река, Раскалывающая Мир</em> Скорость 50 футов, Скорость плавания 70 футов</p><p><strong>Ближний бой:</strong> @Glyph[Action 1] расступающиеся горы (@Trait[Water]{вода}, досягаемость 15 футов, @Trait[Versatile]{универсальное Р}), <strong>Урон:</strong> @Damage[(6d10+6)[bludgeoning]]</p><p><strong>Дальний бой:</strong> @Glyph[Action 1] падение в море (@Trait[Water]{вода}, дистанция 120 футов, @Trait[Versatile]{универсальное К}), <strong>Урон:</strong> @Damage[(6d6+6)[bludgeoning]]</p>"
+  },
+  "Lurker in Devouring Dark": {
+   "id": "NNVkvA9fmyFy68ag",
+   "pack": "pf2e.classfeatures",
+   "name": "Затаившийся в пожирающей тьме",
+   "description": "<p>Затаившиеся в пожирающей тьме чаще всего находятся вблизи старых затонувших кораблей, смертоносных айсбергов и других мест, где больше всего льда и глубоких вод. В местах, где Темный Гобелен вторгается в мир, можно найти вариант Затаившегося в пожирающей тьме, который предлагает Знания Тёмного Гобелена (Dark Tapestry) вместо Мореходных знаний (Sailing) и чьи заклинания воды и льда вместо этого наносят урон пустотой.</p><hr /><p><strong>Навыки явления:</strong> Знания океана (Ocean), Мореходные знания (Sailing)</p><p><strong>Заклинания явления:</strong></p><ul><li><strong>Чары:</strong> @UUID[Compendium.pf2e.spells-srd.Item.thAHF1zxNplLCJPO]</li><li><strong>1-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.k34hDOfIIMAxNL4a]</li><li><strong>2-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.9h9YCncqah6VNsKf]</li><li><strong>3-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.oUDNCArkQTdhllxD]</li><li><strong>4-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.rwWtpZpkNYvypknx]</li><li><strong>5-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.R5FHRv7VqyRnxg2t]</li><li><strong>6-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.R5r4vtmlvOA8hDiF]</li><li><strong>7-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.0EzLXIpPPH0LOKqt]</li><li><strong>8-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.C2GYCH3TtUFqPfdX]</li><li><strong>9-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.4WS7HrFjwNvTn8T2]</li></ul><p><strong>Заклинание сосуда:</strong> @UUID[Compendium.pf2e.spells-srd.Item.wTldMJx0vyBAehrI]</p><p><strong>Аватар:</strong> <em>Щупальца из Тьмы</em> Скорость 70 футов, Скорость плавания 70 футов</p><p><strong>Ближний бой:</strong> @Glyph[Action 1] хватающие щупальца (досягаемость 30 футов), <strong>Урон:</strong> @Damage[(6d10+6)[bludgeoning]] плюс @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.Tkd8sH4pwFIPzqTr]</p>"
+  },
+  "Seer": {
+   "id": "NRQOorKeZ310FXuk",
+   "pack": "pf2e.classfeatures",
+   "name": "Провидец",
+   "description": "<p>Вы особенно чувствительны к присутствию влияния духов и нежити. Вы можете обнаружить затаившихся духов, что даёт вам некоторую защиту от них.</p><p><strong>Воззвание зрения (1-й):</strong> Вы легко обращаете свой взор к миру духов, улавливая потребности явлений и других духовных сущностей по тому, как они перед вами предстают. Вы получаете способность анимиста @UUID[Compendium.pf2e.feats-srd.Item.0CjMvMLW6kL1TO6e]. Вы также получаете бонус состояния +1 к спасброскам и КС против эффектов @Trait[Haunt]{призраков} и способностей @Trait[Spirit]{духов} и @Trait[Incorporeal]{бестелесной} нежити.</p><p><strong>Воззвание защиты (9-й):</strong> Ваш статус посредника между планарными границами даёт вам дополнительную защиту от духовных недомоганий. Вы получаете сопротивление духу и сопротивление пустоте, равное половине вашего уровня, а ваш бонус к спасброскам и КС против эффектов @Trait[Haunt]{призраков} и способностей @Trait[Spirit]{духов} и @Trait[Incorporeal]{бестелесной} нежити увеличивается до +2.</p><p><strong>Воззвание стойкости (17-й):</strong> Вы — оплот против ужасных духов, таящихся в темноте. Ваше чувство явлений становится @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.q2chuQ4Am5puc9Cc#tochnye-chuvstva]{Точным чувством}, а бонус к спасброскам и КС против эффектов @Trait[Haunt]{призраков} и способностей @Trait[Spirit]{духов} и @Trait[Incorporeal]{бестелесной} нежити увеличивается до +3.</p>"
+  },
+  "Lamentation of Sinister Deals": {
+   "id": "QWkvHt0godCcBAxG",
+   "pack": "pf2e.classfeatures",
+   "name": "Сетование о зловещих сделках",
+   "description": "<p>Сетования о зловещих сделках до сих пор витают там, где смертные продавали свою честь, верность или даже души в погоне за сиюминутной выгодой. Хотя некоторые из этих явления обитают возле коррумпированных судов или рынков фей, наибольшая их концентрация сосредоточена в Шепчущем лесу Челии, где Аброгейл I заключил зловещую сделку с Адом. Эти явления наставляют анимиста в заключении собственных сделок, хотя он и то же явление часто питает неисправимый страх перед определённым типом контрактов, например, перед адскими договорами или сделками с недвижимостью. Некоторые сетования о зловещих сделках на самом деле могут быть проклятыми душами, чудом избежавшими Реки Душ, но знающими, что по прибытии в неё их утащат в Ад. Теоретически, анимист мог бы заслужить преданность явления, если бы смог разорвать тот договор, который изначально наложил на него это проклятие.</p><p>Сетование о зловещих сделках искушает анимиста своими собственными сделками, исполняя незначительные желания с помощью своей духовной магии, даруя кратковременные знания или силу, если анимист просто образно подпишет договор.</p><hr /><p><strong>Навыки явления:</strong> Знания письменности (Scribing), Юридические знания (Legal)</p><p><strong>Заклинания явления:</strong></p><ul><li><strong>Чары:</strong> @UUID[Compendium.pf2e.spells-srd.Item.vLzFcIaSXs7YTIqJ]</li><li><strong>1-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.Gb7SeieEvd0pL2Eh]</li><li><strong>2-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.hoR6w8BqX2F35Tdx]</li><li><strong>3-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.ZYoC630tNGutgbE0]</li><li><strong>4-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.JyxTmqjYYn63V5LY]</li><li><strong>5-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.Hnc7eGi7vyZenAIm]</li><li><strong>6-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.MMCQsh12TPaDdPbV]</li><li><strong>7-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.WG91Z5TiR6oO5FOw]</li><li><strong>8-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.4MOew29Z1oCX8O28]</li><li><strong>9-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.KPDHmmjJiw7PhTYF]</li></ul><p><strong>Заклинание сосуда:</strong> @UUID[Compendium.pf2e.spells-srd.Item.cYW9M2yE16dTTnCF]</p><p><strong>Аватар:</strong> <em>Космический нотариус</em> Скорость 30 футов, Скорость полёта 50 футов</p><p><strong>Ближний бой:</strong> @Glyph[Action 1] горящая ручка (@Trait[Agile]{быстрое}, @Trait[Reach]{досягаемость 15 футов}, @Trait[Versatile]{универсальное огонь}), <strong>Урон:</strong> @Damage[(6d6+6)[piercing]]</p><p><strong>Дальний бой:</strong> @Glyph[Action 1] взыскивающая речь (дистанция 60 футов, @Trait[Mental]{ментальный}, @Trait[Fatal]{фатальное d10}), <strong>Урон:</strong> @Damage[(6d6+6)[mental]]</p>"
+  },
+  "Echo of Lost Moments": {
+   "id": "UbOFa3BBHO8HwLJR",
+   "pack": "pf2e.classfeatures",
+   "name": "Эхо утраченных мгновений",
+   "description": "<p>Эхо утраченных мгновений — это явления, рожденные из забытых всеми воспоминаний, часто возникающие из фрагментов магии и памяти, оставленных изменяющей время магией. Они могут возникать даже в ответ на значительные временные вмешательства, очищая фрагменты времени, повреждённые безответственной магией. Эти явления притягиваются к анимистам, которые отличаются организованностью и ответственностью, и могут дать таким носителям доступ к заклинаниям, изменяющим временную линию цели или удаляющих её из текущей временной линии, открывая видения прошлых или будущих событий или даже ускоряя магические эффекты до того момента, когда они уже закончатся.</p><hr /><p><strong>Навыки явления:</strong> Знания предсказания будущего (Fortune-Telling), Знания генеалогии (Genealogy)</p><p><strong>Заклинания явления:</strong></p><ul><li><strong>Чары:</strong> @UUID[Compendium.pf2e.spells-srd.Item.0zU8CPejjQFnhZFI]</li><li><strong>1-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.rerNA6YZsdxuJYt3]</li><li><strong>2-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]</li><li><strong>3-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.B3eLlbaPxOYHcs1o]</li><li><strong>4-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.Jmxru8zMdYMRuO5n]</li><li><strong>5-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.Ucf8eynbZMfUucjE]</li><li><strong>6-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.0XP2XOxT9VSiXFDr]</li><li><strong>7-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.rsZ5c0AUyywe5yoK]</li><li><strong>8-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.Oj1PJBMQD9vuwCv7]</li><li><strong>9-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.qsNeG9KZpODSACMq]</li></ul><p><strong>Заклинание сосуда:</strong> @UUID[Compendium.pf2e.spells-srd.Item.FZMVLL7HvasjiM6D]</p><p><strong>Аватар:</strong> <em>Пожиратель Потерянного Времени</em> Скорость 30 футов, Скорость полета 50 футов</p><p><strong>Ближний бой:</strong> @Glyph[Action 1] пожирание потенциала (досягаемость 15 футов, @Trait[Void]{пустота}), <strong>Урон:</strong> @Damage[(6d10+6)[void]]</p><p><strong>Дальний бой:</strong> @Glyph[Action 1] крик потери (дистанция 120 футов, @Trait[Void]{пустота}), <strong>Урон:</strong> @Damage[(6d6+6)[void]]</p>"
+  },
+  "Liturgist": {
+   "id": "Zz7FPvmAaOpebHbu",
+   "pack": "pf2e.classfeatures",
+   "name": "Литургист",
+   "description": "<p>Вы вызываете свои явления через силу песни и танца, соединяя духовное с физическим. Эти представления могут быть созданы вами самими или следовать особым обрядам вашей религии.</p><p><strong>Воззвание песни (1-й):</strong> Вы можете обращаться к духам, чтобы они кружились и плясали вокруг вас. Вы получаете способность анимиста @UUID[Compendium.pf2e.feats-srd.Item.M8jbV0il124Ve5oV].</p><p><strong>Воззвание танца (9-й):</strong> Движение вашего тела придаёт силу вашей магии. Когда вы @UUID[Compendium.pf2e.actionspf2e.Item.21WIfSu7Xd7uKqV8]{Проскакиваете}, @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Прыгаете} или @UUID[Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB]{Шагаете}, вы также @UUID[Compendium.pf2e.actionspf2e.Item.3f5DMFu8fPiqHpRg]{Поддерживаете} заклинание явлений или заклинание сосуда.</p><p><strong>Воззвание восхваления (17-й):</strong> Ваши литургии взывают к духам даже в пылу битвы. Когда вы бросаете инициативу, вы можете использовать @UUID[Compendium.pf2e.feats-srd.Item.M8jbV0il124Ve5oV] свободным действием. Если ваше первое действие в первом ходу — сотворение чар явлений, дарованных вашим первичным явлением, вы сокращаете количество действий необходимых для его сотворения на 1 (минимум до 1 действия).</p>"
+  },
+  "Shepherd of Errant Winds": {
+   "id": "aFVxfp7uQ0ac87GN",
+   "pack": "pf2e.classfeatures",
+   "name": "Пастух блуждающих ветров",
+   "description": "<p>Часто появляясь из вихрей в следе воздушных элементалей, Пастух блуждающих ветров наслаждается движением и свободой. Они могут искать анимистов в прохладных каньонах или на борту кораблей, плывущих по пассатам, после чего привидение следует за анимистом в менее проветриваемые места. Однако Пастух блуждающих ветров не терпит безделья и создает проблемы, если его окружение кажется слишком спокойным.</p><hr /><p><strong>Навыки явления:</strong> Знания разведки (Scouting), Мореходные знания (Sailing)</p><p><strong>Заклинания явления:</strong></p><ul><li><strong>Чары:</strong> @UUID[Compendium.pf2e.spells-srd.Item.1Yoipc5jNcMehtEW]</li><li><strong>1-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.KcLVELhCUcKXxiKE]</li><li><strong>2-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.jlOAXuIOM3YxZKmn]</li><li><strong>3-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.it4ZsAi6XgvGcodc]</li><li><strong>4-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.V8wXOsoejQhe6CyG]</li><li><strong>5-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.Ek5XI0aEdZhBgm21]</li><li><strong>6-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.WPXzPl7YbMEIGWfi]</li><li><strong>7-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.kk7JKox6MdGAWmCH]</li><li><strong>8-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.wi405lBjPcbF1DeR]</li><li><strong>9-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.yLJROsQtyrPIKcDx]</li></ul><p><strong>Заклинание сосуда:</strong> @UUID[Compendium.pf2e.spells-srd.Item.x2Gf3lt64eoMocMd]</p><p><strong>Аватар:</strong> <em>Воля ветров</em> Скорость 40 футов, Скорость полёта 70 футов, игнорирует @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#mestnostь]{Сложную} и особо сложную местность</p><p><strong>Ближний бой:</strong> @Glyph[Action 1] выстрел воздухом (@Trait[Air]{воздух}, досягаемость 20 футов), <strong>Урон:</strong> @Damage[(6d8+6)[bludgeoning]]</p><p><strong>Дальний бой:</strong> @Glyph[Action 1] громовой раскат (дистанция 120 футов, @Trait[Versatile]{универсальное звук}, @Trait[Electricity]{электричество}), <strong>Урон:</strong> @Damage[(6d6+3)[electricity]]</p>"
+  },
+  "Crafter in the Vault": {
+   "id": "csrF8UOWPl1rr6st",
+   "pack": "pf2e.classfeatures",
+   "name": "Мастер хранилищ",
+   "description": "<p>Мастеров хранилищ можно найти в подземельях, кузницах и других местах, где создание и повреждение происходят одновременно. Им нравится сотрудничать с анимистами, которые хвалят их творения, но часто ревнуют, когда кто-то посягает на их опыт, включая сотворение заклинаний, которые входят в список их заклинаний явления.</p><hr /><p><strong>Навыки явления:</strong> Архитектурные знания (Architecture), Инженерные знания (Engineering)</p><p><strong>Заклинания явления:</strong></p><ul><li><strong>Чары:</strong> @UUID[Compendium.pf2e.spells-srd.Item.AUctDF2fqPZN2w4W]</li><li><strong>1-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.dINQzhqGmIsqGMUY]</li><li><strong>2-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.6Ot4N22t5tPD51BO]</li><li><strong>3-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.AMEu5zzLN7uCX645]</li><li><strong>4-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.TUj8eugNqAvB1vVR]</li><li><strong>5-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.oXeEbcUdgJGWHGEJ]</li><li><strong>6-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.CB5TlGv5ZghtMifi]</li><li><strong>7-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.dKWc83KKiXoIJkhp]</li><li><strong>8-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.89Hj5QuqvcwVXcqj]</li><li><strong>9-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.KPDHmmjJiw7PhTYF]</li></ul><p><strong>Заклинание сосуда:</strong> @UUID[Compendium.pf2e.spells-srd.Item.rzcXUF5YmJYxgxEa]</p><p><strong>Аватар:</strong> <em>Воплощённое Подземелье</em> Скорость 50 футов, либо Скорость рытья 50 футов, либо Скорость полёта 50 футов</p><p><strong>Ближний бой:</strong> @Glyph[Action 1] ловушка подземелья (досягаемость 10 футов, @Trait[Versatile]{универсальное Д или К}), <strong>Урон:</strong> @Damage[(6d6+6)[slashing]] плюс @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.Tkd8sH4pwFIPzqTr]</p><p><strong>Дальний бой:</strong> @Glyph[Action 1] смертоносные дротики (дистанция 120 футов, @Trait[Versatile]{универсальное яд}), <strong>Урон:</strong> @Damage[(6d6+6)[piercing]]</p>"
+  },
+  "Shaman": {
+   "id": "haYJQRVJ8RaA74nt",
+   "pack": "pf2e.classfeatures",
+   "name": "Шаман",
+   "description": "<p>Вы формируете тесные связи со своими явлениями, что позволяет вам наделять их редкой способностью принимать материальную форму и напрямую влиять на физический мир.</p><p><strong>Воззвание воплощения (1-й):</strong> Вы позволяете своему явлению вселиться в физическую форму. Вы получаете способность анимиста @UUID[Compendium.pf2e.feats-srd.Item.8VvRnIQI2x9bmlmQ]{Духовный фамильяр}. На 2-м уровне вы получаете способность анимиста @UUID[Compendium.pf2e.feats-srd.Item.N7dTFxpjXGn4ddq8].</p><p><strong>Воззвание роста (9-й):</strong> Ваша связь с физической формой выбранного вами явления становится сильнее. Вы получаете способность анимиста @UUID[Compendium.pf2e.feats-srd.Item.Joy1e6pdqx6fN9mH].</p><p><strong>Воззвание потусторонности (17-й):</strong> Ваше явление-фамильяр становится все более могущественным, преодолевая грань между физическим и духовным. Ваш духовный фамильяр может совершить одно действие с признаком @Trait[Concentrate]{концентрация}, чтобы стать бесплотным на 1 минуту. Он приобретает признак @Trait[Incorporeal]{бестелесный}, то есть может перемещаться сквозь физических существ, а такие существа могут перемещаться сквозь него. Он не может пытаться совершать проверки основанные на Силе (например @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]) против телесных существ, а телесные существа не могут совершать такие проверки против него. Он получает иммунитет к точному урону и сопротивление физическому урону (кроме урона от \"Ударов\" с руной свойства @UUID[Compendium.pf2e.equipment-srd.Item.JQdwHECogcTzdd8R]), равное половине вашего уровня (удвоенное против не-магического урона), но слабость к урону силой, равную половине вашего уровня. Будучи бестелесным, ваш духовный фамильяр не может перемещаться более чем на 60 футов от вас и должен поддерживать линию эффекта по отношению к вам; обычно это не позволяет ему перемещаться сквозь стены. Ваш духовный фамильяр может @UUID[Compendium.pf2e.actionspf2e.Item.AjLSHZSWQ90exdLo] этот эффект.</p>"
+  },
+  "Medium": {
+   "id": "k6c2gesVQ8QuEWGm",
+   "pack": "pf2e.classfeatures",
+   "name": "Медиум",
+   "description": "<p>Вы особенно хороши в роли проводника духовной энергии и склонны к более свободному общению с широким кругом явлений, хотя, как правило, не образуете глубокой связи с одним явлением, которая часто возникает у других анимистов.</p><p><strong>Воззвание единства (1-й):</strong> Границы между вашим телом и вашим явлением размыты. Вы получаете способность анимиста @UUID[Compendium.pf2e.feats-srd.Item.Gw8tjM91F6i3fOnR].</p><p><strong>Двойное воззвание (9-й):</strong> Вы можете установить мощные связи с несколькими явлениями. Вы можете выбрать двух из своих гармонизирующих явлений в качестве своих первичных явлений. Если у вас есть особенность класса @UUID[Compendium.pf2e.classfeatures.Item.1MHXjNczVZfVvDP6], вы сами выбираете в какой форме аватара явления вы будете проявляться каждый раз, когда сотворяете заклинание @UUID[Compendium.pf2e.spells-srd.Item.ckUOoqOM7Kg7VqxB]. Количество Очков Фокусировки в вашем запасе фокусировки равно количеству заклинаний фокусировки или количеству первичных явлений, в зависимости от того что больше (максимум 3).</p><p><strong>Воззвание синхронизации (17-й):</strong> Грань между вашими намерениями и намерениями овладевшего вами явления стирается, и вы можете лучше поддерживать друг друга в муках боя. Пока вы \"Передаете контроль\" явлению, вы получаете следующие дополнительные преимущества:</p><ul><li>Раз в раунд вы можете совершить проверку @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo] свободным действием.</li><li>Все ваши \"Удары\", наносимые оружием или безоружными атаками, наносят дополнительные 2 духовного урона.</li><li>Вы получаете сопротивление всему физическому урону, равное половине вашего уровня, но получаете слабость, духовному урону, равную вашему уровню.</li></ul>"
+  },
+  "Witness to Ancient Battles": {
+   "id": "k9P2mXRjyy5X24rH",
+   "pack": "pf2e.classfeatures",
+   "name": "Свидетель древних битв",
+   "description": "<p>Свидетели древних битв могут быть остатками солдат, не вернувшихся с последнего похода, или беспокойные души воинов, чей последний поединок остался нереализованным. Или же явления могут быть валькириями и другими существами из потустороннего мира, которых естественным образом тянет к местам смерти и сражений, или даже неупокоенными сущностями, образовавшимися на поле боя, где было столько смерти и крови, что они обрели собственную духовную сущность. Свидетели древних битв часто бывают мрачными и угрюмыми.</p><hr /><p><strong>Навыки явления:</strong> Знания полей битв (Battlegrounds), Знания геральдики (Heraldry)</p><p><strong>Заклинания явления:</strong></p><ul><li><strong>Чары:</strong> @UUID[Compendium.pf2e.spells-srd.Item.TVKNbcgTee19PXZR]</li><li><strong>1-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.Gb7SeieEvd0pL2Eh]</li><li><strong>2-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.wzctak6BxOW8xvFV]</li><li><strong>3-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.AMEu5zzLN7uCX645]</li><li><strong>4-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.8M03UxGXjYyDFAoy]</li><li><strong>5-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.hghGRzOSzEl4UXdS]</li><li><strong>6-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.0XP2XOxT9VSiXFDr]</li><li><strong>7-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.AlbpWWN87yGegoAF]</li><li><strong>8-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.qlxM7Ik3uUeUIOcv]</li><li><strong>9-й:</strong> @UUID[Compendium.pf2e.spells-srd.Item.ZqmP9gijBmK7y8Xy]</li></ul><p><strong>Заклинание сосуда:</strong> @UUID[Compendium.pf2e.spells-srd.Item.X4On99Nti8gjWywG]</p><p><strong>Аватар:</strong> <em>Генерал Бесконечной Битвы</em> Скорость 70 футов, иммунитет к состоянию @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]</p><p><strong>Ближний бой:</strong> @Glyph[Action 1] последний удар (@Trait[Agile]{быстрое}, досягаемость 15 футов, @Trait[Fatal]{фатальное d12}), <strong>Урон:</strong> @Damage[(6d8+6)[slashing]]</p>"
+  }
+ },
+ "feats": [
+  {
+   "id": "0CjMvMLW6kL1TO6e",
+   "slug": "apparition-sense",
+   "name": "Чувство явления",
+   "nameEn": "Apparition Sense",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "animist",
+    "divine"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете видеть и взаимодействовать с тем, что недоступно другим. Вы обладаете зрением явлений — @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.q2chuQ4Am5puc9Cc#netochnye-chuvstva]{Неточным чувством}, позволяющим обнаружить присутствие @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Невидимых} или @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Спрятанных} @Trait[Spirit]{духов}, @Trait[Haunt]{призраков} и @Trait[Undead]{нежити} в радиусе 30 футов от вас.</p><p>Вы можете позволить духу или нежити, неспособной к речи, говорить через вас, пока вы находитесь в непосредственном контакте с ним. В течение 10 минут вы можете служить связующим звеном между развоплощёнными душами и их бренными телами. Если вы находитесь в контакте с духом и живым телом, принадлежавшим ему при жизни, в течение всего этого времени, дух может использовать вас, чтобы вернуться в это тело. Это не позволяет вам возвращать мёртвых к жизни, но может помочь вернуть развоплощённую душу в ещё живое тело. Если тело занято другим духом или душой, то эта сущность должна преуспеть в спасброске Воли против вашего КС заклинаний или быть изгнана из тела, когда вернётся первоначальный владелец.</p>"
+  },
+  {
+   "id": "oLE64eHT9sB82lTP",
+   "slug": "channelers-stance",
+   "name": "Стойка проводника",
+   "nameEn": "Channeler's Stance",
+   "level": 1,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "animist",
+    "stance"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы встаете в стойку, позволяющую силе течь через вас. Находясь в этой стойке, каждый раз, когда вы \"Сотворяете\" или \"Поддерживаете\" заклинание явления или заклинание сосуда, наносящее энергетический урон, вы получаете бонус состояния к урону заклинания, равный рангу заклинания.</p><p>Каждый раз, когда вы \"Сотворяете\" заклинание, имеющие признак @Trait[Vitality]{жизненности} или @Trait[Void]{пустоты} и восстанавливающее ОЗ, находясь в этой стойке, цели заклинания получают бонус состояния к начальному количеству полученного исцеления, равный рангу заклинания. Это бонусное исцеление не распространяется на продолжительные эффекты исцеления (такие как быстрое исцеление или регенерация).</p>"
+  },
+  {
+   "id": "M8jbV0il124Ve5oV",
+   "slug": "circle-of-spirits",
+   "name": "Круг духов",
+   "nameEn": "Circle of Spirits",
+   "level": 1,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "animist",
+    "apparition",
+    "concentrate"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "round"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в раунд</p><hr /><p>Мыслью, словом или жестом вы обращаетесь к другому духу. Выберите другое явление, из тех, с которыми вы гармонизируете; оно становится вашим первичным явлением, заменяя текущее.</p><hr /><p><strong>Особенность:</strong> Количество Очков Фокусировки в вашем запасе фокусировки равно количеству заклинаний фокусировки или количеству явлений, с которыми вы гармонизируете, в зависимости от того что больше (максимум 3).</p>"
+  },
+  {
+   "id": "Gw8tjM91F6i3fOnR",
+   "slug": "relinquish-control",
+   "name": "Отказаться от контроля",
+   "nameEn": "Relinquish Control",
+   "level": 1,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "animist",
+    "apparition"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Начинается ваш ход.</p><hr /><p>Ваше явление берет на себя контроль и защищает вас от постороннего влияния. До начала вашего следующего хода вы получаете бонус состояния +4 к спасброскам против заклинаний и эффектов, которые дают вам состояние @Condition[Controlled]{под контролем} или пытаются повлиять на ваши действия (например @UUID[Compendium.pf2e.spells-srd.Item.vLA0q0WOK2YPuJs6], @UUID[Compendium.pf2e.spells-srd.Item.aIHY2DArKFweIrpf] или <em>\"Навязчивая мелодия\"</em> носоя). Однако единственные действия, которые вы можете предпринять — это @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo], @UUID[Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB], @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR], @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{Сотворить} заклинание явлений, \"Сотворить\" заклинание сосуда, @UUID[Compendium.pf2e.actionspf2e.Item.3f5DMFu8fPiqHpRg]{Поддержать} заклинание сосуда или использовать действие с признаком @Trait[Apparition]{явление}. Вы получаете бонус обстоятельства +2 ко всем проверкам \"Вспомнить информацию\", сделанных с помощью навыков Знаний, полученных от ваших гармонизирующих явлений.</p><hr /><p><strong>Особенность:</strong> Эта способность требует особенно сильной связи с определённым явлением. Выберите одно из своих явлений, получив эту способность, вы должны всегда выбирать его в качестве одного из явлений, с которыми вы гармонизируете, каждый день.</p>"
+  },
+  {
+   "id": "8VvRnIQI2x9bmlmQ",
+   "slug": "spirit-familiar-animist",
+   "name": "Духовный фамильяр (Анимист)",
+   "nameEn": "Spirit Familiar (Animist)",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "animist"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Когда вы гармонизируете на своих явлений во время ежедневных приготовлений, вы можете потратить небольшое количество жизненной силы, чтобы позволить одному из них физически проявиться в виде фамильяра, который получает признак @Trait[Spirit]{дух}. Если ваш фамильяр будет убит или уничтожен, вы потеряете все остальные преимущества явления, пока не возродите фамильяра во время следующих ежедневных приготовлений. Если вы рассеиваете явление, воплощённое в виде фамильяра, фамильяр уничтожается.</p>"
+  },
+  {
+   "id": "sIeuPW0j39fTZm08",
+   "slug": "conceal-spell",
+   "name": "Скрыть заклинание",
+   "nameEn": "Conceal Spell",
+   "level": 2,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "animist",
+    "concentrate",
+    "necromancer",
+    "spellshape",
+    "witch",
+    "wizard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Анимист:</strong> Вы говорите неслышным голосом духов.</p><p><strong>Ведьма:</strong> Усилием мысли вы можете упростить заговоры и жесты, необходимые для сотворения заклинания, сделав их едва заметными.</p><p><strong>Волшебник:</strong> Придавая форму магическим энергиям и изменяя параметры своих заклинаний у себя в голове лишь путем концентрации, вы можете упростить заклинания и жесты, необходимые для произнесения заклинаний, делая их едва заметными.</p><p><strong>Некромант:</strong> Придавая форму магическим энергиям и изменяя параметры своих заклинаний лишь путём концентрации, вы можете упростить заклинания и жесты, необходимые для сотворения заклинаний, делая их едва заметными.</p><hr /><p>Если вашим следующим действием будет @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{Сотворение заклинания}, то это заклинание приобретает признак @Trait[Subtle]{незаметный}, скрывающее сияющие руны, искры магии и другие проявления, которые обычно выдают ваше заклинание. Этот признак скрывает только действия и проявления заклинания, но не его эффекты, так что наблюдатель всё равно может заметить исходящий от вас луч или увидеть, как вы растворяетесь в воздухе.</p>"
+  },
+  {
+   "id": "8Y9DCalsSnXHDCeV",
+   "slug": "embodiment-of-the-balance",
+   "name": "Воплощение равновесия",
+   "nameEn": "Embodiment of the Balance",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "animist"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваше место в равновесии между силами созидания и энтропии расширяет круг заклинаний, которые вы можете извлекать из мира духов. Вы добавляете @UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs] и @UUID[Compendium.pf2e.spells-srd.Item.wdA52JJnsuQWeyqz] к вашему репертуару заклинаний, позволяя вам сотворять их как заклинания явлений.</p>"
+  },
+  {
+   "id": "N7dTFxpjXGn4ddq8",
+   "slug": "enhanced-familiar",
+   "name": "Усиленный фамильяр",
+   "nameEn": "Enhanced Familiar",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "animist",
+    "druid",
+    "magus",
+    "sorcerer",
+    "thaumaturge",
+    "witch",
+    "wizard"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Фамильяр"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Анимист:</strong> Вы способны материализовать больше сущности своего гармонизируемого явления, создавая более мощное вместилище, в которое он может вселиться и использовать для помощи вам.</p><p><strong>Ведьма, Волшебник, Чародей:</strong> Вы наполняете своего фамильяра дополнительной магической энергией.</p><p><strong>Друид:</strong> Вы наполняете своего фамильяра дополнительной природной энергией, усиливая его возможности.</p><p><strong>Магус:</strong> Вы наполняете своего фамильяра дополнительной магической энергией.</p><p><strong>Тауматург:</strong> Применяя лучшие из многочисленных магических обычаев, вы нашли более эффективный способ хранения энергии для вашего фамильяра.</p><hr /><p>Каждый день вы можете выбирать суммарно 4 способности фамильяра или хозяина вместо 2.</p><hr /><p><strong>Особенность:</strong> Добавьте к их числу бонусные способности фамильяра, которые вы получаете как ведьма. Если ваша арканная диссертация — @UUID[Compendium.pf2e.classfeatures.Item.SNZ46g3u7U6x0XJj], то количество изначальных способностей вашего фамильяра до добавления любых дополнительных способностей от диссертации равняется 4.</p>"
+  },
+  {
+   "id": "qcILhNRHqIbW3xRN",
+   "slug": "grasping-spirits-spell",
+   "name": "Хватающих духов заклинание",
+   "nameEn": "Grasping Spirits Spell",
+   "level": 2,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "animist",
+    "apparition",
+    "concentrate",
+    "spellshape"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "PT10M"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в 10 минут</p><hr /><p>Получая сущность от вашей магии, ваши явления увеличивают дистанцию заклинания, затем подтягивая врагов ближе. Если вашим следующим действием будет \"Сотворение заклинания\" с дистанцией и нацеленной на одно существо, увеличьте дистанцию на 30 футов. Как обычно при увеличении дистанций заклинания, если оно имеет дистанцию касания, то вы увеличиваете его дистанцию до 30 футов. В дополнение к обычным эффектам заклинания, ваши явления ненадолго принимают полу-физическую форму и пытаются подтащить цель к вам. Цель должна совершить спасбросок Стойкости против вашего КС заклинаний; при провале её подтягивает вплоть до 30 футов прямо к вам.</p>"
+  },
+  {
+   "id": "ZH4gpcvVTAD157fn",
+   "slug": "spiritual-expansion-spell",
+   "name": "Духовное расширенное заклинание",
+   "nameEn": "Spiritual Expansion Spell",
+   "level": 2,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "animist",
+    "apparition",
+    "concentrate",
+    "spellshape"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваши явления проявляются, чтобы расширить энергию вашего заклинания. Если вашим следующим действием будет \"Сотворение заклинания\", имеющее область взрыва, конуса или линии и не имеющее продолжительности, увеличьте область действия заклинания. Добавьте 5 футов к взрыву, чья область обычно не менее 10 футов (взрывы с меньшей областью не меняются). Добавьте 5 футов к длине конуса или линии, чья длина обычно 15 футов или менее, и добавьте 10 футов к длине большего конуса или линии.</p><p>Вы также можете использовать эту способность, чтобы увеличить область эманации с продолжительностью на 5 футов, посвятив свое первичное явление поддержанию формы заклинания; пока явление посвящает себя заклинанию, вы не сможете использовать заклинания сосуда, навыки явления или форму @UUID[Compendium.pf2e.spells-srd.Item.ckUOoqOM7Kg7VqxB]{Аватара} в течение всей продолжительности модифицированного заклинания.</p>"
+  },
+  {
+   "id": "yxqNBGvFkwi3pLVD",
+   "slug": "apparitions-enhancement",
+   "name": "Усиление явлением",
+   "nameEn": "Apparition's Enhancement",
+   "level": 4,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "animist",
+    "apparition",
+    "divine",
+    "spirit"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "turn"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в раунд</p><p><strong>Требования:</strong> Вашим последним действием было сотворение заклинания не-чар.</p><hr /><p>Духовная сила окутывает ваше оружие или безоружную атаку. До конца вашего хода одно имеющееся у вас оружие или безоружная атака наносят дополнительные 1d6 духовного урона и приобретает признак @Trait[Divine]{сакральное}, если у него его еще не было.</p>"
+  },
+  {
+   "id": "vgR68JyGFRCcTSew",
+   "slug": "channeled-protection",
+   "name": "Защита проводника",
+   "nameEn": "Channeled Protection",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "animist",
+    "apparition",
+    "aura"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Стойка проводника"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы в \"Стойке проводника\" и вашим последним действием было \"Сотворение заклинания\" с помощью слота заклинаний.</p><hr /><p>Ваше явление использует избыток энергии, чтобы защитить вас. Вы и все находящиеся в соседних квадратах союзники получаете бонус состояния +1 к КБ и спасброскам Рефлекса до начала вашего следующего хода. Если заклинание было не ниже 7-го ранга, бонус состояния увеличивается до +2.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.UookwOq46zEokGOM]</p>"
+  },
+  {
+   "id": "zKUtZxlQw5jWnX9z",
+   "slug": "walk-the-wilds",
+   "name": "Бродящий среди дикой природы",
+   "nameEn": "Walk the Wilds",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "animist"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы знаете пути птиц и зверей, и получили право носить их формы. Вы добавляете @UUID[Compendium.pf2e.spells-srd.Item.wp09USMB3GIW1qbp] в ваш репертуар заклинаний, позволяя вам сотворять его как заклинание явлений.</p><hr /><p><strong>Особенность:</strong> Если вы сотворяете заклинание фокусировки @UUID[Compendium.pf2e.spells-srd.Item.BhJtCTLbngvZm8EA], чтобы превратиться в форму, дарованную <em>животной формой</em>, вы можете \"Поддерживать\" её вплоть до 5 минут вместо обычной продолжительности.</p>"
+  },
+  {
+   "id": "wEMZv0MIBktiwgxH",
+   "slug": "apparition-stabilization",
+   "name": "Явление стабилизации",
+   "nameEn": "Apparition Stabilization",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "animist",
+    "apparition",
+    "wandering"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Гармонизирующие с вами явления гарантирует, что даже если вас отвлекут или прервут, ваша магия не пропадет. Если реакция прервет ваше действие колдовства, совершите @Check[flat|dc:15|showDC:all]{Чистую проверку}. Если вы преуспеете, ваше действие не будет прервано. Когда вы получаете особенность класса \"Третье явление\", этот КС снижается до @Check[flat|dc:13|showDC:none]{КС 13}, а когда получаете \"Четвертое явление\", этот КС снижается до @Check[flat|dc:10|showDC:none]{КС 10}.</p>"
+  },
+  {
+   "id": "kRERboV7vHN6EiTt",
+   "slug": "blazing-spirit",
+   "name": "Пылающий дух",
+   "nameEn": "Blazing Spirit",
+   "level": 6,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "animist",
+    "apparition",
+    "divine",
+    "fire",
+    "wandering"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "PT10M"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в 10 минут</p><p><strong>Триггер:</strong> Существо наносит вам урон атакой ближнего боя.</p><p><strong>Требования:</strong> Гармонизирующее с вами явление дает вам Знания полей битв (Battlegrounds) или Знания вулканов (Volcano) в качестве навыка явления.</p><hr /><p>Ваше явление даёт вам огненную защиту. Вы получаете сопротивление, равное вашему уровню, против спровоцировавшего урона, а спровоцировавшее существо получает @Damage[(ternary(gte(@actor.level,18),3,ternary(gte(@actor.level,12),2,1)))d6[fire],(ternary(gte(@actor.level,18),3,ternary(gte(@actor.level,12),2,1)))[persistent,fire]]. Этот урон увеличивается до 2d6 урона огнём и 2 продолжительного урона огнём на 12-м уровне и до 3d6 урона огнём и 3 продолжительного урона огнём на 18-м уровне.</p>"
+  },
+  {
+   "id": "ii7aCMN4WPQo3N3l",
+   "slug": "grudge-strike",
+   "name": "Удар обиды",
+   "nameEn": "Grudge Strike",
+   "level": 6,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "animist",
+    "apparition",
+    "divine",
+    "wandering"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Гармонизирующее с вами явление дает вам Знания геральдики (Heraldry) или Знания преступного мира (Underworld) в качестве навыка явления.</p><hr /><p>Вы используете духовную силу злобных обид. Совершите \"Удар\" ближнего боя по существу в досягаемости. Вы получаете бонус обстоятельства +2 к броскам атаки и наносите цели дополнительные @Damage[2d6[void]]; если цель @Trait[Undead]{нежить} или обладает исцелением пустотой, вместо этого \"Удар\" наносит дополнительные @Damage[2d6[vitality]]. Эта способность получает признак @Trait[Vitality]{жизненность} если наносит урон жизненностью или признак @Trait[Void]{пустота} если наносит урон пустотой.</p>"
+  },
+  {
+   "id": "laAcB3bauWQxxdAo",
+   "slug": "mediums-awareness",
+   "name": "Осознание медиума",
+   "nameEn": "Medium's Awareness",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "animist",
+    "apparition",
+    "divine",
+    "wandering"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваши явления присматривают за вами. Вы получаете бонус состояния +2 к проверкам Восприятия, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Искать} и при использовании Восприятия для броска инициативы. На 12-м уровне бонус состояния увеличиваются до +3, а на 20-м уровне до +4.</p>"
+  },
+  {
+   "id": "F6TIEmYYJGmVhMXl",
+   "slug": "roaring-heart",
+   "name": "Ревущее сердце",
+   "nameEn": "Roaring Heart",
+   "level": 6,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "animist",
+    "apparition",
+    "divine",
+    "wandering"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Ваше гармонизирующее явление даёт вам Знания гор (Mountain) в качестве навыка явления.</p><hr /><p>Вы неумолимо движетесь вперед. Дважды совершите @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Перемещение}. В любой момент этого движения вы можете [[/act shove]]{Толкнуть} вплоть до двух существ, оказавшихся в соседних квадратах с вами. Когда вы заканчиваете движение, буйные духи, с которыми вы гармонизируете, вознаграждают вас за то, что вы действовали с должной яростью: вы и каждый союзник в @Template[type:emanation|distance:30]{30-футовой эманации} получаете временные ОЗ, равные половине вашего уровня, если вы успешно \"Толкнули\" хотя бы одного врага, или равные вашему уровню, если вы успешно \"Толкнули\" обоих. Эти временные ОЗ действуют до начала вашего следующего хода.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.K2hqRFjGMX0GCIUi]</p>"
+  },
+  {
+   "id": "fMnF8K1o0ow217GP",
+   "slug": "apparitions-reflection",
+   "name": "Явление отражения",
+   "nameEn": "Apparition's Reflection",
+   "level": 8,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "animist",
+    "apparition",
+    "spellshape"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "PT1H"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в час</p><hr /><p>Ваше явление наполняет ваше тело дополнительной силой. Вы восстанавливаете один израсходованный слот заклинаний явлений, который как минимум на 2 ранга ниже вашего слота заклинаний высшего ранга, и требует 1, 2 или 3 действия для сотворения. После этого вы немедленно \"Сотворяете\" заклинание явления из этого слота. Количество действий необходимых для <em>\"Отблеска явления\"</em> равно количеству действий заклинания для \"Сотворения\". Однако сохранять контроль после такого всплеска очень сложно; после \"Сотворения заклинания\" вы остаетесь в @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Замешательстве} до конца своего следующего хода.</p>"
+  },
+  {
+   "id": "wLOt3Ejz3fLLRIqH",
+   "slug": "instinctive-maneuvers",
+   "name": "Инстинктивные манёвры",
+   "nameEn": "Instinctive Maneuvers",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "animist",
+    "apparition"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Отказаться от контроля"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Когда вы позволяете явлению контролировать ваше тело, он может выплеснуть свою ярость на ваших врагов. Когда вы @UUID[Compendium.pf2e.feats-srd.Item.Gw8tjM91F6i3fOnR]{Отказываетесь от контроля}, вы добавляете к списку действий, которые можете совершить: @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD], @UUID[Compendium.pf2e.actionspf2e.Item.lOE4yjUnETTdaf2T], @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731] и @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]. Вы получаете бонус состояния +2 к проверкам Атлетики на совершение этих действий.</p>"
+  },
+  {
+   "id": "CmGe2c5fecj837P9",
+   "slug": "spirit-walk",
+   "name": "Духовная прогулка",
+   "nameEn": "Spirit Walk",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "animist",
+    "apparition",
+    "aura",
+    "exploration"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Чувство явления"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваши союзные явления оберегают вас от хищничества своих более беспокойных собратьев. Вы и союзники в @Template[type:emanation|distance:30]{30-футовой эманации} получаете бонус состояния +2 к проверкам @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Вспомнить информацию} о @Trait[Spirit]{духах}, @Trait[Haunt]{призраках} и @Trait[Undead]{нежити}. Пока вы занимаетесь активностью @UUID[Compendium.pf2e.actionspf2e.Item.TiNDYUGlMmxzxBYU]{Поиска} или @UUID[Compendium.pf2e.actionspf2e.Item.Yb0C1uLzeHrVLl7a]{Обнаружения магии} в режиме исследования, этот бонус также применяется к КБ и спасброскам против реакций, которые любой из вас вызывает у призраков и духов. Во время первого хода столкновения, вы и ваши союзники в ауре получаете сопротивление равное половине вашего уровня против урона наносимого призраками или духами.</p>"
+  },
+  {
+   "id": "LoK6iI2f8ziSxFaU",
+   "slug": "wind-seeker",
+   "name": "Искатель ветра",
+   "nameEn": "Wind Seeker",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "animist"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Бродящий среди дикой природы"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Крылья освобождают вас от оков земли. Вы добавляете @UUID[Compendium.pf2e.spells-srd.Item.NzXpEzcZAjuDTZjK] к своему репертуару заклинаний, позволяя вам сотворять его как заклинание явлений. Когда вы используете <em>воздушную форму</em> чтобы получить форму, дающую вам определенный модификатор Акробатики, вы получаете бонус состояния +1 к проверкам Акробатики.</p><hr /><p><strong>Особенность:</strong> Если вы гармонизируете с Преследователем в потемневших ветвях, добавьте формы летучей мыши и птицы от <em>воздушной формы</em> в списки форм @UUID[Compendium.pf2e.spells-srd.Item.BhJtCTLbngvZm8EA].</p>"
+  },
+  {
+   "id": "yvEzj1dnBEggKuST",
+   "slug": "apparitions-quickening",
+   "name": "Явление ускорения",
+   "nameEn": "Apparition's Quickening",
+   "level": 10,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "animist",
+    "apparition",
+    "concentrate",
+    "spellshape"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "round"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в раунд</p><p><strong>Требования:</strong> Вы гармонизируете минимум с 2 явлениями.</p><hr /><p>Если следующим вашим действием будет \"Сотворение\" чар или заклинания, чей ранг минимум на 2 ранга ниже, чем имеющийся у вас слот заклинания высшего ранга, вы можете взять силу у одного гармонизирующего с вами явления, чтобы уменьшить количество действий для его сотворения на 1 (минимум 1 действие). Выбранное явление рассеивается до тех пор, пока вы не сможете снова гармонизировать с ним во время следующих ежедневных приготовлений, но вы не можете рассеивать явление таким образом, если после этого вы больше не будете гармонизировать ни с одним явлением.</p><hr /><p><strong>Особенность:</strong> Эту способность можно применить только к чарам или заклинаниям класса, в котором вы получили эту способность.</p>"
+  },
+  {
+   "id": "ekPCBxVAOugxpvUY",
+   "slug": "fly-on-shadowed-wings",
+   "name": "Полет на теневых крыльях",
+   "nameEn": "Fly on Shadowed Wings",
+   "level": 10,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "animist",
+    "apparition"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "PT1H"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в час</p><hr /><p>Ваше явление обнимает вас, питаясь вашей магией и превращаясь в пару защитных крыльев. Выберите одно из гармонизирующих с вами явлений; на 10 минут вы получаете Скорость полёта, равную вашей наземной Скорости, и сопротивление против точного урона равное вашему уровню, но выбранное явление рассеивается на время, автоматически гармонизируя с вами спустя 10 минут.</p>"
+  },
+  {
+   "id": "OnlmhRfHvtwgY2Z4",
+   "slug": "incredible-familiar-animist",
+   "name": "Невероятный фамильяр (Анимист)",
+   "nameEn": "Incredible Familiar (Animist)",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "animist"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Усиленный фамильяр"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваша связь с явлением и ваше мастерство духовной магии достигают нового порога, позволяющего вам направлять еще больше силы в физическую форму, которую вы позволяете принять в качестве вашего фамильяра. Каждый день вы можете выбирать суммарно 6 способностей фамильяра или хозяина вместо 4.</p>"
+  },
+  {
+   "id": "lGB1C4r2EtqDY9oy",
+   "slug": "apparition-cloud",
+   "name": "Явление облака",
+   "nameEn": "Apparition Cloud",
+   "level": 12,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "animist",
+    "misfortune",
+    "wandering"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Духовный фамильяр"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы становитесь целью атаки.</p><p><strong>Требования:</strong> Ваш фамильяр находится в соседнем квадрате с вами или в вашем пространстве.</p><hr /><p>Одним лишь усилием мысли вы превращаете своего фамильяра в тысячку осколков духовной магии, защищая его и себя от физического вреда и затрудняя приближение к вам врагов. Вы @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Скрыты} от спровоцировавшей атаки. До начала вашего следующего хода ваш фамильяр не может быть целью атаки, а враги рассматривают все пространство рядом с вами как @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#mestnostь]{Сложную местность}.</p>"
+  },
+  {
+   "id": "nBsd828H7AnVRV6r",
+   "slug": "shadows-within-shadows",
+   "name": "Тени в тенях",
+   "nameEn": "Shadows Within Shadows",
+   "level": 12,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "animist",
+    "apparition",
+    "divine",
+    "misfortune",
+    "wandering"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы будете обнаружены врагом, который \"Ищет\" вас, или враг преуспеет в проверке противодействия заклинанию, делающему вас @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Спрятанным}, @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Скрытым} или @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Необнаруженным}.</p><p><strong>Требования:</strong> Гармонизирующее с вами явление дает вам Охотничьи знания (Hunting) или Знания преступного мира (Undeworld) в качестве навыка явления.</p><hr /><p>Ваше явление обладает скрытной и неуловимой природой, которая может влиять на вашу духовную энергию и сливаться с ней, образуя вокруг вас защитную и почти непроницаемую пелену необнаружения. Враг должен перебросить спровоцировавшую проверку и использовать меньший результат.</p>"
+  },
+  {
+   "id": "EWMHFtF9pAsRsJwX",
+   "slug": "whispers-of-warning",
+   "name": "Шепот предупреждения",
+   "nameEn": "Whispers of Warning",
+   "level": 12,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "animist",
+    "apparition",
+    "divine",
+    "misfortune",
+    "wandering"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "PT10M"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в 10 минут</p><p><strong>Триггер:</strong> По вам попадут, но не критически попадут, атакой.</p><hr /><p>Защищающие вас явления предупреждают вас о готовящейся атаке. Атакующий должен перебросить спровоцироваший бросок атаки и принять меньший результат.</p>"
+  },
+  {
+   "id": "Rp8h8cmFIsfDlw7q",
+   "slug": "banish-falsehoods-of-flesh",
+   "name": "Изгнание ложной плоти",
+   "nameEn": "Banish Falsehoods of Flesh",
+   "level": 14,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "animist",
+    "concentrate",
+    "divine"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваша способность манипулировать сверхъестественной энергией позволяет вам использовать сакральную магию непосредственно против замаксированного врага, чтобы раскрыть его истинную сущность или очистить союзника от нежелательной трансформации. Совершите проверку @Check[religion]{Религии}, чтобы противодействовать эффекту @Trait[Polymorph]{полиморфа}, воздействующему на существо в радиусе 30 футов от вас, о котором вы знаете. После этого цель получает временный иммунитет к \"Изгнанию ложной плоти\" на 1 день.</p>"
+  },
+  {
+   "id": "RFW7nDSqT1iupYDo",
+   "slug": "cardinal-guardians",
+   "name": "Гвардейцы кардинала",
+   "nameEn": "Cardinal Guardians",
+   "level": 14,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "animist"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы концентрируете свою сакральную магию, чтобы ваши явления действовали согласованно, используя магию одного из них, чтобы ослабить врага против силы следующего. Каждый раз, когда вы преуспеваете в атаке заклинанием явлений или сосуда, либо когда существо проваливает спасбросок против такого заклинания, вы получаете бонус состояния +2 к модификатору атаки заклинанием против этого существа с помощью заклинаний, дарованных вам любым из других явлений, а оно получает штраф состояния −2 к спасброскам против таких заклинаний. Эти преимущества действуют до конца вашего следующего хода.</p>"
+  },
+  {
+   "id": "2LjTxYTlRL7RwhOS",
+   "slug": "forests-heart",
+   "name": "Сердце леса",
+   "nameEn": "Forest's Heart",
+   "level": 16,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "animist",
+    "apparition",
+    "divine",
+    "stance",
+    "wandering"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Гармонизирующее с вами явление дает вам Знания лесов (Forest) или Знания травничества (Herbalism) в качестве навыка явления.</p><hr /><p>Вы встаете в стойку, позволяющую вашим явлениям направляют духовную энергию вниз через вас, чтобы вселиться в корни, управлять лианами и приказывать растительной жизни из земли, на которой вы стоите, сражаться от вашего имени. Вы взываете к корням, лианам или другим растениям произрастающим в этом регионе, и можете использовать их для безоружных атак. Они наносят 4d8 дробящего урона, относятся к группе \"драка\" и имеют признаки @Trait[Finesse]{точное}, @Trait[Grapple]{захват} и досягаемость 30 футов. Эти безоружные атаки не получают дополнительного урона от разящих рун, но могут получить бонус к атаке и руны свойств от @UUID[Compendium.pf2e.equipment-srd.Item.FNDq4NFSN0g2HKWO]{Повязок могучих ударов} носимых вами.</p>"
+  },
+  {
+   "id": "dzPwwXHW5NzYGG5h",
+   "slug": "jesters-gambol",
+   "name": "Шутовская забава",
+   "nameEn": "Jester's Gambol",
+   "level": 16,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "animist",
+    "apparition",
+    "divine",
+    "stance",
+    "wandering"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Гармонизирующее с вами явление дает вам Цирковые знания (Circus) или Знания фей (Fey) в качестве навыка явления.</p><hr /><p>Вы принимаете стойку, делающую ваши движения беззаботными и возвышенно непредсказуемыми, позволяя вам с легкостью преодолевать препятствия и противостоять атакам и назойливости природных угроз. Вы игнорируете сложную местность и получаете сопротивление равное половине вашего уровня против урона наносимого @Trait[Animal]{животными}, @Trait[Beast]{чудовищами}, @Trait[Fey]{феями}, @Trait[Fungus]{грибами} и @Trait[Plant]{растениями}.</p>"
+  },
+  {
+   "id": "VO2uOVrjIr7ZAjkX",
+   "slug": "monstrous-inclinations",
+   "name": "Чудовищные наклонности",
+   "nameEn": "Monstrous Inclinations",
+   "level": 16,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "animist",
+    "apparition",
+    "wandering"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Гармонизирующее с вами явление дает вам Знания лесов (Forest) или Знания океанов (Ocean) в качестве навыка явления.</p><hr /><p>Ваше явление разделяет с вами чудовищную природу тех существ, что обитают в морских глубинах или древних чащобах. Вы добавляете @UUID[Compendium.pf2e.spells-srd.Item.8AMvNVOUEtxBCDvJ] в свой репертуар заклинаний, что позволяет вам сотворять его как заклинание явлений.</p><hr /><p><strong>Особенность:</strong> Если вы гармонизируете с Преследователем в потемневших ветвях, добавьте форму феникса из <em>чудовищной формы</em> к доступным вариантам формы @UUID[Compendium.pf2e.spells-srd.Item.BhJtCTLbngvZm8EA], когда вы сотворяете это заклинание усиленное до 8-го ранга.</p><p>Если вы гармонизируете с Затаившимся в пожирающей темноте, добавьте формы пещерного червя и морского змея в качестве эффекта @Trait[Polymorph]{полиморфа}, когда вы сотворяете @UUID[Compendium.pf2e.spells-srd.Item.wTldMJx0vyBAehrI] усиленное до 8-го ранга.</p>"
+  },
+  {
+   "id": "bTfz7ZkPQcGpJ8FZ",
+   "slug": "spiritual-spellshape-stance",
+   "name": "Стойка духовного формирования заклинаний",
+   "nameEn": "Spiritual Spellshape Stance",
+   "level": 16,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "animist",
+    "apparition",
+    "divine",
+    "stance",
+    "wandering"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы вливаете избыточную магическую силу в свое явление, позволяя ему отрастить бесплотные конечности, которые он может использовать для формирования и фокусировки заклинаний. Раз в ход, находясь в этой стойке, вы можете использовать способность @Trait[Spellshape]{формы заклинаний}, которая обычно требует одного действие, свободным действием, но только для воздействия на заклинание, наносящее духовный урон, урон жизненностью или урон пустотой. Это не позволяет вам избежать или обойти другие ограничения, обычно связанные со способностью @Trait[Spellshape]{формы заклинаний}.</p>"
+  },
+  {
+   "id": "rHOBdIFvsLWoZFbS",
+   "slug": "cycle-of-souls",
+   "name": "Цикл душ",
+   "nameEn": "Cycle of Souls",
+   "level": 18,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "animist",
+    "apparition"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Практика литургиста, минимум 1 стойка анимиста"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Ваш ход начинается.</p><hr /><p>Ваши духовные союзники направляют ваши движения, позволяя вам подготовиться к предстоящим испытаниям со скоростью, превышающей скорость мысли. Вы \"Шагаете\", затем встаете в известную вам стойку анимиста.</p>"
+  },
+  {
+   "id": "T4Xm8vYtnGMOM0Cw",
+   "slug": "echoing-channel",
+   "name": "Перекликающаяся энергия",
+   "nameEn": "Echoing Channel",
+   "level": 18,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "animist",
+    "cleric",
+    "concentrate",
+    "spellshape"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Воплощение равновесия или Жрец"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Анимист:</strong> Когда вы проводите энергии жизни и смерти, ваше явление поглощает и усиливает духовную энергию, перенося её на ближайшего союзника.</p><p><strong>Жрец:</strong> Когда вы выпускаете энергию пустоты или жизненности, вы также создаёте небольшой карман этой энергии.</p><hr /><p>Если вашим следующим действием будет сотворение @UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs] или @UUID[Compendium.pf2e.spells-srd.Item.wdA52JJnsuQWeyqz], тратя 2 действия (@Glyph[Action 2]), чтобы исцелить или нанести урон 1 существу, выберите 1 дополнительное существо в радиусе дистанции заклинания. Это существо становится целью такого же заклинания, но версией за 1 действие (@Glyph[Action 1]). Это заклинание такого же ранга, как и заклинание <em>исцеления</em> или <em>нанесения ран</em> за 2 действия, и не тратит другой слот заклинания.</p>"
+  },
+  {
+   "id": "ONUvHtEccDmNEcVu",
+   "slug": "spirits-sacrifice",
+   "name": "Духовная жертва",
+   "nameEn": "Spirit's Sacrifice",
+   "level": 18,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "animist",
+    "apparition"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы можете умереть.</p><hr /><p>Гармонизирующее с вами явление собирает всю энергию, на которую способно, через вашу общую связь и использует её, чтобы рассеяться, направляя энергию обратно в вас, спасая вашу жизнь. Вы можете использовать \"Духовную жертву\" даже находясь @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf] или будучи не в состоянии действовать. Выберите одно явление, гармонизирующее с вами; вы не умираете, ваше состояние @UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2] снижается до 1, елси оно было выше, и вы восстанавливаете количество @Damage[(2*@actor.level)[healing]]{ОЗ}, равное вашему двухкратному уровню. Выбранное явление рассеивается, пока вы не сможете снова гармонизировать с ним во время следующих ежедневных приготовлений.</p>"
+  },
+  {
+   "id": "7VTVnJFV6btUiG3b",
+   "slug": "eternal-guide",
+   "name": "Вечный проводник",
+   "nameEn": "Eternal Guide",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "animist",
+    "apparition"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "P1W"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в неделю</p><hr /><p>Гармонизирующие с вами явления понимают, что у вас есть важная работа и не позволяют вам уйти из жизни, собирая вашу сущность, чтобы перенести вашу душу обратно в общину, которую вы называете домом. Выберите одно поселение с населением не менее 100 человек. Когда вы умираете и не возвращаетесь к жизни в течение 24 часов другими способами, если поселение все еще существует и на вашу душу нет других претензий (например контракта с дьяволом), и ничто не задерживает вашу душу (например, вы были убиты критическим \"Ударом\" вильдервана), гармонизирующие с вами явления магическим образом переносят вашу душу, останки и все предметы, которые вы носили или носите в момент смерти (если они не были возвращены другим образом), обратно в выбранное поселение, где вы возрождаетесь. Природа этого возрождения у разных анимистов разная: одни магически восстанавливаются и оживляют свои физические формы, чтобы вернуться к жизни в своих прежних телах, а другие передают свои знания и силу новому наследнику, который фактически занимает их место в великой истории сущего. Возвращаясь таким образом в свою изначальную физическую форму, вы возвращаетесь в свой физический расцвет, восстанавливая здоровье и бодрость. Это делает вас невосприимчивым к смерти от старости до тех пор, пока вы не будете убиты в результате насилия менее чем за неделю до того, как вы бы умерли от старости.</p><p>Независимо от того, каким было ваше перерождение, вы или ваш наследник полностью восстанавливаете свой уровень, опыт и снаряжение через неделю после смерти. Если вы выбрали наследника, и его родословная отличается от вашей, ваши атрибуты не меняются, но вы можете свободно переобучить свои способности родословной и любые другие способности, которые полагаются на них в качестве предварительных условий, в качестве части вашего возрождения.</p><p>Количество перерождений не ограничено, но если вы умрете раньше, чем пройдет неделя с момента последнего перерождения, ни вы, ни ваши явления не восстановят достаточно энергии, чтобы пройти этот процесс снова и ваша душа перейдет к посмертию, которое она заслужила.</p>"
+  },
+  {
+   "id": "1Yo3FD5HKJpGbQFD",
+   "slug": "true-channel-spell",
+   "name": "Заклинание истинного проводника",
+   "nameEn": "True Channel Spell",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "animist"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы — настоящий проводник духовной силы, способный высвободить величайшие заклинания. Вы получаете один слот 10-го ранга и можете подготовить заклинание в этом слоте, используя заклинания анимиста. Вы не можете использовать слоты 10-го ранга со способностями, которые дают вам больше слотов заклинаний или позволяют творить заклинания, не расходуя ваши слоты заклинаний.</p>"
+  }
+ ]
+}

@@ -67,6 +67,11 @@
       "Kinetic Legend": "Кинетик-легенда"
     }
   },
+  "docFoundry": {
+    "feats": {
+      "Voice of the Elements": "Voice of Elements"
+    }
+  },
   "themes": [
     "theme-kinesis",
     "theme-air",

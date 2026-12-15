@@ -60,6 +60,11 @@
       "Master Detective": "Мастер-детектив"
     }
   },
+  "docFoundry": {
+    "feats": {
+      "Certain Strategem": "Certain Stratagem"
+    }
+  },
   "themes": [
     "theme-stratagem",
     "theme-case",

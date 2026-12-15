@@ -1,0 +1,1043 @@
+{
+ "source": "https://roll34.bayracraft.co.in",
+ "system": "8.7.2",
+ "babele": "2.9.1",
+ "pack": "pf2e.feats-srd",
+ "className": "thaumaturge",
+ "fetchedAt": "2026-12-15T17:45:54.698Z",
+ "traitNames": {
+  "esoterica": "Esoterica",
+  "fortune": "Fortune",
+  "manipulate": "Manipulate",
+  "occult": "Occult",
+  "thaumaturge": "Thaumaturge",
+  "bard": "Bard",
+  "magical": "Magical",
+  "arcane": "Arcane",
+  "primal": "Primal",
+  "teleportation": "Teleportation",
+  "witch": "Witch",
+  "animist": "Animist",
+  "druid": "Druid",
+  "magus": "Magus",
+  "sorcerer": "Sorcerer",
+  "wizard": "Wizard",
+  "divine": "Divine",
+  "detection": "Detection",
+  "curse": "Curse"
+ },
+ "links": {
+  "Compendium.pf2e.feats-srd.Item.ZbRVqf14RTJJIZXG": "Удача полурослика",
+  "Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo": "Вспомнить информацию",
+  "Compendium.pf2e.feat-effects.Item.GAKXSLDwFpE5VLyx": "Эффект: Поучительный удар",
+  "Compendium.pf2e.feats-srd.Item.OqObuRB8oVSAEKFR": "Эзотерика свитков",
+  "Compendium.pf2e.feats-srd.Item.nWd7m0yRcIEVUy7O": "Тщательная эзотерика свитков",
+  "Compendium.pf2e.classfeatures.Item.SNZ46g3u7U6x0XJj": "Улучшенная связь с фамильяром",
+  "Compendium.pf2e.actionspf2e.Item.Q5iIYCFdqJFM31GW": "Выучить заклинание",
+  "Compendium.pf2e.feats-srd.Item.4vu6P3cYoOOeUbLK": "Невероятное облачение",
+  "Compendium.pf2e.classfeatures.Item.PoclGJ7BCEyIuqJe": "Амулет",
+  "Compendium.pf2e.classfeatures.Item.pDxdE8S8QJV2PGiB": "Волшебная палочка",
+  "Compendium.pf2e.classfeatures.Item.N6KvTbaRsphc0Ymb": "Зеркало",
+  "Compendium.pf2e.classfeatures.Item.DK1LCE5pd0YCY11c": "Колокол",
+  "Compendium.pf2e.classfeatures.Item.YiDkrwaxiF7Gao7y": "Оружие",
+  "Compendium.pf2e.classfeatures.Item.DhdLzrcMvB93Rjmt": "Регалия",
+  "Compendium.pf2e.classfeatures.Item.MyN1cQgE0HsLF20e": "Фолиант",
+  "Compendium.pf2e.classfeatures.Item.AltwHU7hCqTwpn48": "Фонарь",
+  "Compendium.pf2e.classfeatures.Item.1vgFGSnn0DIBmK7j": "Чаша",
+  "Compendium.pf2e.classfeatures.Item.84GDSAXaMKMTg2IT": "Щит",
+  "Compendium.pf2e.actionspf2e.Item.fodJ3zuwQsYnBbtk": "Эксплуатировать уязвимость",
+  "Compendium.pf2e.feats-srd.Item.1Bt7uCW2WI4sM84P": "Сомнительные знания",
+  "Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8": "Блок щитом"
+ },
+ "rolls": {
+  "@Damage[1d6[persistent,poison]]": "1d6 продолжительного урона ядом"
+ },
+ "features": {
+  "First Implement and Esoterica": {
+   "id": "VSQJtzQE6ikKdsnP",
+   "pack": "pf2e.classfeatures",
+   "name": "Первое орудие и эзотерика",
+   "description": "<p>Ваше орудие это особый объект, имеющий символическое значение: ваш знак отличия при общении со сверхъестественным и мощный инструмент, если дело примет жестокий оборот. Выберите орудие из представленных вариантов:</p><ul><li>@UUID[Compendium.pf2e.classfeatures.Item.PoclGJ7BCEyIuqJe]</li><li>@UUID[Compendium.pf2e.classfeatures.Item.pDxdE8S8QJV2PGiB]</li><li>@UUID[Compendium.pf2e.classfeatures.Item.N6KvTbaRsphc0Ymb]</li><li>@UUID[Compendium.pf2e.classfeatures.Item.DK1LCE5pd0YCY11c]</li><li>@UUID[Compendium.pf2e.classfeatures.Item.YiDkrwaxiF7Gao7y]</li><li>@UUID[Compendium.pf2e.classfeatures.Item.DhdLzrcMvB93Rjmt]</li><li>@UUID[Compendium.pf2e.classfeatures.Item.MyN1cQgE0HsLF20e]</li><li>@UUID[Compendium.pf2e.classfeatures.Item.AltwHU7hCqTwpn48]</li><li>@UUID[Compendium.pf2e.classfeatures.Item.1vgFGSnn0DIBmK7j]</li><li>@UUID[Compendium.pf2e.classfeatures.Item.84GDSAXaMKMTg2IT]</li></ul><p>Вы начинаете игру с обычным предметом данного вида и получаете преимущество посвященного для этого орудия. В то время, как орудие полезно для вас, оно, как правило, не имеет ценности при продаже. Если вы приобретаете новый объект того же общего вида, то можете поменять свое орудие на этот новый объект, потратив 1 день отдыха с данным новым предметом. По мере развития в качестве тауматурга вы соберете вплоть до 3 орудий и раскроете скрытый потенциал, хранящийся в каждом из них, чтобы вы могли смешивать и сочетать их преимущества в зависимости от ситуации.</p><p>Хотя ваши орудия являются вашими основными инструментами в делах со сверхъестественным, вы знаете, как важно всегда быть наготове. Вы постоянно собираете и носите с собой различные мелкие мистические объекты, кусочки материалов с паранормальными свойствами и предметы, используемые в народных практиках, являющие вашей эзотерикой. Это могут быть гвозди из холодного железа, обрывки свитков и писаний, фрагменты костей якобы святого и другие подобные объекты. Вы храните свою эзотерику при себе, в легкодоступных местах, и тщательно практикуетесь в совместном размахивании своим орудием и эзотерикой, так что вы можете доставать и использовать эзотерику той же рукой, которую используете для владения орудием.</p><h3><strong>Эксплуатация уязвимости</strong></h3><p>Вы знаете, что у каждого существа, есть слабость, каким бы непонятным оно ни было. Идентифицировав и придав силу правильному объекту, вы сможете поразить даже самых стойких монстров. Вы получаете действие @UUID[Compendium.pf2e.actionspf2e.Item.fodJ3zuwQsYnBbtk].</p><p>Вы можете попытаться <em>\"Эксплуатировать уязвимость\"</em> одним из 2 способов: либо вызывая свойства, которые отталкивают данный вид существ, либо предпринимая с помощью вашей эзотерики более импровизационные методы, которые могут наложить произвольную слабость на любое существо, однако обычно она не такая серьезная, как существующая слабость существа.</p><ul><li><strong>Личная антитеза:</strong> Вы импровизируете индивидуальную слабость существа, насильно предъявляя и наделяя силой часть эзотерики, которая отталкивает лично его; например, против тирана вы можете достать сломанную цепь, которая когда-то держала пленника. В этом случае целевое существо, и только оно, получает слабость против ваших \"Ударов\" без оружия и оружием, равную 2 + половина вашего уровня.</li><li><strong>Смертельная слабость:</strong> Определив слабость существа, вы используете тематически резонирующую часть эзотерики, чтобы сонастроить ваши атаки со своим открытием. Ваши \"Удары\" без оружия и оружием активируют сильнейшую слабость, обнаруженную вами при помощи <em>\"Эксплуатировать уязвимость\"</em>, даже с учётом того, что наносимый вами тип урона не меняется. Этот урон влияет на цель вашей <em>\"Эксплуатации уязвимости\"</em>, а также любых других существ того же вида, но не других существ с такой же слабостью. Например, сражаясь со стаей вервольфов, вы можете использовать серебряную стружку или толчёный лунный камень, чтобы наносить урон, применяющий их слабость к серебру от ваших атак по любому из вервольфов, но вы не будете применять этот урон к другим монстрам со слабостью к серебру.</li></ul>"
+  },
+  "Esoteric Lore": {
+   "id": "cvQmPkJtybMcHinK",
+   "pack": "pf2e.classfeatures",
+   "name": "Эзотерические знания",
+   "description": "<p>Ваш опыт общения с неизвестным научил вас странным явлениям любого рода. Вы становитесь обучены Эзотерическим знаниям (Esoteric) — специальному навыку знаний, который можно использовать, чтобы [[/act recall-knowledge skill=esoteric-lore]]{Вспомнить информацию} о призраках, проклятиях и существах любого вида, но нельзя использовать для \"Вспоминания информации\" по другим темам. В отличие от обычного навыка Знаний, вы используете Харизму в качестве своего модификатора проверок Эзотерических знаний. Вы также получаете способность навыка @UUID[Compendium.pf2e.feats-srd.Item.1Bt7uCW2WI4sM84P].</p><p>На 3-м уровне вы становитесь экспертом Эзотерических знаний, на 7-м уровне — мастером, а на 15-м уровне — легендой.</p>"
+  },
+  "Exploit Vulnerability": {
+   "id": "uwLNfBprqZw2osTb",
+   "pack": "pf2e.classfeatures",
+   "name": "Эксплуатировать уязвимость",
+   "description": "<p>Вы знаете, что у каждого существа, есть слабость, каким бы непонятным оно ни было. Идентифицировав и придав силу правильному объекту, вы сможете поразить даже самых стойких монстров.</p><p>Вы получаете действие @UUID[Compendium.pf2e.actionspf2e.Item.fodJ3zuwQsYnBbtk].</p><p>Вы можете попытаться <em>\"Эксплуатировать уязвимость\"</em> одним из 2 способов: либо вызывая свойства, которые отталкивают данный вид существ, либо предпринимая с помощью вашей эзотерики более импровизационные методы, которые могут наложить произвольную слабость на любое существо, однако обычно она не такая серьезная, как существующая слабость существа.</p><p><strong>Смертельная слабость:</strong> Определив слабость существа, вы используете тематически резонирующую часть эзотерики, чтобы сонастроить ваши атаки со своим открытием. Ваши \"Удары\" без оружия и оружием активируют сильнейшую слабость, обнаруженную вами при помощи <em>\"Эксплуатировать уязвимость\"</em>, даже с учётом того, что наносимый вами тип урона не меняется. Этот урон влияет на цель вашей <em>\"Эксплуатации уязвимости\"</em>, а также любых других существ того же вида, но не других существ с такой же слабостью. Например, сражаясь со стаей вервольфов, вы можете использовать серебряную стружку или толчёный лунный камень, чтобы наносить урон, применяющий их слабость к серебру от ваших атак по любому из вервольфов, но вы не будете применять этот урон к другим монстрам со слабостью к серебру.</p><p><strong>Личная антитеза:</strong> Вы импровизируете индивидуальную слабость существа, насильно предъявляя и наделяя силой часть эзотерики, которая отталкивает лично его; например, против тирана вы можете достать сломанную цепь, которая когда-то держала пленника. В этом случае целевое существо, и только оно, получает слабость против ваших \"Ударов\" без оружия и оружием, равную 2 + половина вашего уровня.</p>"
+  },
+  "Implement's Empowerment": {
+   "id": "PbNS8d3w3pYQYcVN",
+   "pack": "pf2e.classfeatures",
+   "name": "Наделение силой орудия",
+   "description": "<p>Сила вашего орудия также может быть обращена и на более обычные боевые задачи — дополняя его силой и усиливая эффекты рун и других магических усилений. Когда вы наносите \"Удар\", вы можете начертить мистические узоры удерживаемым орудием, чтобы наделить силой данный \"Удар\", благодаря чему, он наносит дополнительные 2 урона за кость урона оружия. Направление этой силы требует полного использования ваших рук. Вы не получаете преимущества от наделения силой орудия, если держите в какой-либо из рук что-либо, кроме 1 одноручного оружия, других орудий или эзотерики, и для получения этого преимущества вы должны держать хотя бы 1 орудие.</p>"
+  },
+  "Second Implement": {
+   "id": "Z8WpDAdAXyefLB7Q",
+   "pack": "pf2e.classfeatures",
+   "name": "Второе орудие",
+   "description": "<p>Вы добавили в свой арсенал еще 1 орудие силы. Вы выбираете второе орудие, которое должно быть другого вида, отличного от ваше первого. Вы получаете преимущество посвященного для своего нового орудия.</p><p>Пока вы держите орудие в 1 руке, вы можете быстро заменить его на другое орудие, которое у вас надето, чтобы использовать действие орудия на которое вы переключаетесь. Для этого вы можете @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Взаимодействовать} свободным действием (@Glyph[Free]) сразу перед выполнением действия орудия. Это позволяет вам соответствовать требованиям о наличии орудия в руке, для использования его действия. Например, если в одной руке у вас орудие-фонарь, в другой — оружие, и у вас надето орудие-чаша, то вы можете поменять фонарь на чашу, чтобы использовать её реакцию.</p>"
+  },
+  "Implement Adept": {
+   "id": "Obm4ItMIIr0whYeO",
+   "pack": "pf2e.classfeatures",
+   "name": "Адепт орудия",
+   "description": "<p>Вы углубили свою связь с одним из ваших орудий, раскрыв его силу адепта. Выберите 1 из своих орудий и получите для него преимущество адепта.</p>"
+  },
+  "Intensify Vulnerability": {
+   "id": "VdwNvQwq9sHflEwe",
+   "pack": "pf2e.classfeatures",
+   "name": "Усиление уязвимости",
+   "description": "<p>Вы научились использовать свое орудие для дальнейшего нападения на существо, чью уязвимость вы эксплуатируете. Вы получаете преимущество усиления уязвимости от всех своих орудий, а также действие @UUID[Compendium.pf2e.actionspf2e.Item.HAmGozJwLAal5v82]{Усилить уязвимость}.</p>"
+  },
+  "Second Adept": {
+   "id": "ZEUxZ4Ta1kDPHiq5",
+   "pack": "pf2e.classfeatures",
+   "name": "Адепт второго орудия",
+   "description": "<p>Вы улучшили связь со своим вторым орудием. Вы получаете преимущество адепта для своего второго орудия.</p>"
+  },
+  "Third Implement": {
+   "id": "zxZzjN2T53wnH4vU",
+   "pack": "pf2e.classfeatures",
+   "name": "Третье орудие",
+   "description": "<p>По мере приближения к кульминации своего путешествия вы получаете последнее орудие, завершающее ваш набор из трёх. Это должно быть орудие другого типа, отличное от первого и второго орудия. Вы получаете преимущество посвящённого и преимущество усиления уязвимости, даваемые вашим новым орудием.</p>"
+  },
+  "Implement Paragon": {
+   "id": "QEtgbY8N2V4wTbsI",
+   "pack": "pf2e.classfeatures",
+   "name": "Парагон орудия",
+   "description": "<p>Вы раскрыли последние секреты орудия. Выберите 1 из своих орудий, которое уже получило преимущество адепта; вы получаете для этого орудия преимущество парагона.</p>"
+  },
+  "Unlimited Esoterica": {
+   "id": "9ItMYxEkvxqBHrV1",
+   "pack": "pf2e.classfeatures",
+   "name": "Безграничная эзотерика",
+   "description": "<p>Ваше понимание эзотерики становится настолько полным, что вы можете обращаться к своим мистическим инструментам, даже не задумываясь. Вы можете использовать @UUID[Compendium.pf2e.actionspf2e.Item.fodJ3zuwQsYnBbtk]{Эксплуатировать уязвимость} или @UUID[Compendium.pf2e.actionspf2e.Item.HAmGozJwLAal5v82]{Усилить уязвимость} свободным действием (@Glyph[Free]), а не одиночным действием (@Glyph[Action 1]), хотя всё ещё с частотой лишь 1 раз в раунд.</p>"
+  }
+ },
+ "options": {
+  "Amulet": {
+   "id": "PoclGJ7BCEyIuqJe",
+   "pack": "pf2e.classfeatures",
+   "name": "Амулет",
+   "description": "<p>Амулеты — предметы, которые носят на удачу и для защиты. Вашим амулетом может быть магическая диаграмма, религиозный символ, сохранённая часть тела, например кроличья лапка, или счастливая монета. Орудия-амулеты связаны с мастью харро щитов и астрологическими знаками моста и огра.</p><h3><strong>Преимущество посвящённого</strong></h3><p>@Embed[Compendium.pf2e.classfeatures.Item.ALcWRnRjvuPKu4nV inline]</p><h3><strong>Преимущество адепта</strong></h3><p>@Embed[Compendium.pf2e.classfeatures.Item.l3X6D8uMlt2y6vGS inline]</p><h3><strong>Усиление уязвимости</strong></h3><p>Ваш амулет отражает попытки существа навредить вам. Вы получаете бонус состояния +2 к КБ и спасброскам против цели вашей @UUID[Compendium.pf2e.actionspf2e.Item.fodJ3zuwQsYnBbtk]{Эксплуатации уязвимости}.</p><h3><strong>Преимущество парагона</strong></h3><p>@Embed[Compendium.pf2e.classfeatures.Item.l3X6D8uMlt2y6vGS inline]</p>"
+  },
+  "Bell": {
+   "id": "DK1LCE5pd0YCY11c",
+   "pack": "pf2e.classfeatures",
+   "name": "Колокол",
+   "description": "<p>Колокола символизируют власть, которую звуки и эмоции имеют над другими, успокаивая одним тоном и поражая другим. Наиболее типичны среди них колокола, барабаны, сагаты и другие перкуссионные инструменты, но эти орудия могут быть любыми компактными музыкальными инструментами, на которых играют одной рукой. Орудия-колокола ассоциируются с астрологическими знаками дочери и цветка.</p><h3><strong>Преимущество посвящённого</strong></h3><p>@Embed[Compendium.pf2e.classfeatures.Item.M0UnQTqofeg1npcl inline]</p><h3><strong>Преимущество адепта</strong></h3><p>@Embed[Compendium.pf2e.classfeatures.Item.4xDghsFgGldaNj9Y inline]</p><h3><strong>Усиление уязвимости</strong></h3><p>Ваш усиленный колокол может проникнуть в самые глубины разума цели, заставляя ее быть уязвимой к эффектам колокола. Когда вы успешно @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Ударяете} цель своей @UUID[Compendium.pf2e.actionspf2e.Item.fodJ3zuwQsYnBbtk]{Эксплуатации уязвимости}, ваше орудие-колокол играет призрачный тон, и существо на 1 раунд получает штраф состояния −2 к спасброскам против вашего @UUID[Compendium.pf2e.actionspf2e.Item.ublVm5gmCIm3eRdQ]{Звона в колокол}, или штраф состояния −3 при критическом попадании. Этот эффект обладает признаком @Trait[Auditory]{слуховой}.</p><h3><strong>Преимущество парагона</strong></h3><p>@Embed[Compendium.pf2e.classfeatures.Item.Mu6lZ0H7hmsgKDKH inline]</p>"
+  },
+  "Censer": {
+   "id": "X1xuYSTJ7ojsoLxY",
+   "pack": "pf2e.classfeatures",
+   "name": "Кадильница",
+   "description": "<p>Censer implements are vessels in which incense is burned, producing a haze of smoke that often carries a potent odor. Censers, thuribles, and other similar items are routinely used in religious ceremonies and represent practices that alter the atmosphere of a place, usually to drive off unwanted forces. Censer implements are often associated with the harrow suit of stars and the astrological sign of the underworld dragon.</p><p>Goblins, especially those of the Chitterwood, have created a kind of censer that is known as a stink torch. Despite its name, a stink torch doesn't give off any illumination when lit, just a haze of acrid smoke.</p><h3><strong>Преимущество посвящённого</strong></h3><p>@Embed[Compendium.pf2e.classfeatures.Item.5cpC7dZjEDuSAZef inline=true]</p><h3><strong>Преимущество адепта</strong></h3><p>@Embed[Compendium.pf2e.classfeatures.Item.ZOlDwzTQ9PDJsJSR inline=true]</p><h3><strong>Усиление уязвимости</strong></h3><p>The incense within your censer is particularly dangerous to your targets. When you successfully Strike the target of your Exploit Vulnerability while it is within your smoke cloud, the creature takes @Damage[1d6[persistent,poison]] damage (or 2d6 on a critical hit).</p><h3><strong>Преимущество парагона</strong></h3><p>@Embed[Compendium.pf2e.classfeatures.Item.TR5AzAIDbTxbHrO9 inline=true]</p>"
+  },
+  "Chalice": {
+   "id": "1vgFGSnn0DIBmK7j",
+   "pack": "pf2e.classfeatures",
+   "name": "Чаша",
+   "description": "<p>Орудия-чаши это сосуды, которые наполняются жидкостью, ассоциирующейся с исцелением, питанием и жизнью. Ваша чаша может быть традиционной чашкой или кубком, но также может быть и маленькой амфорой, полированным тыквенным сосудом или даже полым черепом. Орудия-чаши ассоциируются с астрологическими знаками матери и молодожёнов, а также с морским драконом.</p><h3><strong>Преимущество посвящённого</strong></h3><p>@Embed[Compendium.pf2e.classfeatures.Item.UfUqPcPcrGgRJCO3 inline]</p><h3><strong>Преимущество адепта</strong></h3><p>@Embed[Compendium.pf2e.classfeatures.Item.T6p6lZnGupq3CX6A inline]</p><h3><strong>Усиление уязвимости</strong></h3><p>Ваша усиленная чаша может собирать жизненную силу существа на расстоянии, чтобы наполниться силой. Пока вы в радиусе 30 футов от цели своей @UUID[Compendium.pf2e.actionspf2e.Item.fodJ3zuwQsYnBbtk]{Эксплуатации уязвимости}, то вы увеличиваете эффект, если кто-то @UUID[Compendium.pf2e.actionspf2e.Item.D91jQs0wleU5ml4K]{Пьет из чаши}. Добавьте дополнительные временные ОЗ, равные вашему уровню, если пьющий отпивает, или удвоенный уровень, если пьющий осушает чашу.</p><h3><strong>Преимущество парагона</strong></h3><p>@Embed[Compendium.pf2e.classfeatures.Item.rW3xdQPTNptQIcL5 inline]</p>"
+  },
+  "Lantern": {
+   "id": "AltwHU7hCqTwpn48",
+   "pack": "pf2e.classfeatures",
+   "name": "Фонарь",
+   "description": "<p>Орудия-фонари излучают свет откровения, чтобы раздвигать тени и обнажать истину. Вы можете использовать обычный стеклянный фонарь, факел, бумажный фонарь или другой подобный источник света. Орудия-фонари ассоциируются с мастью харро звёзд и астрологическими знаками фонарщика и лучника.</p><h3><strong>Преимущество посвящённого</strong></h3><p>@Embed[Compendium.pf2e.classfeatures.Item.tBI15UqeQH7PLzAK inline]</p><h3><strong>Преимущество адепта</strong></h3><p>@Embed[Compendium.pf2e.classfeatures.Item.QK5ojonup9AQBg4O inline]</p><h3><strong>Усиление уязвимости</strong></h3><p>Свет вашего фонаря вспыхивает и ярко горит, не оставляя теней, в которых могут скрываться секреты и враги. Эманация вашей ауры фонаря увеличивается вдвое. Против цели вашей @UUID[Compendium.pf2e.actionspf2e.Item.fodJ3zuwQsYnBbtk]{Эксплуатации уязвимости} бонусы состояния от преимущества посвященного фонаря увеличиваются до +2. Это существо получает штраф состояния −2 к проверкам Обмана и Скрытности, пока находится в ауре фонаря. Кроме того, цель вашей <em>\"Эксплуатации уязвимости\"</em> не может быть @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Скрыто} пока находится в ауре фонаря, однако оно всё ещё может стать @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Спрятанным} или @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Необнаруженным}, используя укрытие или другие средства, но не состояние @Condition[Concealed]{сокрытия}.</p><h3><strong>Преимущество парагона</strong></h3><p>@Embed[Compendium.pf2e.classfeatures.Item.k9d3rDhYnHwLI8XF inline]</p>"
+  },
+  "Mirror": {
+   "id": "N6KvTbaRsphc0Ymb",
+   "pack": "pf2e.classfeatures",
+   "name": "Зеркало",
+   "description": "<p>Орудия-зеркала представляют сбивание с толку, иллюзию и ловкость рук, изменяя и смещая перспективу и ваш взгляд на вещи. Хотя большие зеркала имеют те же мистические коннотации, тауматурги всегда выбирают в качестве орудий маленькие, переносные, ручные зеркала, чтобы их можно было легко использовать во время приключений. Орудия-зеркала ассоциируются с мастью харро ключей, а также с астрологическими знаками незнакомца и ласточки.</p><h3><strong>Преимущество посвящённого</strong></h3><p>@Embed[Compendium.pf2e.classfeatures.Item.AehJwnLCUyASCQlu inline]</p><h3><strong>Преимущество адепта</strong></h3><p>@Embed[Compendium.pf2e.classfeatures.Item.AEibGHmDzLiqGR0F inline]</p><h3><strong>Усиление уязвимости</strong></h3><p>Усиление вашего зеркала позволяет ему обманывать чувства противника, изгибая свет в ту или иную сторону. Вы становитесь @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Скрыты} для цели своей @UUID[Compendium.pf2e.actionspf2e.Item.fodJ3zuwQsYnBbtk]{Эксплуатации уязвимости}, поскольку ваше зеркало искажает ее восприятие. Как обычно для сокрытия, когда ваше общее местоположение остается очевидным, вы не можете использовать это состояние, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{Спрятаться} или @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Красться}.</p><h3><strong>Преимущество парагона</strong></h3><p>@Embed[Compendium.pf2e.classfeatures.Item.jyfTDSYuzXaNuJ2r inline]</p>"
+  },
+  "Regalia": {
+   "id": "DhdLzrcMvB93Rjmt",
+   "pack": "pf2e.classfeatures",
+   "name": "Регалия",
+   "description": "<p>Регалии символизируют власть, лидерство и социальные связи. Хотя они различаются по форме в зависимости от региональных обычаев и маркеров, используемых для обозначения власти, распространенными орудиями-регалиями являются скипетры, украшенные драгоценностями сферы и геральдические знамена. Орудия-регалии ассоциируются с мастью харро корон и астрологическими знаками патриарха и <a href=https://clck.ru/yXXvv>монаршего дракона</a>.</p><h3><strong>Преимущество посвящённого</strong></h3><p>@Embed[Compendium.pf2e.classfeatures.Item.3eRkOQa7h1MWmzBh inline]</p><h3><strong>Преимущество адепта</strong></h3><p>@Embed[Compendium.pf2e.classfeatures.Item.EkNT2EhbClDQJUAG inline]</p><h3><strong>Усиление уязвимости</strong></h3><p>Благодаря вашей регалии вы с каждым успехом кажетесь все более уверенным и вдохновляющим. Каждый раз, когда вы успешно @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Ударяете} цель своей @UUID[Compendium.pf2e.actionspf2e.Item.fodJ3zuwQsYnBbtk]{Эксплуатации уязвимости}, выберите союзника, которого можете видеть. До начала вашего следующего хода, этот союзник получает бонус обстоятельства +1 к своим броскам атаки по этому существу. Если ваш бросок атаки был критическим попаданием, то этот бонус обстоятельства увеличивается до +2.</p><h3><strong>Преимущество парагона</strong></h3><p>@Embed[Compendium.pf2e.classfeatures.Item.zOMYv2nl2gGICErA inline]</p>"
+  },
+  "Shield": {
+   "id": "84GDSAXaMKMTg2IT",
+   "pack": "pf2e.classfeatures",
+   "name": "Щит",
+   "description": "<p>Являясь универсальным символом защиты, щит защищает от различных воздействий и ассоциируется с опекой, бдительностью и руководством. В качестве орудия, вы можете выбрать только щиты с Массой 1 или менее, что позволяет вам размещать свой щит, управляя своей эзотерикой. Орудие щита ассоциируется с мастью щитов в колоде харро и астрологическими знаками фонарщика, моста и патриарха.</p><h3><strong>Преимущество посвящённого</strong></h3><p>Вы получаете общую способность @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]. Если бы количество ОЗ орудия щита было снижено до 0, вместо этого они будут снижены до 1, бонус обстоятельства к КБ от \"Поднятия щита\" будет снижен на 1 (это не может снизить бонус до 0), и вы не можете <em>\"Блокировать\"</em> орудием щита, пока оно не потеряет состояние @UUID[Compendium.pf2e.conditionitems.Item.6dNUvdb1dhToNDj3]{Сломан}. Вы по-прежнему можете использовать щит как орудие, даже если он @Condition[Broken]{сломан}.</p><p>На 5-м уровне, когда вы @UUID[Compendium.pf2e.actionspf2e.Item.fodJ3zuwQsYnBbtk]{Эксплуатируете уязвимость}, вы можете \"Поднять щит\" свободным действием (@Glyph[Free]).</p><h3><strong>Преимущество адепта</strong></h3><p>Когда ваше орудие-щит поднят, вы получаете бонус состояния к вашим спасброскам против заклинаний и других магических эффектов, равный бонусу обстоятельства к КБ от вашего щита-орудия. Кроме того, урон, полученный в результате заклинания или магического эффекта, пока ваш щит @UUID[Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm]{Поднят}, провоцирует вашу реакцию @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Блока щитом}, даже если урон не физический.</p><h3><strong>Усиление уязвимости</strong></h3><p>Каждая пролитая вами капля крови укрепляет ваш щит. Если вы успешно \"Ударяете\" цель вашей <em>\"Эксплуатации уязвимости\"</em>, ваш щит восстанавливает количество ОЗ, равное половине вашего уровня. Если у вашего щита уже максимальные ОЗ, вы увеличиваете его Твёрдость на модификатор Харизмы до начала вашего следующего хода. Эти эффекты не складываются, если вы наносите более одного \"Удара\" в раунд.</p><h3><strong>Преимущество парагона</strong></h3><p>Когда вы \"Поднимаете\" щит-орудие, бонусы обстоятельства от вашего щита (как к КБ, так и к спасброскам против заклинаний и других магических эффектов) также распространяются на ваших союзников в радиусе 15 футов от вас. Вы можете использовать реакцию @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Блока щитом} для защиты себя или любого союзника в радиусе 15 футов.</p>"
+  },
+  "Tome": {
+   "id": "MyN1cQgE0HsLF20e",
+   "pack": "pf2e.classfeatures",
+   "name": "Фолиант",
+   "description": "<p>Орудия-фолианты воплощают утраченные знания и потусторонние озарения. Хотя наиболее распространенной является потрепанная книга, орудия-фолианты могут иметь столько же различных форм, сколько существует способов хранения знаний — от резных глиняных табличек до связок шнуров с узелками. Орудия-фолианты ассоциируются с мастью харро книг и астрологическими знаками звездочета и <a href=https://clck.ru/yXqn4>подземного дракона</a>.</p><h3><strong>Преимущество посвящённого</strong></h3><p>@Embed[Compendium.pf2e.classfeatures.Item.oADE2kM43wpF7MT5 inline]</p><h3><strong>Преимущество адепта</strong></h3><p>@Embed[Compendium.pf2e.classfeatures.Item.gR8ODlO6au0laXo4 inline]</p><h3><strong>Усиление уязвимости</strong></h3><p>Сила вашего фолианта не только считывает текущее бытие существа, но даже записывает его будущие действия. Когда вы используете @UUID[Compendium.pf2e.actionspf2e.Item.HAmGozJwLAal5v82]{Усилить уязвимость}, бросьте d20 и отложите результат в сторону. В любое время до начала своего следующего хода вы можете использовать этот отложенный результат d20 для броска атаки @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удара} по цели вашего \"Усиления уязвимости\", вместо того, чтобы бросать новый d20; это эффект @Trait[Fortune]{удачи}.</p><h3><strong>Преимущество парагона</strong></h3><p>@Embed[Compendium.pf2e.classfeatures.Item.IGv5wS17AAi0U87W inline]</p>"
+  },
+  "Wand": {
+   "id": "pDxdE8S8QJV2PGiB",
+   "pack": "pf2e.classfeatures",
+   "name": "Волшебная палочка",
+   "description": "<p>Орудия-палочки это короткие, лёгкие жезлы, обычно сделанные из дерева, но зачастую и из других материалов. Благодаря своей связи с заклинателями, орудия-палочки связаны с магией и её практикой, а также с направлением и манипулированием энергией. Орудия-палочки ассоциируются с астрологическими знаками дрозда и небесного дракона.</p><h3><strong>Преимущество посвящённого</strong></h3><p>@Embed[Compendium.pf2e.classfeatures.Item.YbRVsHfmhPXLfCTB inline]</p><h3><strong>Преимущество адепта</strong></h3><p>@Embed[Compendium.pf2e.classfeatures.Item.pax1pnWW5XFYO0Eg inline]</p><h3><strong>Усиление уязвимости</strong></h3><p>Ваша усиленная палочка излучает всё более мощную магию. Когда вы @UUID[Compendium.pf2e.actionspf2e.Item.04VQuQih77pxX06q]{Бросаете магию}, чтобы нанести урон цели вашей @UUID[Compendium.pf2e.actionspf2e.Item.fodJ3zuwQsYnBbtk]{Эксплуатации уязвимости}, <em>\"Бросание магии\"</em> получает бонус состояния к своему броску урона, равный вашему уровню.</p><h3><strong>Преимущество парагона</strong></h3><p>@Embed[Compendium.pf2e.classfeatures.Item.jVW6185zu3VlWHot inline]</p>"
+  },
+  "Weapon": {
+   "id": "YiDkrwaxiF7Gao7y",
+   "pack": "pf2e.classfeatures",
+   "name": "Оружие",
+   "description": "<p>Орудия-оружие являются наиболее прямыми и конфронтационными, представляя собой битву, борьбу и возможное насилие. В качестве орудия вы можете выбирать только одноручное оружие, что позволяет направлять энергии в свое оружие, а также держать свои другие орудия, когда получите их. Орудия-оружие ассоциируются с мастью харро молотов и астрологическими знаками всадника и мечницы.</p><h3><strong>Преимущество посвящённого</strong></h3><p>@Embed[Compendium.pf2e.classfeatures.Item.MZajaYrn6c1A1XcO inline]</p><h3><strong>Преимущество адепта</strong></h3><p>@Embed[Compendium.pf2e.classfeatures.Item.XcuyDpn8L4HltRjW inline]</p><h3><strong>Усиление уязвимости</strong></h3><p>Ваше оружие, как по собственной воле, притягивается к жизненно важным местам противника. Вы получаете бонус состояния +2 к броскам атаки по цели вашей @UUID[Compendium.pf2e.actionspf2e.Item.fodJ3zuwQsYnBbtk]{Эксплуатации уязвимости}.</p><h3><strong>Преимущество парагона</strong></h3><p>@Embed[Compendium.pf2e.classfeatures.Item.mrSBs3kfw6POoZtG inline]</p>"
+  }
+ },
+ "feats": [
+  {
+   "id": "tn1PajS2DrHeBlGg",
+   "slug": "ammunition-thaumaturgy",
+   "name": "Тауматургия амуниции",
+   "nameEn": "Ammunition Thaumaturgy",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "thaumaturge"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы настолько привыкли обращаться со своим орудием, оружием и эзотерикой в пылу боя, что добавление нескольких пуль или стрел не является дополнительным затруднением. Вы можете @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Взаимодействовать}, чтобы перезаряжать оружие, используя руку держащую ваше орудие.</p>"
+  },
+  {
+   "id": "KlqKpeq5OmTRxVHb",
+   "slug": "diverse-lore",
+   "name": "Разнообразные знания",
+   "nameEn": "Diverse Lore",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "thaumaturge"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Благодаря своим странствиям вы слышали слухи или теории почти на любую тему... хотя, честно говоря, ваши источники не всегда самые надежные. Вы можете взять штраф -2 к своей проверке @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Вспомнить информацию} с помощью @UUID[Compendium.pf2e.classfeatures.Item.cvQmPkJtybMcHinK]{Эзотерических Знаний}, чтобы \"Вспомнить информацию\" по любой теме, а не только по обычным темам доступным для Эзотерических Знаний (Esoteric). Кроме того, когда вы получаете успех проверки @UUID[Compendium.pf2e.actionspf2e.Item.fodJ3zuwQsYnBbtk]{Эксплуатировать уязвимость}, сравните результат своей проверки Эзотерических Знаний с КС \"Вспоминания информации\" для этого существа; если это число будет успехом или критическим успехом, то вы получаете информацию, как если бы вы преуспели в проверке на \"Вспомнить информацию\".</p>"
+  },
+  {
+   "id": "fUR72e3t7p2IcqqG",
+   "slug": "divine-disharmony",
+   "name": "Сакральная дисгармония",
+   "nameEn": "Divine Disharmony",
+   "level": 1,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "divine",
+    "esoterica",
+    "manipulate",
+    "thaumaturge"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Из своей коллекции религиозных безделушек вы достаёте противоположные сакральные предметы, например, религиозные символы 2 божеств, которые являются ненавистными врагами, и объединяете их в демонстрации, вызывающей диссонансные столкновения божественной энергии, особенно отвлекающие верующих. Киньте на свой выбор проверку @Check[intimidation|defense:will]{Запугивания} или @Check[deception|defense:will]{Обмана} против КС Воли существа, которое вы видите в радиусе 60 футов, со следующими результатами. Если данное существо особенно предано божеству, например, жрец, @Trait[Fiend]{бес}, @Trait[Monitor]{наблюдатель}, @Trait[Celestial]{небожитель} или другое существо с сакральными заклинаниями, то вы получаете к своей проверке навыка бонус обстоятельства +2. Мастер может решить, что существо, презирающее всех божеств, например, алголлусы, не подвержено этому влиянию.</p><hr /><p><strong>Критический успех:</strong> Существо @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнуто врасплох} для ваших атак до конца вашего следующего хода.</p><p><strong>Успех:</strong> Существо @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнуто врасплох} для ваших атак до конца вашего текущего хода.</p>"
+  },
+  {
+   "id": "bcxIg7wi8ZAhvhOD",
+   "slug": "familiar",
+   "name": "Фамильяр",
+   "nameEn": "Familiar",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "magus",
+    "sorcerer",
+    "thaumaturge",
+    "wizard"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Волшебник:</strong> Вы заключаете договор с существом, которое служит вам и помогает вашему колдовству.</p><p><strong>Магус, Чародей:</strong> Животное служит вам и помогает вашему колдовству.</p><p><strong>Тауматург:</strong> Будь то следуя оккультным ритуалам, собирая воедино обрывки арканной теории или каким-то иным способом, вы вызвали существо, которое теперь служит вам постоянным компаньоном в изучении сверхъестественного.</p><hr /><p>Вы получаете фамильяра (см. <a href=https://clck.ru/YZyt4>Фамильяры</a>).</p>"
+  },
+  {
+   "id": "iP01b6eyUm4m6KQp",
+   "slug": "haunt-ingenuity",
+   "name": "Понимание призраков",
+   "nameEn": "Haunt Ingenuity",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "detection",
+    "divine",
+    "thaumaturge"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваши знания хитростей дают вам возможность замечать эмоциональное эхо души, которая ушла из жизни, оставив после себя призрак. Даже когда вы не @UUID[Compendium.pf2e.actionspf2e.Item.TiNDYUGlMmxzxBYU]{Ищете} в режиме исследования, Мастер совершает за вас @Trait[Secret]{тайную} проверку для обнаружения @Trait[Haunt]{призраков}, которые обычно требуется \"Искать\".</p><p>Вы можете отключать @Trait[Haunt]{призраков}, требующих быть мастером навыка, если вы хотя бы обучены этому навыку. Если вы являетесь мастером навыка, то вместо этого можете отключать @Trait[Haunt]{призраков}, требующих быть легендой навыка.</p>"
+  },
+  {
+   "id": "oQVp2UhXVBcELma5",
+   "slug": "root-to-life",
+   "name": "Корень к жизни",
+   "nameEn": "Root to Life",
+   "level": 1,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "esoterica",
+    "manipulate",
+    "primal",
+    "thaumaturge"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>@Glyph[Action 1] или @Glyph[Action 2]</p><hr /><p>Бархатцы, ликорис, болотная мята — многие природные традиции связывают цветы и растения с границей между жизнью и смертью, и вы можете использовать эту ассоциацию, чтобы удержать союзника по эту сторону черты. Вы помещаете небольшое растение или похожий символ на находящееся рядом существо @UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1]{При смерти}, мгновенно стабилизируя его; существо больше не умирает, а находится @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Без сознания} с 0 ОЗ.</p><p>Если вы тратите 2 действия вместо 1, то усиливаете данный акт, изрекая быстрое народное благословение, чтобы прогнать продолжающуюся боль, добавляя этому действию @Trait[Auditory]{слуховой} признак. Когда вы это сделаете, совершите чистую проверку, чтобы устранить каждый источник продолжительного урона, воздействующего на цель; из-за <a href=https://clck.ru/aeVf6>особенно эффективной помощи</a> этот КС равен 10 вместо обычных 15.</p>"
+  },
+  {
+   "id": "sf73K6f8xlfhHS1n",
+   "slug": "scroll-thaumaturgy",
+   "name": "Тауматургия свитков",
+   "nameEn": "Scroll Thaumaturgy",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "thaumaturge"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Благодаря вашему многопрофильному изучению магии вы знаете как с легкостью активировать магию в свитках. Вы можете активировать свитки любого магического обычая, вместо какого-либо определенного КС заклинаний, используя для КС свитка свой КС класса тауматурга. Если заклинание находится в списке заклинаний нескольких обычаев, то вы выбираете, какой обычай использовать во время активации свитка. Вы можете доставать и активировать свитки той же рукой, которая держит орудие, как и в случае с эзотерикой.</p>"
+  },
+  {
+   "id": "bPMYOiiqhrb098s6",
+   "slug": "call-implement",
+   "name": "Призыв орудия",
+   "nameEn": "Call Implement",
+   "level": 2,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "arcane",
+    "manipulate",
+    "teleportation",
+    "thaumaturge"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> У вас есть свободная рука.</p><hr /><p>Вы можете натянуть узы собственности между вами и вашим орудием, заставив его находить к вам обратный путь. Вы смотрите вниз и обнаруживаете, что ваше орудие таинственным образом появилось в вашей свободной руке, при условии, что орудие находилось в радиусе @Unit[Mile|1]{1 мили} и на том же плане бытия. Если ваше орудие находится в распоряжении другого существа, это существо может предотвратить телепортацию орудия, если ему удастся совершить спасбросок @Check[will|against:thaumaturge]{Воли} против вашего КС класса. При успехе существа, вы не сможете попытаться снова <em>\"Призвать это орудие\"</em> до полуночи.</p>"
+  },
+  {
+   "id": "N7dTFxpjXGn4ddq8",
+   "slug": "enhanced-familiar",
+   "name": "Усиленный фамильяр",
+   "nameEn": "Enhanced Familiar",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "animist",
+    "druid",
+    "magus",
+    "sorcerer",
+    "thaumaturge",
+    "witch",
+    "wizard"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Фамильяр"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Анимист:</strong> Вы способны материализовать больше сущности своего гармонизируемого явления, создавая более мощное вместилище, в которое он может вселиться и использовать для помощи вам.</p><p><strong>Ведьма, Волшебник, Чародей:</strong> Вы наполняете своего фамильяра дополнительной магической энергией.</p><p><strong>Друид:</strong> Вы наполняете своего фамильяра дополнительной природной энергией, усиливая его возможности.</p><p><strong>Магус:</strong> Вы наполняете своего фамильяра дополнительной магической энергией.</p><p><strong>Тауматург:</strong> Применяя лучшие из многочисленных магических обычаев, вы нашли более эффективный способ хранения энергии для вашего фамильяра.</p><hr /><p>Каждый день вы можете выбирать суммарно 4 способности фамильяра или хозяина вместо 2.</p><hr /><p><strong>Особенность:</strong> Добавьте к их числу бонусные способности фамильяра, которые вы получаете как ведьма. Если ваша арканная диссертация — @UUID[Compendium.pf2e.classfeatures.Item.SNZ46g3u7U6x0XJj], то количество изначальных способностей вашего фамильяра до добавления любых дополнительных способностей от диссертации равняется 4.</p>"
+  },
+  {
+   "id": "P6cTyDMTXcC8HBDr",
+   "slug": "esoteric-warden",
+   "name": "Эзотерическая защита",
+   "nameEn": "Esoteric Warden",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "thaumaturge"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Эксплуатировать уязвимость"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>При успешном применении против существа антитетического материала вы также защищаете себя от его следующих атак. Когда вы преуспеваете в проверке для @UUID[Compendium.pf2e.actionspf2e.Item.fodJ3zuwQsYnBbtk]{Эксплуатации уязвимости}, то получаете бонус состояния +1 к своему КБ против следующей атаки этого существа и бонус состояния +1 к вашему следующему спасброску против этого существа; при критическом успехе эти бонусы равны +2. Вы можете получить эти бонусы только 1 раз в день против конкретного существа, и это преимущество заканчивается, если вы снова <em>\"Эксплуатируете уязвимость\"</em>.</p>"
+  },
+  {
+   "id": "ygCLN0brunmBYtJR",
+   "slug": "talisman-esoterica",
+   "name": "Эзотерика талисманов",
+   "nameEn": "Talisman Esoterica",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "esoterica",
+    "thaumaturge"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы умеете собирать сверхъестественные объекты из своей эзотерики в несколько временных талисманов. Каждый день во время своих ежедневных приготовлений вы можете сделать 2 талисмана с уровнем предмета не больше половины вашего уровня. Вы должны знать формулу каждого талисмана. Созданный таким образом талисман является @UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.gqnVXGEyVWylXmPY]{Временным предметом} и теряет свою магию при ваших следующих ежедневных приготовлениях.</p><p>Вы знаете формулы всех @Trait[Common]{обычных} талисманов вашего уровня или ниже из книги GM Core. Вы помните формулы своих талисманов благодаря устной традиции или мнемонике, поэтому вам для них не нужна книга формул.</p>"
+  },
+  {
+   "id": "17jjQPpnBkHRkzPE",
+   "slug": "turn-away-misfortune",
+   "name": "Отвести неудачу",
+   "nameEn": "Turn Away Misfortune",
+   "level": 2,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "esoterica",
+    "fortune",
+    "manipulate",
+    "occult",
+    "thaumaturge"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вам придётся совершить бросок, на который действует эффект @Trait[Misfortune]{неудачи}.</p><hr /><p>Вы выполняете суеверие, например, бросаете соль через плечо, чтобы отогнать несчастья. Признак @Trait[Fortune]{удачи} у <em>\"Отвести неудачу\"</em> отменяет эффект @Trait[Misfortune]{неудачи}, заставляя вас совершать бросок нормально. Как обычно, вы можете применить к броску только 1 умение удачи, поэтому если вы <em>\"Отвели неудачу\"</em> при броске атаки, то не сможете еще использовать умение, такое как @UUID[Compendium.pf2e.feats-srd.Item.ZbRVqf14RTJJIZXG], чтобы ещё больше изменить бросок.</p>"
+  },
+  {
+   "id": "5EzJVhiHQvr3v72n",
+   "slug": "breached-defenses",
+   "name": "Нарушенная защита",
+   "nameEn": "Breached Defenses",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "thaumaturge"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Эксплуатировать уязвимость"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете найти одно слабое место в чешуе, защитах или доспехе существа, чтобы обойти его сопротивления. Когда вы совершаете успешную @UUID[Compendium.pf2e.actionspf2e.Item.fodJ3zuwQsYnBbtk]{Эксплуатацию уязвимости}, вы узнаете о наибольшем сопротивлении существа, которое можно обойти (например, если у существа есть сопротивление физическому урону, кроме серебра), если оно есть у существа. Если хотите, вы можете выбрать следующее преимущество вместо одного из двух обычных преимуществ от <em>\"Эксплуатации уязвимости\"</em>.</p><hr /><p><strong>Нарушенная защита:</strong> Вы можете выбрать это преимущество, только при успехе <em>\"Эксплуатации уязвимости\"</em> и если узнали, что у существа есть хотя бы одно сопротивление, которое можно обойти. Выберите 1 такое сопротивление. Ваши @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удары} без оружия и оружием обходят выбранное сопротивление.</p>"
+  },
+  {
+   "id": "6TlBZSPr18Y8WiNk",
+   "slug": "instructive-strike",
+   "name": "Поучительный удар",
+   "nameEn": "Instructive Strike",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "thaumaturge"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы атакуете своего противника и анализируете его реакцию. Нанесите @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар}. При попадании вы можете мгновенно совершить проверку @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Вспомнить информацию} о цели. При критическом попадании вы получаете к этой проверке \"Вспомнить информацию\" бонус обстоятельства +2.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.GAKXSLDwFpE5VLyx]</p>"
+  },
+  {
+   "id": "S5vOQ7J8DKR8sEj0",
+   "slug": "paired-link",
+   "name": "Парная связь",
+   "nameEn": "Paired Link",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "esoterica",
+    "fortune",
+    "occult",
+    "thaumaturge"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы разбиваете безделушку на две части, например, магнетитовый или жадовый кулон, создавая между половинками симпатическую связь, преодолевающую расстояния. Во время своих ежедневных приготовлений вы проводите короткую церемонию, во время которой вы дарите согласному союзнику одну из двух половинок. Вы можете сотворять заклинания и использовать способности тауматурга на этого союзника, как будто вы рядом друг с другом, а данный союзник может сотворять на вас заклинания таким же образом. Эти эффекты действуют, пока у вас и союзника есть ваши половинки; если любая из половинок хоть на мгновение не будет у вас в распоряжении, либо если вы установите связь с новым союзником во время следующих ежедневных приготовлений, то связь прерывается.</p>"
+  },
+  {
+   "id": "yMj9WfPctWQC7be2",
+   "slug": "thaumaturgic-ritualist",
+   "name": "Тауматургический ритуалист",
+   "nameEn": "Thaumaturgic Ritualist",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "thaumaturge"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваши исследования сверхъестественного привели к тому, что вы особенно хорошо разбираетесь в ритуалах. Вы получаете бонус обстоятельства +2 ко всем первичным проверкам для выполнения ритуала. Вы изучаете 2 @Trait[Uncommon]{необычных} ритуала с рангом не больше половины своего уровня; чтобы выбрать ритуал, вы должны соответствовать всем предварительным условиям для его выполнения. Вы можете выполнять их в качестве первичного заклинателя, но не можете научить им кого-либо другого или позволить кому-либо другому выступать в качестве первичного заклинателя, если только он тоже не знает этот ритуал.</p><p>На 8-м уровне и каждые 4 уровня после него вы изучаете еще 1 @Trait[Uncommon]{необычный} ритуал, ранг которого не больше половины вашего уровня и для которого вы соответствуете предварительным условиям.</p>"
+  },
+  {
+   "id": "yfzpmSF9IYsMeKxo",
+   "slug": "one-more-activation",
+   "name": "Еще одна активация",
+   "nameEn": "One More Activation",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "thaumaturge"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы установили более тесную связь со своими инвестированными предметами, что позволяет вам активировать их чаще, чем обычно. Один раз в день вы можете <a href=https://clck.ru/aiMdK>Активировать</a> @Trait[Invested]{инвестированный} вами предмет, даже после того, как использовали эту активацию максимальное количество раз для его частоты. Вы можете сделать это, только если уровень этого предмета меньше или равен половине вашего уровня, частота активации равна 1 раз в день или чаще, и вы еще не использовали данную активацию в этом раунде.</p>"
+  },
+  {
+   "id": "OqObuRB8oVSAEKFR",
+   "slug": "scroll-esoterica",
+   "name": "Эзотерика свитков",
+   "nameEn": "Scroll Esoterica",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "esoterica",
+    "thaumaturge"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Тауматургия свитков"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваша эзотерика включает обрывки писаний, магические фолианты, друидические метки и тому подобное, которые вы можете использовать для создания временных свитков. Каждый день во время своих ежедневных приготовлений вы можете создать 1 временный свиток, содержащий заклинание 1-го ранга любого обычая. Заклинание должно быть @Trait[Common]{обычным}, или вы каким-либо образом должны иметь к нему доступ. Этот свиток является нестабильным @UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.gqnVXGEyVWylXmPY]{Временным предметом} и теряет свою магию при ваших следующих ежедневных приготовлениях, если только не будет использован к тому времени. Он не может быть использован, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.Q5iIYCFdqJFM31GW].</p><p>На 8-м уровне добавьте 2-й временный свиток, содержащий заклинание 2-го ранга.</p>"
+  },
+  {
+   "id": "d00Ip4YHVmk2tecD",
+   "slug": "sympathetic-vulnerabilities",
+   "name": "Симпатические уязвимости",
+   "nameEn": "Sympathetic Vulnerabilities",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "thaumaturge"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Смертельная слабость или личная антитеза",
+    "Эксплуатировать уязвимость"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Когда вы применяете свою волю, чтобы вызвать уязвимость, результат становится более мощным, и уязвимость расходится паутиной от вашей главной цели, затрагивая более широкий диапазон существ. Это имеет один из двух эффектов, в зависимости от типа вызванной уязвимости.</p><p>Пока вы применяете <em>\"Смертельную слабость\"</em>, ваши @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удары} также применяют эту слабость против любого существа, имеющего эту слабость, а не только к существам того же вида. Например, если вы использовали смертельную слабость против пепельного дракона, чтобы применить его слабость к холоду к вашим \"Ударам\", эти \"Удары\" также будут применяться к слабости к холоду у огненных элементалей или любых других существ, имеющих слабость к холоду.</p><p>Пока вы применяете <em>\"Личную антитезу\"</em> к не-гуманоидному существу, вы можете применять свою индивидуальную слабость ко всем существам точно такого же вида. Например, если вы использовали личную антитезу против орта, индивидуальная слабость будет применяться к другим ортам, но не к другим типам @Trait[Devil]{дьяволов}.</p>"
+  },
+  {
+   "id": "kPjBGlHMvBqFXNq2",
+   "slug": "cursed-effigy",
+   "name": "Проклятое чучело",
+   "nameEn": "Cursed Effigy",
+   "level": 8,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "curse",
+    "esoterica",
+    "thaumaturge"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Эксплуатировать уязвимость"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вашим последним действием был успешный @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} по цели вашей @UUID[Compendium.pf2e.actionspf2e.Item.fodJ3zuwQsYnBbtk]{Эксплуатации уязвимости}, и этот \"Удар\" нанёс физический урон.</p><hr /><p>После своей атаки, вы хватаете немного крови, срезанные волосы или другую часть тела существа. Вы добавляете этот материал в заранее созданную куклу, бумажную фигурку или другое чучело, чтобы создать симпатическую связь, которая затрудняет сопротивление вашим умениям. Пока вы @UUID[Compendium.pf2e.actionspf2e.Item.fodJ3zuwQsYnBbtk]{Эксплуатируете уязвимость} против этого существа, оно получает штраф состояния −2 к своим спасброскам против умений тауматурга или предметов, использующих ваш КС класса тауматурга.</p>"
+  },
+  {
+   "id": "VO8HbMQ79NULE4FQ",
+   "slug": "elaborate-talisman-esoterica",
+   "name": "Тщательная эзотерика талисманов",
+   "nameEn": "Elaborate Talisman Esoterica",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "thaumaturge"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Эзотерика талисманов"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Продолжая собирать эзотерику талисманов, вы улучшаете свое умение создавать временные талисманы. Вы можете каждый день создавать не 2, а 4 временных талисмана.</p><hr /><p><strong>Особенность:</strong> Вы можете выбрать эту способность второй раз, если вы хотя бы 14-го уровня, что позволяет вам каждый день создавать не 4 талисмана, а 6.</p>"
+  },
+  {
+   "id": "Joy1e6pdqx6fN9mH",
+   "slug": "incredible-familiar",
+   "name": "Невероятный фамильяр",
+   "nameEn": "Incredible Familiar",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "thaumaturge",
+    "witch"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Усиленный фамильяр"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Ведьма:</strong> Ваш фамильяр наполнен еще большим количеством магии, чем другие.</p><p><strong>Тауматург:</strong> Беря лучшие части каждого магического обычая, вы находите способ дать вашему фамильяру еще больше способностей, по сравнению с другими фамильярами.</p><hr /><p>Каждый день вы можете выбрать 6 базовых способностей фамильяра или хозяина вместо 4.</p><p><strong>Особенность:</strong> Добавьте к их числу бонусные способности фамильяра, которые вы получаете как ведьма.</p>"
+  },
+  {
+   "id": "1qJCMbs3zcPMWDux",
+   "slug": "know-it-all",
+   "name": "Всезнайка",
+   "nameEn": "Know-It-All",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "bard",
+    "thaumaturge"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Муза загадки"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Бард:</strong> При успехе проверки @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo], вы узнаёте дополнительную информацию или контекст. При критическом успехе проверки \"Вспомнить информацию\", вы получаете дополнительную информацию или контекст, либо задаёте последующий вопрос (на усмотрение Мастера).</p><p><strong>Тауматург:</strong> Выслушав и тщательно изучив каждый слух или историю, вы наверняка знаете, что если вы что-то и слышали, то, скорее всего, узнали об этом очень подробно. При успехе вашей проверки @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Вспомнить информацию}, вы получаете дополнительную информацию или контекст по данной теме. При критическом успехе вашей проверки \"Вспомнить информацию\", на усмотрение Мастера, вы можете получить даже больше дополнительной информации или контекста, чем обычно.</p>"
+  },
+  {
+   "id": "a2VAaXMzlQqALJeH",
+   "slug": "share-weakness",
+   "name": "Поделиться слабостью",
+   "nameEn": "Share Weakness",
+   "level": 10,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "esoterica",
+    "manipulate",
+    "thaumaturge"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Смертельная слабость",
+    "Эксплуатировать уязвимость"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы @UUID[Compendium.pf2e.actionspf2e.Item.fodJ3zuwQsYnBbtk]{Эксплуатируете уязвимость} существа, используя смертельную слабость</p><hr /><p>Вы выбираете из своей эзотерики объект, имеющий для вас большую ценность, например медальон или заветное кольцо, и передаете его стоящему рядом союзнику, устанавливая личную связь, которая позволяет союзнику влиять на врага, как если бы союзник был вами. @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удары} этого союзника применяют слабость от вашей смертельной слабости так же, как и ваши \"Удар\". Это преимущество заканчивается, когда заканчивается ваша <em>\"Эксплуатация уязвимости\"</em> или вы снова <em>\"Поделитесь слабостью\"</em>.</p>"
+  },
+  {
+   "id": "nx7UPAwAyno2rM9f",
+   "slug": "thaumaturges-investiture",
+   "name": "Инвестирование тауматурга",
+   "nameEn": "Thaumaturge's Investiture",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "thaumaturge"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Харизма +3"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Магические вещи и экипировка — инструменты вашего ремесла, и вы знаете, что для борьбы со сверхъестественным вам их нужно как можно больше. Таким образом, овладение эффективным использованием подобного магического снаряжения имеет огромное значение. Вы получаете общую способность @UUID[Compendium.pf2e.feats-srd.Item.4vu6P3cYoOOeUbLK], увеличивая свой лимит @Trait[Invested]{инвестированных} предметов с 10 до 12. Этот лимит увеличивается до 14 если у вас Харизма +4, до 16 если Харизма +5, до 18 если Харизма +6, и до 20 если Харизма +7.</p>"
+  },
+  {
+   "id": "85xm82Z005CUNBMB",
+   "slug": "twin-weakness",
+   "name": "Двойная слабость",
+   "nameEn": "Twin Weakness",
+   "level": 10,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "esoterica",
+    "thaumaturge"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Смертельная слабость или личная антитеза"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы держите орудие и оружие, вы использовали @UUID[Compendium.pf2e.actionspf2e.Item.fodJ3zuwQsYnBbtk]{Эксплуатацию уязвимости} со смертельной слабостью или личной антитезой, и целевое существо в досягаемости вашего орудия и оружия</p><hr /><p>Когда вы наносите атаку, усиленную вашей эзотерикой, вы также прижимаете свое орудие к существу, применяя его слабость, так как энергия вашего орудия опаляет плоть существа. Нанесите @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} ближнего боя по цели вашей @UUID[Compendium.pf2e.actionspf2e.Item.fodJ3zuwQsYnBbtk]{Эксплуатации уязвимости}. При любом результате броска атаки, кроме критического провала, вы еще прижимаете свое орудие к существу, автоматически нанося дополнительный урон от <em>\"Эксплуатирования уязвимости\"</em>. Это происходит в дополнение к любому урону от вашего \"Удара\", включая слабость, применяемую \"Ударом\" от <em>\"Эксплуатирования уязвимости\"</em>. Для расчета штрафа множественных атак это считается 2 атаками.</p>"
+  },
+  {
+   "id": "nWd7m0yRcIEVUy7O",
+   "slug": "elaborate-scroll-esoterica",
+   "name": "Тщательная эзотерика свитков",
+   "nameEn": "Elaborate Scroll Esoterica",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "thaumaturge"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Эзотерика свитков"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы подобрали больше обрывков магических текстов, улучшая свои самопальные свитки. В дополнение к своим ежедневным свиткам от @UUID[Compendium.pf2e.feats-srd.Item.OqObuRB8oVSAEKFR], добавьте свиток с заклинанием 3-го ранга. На 14-м уровне добавьте свиток с заклинанием 4-го ранга. На 16-м уровне добавьте свиток с заклинанием 5-го ранга.</p>"
+  },
+  {
+   "id": "uJgATfMW3kumS6Y0",
+   "slug": "intensify-investiture",
+   "name": "Усилении инвестиции",
+   "nameEn": "Intensify Investiture",
+   "level": 12,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "thaumaturge"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "PT10M"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в 10 минут;</p><hr /><p>Ваша связь с инвестированными предметами позволяет вам вкладывать в них больше себя. Если ваше следующее действие — активация @Trait[Invested]{инвестированного} предмета, у которого есть КС спасброска, то если ваш КС класса тауматурга выше, можете использовать его вместо КС предмета.</p>"
+  },
+  {
+   "id": "eSoMkHGw38ld4gj2",
+   "slug": "shared-warding",
+   "name": "Общая защита",
+   "nameEn": "Shared Warding",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "thaumaturge"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Эзотерическая защита"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы защищаете своих союзников от атак противников всякий раз, когда применяете эти защиты к себе. Когда вы получаете бонус состояния к КБ и спасброскам от @UUID[Compendium.pf2e.feats-srd.Item.P6cTyDMTXcC8HBDr]{Эзотерическая защита}, вы можете на свой выбор дать такое же преимущество всем союзникам в радиусе 30 футов.</p>"
+  },
+  {
+   "id": "rHV8GUqqt8WLgTJp",
+   "slug": "thaumaturges-demesne",
+   "name": "Владения тауматурга",
+   "nameEn": "Thaumaturge's Demesne",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "arcane",
+    "thaumaturge"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы объявили область или место своими владениями, что дает вам возможность охранять и защищать их. Когда вы выбираете эту способность, выберите владения, площадь которых не превышает 2.000 квадратных футов (185.8 квадратных метра). Вы должны законно обладать этой территорией, или, если это общественная территория, то вы должны претендовать на нее так, чтобы никто этого не оспаривал.</p><p>Как только вы выбрали свои владения, они автоматически защищены арканным заклинанием @UUID[Compendium.pf2e.spells-srd.Item.onjZCEHs3JJJRTD0]{Уединенное убежище} с неограниченной продолжительностью, усиленным до половины вашего уровня, округленного до большего целого, и вместо КС заклинаний использующим ваш КС класса тауматурга, при необходимости. Кроме того, владения посещают 3 невидимых прислуги, как при успешном ритуале @UUID[Compendium.pf2e.spells-srd.Item.uuoPmbjEtqzWZs0v]{Невидимая прислуга} а 1 объект в области получает стража-элементаля, как при успешном ритуале @UUID[Compendium.pf2e.spells-srd.Item.rOwOLlfVgLMg1FND]{Стража-элементаля}.</p>"
+  },
+  {
+   "id": "4n59y5tb9bxffKsi",
+   "slug": "esoteric-reflexes",
+   "name": "Эзотерические рефлексы",
+   "nameEn": "Esoteric Reflexes",
+   "level": 14,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "thaumaturge"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Орудие, дающее реакцию"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Реагирование вашим орудием становится инстинктивным. В начале своего хода вы получаете дополнительную реакцию, которую можно использовать только для реакций, дающихся вашими орудиями.</p>"
+  },
+  {
+   "id": "3hnmQrhv4Bru5GKR",
+   "slug": "grand-talisman-esoterica",
+   "name": "Грандиозная эзотерика талисманов",
+   "nameEn": "Grand Talisman Esoterica",
+   "level": 14,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "thaumaturge"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Эзотерика талисманов"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы получили возможность помещать на предмет несколько талисманов. Обычно, прикрепление к предмету более 1 талисмана подавляет талисманы, но когда вы @UUID[Compendium.pf2e.actionspf2e.Item.UAaQk93a30nx0nYY]{Прикрепляете талисман}, то можете специально обработать 1 предмет, над которым работаете, что позволяет ему одновременно иметь 2 активных талисмана. Эта особая обработка заканчивается, если вы с помощью этого умения \"Прикрепляете талисман\" для обработки нового предмета.</p>"
+  },
+  {
+   "id": "B912Vru18B6orzcs",
+   "slug": "trespass-teleportation",
+   "name": "Вторгающаяся телепортация",
+   "nameEn": "Trespass Teleportation",
+   "level": 14,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "occult",
+    "teleportation",
+    "thaumaturge"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Эксплуатировать уязвимость"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы получаете преимущество от @UUID[Compendium.pf2e.actionspf2e.Item.fodJ3zuwQsYnBbtk]{Эксплуатации уязвимости};</p><p><strong>Триггер:</strong> Цель вашей <em>\"Эксплуатации уязвимости\"</em> находится в радиусе 120 футов и использует эффект @Trait[Teleportation]{телепортации}</p><hr /><p>Вы можете преследовать своего врага до самого конца бытия. Вы телепортируетесь вместе с врагом, появляясь в том же направлении и на том же расстоянии от него, как вы были до его телепортации (или в ближайшем свободном пространстве, если место назначения занято). Любые союзники, на которых действует @UUID[Compendium.pf2e.feats-srd.Item.a2VAaXMzlQqALJeH]{Поделиться слабостью} или @UUID[Compendium.pf2e.feats-srd.Item.LCrBGoMGat2ZXuOo]{Вездесущая слабость} (если у вас есть эти умения), могут потратить свою реакцию на телепортацию вместе с врагом, если они находятся в радиусе 120 футов от врага и решают это сделать.</p>"
+  },
+  {
+   "id": "AObopXQkCIsaBAID",
+   "slug": "implements-flight",
+   "name": "Полет орудия",
+   "nameEn": "Implement's Flight",
+   "level": 16,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "primal",
+    "thaumaturge"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ослабляя свою связь с землёй и усиливая связь с небом, вы научились парить в воздухе, и ваше орудие несет вас так же уверенно, как любая метла или ступа. Пока вы держите орудие тауматурга, вы получаете Скорость полёта, равную своей наземной Скорости.</p>"
+  },
+  {
+   "id": "UgZDirfFb4CFhuWh",
+   "slug": "seven-part-link",
+   "name": "Семичастная связь",
+   "nameEn": "Seven-Part Link",
+   "level": 16,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "thaumaturge"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Парная связь"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Во многих традициях число 7 является значимым. Обмениваясь частями эзотерики, состоящей из 7 частей, вы создаете магическую паутину, с помощью которой ваши союзники могут воздействовать друг на друга на расстоянии. Когда вы во время своих ежедневных приготовлений используете @UUID[Compendium.pf2e.feats-srd.Item.S5vOQ7J8DKR8sEj0]{Парную связь}, вы можете обменяться связующей эзотерикой с вплоть до 6 согласными союзниками, оставив 1 часть себе. В дополнение к обычным эффектам <em>\"Парной связи\"</em>, если связанный союзник творит заклинание с дистанцией касания, он может нацеливать это заклинание на связанных союзников в радиусе 30 футов.</p>"
+  },
+  {
+   "id": "IevdA9OVFZE6FOVK",
+   "slug": "sever-magic",
+   "name": "Отсечение магии",
+   "nameEn": "Sever Magic",
+   "level": 16,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "arcane",
+    "esoterica",
+    "thaumaturge"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы держите орудие</p><hr /><p>Вы применяете на свое оружие истертую нить, щепотку пепла фулу или аналогичный незаконченный амулет и замахиваетесь, чтобы разрушить заклинание. Нанесите @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} по врагу. Если вы попадаете и наносите урон, то пытаетесь @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.E4Q7EiSG18sIvFwg]{Противодействовать} 1 активному заклинанию у цели (на свой выбор). Ваш ранг противодействия равен половине вашего уровня, округленного до большего целого, а модификатор проверки противодействия равен вашему КС класса — 10.</p>"
+  },
+  {
+   "id": "LHjPTV5vP3MOsPPJ",
+   "slug": "grand-scroll-esoterica",
+   "name": "Грандиозная эзотерика свитков",
+   "nameEn": "Grand Scroll Esoterica",
+   "level": 18,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "thaumaturge"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Тщательная эзотерика свитков"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы завершили третий и последний шаг в освоении эзотерики свитков, дающий вам ежедневные свитки невероятной силы. В дополнение к вашим ежедневным свиткам из @UUID[Compendium.pf2e.feats-srd.Item.OqObuRB8oVSAEKFR] и @UUID[Compendium.pf2e.feats-srd.Item.nWd7m0yRcIEVUy7O] добавьте 1 свиток с заклинанием 6-го ранга. На 20-м уровне добавьте свиток с заклинанием 7-го ранга.</p>"
+  },
+  {
+   "id": "72qOqbwShnT2Apaw",
+   "slug": "implements-assault",
+   "name": "Нападение орудия",
+   "nameEn": "Implement's Assault",
+   "level": 18,
+   "actionType": "action",
+   "actions": 3,
+   "traits": [
+    "magical",
+    "thaumaturge"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы держите орудие</p><hr /><p>Ваше орудие перегружает оружие для того, чтобы вы могли сделать невозможный залп или прорубить врагов насквозь. Нанесите @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} своим оружием по каждому врагу в радиусе 30 футов от вас. Вы не увеличиваете свой штраф множественных атак пока не совершите все атаки. Если ваше оружие является оружием ближнего боя и любая из атак находится за пределами вашей досягаемости, вы @UUID[Compendium.pf2e.actionspf2e.Item.wQYmDStjdjn0I26t]{Отпускаете} оружие перед нанесением \"Ударов\", и оно возвращается в вашу руку после них всех. Если ваши руки заняты, когда оружие возвращается, оно падает на землю в вашем пространстве.</p>"
+  },
+  {
+   "id": "yRRM1dsY6jakEMaC",
+   "slug": "intense-implement",
+   "name": "Сильное орудие",
+   "nameEn": "Intense Implement",
+   "level": 18,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "thaumaturge"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы обладаете выдающейся связью со своим третьим орудием. Вы получаете преимущества адепта для своего третьего орудия.</p>"
+  },
+  {
+   "id": "LCrBGoMGat2ZXuOo",
+   "slug": "ubiquitous-weakness",
+   "name": "Вездесущая слабость",
+   "nameEn": "Ubiquitous Weakness",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "manipulate",
+    "thaumaturge"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Поделиться слабостью"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы укрепили свои связи с товарищами, позволяющие вам делиться преимуществами вашей эзотерики. Когда вы используете @UUID[Compendium.pf2e.actionspf2e.Item.fodJ3zuwQsYnBbtk]{Эксплуатацию уязвимости} и выбираете <strong>смертельную слабость</strong>, выберите любое количество союзников в радиусе 30 футов от вас. Их @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удары} применяют слабость от <strong>смертельной слабости</strong> так же, как и ваши \"Удары\". Это преимущество заканчивается, когда вы перестаёте получать преимущество от <em>\"Эксплуатации уязвимости\"</em>. Поскольку этот эффект зависит от магического укрепления вашей связи с союзниками, то это преимущество получают только те союзники, с которыми вы наладили контакт в течение одного или нескольких дней.</p>"
+  },
+  {
+   "id": "79pGj9RC1bAt82UD",
+   "slug": "unlimited-demesne",
+   "name": "Безграничные владения",
+   "nameEn": "Unlimited Demesne",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "arcane",
+    "thaumaturge"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Владения тауматурга"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете перемещать свои владения туда-сюда, доставляя их туда, куда бы вас ни занесло путешествие. Ваши владения расширяются до максимума в @Unit[Square Foot|10000]{10 000 квадратных футов}. Один раз в день вы можете призвать свои владения, что занимает 1 минуту. Это обладает эффектами @UUID[Compendium.pf2e.spells-srd.Item.KPDHmmjJiw7PhTYF]{Великолепного особянка}, за исключением того, что оно воплощает ваши владения с прежнего места, со всеми преимуществами @UUID[Compendium.pf2e.feats-srd.Item.rHV8GUqqt8WLgTJp]{Владения тауматурга} в дополнение к тем, которые дает это заклинание. Вы должны быть в состоянии претендовать на новую территорию, с теми же ограничениями, что и у \"Владений тауматурга\".</p>"
+  },
+  {
+   "id": "NGv7sphkVgF3CtXK",
+   "slug": "wonder-worker",
+   "name": "Чудотворец",
+   "nameEn": "Wonder Worker",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "thaumaturge"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Легенда Арканы, Оккультизма, Природы или Религии"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Путь тауматурга завершается сотворением чудес. Раз в день вы можете использовать свою эзотерику, чтобы сотворить заклинание 8-го ранга или ниже, для которого требуется 1, 2 или 3 действия. Заклинание должно быть @Trait[Common]{обычным} или тем, к которому у вас есть доступ. Вы можете выбрать заклинание любого обычая, легендой соответствующего навыка которого являетесь (Аркана — арканный, Оккультизм — оккультный, Религия — сакральный, Природа — природный). Используйте свой КС класса тауматурга вместо любого необходимого КС заклинаний и свой КС класса тауматурга — 10 вместо любого необходимого модификатора противодействия или модификатора атаки заклинания.</p>"
+  }
+ ]
+}

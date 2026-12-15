@@ -22,6 +22,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 import { readSource, readManual, writeBuild, isMain, classDir, ROOT } from './class-build.mjs';
 import { slugify } from './aon-common.mjs';
+import { foundryFeats, foundryCards, nameKey } from './foundry-text.mjs';
 
 /** Граф класса cls из скачанных данных raw. */
 export async function buildAonClassGraph(cls, raw) {
@@ -294,10 +295,28 @@ async function translations(cls, graph, labels, slug, rules, raw) {
     // свой перевод pf2.ru (tools/fetch-class-pf2ru.mjs): черты, карточки подкласса, особенности класса
     let ru = null;
     try { ru = await readSource(cls, 'pf2ru'); } catch { /* нет */ }
+    // свой перевод Дока и Юры из Foundry VTT (data/<класс>/source/doc-foundry.json, tools/foundry-text.mjs)
+    let docFeats = null, docSrc = null;
+    try { docSrc = await readSource(cls, 'doc-foundry'); } catch { /* нет */ }
+    if (docSrc) docFeats = foundryFeats(docSrc);
+    const docFeatures = docSrc ? foundryCards(docSrc, 'features') : null;
+    const docOptions = docSrc ? foundryCards(docSrc, 'options') : {};
+    const ownDocN = { feats: 0, options: 0, features: 0 };
     const out = {}, own = {};
     const ownRu = { feats: 0, options: 0, features: 0 };
     /** Особенность класса: перевод pf2.ru или оригинал AoN (en: true). */
-    const feature = (f) => (ru?.features?.[f.name] ? { ...ru.features[f.name], url: f.url } : { ...f, en: true });
+    const featureSets = { pf2ru: ru?.features, doc: docFeatures };
+    // у перевода Дока и Юры ссылка — на их сайт, не на мир Foundry, откуда выгружен текст
+    const sourceUrl = { pf2ru: ru?.source, doc: 'https://pf2e.ru' };
+    const ownerName = { pf2ru: 'pf2.ru', doc: 'в переводе Дока и Юры' };
+    const docCfg = rules.docFoundry || {};
+    /** Название особенности в переводе: у Дока и Юры может называться иначе (rules.docFoundry.features). */
+    const featureKey = (name, lang) => (lang === 'doc' && name in (docCfg.features || {}) ? docCfg.features[name] : name);
+    const feature = (f, lang = 'pf2ru') => {
+        const key = featureKey(f.name, lang);
+        const hit = lang === 'doc' ? featureSets.doc?.[nameKey(key)] : featureSets[lang]?.[key];
+        return hit ? { ...hit, url: f.url } : { ...f, en: true };
+    };
     /** Группа выбора → особенность класса, которая её описывает. */
     const groupFeature = new Map();
     if (rules.aon.subclass && raw.subclass?.feature) groupFeature.set(rules.aon.subclass.group, raw.subclass.feature);
@@ -311,25 +330,39 @@ async function translations(cls, graph, labels, slug, rules, raw) {
         for (const n of graph.nodes) {
             if (n.kind !== 'feat' && n.kind !== 'option') {
                 const t = labels.texts[lang]?.[n.id];
-                if (lang === 'pf2ru' && ru?.features && (n.kind === 'root' || groupFeature.has(n.id))) {
+                if (featureSets[lang] && (n.kind === 'root' || groupFeature.has(n.id))) {
+                    const counter = lang === 'pf2ru' ? ownRu : ownDocN;
                     if (n.kind === 'root') {
                         // описание корня — особенности класса, как у оригинала (без выборов: они в своих группах)
                         const choice = new Set([...(rules.aon.choices || []), ...(rules.aon.cards || [])].map((c) => c.feature));
-                        const list = raw.features.filter((f) => !choice.has(f.name)).map(feature);
+                        // пустая строка в rules.docFoundry.features — текст особенности входит в предыдущую
+                        const list = raw.features.filter((f) => !choice.has(f.name) && featureKey(f.name, lang) !== '').map((f) => feature(f, lang));
                         out[lang][n.id] = {
                             ...t,
-                            html: list.map((f, i) => `${i ? '<hr>' : ''}<h4 class="sub-ability"><a href="${f.en ? f.url : ru.source}">${f.name}</a></h4>${f.html}`).join(''),
-                            note: list.some((f) => f.en) ? 'Части особенностей нет на pf2.ru — они показаны оригиналом Archives of Nethys.' : null,
+                            html: list.map((f, i) => `${i ? '<hr>' : ''}<h4 class="sub-ability"><a href="${f.en ? f.url : sourceUrl[lang]}">${f.name}</a></h4>${f.html}`).join(''),
+                            note: list.some((f) => f.en) ? `Части особенностей нет ${lang === 'pf2ru' ? 'на ' : ''}${ownerName[lang]} — они показаны оригиналом Archives of Nethys.` : null,
                         };
-                        ownRu.features += list.filter((f) => !f.en).length;
+                        counter.features += list.filter((f) => !f.en).length;
                     } else {
-                        const f = feature(groupFeature.get(n.id));
-                        out[lang][n.id] = { ...t, html: f.html, url: f.en ? f.url : ru.source, ...(f.en ? { note: labels.notes.ownEn } : {}) };
-                        if (!f.en) ownRu.features++;
+                        const f = feature(groupFeature.get(n.id), lang);
+                        out[lang][n.id] = { ...t, html: f.html, url: f.en ? f.url : sourceUrl[lang], ...(f.en ? { note: labels.notes.ownEn } : {}) };
+                        if (!f.en) counter.features++;
                     }
                     continue;
                 }
                 if (t) out[lang][n.id] = { ...t, ...(n.kind === 'root' ? { note: labels.notes.ownEn } : {}) };
+                continue;
+            }
+            // название в Foundry: из rules.docFoundry.feats, иначе как у AoN (сравнение по nameKey)
+            const docHit = docFeats?.[nameKey(docCfg.feats?.[n.nameEn] ?? n.nameEn)];
+            if (lang === 'doc' && docHit) {
+                out[lang][n.id] = { ...docHit, note: null };
+                if (n.kind === 'feat') ownDocN.feats++; else ownDocN.options++;
+                continue;
+            }
+            if (lang === 'doc' && n.kind === 'option' && docOptions[nameKey(n.nameEn)]) {
+                out[lang][n.id] = { ...docOptions[nameKey(n.nameEn)], note: null };
+                ownDocN.options++;
                 continue;
             }
             if (lang === 'pf2ru' && ru) {
@@ -355,6 +388,7 @@ async function translations(cls, graph, labels, slug, rules, raw) {
     }
     const from = (list) => (list.length ? `${list.length} (из: ${[...new Set(list)].join(', ')})` : '0');
     if (ru) console.log(`  перевод pf2.ru: черт ${ownRu.feats}, карточек ${ownRu.options}, особенностей ${ownRu.features}`);
+    if (docSrc) console.log(`  перевод Дока и Юры (Foundry): черт ${ownDocN.feats}, карточек ${ownDocN.options}, особенностей ${ownDocN.features}`);
     console.log(`  переводы из других классов — pf2.ru: ${from(own.pf2ru)}, Док и Юра: ${from(own.doc)}; остальное — оригинал AoN`);
     return out;
 }

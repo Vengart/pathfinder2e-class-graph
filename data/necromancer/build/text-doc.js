@@ -2,61 +2,55 @@
 (window.CLASS_TEXT = window.CLASS_TEXT || {})["doc"] = {
  "root": {
   "name": "Некромант",
-  "html": "An occult spellcaster who raises thralls and wields grave spells. The grim fascination and the fatal method are chosen at 1st level (cards above the tree).<hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=75\">Necromancer Spellcasting</a></h4><p>Your studies into the nature of life and death have resulted in the ability to cast occult spells. You are a spellcaster, and you can cast spells of the occult tradition using the <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2734\">Cast a Spell</a> activity. As a necromancer, your chants are generally inspired by laments, requiems, and other rites for the dead, while your gestures evoke the unnatural movement of muscle and cracking of bone.</p><p>At 1st level, you can prepare one 1st-rank spell and five cantrips each morning from your dirge (see below). Prepared spells remain available to you until you cast them or until you prepare your spells again. The number of spells you can prepare each day is called your spell slots.</p><p>As you increase in level as a necromancer, the number of spells you can prepare each day increases, as does the highest rank of spell you can cast, as shown in the Necromancer Spells per Day table.</p><p>Some of your spells require you to attempt a spell attack to see how effective they are or for your enemies to roll against your spell DC (typically by attempting a saving throw). Since your key attribute is Intelligence, your <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2292\">spell attack modifier</a> and <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2293\">spell DC</a> use your Intelligence modifier.</p><p>When you get spell slots of 2nd rank and higher, you can fill those slots with stronger versions of lower-rank spells. This increases the spell's rank, heightening it to match the spell slot. Many spells have specific improvements when they are heightened to certain ranks.</p><p>Some of your spells are cantrips. A cantrip is a special type of spell that doesn't use spell slots. You can cast a cantrip at will, any number of times per day. A cantrip is always automatically heightened to half your level rounded up—this is usually equal to the highest rank of necromancer spell slot you have. For example, as a 1st- level necromancer, your cantrips are 1st-rank spells, and as a 5th-level necromancer, your cantrips are 3rd-rank spells.</p><p>Your occult spells become a part of an internal dirge that echoes throughout your body, bones, and even your spirit. Each day, to prepare your spells, you pull forth pieces of your dirge to vocalize. Your dirge contains your choice of eight occult cantrips, the 1st-rank spell harm, and four other 1st-rank occult spells of your choice. You choose these from the common spells on the occult spell list or from other occult spells you gain access to. You can prepare and cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1552\"><i>harm</i></a> as an occult spell.</p><p>Each time you gain a level, you add two occult spells to your dirge, of any spell rank for which you have spell slots, chosen from common occult spells or others you gain access to and learn via <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2366\">Learn a Spell</a>.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=75\">Dirge</a></h4><p>Your occult spells become a part of an internal dirge that echoes throughout your body, bones, and even your spirit. Each day, to prepare your spells, you pull forth pieces of your dirge to vocalize. Your dirge contains your choice of eight occult cantrips, the 1st-rank spell harm, and four other 1st-rank occult spells of your choice. You choose these from the common spells on the occult spell list or from other occult spells you gain access to. You can prepare and cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1552\"><i>harm</i></a> as an occult spell.</p><p>Each time you gain a level, you add two occult spells to your dirge, of any spell rank for which you have spell slots, chosen from common occult spells or others you gain access to and learn via <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2366\">Learn a Spell</a>.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=75\">Grave Spells</a></h4><p>Your necromantic prowess allows you to create unique effects called grave spells, which are a type of focus spell. It costs 1 Focus Point to cast a focus spell. You refill your focus pool during your daily preparations, and you can regain 1 Focus Point by spending 10 minutes using the <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2621\">Refocus</a> activity to speak to the dead, meditate on local supernatural activity, or contemplate anatomical truths. If you have a thrall when you begin Refocusing, you can destroy it to regain 2 Focus Points when you Refocus.</p><p>Focus spells are automatically heightened to half your level rounded up, much like cantrips. Focus spells don't require spell slots, and you can't cast them using spell slots. The maximum Focus Points your focus pool can hold is equal to the number of focus spells you have, but can never be more than 3 points. The full rules for focus spells appear <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2228\">here</a>.</p><p>You gain the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2903\"><i>necrotic bomb</i></a> grave spell and an additional grave spell from your grim fascination at 1st level. Therefore, you start with a focus pool of 2 Focus Points. You can learn additional grave spells through necromancer feats.</p><p>Grave cantrips are special grave spells that don't cost Focus Points, so you can use them as often as you like. Grave cantrips are granted in addition to the cantrips you choose with necromancer spellcasting. Unlike other cantrips, you can't swap out grave cantrips gained from necromancer feats at a later level, unless you swap out the specific feat via <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2447\">retraining</a>. You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2895\"><i>create thrall</i></a>  and <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2911\"><i>thrall charge</i></a>  grave cantrips, which allow you to summon expendable thralls and manipulate them to do your bidding.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=75\">Mastery of Life and Death</a></h4><p>You have studied the delicate balance of life and death to such a point that you can dance between them with ease. Whenever you Cast a Spell or use an ability that would deal <a href=\"https://2e.aonprd.com/Traits.aspx?ID=510\">void</a> or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=509\">vitality</a> damage, you can choose for the spell to do either void or vitality damage to each target separately. When you Cast a Spell or use an ability that would affect or target only living creatures or only <a href=\"https://2e.aonprd.com/Traits.aspx?ID=722\">undead</a> creatures, you can affect and target both. This does not apply to the healing effects of spells or abilities. For example, you could have the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1552\"><i>harm</i></a> spell deal vitality damage to undead enemies, but it would not be able to heal living allies.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=75\">Undead Lore</a></h4><p>Your dealings with death have expanded your knowledge of the macabre. You know the dead and what they are capable of. You become trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=41\">Undead Lore</a>, a special lore skill that can be used to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2367\">Recall Knowledge</a> regarding <a href=\"https://2e.aonprd.com/Traits.aspx?ID=722\">undead</a> creatures, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=622\">haunts</a>, and effects caused by undead creatures or other necromancers, but that can't be used to Recall Knowledge of other topics. At 3rd level, you become an expert in Undead Lore; at 7th level, you become a master in Undead Lore; and at 15th level, you become legendary in Undead Lore.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=75\">Inevitable Return</a></h4><p>The dead do not rest around you. You gain the Inevitable Return reaction.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=75\">Mental Wards</a></h4><p>You have created wards to protect yourself against the mental effects caused by undead creatures and effects. Your proficiency rank for Will saves increases to expert. When you roll a success at a Will save against a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=647\">mental</a> or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=671\">possession</a> effect caused by an undead or haunt, you get a critical success instead.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=75\">Expert Necromancy</a></h4><p>You wield the necromantic arts with greater finesse. Your proficiency ranks for spell attack modifier and spell DC increase to expert.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=75\">Unnatural Fortitude</a></h4><p>Your body has been necromantically enhanced. Your proficiency rank for Fortitude saves increases to master. When you roll a success at a Fortitude save, you get a critical success instead.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=75\">Master Necromancy</a></h4><p>The souls of the dead heed your beck and call. Your proficiency ranks for spell attack modifier and spell DC increase to master.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=75\">Undying Resilience</a></h4><p>Your body has been necromantically enhanced. Your proficiency rank for Fortitude saves increases to legendary. When you roll a critical failure on a Fortitude save, you get a failure instead. When you fail a Fortitude save against a damaging effect, you take half damage.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=75\">Epitaph</a></h4><p>From the deepest crypts of magical knowledge, you summon forth a spell of immense occult power. You gain a single 10th-level spell slot and can prepare a spell in that slot using necromancer spellcasting. You don’t gain more 10th-level spells as you level up, unlike other spell slots, and you can’t use 10th-level slots with abilities that give you more spell slots or that let you cast spells without expending spell slots. You can take the Mortem Ultimatum necromancer feat to gain a second slot.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=75\">Legendary Necromancy</a></h4><p>Death in one hand, life in the other, you shape the cycles of necromancy. Your proficiency ranks for spell attack modifier and spell DC increase to legendary.</p>",
+  "html": "<h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Колдовство некроманта</a></h4><p>Изучение природы жизни и смерти дало вам возможность сотворять оккультные заклинания. Вы являетесь заклинателем и можете сотворять заклинания оккультного обычая, используя активность <i>Сотворение заклинания</i>. Будучи некромантом, при сотворении заклинаний ваши слова обычно напоминают элегии, заупокойные молитвы и элементы погребальных обрядов, а жесты сопровождаются неестественным движением мышц и треском костей.</p><p>На 1-м уровне вы можете каждое утро подготавливать одно заклинание 1-го ранга и 5 чар из числа обычных заклинаний из своей панихиды (см. ниже). Подготовленные заклинания остаются доступными, пока вы не используете их или до ваших следующих ежедневных приготовлений. Количество заклинаний, которые вы можете подготавливать каждый день, называется слотами заклинаний.</p><p>По мере увеличения вашего уровня некроманта также увеличивается количество заклинаний, которые вы можете подготавливать каждый день, и наивысший ранг заклинаний, которые вы можете сотворять, как показано в <i>Таблице заклинаний некроманта в день</i>.</p><p>Чтобы определить, насколько эффективны ваши заклинания, некоторые из них требуют совершить атаку заклинанием, или заставляют вашего врага совершить бросок против вашего КС заклинаний (обычно совершая спасбросок). Атаки заклинаниями и КС заклинаний используют ваш модификатор Интеллекта.</p><p><strong>Усиление заклинаний</strong></p><p>Когда вы получаете слоты заклинаний 2-го ранга и выше, то можете заполнить их усиленными версиями заклинаний низкого ранга. Это увеличивает ранг заклинания, усиливая его, чтобы он соответствовал рангу слота. Многие заклинания имеют определённые улучшения, когда усиливаются до определённого ранга.</p><p><strong>Чары</strong></p><p>Некоторые из ваших заклинаний являются чарами. Чары — это особый вид заклинаний, которые не используют слоты. Вы можете сотворять чары по желанию, сколько угодно раз в день. Чары автоматически усиливаются до половины вашего уровня, округленной в большую сторону, что обычно равняется самому высокому имеющемуся рангу слота заклинания некроманта. Например, как у некроманта 1-го уровня, ваши чары имеют 1-й ранг, а как некромант 5-го уровня, вы обладаете чарами 3-го ранга.</p><p><strong>Панихида</strong></p><p>Оккультные заклинания становятся частью вашей внутренней панихиды, эхом отдающейся в вашем теле, костях и даже духе. Каждый день, подготавливая заклинания, вы обращаетесь к определённым частям своей панихиды, чтобы её произнести.</p><p>Ваша панихида содержит 8 оккультных чар на ваш выбор, заклинание <i>Нанесение ран</i> 1-го ранга и четыре других оккультных заклинания 1-го ранга на ваш выбор. Вы выбираете их из обычных заклинаний оккультного списка и из других оккультных заклинаний, к которым у вас есть доступ. Вы можете подготавливать и сотворять <em>нанесение ран</em> как оккультное заклинание.</p><p>При получении нового уровня вы добавляете в свою панихиду ещё 2 оккультных заклинания любого ранга, для которого у вас есть слоты, выбирая из обычных оккультных заклинаний и других заклинаний, к которым у вас есть доступ, и которые вы изучили с помощью активности <i>Выучить заклинание</i>.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=75\">Dirge</a></h4><p>Your occult spells become a part of an internal dirge that echoes throughout your body, bones, and even your spirit. Each day, to prepare your spells, you pull forth pieces of your dirge to vocalize. Your dirge contains your choice of eight occult cantrips, the 1st-rank spell harm, and four other 1st-rank occult spells of your choice. You choose these from the common spells on the occult spell list or from other occult spells you gain access to. You can prepare and cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1552\"><i>harm</i></a> as an occult spell.</p><p>Each time you gain a level, you add two occult spells to your dirge, of any spell rank for which you have spell slots, chosen from common occult spells or others you gain access to and learn via <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2366\">Learn a Spell</a>.</p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Могильные заклинания</a></h4><p>Ваше мастерство в некромантии позволяет вам создавать уникальные эффекты, называемые могильными заклинаниями. Могильные заклинания — это тип заклинаний фокусировки. Сотворение заклинания фокусировки стоит 1 Очко Фокусировки, и вы начинаете с 1 очком в запасе. Вы восполняете свой запас Очков Фокусировки во время ежедневных приготовлений, и можете восстановить 1 Очко Фокусировки, потратив 10 минут на использование активности <i>Сфокусироваться</i>, разговаривая с мёртвыми, размышляя над местными сверхъестественными явлениями или обдумывая анатомические истины. Если на момент начала \"Фокусировки\" у вас есть трэлл, вы можете уничтожить его, чтобы восстановить 2 ОФ в рамках этой активности.</p><p>Заклинания фокусировки автоматически усиливаются до половины вашего уровня, округленного до большего целого, как и чары. Для их сотворения не требуются слоты заклинаний, и вы не можете сотворять их из слотов заклинаний. Определённые способности могут давать вам больше заклинаний фокусировки. Максимум, который может содержать ваш запас ОФ, равен количеству ваших заклинаний фокусировки, но никогда не может превышать 3 очков.</p><p>На 1-м уровне вы изучаете могильное заклинание <i>Некротическая бомба</i> и дополнительное заклинание от своего <i>Мрачного увлечения</i>. Соответственно, в вашем начальном запасе 2 Очка Фокусировки. Вы можете изучать дополнительные могильные заклинания, выбирая определённые способности некроманта.</p><p><strong>Могильные чары</strong></p><p>Могильные чары — это особые могильные заклинания, которые не расходуют Очки Фокусировки, так что вы можете сотворять их так часто, как захотите. Могильные чары идут в дополнение к чарам, которые вы выбираете для своего колдовства некроманта. В отличие от других чар, вы не можете заменять могильные чары, полученные от способностей некроманта, на поздних уровнях, если только вы не замените определённую способность при помощи переобучения.</p><p>Вы изучаете могильные чары <i>Создать трэлла</i> и <i>Рывок трэлла</i>, что позволяет вам призвать расходных трэллов и приказывать им делать то, что вы пожелаете.</p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Мастерство над жизнью и смертью</a></h4><p>Вы изучили тонкий баланс между жизнью и смертью так хорошо, что можете с лёгкостью танцевать между ними. Когда вы <i>Сотворяете заклинание</i> или используете умение, наносящие урон пустотой или жизненностью, вы можете выбрать, нанести урон пустотой или жизненностью каждой из целей. Когда вы \"Сотворяете заклинание\" или используете умение, воздействующие только на живых существ или только на нежить, вы можете воздействовать на оба типа существ и выбирать их целями. Это не применяется к целительным эффектам заклинаний и умений. Например, вы можете сделать так, чтобы заклинание <i>Нанесение ран</i> наносило урон жизненностью врагам-нежити, но оно не будет способно исцелять живых союзников.</p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Знания нежити</a></h4><p>Ваш опыт работы со смертью углубил ваши познания в области мрачного и ужасного. Вы знаете мёртвых, и на что они способны. Вы становитесь обучены Знаниям нежити (Undead) — особым Знаниям, которые можно использовать только для Вспоминания информации о существах-нежити, призраках и эффектах, создаваемых существами-нежитью или другими некромантами, но не для \"Вспоминания информации\" по другим темам.</p><p>На 3-м уровне вы становитесь экспертом Знаний нежити; на 7-м уровне вы становитесь мастером Знаний нежити; и на 15-м уровне вы становитесь легендой Знаний нежити.</p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Неизбежное возвращение</a></h4><p>Мёртвые не покоятся рядом с вами. Вы получаете реакцию <i>Неизбежное возвращение</i>.</p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Ментальная защита</a></h4><p>Вы создали обереги, чтобы защитить себя от ментальных эффектов, создаваемых существами-нежити и эффектами нежити. Ваше мастерство спасбросков Воли улучшается до эксперта. Когда при спасброске Воли против ментального эффекта или эффекта одержимости, вызванного нежитью или призраком, вы получаете успех, результат считается критическим успехом.</p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Эксперт некромантии</a></h4><p>Вы достигли большего мастерства в искусстве некромантии. Ваше мастерство атак заклинаниями и КС заклинаний улучшается до эксперта.</p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Неестественная стойкость</a></h4><p>Ваше тело было усилено с помощью некромантии. Ваше мастерство спасбросков Стойкости улучшается до мастера. Когда при спасброске Стойкости вы получаете успех, результат считается критическим успехом.</p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Мастер некромантии</a></h4><p>Души мёртвых внимают вашему зову. Ваше мастерство атак заклинаниями и КС заклинаний улучшается до мастера.</p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Бессмертная стойкость</a></h4><p>Ваше тело было усилено с помощью некромантии. Ваше мастерство спасбросков Стойкости улучшается до легенды. Когда при спасброске Стойкости вы получаете критический провал, результат считается обычным провалом. При провале спасброска Стойкости против наносящего урон эффекта вы получаете только половину урона.</p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Эпитафия</a></h4><p>Из глубочайших гробниц магических знаний вы призываете заклинание огромной оккультной силы. Вы получаете один слот заклинания 10-го ранга и можете подготовить в нём заклинание, используя колдовство некроманта. В отличие от других слотов заклинаний, вы не получаете больше заклинаний 10-го ранга по мере повышения уровня и не можете использовать слоты заклинаний 10-го ранга с умениями, которые дают вам больше слотов заклинаний или теми, которые позволяют колдовать не тратя слоты заклинаний. Вы можете взять способность <i>Смертельный ультиматум</i>, чтобы получить второй слот заклинания 10-го ранга.</p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Легенда некромантии</a></h4><p>Со смертью в одной руке и жизнью в другой, вы формируете циклы некромантии. Ваше мастерство атак заклинаниями и КС заклинаний улучшается до легенды.</p>",
   "url": "https://2e.aonprd.com/Classes.aspx?ID=75",
-  "note": "Описание есть только в оригинале Archives of Nethys."
+  "note": "Части особенностей нет в переводе Дока и Юры — они показаны оригиналом Archives of Nethys."
  },
  "group-fascination": {
   "name": "Мрачное увлечение",
-  "html": "<p>As a necromancer, you select one grim fascination at 1st level. This fascination is a focus of necrotic study that you have developed a greater mastery over. However, grim fascinations don’t prevent you from studying and using other forms of necromancy. Your choice of grim fascination grants you a grave spell and a thrall enhancement that applies to any thrall you create.</p><p>Grim Fascinations can be found <a href=\"https://2e.aonprd.com/GrimFascinations.aspx\">here</a></p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=75"
+  "html": "<p>Будучи некромантом, вы выбираете одно мрачное увлечение на 1-м уровне. Это увлечение — область изучения некромантии, которую вы познали наиболее полно. Однако мрачные увлечения не мешают вам изучать и использовать другие формы некромантии. Выбранное вами мрачное увлечение даёт вам могильное заклинание и усиление трэлла, применяемое ко всем создаваемым вами трэллам.</p><ul><li><i>Дух</i></li><li><i>Кости</i></li><li><i>Кровь</i></li><li><i>Плоть</i></li></ul>",
+  "url": "https://pf2e.ru"
  },
  "fascination-blood": {
-  "name": "Blood",
-  "html": "<p>Blood necromancers, also known as sanguimancers, manipulate their own blood and the flowing blood of their enemies. Your thralls often resemble vampiric spawn or constructs of hardened blood.</p><p><b>Grave Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2887\">Blood Infusion</a></p><p><b>Thrall Enhancement</b> Your thralls are enhanced with a drop of your blood, and when they fall, your blood returns to you. Whenever a thrall is destroyed, you regain 1 Hit Point. At 5th level and every 4 levels thereafter, the amount of Hit Points you regain when a thrall is destroyed increases by 1.</p>",
+  "name": "Кровь",
+  "html": "<p>Некроманты, специализирующиеся на крови, также известные как сангвиманты, манипулируют собственной кровью и кровью своих врагов. Ваши трэллы часто напоминают порождений вампиров или конструктов из затвердевшей крови.</p><p><strong>Могильное заклинание:</strong> <i>Вливание крови</i></p><p><strong>Усиление трэлла:</strong> Создаваемые вами трэллы усилены вашей собственной кровью, и когда их повергают, она возвращается к вам. Когда ваш трэлл оказывается уничтожен, вы восстанавливаете . На 5-м уровне и каждые 4 уровня после этого количество восстанавливаемых при уничтожении трэлла ОЗ увеличивается на 1.</p>",
   "url": "https://2e.aonprd.com/GrimFascinations.aspx?ID=1",
-  "source": "Impossible Magic",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic"
  },
  "fascination-bone": {
-  "name": "Bone",
-  "html": "<p>Bone necromancers, also known as osteomancers, craft what they desire from the skeletons of the dead or simply create new skeletons by expanding and shaping small bone pieces.</p><p><b>Grave Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2890\">Bone Spear</a></p><p><b>Thrall Enhancement</b> Your thralls are well constructed and nimble. Each of your thralls’ Speed is increased by 5 feet.</p>",
+  "name": "Кости",
+  "html": "<p>Некроманты, специализирующиеся на костях, также известные как остеоманты, создают что пожелают из скелетов усопших или же просто сотворяют новых скелетов, увеличивая небольшие кусочки костей и придавая им нужную форму.</p><p><strong>Могильное заклинание:</strong> <i>Костяное копьё</i></p><p><strong>Усиление трэлла:</strong> Ваши трэллы имеют удачную конструкцию и весьма подвижны. Скорость всех ваших трэллов увеличивается на 5 футов.</p>",
   "url": "https://2e.aonprd.com/GrimFascinations.aspx?ID=2",
-  "source": "Impossible Magic",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic"
  },
  "fascination-flesh": {
-  "name": "Flesh",
-  "html": "<p>Flesh necromancers, also known as caromancers, are experts at the destruction, production, and manipulation of flesh and muscles. Your thralls generally take on the form of zombies and other creatures of dead flesh.</p><p><b>Grave Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2896\">Dead Weight</a></p><p><b>Thrall Enhancement</b> You can still make use of a destroyed thrall’s flesh. Whenever one of your thralls is destroyed, you can cause the thrall to leave behind <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2366\">difficult terrain</a> in the space it was destroyed. The difficult terrain lasts 10 minutes.</p>",
+  "name": "Плоть",
+  "html": "<p>Некроманты, специализирующие на плоти, также известные как кароманты, являются экспертами по разрушению плоти и мышц, их созданию и манипулированию ими. Ваши трэллы обычно имеют форму зомби и других существ из мёртвой плоти.</p><p><strong>Могильное заклинание:</strong> <i>Мёртвый груз</i></p><p><strong>Усиление трэлла:</strong> Вы всё еще можете использовать плоть уничтоженного трэлла. Когда один из ваших трэллов оказывается уничтожен, вы можете заставить его оставить после себя <i>Сложную местность</i> в пространстве, где он был уничтожен. Сложная местность существует в течение 10 минут.</p>",
   "url": "https://2e.aonprd.com/GrimFascinations.aspx?ID=3",
-  "source": "Impossible Magic",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic"
  },
  "fascination-spirit": {
-  "name": "Spirit",
-  "html": "<p>Spirit necromancers, also known as vitamancers, seek the secrets of the soul and play with the eternal energies of the living and dead. Your thralls often resemble ghosts and spirits.</p><p><b>Grave Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2900\">Life Tap</a></p><p><b>Thrall Enhancement</b> Your thralls, while still being tied to the physical world, have an incorporeal essence. Whenever one of your thralls Strikes, you can choose for that damage to be spirit or void damage instead of physical damage.</p>",
+  "name": "Дух",
+  "html": "<p>Некроманты, специализирующиеся на духах, также известные как витаманты, стремятся раскрыть тайны души и играют с вечными энергиями живых и мертвых. Ваши трэллы часто напоминают привидений и духов.</p><p><strong>Могильное заклинание:</strong> <i>Вытягивание жизни</i></p><p><strong>Усиление трэлла:</strong> Хоть ваши трэллы и привязаны к физическому миру, они обладают бесплотной сущностью. Когда один из ваших трэллов совершает <i>Удар</i>, вы можете выбрать для него духовный урон или урон пустотой вместо физического.</p>",
   "url": "https://2e.aonprd.com/GrimFascinations.aspx?ID=4",
-  "source": "Impossible Magic",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic"
  },
  "group-method": {
   "name": "Смертельный метод",
-  "html": "<p>As a necromancer, you select one fatal method at 1st level. This choice determines your combat style: a puppeteer who creates more thralls to fuel spells, or a reaper who becomes more combat-focused with weapons and armor.</p><p>Fatal Methods can be found <a href=\"https://2e.aonprd.com/FatalMethods.aspx\">here</a></p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=75"
+  "html": "<p>Будучи некромантом, вы выбираете один смертельный метод на 1-м уровне. Этот выбор определяет ваш стиль боя: кукловод создаёт больше трэллов для усиления своих заклинаний, а жнец больше сосредоточен на сражении с использованием оружия и доспеха.</p><ul><li><i>Кукловод</i></li><li><i>Жнец</i></li></ul>",
+  "url": "https://pf2e.ru"
  },
  "method-puppeteer": {
-  "name": "Puppeteer",
-  "html": "<p>You prefer to study life and death from afar. You gain the Consume Thrall action and the thrall proliferation ability.</p><p><b>Consume Thrall</b> <span class=\"action-icon\">4</span> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=561\">concentrate</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=950\">necromancer</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=662\">occult</a>) <b>Frequency</b> once per day; <b>Requirements</b> You have 0 Focus Points and at least one thrall with 30 feet of you; <b>Effects</b> You destroy one thrall within 30 feet of you and regain 1 Focus Point. You can spend this focus point only to cast a grave spell.</p><p><b>Thrall Proliferation</b> Once per round when you cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2895\"><i>create thrall</i></a>, you can create one additional thrall in range.</p>",
+  "name": "Кукловод",
+  "html": "<p>Вы предпочитаете изучать жизнь и смерть издалека. Вы получаете действие <i>Поглощение трэлла</i> и умение <em>\"Распространение трэллов\"</em>.</p><p><strong>Распространение трэллов:</strong> Раз в раунд, когда вы сотворяете заклинание <i>Создать трэлла</i>, вы создаёте одного дополнительного трэлла в пределах дистанции.</p>",
   "url": "https://2e.aonprd.com/FatalMethods.aspx?ID=1",
-  "source": "Impossible Magic",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic"
  },
  "method-reaper": {
-  "name": "Reaper",
-  "html": "<p>You study flesh up close by clashing blade against bone. You gain the reaper’s edge and thrall teamwork abilities.</p><p><b>Reaper’s Edge</b> You become trained in martial weapons and medium armor. At 11th level, you become an expert in martial weapons, and at 13th you become an expert in medium armor.</p><p><b>Thrall Teamwork</b> Once per round after you cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2895\"><i>create thrall</i></a>, you can make a melee Strike as a free action against a creature within your melee reach that is adjacent to at least one of your thralls.</p>",
+  "name": "Жнец",
+  "html": "<p>Вы изучаете плоть вблизи, разрубая кости клинком. Вы получаете умения <em>\"Сноровка жнеца\"</em> и <em>\"Слаженность с трэллами\"</em>.</p><p><strong>Сноровка жнеца:</strong> Вы обучены ношению обращению с воинским оружием и ношению средних доспехов. На 11-м уровне вы становитесь экспертом обращения с воинским оружием, а на 13-м уровне — экспертом ношения средних доспехов.</p><p><strong>Слаженность с трэллами:</strong> Раз в раунд, когда вы сотворяете заклинание <i>Создать трэлла</i>, вы можете свободным действием совершить <i>Удар</i> ближнего боя по существу, которое находится в вашей досягаемости и рядом хотя бы с одним трэллом.</p>",
   "url": "https://2e.aonprd.com/FatalMethods.aspx?ID=2",
-  "source": "Impossible Magic",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic"
  },
  "theme-thrall": {
   "name": "Рабы-нежить",
@@ -75,19 +69,18 @@
   "html": "Speaking with the dead, sanctified dead and possession."
  },
  "feat-9092": {
-  "name": "Death Speaker",
-  "html": "<p>Your voice and magic speak to the core existence within <a href=\"https://2e.aonprd.com/Traits.aspx?ID=722\">undead</a> creatures, circumventing the need for the creature to comprehend. Your spells and abilities ignore the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=652\">mindless</a> trait and any immunity to <a href=\"https://2e.aonprd.com/Traits.aspx?ID=590\">emotion</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=598\">fear</a>, or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=647\">mental</a> effects when targeting or affecting undead creatures. Additionally, you gain a +1 circumstance bonus when you attempt to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2392\">Make an Impression</a> on and make a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2393\">Request</a> of an undead creature.</p>",
+  "name": "Говорящий с мёртвыми",
+  "html": "<p>Ваш голос и магия взывают к глубинному естеству неживых существ, благодаря чему их понимание не требуется. При выборе целями существ-нежити и воздействии на них ваши заклинания и умения игнорируют их признак неразумное и иммунитет к ментальным эффектам, а также к эффектам эмоций и страха. Также вы получаете бонус обстоятельства +1 к проверкам для <i>Произведения впечатления</i> на существ-нежить и для обращения к ним с <i>Просьбами</i>.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9092",
-  "source": "Impossible Magic pg. 32",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 32"
  },
  "feat-9094": {
-  "name": "Reach of the Dead",
-  "html": "<p>You channel your necrotic magic through a thrall, expending it in the process. If the next action you use is to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2734\">Cast a Spell</a> that has range, you cast that spell from one of your thralls within 60 feet. That thrall becomes the point of origin for your spell; calculate range and <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2372\">cover</a> from its space instead of yours. The thrall is then destroyed.</p>",
+  "name": "Досягаемость мертвых",
+  "html": "<p>Вы направляете свою некротическую магию через трэлла, уничтожая его в процессе. Если вашим следующим действием будет <i>Сотворение заклинания</i> с дистанцией, вы сотворяете его от одного из своих трэллов в радиусе 60 футов. Этот трэлл становится источником сотворения вашего заклинания. Вы рассчитываете дистанцию и <i>Укрытие</i> от его пространства, а не от своего. После этого трэлл уничтожается.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -102,14 +95,13 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9094",
-  "source": "Impossible Magic pg. 32",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 32"
  },
  "feat-9093": {
-  "name": "The Hallowed Dead",
-  "html": "<p>While many necromancers seek <a href=\"https://2e.aonprd.com/Traits.aspx?ID=521\">unholy</a> and perverse power, you have dedicated yourself to the practice of necromancy to stop the creation of permanent undead and the corruption of souls. You and your thralls gain the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=517\">holy</a> trait. Strikes your thralls make gain the holy trait and deal 1 additional <a href=\"https://2e.aonprd.com/Traits.aspx?ID=737\">spirit</a> damage. This additional spirit damage increases to 2 at 10th level. You also gain the following anathema: “purposefully create undead to do undue harm.”</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=9120\">Hallowed Earth</a></p>",
-  "prereqText": "You aren’t unholy.",
-  "prereqHtml": "You aren’t <a href=\"https://2e.aonprd.com/Traits.aspx?ID=521\">unholy</a>.",
+  "name": "Священные мертвецы",
+  "html": "<p>Хотя многие некроманты стремятся обрести нечестивую и извращённую силу, вы посвятили себя изучению некромантии, чтобы положить конец созданию постоянной нежити и осквернению душ. Вы и ваши трэллы получаете признак святой. <i>Удары</i> ваших трэллов получают признак святой и наносят дополнительные 1 духовного урона. Этот дополнительный духовный урон увеличивается до 2 на 10-м уровне. Также вы получаете следующую анафему: \"целенаправленно создавать нежить, чтобы причинять вред злонамеренно\".</p>",
+  "prereqText": "Вы не являетесь нечестивым.",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
@@ -118,14 +110,13 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9093",
-  "source": "Impossible Magic pg. 32",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 32"
  },
  "feat-9096": {
-  "name": "The Unholy Dead",
-  "html": "<p>You have turned your necromancy against the divine powers that seek to stop you from achieving your unholy goals. You and your thralls gain the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=521\">unholy</a> trait. <a href=\"https://2e.aonprd.com/Actions.aspx?ID=1167\">Strikes</a> your thralls make gain the unholy trait and deal 1 additional <a href=\"https://2e.aonprd.com/Traits.aspx?ID=737\">spirit</a> damage. This additional spirit damage increases to 2 at 10th level. You also gain the following anathema: “destroy undead of no harm to you.”</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=9119\">Corrupted Ground</a></p>",
-  "prereqText": "You aren’t holy.",
-  "prereqHtml": "You aren’t <a href=\"https://2e.aonprd.com/Traits.aspx?ID=517\">holy</a>.",
+  "name": "Нечестивые мертвецы",
+  "html": "<p>Вы обратили свою некромантию против божественных сил, которые стремятся помешать вам достичь ваших нечестивых целей. Вы и ваши трэллы получаете признак нечестивый. <i>Удары</i> ваших трэллов получают признак нечестивый и наносят дополнительные 1 духовного урона. Этот дополнительный духовный урон увеличивается до 2 на 10-м уровне. Также вы получаете следующую анафему: \"уничтожать нежить, которая вам не угрожает\".</p>",
+  "prereqText": "Вы не являетесь святым",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
@@ -138,49 +129,49 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9096",
-  "source": "Impossible Magic pg. 32",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 32"
  },
  "feat-9095": {
-  "name": "Undead Familiar",
-  "html": "<p>You gain the ability to raise an undead familiar who will serve you as your loyal and sometimes expendable partner as you explore your necromantic magic. You gain a <a href=\"https://2e.aonprd.com/Familiars.aspx\">familiar</a>. It has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=722\">undead</a> trait instead of the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=531\">animal</a> trait and is immune to <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=86\">bleed</a>, <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2331\">death effects</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=578\">disease</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=647\">mental</a>, and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=669\">poison</a>. You can choose only one familiar ability per day for this familiar instead of two, and you can’t choose an ability that changes the creature’s trait (such as <a href=\"https://2e.aonprd.com/Familiars.aspx?ID=109\">construct</a> or <a href=\"https://2e.aonprd.com/Familiars.aspx?ID=111\">dragon</a>). Additionally, this familiar can be targeted by spells and abilities that target your thralls. If you destroy your familiar, you can raise them back to undeath during your next daily preparations.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=9101\">Enhanced Undead Familiar</a></p>",
+  "name": "Фамильяр-нежить",
+  "html": "<p>Вы получаете возможность поднимать фамильяра-нежить, который служит вам как верный и иногда расходный компаньон, пока вы изучаете магию некромантии. Вы получаете фамильяра. Он имеет признак нежить вместо признака животное, а также обладает иммунитетом к болезням, кровотечению, ментальным эффектам, эффектам смерти и ядам. Вы можете выбирать только одну способность фамильяра за день вместо двух, и не можете выбирать способности, которые изменяют признак существа (например, <i>Конструкт</i> или <i>Дракон</i>). Помимо этого, ваш фамильяр может быть целью для заклинаний и умений, целями которых являются ваши трэллы. Если вы уничтожаете своего фамильяра, то можете вновь вернуть его к нежизни во время своих ежедневных приготовлений.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9095",
-  "source": "Impossible Magic pg. 32",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 32"
  },
  "feat-9097": {
-  "name": "Widespread Fascination",
-  "html": "<p>You are not content to restrict yourself to one field. Instead, you've studied a wider range of necromantic magic to better expand your horizons and explore your unscrupulous fascinations. You learn the grave spell for a <a href=\"https://2e.aonprd.com/GrimFascinations.aspx\">grim fascination</a> other than yours. You must have access to that fascination. Access can be gained from independent study or sought-out tutelage.</p><p><b>Special</b> You can select this feat more than once, choosing a different grave spell each time.</p>",
+  "name": "Обширное увлечение",
+  "html": "<p>Вы не довольствуетесь лишь одной областью исследований. Вместо этого вы изучаете более широкий спектр некромантии, чтобы расширить свои горизонты и погружаться в свои безнравственные увлечения. Вы изучаете могильное заклинание <i>Мрачного увлечения</i>, отличного от вашего. У вас должен быть доступ к этому увлечению. Доступ можно получить благодаря независимым исследованиям или же чьему-либо наставничеству.</p><hr><p><strong>Особенность:</strong> Вы можете брать эту способность несколько раз, каждый раз выбирая новое могильное заклинание.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9097",
-  "source": "Impossible Magic pg. 33",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 33"
  },
  "feat-9098": {
-  "name": "Bone Speaker",
-  "html": "<p>To truly understand the mechanical advantages of an undead skeleton, you must understand how it functioned in life. You can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2367\">Recall Knowledge</a> on living creatures with an internal or external skeleton using <a href=\"https://2e.aonprd.com/Skills.aspx?ID=41\">Undead Lore</a>. If you do, you can learn only information pertaining to the biology of a creature—not any learned abilities or abilities granted by items.</p><p>Additionally, you can perform a forensic examination on a corpse using Undead Lore instead of <a href=\"https://2e.aonprd.com/Skills.aspx?ID=42\">Medicine</a> if the corpse came from a creature with a skeleton.</p>",
+  "name": "Говорящий с костями",
+  "html": "<p>Чтобы по-настоящему понять механические преимущества скелета нежити, вы должны разобраться, как он действовал при жизни. Вы можете <i>Вспоминать информацию</i> о живых существах с внутренним или внешним скелетом, используя Знания нежити (Undead). Когда вы это делаете, вы можете получать только информацию, касающуюся биологии существа — но не о его умениях и умениях, получаемым им от предметов.</p><p>Помимо этого, вы можете проводить осмотр трупов, используя Знания нежити вместо Медицины, если это тело существа со скелетом.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9098",
-  "source": "Impossible Magic pg. 33",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 33"
  },
  "feat-4997": {
   "name": "Скрыть заклинание",
-  "html": "<p><b>Анимист:</b> Вы говорите неслышным голосом духов.</p><p><b>Ведьма:</b> Усилием мысли вы можете упростить заговоры и жесты, необходимые для сотворения заклинания, сделав их едва заметными.</p><p><b>Волшебник:</b> Придавая форму магическим энергиям и изменяя параметры своих заклинаний у себя в голове лишь путем концентрации, вы можете упростить заклинания и жесты, необходимые для произнесения заклинаний, делая их едва заметными.</p><p><b>Некромант:</b> Придавая форму магическим энергиям и изменяя параметры своих заклинаний лишь путём концентрации, вы можете упростить заклинания и жесты, необходимые для сотворения заклинаний, делая их едва заметными.</p><hr><p>Если вашим следующим действием будет <i>Сотворение заклинания</i>, то это заклинание приобретает признак <u>незаметный</u>, скрывающее сияющие руны, искры магии и другие проявления, которые обычно выдают ваше заклинание. Этот признак скрывает только действия и проявления заклинания, но не его эффекты, так что наблюдатель всё равно может заметить исходящий от вас луч или увидеть, как вы растворяетесь в воздухе.</p>",
+  "html": "<p><strong>Анимист:</strong> Вы говорите неслышным голосом духов.</p><p><strong>Ведьма:</strong> Усилием мысли вы можете упростить заговоры и жесты, необходимые для сотворения заклинания, сделав их едва заметными.</p><p><strong>Волшебник:</strong> Придавая форму магическим энергиям и изменяя параметры своих заклинаний у себя в голове лишь путем концентрации, вы можете упростить заклинания и жесты, необходимые для произнесения заклинаний, делая их едва заметными.</p><p><strong>Некромант:</strong> Придавая форму магическим энергиям и изменяя параметры своих заклинаний лишь путём концентрации, вы можете упростить заклинания и жесты, необходимые для сотворения заклинаний, делая их едва заметными.</p><hr><p>Если вашим следующим действием будет <i>Сотворение заклинания</i>, то это заклинание приобретает признак незаметный, скрывающее сияющие руны, искры магии и другие проявления, которые обычно выдают ваше заклинание. Этот признак скрывает только действия и проявления заклинания, но не его эффекты, так что наблюдатель всё равно может заметить исходящий от вас луч или увидеть, как вы растворяетесь в воздухе.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
+   {
+    "slug": "animist",
+    "name": "Анимист"
+   },
    {
     "slug": "concentrate",
     "name": "Концентрация"
@@ -188,29 +179,36 @@
    {
     "slug": "spellshape",
     "name": "Форма заклинаний"
+   },
+   {
+    "slug": "witch",
+    "name": "Ведьма"
+   },
+   {
+    "slug": "wizard",
+    "name": "Wizard"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4997",
   "source": "Player Core pg. 187"
  },
  "feat-9099": {
-  "name": "Deathly Scream",
-  "html": "<p>A thrall’s scream mentally harms and frightens your foes. You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2897\"><i>deathly scream</i></a> grave spell.</p>",
+  "name": "Смертоносный крик",
+  "html": "<p>Вопль трэлла повреждает разум ваших врагов и пугает их. Вы изучаете могильное заклинание <i>Смертоносный крик</i>.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9099",
-  "source": "Impossible Magic pg. 34",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 34"
  },
  "feat-9100": {
-  "name": "Draining Strike",
-  "html": "<p>You draw the life out of your target using both your weapon and your thralls as a conduit. Make a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strike</a>. This counts as two attacks when calculating your multiple attack penalty. On a success, you can destroy a thrall that is within 10 feet of you or your target to have your Strike deal an additional 1d6 <a href=\"https://2e.aonprd.com/Traits.aspx?ID=737\">spirit</a> damage. You regain Hit Points equal to the spirit damage dealt.</p><p>At 10th and 18th level, you can destroy up to one additional thrall as part of this action to deal an additional 1d6 spirit damage for each additional thrall destroyed.</p>",
+  "name": "Истощающий удар",
+  "html": "<p>Вы вытягиваете из врага жизнь, используя как своё оружие, так и своих трэллов. Совершите <i>Удар</i>. Эта способность считается двумя атаками при подсчёте вашего штрафа множественных атак. При успехе вы можете уничтожить трэлла, находящегося в радиусе 10 футов от вашей цели, чтобы ваш \"Удар\" нанёс дополнительные 1d6 духовного урона. Вы восстанавливаете количество ОЗ, равное нанесённому духовному урону.</p><p>На 10-м и 18-м уровнях вы можете уничтожить одного дополнительного трэлла в рамках этого действия, чтобы нанести дополнительные 1d6 урона за каждого дополнительного трэлла, который был уничтожен.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Frequency": "once per turn"
+   "Частота": "Раз в ход"
   },
   "traits": [
    {
@@ -227,57 +225,52 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9100",
-  "source": "Impossible Magic pg. 34",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 34"
  },
  "feat-9101": {
-  "name": "Enhanced Undead Familiar",
-  "html": "<p>You infuse your undead familiar with void energy. You can select three familiar or master abilities each day, instead of one.</p>",
-  "prereqText": "Undead Familiar",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=9095\">Undead Familiar</a>",
+  "name": "Усиленный фамильяр-нежить",
+  "html": "<p>Вы наполняете своего фамильяра-нежить энергией пустоты. Каждый день вы можете выбирать три способности фамильяра или хозяина вместо одной.</p>",
+  "prereqText": "Фамильяр-нежить",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9101",
-  "source": "Impossible Magic pg. 34",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 34"
  },
  "feat-9102": {
-  "name": "Invert Harm",
-  "html": "<p>Your mastery of life and death grows. When you cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1552\"><i>harm</i></a>, it can heal living creatures as though they were undead.</p>",
-  "prereqText": "mastery of life and death",
-  "prereqHtml": "mastery of life and death",
+  "name": "Обращённые раны",
+  "html": "<p>Ваше мастерство над жизнью и смертью растёр. Когда вы сотворяете <i>Нанесение ран</i>, оно может исцелять живых существ, как если бы они были нежитью.</p>",
+  "prereqText": "Мастерство над жизнью и смертью",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9102",
-  "source": "Impossible Magic pg. 34",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 34"
  },
  "feat-9103": {
-  "name": "Muscle Barrier",
-  "html": "<p>You create an extra thick layer of muscle to protect your target. You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2902\"><i>muscle barrier</i></a> grave spell.</p>",
+  "name": "Мышечный барьер",
+  "html": "<p>Вы создаёте сверхтолстый слой мышц, чтобы защитить свою цель. Вы изучаете могильное заклинание <i>Мышечный барьер</i>.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9103",
-  "source": "Impossible Magic pg. 34",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 34"
  },
  "feat-9104": {
-  "name": "Song of the Soul",
-  "html": "<p>You transform a thrall into a special instrument that plays a silent, soothing song heard only by a creature’s soul. You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2909\"><i>song of the soul</i></a> grave spell.</p>",
+  "name": "Песнь души",
+  "html": "<p>Вы превращаете трэлла в особый музыкальный инструмент, который играет тихую успокаивающую мелодию, воспринимаемую лишь душой существа. Вы изучаете могильное заклинание <i>Песнь души</i>.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9104",
-  "source": "Impossible Magic pg. 34",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 34"
  },
  "feat-9105": {
-  "name": "Undead Creator",
-  "html": "<p>You’ve learned the unholy art of creating permanent undead creatures. You learn the <a href=\"https://2e.aonprd.com/Rituals.aspx?ID=117\"><i>create undead</i></a> ritual. You can cast this ritual without a secondary caster. When you do, you must fulfill any requirements for the secondary caster, and you attempt the secondary check normally performed by that secondary caster.</p>",
-  "prereqText": "",
+  "name": "Создатель нежити",
+  "html": "<p>Вы овладели нечестивым искусством создания постоянной нежити. Вы изучаете ритуал <i>Создание нежити</i>. Вы можете сотворять этот ритуал без вторичного заклинателя. Когда вы это делаете, вы должны соответствовать всем требованиям вторичного заклинателя, и сами делаете обычно совершаемую им вторичную проверку.</p>",
+  "prereqText": "Вы не являетесь святым",
   "prereqHtml": "",
   "fields": {},
   "traits": [
@@ -291,17 +284,16 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9105",
-  "source": "Impossible Magic pg. 35",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 35"
  },
  "feat-9106": {
-  "name": "Body Shield",
-  "html": "<p>You throw an adjacent thrall in between you and the attacker. The thrall grants you a +2 circumstance bonus to AC against the triggering attack. If the attack still hits, you gain resistance to the triggering attack’s damage equal to your level. Regardless of the result, the thrall is destroyed.</p>",
+  "name": "Мясной щит",
+  "html": "<p>Вы приказываете находящемуся рядом трэллу броситься вперед, чтобы заслонить вас от атакующего. Трэлл даёт вам бонус обстоятельства +2 к КБ против спровоцировавшей атаки. Если атака всё равно попадает, вы получаете сопротивление всему урону против этой атаки, равное своему уровню. Независимо от результата, трэлл уничтожается.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are adjacent to at least one of your thralls.",
-   "Trigger": "A creature targets you with an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=540\">attack</a>, and you can see the attacker."
+   "Триггер": "Существо целится в вас атакой, и вы можете видеть атакующего",
+   "Требования": "Вы находитесь рядом хотя бы с одними своим трэллом"
   },
   "traits": [
    {
@@ -310,23 +302,21 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9106",
-  "source": "Impossible Magic pg. 35",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 35"
  },
  "feat-9107": {
-  "name": "Bony Barrage",
-  "html": "<p>You launch a massive barrage of tiny bones. You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2891\"><i>bony barrage</i></a> grave spell.</p>",
+  "name": "Костяной шквал",
+  "html": "<p>Вы запускаете мощный шквал мелких костей. Вы изучаете могильное заклинание <i>Костяной шквал</i>.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9107",
-  "source": "Impossible Magic pg. 35",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 35"
  },
  "feat-9108": {
-  "name": "Ghostly Stride",
-  "html": "<p>You fade into a slightly incorporeal form as you move. You <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2305\">Stride</a> up to half your Speed. This movement doesn’t trigger reactions, and you can move through enemies’ spaces during it. If you have a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2350\">fly Speed</a>, you can instead <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2312\">Fly</a> up to half your fly Speed.</p>",
+  "name": "Призрачная поступь",
+  "html": "<p>Вы приобретаете частично бесплотные черты при движении. Вы <i>Перемещаетесь</i> на расстояние вплоть до половины своей Скорости. Это движение не провоцирует реакции, и во время него вы можете двигаться через пространства врагов. Если у вас есть Скорость полёта, вместо этого вы можете <i>Полететь</i> на расстояние вплоть до половины своей Скорости полёта.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -341,23 +331,21 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9108",
-  "source": "Impossible Magic pg. 35",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 35"
  },
  "feat-9109": {
-  "name": "Mobile Thralls",
-  "html": "<p>Your thralls can now follow you wherever you go. Any thrall you create has your choice of a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2349\">climb Speed</a> or <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2351\">swim Speed</a>. The additional Speed is equal to its land Speed, and any time you let the thrall <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2305\">Stride</a>, you can have it use the relevant movement action instead.</p><p>At 8th level, add a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2350\">fly Speed</a> to your choices. A flying thrall remains airborne at the end of your turn even if it didn’t <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2312\">Fly</a> that turn.</p>",
+  "name": "Подвижные трэллы",
+  "html": "<p>Теперь ваши трэллы могут последовать за вами, куда бы вы ни отправились. Каждый из создаваемых вами трэллов имеет Скорость карабканья или Скорость плавания, на ваш выбор. Эта дополнительная Скорость равна их наземной Скорости, и каждый раз, когда вы можете отдать трэллу команду <i>Переместиться</i>, вместо этого вы можете позволить ему использовать действие движение, соответствующее этой дополнительной Скорости.</p><p>На 8-м уровне добавьте Скорость полёта к этим выборам. Летающие трэллы остаются в воздухе в конце вашего хода, даже если не использовали <i>Полёт</i> в этом ходу.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9109",
-  "source": "Impossible Magic pg. 35",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 35"
  },
  "feat-9110": {
-  "name": "Osteo Armaments",
-  "html": "<p>If you have bones, you have a weapon. You create a <i><a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2861\">+1 striking</a> weapon</i> in which you are proficient, made of bone and sinew. If this weapon requires <a href=\"https://2e.aonprd.com/Rules.aspx?ID=3193\">ammunition</a>, mundane bone ammunition is created when you <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2196\">reload</a> it. The weapon falls apart and is destroyed after 1 hour, if you aren’t holding the weapon at the end of your turn, or if you use this action again, whichever comes first.</p><p>At 8th level, you can destroy an adjacent thrall as part of using this action. If you do, the action gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=955\">thrall</a> trait and the weapon also gains a <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2835\"><i>decaying</i></a> rune, or the <i>greater decaying</i> rune if you’re 15th level or higher.</p><p>At 10th level, the weapon improves to a <i>+2 striking weapon</i>, increasing to a <i>+2 greater striking weapon</i> at 12th level, a <i>+3 greater striking weapon</i> at 16th level, or a <i>+3 major striking weapon</i> at 19th level.</p>",
+  "name": "Костяное вооружение",
+  "html": "<p>Если у вас есть кости, значит у вас есть оружие. Вы создаёте <em>разящее оружие +1</em> из кости и сухожилий, владению которым хотя бы обучены. Если это оружие требует амуниции, при перезарядке создаются простые костяные снаряды. Это оружие распадается через 1 час, если вы не удерживаете его на момент окончания вашего хода или когда вы используете это действие снова, в зависимости от того, что произойдёт раньше.</p><p> На 8-м уровне вы можете уничтожить находящегося рядом трэлла в рамках этого действия. Если вы так делаете, это действие приобретает признак трэлл, а ваше оружие также получает <i>Руну увядания</i>, либо <i>Отличную руну увядания</i>, если вы хотя бы 15-го уровня.</p><p>Это оружие улучшается до <em>разящего +2</em> на 10-м уровне, до <em>отличного разящего +2</em> на 12-м уровне, до <em>отлично разящего +3</em> на 16-м уровне, и до <em>превосходно разящего +3</em> оружия на 19-м уровне.</p><p><i>Эффект: Костяное вооружение</i></p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -372,23 +360,21 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9110",
-  "source": "Impossible Magic pg. 35",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 35"
  },
  "feat-9111": {
-  "name": "Overwhelming Harm",
-  "html": "<p>Your ability to manipulate void energy has led you to the conclusion that more is always better. Whenever you cast the 3-action version of <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1552\"><i>harm</i></a>, you can extend the area to a 60-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2387\">emanation</a>.</p>",
-  "prereqText": "mastery of life and death",
-  "prereqHtml": "mastery of life and death",
+  "name": "Всеобъемлющие раны",
+  "html": "<p>Ваше умение манипулировать энергией пустоты привело вас к заключению, что больше — всегда лучше. Когда вы сотворяете вариант <i>Нанесения ран</i> за 3 действия, вы можете увеличивать область до 60-футовой эманации.</p>",
+  "prereqText": "Мастерство над жизнью и смертью",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9111",
-  "source": "Impossible Magic pg. 35",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 35"
  },
  "feat-9112": {
-  "name": "Vampiric Spell",
-  "html": "<p>Your magic drains the life from your enemy. If the next action you use is to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2734\">Cast a Spell</a> that deals damage, you gain <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2321\">temporary Hit Points</a> equal to half the initial damage a single creature takes from this spell; calculate these temporary Hit Points using the creature that took the most damage from the spell. These temporary Hit Points last for 1 minute.</p>",
+  "name": "Вампирическое заклинание",
+  "html": "<p>Ваша магия вытягивает из врага жизнь. Если вашим следующим действием будет <i>Сотворение заклинания</i>, которое наносит урон, вы на 1 минуту получаете количество временных ОЗ, равное начальному урону, полученному одним существом от этого заклинания; для расчёта этих временных ОЗ используйте существо, получившее наибольший урон от этого заклинания.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -403,17 +389,16 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9112",
-  "source": "Impossible Magic pg. 35",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 35"
  },
  "feat-9113": {
-  "name": "Void Siphon (Necromancer)",
-  "html": "<p>You open your body to absorb <a href=\"https://2e.aonprd.com/Traits.aspx?ID=510\">void</a> energy. You gain <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2318\">resistance</a> equal to your level to the triggering void damage. After you take the triggering damage, you gain <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2321\">temporary Hit Points</a> equal to your level. These temporary Hit Points last for 1 round.</p>",
+  "name": "Поглощение пустоты (Некромант)",
+  "html": "<p>Вы открываетесь энергии пустоты, чтобы поглотить её. Вы получаете сопротивление спровоцировавшему урону пустотой, равное своему уровню. После применения спровоцировавшего урона вы на 1 минуту получаете количество временных ОЗ, равное своему уровню.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are living.",
-   "Trigger": "You would take <a href=\"https://2e.aonprd.com/Traits.aspx?ID=510\">void</a> damage."
+   "Триггер": "Вы должны получить урон пустотой",
+   "Требования": "Вы являетесь живым существом"
   },
   "traits": [
    {
@@ -426,38 +411,35 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9113",
-  "source": "Impossible Magic pg. 35",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 35"
  },
  "feat-9114": {
-  "name": "Bind Heroic Spirit",
-  "html": "<p>You bind the spirit of a dead hero into you, gaining some of their talent. You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2886\"><i>bind heroic spirit</i></a> grave spell.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=9162\">Final Union</a></p>",
-  "prereqText": "reaper fatal method",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/FatalMethods.aspx?ID=2\">reaper fatal method</a>",
+  "name": "Связывание героического духа",
+  "html": "<p>Вы связываете с собой дух мёртвого героя, обретая некоторые из его талантов. Вы изучаете могильное заклинание <i>Связывание героического духа</i>.</p>",
+  "prereqText": "Смертельный метод Жнеца",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9114",
-  "source": "Impossible Magic pg. 35",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 35"
  },
  "feat-9115": {
-  "name": "Bloody Tendrils",
-  "html": "<p>You create three immobile tendrils made of blood that lash out at your enemies. You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2888\"><i>bloody tendrils</i></a> grave spell.</p>",
+  "name": "Кровавые щупальца",
+  "html": "<p>Вы создаёте три неподвижных щупальца из крови, которые атакуют ваших врагов. Вы изучаете могильное заклинание <i>Кровавые щупальца</i>.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9115",
-  "source": "Impossible Magic pg. 35",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 35"
  },
  "feat-9116": {
-  "name": "Bone Burst",
-  "html": "<p>You destroy the thrall in an explosion of bone shards that fly toward the triggering creature, dealing 2d10 piercing damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2297\">basic</a> Reflex save against your spell DC.</p><p>The damage increases to 3d10 at 12th and to 4d10 at 18th level.</p>",
+  "name": "Костяной взрыв",
+  "html": "<p>Вы уничтожаете трэлла со взрывом костяных осколков, направленных в сторону спровоцировавшего существа, нанося ему  с простым спасброском Рефлекса. Этот урон увеличивается до 3d10 на 12-м уровне и до 4d10 на 18-м уровне.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "A creature adjacent to one of your thralls uses a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=645\">manipulate</a> action or a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=658\">move</a> action, makes a ranged <a href=\"https://2e.aonprd.com/Traits.aspx?ID=540\">attack</a>, or leaves a square during a move action it’s using, and you are within 30 feet of the thrall."
+   "Триггер": "Существо рядом с одним из ваших трэллов совершает действие с признаком воздействие или движение, совершает атаку дальнего боя или покидает квадрат во время действия движения, и вы находитесь в радиусе 30 футов от этого трэлла"
   },
   "traits": [
    {
@@ -470,12 +452,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9116",
-  "source": "Impossible Magic pg. 35",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 35"
  },
  "feat-9117": {
-  "name": "Collateral Reinforcement",
-  "html": "<p>With a combination of bony armor, extra flesh layers, and tactical incorporeal phasing, you protect your thralls from collateral damage. For 1 round, your thralls become immune to area and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=699\">splash</a> damage.</p>",
+  "name": "Площадное укрепление",
+  "html": "<p>Благодаря сочетанию костяной брони, дополнительных слоёв плоти и тактическому нематериальному фазированию, вы защищаете своих трэллов от площадного урона. На 1 раунд ваши трэллы получают иммунитет к урону по области и урону брызгами.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -486,25 +467,23 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9117",
-  "source": "Impossible Magic pg. 36",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 36"
  },
  "feat-9118": {
-  "name": "Conjurer of Corpses",
-  "html": "<p>You can call forth many kinds of undead to do your bidding. You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1706\"><i>summon undead</i></a> spell. <a href=\"https://2e.aonprd.com/Traits.aspx?ID=722\">Undead</a> creatures you summon with this spell can be destroyed and targeted by your spells or abilities as if they were thralls. You gain an additional spell slot each day at your highest level of necromancer spell slots. You can prepare only the <i>summon undead</i> spell in this slot.</p>",
-  "prereqText": "puppeteer fatal method",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/FatalMethods.aspx?ID=1\">puppeteer fatal method</a>",
+  "name": "Призыватель трупов",
+  "html": "<p>Вы можете призывать множество видов нежити, чтобы она вам служила. Вы изучаете заклинание <i>Призыв нежити</i>. Призываемые вами с помощью этого заклинания существа-нежить могут быть уничтожены вашими заклинаниями и умениями, как если бы были трэллами, и могут становиться целью таких заклинаний и умений. Каждый день вы получаете дополнительный слот заклинаний наивысшего ранга заклинаний некроманта. Вы можете подготавливать в нём только <em>призыв нежити</em>.</p>",
+  "prereqText": "Смертельный метод Кукловода",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9118",
-  "source": "Impossible Magic pg. 36",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 36"
  },
  "feat-9119": {
-  "name": "Corrupted Ground",
-  "html": "<p>The ground on which you stride is mere fuel that you burn with unholy void energies, scarring the earth in your wake. When a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=517\">holy</a> creature or <a href=\"https://2e.aonprd.com/MonsterFamilies.aspx?ID=458\">psychopomp</a> ends its turn within 10 feet of you, it takes 2 <a href=\"https://2e.aonprd.com/Traits.aspx?ID=737\">spirit</a> damage. If it’s a holy living creature, it takes an additional 2 <a href=\"https://2e.aonprd.com/Traits.aspx?ID=510\">void</a> damage. At 10th level and every 4 levels thereafter, the spirit and void damage each increase by 2. Corrupted Ground lasts for 1 minute, but you can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2311\">Dismiss</a> it.</p>",
-  "prereqText": "The Unholy Dead",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=9096\">The Unholy Dead</a>",
+  "name": "Осквернённая земля",
+  "html": "<p>Земля, по которой вы ступаете — лишь топливо, которое вы сжигаете нечестивыми энергиями пустоты, оставляя за собой лишь иссечённую почву. Когда святое существо или психопомп завершают свой ход в радиусе 10 футов от вас, они получают . Если это святое живое существо, оно получает дополнительные . На 10-м уровне и каждые 4 уровня после него духовный урон и урон пустотой увеличиваются на 2. <em>\"Осквернённая земля\"</em> длится 1 минуту, но вы можете <i>Развеять</i> её.</p>",
+  "prereqText": "Нечестивые мертвецы",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
@@ -533,14 +512,13 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9119",
-  "source": "Impossible Magic pg. 36",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 36"
  },
  "feat-9120": {
-  "name": "Hallowed Earth",
-  "html": "<p>The earth is both where the dead rise from and where they are put to rest. Your presence sanctifies the earth around you. When an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=521\">unholy</a> creature ends its turn within 10 feet of you, it takes 2 <a href=\"https://2e.aonprd.com/Traits.aspx?ID=737\">spirit</a> damage. If it’s an unholy <a href=\"https://2e.aonprd.com/Traits.aspx?ID=722\">undead</a> creature, it takes an additional 2 vitality damage. At 10th level and every 4 levels thereafter, the spirit and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=509\">vitality</a> damage each increase by 2. Hallowed Earth lasts for 1 minute, but you can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2311\">Dismiss</a> it.</p>",
-  "prereqText": "The Hallowed Dead",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=9093\">The Hallowed Dead</a>",
+  "name": "Священная земля",
+  "html": "<p>Земля — это то, откуда мертвецы восстают, и куда они возвращаются. Ваше присутствие освящает землю вокруг вас. Когда нечестивое существо завершает свой ход в радиусе 10 футов от вас, оно получает . Если это нечестивое существо-нежить, оно получает дополнительные . На 10-м уровне и каждые 4 уровня после него духовный урон и урон жизненностью увеличиваются на 2. <em>\"Священная земля\"</em> длится 1 минуту, но вы можете <i>Развеять</i> её.</p>",
+  "prereqText": "Священные мертвецы",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
@@ -569,16 +547,15 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9120",
-  "source": "Impossible Magic pg. 36",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 36"
  },
  "feat-9121": {
-  "name": "Reclaim Power",
-  "html": "<p>You use your thralls to restore yourself. Destroy up to three of your thralls within 60 feet and regain Hit Points equal to your level per thrall destroyed. If you destroy three thralls total, you can also decrease one of your <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=61\">clumsy</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=71\">enfeebled</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=76\">frightened</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=91\">sickened</a>, or <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=94\">stupefied</a> condition values by 1.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=9160\">Power Hungry</a></p>",
+  "name": "Возвращение силы",
+  "html": "<p>Вы используете своих трэллов, чтобы восстановиться. Уничтожьте вплоть до трёх своих трэллов в радиусе 60 футов и восстановите количество ОЗ, равное своему уровню за каждого уничтоженного трэлла. Если вы уничтожаете трёх трэллов, вы можете уменьшить значение одного из следующих состояний на 1: <i>Напуган</i>, <i>Неуклюжесть</i>, <i>Одурманен</i>, <i>Ослаблен</i> или <i>Тошнота</i>.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Frequency": "once per 10 minutes"
+   "Частота": "Раз в 10 минут"
   },
   "traits": [
    {
@@ -591,16 +568,27 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9121",
-  "source": "Impossible Magic pg. 36",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 36"
  },
  "feat-4602": {
   "name": "Стойкое колдовство",
-  "html": "<p>Вы уверены в своих колдовских приёмах и не теряете заклинания так просто. Если реакция должна прервать ваше колдовское действие, совершите <i>DC 15 Чистую проверку</i>. При успехе ваше действие не прерывается.</p>",
+  "html": "<p>Вы уверены в своих колдовских приёмах и не теряете заклинания так просто. Если реакция должна прервать ваше колдовское действие, совершите Чистую проверку. При успехе ваше действие не прерывается.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
+   {
+    "slug": "bard",
+    "name": "Бард"
+   },
+   {
+    "slug": "cleric",
+    "name": "Жрец"
+   },
+   {
+    "slug": "druid",
+    "name": "Друид"
+   },
    {
     "slug": "oracle",
     "name": "Оракул"
@@ -616,41 +604,43 @@
    {
     "slug": "witch",
     "name": "Ведьма"
+   },
+   {
+    "slug": "wizard",
+    "name": "Wizard"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4602",
   "source": "Player Core pg. 103"
  },
  "feat-9122": {
-  "name": "Zombie Horde",
-  "html": "<p>You raise what seems like an endless torrent of walking corpses. You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2912\"><i>zombie horde</i></a> grave spell.</p>",
+  "name": "Орда зомби (Некромант)",
+  "html": "<p>Вы поднимаете кажущийся нескончаемым поток ходячих трупов. Вы изучаете могильное заклинание <i>Орда зомби</i>.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9122",
-  "source": "Impossible Magic pg. 37",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 37"
  },
  "feat-9123": {
-  "name": "Conglomerate of Limbs",
-  "html": "<p>You call forth a lumbering mass of fleshy limbs. You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2894\"><i>conglomerate of limbs</i></a> grave spell.</p>",
+  "name": "Полчище конечностей",
+  "html": "<p>Вы призываете громоздкую массу мясистых конечностей. Вы изучаете могильное заклинание <i>Полчище конечностей</i>.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9123",
-  "source": "Impossible Magic pg. 37",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 37"
  },
  "feat-9124": {
-  "name": "Final Spite",
-  "html": "<p>You can channel the power of death into a poisonous spite. The triggering creature takes 4d4 <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=86\">persistent poison damage</a> with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2297\">basic</a> Fortitude save against your spell DC. If the creature kills you or your ally as part of the trigger, the creature gets a result one degree of success worse than it rolls on this save.</p>",
+  "name": "Финальная злость",
+  "html": "<p>Вы можете использовать это действие, даже будучи <i>При смерти</i>. Вы можете воплотить силу смерти в ядовитой атаке, полной злости. Спровоцировавшее существо получает 4d4 продолжительного урона ядом с простым спасброском Стойкости против вашего КС заклинаний. Если существо убивает вас или вашего союзника в рамках этого триггера, результат его спасброска считается на одну степень хуже.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "A creature reduces you or a living ally within 30 feet to 0 Hit Points. You can trigger this action even while <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=69\">dying</a>.",
-   "Frequency": "once per 10 minutes"
+   "Частота": "Раз в 10 минут",
+   "Триггер": "Существо уменьшает ваши ОЗ или ОЗ вашего союзника в радиусе футов до 0"
   },
   "traits": [
    {
@@ -663,12 +653,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9124",
-  "source": "Impossible Magic pg. 37",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 37"
  },
  "feat-9125": {
-  "name": "Infused Void",
-  "html": "<p>If the next action you use is to cast a grave spell that deals damage, creatures damaged by the spell take additional <a href=\"https://2e.aonprd.com/Traits.aspx?ID=510\">void</a> damage equal to the rank of the spell. If this void damage or the spell reduces one or more creatures to 0 Hit Points, you regain 1 <a href=\"https://2e.aonprd.com/Rules.aspx?ID=285\">Focus Point</a>. You can regain a Focus Point this way only once per 10 minutes.</p>",
+  "name": "Вливание пустоты",
+  "html": "<p>Если вашим следующим действием будет <i>Сотворение</i> могильного заклинания, которое наносит урон, получившие его существа получают дополнительный урон пустотой, равный рангу этого заклинания. Если этот урон пустотой или урон от заклинания уменьшает ОЗ одного или нескольких существ до 0, вы восстанавливаете 1 ОФ. Вы можете восстанавливать Очки Фокусировки таким образом только раз в 10 минут.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -691,16 +680,15 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9125",
-  "source": "Impossible Magic pg. 37",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 37"
  },
  "feat-9126": {
-  "name": "March of the Dead",
-  "html": "<p>You compel your horde of thralls, overwhelming your enemies. You command any number of thralls within 60 feet to Stride. After all their movement is complete, any enemy adjacent to three or more thralls must succeed at a Fortitude saving throw against your spell DC or become <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=70\">encumbered</a> and <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=92\">slowed</a> 1 until the start of your next turn.</p>",
+  "name": "Марш мёртвых",
+  "html": "<p>Вы отдаёте приказы своей орде трэллов, захлёстывая ими врагов. Вы отдаёте команду любому количеству трэллов в 60-футовой эманации <i>Переместиться</i>. После завершения этого движения все враги, находящиеся в радиусе трёх или более ваших трэллов, должны преуспеть в спасброске Стойкости против вашего КС заклинаний, иначе станут <i>Перегруженными</i> и <i>Замедленными 1</i> до начала вашего следующего хода.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Frequency": "once per day"
+   "Частота": "Раз в день"
   },
   "traits": [
    {
@@ -709,16 +697,15 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9126",
-  "source": "Impossible Magic pg. 37",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 37"
  },
  "feat-9127": {
-  "name": "Poison Drinker",
-  "html": "<p>You temporarily transform your digestive system to instead gain a burst of sustenance from the poison you ingest. You regain Hit Points equal to the level of the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=669\">poison</a> (or double the spell’s rank if the poison was caused by a spell), and you gain as much nourishment as one square meal.</p>",
+  "name": "Питьё яда",
+  "html": "<p>Вы временно изменяете свою пищеварительную систему, чтобы получить насыщение от яда, который поглотили. Вы восстанавливаете количество ОЗ, равное уровню яда (или удвоенному рангу заклинания, если яд был вызван им), и насыщаетесь, как если бы употребили одно полноценное блюдо.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You critically succeed on a Fortitude save against a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=669\">poison</a> effect."
+   "Триггер": "Вы критически преуспеваете в спасброске Стойкости против эффекта яда"
   },
   "traits": [
    {
@@ -735,27 +722,25 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9127",
-  "source": "Impossible Magic pg. 37",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 37"
  },
  "feat-9128": {
-  "name": "Sanguine Transference",
-  "html": "<p>You transfer your blood and soul into a thrall. You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2907\"><i>sanguine transference</i></a> grave spell.</p>",
+  "name": "Кровавый перенос",
+  "html": "<p>Вы переносите свою кровь и душу в трэлла. Вы изучаете могильное заклинание <i>Кровавый перенос</i>.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9128",
-  "source": "Impossible Magic pg. 37",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 37"
  },
  "feat-9129": {
-  "name": "Wings of Bone and Sinew",
-  "html": "<p>You can harness the power of death to craft wings from bones and a thin membrane of flesh. You destroy a thrall within 30 feet, fusing it with your body and shaping it into gruesome, bony wings. You gain a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2350\">fly Speed</a> of 30 feet for 1 minute. You can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2311\">Dismiss</a> these wings.</p><p>At 16th level, this action loses its frequency and gains an unlimited duration.</p>",
+  "name": "Крылья из жил и костей",
+  "html": "<p>Вы можете использовать силу смерти, чтобы создать крылья из костей с тонкой мембраной из плоти. Вы уничтожаете одного трэлла в радиусе 30 футов, сливая его со своим телом и делая из него устрашающие костяные крылья. Вы получаете Скорость полёта 30 футов на 1 минуту. Вы можете <i>Развеять</i> эти крылья. На 16-м уровне это действие теряет свою частоту и получает неограниченную продолжительность.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Frequency": "once per hour"
+   "Частота": "Раз в час"
   },
   "traits": [
    {
@@ -764,27 +749,25 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9129",
-  "source": "Impossible Magic pg. 37",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 37"
  },
  "feat-9130": {
-  "name": "Blossoming Gore",
-  "html": "<p>You create a field of bloody roses. You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2889\"><i>blossoming gore</i></a> grave spell.</p>",
+  "name": "Цветение крови",
+  "html": "<p>Вы создаёте поле кровавых роз. Вы изучаете могильное заклинание <i>Цветение крови</i>.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9130",
-  "source": "Impossible Magic pg. 37",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 37"
  },
  "feat-9131": {
-  "name": "Desperate Surge",
-  "html": "<p>You can conjure up at will the kind of strength that most beings only attain in life-or-death situations. You can attempt to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2376\">Grab</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2379\">Reposition</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2380\">Shove</a>, or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2382\">Trip</a> a creature using a spell attack roll instead of an <a href=\"https://2e.aonprd.com/Skills.aspx?ID=36\">Athletics</a> check.</p><p>You can recharge this ability early by making an unarmed Strike to destroy one of your thralls within your reach.</p>",
+  "name": "Отчаянный порыв",
+  "html": "<p>Вы можете по желанию призывать ту силу, которую большинство существ может раскрыть только в смертельно опасных ситуациях. Вы можете попытаться Опрокинуть, Переставить, Схватить или Толкнуть существо, используя бросок атаки заклинанием вместо проверки Атлетики.<p></p>Вы можете перезарядить <em>\"Отчаянный порыв\"</em> досрочно, совершив безоружный <i>Удар</i> против трэлла в своей досягаемости и уничтожив его.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Frequency": "once per 10 minutes"
+   "Частота": "Раз в 10 минут"
   },
   "traits": [
    {
@@ -793,34 +776,31 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9131",
-  "source": "Impossible Magic pg. 37",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 37"
  },
  "feat-9132": {
-  "name": "Expanded Necromancy",
-  "html": "<p>You delve into other magical traditions. Add the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1998\"><i>grisly growths</i></a> spell to your dirge. Add the following spells to your dirge as soon as you gain the ability to cast necromancer spells of that rank: 7th: <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1519\"><i>execute</i></a>, 8th: <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1484\"><i>desiccate</i></a>, 9th: <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1596\"><i>massacre</i></a>. You can prepare and cast these spells as <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=3\">occult</a> spells.</p>",
+  "name": "Расширенная некромантия",
+  "html": "<p>Вы изучаете другие колдовские обычаи. Добавьте <i>Жуткие наросты</i> в свою панихиду. Также добавьте следующие заклинания в свою панихиду, как только получите возможность сотворять заклинания некроманта соответствующего ранга:</p><ul><li><strong>7-й:</strong> <i>Казнить</i></li><li><strong>8-й:</strong> <i>Иссушение</i></li><li><strong>9-й:</strong> <i>Резня</i></li></ul><p>Вы можете подготавливать и сотворять их как оккультные заклинания.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9132",
-  "source": "Impossible Magic pg. 37",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 37"
  },
  "feat-9133": {
-  "name": "Necromantic Lifesense",
-  "html": "<p>Your connection to life and death allows you to sense the life force of a creature with a glance. You gain <a href=\"https://2e.aonprd.com/MonsterAbilities.aspx?ID=67\">lifesense</a> as an <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2407\">imprecise sense</a> with a range of 30 feet. This allows you to sense the life force of living and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=722\">undead</a> creatures within the listed range. The sense can distinguish between the vitality energy animating living creatures and the void energy animating undead creatures, much as sight distinguishes colors.</p><p>Additionally, you know the current Hit Points and <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2321\">temporary Hit Points</a> of any living or undead creature you can see within 30 feet.</p>",
+  "name": "Некромантическая жизнечувствительность",
+  "html": "<p>Ваша связь с жизнью и смертью позволяет вам чувствовать жизненную силу существа, лишь бросив на него взгляд. Вы получаете жизнечувствительность как <i>Неточное</i> чувство с дистанцией 30 футов. Это чувство позволяет вам ощущать живых и существ-нежить в пределах дистанции. Также это чувство позволяет различать энергию жизненности, питающую живых существ, и энергию пустоты, оживляющую нежить, подобно тому, как зрение позволяет различать цвета.</p><p>Кроме того, вы знаете текущие и временные ОЗ всех живых существ и существ-нежити в радиусе 30 футов, которых можете видеть.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9133",
-  "source": "Impossible Magic pg. 37",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 37"
  },
  "feat-9134": {
-  "name": "Overburdening Spell",
-  "html": "<p>You have learned how to weigh down your enemies’ life essence. If the next action you use is to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2734\">Cast a Spell</a> that targets a single creature, unless the target is unaffected by the spell, the target takes a –15-foot status penalty to its Speeds for 1 round (this penalty is doubled for <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2349\">climb</a>, <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2350\">fly</a>, and <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2351\">swim Speeds</a>).</p>",
+  "name": "Обременяющее заклинание",
+  "html": "<p>Вы научились отягощать своих врагов их собственной жизненной эссенцией. Если вашим следующим действием будет <i>Сотворение заклинания</i>, целью которого является одно существо, оно получит штраф состояния −15 футов к своим Скоростям на 1 раунд (этот штраф удваивается для Скоростей карабканья, плавания и полёта), если только не остаётся невредимой после этого заклинания.</p><p><i>Эффект: Обременяющее заклинание</i></p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -839,12 +819,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9134",
-  "source": "Impossible Magic pg. 37",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 37"
  },
  "feat-4614": {
   "name": "Ускоренное колдовство",
-  "html": "<p><b>Бард:</b> Если вашим следующим действием будет сотворение чар барда или заклинания барда, которое хотя бы на 2 ранга ниже, чем наивысший слот заклинания барда, который вам доступен, снизьте количество действий, необходимых для его сотворения, на 1 (до минимума в 1 действие).</p><p><b>Ведьма:</b> Вы ускоряете своё колдовство. Если вашим следующим действием будет сотворение чар ведьмы или заклинания ведьмы, которое хотя бы на 2 ранга ниже, чем наивысший слот заклинания ведьмы, который вам доступен, снизьте количество действий, необходимых для его сотворения, на 1 (до минимума в 1 действие).</p><p><b>Волшебник:</b> Напрягая разум, вы сокращаете формулы заклинаний, как только можете, в результате чего получается более короткое, но гораздо более сложное заклинание. Если вашим следующим действием будет сотворение чар волшебника или заклинания волшебника, которое хотя бы на 2 ранга ниже, чем наивысший слот заклинания волшебника, который вам доступен, снизьте количество действий, необходимых для его сотворения, на 1 (до минимума в 1 действие).</p><p><b>Остальные:</b> Если вашим следующим действием будет сотворение чар класса или заклинания класса, которое хотя бы на 2 ранга ниже, чем наивысший слот заклинания класса, который вам доступен, снизьте количество действий, необходимых для его сотворения, на 1 (до минимума в 1 действие).</p>",
+  "html": "<p><strong>Бард:</strong> Если вашим следующим действием будет сотворение чар барда или заклинания барда, которое хотя бы на 2 ранга ниже, чем наивысший слот заклинания барда, который вам доступен, снизьте количество действий, необходимых для его сотворения, на 1 (до минимума в 1 действие).</p><p><strong>Ведьма:</strong> Вы ускоряете своё колдовство. Если вашим следующим действием будет сотворение чар ведьмы или заклинания ведьмы, которое хотя бы на 2 ранга ниже, чем наивысший слот заклинания ведьмы, который вам доступен, снизьте количество действий, необходимых для его сотворения, на 1 (до минимума в 1 действие).</p><p><strong>Волшебник:</strong> Напрягая разум, вы сокращаете формулы заклинаний, как только можете, в результате чего получается более короткое, но гораздо более сложное заклинание. Если вашим следующим действием будет сотворение чар волшебника или заклинания волшебника, которое хотя бы на 2 ранга ниже, чем наивысший слот заклинания волшебника, который вам доступен, снизьте количество действий, необходимых для его сотворения, на 1 (до минимума в 1 действие).</p><p><strong>Остальные:</strong> Если вашим следующим действием будет сотворение чар класса или заклинания класса, которое хотя бы на 2 ранга ниже, чем наивысший слот заклинания класса, который вам доступен, снизьте количество действий, необходимых для его сотворения, на 1 (до минимума в 1 действие).</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
@@ -852,8 +831,16 @@
   },
   "traits": [
    {
+    "slug": "bard",
+    "name": "Бард"
+   },
+   {
     "slug": "concentrate",
     "name": "Концентрация"
+   },
+   {
+    "slug": "oracle",
+    "name": "Оракул"
    },
    {
     "slug": "sorcerer",
@@ -862,14 +849,22 @@
    {
     "slug": "spellshape",
     "name": "Форма заклинаний"
+   },
+   {
+    "slug": "witch",
+    "name": "Ведьма"
+   },
+   {
+    "slug": "wizard",
+    "name": "Wizard"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4614",
   "source": "Player Core pg. 105"
  },
  "feat-9135": {
-  "name": "Skeletal Extension",
-  "html": "<p>You make use of what remains of a thrall to extend your limbs to unnatural lengths. If the next action you take is to cast a grave spell that destroys a thrall, pieces of the thrall fuse with you to extend the length of your limbs. Until the end of the turn, your reach increases by 10 feet, and you can move 15 feet whenever you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2304\">Step</a>.</p>",
+  "name": "Удлинение скелета",
+  "html": "<p>Вы используете останки трэлла, чтобы удлинить свои конечности до неестественных размеров. Если вашим следующим действием будет <i>Сотворение</i> могильного заклинания, которое уничтожает трэлла, его части сливаются с вами, чтобы удлинить ваши конечности. До конца вашего следующего хода ваша досягаемости увеличивается на 10 футов, и вы можете двигаться на 15 футов, когда <i>Шагаете</i>.</p><p><i>Эффект: Удлинение скелета</i></p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -888,12 +883,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9135",
-  "source": "Impossible Magic pg. 38",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 38"
  },
  "feat-9136": {
-  "name": "Speak with Days Long Dead",
-  "html": "<p>You channel the essences and echoes of spirits long dead that reside within a location, an object, or a bloodline. You spend 10 minutes and must be within the location, be able to touch a piece of the object, or drink a drop of blood of the bloodline as appropriate to the spirits you wish to channel. You learn one piece of information or about one significant event relating directly to the location, object, or bloodline that has occurred within the last year. You can channel any given target only once every 24 hours.</p><p>At 12th level, you can learn about information or events that took place within the last decade, within the last century if you are 16th level, or at any point in history at 20th level.</p>",
+  "name": "Разговор с давно ушедшими",
+  "html": "<p>Вы призываете эссенции и отголоски давно умерших духов, обитающих в каком-либо месте, предмете или роду. Вы тратите 10 минут и должны находиться в соответствующем месте, иметь возможность касаться части соответствующего объекта или мочь испить каплю крови соответствующего рода, в зависимости от духов, к которым вы хотите воззвать. Вы узнаёте один элемент информации, связанный с этим местом, объектом или родом, либо об одном напрямую связанным с ними событиями, которое произошло за последний год. Вы можете взывать к каждой цели лишь раз в 24 часа.</p><p>На 12-м уровне вы можете узнать информацию или о событиях, произошедших за последнее десятилетие. Если же вы 16-го уровня, то за прошедшее столетие, а если 20-го — в любой момент истории.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -904,89 +898,81 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9136",
-  "source": "Impossible Magic pg. 38",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 38"
  },
  "feat-9137": {
-  "name": "Become as Spirit",
-  "html": "<p>You can move through an unwilling creature’s spaces as if they were <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2366\">difficult terrain</a>. Additionally, you <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2367\">ignore natural difficult terrain</a> and gain a +2 circumstance bonus to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2296\">Escape</a> attempts. Whenever you destroy a thrall, you gain <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2318\">resistance</a> to all damage (except <a href=\"https://2e.aonprd.com/Traits.aspx?ID=610\">force</a>, <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2840\"><i>ghost touch</i></a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=737\">spirit</a>, or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=509\">vitality</a>) equal to half your level for 1 round.</p>",
-  "prereqText": "spirit grim fascination",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/GrimFascinations.aspx?ID=4\">spirit grim fascination</a>",
+  "name": "Становление духом",
+  "html": "<p>Вы можете двигаться через пространства несогласных существ, как если бы они были <i>Сложной местностью</i>. Помимо этого, вы игнорируете естественную сложную местность и получаете бонус обстоятельства +2 к своим попыткам <i>Вырваться</i>. Всякий раз, когда вы уничтожаете трэлла, вы на 1 раунд получаете сопротивление всему урону (кроме силы, <em>призрачного касания</em>, духовного урона и урона жизненностью), равное половине своего уровня.</p><p><i>Эффект: Становление духом</i></p>",
+  "prereqText": "Мрачное увлечение Духом",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9137",
-  "source": "Impossible Magic pg. 38",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 38"
  },
  "feat-9138": {
-  "name": "Bridge of Graves",
-  "html": "<p>You create a massive line of grave dirt that thralls can easily traverse. You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2892\"><i>bridge of graves</i></a> grave spell.</p>",
+  "name": "Мост из могил",
+  "html": "<p>Вы создаёте огромную линию могильной земли, по которой с лёгкостью могут проходить трэллы. Вы изучаете могильное заклинание <i>Мост из могил</i>.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9138",
-  "source": "Impossible Magic pg. 38",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 38"
  },
  "feat-9139": {
-  "name": "Endless Return",
-  "html": "<p>You can return your enemies as thralls without a second thought. At the start of each of your turns, you gain an additional reaction that you can use only for Inevitable Return.</p>",
-  "prereqText": "inevitable return",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Actions.aspx?ID=4263\">inevitable return</a>",
+  "name": "Бесконечное возвращение",
+  "html": "<p>Вы можете возвращать своих врагов в качестве трэллов, не задумываясь. В начале каждого своего хода вы получаете дополнительную реакцию, которую можете использовать только для <i>Неизбежного возвращения</i>.</p>",
+  "prereqText": "Неизбежное возвращение",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9139",
-  "source": "Impossible Magic pg. 38",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 38"
  },
  "feat-9140": {
-  "name": "Grave Focus",
-  "html": "<p>Studying necromancy in great depth has perfected your ability to find the links between life and death where you least expected. Whenever you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2621\">Refocus</a>, completely refill your <a href=\"https://2e.aonprd.com/Rules.aspx?ID=285\">focus pool</a>.</p>",
-  "prereqText": "grave spells",
-  "prereqHtml": "grave spells",
+  "name": "Могильная сосредоточенность",
+  "html": "<p>Благодаря предельно глубокому изучению некромантии, вы отточили своё умение находить связь между жизнью и смертью даже в самых неожиданных случаях. Когда вы <i>Фокусируетесь</i>, вы полностью восстанавливаете свой запас Очков Фокусировки.</p>",
+  "prereqText": "Могильные заклинания",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9140",
-  "source": "Impossible Magic pg. 39",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 39"
  },
  "feat-9141": {
-  "name": "Reinforced Skeleton",
-  "html": "<p>You take on the toughness and lightness of bone. You gain <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2318\">resistance</a> equal to half your level to two damage types; one is your choice of <a href=\"https://2e.aonprd.com/Traits.aspx?ID=555\">cold</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=586\">electricity</a>, or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=604\">fire</a>, and the other is your choice of slashing or piercing. You also gain a +5- foot status bonus to your Speeds. Whenever you destroy a thrall, this bonus to your Speeds increases to +10 feet for 1 round.</p>",
-  "prereqText": "bone grim fascination",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/GrimFascinations.aspx?ID=2\">bone grim fascination</a>",
+  "name": "Укреплённый скелет",
+  "html": "<p>Вы перенимаете крепость и лёгкость кости. Вы получаете сопротивление двум типам урона на свой выбор, равное половине своего уровня: один — огонь, холод или электричество, а другой — колющий или рубящий. Также вы получаете бонус состояния +5 футов к своим Скоростям. Каждый раз, когда вы уничтожаете своего трэлла, этот бонус к Скоростям увеличивается до +10 на 1 раунд.</p><p><i>Эффект: Укреплённый скелет</i></p>",
+  "prereqText": "Мрачное увлечение Костями",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9141",
-  "source": "Impossible Magic pg. 39",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 39"
  },
  "feat-9142": {
-  "name": "Sanguine Mastery",
-  "html": "<p>Your mastery over the intricacies of your fascination has allowed you to infuse your own blood with additional healing properties while increasing your ability to bleed out any foes that stand against you. You gain <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2318\">resistance</a> to <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=86\">bleed</a> damage equal to half your level. Additionally, if an enemy within 30 feet of you is bleeding, you gain <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2322\">fast healing</a> equal to half your level. This fast healing is deactivated while you have the <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=69\">dying</a> condition.</p><p>In addition, whenever you destroy a thrall, a creature adjacent to the thrall takes 1 persistent bleed damage. If that creature is already taking bleed damage, instead increase its bleed damage by 1. A creature can have its bleed damage increased in this way only once per round.</p>",
-  "prereqText": "blood grim fascination",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/GrimFascinations.aspx?ID=1\">blood grim fascination</a>",
+  "name": "Кровавое мастерство",
+  "html": "<p>Ваше мастерство в тонкостях своего увлечение позволило вам наделять собственную кровь дополнительными целительными свойствами, также усиливая свою способность обескровливать тех противников, что противостоят вам. Вы получаете сопротивление урону кровотечением, равное половине своего уровня. Помимо этого, если в радиусе 30 футов от вас есть кровоточащий враг, вы получаете <i>Быстрое исцеление</i> со значением, равным половине своего уровня. Это быстрое исцеление отключается на время, пока у вас есть состояние <i>При смерти</i>.</p><p>Помимо этого, каждый раз, когда вы уничтожаете трэлла, одно находящееся рядом с ним существо получает 1 продолжительного урона кровотечением. Если это существо уже получало продолжительный урон кровотечением, вместо этого он увеличивается на 1. Урон кровотечением для каждого существа может быть увеличен таким образом только раз в раунд.</p>",
+  "prereqText": "Мрачное увлечение Кровью",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9142",
-  "source": "Impossible Magic pg. 39",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 39"
  },
  "feat-9143": {
-  "name": "Thick Skin",
-  "html": "<p>You thicken your skin by adding an impossibly thin layer of dense muscle directly under the surface. Increase your maximum Hit Points by your level. The first time each round you destroy a thrall, each enemy adjacent to you must succeed at a Fortitude save against your spell DC or become <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=91\">sickened</a> 1.</p>",
-  "prereqText": "flesh grim fascination",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/GrimFascinations.aspx?ID=3\">flesh grim fascination</a>",
+  "name": "Толстая кожа",
+  "html": "<p>Вы делаете свою кожу более толстой, добавляя невероятно тонкий слой плотных мышц прямо под её поверхностью. Увеличьте свои максимальные ОЗ на значение, равное своему уровню. Каждый раз, когда вы уничтожаете трэлла, все находящиеся рядом с вами враги должны преуспеть в спасброске Стойкости против вашего КС заклинаний, иначе получат <i>Тошноту 1</i>.</p>",
+  "prereqText": "Мрачное увлечение Плотью",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9143",
-  "source": "Impossible Magic pg. 39",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 39"
  },
  "feat-9144": {
-  "name": "Amalgamate",
-  "html": "<p>You create a single mighty abomination using the pieces of two expendable thralls. You destroy two of your thralls within 30 feet that are adjacent to each other, fusing them into an amalgamation. An amalgamation is a single Large thrall with a reach of 10 feet and a Speed of 25 feet. It gains a status bonus to damage rolls on its Strikes equal to your level.</p>",
+  "name": "Слияние",
+  "html": "<p>Вы создаёте одно могучее чудище, используя части двух расходных трэллов. Вы уничтожаете двух своих трэллов в радиусе 30 футов, находящихся рядом друг с другом, сливая их в одно целое. Слияние является одним Большим трэллом с досягаемостью 10 футов и Скоростью 25 футов. Оно получает бонус состояния к броскам урона своих \"Ударов\", равное своему уровню.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -1001,16 +987,15 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9144",
-  "source": "Impossible Magic pg. 39",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 39"
  },
  "feat-9145": {
-  "name": "Blood Pool",
-  "html": "<p>You use the lifeblood of your enemies to heal your allies. You pool the blood of the creature on the ground in a space adjacent to the triggering creature, infusing it with healing properties. The pool lasts for 1 minute or until absorbed by an ally. When an ally enters a space with a blood pool, they can absorb the blood pool as a free action, regaining Hit Points equal to your level.</p>",
+  "name": "Лужа крови",
+  "html": "<p>Вы используете жизненную силу своих врагов для исцеления союзников. Вы превращаете кровь существа в лужу на земле, в пространстве рядом со спровоцировавшим существом, наделяя её целительными свойствами. Эта лужа существует 1 минуту или до тех пор, пока не будет поглощена союзником. Когда союзник входит в пространство с лужей крови, он может поглотить её свободным действием, восстанавливая количество ОЗ, равное вашему уровню.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "A creature with blood within 30 feet of you dies or takes <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=86\">bleed</a> damage."
+   "Триггер": "Существо с кровью в радиусе 30 футов от вас умирает или получает урон кровотечением"
   },
   "traits": [
    {
@@ -1023,16 +1008,15 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9145",
-  "source": "Impossible Magic pg. 39",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 39"
  },
  "feat-9146": {
-  "name": "Instinctual Creation",
-  "html": "<p>You have trained to never be caught without some semblance of necromantic defense. You create two thralls in spaces adjacent to you.</p>",
+  "name": "Инстинктивное создание",
+  "html": "<p>Вы научились избегать ситуаций, когда вас застигают без хоть какой-либо некромантической защиты. Вы создаёте двух трэллов в пространствах рядом с собой.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You roll initiative."
+   "Триггер": "Вы бросаете инициативу"
   },
   "traits": [
    {
@@ -1045,12 +1029,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9146",
-  "source": "Impossible Magic pg. 39",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 39"
  },
  "feat-9147": {
-  "name": "Ocular Flesh",
-  "html": "<p>You create a fleshy eyeball that is the size of a marble. You can take a single action, which has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=561\">concentrate</a> trait, to look through any of your eyeballs until the start of your next turn. An eyeball can be manipulated like a marble, such as being rolled or thrown. One can also be affixed to a surface, for example a wall, with 1 minute’s work. An eyeball lasts for 24 hours, and you can maintain a total of three eyeballs at any given time. Creating a fourth destroys the oldest eyeball.</p><p>Eyeballs are very small but are easy to spot. A creature actively <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2301\">Seeking</a> or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2630\">Searching</a> automatically finds an eyeball. They’re also not very sturdy and can be destroyed with an <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2297\">Interact</a> action.</p>",
+  "name": "Глазная плоть",
+  "html": "<p>Вы создаете мясистый глаз размером с небольшой шарик. Вы можете использовать одиночное действие с признаком концентрация, чтобы смотреть через любой из своих глаз до начала вашего следующего хода. Глазом можно пользоваться как обычным шариком — его можно катать или бросать. Также его можно прикрепить к поверхности, например к стене, за 1 минуту. Глаз существует 24 часа, и в любой момент времени вы можете иметь не более трёх таких глаз. Создание четвёртого глаза приводит к уничтожению самого старого.</p><p>Глаза очень маленькие, но их легко заметить. Когда существо активно использует <i>Поиск</i> или <i>Ищет</i>, оно автоматически находит глаза. Также они не очень прочные и могут быть уничтожены действием <i>Взаимодействуете</i>.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -1061,36 +1044,33 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9147",
-  "source": "Impossible Magic pg. 39",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 39"
  },
  "feat-9148": {
-  "name": "Recurring Nightmare",
-  "html": "<p>You summon a lingering spirit that just won’t stay dead. You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2906\"><i>recurring nightmare</i></a> grave spell.</p>",
+  "name": "Повторяющийся кошмар",
+  "html": "<p>Вы призываете духа, который не желает оставаться мёртвым. Вы изучаете могильное заклинание <i>Возвращающийся кошмар</i>.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9148",
-  "source": "Impossible Magic pg. 39",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 39"
  },
  "feat-9149": {
-  "name": "Skeletal Lancers",
-  "html": "<p>You create a myriad of swift skeletal warriors. You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2908\"><i>skeletal lancers</i></a> grave spell.</p>",
+  "name": "Скелеты-копейщики",
+  "html": "<p>Вы создаёте множество стремительных воинов-скелетов. Вы изучаете могильное заклинание <i>Скелеты-копейщики</i>.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9149",
-  "source": "Impossible Magic pg. 39",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 39"
  },
  "feat-9150": {
-  "name": "Unholy Resurrection",
-  "html": "<p>You can bring back the recently deceased, but at what cost? You add <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1645\"><i>raise dead</i></a> to your dirge and can cast it as an <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=3\">occult</a> spell. However, when you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2734\">Cast this Spell</a>, the returned creature gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=722\">undead</a> trait. (The creature knows it will return as undead when it decides whether to return.) Only powerful magic such as a <a href=\"https://2e.aonprd.com/Rituals.aspx?ID=125\"><i>wish</i></a> ritual can return the target to true life again. You gain an additional spell slot each day at your highest rank of necromancer spell slots. You can prepare only the <i>raise dead</i> spell in this slot.</p>",
-  "prereqText": "You aren’t holy.",
-  "prereqHtml": "You aren’t <a href=\"https://2e.aonprd.com/Traits.aspx?ID=517\">holy</a>.",
+  "name": "Нечестивое возрождение",
+  "html": "<p>Вы можете возвращать недавно умерших к жизни, но какой ценой? Вы добавляете заклинание <i>Вернуть к жизни</i> в свою панихиду и можете сотворять его как оккультное заклинание. Однако, когда вы <i>Сотворяете</i> это заклинание, воскрешённое существо получает признак нежить (существо знает, что будет воскрешено в виде нежити, когда принимает решение о возвращении). Только могущественная магия — такая, как ритуал <i>Желание</i> — может вернуть цель к истинной жизни снова. Каждый день вы получаете дополнительный слот заклинаний наивысшего ранга заклинаний некроманта. Вы можете подготавливать в нём только <em>возвращение к жизни</em>.</p>",
+  "prereqText": "Вы не являетесь святым",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
@@ -1103,12 +1083,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9150",
-  "source": "Impossible Magic pg. 39",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 39"
  },
  "feat-9151": {
-  "name": "Anatomical Quartering",
-  "html": "<p>You briefly separate into four forms that share your space. One is made of blood, one of bones, one of flesh, and one of spirit. Make up to four <a href=\"https://2e.aonprd.com/Actions.aspx?ID=1167\">Strikes</a>, each against a different target. All physical damage from the final Strike instead becomes <a href=\"https://2e.aonprd.com/Traits.aspx?ID=737\">spirit</a> damage. Each attack counts toward your multiple attack penalty, but you don’t increase your penalty until you have made all your attacks.</p>",
+  "name": "Анатомическое разделение",
+  "html": "<p>Вы на краткий миг разделяетесь на четыре формы, находящиеся в вашем пространстве. Первая сделана из крови, вторая — из костей, третья — из плоти, а четвёртая — из духа. Совершите вплоть до четырёх <i>Ударов</i>, каждый по новой цели. Весь физический урон от последнего \"Удар\" становится духовным уроном. Все атаки учитываются при подсчёте вашего штрафа множественных атак, но он не увеличивается, пока вы все их не завершите.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -1119,16 +1098,15 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9151",
-  "source": "Impossible Magic pg. 40",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 40"
  },
  "feat-9152": {
-  "name": "Beckoning Dirge",
-  "html": "<p>Your dirge beckons, overflowing into a thrall within 60 feet. This turn, you can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2734\">Cast one Spell</a> that’s in your dirge without spending a spell slot or even having it prepared. The maximum rank of this spell is 1 rank lower than your highest-rank necromancer spell slot. The chosen thrall becomes the point of origin for your spell, and you calculate range and cover from its space instead of yours. The thrall is then destroyed.</p>",
-  "prereqText": "puppeteer fatal method",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/FatalMethods.aspx?ID=1\">puppeteer fatal method</a>",
+  "name": "Звучная панихида",
+  "html": "<p>Ваша панихида звучит раскатисто, переходя в трэлла в радиусе 60 футов. В этом ходу вы можете <i>Сотворить</i> одно заклинание из своей панихиды без расходования слота и необходимости иметь его подготовленным. Максимальный ранг этого заклинания на 1 ниже, чем ваш самый высокоранговый слот заклинаний некроманта. Выбранный трэлл становится источником этого заклинания, и вы рассчитываете дистанцию и <i>Укрытие</i> от его пространства, а не от своего. После этого этот трэлл уничтожается.</p>",
+  "prereqText": "Смертельный метод Кукловода",
+  "prereqHtml": "",
   "fields": {
-   "Frequency": "once per day"
+   "Частота": "Раз в день"
   },
   "traits": [
    {
@@ -1137,17 +1115,16 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9152",
-  "source": "Impossible Magic pg. 40",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 40"
  },
  "feat-9153": {
-  "name": "Desperate Revival",
-  "html": "<p>On the verge of death, you drain the life of all around you in a desperate attempt to remain alive. You avoid being knocked out and remain at 1 Hit Point. Each creature in a 60-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2387\">emanation</a> must attempt a Fortitude saving throw against your spell DC. You regain Hit Points equal to the total damage dealt, up to a maximum of half your maximum Hit Points.</p><p><b>Critical Success</b> The target is unaffected.</p><p><b>Success</b> The target takes <a href=\"https://2e.aonprd.com/Traits.aspx?ID=510\">void</a> damage equal to half its level.</p><p><b>Failure</b> The target takes void damage equal to its level.</p><p><b>Critical Failure</b> The target takes void damage equal to double its level.</p>",
+  "name": "Отчаянное возрождение",
+  "html": "<p>Находясь на пороге смерти, вы вытягиваете жизнь из всего вокруг в отчаянной попытке остаться в живых. Вы избегаете нокаута и остаётесь с 1 ОЗ. Все существа в 60-футовой эманации должны совершить спасбросок Стойкости против вашего КС заклинаний. Вы восстанавливаете количество ОЗ, равное суммарному нанесённому урону, вплоть до половину от своих максимальных ОЗ.</p><hr><p><strong>Критический успех:</strong> Цель невредима.</p><p><strong>Успех:</strong> Цель получает урон пустотой, равный половине своего уровня.</p><p><strong>Провал:</strong> Цель получает урон пустотой, равный своему уровню.</p><p><strong>Критический провал:</strong> Цель получает урон пустотой, равный своему удвоенному уровню.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You would be reduced to 0 Hit Points but not killed.",
-   "Frequency": "once per day"
+   "Частота": "Раз в день",
+   "Триггер": "Ваши ОЗ должны уменьшиться до 0, но вы не будете убиты"
   },
   "traits": [
    {
@@ -1164,8 +1141,7 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9153",
-  "source": "Impossible Magic pg. 40",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 40"
  },
  "feat-4629": {
   "name": "Непринуждённая концентрация",
@@ -1173,9 +1149,17 @@
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Триггер": "Начинается ваш ход."
+   "Триггер": "Начинается ваш ход"
   },
   "traits": [
+   {
+    "slug": "bard",
+    "name": "Бард"
+   },
+   {
+    "slug": "druid",
+    "name": "Друид"
+   },
    {
     "slug": "sorcerer",
     "name": "Чародей"
@@ -1183,58 +1167,62 @@
    {
     "slug": "summoner",
     "name": "Призыватель"
+   },
+   {
+    "slug": "witch",
+    "name": "Ведьма"
+   },
+   {
+    "slug": "wizard",
+    "name": "Wizard"
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4629",
   "source": "Player Core pg. 106"
  },
  "feat-9155": {
-  "name": "Flesh Tsunami",
-  "html": "<p>You unleash a wave of melted flesh. You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2899\"><i>flesh tsunami</i></a> grave spell.</p>",
+  "name": "Цунами плоти",
+  "html": "<p>Вы призываете волну оплывшей плоти. Вы изучаете могильное заклинание <i>Цунами плоти</i>.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9155",
-  "source": "Impossible Magic pg. 40",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 40"
  },
  "feat-9156": {
-  "name": "Temporary Possession",
-  "html": "<p>You temporarily possess of a creature's body. You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2910\"><i>temporary possession</i></a> grave spell.</p>",
+  "name": "Временная одержимость",
+  "html": "<p>Вы временно берёте контроль над телом существа. Вы изучаете могильное заклинание <i>Временная одержимость</i>.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9156",
-  "source": "Impossible Magic pg. 40",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 40"
  },
  "feat-9157": {
-  "name": "Calcification",
-  "html": "<p>You attempt to turn a creature into pure bone. You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2893\"><i>calcification</i></a> grave spell.</p>",
+  "name": "Кальцификация",
+  "html": "<p>Вы пытаетесь превратить существо в чистую кость. Вы изучаете могильное заклинание <i>Кальцификация</i>.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9157",
-  "source": "Impossible Magic pg. 41",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 41"
  },
  "feat-9158": {
-  "name": "Dread Mosquito Storm",
-  "html": "<p>You release a massive swarm of deadly bloodsuckers. You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2898\"><i>dread mosquito storm</i></a> grave spell.</p>",
+  "name": "Шторм ужасных москитов",
+  "html": "<p>Вы создаёте огромный рой смертоносных кровососов. Вы изучаете могильное заклинание <i>Шторм ужасных москитов</i>.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9158",
-  "source": "Impossible Magic pg. 41",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 41"
  },
  "feat-9159": {
-  "name": "Ectoplasmic Aura",
-  "html": "<p>For the next 10 minutes, you and all allies in a 30-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2387\">emanation</a> from you gain a +1 circumstance bonus to AC as the air between you and your enemies thickens with ectoplasm. Additionally, any enemy that ends its turn in this aura must attempt a Fortitude saving throw against your spell DC. On a failure, it can’t use reactions until the start of its next turn. You can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2311\">Dismiss</a> this aura.</p>",
+  "name": "Эктоплазматическая аура",
+  "html": "<p>В течение следующих 10 минут вы и все союзники в 30-футовой эманации вокруг вас получаете бонус обстоятельства +1 к КБ, так как воздух между вами и вашими врагами пропитывается эктоплазмой. Помимо этого, любой враг, завершающий свой ход в этой ауре, должен совершить спасбросок СпасбросокСтойкости против вашего КС заклинаний. При провале он не может использовать реакции до начала своего следующего хода. Вы можете <i>Развеять</i> это заклинание.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -1257,49 +1245,45 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9159",
-  "source": "Impossible Magic pg. 41",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 41"
  },
  "feat-9160": {
-  "name": "Power Hungry",
-  "html": "<p>You focus your hunger, allowing you to consume even more power from your thralls. Whenever you destroy three thralls with Reclaim Power, you completely refill your focus pool.</p>",
-  "prereqText": "Reclaim Power",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=9121\">Reclaim Power</a>",
+  "name": "Жажда силы",
+  "html": "<p>Вы фокусируете свою жажду, что позволяет вам вытягивать ещё больше силы из своих трэллов. Когда вы уничтожаете трёх трэллов при <i>Возвращении силы</i>, вы полностью восстанавливаете свой запас Очков Фокусировки.</p>",
+  "prereqText": "Возвращение силы",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9160",
-  "source": "Impossible Magic pg. 41",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 41"
  },
  "feat-9161": {
-  "name": "Reanimate Foe",
-  "html": "<p>You attempt to bring a creature back to life to fight by your side. You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2905\"><i>reanimate foe</i></a> grave spell.</p>",
+  "name": "Оживление противника",
+  "html": "<p>Вы пытаетесь вернуть существо к жизни, чтобы оно сражалось на вашей стороне. Вы изучаете могильное заклинание <i>Оживление противника</i>.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9161",
-  "source": "Impossible Magic pg. 41",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 41"
  },
  "feat-9162": {
-  "name": "Final Union",
-  "html": "<p>You and the heroic spirit have formed an eternal pact and now share your body. You are constantly under the effect of a 10th-rank bind heroic spirit. You choose whether the heroic spirit remains as a separate entity bound to you or whether you become a fused spirit that lives in unison, possibly identifying as an entirely new person.</p><p>You gain the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5114\">Additional Lore</a> feat for a topic the spirit knew in life, usually <a href=\"https://2e.aonprd.com/Skills.aspx?ID=41\">Warfare Lore</a>.</p><p>If you would fall <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=95\">unconscious</a>, you don’t fall <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=88\">prone</a> or drop any items. Instead, your heroic spirit takes control of your body, allowing you to perform actions as if you were still conscious. If you would die, your heroic spirit puppets your corpse for up to 1 minute after your death or until your body is destroyed. While dead, you are an undead object, granting you <a href=\"https://2e.aonprd.com/Rules.aspx?ID=1609\">immunities</a> to <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=86\">bleed</a>, <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2331\">death effects</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=578\">disease</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=623\">healing</a>, <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2311\">nonlethal attacks</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=669\">poison</a>, and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=510\">void</a>, as well as the <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=67\">doomed</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=68\">drained</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=73\">fatigued</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=91\">sickened</a>, and unconscious conditions. As an object, you have 200 Hit Points and a <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=60\">Broken</a> Threshold of 100 Hit Points. While broken, you are <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=92\">slowed</a> 1. If you are destroyed, your body must be mended before you can be brought back to life. A creature can spend 8 hours to attempt a DC 45 <a href=\"https://2e.aonprd.com/Skills.aspx?ID=37\">Crafting</a> check, mending your body on a success. Alternatively, powerful magic such as the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1649\"><i>remake</i></a> spell or the <a href=\"https://2e.aonprd.com/Rituals.aspx?ID=125\"><i>wish</i></a> ritual can also be used to mend your body.</p>",
-  "prereqText": "Bind Heroic Spirit",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=9114\">Bind Heroic Spirit</a>",
+  "name": "Финальное единение",
+  "html": "<p>Вы и героический дух заключили вечный пакт, и теперь делите ваше тело. Вы постоянно находитесь под эффектами заклинания <i>Связывание героического духа</i> 10-го ранга. Вы выбираете, остаётся ли героический дух отдельной сущностью, связанной с вами, или вы становитесь единым духом, живущим в гармонии, возможно даже образовав совершенно новую личность.</p><p>Вы получаете способность <i>Дополнительные знания</i> для темы, которая была знакома духу при жизни — обычно для Знаний военного дела (Warfare).</p><p>Если вы должны оказаться <i>Без сознания</i>, вы не падаете <i>Ничком</i> и не роняете никакие предметы. Вместо этого ваш героический дух берёт контроль над вашим телом, что позволяет вам совершать действия, как если бы вы были в сознании. Если вы должны умереть, героический дух управляет вашим телом вплоть до 1 минуты после вашей смерти или до тех пор, пока ваше тело не будет уничтожено. Будучи мёртвым, вы являетесь объектом-нежитью, что даёт вам иммунитет к болезням, исцелению, кровотечению, несмертельным атакам, пустоте и яду, а также к состояниям бессознательности, <i>Истощения</i>, <i>Обречённости</i>, <i>Тошноты</i> и <i>Утомления</i>. Будучи объектом, вы имеете 200 ОЗ и Предел Поломки в 100 ОЗ. Будучи <i>Сломанным</i>, вы становитесь <i>Замедлены 1</i>. Если вы оказываетесь уничтожены, ваше тело необходимо восстановить, прежде чем вас можно будет вернуть к жизни. Существо может потратить 8 часов и совершить проверку Ремесла, восстанавливая ваше тело при успехе. В качестве альтернативы, могущественная магия — такая, как заклинание <i>Воссоздание</i> или ритуал <i>Желание</i> — также может быть использована для восстановления вашего тела.</p>",
+  "prereqText": "Связывание героического духа",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9162",
-  "source": "Impossible Magic pg. 41",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 41"
  },
  "feat-9163": {
-  "name": "Instant Army",
-  "html": "<p>You keep a reserve cache of thralls ready in case of an emergency. You create up to 20 thralls within 120 feet.</p>",
+  "name": "Мгновенная армия",
+  "html": "<p>Вы держите запас трэллов наготове на случай чрезвычайных ситуаций. Вы создаёте вплоть до 20 трэллов в радиусе 120 футов.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Frequency": "once per day"
+   "Частота": "Раз в день"
   },
   "traits": [
    {
@@ -1316,49 +1300,45 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9163",
-  "source": "Impossible Magic pg. 41",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 41"
  },
  "feat-9164": {
-  "name": "Living Graveyard",
-  "html": "<p>You conjure forth a massive, animated graveyard. You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2901\"><i>living graveyard</i></a> grave spell.</p>",
+  "name": "Ожившее кладбище",
+  "html": "<p>Вы призываете громадное оживлённое кладбище. Вы изучаете могильное заклинание <i>Ожившее кладбище</i>.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9164",
-  "source": "Impossible Magic pg. 41",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 41"
  },
  "feat-9165": {
-  "name": "Mortem Ultimatum",
-  "html": "<p>You have discovered the greatest secrets of life and death. You gain an additional 10th-rank spell slot.</p>",
-  "prereqText": "",
+  "name": "Смертельный ультиматум",
+  "html": "<p>Вы раскрыли величайшие секреты жизни и смерти. Вы получаете дополнительный слот заклинаний 10-го ранга.</p>",
+  "prereqText": "Эпитафия",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9165",
-  "source": "Impossible Magic pg. 41",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 41"
  },
  "feat-9166": {
-  "name": "Perfected Thrall",
-  "html": "<p>Using your accumulated knowledge of all forms of necromancy, you create the perfect thrall. You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2904\"><i>perfected thrall</i></a> grave spell.</p>",
+  "name": "Идеальный трэлл",
+  "html": "<p>Используя накопленные знания обо всех формах некромантии, вы создаёте идеального трэлла. Вы изучаете могильное заклинание <i>Идеальный трэлл</i>.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9166",
-  "source": "Impossible Magic pg. 41",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 41"
  },
  "feat-9167": {
-  "name": "Soul Thief",
-  "html": "<p>You attempt to steal the soul of a creature that was at least 18th level that died within the last minute. Attempt an <a href=\"https://2e.aonprd.com/Skills.aspx?ID=44\">Occultism</a> check against the hard DC of the <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2629\">target’s level</a>. On a success, you capture its soul and solidify it into a gem that keeps the soul contained. While the soul is contained, it can’t be returned to life through any means, even powerful magic such as the <a href=\"https://2e.aonprd.com/Rituals.aspx?ID=125\"><i>wish</i></a> ritual. If a gem is destroyed, the soul is freed, and you become alerted to its destruction. You can maintain only three gems at any given time. If you attempt to make a fourth, you must choose a soul to be released.</p><p>You can consume a captured soul by swallowing a gem. Doing so grants you the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=521\">unholy</a> and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=722\">undead</a> traits and extends your existence by 50 years. You gain <a href=\"https://2e.aonprd.com/MonsterAbilities.aspx?ID=83\">void healing</a>, you aren’t instantly destroyed when reduced to 0 Hit Points, and you can’t be instantly killed by <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2331\">death effects</a>. If you’re destroyed, you can rebuild yourself in the location of one of your soul gems. This consumes the gem, and it takes 24 hours for your body to be rebuilt. If you are ever destroyed and are unable to rebuild your body, all souls that you have consumed are released.</p>",
-  "prereqText": "You are unholy.",
-  "prereqHtml": "You are <a href=\"https://2e.aonprd.com/Traits.aspx?ID=521\">unholy</a>.",
+  "name": "Вор душ",
+  "html": "<p>Вы пытаетесь похитить душу существа не ниже 18-го уровня, погибшего в течение предыдущей минуты. Сделайте проверку Оккультизма против трудного КС для уровня цели. При успехе вы захватываете его душу и превращаете её в драгоценный камень, в котором душа остаётся заточена. Пока душа находится в заточении, её невозможно вернуть к жизни никакими средствами, даже с помощью такой мощной магии, как ритуал <i>Желание</i>. Если драгоценный камень будет уничтожен, душа освободится, и вам станет известно о его уничтожении. Единовременно у вас может быть не более трёх таких камней. Если вы попытаетесь создать четвёртый, вам придётся выбирать, какую из душ освободить.</p><p>Вы можете поглотить заточённую душу, проглотив драгоценный камень. Это даст вам признаки нежить и нечестивый, а также продлит ваше существование на 50 лет. Вы получаете <i>Исцеление пустотой</i>, не уничтожаетесь мгновенно по достижении 0 ОЗ и вас невозможно немедленно убить эффектами смерти. Если вы оказываетесь уничтожены, вы можете воссоздать себя в месте, где находится один из ваших камней души. Восстановление вашего тела расходует камень и занимает 24 часа. Если вы оказываетесь уничтожены и не можете воссоздать своё тело, все поглощённые вами души освобождаются.</p><p><i>Эффект: Вор душ</i></p>",
+  "prereqText": "Вы являетесь нечестивым",
+  "prereqHtml": "",
   "fields": {
-   "Frequency": "once per day"
+   "Частота": "Раз в день"
   },
   "traits": [
    {
@@ -1379,7 +1359,6 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=9167",
-  "source": "Impossible Magic pg. 41",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Impossible Magic pg. 41"
  }
 };

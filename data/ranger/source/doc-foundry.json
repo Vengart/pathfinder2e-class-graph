@@ -1,0 +1,2325 @@
+{
+ "source": "https://roll34.bayracraft.co.in",
+ "system": "8.7.2",
+ "babele": "2.9.1",
+ "pack": "pf2e.feats-srd",
+ "className": "ranger",
+ "fetchedAt": "2026-12-15T17:26:38.553Z",
+ "traitNames": {
+  "ranger": "Ranger",
+  "gunslinger": "Gunslinger",
+  "investigator": "Investigator",
+  "flourish": "Flourish",
+  "rogue": "Rogue",
+  "druid": "Druid",
+  "concentrate": "Concentrate",
+  "exploration": "Exploration",
+  "move": "Move",
+  "press": "Press",
+  "fighter": "Fighter",
+  "champion": "Champion",
+  "commander": "Commander",
+  "auditory": "Auditory",
+  "curse": "Curse",
+  "linguistic": "Linguistic",
+  "manipulate": "Manipulate",
+  "primal": "Primal",
+  "barbarian": "Barbarian",
+  "swashbuckler": "Swashbuckler",
+  "spellshape": "Spellshape",
+  "stance": "Stance"
+ },
+ "links": {
+  "Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR": "Удар",
+  "Compendium.pf2e.actionspf2e.Item.TiNDYUGlMmxzxBYU": "Искать",
+  "Compendium.pf2e.equipment-srd.Item.FNDq4NFSN0g2HKWO": "Повязки могучих ударов +1",
+  "Compendium.pf2e.spells-srd.Item.zlnXpME1T2uvn8Lr": "Исчезающие следы",
+  "Compendium.pf2e.feats-srd.Item.YTTJqRKH8QZl6al2": "Охотник на чудовищ",
+  "Compendium.pf2e.feat-effects.Item.nlaxROgSSLVHZ1hx": "Эффект: Защитник от чудовищ",
+  "Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB": "Шаг",
+  "Compendium.pf2e.actionspf2e.Item.OX4fy22hQgUHDr0q": "Произвести впечатление",
+  "Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo": "Вспомнить информацию",
+  "Compendium.pf2e.feats-srd.Item.2yq3l8e2Vzz34yRV": "Защитник от чудовищ",
+  "Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ": "Поиск",
+  "Compendium.pf2e.spells-srd.Item.QpjHqxwTGdILLvjD": "Эфемерное выслеживание",
+  "Compendium.pf2e.spells-srd.Item.KktHf7zIAWOr499h": "Лоза рейнджера",
+  "Compendium.pf2e.feats-srd.Item.GJIAecRq1bD2r8O0": "Двойная контратака",
+  "Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60": "Ничком",
+  "Compendium.pf2e.classfeatures.Item.0nIOGpHQNHsKSFKT": "Выслеживать добычу",
+  "Compendium.pf2e.classfeatures.Item.mzkkj9LEWjJPBhaq": "Преимущество охотника",
+  "Compendium.pf2e.classfeatures.Item.RVZC4wVy5B5W2OeS": "Искусный охотник",
+  "Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D": "Бегство",
+  "Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm": "Выслеживать добычу",
+  "Compendium.pf2e.feats-srd.Item.Y8LHfkzGyOhPlUou": "Парное парирование",
+  "Compendium.pf2e.actionspf2e.Item.Dt6B1slsBy8ipJu9": "Разоружить",
+  "Compendium.pf2e.feats-srd.Item.qqe5VmcO1s8iTOfd": "Камуфляж",
+  "Compendium.pf2e.actionspf2e.Item.q9nbyIF0PEBqMtYe": "Команда животному",
+  "Compendium.pf2e.actionspf2e.Item.kV3XM0YJeS2KCSOb": "Разведывать",
+  "Compendium.pf2e.feat-effects.Item.RxDDXK52lwyHXl7v": "Эффект: Предупреждение разведчика",
+  "Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W": "Скрыт",
+  "Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC": "Спрятан",
+  "Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf": "Необнаружен",
+  "Compendium.pf2e.feats-srd.Item.sgo7J9BVofBqwlsF": "Предпочитаемая местность",
+  "Compendium.pf2e.spells-srd.Item.tj86Rnq3QuQnDtG3": "Взор охотника",
+  "Compendium.pf2e.spells-srd.Item.rtA3HRGoy7PQTOhq": "Транспозиция местности",
+  "Compendium.pf2e.feat-effects.Item.W2tWq0gdAcnoz2MO": "Эффект: Охотник на чудовищ",
+  "Compendium.pf2e.actionspf2e.Item.EA5vuSgJfiHH7plD": "Выслеживание",
+  "Compendium.pf2e.spells-srd.Item.HRb2doyaLtaoCfi3": "Фейское сияние [Legacy]",
+  "Compendium.pf2e.spells-srd.Item.IWUe32Y5k2QFd7YQ": "Гравитационное оружие",
+  "Compendium.pf2e.spells-srd.Item.KIV2LqzS5KtqOItV": "Исцеление компаньона",
+  "Compendium.pf2e.spells-srd.Item.u2uSeH6YSbK1ajTy": "Магическая шкура",
+  "Compendium.pf2e.spells-srd.Item.vGEgI8e7AW6FQ3tP": "Животная черта",
+  "Compendium.pf2e.spells-srd.Item.8rj45fKzCFcB0fxs": "Увеличение компаньона",
+  "Compendium.pf2e.spells-srd.Item.GfrKNJ9pNeATiKCc": "Удача охотника",
+  "Compendium.pf2e.spells-srd.Item.RGBZrVRIEDb2G48h": "Успокаивающий туман",
+  "Compendium.pf2e.spells-srd.Item.dDt8VFuLuhznT19v": "Прыгающий силок",
+  "Compendium.pf2e.actionspf2e.Item.IE2nThCmoyhQA0Jn": "Избегать обнаружения",
+  "Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F": "Взаимодействовать",
+  "Compendium.pf2e.feats-srd.Item.NMbOfl885pn0Yzu9": "Подготовить стихийное лекарство",
+  "Compendium.pf2e.actionspf2e.Item.MHLuKy4nQO2Z4Am1": "Первая помощь",
+  "Compendium.pf2e.feat-effects.Item.ESnzqtwSgahLcxg2": "Эффект: Подрезать сухожилие",
+  "Compendium.pf2e.classfeatures.Item.RlwE99yKnhq8FUuy": "Беспрепятственное путешествие",
+  "Compendium.pf2e.actionspf2e.Item.M76ycLAqHoAgbcej": "Балансировать",
+  "Compendium.pf2e.feat-effects.Item.sDftJWPPSUeSZD3A": "Эффект: Предпочитаемая местность (Даёт Скорость карабканья)",
+  "Compendium.pf2e.feat-effects.Item.IpRfT9lL3YR6MH6w": "Эффект: Предпочитаемая местность (Увеличивает Скорость карабканья)",
+  "Compendium.pf2e.feat-effects.Item.OhLcaJeQy4Nf5Mwo": "Эффект: Предпочитаемая местность (Даёт Скорость плавания)",
+  "Compendium.pf2e.feat-effects.Item.HKPmrxkZwHRND5Um": "Эффект: Предпочитаемая местность (Увеличивает Скорость плавания)",
+  "Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl": "Ускорен",
+  "Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3": "Замедлен",
+  "Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix": "Ошеломлён",
+  "Compendium.pf2e.actionspf2e.Item.SB7cMECVtE06kByk": "Заметать следы",
+  "Compendium.pf2e.classfeatures.Item.u6cBjqz2fiRBadBt": "Меткость",
+  "Compendium.pf2e.classfeatures.Item.NBHyoTrI8q62uDsU": "Хитрость",
+  "Compendium.pf2e.classfeatures.Item.6v4Rj7wWfOH1882r": "Шквал",
+  "Compendium.pf2e.feats-srd.Item.vU86WnzVmfTde7xc": "Посвящение поборника",
+  "Compendium.pf2e.feats-srd.Item.DfLkIIg2reyYW3a8": "Убийственная простота",
+  "Compendium.pf2e.spells-srd.Item.LegaamqrflbArbWN": "Метка поборника",
+  "Compendium.pf2e.classfeatures.Item.PeZi7E9lI4vz8EGY": "Бесследное путешествие"
+ },
+ "rolls": {
+  "@Damage[1d6[persistent,bleed]]": "1d6 продолжительного урона кровотечением",
+  "@Damage[1d8[bludgeoning]]": "1d8 дробящего урона",
+  "@Damage[2d8[bludgeoning]|shortLabel]": "2d8",
+  "@Damage[4d8[bludgeoning]|shortLabel]": "4d8"
+ },
+ "features": {
+  "Hunt Prey": {
+   "id": "0nIOGpHQNHsKSFKT",
+   "pack": "pf2e.classfeatures",
+   "name": "Выслеживать добычу",
+   "description": "<p>Когда вы сосредотачиваетесь на одном враге, вас не остановить в своем стремлении. Вы получаете действие @UUID[Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm].</p>"
+  },
+  "Trackless Journey": {
+   "id": "PeZi7E9lI4vz8EGY",
+   "pack": "pf2e.classfeatures",
+   "name": "Бесследное путешествие",
+   "description": "<p>Вас тяжело отследить, когда вы двигаетесь по природной местности. На такой местности вы всегда получаете преимущества действия @UUID[Compendium.pf2e.actionspf2e.Item.SB7cMECVtE06kByk], не передвигаясь с половиной Скорости.</p>"
+  },
+  "Natural Reflexes": {
+   "id": "7dMDxvzGKbqoEAdX",
+   "pack": "pf2e.classfeatures",
+   "name": "Природные рефлексы",
+   "description": "<p>Вы оттачивали свои рефлексы, уворачиваясь от падающих деревьев и града. Ваше мастерство спасбросков Рефлекса улучшается до мастера. Когда при спасброске Рефлекса вы получаете успех, результат считается критическим успехом.</p>"
+  },
+  "Nature's Edge": {
+   "id": "j2R64kwUgEJ1TudD",
+   "pack": "pf2e.classfeatures",
+   "name": "Природное преимущество",
+   "description": "<p>Вы всегда находите слабые места в обороне ваших врагов, когда они находятся на невыгодной местности. Враги @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнуты врасплох} для вас, если они в природной сложной местности, или в сложной местности из-за силка.</p>"
+  },
+  "Warden's Endurance": {
+   "id": "gc6OMDRxTpSfsVtk",
+   "pack": "pf2e.classfeatures",
+   "name": "Выносливость смотрителя",
+   "description": "<p>Вы с одинаковой легкостью стряхиваете с себя захват гризли или эффект яда. Ваше мастерство спасбросков Стойкости улучшается до мастера. Когда при спасброске Стойкости вы получаете успех, результат считается критическим успехом.</p>"
+  },
+  "Unimpeded Journey": {
+   "id": "RlwE99yKnhq8FUuy",
+   "pack": "pf2e.classfeatures",
+   "name": "Беспрепятственное путешествие",
+   "description": "<p>Вы быстро двигаетесь через препятствия, будь это обвалившийся камень, запутанные заросли, засасывающая грязь. Вы можете игнорировать эффекты немагической @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#mestnostь]{Сложной местности}. Как обычно, при игнорировании сложной местности, еще это позволяет вам считать препятствия особо сложной местности как просто сложной местной.</p>"
+  },
+  "Masterful Hunter": {
+   "id": "RVZC4wVy5B5W2OeS",
+   "pack": "pf2e.classfeatures",
+   "name": "Искусный охотник",
+   "description": "<p>Вы отточили свои умения охотника до невероятных высот. Ваше мастерство КС класса рейнджера улучшается до мастера. При использовании дистанционного оружия, мастером обращения с которым вы являетесь, вы игнорируете штраф атаки по своей добыче, находящейся в пределах второго и третьего шага дистанции оружия.</p><p>Если вы являетесь мастером Восприятия, то получаете бонус обстоятельства +4 к проверкам Восприятия, когда совершаете @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ] своей добычи. Если вы являетесь мастером Выживания, то получаете бонус обстоятельства +4 к проверкам Выживания, когда @UUID[Compendium.pf2e.actionspf2e.Item.EA5vuSgJfiHH7plD]{Выслеживаете} свою добычу.</p><p>Вы также получаете дополнительное преимущество от вашего <em>\"Преимущества охотника\"</em>.</p><p><strong>Шквал:</strong> Вы можете совмещать мастерство обращения с оружием с умелым прицеливанием, чтобы совершать серии точных атак. Если вы являетесь мастером обращения со своим оружием, ваш штраф множественных атак против добычи равен −2 (−1 с @Trait[Agile]{быстрым} оружием) для второй атаки за ход, и −4 (−2 с @Trait[Agile]{быстрым} оружием) для третьей и последующих атак за ход.</p><p><strong>Хитрость:</strong> Ваше мастерство владения навыками ошеломляет вашу добычу. Если вы являетесь мастером Обмана, Запугивания, Скрытности или навыка, который вы используете, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo] о добыче, увеличьте бонус обстоятельства для этих навыков против добычи с +2 до +4. Если вы являетесь мастером ношения своего доспеха, увеличьте бонус обстоятельства к КБ против добычи с +1 до +2.</p><p><strong>Меткость:</strong> Ваше мастерство с оружием позволяет вам много раз попадать в уязвимые места добычи. Когда вы попадаете по выслеживаемой добыче второй раз за раунд, вы тоже наносите 1d8 точного урона. На 19-м уровне, второе попадание по добыче за раунд наносит 2d8 точного урона, а третье попадание по добыче за раунд наносит 1d8 точного урона.</p>"
+  },
+  "Swift Prey": {
+   "id": "bBGb1LcffXEqar0p",
+   "pack": "pf2e.classfeatures",
+   "name": "Быстрая добыча",
+   "description": "<p>Вы оцениваете добычу на глаз. Вы можете использовать @UUID[Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm]{Выслеживать добычу} как свободное действие (@Glyph[Free]), если это первое действие во время хода.</p>"
+  },
+  "Hunter's Edge": {
+   "id": "mzkkj9LEWjJPBhaq",
+   "pack": "pf2e.classfeatures",
+   "name": "Преимущество охотника",
+   "description": "<p>Вы тренировались множество часов, чтобы стать более умелым охотником и рейнджером, в зависимости от акцента вашей тренировки получая дополнительное преимущество когда <em>\"Выслеживаете добычу\"</em>. Выберите преимущество охотника:</p><ul><li>@UUID[Compendium.pf2e.classfeatures.Item.u6cBjqz2fiRBadBt]</li><li>@UUID[Compendium.pf2e.classfeatures.Item.NBHyoTrI8q62uDsU]</li><li>@UUID[Compendium.pf2e.classfeatures.Item.6v4Rj7wWfOH1882r]</li></ul>"
+  }
+ },
+ "options": {
+  "Flurry": {
+   "id": "6v4Rj7wWfOH1882r",
+   "pack": "pf2e.classfeatures",
+   "name": "Шквал",
+   "description": "<p>Вы обучились обрушивать шквал атак на свою жертву. Ваш штраф множественных атак, для второй атаки за ход против добычи, вместо −5 становится равен −3 (−2 для @Trait[Agile]{быстрой} атаки), а для третьей и последующих атак за ход, вместо −10 становится −6 (−4 для @Trait[Agile]{быстрой} атаки).</p>"
+  },
+  "Outwit": {
+   "id": "NBHyoTrI8q62uDsU",
+   "pack": "pf2e.classfeatures",
+   "name": "Хитрость",
+   "description": "<p>Вы талантливы в хитрости против своей добычи. Вы получаете бонус обстоятельства +1 к КБ против атак своей добычи, а также бонус обстоятельства +2 к проверкам Запугивания, Обмана, Скрытности и любых проверок @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo] о добыче.</p>"
+  },
+  "Precision": {
+   "id": "u6cBjqz2fiRBadBt",
+   "pack": "pf2e.classfeatures",
+   "name": "Меткость",
+   "description": "<p>Вы обучились целиться в слабые места добычи. Когда вы попадаете по добыче первый раз за раунд, то дополнительно наносите 1d8 точного урона (точный урон увеличивает уже наносимый вами наносимый урон, используя тот же тип урона, но он неэффективен против существ без ярко выраженной анатомии или уязвимых мест). На 11-м уровне дополнительный точный урон увеличивается до 2d8, а на 19-м — до 3d8.</p>"
+  },
+  "Vindication": {
+   "id": "QOOwC3S41CKGkxlN",
+   "pack": "pf2e.classfeatures",
+   "name": "Поборник",
+   "description": "<p>Вы были специально обучены использовать хитрость и магию для выявления скрытых угроз. В качестве способности класса 2-го уровня вы должны выбрать @UUID[Compendium.pf2e.feats-srd.Item.vU86WnzVmfTde7xc].</p><p><strong>Предварительные условия:</strong> Вы должны быть рейнджером.</p><p><strong>Корректировки поборника:</strong> Вы должны выбрать божество, последователем которого будете, и получаете освящение божества.</p><p>Вы обучены Религии вместо Природы.</p><p>Вы обучены предпочитаемому оружию божества. Если предпочитаемое оружие вашего божества — это простое оружие или безоружная атака с костью урона меньше d6, вы получаете способность @UUID[Compendium.pf2e.feats-srd.Item.DfLkIIg2reyYW3a8]. Если предпочитаемое оружие вашего божества является продвинутым, ваше мастерство обращения соответствует вашему мастерству обращения с воинским оружием.</p><p>Вы должны выбрать преимущество поборника (см. ниже), в качестве своего преимущества охотника.</p><p>Вы изучаете заклинания смотрителя как сакральные заклинания, вместо природных, и вашим атрибутом заклинаний является Мудрость. Когда вы получаете заклинание домена от @UUID[Compendium.pf2e.feats-srd.Item.hT4INKGtly4QY8KN]{Посвящения домена} или @UUID[Compendium.pf2e.feats-srd.Item.uR44wELN9OlU68cL]{Совершенствования в домене}, они становятся заклинаниями смотрителя для целей ваших способностей и особенностей поборника.</p><h2>Преимущество поборника</h2><p>Ваша специальная подготовка даёт вам уникальное преимущество, позволяющее эффективнее использовать инструменты вашей веры против монстров, которые скрываются в ночи или прячутся среди верующих.</p><p>Вы получаете бонус состояния +1 к броскам атаки заклинаниями против вашей добычи, а она получает штраф состояния −1 к спасброскам против сакральных заклинаний, которые вы сотворяете. Вы получаете заклинание смотрителя @UUID[Compendium.pf2e.spells-srd.Item.LegaamqrflbArbWN].</p><h2>@UUID[Compendium.pf2e.classfeatures.Item.PeZi7E9lI4vz8EGY] <span style=\"float:right\">5-й</span></h2><p>Поборники могут получить преимущество этой особенности класса либо в городской либо в естественной среде; этот выбор должен быть сделан на момент получения этой особенности.</p><h2>@UUID[Compendium.pf2e.classfeatures.Item.RVZC4wVy5B5W2OeS] <span style=\"float:right\">17-й</span></h2><p>Особенность класса <em>\"Искусный охотник\"</em> даёт дополнительные преимущества в зависимости от вашего <em>\"Преимущества охотника\"</em>. Здесь указано преимущество для поборника.</p><p><strong>Поборник:</strong> Вы совмещаете свои навыки с магией, чтобы быстро победить свою жертву. Бонус состояния к броскам атаки сакральными заклинаниями по выслеживаемой добыче увеличивается до +2, а её штраф состояния к спасброскам против ваших сакральный заклинаний равен −2.</p>"
+  }
+ },
+ "feats": [
+  {
+   "id": "1JnERVwnPtX620f2",
+   "slug": "animal-companion-ranger",
+   "name": "Зверь-компаньон (Рейнджер)",
+   "nameEn": "Animal Companion (Ranger)",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы получаете в своё распоряжение молодого зверя-компаньона, путешествующего с вами и послушно выполняющего простые команды. Когда вы @UUID[Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm]{Выслеживаете добычу}, ваш зверь-компаньон получает преимущества этого действия и ваше @UUID[Compendium.pf2e.classfeatures.Item.mzkkj9LEWjJPBhaq]{Преимущество охотника}, если оно у вас есть.</p>"
+  },
+  {
+   "id": "CpjN7v1QN8TQFcvI",
+   "slug": "crossbow-ace",
+   "name": "Первоклассный арбалетчик",
+   "nameEn": "Crossbow Ace",
+   "level": 1,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете арбалетом с признаком @Trait[Reload 1]{перезарядка 1} или выше.</p><hr /><p>Ваше глубокое понимание арбалетов позволяет вам эффективно перезаряжать его, одновременно уходя с линии ответного огня. Либо @UUID[Compendium.pf2e.actionspf2e.Item.GkmbTGfg8KcgynOA]{Отвлеките внимание}, либо @UUID[Compendium.pf2e.actionspf2e.Item.ust1jJSCZQUhBZIz]{Укройтесь}, а затем @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Взаимодействуете}, чтобы перезарядиться. Как обычно, чтобы \"Укрыться\", вы должны соответствовать требованиям: вы должны лежать @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60], получая преимущество от укрытия, или быть рядом с объектом, позволяющим вам \"Укрыться\".</p>"
+  },
+  {
+   "id": "FhxkU6OftQeecpQW",
+   "slug": "heal-companion",
+   "name": "Исцеление компаньона",
+   "nameEn": "Heal Companion",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Зверь-компаньон"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы глубоко преданы своему зверю-компаньону, что позволяет вам волшебным образом исцелять его раны. Вы получаете заклинание смотрителя @UUID[Compendium.pf2e.spells-srd.Item.KIV2LqzS5KtqOItV]{Исцеление компаньона} и запас очков фокусировки с 1 очком.</p>"
+  },
+  {
+   "id": "c3b7DhnDBC7YEgRG",
+   "slug": "hunted-shot",
+   "name": "Охотничий выстрел",
+   "nameEn": "Hunted Shot",
+   "level": 1,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "flourish",
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете дистанционным оружием с @Trait[Reload]{перезарядкой 0}.</p><hr /><p>Вы делаете 2 быстрых выстрела в того, на кого охотитесь. Сделайте 2 @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удара} по выслеживаемой добыче требуемым оружием. Если оба попадают по одному существу, сложите урон для преодоления сопротивлений и слабостей. Применяйте ваш штраф множественных атак для каждого \"Удара\" как обычно.</p>"
+  },
+  {
+   "id": "iT39wlCEC1aWaSx7",
+   "slug": "initiate-warden",
+   "name": "Начальное заклинание смотрителя",
+   "nameEn": "Initiate Warden",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы прошли обучение в одной из сект рейнджеров, известных как смотрители, практикующих особый вид природной магии. Вы получаете на выбор одно заклинание из списка начальных заклинаний смотрителя:</p><ul><li>@UUID[Compendium.pf2e.spells-srd.Item.IWUe32Y5k2QFd7YQ]</li><li>@UUID[Compendium.pf2e.spells-srd.Item.KIV2LqzS5KtqOItV]</li><li>@UUID[Compendium.pf2e.spells-srd.Item.u2uSeH6YSbK1ajTy]</li></ul><hr /><p><strong>Особенность:</strong> Вы можете взять эту способность несколько раз, каждый раз выбирая другое начальное заклинание смотрителя.</p>"
+  },
+  {
+   "id": "YTTJqRKH8QZl6al2",
+   "slug": "monster-hunter",
+   "name": "Охотник на чудовищ",
+   "nameEn": "Monster Hunter",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы быстро оцениваете свою добычу и используете имеющиеся знания. Как часть действия, используемого для @UUID[Compendium.pf2e.classfeatures.Item.0nIOGpHQNHsKSFKT]{Выслеживания добычи}, вы можете сделать проверку @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Вспомнить информацию} о добыче. Когда вы получаете критический успех идентификации добычи с помощью \"Вспомнить информацию\", то подмечаете слабости в защите существа. Вы и союзники, которым вы скажете, получаете бонус обстоятельства +1 к своему следующему броску атаки по этой добыче. Вы можете дать бонусы от <em>\"Охотника на чудовищ\"</em> против конкретного существа только раз в день.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.W2tWq0gdAcnoz2MO]</p>"
+  },
+  {
+   "id": "Gw0wGXikhAhiGoud",
+   "slug": "twin-takedown",
+   "name": "Парный удар",
+   "nameEn": "Twin Takedown",
+   "level": 1,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "flourish",
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете двумя оружиями ближнего боя, каждое в отдельной руке.</p><hr /><p>Вы быстро атакуете свою добычу обоими оружиями, потенциально объединяя их урон в единой сокрушительной атаке. Сделайте два @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удара} по существу, являющемуся вашей добычей, по одному \"Удару\" каждым из требуемых оружий. Если оба попадают по одной и той же добыче, сложите урон для преодоления сопротивлений и слабостей. Примените ваш штраф множественных атак для каждого \"Удара\" как обычно.</p>"
+  },
+  {
+   "id": "54BhwBHyp2jp3e26",
+   "slug": "animal-empathy-ranger",
+   "name": "Эмпатия животных (Рейнджер)",
+   "nameEn": "Animal Empathy (Ranger)",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>У вас есть связь с существами природного мира, что позволяет вам общаться с ними на базовом уровне. Вы можете использовать Дипломатию, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.OX4fy22hQgUHDr0q] на @Trait[Animal]{животных} и обращать к ним обчень простые @UUID[Compendium.pf2e.actionspf2e.Item.DCb62iCBrJXy0Ik6]{Просьбы}. В большинстве случаев дикие животные дадут вам время, чтобы вы привели свои доводы.</p>"
+  },
+  {
+   "id": "sgo7J9BVofBqwlsF",
+   "slug": "favored-terrain",
+   "name": "Предпочитаемая местность",
+   "nameEn": "Favored Terrain",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы изучили конкретную местность, чтобы справляться с её трудностями. Выберите водную, арктическую, пустынную, лесную, горную, равнины, небо, болотную или подземную местность как вашу предпочитаемую. Когда вы на этой местности, то можете игнорировать эффекты немагической @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#mestnostь]{Сложной местности}. Если у вас есть особенность класса @UUID[Compendium.pf2e.classfeatures.Item.RlwE99yKnhq8FUuy], то, в зависимости от вашего выбора, находясь на такой местности вы получаете второе преимущество:</p><ul><li><strong>Арктическая:</strong> Вам надо есть и пить только 1/10 от обычного потребления, на вас не влияет сильный и экстремальный холод, и вы можете ходить по льду и снегу с полной Скоростью без необходимости @UUID[Compendium.pf2e.actionspf2e.Item.M76ycLAqHoAgbcej].</li><li><strong>Водная:</strong> Вы получаете Скорость плавания, равную вашей Скорости. Если у вас уже была Скорость плавания, вы получаете бонус состояния +10 футов к Скорости плавания.</li><li><strong>Болотная:</strong> Вы можете передвигаться по топям на полной Скорости, даже если они достаточно глубокие, чтобы быть @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#mestnostь]{Особо сложной местностью}, или по ним обычно нужно @UUID[Compendium.pf2e.actionspf2e.Item.c8TGiZ48ygoSPofx]{Плыть}.</li><li><strong>Горная, лесная или подземная:</strong> Вы получаете Скорость карабканья, равную вашей Скорости. Если у вас уже была Скорость карабканья, вы получаете бонус состояния +10 футов к Скорости карабканья.</li><li><strong>Небесная:</strong> Вы получаете бонус состояния +10 футов к своей Скорости полёта, если она есть.</li><li><strong>Пустынная:</strong> Вам надо есть и пить только 1/10 от обычного потребления, на вас не влияет сильная и экстремальная жара, и вы можете ходить по песку с полной Скоростью без необходимости @UUID[Compendium.pf2e.actionspf2e.Item.M76ycLAqHoAgbcej].</li><li><strong>Равнинная:</strong> Вы получаете бонус состояния +10 футов к вашей наземной Скорости.</li></ul><p>@UUID[Compendium.pf2e.feat-effects.Item.sDftJWPPSUeSZD3A]</p><p>@UUID[Compendium.pf2e.feat-effects.Item.IpRfT9lL3YR6MH6w]</p><p>@UUID[Compendium.pf2e.feat-effects.Item.OhLcaJeQy4Nf5Mwo]</p><p>@UUID[Compendium.pf2e.feat-effects.Item.HKPmrxkZwHRND5Um]</p>"
+  },
+  {
+   "id": "GFtNQvpzuqtsdOTG",
+   "slug": "hunters-aim",
+   "name": "Цель охотника",
+   "nameEn": "Hunter's Aim",
+   "level": 2,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "concentrate",
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Когда вы сосредотачиваетесь на прицеливании, ваши атаки становятся особенно меткими. Сделайте @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} дистанционным оружием по своей добыче. Для этого \"Удара\" вы получаете бонус обстоятельства +2 на бросок атаки, и игнорируете у добычи состояние @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Скрыт} и любое небольшое укрытие.</p>"
+  },
+  {
+   "id": "y8VecqdECqyH1h6o",
+   "slug": "magic-hide",
+   "name": "Магическая шкура",
+   "nameEn": "Magic Hide",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Заклинания смотрителя",
+    "Зверь-компаньон"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете защитить своего компаньона в бою. Вы получаете заклинание смотрителя @UUID[Compendium.pf2e.spells-srd.Item.u2uSeH6YSbK1ajTy].</p>"
+  },
+  {
+   "id": "2yq3l8e2Vzz34yRV",
+   "slug": "monster-warden",
+   "name": "Защитник от чудовищ",
+   "nameEn": "Monster Warden",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Охотник на чудовищ"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы понимаете как защищаться от вашей добычи. Когда вы получаете бонусы от @UUID[Compendium.pf2e.feats-srd.Item.YTTJqRKH8QZl6al2], каждое существо, получающее это преимущество, также получает бонус обстоятельства +2 или своему КБ от его следующей атаки, или к своему следующему спасброску против эффекта этого существа (в зависимости от того, что произойдёт раньше).</p><p>@UUID[Compendium.pf2e.feat-effects.Item.nlaxROgSSLVHZ1hx]</p>"
+  },
+  {
+   "id": "qFt6zyWVX1njJf1l",
+   "slug": "quick-draw",
+   "name": "Быстрый выхват",
+   "nameEn": "Quick Draw",
+   "level": 2,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "gunslinger",
+    "ranger",
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы достаете оружие и атакуете одним движением. Вы используете @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F], чтобы достать оружие, и потом совершаете @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR] этим оружием.</p>"
+  },
+  {
+   "id": "e9NcDk6ds5YebGvb",
+   "slug": "relentless-stalker",
+   "name": "Безжалостный преследователь",
+   "nameEn": "Relentless Stalker",
+   "level": 2,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "move",
+    "ranger"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Соседнее с вами существо, на которое вы @UUID[Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm]{Охотитесь}, пытается уйти от вас, используя действие, имеющее признак @Trait[Move]{движение}</p><hr /><p>Ваша добыча не может избежать вашего безжалостного преследования. @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Переместитесь} вплоть до своей Скорости в тандеме с активным существом, оставаясь рядом с противником на протяжении всего его движения, пока он не перестанет двигаться, или вы не перестанете двигаться. Вы можете игнорировать @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#mestnostь]{Сложную местность} во время этого движения, если только сложная местность не вызвана магическим эффектом.</p>"
+  },
+  {
+   "id": "lIrPwGpJk9TldZ4c",
+   "slug": "snare-hopping",
+   "name": "Прыгающий силок",
+   "nameEn": "Snare Hopping",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Заклинания смотрителя",
+    "Создание силков"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете магически перемещать свои силки. Вы получаете заклинание смотрителя @UUID[Compendium.pf2e.spells-srd.Item.dDt8VFuLuhznT19v].</p>"
+  },
+  {
+   "id": "yYLVGhedXD7lFQMn",
+   "slug": "united-assault",
+   "name": "Единый натиск",
+   "nameEn": "United Assault",
+   "level": 2,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter",
+    "flourish",
+    "ranger"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>В ходе бесчисленных сражений вы поняли, что становитесь сильнее, когда работаете вместе со своими союзниками. Совершите \"Удар\". Ваш \"Удар\" получает бонус обстоятельства урону, равный количеству других существ, которые нанесли урон цели с конца последнего хода цели, до максимального бонуса обстоятельства +4.</p>"
+  },
+  {
+   "id": "it2i6OXfGIizokpg",
+   "slug": "advanced-warden",
+   "name": "Продвинутое заклинание смотрителя",
+   "nameEn": "Advanced Warden",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Начальное заклинание смотрителя"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы раскрываете более могущественные природные заклинания. Вы получаете на свой выбор одно из продвинутых заклинаний смотрителя:</p><ul><li>@UUID[Compendium.pf2e.spells-srd.Item.vGEgI8e7AW6FQ3tP]</li><li>@UUID[Compendium.pf2e.spells-srd.Item.8rj45fKzCFcB0fxs]</li><li>@UUID[Compendium.pf2e.spells-srd.Item.GfrKNJ9pNeATiKCc]</li><li>@UUID[Compendium.pf2e.spells-srd.Item.RGBZrVRIEDb2G48h]</li></ul><hr /><p><strong>Особенность:</strong> Вы можете взять эту способность несколько раз, каждый раз выбирая другое продвинутое заклинание смотрителя.</p>"
+  },
+  {
+   "id": "TORYSZMLMAGgsSEW",
+   "slug": "companions-cry",
+   "name": "Крик компаньону",
+   "nameEn": "Companion's Cry",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Зверь-компаньон"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете заставить вашего зверя сделать все возможное. Вы можете потратить 2 действия, чтобы отдать @UUID[Compendium.pf2e.actionspf2e.Item.q9nbyIF0PEBqMtYe] вместо использования 1-го действия. Если сделать так, то зверь-компаньон получит дополнительное действие для использования.</p>"
+  },
+  {
+   "id": "qav9ec9cR4lFcz3C",
+   "slug": "disrupt-prey",
+   "name": "Помешать добыче",
+   "nameEn": "Disrupt Prey",
+   "level": 4,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Добыча в вашей досягаемости, и она использует действие с признаком @Trait[Manipulate]{воздействие} или @Trait[Move]{движение}, или покидает квадрат во время используемого действия с признаком @Trait[Move]{движение}</p><hr /><p>Сделайте по добыче @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR] ближнего боя. Если атака является критическим попаданием, то вы прерываете спровоцировавшее действие.</p>"
+  },
+  {
+   "id": "r6dvGxru3FWNLVE2",
+   "slug": "far-shot",
+   "name": "Дальний выстрел",
+   "nameEn": "Far Shot",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваш опыт в этой области научил вас, как сосредоточиться при прицеливании на расстоянии, увеличивая точность. Удвойте шаг дистанции своих оружий.</p>"
+  },
+  {
+   "id": "PH5b61x3iJSKP3Xi",
+   "slug": "farabellus-flip",
+   "name": "Сальто Фарабелла",
+   "nameEn": "Farabellus Flip",
+   "level": 4,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "barbarian",
+    "fighter",
+    "ranger"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Обучен Акробатике и средним доспехам"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Враг атакует вас \"Ударом\" ближнего боя.</p><hr /><p>Удивительно ловкий даже в нагруднике и с полным рюкзаком, Маркос Фарабелла разработал этот манёвр уклонения во время одного из своих многочисленных приключений.</p><p>Бросая свое тело в крутящееся сальто, вы получаете бонус обстоятельства +2 к КБ против спровоцировавшей атаки. Если атака всё ещё попадает по вам, вы можете @UUID[Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB]{Шагнуть} в свободное пространство, всё ещё находящееся в досягаемости спровоцировавшей атаки, превратив воздействие удара в импульс.</p>"
+  },
+  {
+   "id": "oGu9AtUAx0SpRXy8",
+   "slug": "favored-prey",
+   "name": "Заклятая добыча",
+   "nameEn": "Favored Prey",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы изучали конкретный вид дикого существа и с легкостью можете охотиться на него. Когда вы получаете эту способность, выберите животных, чудовищ, драконов, или грибы и растения (вместе), как заклятую добычу. Когда вы бросаете инициативуи можете видеть добычу, относящегося к выбранной категории, то можете использовать @UUID[Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm] как свободное действие @Glyph[Free] обозначив такую добычу.</p><p>Вы можете использовать это свободное действие, даже если еще не идентифицировали существо с помощью @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]. Преимущество не применимо против заклятой добычи, замаскированной под других существ, а если другое существо замаскировано под заклятую добычу, то решение за Мастером.</p>"
+  },
+  {
+   "id": "asELpoofuVihcqJ1",
+   "slug": "galloping-launch",
+   "name": "Galloping Launch",
+   "nameEn": "Galloping Launch",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "flourish",
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> You're mounted, and your mount moved closer to your prey this round.</p><hr /><p>You use your mount's momentum to hurl your weapon beyond normal limits. Make a ranged Strike with a thrown weapon. The weapon's range increment increases by 15 feet for this attack, or 20 feet if your mount's Speed is 40 feet or greater.</p>"
+  },
+  {
+   "id": "XkYNCFdZMjZTw6nn",
+   "slug": "giant-hunter",
+   "name": "Охотник на гигантов",
+   "nameEn": "Giant Hunter",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "rare",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы изучили гигантов и охотитесь на них с эффективностью. Когда вы бросаете инициативу и видите гиганта, вы можете назначить его @UUID[Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm]{Добычей} свободным действием (@Glyph[Free]).</p><p>Вы можете использовать это свободное действие, даже если вы еще не опознали гиганта с помощью проверки @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]. Это преимущество не действует против гигантов, замаскированных под других существ и Мастер определяет, действует ли оно против существа, замаскированного под гиганта.</p>"
+  },
+  {
+   "id": "rPbh7sOhhL7i3j1z",
+   "slug": "greenwatch-initiate",
+   "name": "Посвящение Зеленой Стражи",
+   "nameEn": "Greenwatch Initiate",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "gunslinger",
+    "investigator",
+    "ranger"
+   ],
+   "rarity": "rare",
+   "prerequisites": [
+    "Обучен Выживанию"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы прошли базовую подготовку для рекрутов Зеленой Стражи. Вы становитесь экспертом Выживания и получаете способности навыков @UUID[Compendium.pf2e.feats-srd.Item.urQZwmzg2kS53vd5]{Опытный следопыт} и @UUID[Compendium.pf2e.feats-srd.Item.tGIXuk0XeWmG04CX]{Изучение дикой природы}.</p>"
+  },
+  {
+   "id": "pKNnFOuHBkJEvmS1",
+   "slug": "haft-striker-stance",
+   "name": "Стойка бьющего древком",
+   "nameEn": "Haft Striker Stance",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter",
+    "ranger",
+    "rogue",
+    "stance"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете двуручным молотом, копьем или древковым оружием.</p><hr /><p>Вы переходите в стойку, позволяющую вам использовать древко оружия в качестве эффективного и пугающе действенного оружия. Вы обращаетесь с древком оружия, как с простым оружием, наносящим 1d4 дробящего урона. Древко относится к группе `дубинка` и имеет признаки @Trait[Agile]{быстрое} и @Trait[Finesse]{точное}. Древко использует все основные руны, прикреплённые к оружию древка, пока соответствует их требованиям.</p><p>Находясь в <em>\"Стойке бьющего древком\"</em>, вы можете использовать способности и умения, которые обычно требуют, чтобы вы владели двумя оружиями ближнего боя в разных руках, считая древко вторым оружием, но вы не можете использовать умения, которые требуют, чтобы вы владели двуручным оружием.</p>"
+  },
+  {
+   "id": "nLlbcEZ5w4bsgMye",
+   "slug": "natural-conduit",
+   "name": "Природный канал",
+   "nameEn": "Natural Conduit",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "concentrate",
+    "ranger",
+    "spellshape"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Заклинания смотрителя"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> У вас есть линия эффекта на вашего зверя-компаньона или другое дружественное животное в радиусе 60 футов.</p><hr /><p>Вы можете использовать животное в качестве проводника вашей магии. Если следующим вашим действием будет \"Сотворение заклинания\" с дистанцией, то заклинание использует животное в качестве точки отправления.</p>"
+  },
+  {
+   "id": "meQJfsKVar9tm6c9",
+   "slug": "running-reload",
+   "name": "Перезарядка в движении",
+   "nameEn": "Running Reload",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "gunslinger",
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете перезаряжать свое оружие во время движения. Вы @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Перемещаетесь}, @UUID[Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB]{Шагаете} или @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Крадетесь}, после чего @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Взаимодействуете} для перезарядки оружия.</p>"
+  },
+  {
+   "id": "Tpcq3Lk7qEOZ3LDP",
+   "slug": "scouts-warning",
+   "name": "Предупреждение разведчика",
+   "nameEn": "Scout's Warning",
+   "level": 4,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "ranger",
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы готовы совершить бросок инициативы инициативу используя Восприятие, Выживание или Скрытность.</p><hr /><p>Вы визуально или звуком предупреждаете своих союзников об опасности, давая им бонус обстоятельства +1 к броскам инициативы, или бонус обстоятельства +2, если вы используете активность исследования @UUID[Compendium.pf2e.actionspf2e.Item.kV3XM0YJeS2KCSOb]. В зависимости от того, используете вы жест или крик, это действие получает признак @Trait[Visual]{визуальный} или @Trait[Auditory]{слуховой}, соответственно.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.RxDDXK52lwyHXl7v]</p>"
+  },
+  {
+   "id": "0haS0qXR9xTYKoTG",
+   "slug": "snare-specialist",
+   "name": "Специалист по силкам",
+   "nameEn": "Snare Specialist",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Создание силков",
+    "Эксперт Ремесла"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы специализируетесь на создании быстрых ловушек, чтобы мешать врагам на поле боя. Если эксперт Ремесла, то получаете рецепты 3 обычных или необычных силков (см. <a href=https://clck.ru/aihZY>Силки</a>). Если вы являетесь мастером, то получаете 6. Если вы являетесь легендой, то получаете 9.</p><p>Каждый день, во время ежедневных приготовлений, вы можете подготовить из вашей книги формул 4 ловушки для быстрого установки; если их @UUID[Compendium.pf2e.actionspf2e.Item.rmwa3OyhTZ2i2AHl]{Создание} обычно занимает 1 минуту, вы можете Создать их потратив 3 действия @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Взаимодействовать}. Количество силков увеличивается до 6, если вы являетесь мастером Ремесла, и до 8, если являетесь легендой. Силки, подготовленные таким способом, не расходуют ресурсы когда вы \"Создаёте\" их.</p>"
+  },
+  {
+   "id": "Y8LHfkzGyOhPlUou",
+   "slug": "twin-parry",
+   "name": "Парное парирование",
+   "nameEn": "Twin Parry",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter",
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете двумя оружиями ближнего боя, по одному в каждой руке.</p><hr /><p>Вы можете использовать два оружия, чтобы парировать атаки. До начала своего следующего хода вы получаете бонус обстоятельства +1 к КБ, или бонус обстоятельства +2, если одно из оружий имеет признак @Trait[Parry]{парирование}. Вы теряете этот бонус обстоятельства, если больше не удовлетворяете требованиям способности.</p>"
+  },
+  {
+   "id": "Kxckxf4G9URXNc07",
+   "slug": "wolf-in-sheeps-clothing",
+   "name": "Волк в овечьей шкуре",
+   "nameEn": "Wolf in Sheep's Clothing",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Обучен Обману"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Используя части шкур, рогов и немного сброшенного меха, вы можете создать маскировку, которую не распознает даже опытный охотник. Вы знаете, как @UUID[Compendium.pf2e.actionspf2e.Item.AJstokjdG6iDjVjE]{Перевоплотиться} в существ с признаками @Trait[Animal]{животное}, @Trait[Beast]{чудовище} или @Trait[Plant]{растение}, если их размер соответствует вашему или они больше вас на один размер, и форма их тела хотя бы отдаленно напоминает вашу собственную (другими словами, типичный гуманоид может перевоплотиться, чтобы выглядеть как медведь или древень (arboreal), но не как лошадь, @UUID[Compendium.pf2e.pathfinder-bestiary.Actor.zJZqpx6pPW7dxEUV]{Гигантский скорпион} или лоза-убийца (assassin vine)). Перевоплощение в существо бо́льшего размера не изменяет ваш настоящий размер.</p>"
+  },
+  {
+   "id": "nU0r77AZXMXIlti6",
+   "slug": "additional-recollection",
+   "name": "Дополнительное воспоминание",
+   "nameEn": "Additional Recollection",
+   "level": 6,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы получаете успех или критический успех при попытке @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo] о своей выслеживаемой добыче.</p><hr /><p>Вы быстро разглядываете поле боя, запоминая важные детали о нескольких противниках, с которыми вы сталкиваетесь. Вы мгновенно совершаете проверку \"Вспомнить информацию\" о другом существе, которое можете воспринимать чувствами.</p>"
+  },
+  {
+   "id": "2TLn4GSwmNb3R9kc",
+   "slug": "animal-strength",
+   "name": "Животная сила",
+   "nameEn": "Animal Strength",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Заклинание смотрителя животная черта"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы используете природную силу своей <em>животной черты</em>. Когда вы получаете атаку когтями или челюстями от <em>животной черты</em>, вы можете выбрать оружие, которое носите, и применить все руны с этого оружия (если они применимы) к этой безоружной атаке. Это заменяет любые руны, которые могли бы быть получены из других источников, например от @UUID[Compendium.pf2e.equipment-srd.Item.FNDq4NFSN0g2HKWO]. Кроме того, когда вы критически попадаете когтями или челюстями от <em>животной черты</em>, вы наносите @Damage[1d6[persistent,bleed]].</p>"
+  },
+  {
+   "id": "g64AWb9hj46ZmhlR",
+   "slug": "chiardmar-steed",
+   "name": "Chiardmar Steed",
+   "nameEn": "Chiardmar Steed",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "champion",
+    "commander",
+    "druid",
+    "ranger"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Зверь-компаньон лошадь"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Доступ:</strong> Вы из Нидала.</p><hr /><p>Your steed is one of the free-spirited wild horses of the Atteran Hills. Your horse animal companion gains a +5 foot status bonus to its Speed and ignores the first 10 feet of difficult terrain it moves through each turn.</p><hr /><p><strong>Особенность:</strong> Your horse animal companion can't gain the benefits of a different breed, such as Nidarrmar Steed.</p>"
+  },
+  {
+   "id": "QUnN2wUfvOD6Tz69",
+   "slug": "defy-fey",
+   "name": "Вызов феям",
+   "nameEn": "Defy Fey",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "gunslinger",
+    "investigator",
+    "ranger"
+   ],
+   "rarity": "rare",
+   "prerequisites": [
+    "Посвящение Зеленой Стражи"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы хорошо разбираетесь в уловках фей и обычно можете избавиться от эффектов их магии. Когда вы получаете провал (но не критический провал) при спасброске против заклинания продолжительностью не менее 1 раунда, сотворенного существом с признаком @Trait[Fey]{фея}, вы можете совершить новый спасбросок против изначального КС в начале вашего следующего хода, чтобы закончить любые продолжительные эффекты, которые может иметь заклинание. Эта способность может окончить продолжительный урон, вызванный заклинанием, но не может отменить никакие эффекты, которые уже произошли (например, урон нанесенный при сотворении заклинания).</p>"
+  },
+  {
+   "id": "grPtqWYbdXXo7yhP",
+   "slug": "fey-tracker",
+   "name": "Фейский следопыт",
+   "nameEn": "Fey Tracker",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "gunslinger",
+    "investigator",
+    "ranger"
+   ],
+   "rarity": "rare",
+   "prerequisites": [
+    "Посвящение Зеленой Стражи"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы невероятно искусны в обнаружении хитрых уловок, которые феи используют, чтобы скрываться. Вы получаете бонус обстоятельства +2 к проверкам Выживания, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.EA5vuSgJfiHH7plD]{Выслеживать} @Trait[Fey]{фей}, к проверкам Восприятия, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Искать} @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Спрятанных} @Trait[Fey]{фей}, и вашему КС Восприятия, чтобы противостоять попыткам @Trait[Fey]{фей} @UUID[Compendium.pf2e.actionspf2e.Item.GkmbTGfg8KcgynOA]{Отвлечь внимание}.</p>"
+  },
+  {
+   "id": "qOGD3K8VlQAAjsWy",
+   "slug": "intensified-element-stance",
+   "name": "Стойка усиления стихии",
+   "nameEn": "Intensified Element Stance",
+   "level": 6,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "druid",
+    "ranger",
+    "stance"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Обучен Медицине"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Доступ:</strong> Вы родом из Тянь Ся</p><p><strong>Требования:</strong> Во время последних ежедневных приготовлений вы были пациентом, принявшим стихийное лекарство (см. @UUID[Compendium.pf2e.feats-srd.Item.NMbOfl885pn0Yzu9]).</p><hr /><p>Вы расходуете стихийное лекарство в своём теле, чтобы усилить свои атаки, но не можете потреблять больше стихийных лекарств до следующего дня. В состоянии усиления стихий, ваши удары и наносящие урон заклинания наносят дополнительные 1d6 урона определенным существам, в зависимости от типа принятого стихийного лекарства. Если тот, кто изготовил стихийное лекарство был легендой используемого навыка, урон увеличивается до 2d6.</p><ul><li><strong>Вода:</strong> урон звуком против @Trait[Fire]{огненных} существ</li><li><strong>Дерево:</strong> урон холодом против @Trait[Earth]{земляных} существ и @Trait[Construct]{конструктов}, состоящих в основном из камня или земли</li><li><strong>Земля:</strong> урон кислотой против @Trait[Water]{водных} существ</li><li><strong>Металл:</strong> урон электричеством против @Trait[Wood]{древесных} или @Trait[Plant]{растительных} существ и @Trait[Construct]{конструктов}, состоящих в основном из дерева или растений</li><li><strong>Огонь:</strong> урон огнём против @Trait[Metal]{металлических} существ и @Trait[Construct]{конструктов}, состоящих в основном из металла</li></ul>"
+  },
+  {
+   "id": "BBN5G6epRWXGwZHv",
+   "slug": "masterful-warden",
+   "name": "Искусное заклинание смотрителя",
+   "nameEn": "Masterful Warden",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Начальное заклинание смотрителя"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваше мастерство в магии смотрителей возрастает. Вы получаете на свой выбор одно из заклинаний из списка искусных заклинаний смотрителя:</p><ul><li>@UUID[Compendium.pf2e.spells-srd.Item.QpjHqxwTGdILLvjD]</li><li>@UUID[Compendium.pf2e.spells-srd.Item.KktHf7zIAWOr499h]</li></ul><hr /><p><strong>Особенность:</strong> Вы можете выбрать эту способность несколько раз, каждый раз выбирая другое искуссное заклинание смотрителя.</p>"
+  },
+  {
+   "id": "tpkJXDpSuGznfzGJ",
+   "slug": "mature-animal-companion-ranger",
+   "name": "Взрослый зверь-компаньон (Рейнджер)",
+   "nameEn": "Mature Animal Companion (Ranger)",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Зверь-компаньон"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваш зверь-компаньон становится взрослым зверем-компаньоном и получает дополнительные умения.</p><p>Ваш зверь-компаньон обладает большей независимостью. Во время столкновения, даже если вы не используете действие @UUID[Compendium.pf2e.actionspf2e.Item.q9nbyIF0PEBqMtYe]{Команда животному}, ваш зверь-компаньон всё ещё может использовать 1 действие в этом раунде во время вашего хода, чтобы \"Переместиться\" (или \"Карабкаться\", \"Лететь\", \"Плыть\" или \"Рыть\" если у него есть эта Скорость) или \"Ударить\". Он может сделать это в любой момент вашего хода, когда вы не совершаете собственных действий. Если он это сделает, то это все действия, которые он получит в этом раунде — вы не сможете \"Командовать\" им позже.</p>"
+  },
+  {
+   "id": "p0ghAUQYzymGVpot",
+   "slug": "nature-prowler",
+   "name": "Природный бродяга",
+   "nameEn": "Nature Prowler",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Когда вы начинаете свой ход, @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Спрятанным} или @UUID[Compendium.pf2e.conditionitems.Item.9evPzg9E6muFcoSk]{Незамеченной} преследуемой вами добычей, это существо @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнуто врасплох} до конца вашего хода. Если вы находитесь в естественной среде, вы можете @UUID[Compendium.pf2e.actionspf2e.Item.IE2nThCmoyhQA0Jn]{Избегать обнаружения} и @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Красться} на полной скорости.</p>"
+  },
+  {
+   "id": "EE5hE8Ibf49jCome",
+   "slug": "nidarrmar-steed",
+   "name": "Nidarrmar Steed",
+   "nameEn": "Nidarrmar Steed",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "champion",
+    "commander",
+    "druid",
+    "ranger"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Зверь-компаньон лошадь"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Доступ:</strong> Вы из Нидала.</p><hr /><p>Your steed was bred from the steadfast stock of the Atteran Ranches. Your horse animal companion reduces any penalties to its Speed by 10 feet, and if it would gain the @UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D] or controlled conditions, you can choose to have it instead become @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} for the same duration.</p><hr /><p><strong>Особенность:</strong> Your horse animal companion can't gain the benefits of a different breed, such as Chiardmar Steed.</p>"
+  },
+  {
+   "id": "KW6K5Zv4J7ClWkKA",
+   "slug": "quick-snares",
+   "name": "Быстрые силки",
+   "nameEn": "Quick Snares",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Специалист по силкам",
+    "Эксперт Ремесла"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете соорудить силок всего за несколько мгновений. Вы можете @UUID[Compendium.pf2e.actionspf2e.Item.rmwa3OyhTZ2i2AHl]{Создать} силки на которые обычно требуется 1 минута, всего за 3 действия @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Взаимодействия}, даже если вы не подготовили их.</p>"
+  },
+  {
+   "id": "Ea6Z5cxeBCCtPD5R",
+   "slug": "rangers-bramble",
+   "name": "Лоза рейнджера",
+   "nameEn": "Ranger's Bramble",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Заклинания смотрителя"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете заставить расти растения и шипами поймать ваших врагов. Вы получаете заклинание смотрителя @UUID[Compendium.pf2e.spells-srd.Item.KktHf7zIAWOr499h]{Лоза рейнджера}.</p>"
+  },
+  {
+   "id": "4I1Kq53Qfzrrmg2E",
+   "slug": "skirmish-strike",
+   "name": "Удар в стычке",
+   "nameEn": "Skirmish Strike",
+   "level": 6,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "flourish",
+    "ranger",
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваши ноги и оружие двигаются в связке. Либо сделайте @UUID[Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB] а потом @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR], либо \"Удар\" а потом \"Шаг\".</p>"
+  },
+  {
+   "id": "0UdHPOv3DX8TY9yb",
+   "slug": "snap-shot",
+   "name": "Мгновенный выстрел",
+   "nameEn": "Snap Shot",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы научились реагировать с помощью дистанционного оружия, когда существо находится в непосредственной близости. Вы можете использовать реакции, которые обычно позволяют вам делать @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR] оружием ближнего боя, чтобы сделать \"Удар\" дистанционным оружием. Вы должны \"Ударять\" цель находящуюся рядом. Если это необходимо для триггера реакции, то вы считаете досягаемость своего дистанционного оружия, как если бы она была 5 футов. Если реакция имеет другие требования, такие как использование определенного вида оружия, то <em>\"Мгновенный выстрел\"</em> не позволяет вам игнорировать это; он лишь разрешает заменять \"Удар\" оружием ближнего боя на \"Удар\" дистанционным оружием.</p>"
+  },
+  {
+   "id": "c5ns35FLvvxjimuH",
+   "slug": "swift-tracker",
+   "name": "Быстрый следопыт",
+   "nameEn": "Swift Tracker",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Опытный следопыт",
+    "Эксперт Выживания"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваши зоркие глаза улавливают признаки следов, даже когда вы сами идете. Когда используете @UUID[Compendium.pf2e.actionspf2e.Item.EA5vuSgJfiHH7plD], вы можете двигаться с полной Скоростью. Если вы являетесь мастером Выживания, то вам не надо делать новую проверку Выживания каждый час во время \"Выслеживания\". Если вы являетесь легендой Выживания, то во время \"Выслеживания\" можете использовать другую активность исследования.</p><p>Если вы использовали Выживание для броска инициативы, когда выслеживали свою добычу, то в начале вашего первого хода в столкновении, вы можете @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Переместиться} к добыче свободным действием (@Glyph[Free]).</p>"
+  },
+  {
+   "id": "y2XeMe1F18lIyo59",
+   "slug": "blind-fight",
+   "name": "Бой вслепую",
+   "nameEn": "Blind-Fight",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "fighter",
+    "investigator",
+    "ranger",
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Мастер Восприятия"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Воин, Плут, Сыщик:</strong> Ваши боевые инстинкты делают вас более осведомлёнными о @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Скрытых} и @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Невидимых} противниках.</p><p><strong>Рейнджер:</strong> Ваши усиленные чувства позволяют вам инстинктивно обнаруживать невидимых противников.</p><hr /><p>Вам не надо делать чистую проверку, чтобы целиться в существ с состоянием @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]. Вы не @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнуты врасплох} для существ, которые имеют для вас состояние @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC] (если только вы не @Condition[Off-Guard]{застигнуты врасплох} для них по другим причинам, нежели только состояние @Condition[Hidden]{спрятан}), а чтобы целиться в существо с состоянием @Condition[Hidden]{спрятан}, вам нужно лишь преуспеть в @Check[flat|showDC:all|dc:5]{Чистой проверке}.</p><p>Пока вы находитесь рядом с @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Необнаруженным} существом вашего уровня или ниже, то для вас оно всего лишь @Condition[Hidden]{спрятано}.</p>"
+  },
+  {
+   "id": "9sl2t3jb5ZdQA3K4",
+   "slug": "cant-you-see",
+   "name": "Разве вы не видите?",
+   "nameEn": "Can't You See?",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid",
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Обучен Оккультизму",
+    "Эксперт Скрытности"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Глаза не верят, разум не желает осознавать — и сколько бы те, кто может вас видеть, не пытались объяснить, что там что-то есть, взгляды их друзей лишь скользят по вам, словно боящиеся приземлиться птицы. Персонаж, который пытается @UUID[Compendium.pf2e.actionspf2e.Item.sn2hIy1iIJX9Vpgj]{Указать} на ваше местоположение, должен совершить @Check[flat|dc:14]{Чистую проверку}. При провале союзники указывающего персонажа неверно его понимают и всё ещё не уверены, где вы находитесь. При критическом провале союзники указывающего персонажа считают, что тот указал совсем в другое место, выбранное Мастером. По аналогии когда существо критически проваливает @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Поиск} в попытке найти вас, пока вы для него @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Спрятаны} или @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Необнаружены}, считает, что вы находитесь в другом месте на усмотрение Мастера. В любом случае, для существа, которое считает, что вы находитесь в другом месте, вы кажетесь @Condition[Hidden]{спрятанным}, однако при выборе вас в качестве цели и для дальнейших действий \"Поиска\" вы на самом деле считаетесь для него @Condition[Undetected]{необнаруженным}.</p>"
+  },
+  {
+   "id": "enPAJ1oSDutts7ic",
+   "slug": "deadly-aim",
+   "name": "Смертельное прицеливание",
+   "nameEn": "Deadly Aim",
+   "level": 8,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "flourish",
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Специализация в оружии"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы целитесь в слабые места своей добычи, что делает выстрел сложнее, но в случае попадания причиняет больше урона. Совершите @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} дальнего боя по своей добыче со штрафом −2. Для этого \"Удара\" вы получаете бонус обстоятельства +4 к урону. Этот бонус увеличивается до +6 на 11-м уровне и до +8 на 15-м.</p>"
+  },
+  {
+   "id": "po0WNUVwtaEBK8LH",
+   "slug": "eerie-environs",
+   "name": "Зловещее окружение",
+   "nameEn": "Eerie Environs",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "druid",
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Обучен Запугиванию",
+    "Обучен Скрытности"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Мир дикой природы может быть опасным для тех, кто к нему не привык — и вы делаете его ещё более устрашающим. Если вы @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Спрятаны} от существа, то можете попытаться [[/act demoralize]]{Деморализовать} его, не теряя состояния @Condition[Hidden]{спрятан} — для этого вы имитируете звуки странных зверей или заставляете листву угрожающе шуршать. Когда так делаете, вы не получаете обычного штрафа к своей проверке, если цель не понимает ваш язык.</p>"
+  },
+  {
+   "id": "BaKEnNbzbGlenmRv",
+   "slug": "eerie-traces",
+   "name": "Зловещие следы",
+   "nameEn": "Eerie Traces",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "concentrate",
+    "druid",
+    "exploration",
+    "move",
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Обучен Выживанию",
+    "Обучен Запугиванию"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Следы, которые вы оставляете, кажутся странными, сбивающими с толку и пугающими — они могут идти в обратном направлении или их можно найти в местах, через которые никто не подумал бы идти. Вы превращаете свои следы в зловещие отпечатки, двигаясь при этом с половиной скорости. Вам не нужно совершать проверку Выживания, чтобы изменить свои следы таким образом, но любой, кто пытается вас выследить, должен совершить спасбросок @Check[will|against:class-spell]{Воли} против вашего КС заклинаний или КС класса, в зависимости от того, что больше.</p><p><strong>Успех:</strong> Выслеживающее существо невредимо.</p><p><strong>Провал:</strong> Выслеживающее существо становится @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Напугано 1} на все время, пока идёт по вашим следам. Это состояние не уменьшается, пока существо не перестанет следовать за вами, и возвращается, если оно продолжает выслеживать вас. Если выслеживающее существо вступает с вами в столкновение, следуя по вашим следам, то оно начинает его с состоянием @Condition[Frightened]{напуган 1}.</p><p><strong>Критический провал:</strong> Как провал, но ваши пугающие отпечатки делают выслеживающее существо @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Напуганным 2}.</p>"
+  },
+  {
+   "id": "Tr2SnOE2WqFIIWIK",
+   "slug": "enlarge-companion",
+   "name": "Увеличение компаньона",
+   "nameEn": "Enlarge Companion",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Заклинания смотрителя",
+    "Зверь-компаньон"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы делаете своего компаньона громадным. Вы получаете заклинание смотрителя @UUID[Compendium.pf2e.spells-srd.Item.8rj45fKzCFcB0fxs]{Увеличение компаньона}.</p>"
+  },
+  {
+   "id": "9EmJElnNVmXQ7Rzn",
+   "slug": "greenwatch-veteran",
+   "name": "Ветеран Зелёной Стражи",
+   "nameEn": "Greenwatch Veteran",
+   "level": 8,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "gunslinger",
+    "investigator",
+    "ranger"
+   ],
+   "rarity": "rare",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Начинается ваш ход и вы находитесь в бою против существа, которое вы @UUID[Compendium.pf2e.actionspf2e.Item.EA5vuSgJfiHH7plD]{Выслеживали} хотя бы 10 минут.</p><hr /><p>Время, потраченное на выслеживание цели, позволяет вам быстро определить её слабости и сообщить о них своим союзникам. Совершите проверку @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Вспомнить информацию} против существа, которое вы \"Выслеживали\". При успехе вы всегда узнаёте сильнейшую слабость существа и самое высокое сопротивление или иммунитет, в дополнение к любой другой информации, которую обычно раскрывает проверка. Вы немедленно используете серию быстрых жестов руками, чтобы передать эту информацию всем союзникам, которые могут вас видеть.</p>"
+  },
+  {
+   "id": "s2GbcUIXG1ZBurSd",
+   "slug": "hamstringing-strike",
+   "name": "Подрезать сухожилие",
+   "nameEn": "Hamstringing Strike",
+   "level": 8,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "rare",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы замедляете врагов меткой атакой. Совершите \"Удар\" против выслеживаемой добычи со штрафом −2. Если вы попали, существо получает штраф состояния −5 футов к Скорости. Если вы критически попали, существо получает штраф состояния −10 футов к Скорости. Существо, иммунное к урону кровотечением, игнорирует этот штраф. Штраф может быть снят любым методом, снимающим продолжительный урон кровотечением или предлагающим чистую проверку, например @UUID[Compendium.pf2e.actionspf2e.Item.MHLuKy4nQO2Z4Am1].</p><p>@UUID[Compendium.pf2e.feat-effects.Item.ESnzqtwSgahLcxg2]</p>"
+  },
+  {
+   "id": "16MOW7deoOoDwE9z",
+   "slug": "hazard-finder",
+   "name": "Искатель опасностей",
+   "nameEn": "Hazard Finder",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>У вас есть способность интуитивно чувствовать опасности. Вы получаете бонус обстоятельства +1 к проверкам Восприятия на нахождение ловушек и опасностей, к КБ против их атак, и к спасброскам против их эффектов. Вы можете находить опасности, которые обычно требуют от вас использовать активность @UUID[Compendium.pf2e.actionspf2e.Item.TiNDYUGlMmxzxBYU], даже когда вы не \"Ищете\".</p>"
+  },
+  {
+   "id": "27R8yZcY2uXH6pZN",
+   "slug": "powerful-snares",
+   "name": "Мощные силки",
+   "nameEn": "Powerful Snares",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Мастер Ремесла",
+    "Специалист по силкам"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Врагам особенно тяжело избегать ваших ловушек. Когда вы ставите силок, его КС спасброска равен его нормальному КС или вашему КС класса, в зависимости от того что больше.</p>"
+  },
+  {
+   "id": "VKNxblSUxYXQYlLr",
+   "slug": "terrain-master",
+   "name": "Мастер местности",
+   "nameEn": "Terrain Master",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Мастер Выживания",
+    "Предпочитаемая местность"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы адаптируетесь к окружению в любой естественной местности. Вы можете потратить 1 час тренируясь на текущей местности, чтобы сделать её предпочитаемой, временно заменяя вашу текущую предпочитаемую местность. Если вы проводите целый день вне вашей новой предпочитаемой местности, то её выбор возвращается к вашей изначальной местности, сделанный при выборе способности @UUID[Compendium.pf2e.feats-srd.Item.sgo7J9BVofBqwlsF].</p>"
+  },
+  {
+   "id": "qnMdgukNGmLWtSbZ",
+   "slug": "the-harder-they-fall-kingmaker",
+   "name": "Тем выше падать [Kingmaker]",
+   "nameEn": "The Harder They Fall (Kingmaker)",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "rare",
+   "prerequisites": [
+    "Борец с титанами"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы знаете как сделать так, чтобы крупному существу было больно, когда оно падает на землю. Если вы успешно @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Опрокидываете} врага больше вас, он получает @Damage[1d8[bludgeoning]] (или @Damage[2d8[bludgeoning]|shortLabel] при критическом успехе). Если вы являетесь мастером Атлетики, урон увеличивается до @Damage[2d8[bludgeoning]|shortLabel] (или @Damage[4d8[bludgeoning]|shortLabel] при критическом попадании).</p>"
+  },
+  {
+   "id": "2leK1eGVcIBTmx6J",
+   "slug": "unseen-passage",
+   "name": "Незримый проход",
+   "nameEn": "Unseen Passage",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "gunslinger",
+    "investigator",
+    "ranger"
+   ],
+   "rarity": "rare",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "day"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в день</p><hr /><p>Вы освоили магическую технику незаметного перемещения по опасным лесам. Вы можете сотворять @UUID[Compendium.pf2e.spells-srd.Item.zlnXpME1T2uvn8Lr] как врождённое природное заклинание, усиленное до ранга заклинания, равного половине вашего уровня, округленного до большего целого.</p>"
+  },
+  {
+   "id": "oHra9QanDFpAZ4hh",
+   "slug": "wardens-boon",
+   "name": "Преимущество стража",
+   "nameEn": "Warden's Boon",
+   "level": 8,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Указывая на уязвимости вашей добычи, вы даёте союзнику преимущества, указанные в @UUID[Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm] и вашем @UUID[Compendium.pf2e.classfeatures.Item.mzkkj9LEWjJPBhaq] до конца его следующего хода. В зависимости от того, используете вы жест или крик, это действие получает признак @Trait[Visual]{визуальный} или @Trait[Auditory]{слуховой}, соответственно.</p>"
+  },
+  {
+   "id": "qqe5VmcO1s8iTOfd",
+   "slug": "camouflage",
+   "name": "Камуфляж",
+   "nameEn": "Camouflage",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Мастер Скрытности"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы меняете свою внешность, чтобы сливаться с дикой природой. На естественной местности, Вы можете @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{Спрятаться} и @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Красться} даже без @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#ukrytie]{Укрытия} или не будучи @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Скрытыми}.</p>"
+  },
+  {
+   "id": "lk80TBn933RECRD7",
+   "slug": "dazzling-display",
+   "name": "Ослепительное зрелище",
+   "nameEn": "Dazzling Display",
+   "level": 10,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter",
+    "ranger",
+    "rogue",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Эксперт Запугивания"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы демонстрируете ошеломляющее мастерство, например, крутитесь и сверкаете оружием, что нервирует противников. Совершите проверки Запугивания, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Деморализовать} каждого врага в радиусе 30 футов. Если ваше последнее действие было критическим попаданием по врагу или снизило его ОЗ до 0, вы получаете бонус обстоятельства +1 к проверкам Запугивания. Независимо от результатов проверки, каждое существо становится временно иммунно к <em>\"Ослепительному зрелищу\"</em> на 1 минуту.</p>"
+  },
+  {
+   "id": "Ob4w36tsd1WKSxZo",
+   "slug": "eerie-proclamation",
+   "name": "Зловещее заявление",
+   "nameEn": "Eerie Proclamation",
+   "level": 10,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "auditory",
+    "concentrate",
+    "curse",
+    "druid",
+    "linguistic",
+    "manipulate",
+    "primal",
+    "ranger"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Эксперт Выживания",
+    "Эксперт Оккультизма"
+   ],
+   "frequency": {
+    "max": 1,
+    "per": "PT1H"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в час</p><p><strong>Требования:</strong> Вы должны находиться в природной местности или же в заброшенной, либо сравнительно неиспользуемой искусственной местности (такой, как тёмная аллея или дом с привидениями)</p><hr /><p>Вы знаете, что в этом мире есть места, с которыми что-то не так — места, где птицы не поют и все время кажется, что за вами кто-то наблюдает. Вы умеете замечать и пробуждать такие места. Чтобы сделать это, вы должны указать на @Template[square|distance:10]{10-футовый квадрат} и сделать какое-либо пророческое заявление (пр. \"Это проклятая земля\" или \"Это дурное место\"). Следующее существо, попадающее на отмеченную территорию, должно совершить спасбросок @Check[will|against:spell]{Воли} против вашего КС заклинаний (для друида) или спасбросок @Check[will|against:ranger]{Воли} против вашего КС класса (для рейнджера).</p><hr /><p><strong>Успех:</strong> Цель невредима.</p><p><strong>Провал:</strong> С жертвой, находящееся на проклятой земле, случается что-то ужасное. Подробности остаются на усмотрение Мастера — это может быть вполне \"естественное\" происшествие (например, существо может наступить в старый медвежий капкан), либо же что-то более таинственное и зловещее. Цель получает состояние на 2 раунда. Совершите бросок [[/r 1d4]] и используйте колонку провала из таблицы ниже для определения состояния.</p><p><strong>Критический провал:</strong> Как провал, но эффект оказывается особенно ужасающим. Используйте колонку критического провала, и указанное состояние длится 1 минуту.</p><table class=\"pf2e remaster\"><thead><tr><th>d4</th><th>Провал</th><th>Критический провал</th></tr></thead><tbody><tr><td>1</td><td>@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Неуклюжесть 2}</td><td>@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Неуклюжесть 3}</td></tr><tr><td>2</td><td>@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Ослаблен 2}</td><td>@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Ослаблен 3}</td></tr><tr><td>3</td><td>@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Одурманен 2}</td><td>@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Одурманен 3}</td></tr><tr><td>4</td><td>@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Ослеплён}</td><td>@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Слепота} на 1 раунд, потом @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Ослеплён}</td></tr></tbody></table>"
+  },
+  {
+   "id": "dnm6c3nzGDHt3A76",
+   "slug": "greenwatcher",
+   "name": "Зелёный Страж",
+   "nameEn": "Greenwatcher",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "gunslinger",
+    "investigator",
+    "ranger"
+   ],
+   "rarity": "rare",
+   "prerequisites": [
+    "Вызов феям"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>В том, что касается опыта борьбы против фей и вместе с ними, вам практически нет равных. Любое оружие, которым вы владеете, или любая безоружная атака, которую вы совершаете против существа с признаком @Trait[Fey]{фея}, считаются @UUID[Compendium.pf2e-ru.journals.JournalEntry.Vu0ZL4Lp4mxLAZHJ.JournalEntryPage.JqvMkGQ7pqdLpGwN#holodnoe-zhelezo]{Холодным железом}. Всякий раз, когда вы критически проваливаете спасбросок против заклинания, сотворенного @Trait[Fey]{феей}, результат считается обычным провалом. Всякий раз, когда вы критически попадаете @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Ударом} по @Trait[Fey]{фее}, цель немедленно подвергается эффектам заклинания @UUID[Compendium.pf2e.spells-srd.Item.HRb2doyaLtaoCfi3]. Для @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.E4Q7EiSG18sIvFwg]{Противодействия} этому эффекту, он считается врождённым природным заклинанием 2-го ранга.</p>"
+  },
+  {
+   "id": "Csvjt2GiDhzBwhkb",
+   "slug": "haft-beatdown",
+   "name": "Избиение древком",
+   "nameEn": "Haft Beatdown",
+   "level": 10,
+   "actionType": "action",
+   "actions": 3,
+   "traits": [
+    "fighter",
+    "ranger",
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Стойка бьющего древком"
+   ],
+   "frequency": {
+    "max": 1,
+    "per": "PT1M"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в минуту</p><p><strong>Требования:</strong> Вы в <em>\"Стойке бьющего древком\"</em>.</p><hr /><p>Импульс каждой вашей атаки передается следующему удару, создавая жесткий ритм, который позволяет вам наносить цели непрерывные удары. Совершите два \"Удара\", один — оружием, а другой — древком. Каждая атака засчитывается в штраф множественных атак, но штраф не увеличивается, пока вы не совершите обе атаки. Затем совершите ещё два \"Удара\", один — оружием, а другой — древком.</p>"
+  },
+  {
+   "id": "U52NMdeSNbjSSRHE",
+   "slug": "incredible-companion-ranger",
+   "name": "Невероятный компаньон (Рейнджер)",
+   "nameEn": "Incredible Companion (Ranger)",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Взрослый зверь-компаньон"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваш зверь-компаньон продолжает расти и развиваться. Он становится ловким или свирепым зверем-компаньоном (на ваш выбор), получая дополнительные возможности в зависимости от вида компаньона (см. <a href=https://clck.ru/YpJiN>Виды компаньонов</a>).</p>"
+  },
+  {
+   "id": "5csEOLLbYUWJDJoS",
+   "slug": "master-monster-hunter",
+   "name": "Мастер охотник на чудовищ",
+   "nameEn": "Master Monster Hunter",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Мастер Природы",
+    "Охотник на чудовищ"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы обладаете почти энциклопедическими знаниями о всех существах в мире. Вы можете использовать [[/act recall-knowledge skill=nature]]{Природу}, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo] для идентификации любого существа. Дополнительно, вы получаете преимущества от @UUID[Compendium.pf2e.feats-srd.Item.YTTJqRKH8QZl6al2] (и @UUID[Compendium.pf2e.feats-srd.Item.2yq3l8e2Vzz34yRV], если она у вас есть) при успешной или критически успешной проверке.</p>"
+  },
+  {
+   "id": "W7aT1UJOVFkYdQti",
+   "slug": "peerless-warden",
+   "name": "Бесподобное заклинание смотрителя",
+   "nameEn": "Peerless Warden",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Начальное заклинание смотрителя"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваше владение природной магией открыло вам доступ к величайшим секретам магии смотрителей. Вы получаете на выбор одно заклинание из списка несравненных заклинаний смотрителя:</p><ul><li>@UUID[Compendium.pf2e.spells-srd.Item.tj86Rnq3QuQnDtG3]</li><li>@UUID[Compendium.pf2e.spells-srd.Item.rtA3HRGoy7PQTOhq]</li></ul><hr /><p><strong>Особенность:</strong> Вы можете выбрать эту способность несколько раз, каждый раз выбирая другое несравненное заклинание смотрителя.</p>"
+  },
+  {
+   "id": "otBBb0ndASgPdAXW",
+   "slug": "penetrating-shot",
+   "name": "Пронзающий выстрел",
+   "nameEn": "Penetrating Shot",
+   "level": 10,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете дистанционным оружием</p><hr /><p>Вы стреляете прямо через мешающее существо, чтобы поразить свою жертву. Выберите цель, которая дает @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#ukrytie]{Небольшое укрытие} вашей добыче. Совершите один @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} дальнего боя требуемым оружием, по выбранной цели и вашей добыче. Эта атака игнорирует любое небольшое укрытие, которое выбранная цель дает вашей добыче. Киньте кости урона только один раз и используйте их для каждого существа, по которому вы попали. <em>\"Пронзающий выстрел\"</em> считается как 2 атаки для вашего штрафа множественных атак.</p>"
+  },
+  {
+   "id": "GJIAecRq1bD2r8O0",
+   "slug": "twin-riposte",
+   "name": "Двойная контратака",
+   "nameEn": "Twin Riposte",
+   "level": 10,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "fighter",
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Существо в вашей досягаемости критически проваливает \"Удар\" по вам</p><p><strong>Требования:</strong> Вы получаете преимущество от @UUID[Compendium.pf2e.feats-srd.Item.Y8LHfkzGyOhPlUou]</p><hr /><p>Умелое парирование одним оружием оставляет вашего противника открытым для атаки другим оружием. Сделайте @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR] ближнего боя или используйте @UUID[Compendium.pf2e.actionspf2e.Item.Dt6B1slsBy8ipJu9] против спровоцировавшего оппонента.</p>"
+  },
+  {
+   "id": "oD4JyvTJj4kwe5vb",
+   "slug": "wardens-step",
+   "name": "Поступь стража",
+   "nameEn": "Warden's Step",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Мастер Скрытности"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете вести своих союзников, чтобы тихо передвигаться через дикую местность. Когда вы @UUID[Compendium.pf2e.actionspf2e.Item.IE2nThCmoyhQA0Jn] во время исследования в естественной местности, вы можете выбрать любое количество своих союзников, чтобы они получали преимущества, как если бы они использовали эту активность во время исследования. Это не требует действий с их стороны.</p>"
+  },
+  {
+   "id": "BQrhDpLIp9zjbjEP",
+   "slug": "distracting-shot",
+   "name": "Отвлекающий выстрел",
+   "nameEn": "Distracting Shot",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Сама мощь ваших атак или их подавляющее число приводит противника в смятение. Если вы критически попадаете по своей добыче из дистанционного оружия, или с помощью дистанционного оружия попали по ней хотя бы дважды в один ход, то она @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнута врасплох} до начала вашего следующего хода.</p>"
+  },
+  {
+   "id": "pbD4lfAPkK1NNag0",
+   "slug": "double-prey",
+   "name": "Двойная добыча",
+   "nameEn": "Double Prey",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете сосредоточиться одновременно на двух врагах, преследуя обоих. Когда вы используете действие @UUID[Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm], то в качестве добычи можете выбрать 2 существ.</p>"
+  },
+  {
+   "id": "pM57xTqy5CMYZeqD",
+   "slug": "obscured-emergence",
+   "name": "Размытое появление",
+   "nameEn": "Obscured Emergence",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Эксперт Скрытности"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы по своей природе тяготеете к мрачным лесам и бесплодным дебрям, и когда вы решаете показаться, этот мрак тянется за вами, скрывая ваш силуэт странным маревом или туманом. Когда вы перестаёте быть @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Спрятанным} в результате своих действий (не из-за того, что кто-то успешно вас нашел), вы становитесь @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Скрыты} до начала своего следующего хода, так как для других оказывается на удивление трудно сфокусироваться на вас. Как обычно при сокрытии, связанном с очевидным визуальным проявлением, вы не можете использовать его, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{Спрятаться}.</p>"
+  },
+  {
+   "id": "8FxKcuFtOrqsl1FH",
+   "slug": "roll-with-it-kingmaker",
+   "name": "Пустить на самотек [Kingmaker]",
+   "nameEn": "Roll with it (Kingmaker)",
+   "level": 12,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "rare",
+   "prerequisites": [
+    "Охотник на гигантов"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Ваша преследуемая добыча, которая должна быть гигантом, попадает по вам атакой ближнего боя.</p><hr /><p>Вы можете уклоняться от атак гигантов. Совершите спасбросок @Check[reflex|defense:attack]{Рефлекса}, используя 10 + бонус атаки гиганта в качестве КС спасброска. Если результат позволяет вам \"Перемещаться\" в рамках реакции, вы можете вместо этого \"Лететь\" или \"Плыть\", если у вас есть соответствующий тип движения.</p><hr /><p><strong>Критический успех:</strong> Атака промахивается по вам (или, если атака была критическим попаданием, она становится обычным попаданием). Вы можете \"Переместиться\" вплоть до 10 футов в рамках реакции; если вы это сделаете, реакция получит признак @Trait[Move]{движение}.</p><p><strong>Успех:</strong> Атака наносит половину урона. Вы можете \"Переместиться\" на 5 футов в рамках реакции, но вы должны закончить свое движение рядом с спровоцировавшим реакцию гигантом. Если вы это сделаете, реакция получит признак @Trait[Move]{движение}.</p><p><strong>Критический провал:</strong> Вы не смогли уклониться от атаки и были сбиты @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Ничком} ударом.</p>"
+  },
+  {
+   "id": "COe0bYyVCyC78rzP",
+   "slug": "second-sting",
+   "name": "Второй укол",
+   "nameEn": "Second Sting",
+   "level": 12,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "press",
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете двумя оружиями ближнего боя, каждое в отдельной руке.</p><hr /><p>Вы предугадываете движения своей добычи и используете их как возможности, так что провал с одним оружием даёт сделать скользящие удары другим. Сделайте @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} ближнего боя по вашей добыче, одним из требуемых оружий. Этот \"Удар\" получает следующий эффект провала.</p><p><strong>Провал:</strong> Вы наносите урон, который при попадании нанесло бы другое требуемое оружие, но исключая все кости урона (это убирает кости урона от рун оружия, заклинаний и специальных умений, а не только кости урона оружия).</p>"
+  },
+  {
+   "id": "5YcnoTYKvEtkWiHh",
+   "slug": "side-by-side-ranger",
+   "name": "Бок о бок (Рейнджер)",
+   "nameEn": "Side by Side (Ranger)",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Зверь-компаньон"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы и ваш зверь-компаньон сражаетесь в тандеме. Всякий раз, когда вы и ваш активный зверь-компаньон оказываетесь рядом с одним и тем же противником, вы оба берете в тиски этого врага друг для друга, независимо от ваших фактических позиций.</p>"
+  },
+  {
+   "id": "2aFtxqRPnC4OXUGC",
+   "slug": "wardens-focus",
+   "name": "Сосредоточение стража",
+   "nameEn": "Warden's Focus",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Заклинания смотрителя"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваша связь с окружающим миром становится глубже по мере того, как вы сосредотачиваетесь. Каждый раз, когда вы @UUID[Compendium.pf2e.actionspf2e.Item.OSefkMgojBLqmRDh]{Фокусируетесь}, вы полностью восстанавливаете Запас Фокусировки.</p>"
+  },
+  {
+   "id": "DM9rjXZrmx2MFX7k",
+   "slug": "sense-the-unseen",
+   "name": "Почувствовать незримое",
+   "nameEn": "Sense the Unseen",
+   "level": 14,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "investigator",
+    "ranger",
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы провалили проверку @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Поиска}.</p><hr /><p>Когда вы выискиваете врагов, то можете уловить даже самые незначительные сигналы, такие как их мельчайшие движения или почувствовать изменение воздушных потоков на вашей коже. Даже несмотря на то, что вы провалили спровоцировавшую проверку, вы автоматически чувствуете всех @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Необнаруженных} существ в той области, где вы \"Ищете\", что делает их просто @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Спрятанными} для вас.</p><hr /><p data-visibility=\"owner\"><em><strong>Заметка:</strong> Мастера должны дать знать персонажу с этой способностью о том, что триггер их умения сработал, чтобы они могли использовать способность, если хотят.</em></p>"
+  },
+  {
+   "id": "Aqhsx5duEpBgaPB0",
+   "slug": "shared-prey",
+   "name": "Общая добыча",
+   "nameEn": "Shared Prey",
+   "level": 14,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Двойная добыча",
+    "Преимущество стража"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Охотясь в паре с союзником, вы оба выбираете вашу добычу. Когда вы используете @UUID[Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm]{Выслеживание добычи} и выбираете только 1 цель, то вы можете дать своему союзнику ваши преимущества этой способности и @UUID[Compendium.pf2e.classfeatures.Item.mzkkj9LEWjJPBhaq]{Преимущества охотника}. Союзник сохраняет эти преимущества до тех пор, пока вы снова не используете <em>\"Выслеживать добычу\"</em>.</p>"
+  },
+  {
+   "id": "MwozkE6aj42WZ7Z1",
+   "slug": "stealthy-companion",
+   "name": "Скрытный компаньон",
+   "nameEn": "Stealthy Companion",
+   "level": 14,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Зверь-компаньон",
+    "Камуфляж"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы научили своего зверя-компаньона сливаться с окружающей средой. Ваш зверь-компаньон получает преимущество способности @UUID[Compendium.pf2e.feats-srd.Item.qqe5VmcO1s8iTOfd]. Если ваш компаньон имеет специализацию <a href=https://clck.ru/pv4hL>Затаившийся</a>, то его мастерство Скрытности улучшается до мастера (или до легенды, если он уже был мастером).</p>"
+  },
+  {
+   "id": "HVwmYfSLhrnCksHV",
+   "slug": "targeting-shot",
+   "name": "Прицельный выстрел",
+   "nameEn": "Targeting Shot",
+   "level": 14,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "concentrate",
+    "press",
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Цель охотника"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы тщательно отслеживаете положение и защиту своей жертвы, что позволяет вам следить за препятствиями, которые блокируют ваш выстрел. Совершите по вашей добыче @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} дальнего боя. Вы игнорируете состояние цели @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Скрыт} и все @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#ukrytie]{Укрытия}.</p>"
+  },
+  {
+   "id": "6gtm0YCaDFpyVy35",
+   "slug": "wardens-guidance",
+   "name": "Наставление стража",
+   "nameEn": "Warden's Guidance",
+   "level": 14,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете сообщить своим союзникам местоположение вашей добычи, неважно как хорошо она спряталась. Пока добыча на которую вы охотитесь является замеченной вами, то все ваши союзники, которые при броске для её @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ] получили провалы или критические провалы, вместо этого получают успех. Чтобы получить это преимущество, вашим союзникам надо видеть или слышать вас. Вы должны быть способны выкрикнуть или использовать жесты, чтобы ваши союзники получили это преимущество.</p>"
+  },
+  {
+   "id": "9wd9hhtfjayeZ6zF",
+   "slug": "giant-slayer",
+   "name": "Убийца гигантов",
+   "nameEn": "Giant Slayer",
+   "level": 16,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "rare",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваши меткие удары могут повалить могучих гигантов. Если вы критически попадете по одному и тому же гиганту дважды за один ход, он должен преуспеть в спасброске @Check[fortitude|against:class|showDC:all]{Стойкости}, иначе умрёт. Этот спасбросок использует ваш КС класса.</p>"
+  },
+  {
+   "id": "vDJRIKS27md3LudA",
+   "slug": "greater-distracting-shot",
+   "name": "Сильно отвлекающий выстрел",
+   "nameEn": "Greater Distracting Shot",
+   "level": 16,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Отвлекающий выстрел"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Даже один снаряд может вывести вашего противника из равновесия, а более мощные атаки заставляют его дольше нервничать. Если вы попадаете по своей добыче из дистанционного оружия, то она будет @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнута врасплох} до начала вашего следующего хода. Если вы критически попадаете из дистанционного оружия по своей добыче, или попадаете по ней дважды в один ход, то вместо этого она @Condition[Off-guard]{застигнута врасплох} до конца вашего следующего хода.</p>"
+  },
+  {
+   "id": "Cgk4By6gEomD2bJ0",
+   "slug": "improved-twin-riposte-ranger",
+   "name": "Улучшенная двойная контратака (Рейнджер)",
+   "nameEn": "Improved Twin Riposte (Ranger)",
+   "level": 16,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Двойная контратака"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>В начале каждого своего хода вы получаете дополнительную реакцию, которую можете использовать только для @UUID[Compendium.pf2e.feats-srd.Item.GJIAecRq1bD2r8O0]. Вы можете использовать <em>\"Двойную контратаку\"</em>, даже если не получаете преимущество от @UUID[Compendium.pf2e.feats-srd.Item.Y8LHfkzGyOhPlUou]{Двойного парирования} (хотя вы должны владеть двумя оружиями ближнего боя, каждое в своей руке).</p>"
+  },
+  {
+   "id": "Veyt4x2Kb5YcPGTv",
+   "slug": "legendary-monster-hunter",
+   "name": "Легендарный охотник на монстров",
+   "nameEn": "Legendary Monster Hunter",
+   "level": 16,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Легенда Природы",
+    "Мастер охотник на чудовищ"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваши знания о монстрах настолько невероятные, что обнаруживают явные недостатки вашей добычи. Ваш бонус от @UUID[Compendium.pf2e.feats-srd.Item.YTTJqRKH8QZl6al2] (и бонус от @UUID[Compendium.pf2e.feats-srd.Item.2yq3l8e2Vzz34yRV] если она у вас есть) увеличиваются с +1 до +2 для вас и любых союзников, которые получают эти преимущества.</p>"
+  },
+  {
+   "id": "Fai5VMyrtOrYC5JL",
+   "slug": "specialized-companion-ranger",
+   "name": "Специализация компаньона (Рейнджер)",
+   "nameEn": "Specialized Companion (Ranger)",
+   "level": 16,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Невероятный компаньон"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваш зверь-компаньон становится достаточно хитрым, чтобы получить специализацию. Он получает 1 специализацию на ваш выбор (см. <a href=https://clck.ru/ZU3ng>Специализация зверя-компаньона</a>).</p>"
+  },
+  {
+   "id": "bX2WI5k0afqPpCfm",
+   "slug": "ubiquitous-snares",
+   "name": "Вездесущие силки",
+   "nameEn": "Ubiquitous Snares",
+   "level": 16,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Специалист по силкам"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете заранее подготовить, казалось бы, невозможное количество силков, и вы готовы спустить их на ничего не подозревающих врагов. Удвойте количество подготавливаемых силков от способности @UUID[Compendium.pf2e.feats-srd.Item.0haS0qXR9xTYKoTG]{Специалист по силкам}.</p>"
+  },
+  {
+   "id": "S1UHZy6SDNqI4tHh",
+   "slug": "wardens-reload",
+   "name": "Перезарядка смотрителя",
+   "nameEn": "Warden's Reload",
+   "level": 16,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "round"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в раунд</p><p><strong>Требования:</strong> Ваше последнее действие или активность в этом ходу была \"Сотворением\" заклинания смотрителя.</p><hr /><p>Ваше мастерство владения магией и оружием, таким как арбалет, позволяет вам с одинаковой легкостью обращаться и с тем, и с другим. @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Взаимодействуйте}, чтобы перезарядить оружие, которым вы владеете в данный момент.</p>"
+  },
+  {
+   "id": "OqHfUQQorVBkx34j",
+   "slug": "impossible-flurry",
+   "name": "Невероятный шквал",
+   "nameEn": "Impossible Flurry",
+   "level": 18,
+   "actionType": "action",
+   "actions": 3,
+   "traits": [
+    "flourish",
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете двумя оружиями ближнего боя, каждое в отдельной руке</p><hr /><p>Вы отказываетесь от точности, чтобы атаковать с невероятной скоростью. Сделайте по 3 @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR] ближнего боя, каждым требуемым оружием (прим.пер: всего 6 атак). Все эти \"Удары\" получают максимальный штраф множественных атак, как если бы вы уже сделали две или более атаки в этом ходу.</p>"
+  },
+  {
+   "id": "NY2AkQscVIHEC8hQ",
+   "slug": "impossible-volley",
+   "name": "Невероятный залп",
+   "nameEn": "Impossible Volley",
+   "level": 18,
+   "actionType": "action",
+   "actions": 3,
+   "traits": [
+    "fighter",
+    "flourish",
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете дистанционным оружием с @Trait[Reload]{перезарядкой 0} и признаком @Trait[Volley]{залповое}</p><hr /><p>Вы стреляете залпом по всем врагам в области. Совершите один @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} со штрафом -2, по каждому врагу в области @Template[burst|distance:10]{10-футового взрыва}, сосредоточенного внутри дистанции указанной в признаке оружия @Trait[Volley]{залповое}, или за её пределами. Сделайте бросок костей урона только один раз для всех целей.</p><p>Каждая атака считается к вашему штрафу множественных атак, но не увеличивает его, пока вы не закончите все свои атаки.</p>"
+  },
+  {
+   "id": "Dcr63tofZUome1Ze",
+   "slug": "manifold-edge",
+   "name": "Грань разнообразия",
+   "nameEn": "Manifold Edge",
+   "level": 18,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Искусный охотник",
+    "Преимущество охотника"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы научились использовать против своих врагов все возможные преимущества. Когда вы используете @UUID[Compendium.pf2e.classfeatures.Item.0nIOGpHQNHsKSFKT], то можете получать преимущество @UUID[Compendium.pf2e.classfeatures.Item.mzkkj9LEWjJPBhaq] отличное от того, что вы выбирали на 1-м уровне. Если это делаете, то не получаете дополнительное преимущество от @UUID[Compendium.pf2e.classfeatures.Item.RVZC4wVy5B5W2OeS].</p>"
+  },
+  {
+   "id": "AwxJcaIrutqMcUC8",
+   "slug": "masterful-companion",
+   "name": "Искусный компаньон",
+   "nameEn": "Masterful Companion",
+   "level": 18,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Зверь-компаньон",
+    "Искусный охотник"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваш зверь-компаньон разделяет ваши невероятные охотничьи навыки, что позволяет ему с лёгкостью уничтожать общую добычу. Когда вы используете @UUID[Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm]{Выслеживание добычи}, ваш зверь-компаньон получает преимущества @UUID[Compendium.pf2e.classfeatures.Item.RVZC4wVy5B5W2OeS]{Искусного охотника}, связанные с вашим @UUID[Compendium.pf2e.classfeatures.Item.mzkkj9LEWjJPBhaq]{Преимуществом охотника}, а не только ваши изначальные преимущества охотника.</p>"
+  },
+  {
+   "id": "zrIrpVOvbGS6a3ux",
+   "slug": "perfect-shot",
+   "name": "Идеальный выстрел",
+   "nameEn": "Perfect Shot",
+   "level": 18,
+   "actionType": "action",
+   "actions": 3,
+   "traits": [
+    "flourish",
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете заряжаемым дистанционным оружием с @Trait[Reload]{перезарядкой 1} или больше, и вы не перезаряжали свое оружие с вашего прошлого хода</p><hr /><p>После наблюдения за ходом сражения с невероятной интенсивностью и точностью, вы стреляете в свою добычу в самый подходящий момент, чтобы причинить максимальную боль. Сделайте по выслеживаемой добыче @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} дальнего боя требуемым дистанционным оружием. Если вы попадаете, то \"Удар\" наносит максимальный урон. После этого \"Удара\" ваш ход заканчивается.</p>"
+  },
+  {
+   "id": "f1acyuIGYVp2BpKc",
+   "slug": "shadow-hunter",
+   "name": "Теневой охотник",
+   "nameEn": "Shadow Hunter",
+   "level": 18,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Камуфляж"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы так хорошо сливаетесь с окружением, что другим трудно отличить вас от местности. Когда находитесь в естественной местности, то когда сами пожелаете, вы всегда имеете состояние @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W] от всех врагов, кроме вашей выслеживаемой добычи.</p>"
+  },
+  {
+   "id": "84ML8enTqOOdXA8O",
+   "slug": "accurate-flurry",
+   "name": "Точный шквал",
+   "nameEn": "Accurate Flurry",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Невероятный шквал"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете двумя оружиями ближнего боя, каждое в отдельной руке.</p><hr /><p>Вы совершенствуете точность своего невероятного града ударов.</p><p>Когда вы делаете @UUID[Compendium.pf2e.feats-srd.Item.OqHfUQQorVBkx34j]{Невероятный шквал}, ваша первая атака каждым оружием выполняется со штрафом множественных атак так, будто вы уже сделали 1 атаку в этом ходу. Все последующие атаки получают максимальный штраф множественных атак, как если бы вы в этом ходу уже сделали 2 или более атак.</p>"
+  },
+  {
+   "id": "rwTbN2A2ZO7CdKoC",
+   "slug": "impossible-snares",
+   "name": "Невероятные силки",
+   "nameEn": "Impossible Snares",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Вездесущие силки"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете создавать бесконечные недолговечные ловушки, защищая свой лагерь или используя их против врагов. Раз в минуту, вы можете @UUID[Compendium.pf2e.actionspf2e.Item.rmwa3OyhTZ2i2AHl]{Создать} один из силков, который вы подготовили для быстрого размещения, при этом не расходуя подготовленный силок. Как только установлен, такой силок длится 10 минут пока не потеряет свою эффективность.</p>"
+  },
+  {
+   "id": "B3Fz46wzUIzrxWsA",
+   "slug": "legendary-shot",
+   "name": "Легендарный выстрел",
+   "nameEn": "Legendary Shot",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Дальний выстрел",
+    "Искусный охотник",
+    "Легенда Восприятия"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы сосредотачиваетесь на выслеживаемой добыче, ощущая углы, сопротивление воздуха и каждую переменную, которая повлияет на вашу атаку дальнего боя. Если вы являетесь мастером обращения со своим дистанционным оружием, то когда атакуете выслеживаемую добычу, можете игнорировать штраф на атаки вплоть до 5-го шага дистанции.</p>"
+  },
+  {
+   "id": "mjdLmXLCNaRgMLVw",
+   "slug": "mimic-protections",
+   "name": "Мимическая защита",
+   "nameEn": "Mimic Protections",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Приняв резонансные отражения, вы научились копировать способности других существ. Когда вы используете @UUID[Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm] на врага в радиусе 100 футов, вы получаете сопротивление 10 ко всем типам урона, к которым у цели есть сопротивление или иммунитет, пока противник остается в радиусе 100 футов.</p>"
+  },
+  {
+   "id": "Uof5QNeGklGnks1h",
+   "slug": "superior-sight",
+   "name": "Превосходное зрение",
+   "nameEn": "Superior Sight",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваши органы чувств несравненны. Вы получаете бонус обстоятельства +2 к проверкам Восприятия, и вы получаете сумеречное зрение. Если у вас уже есть сумеречное зрение, вместо этого вы получаете ночное зрение.</p><p>Кроме того, когда вы нацеливаетесь на противника, вы автоматически преуспеваете в чистой проверке, если этот враг @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W], @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC] или @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf].</p>"
+  },
+  {
+   "id": "xM0vwRFLZgmmI4YJ",
+   "slug": "time-dilation-cascade",
+   "name": "Каскад замедления времени",
+   "nameEn": "Time Dilation Cascade",
+   "level": 20,
+   "actionType": "action",
+   "actions": 3,
+   "traits": [
+    "flourish",
+    "ranger"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы заимствуете немного времени из будущего, чтобы действовать сейчас. Совершите шесть \"Ударов\". К этим \"Ударам\" применяется штраф множественных атак как обычно. Если вы успешно попали по существу несколькими \"Ударами\", объедините урон от этих \"Ударов\" для определения сопротивлений и слабостей. В свой следующий ход вы восстанавливаете 1 действие вместо 3. Это происходит до изменения ваших действий из-за @UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl], @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3] и @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix].</p>"
+  },
+  {
+   "id": "HLCeP87w7qEy8PUH",
+   "slug": "to-the-ends-of-the-earth",
+   "name": "На край земли",
+   "nameEn": "To the Ends of the Earth",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Легенда Выживания"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваша способность отслеживать свою добычу превзошла все возможные объяснения, позволяя вам с лёгкостью отслеживать её передвижения и предсказывать её местоположение. Когда вы используете @UUID[Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm] на существе в радиусе 100 футов, то можете следовать за его передвижениями, что позволяет вам узнать точное местоположение существа не важно как далеко оно, пока остаётся вашей добычей. Вы должны быть легендой Природы, чтобы выслеживать местоположение добычи между телепортациями или планарными путешествиями. Если вы являетесь легендой Природы, эта способность получает признаки @Trait[Detection]{обнаружение} и @Trait[Primal]{природный}.</p>"
+  },
+  {
+   "id": "EHorYedQ8r05qAtk",
+   "slug": "triple-threat",
+   "name": "Тройная угроза",
+   "nameEn": "Triple Threat",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Общая добыча"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Во время охоты вы можете рассредоточить свое внимание на три цели. Когда вы используете @UUID[Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm], то можете обозначить 3 существ как добычу, обозначить 2 существ как добычу и разделить эффект с одним союзником (как при @UUID[Compendium.pf2e.feats-srd.Item.Aqhsx5duEpBgaPB0]{Общей добыче}), или обозначить 1 существо как добычу и разделить эффект с 2 союзниками.</p>"
+  },
+  {
+   "id": "2sCzFjq8sKvBR3Jh",
+   "slug": "ultimate-skirmisher",
+   "name": "Абсолютный разведчик",
+   "nameEn": "Ultimate Skirmisher",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Беспрепятственное путешествие"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы настолько искусны в ориентировании в дикой природе, что ваше передвижение совершенно не зависит от местности. Вы игнорируете эффекты всей @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#mestnostь]{Сложной местности}, особо сложной местности и опасной местности, и вы не провоцируете срабатывание ловушек и опасностей, которые срабатывают от перемещения в область (такие как растяжки и нажимные плиты), если только вы этого не хотите сами.</p>"
+  }
+ ]
+}

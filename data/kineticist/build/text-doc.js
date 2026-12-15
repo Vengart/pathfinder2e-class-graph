@@ -2,14 +2,13 @@
 (window.CLASS_TEXT = window.CLASS_TEXT || {})["doc"] = {
  "root": {
   "name": "Кинетик",
-  "html": "A wielder of elemental power through a kinetic gate. The elements are cards above the tree: one or two at 1st level (single or dual gate), and each gate's threshold (5th, 9th, 13th, 17th level) can fork the path to a new element. An impulse needs every element in its traits.<hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=23\">Kinetic Aura</a></h4><p>Through your kinetic gate, elements flow from an elemental plane to orbit your person. The form and appearance of this kinetic aura are unique to you. Examples include a chaotic wind orbiting the body, fragments of floating gravel, colorful wicks of flame, stars of raw metal always changing shape, floating snowflakes, or splinters dancing in the air. If you can channel more than one element, pieces of all your kinetic elements appear in the aura.</p><p>You have the Channel Elements action, which lets you activate your kinetic aura.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=23\">Impulses</a></h4><p>An impulse is a special type of magical action available to kineticists, allowing them to wield or shape their element into diverse and powerful forms. To wield an element, you must have your kinetic aura active and have a free hand, as described in the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=502\">impulse</a> trait. You automatically gain the Elemental Blast and Base Kinesis impulses, and your kinetic gate selection gives you additional impulse feats. You can select more impulse feats with kineticist class feats, and at higher levels, you'll automatically get more with the gate's threshold class feature. You can select an impulse feat only if it matches one of your kinetic elements.</p><p>Impulses are magical, and though they aren't spells, some things that affect spells also affect impulses. Abilities that restrict you from casting spells (such as being polymorphed into a battle form) or protect against spells (such as a spell that protects against other spells or a creature's bonus to saves against spells) also apply to impulses.</p><p>Any impulse you use is the same level you are. For instance, if you're 5th level, your Elemental Blast would be 5th level (and its <a href=\"https://2e.aonprd.com/Rules.aspx?ID=371\">counteract</a> rank would be 3rd rank), even though you gained the action at 1st level.</p><p>Similar to spells, many impulses get more powerful as you increase in level. In these cases, the impulse ends with one or more “Level” entries. This either lists the levels at which the impulse gets an upgrade or has an entry with a plus sign that describes a benefit that increases on a regular basis. For instance, a 1st-level impulse with a “Level (+4)” entry would get stronger at 5th, 9th, 13th, and 17th levels.</p><p>An impulse that requires a saving throw uses your kineticist class DC. Some of your impulses require you to attempt an <b>impulse attack roll</b> to see how effective they are. Your impulse attack roll uses the same proficiency and attribute modifier as your kineticist class DC. Like a spell attack modifier, your impulse attack modifier uses the following formula: d20 roll + attribute modifier + proficiency bonus + other bonuses + penalties. This means your impulse attack roll is typically 10 lower than your class DC. The drained condition can reduce your impulse attack rolls and class DCs. You can acquire a <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2654\">gate attenuator</a> to gain a bonus to your impulse attack modifier.</p><p>The Elemental Blast impulse is a simple expression of your power, allowing you to attack with the pure matter of your kinetic element. Though each element has its own strengths and weaknesses, the basic principles to using them are the same. You can customize the appearance of your Elemental Blast and can even choose a different form each time you use the impulse.</p><p>The Base Kinesis impulse lets you perform simple alterations to an element.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Actions.aspx?ID=2125\">Elemental Blast</a></h4><p>With a wave of your hand, you collect elemental matter from your aura and swing or hurl it. Choose one of your kinetic elements and a damage type listed for that element, then make a melee or ranged impulse attack against the AC of one creature. Add your Strength modifier to the damage roll for a melee Elemental Blast. If you make a 2-action Elemental Blast, you gain a status bonus to the damage roll equal to your Constitution modifier.</p><p>The element determines the damage die, damage type, and range (for a ranged blast). A damage type other than a physical damage type adds its trait to the blast. <ul><li><b>Air</b> 1d6 electricity or slashing, 60 feet</li><li><b>Earth</b> 1d8 bludgeoning or piercing, 30 feet</li><li><b>Fire</b> 1d6 fire, 60 feet</li><li><b>Metal</b> 1d8 piercing or slashing, 30 feet</li><li><b>Water</b> 1d8 bludgeoning or cold, 30 feet</li><li><b>Wood</b> 1d8 bludgeoning or vitality, 30 feet</li></ul></p><p><b>Critical Success</b> The target takes double damage.</p><p><b>Success</b> The target takes full damage.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Actions.aspx?ID=2126\">Base Kinesis</a></h4><p>It's trivial for you to create some of your element or alter a portion of it that already exists. Choose one of your kinetic elements to affect. This impulse has a range of 30 feet, and the Bulk of the target must be negligible or light. The GM decides what Bulk the element is. You can't affect an element that's magical, secured in place (like a stone mortared in a wall), or attended by a creature unwilling to let you.</p><p>Choose one of the following options, though the GM might allow you to make similar small alterations. Base Kinesis can't deal damage or cause conditions unless otherwise noted. <ul><li><b>Generate</b> You bring an ordinary, non-magical piece of the chosen element from its elemental plane. The element can be used for any of its normal uses. For example, air can be breathed by an air-breathing creature, and fire casts light and can ignite flammable substances.</li><li><b>Move</b> Move an existing piece of the element up to 20 feet in any direction. If you bring it into your space, you can catch it in an open hand. You can Sustain the impulse to keep moving the element.</li><li><b>Suppress</b> You destroy an existing piece of element, such as snuffing out a flame or evaporating water from a cup. This affects only natural forms of the element, not durable, crafted goods like a stone statue, metal lock, or wooden door.</li></ul></p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=23\">Extract Element</a></h4><p>Creatures with a strong tie to your element might be troublesome for you to deal with, at least until you've learned to turn their elemental nature to your advantage. You gain the Extract Element action.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=23\">Gate's Threshold</a></h4><p>You reach a new milestone in your odyssey to become in tune with your kinetic gate and must decide how to expand the gate's power. At 5th level and every 4 levels thereafter, you choose to either expand the portal or fork the path. <ul><li><b>Expand the Portal</b>: Your gate attunes more precisely to one of your elements. Gain an impulse feat of your level or lower for one of your kinetic elements; if you have more than one element, you can choose a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=501\">composite</a> impulse. You also gain a gate junction for one of your kinetic elements. If you have no valid options for the feat—typically because you have one kinetic element and devoted your class feats to gaining that element's impulses—you can instead select any kineticist class feat of your level or lower for which you meet the prerequisites.</li><li><b>Fork the Path</b>: Your gate reaches to another elemental plane. Add a new element of your choice to your kinetic elements. Gain an impulse feat of your level or lower with the trait of that element. You can't select a composite impulse feat with this feat selection.</li></ul></p><p>When you gain a gate junction, you develop a specialized kinetic technique. Choose one benefit from the gate junction table for one of your kinetic elements. <ul><li>A <b>critical blast</b> junction happens when you get a critical success with an Elemental Blast of the kinetic element.</li><li>An <b>elemental resistance</b> grants you resistance to damage while your kinetic aura is active. This resistance is equal to your level, and it applies to damage of any listed type or that comes from a creature or effect that has any of the listed traits. At 17th level, you gain immunity to effects with any of the listed traits. This doesn't make you immune to creatures with such a trait. You can voluntarily forgo this resistance, immunity, or both if you want an effect to work on you.</li><li>You can choose an <b>impulse junction</b> instead of one of the listed junctions. Impulse junctions are listed under Single Gate class feature above.</li><li>An <b>aura junction</b> adds an effect to your kinetic aura when you Channel Elements.</li><li>A <b>skill junction</b> makes you trained in the listed skill and grants you the listed skill feat. If you were already trained in the listed skill, you instead become trained in a skill of your choice. While your kinetic aura is active, you gain a +1 status bonus to the listed skill; the bonus increases to +2 at 10th level and +3 at 17th level.</li></ul> You can select each gate junction only once, unless noted otherwise, but you can have the same type of junction for multiple elements. You can always choose not to use a gate junction when it would normally occur. If you have multiple junctions that would apply at the same time— such as kinetic aura junctions for different elements—you can apply any number of them. (Though note that you can use only one impulse junction per round.)</p><p>See <a href=\"https://2e.aonprd.com/Elements.aspx\">here</a> for all gate junctions by element</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=23\">Kinetic Durability</a></h4><p>The sustenance of your inner gate counters harm that would come to your body. Your proficiency rank for Fortitude saves increases to master. When you roll a success on a Fortitude save, you get a critical success instead.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=23\">Kinetic Quickness</a></h4><p>Your body flows with the elegance of a flame, a wave, a breeze. Your proficiency rank for Reflex saves increases to master. When you roll a success on a Reflex save, you get a critical success instead.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=23\">Reflow Elements</a></h4><p>You twist one of the impulses you've learned into a different but still similar magic. When you make your daily preparations, you can replace one of your <a href=\"https://2e.aonprd.com/Traits.aspx?ID=502\">impulse</a> feats with a different impulse feat that has the same elemental trait. You can reflow only impulse feats that have exactly one elemental trait, not composite impulse feats or feats that vary by element. This follows the same rules as retraining; you can replace impulse feats gained through your class feats or through class features that grant you impulse feats.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=23\">Kinetic Mastery</a></h4><p>The power flowing from you grows even difficult to resist. Your proficiency rank for your kineticist class DC increases to master.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=23\">Double Reflow</a></h4><p>Your kinetic gate becomes even more adaptable. When you use reflow elements, you can replace two impulse feats instead of one.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=23\">Final Gate</a></h4><p>Your kinetic gate reaches a perfect form, its power constantly fighting to be released. If your kinetic aura is inactive, you automatically use the first action of your turn to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2124\">Channel Elements</a> as a free action. You can deliberately suppress the effect. If you're unable to act, final gate still functions, but you don't get to use the <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2125\">Elemental Blast</a> or stance impulse you normally do from using Channel Elements.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=23\">Kinetic Legend</a></h4><p>Your elements become almost impossible to resist. Your proficiency rank for your kineticist class DC increases to legendary.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=23",
-  "note": "Описание есть только в оригинале Archives of Nethys."
+  "html": "<h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Кинетическая аура</a></h4><p>Через ваши кинетические врата элементы перетекают с плана стихии, вращаясь вокруг вас. Форма и внешний вид этой кинетической ауры уникальны для вас. Примерами могут служить хаотичный ветер, вращающийся вокруг тела, осколки парящих камушков, разноцветные язычки пламени, постоянно меняющие форму звездочки из необработанного металла, парящие снежинки или танцующие в воздухе древесные щепки. Если вы можете проводить более одной стихии, то в ауре появляются частички всех ваших кинетических стихий.</p><p>У вас есть действие <i>Проведение стихий</i>, позволяющее активировать кинетическую ауру.</p><p><i>Эффект: Кинетическая аура</i></p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Импульсы</a></h4><p>Импульс это особый тип магического действия, доступный кинетикам и позволяющий им владеть своей стихией или придавать ей разнообразные и могущественные формы. Чтобы овладеть стихией, у вас должна быть активна кинетическая аура и свободная рука, как это описано в признаке импульс (см. сноску Ключевые термины). Вы автоматически получаете импульсы <i>Удар стихии</i> и <i>Базовый кинез</i>, а ваш выбор кинетических врат даёт вам дополнительные импульсные способности. Вы можете выбрать больше импульсных способностей с помощью классовых способностей кинетика, а на более высоких уровнях вы автоматически получите больше импульсов с помощью классовой особенности <i>Порог врат</i>. Вы можете выбрать импульсную способность, только если она соответствует одной из ваших кинетических стихий.</p><p>Импульсы являются магическими, и хотя они не являются заклинаниями, некоторые вещи, которые влияют на заклинания, также влияют и на импульсы. К импульсам также применяются возможности, ограничивающие сотворение заклинаний (например, полиморф в боевую форму) или защищающие от заклинаний (например, заклинание, защищающее от других заклинаний, или бонус к спасброскам от заклинаний у существа).</p><p><strong><strong>Уровни импульсов</strong></strong></p><p>Любой используемый вами импульс, имеет тот же уровень, что и вы сами. Например, если вы 5-го уровня, то ваш <i>Удар стихии</i> будет 5-го уровня (а его ранг противодействия будет 3-го ранга), даже если вы получили это действие на 1-м уровне.</p><p>Подобно заклинаниям, многие импульсы становятся мощнее с повышением вашего уровня. В таких случаях импульс заканчивается одной или несколькими записями \"Уровень\". Там либо перечислены уровни, на которых импульс получает улучшение, либо имеется запись со знаком \"+\", описывающую преимущество, которое регулярно увеличивается. Например, импульс 1-го уровня с записью \"Уровень (+4)\" станет сильнее на 5-м, 9-м, 13-м и 17-м уровнях.</p><p><strong><strong>Атаки и КС импульсов</strong></strong></p><p>Импульс, требующий спасбросок, использует ваш КС класса кинетика. Некоторые импульсы, для проверки своей эффективности, требуют от вас броска атаки импульса. Для броска атаки импульса используется тот же модификатор мастерства и атрибута, что и для КС класса кинетика. Как и модификатор атаки заклинанием, модификатор атаки импульса использует следующую формулу: бросок d20 + модификатор атрибута + бонус мастерства + другие бонусы + штрафы. Это означает, что ваш бросок атаки импульса обычно на 10 ниже, чем ваш КС класса. Состояние <i>Истощения</i> может уменьшить ваши броски атаки импульса и КС класса. Для получения бонуса к модификатору атаки импульса вы можете приобрести <i>Аттенюатор врат</i>.</p><p><strong><strong>Удар стихии</strong></strong></p><p>Импульс <i>Удар стихии</i> это простое выражение вашей мощи, позволяющее атаковать чистой материей своей кинетической стихии. Хотя у каждой стихии есть свои сильные и слабые стороны, основные принципы их использования остаются одинаковыми. Внешний вид импульса <i>Удар стихии</i> можно персонализировать и даже выбирать разную форму при каждом использовании импульса.</p><p><strong><strong>Базовый кинез</strong></strong></p><p>Импульс <i>Базовый кинез</i> позволяет вам выполнять простые изменения стихии.</p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Удар стихии</a></h4><p><span class=\"action-icon\">1</span> или <span class=\"action-icon\">2</span></p><hr><p>Взмахом руки вы собираете стихийную материю из своей ауры и взмахиваете ей или запускаете ее. Выберите одну из своих кинетических стихий и указанный для нее тип урона, и совершите атаку импульса ближнего или дальнего боя против КБ одного существа. Для броска урона \"Удара стихии\" ближнего боя добавьте свой модификатор Силы. Если вы совершаете \"Удар стихии\" за 2 действия, то получаете бонус состояния к броску урона, равный вашему модификатору Телосложения. От стихии зависит кость урона, тип урона и дистанция (при ударе дальнего боя). При не физическом типе урона, к удару добавляется его соответствующий признак.</p><ul><li><strong>Воздух:</strong> 1d6 электричество или рубящий, 60 футов</li><li><strong>Земля:</strong> 1d8 дробящий или колющий, 30 футов</li><li><strong>Огонь:</strong> 1d6 огонь, 60 футов</li><li><strong>Металл:</strong> 1d8 колющий или рубящий, 30 футов</li><li><strong>Вода:</strong> 1d8 дробящий или холод, 30 футов</li><li><strong>Дерево</strong> 1d8 дробящий или жизненностью, 30 футов</li></ul><hr><p><strong>Критический успех:</strong> Цель получает двойной урон.</p><p><strong>Успех:</strong> Цель получает полный урон.</p><hr><p><strong>Уровень (+4):</strong> Урон увеличивается на 1 кость.</p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Базовый кинез</a></h4><p>Для вас не проблема создать немного своей стихии или изменить уже существующую её часть. Выберите для воздействия одну из своих кинетических стихий. Дистанция этого импульса - 30 футов, а Масса цели должна быть незначительной или легкой. Мастер решает, какой Массой обладает элемент. Вы не можете воздействовать на элемент, который является магическим, закреплен на месте (например, камень, уложенный в стену) или находится во владении существа, не согласного на это.</p><p>Выберите один из следующих вариантов, хотя Мастер может разрешить вам вносить похожие небольшие изменения. \"Базовый кинез\" не может наносить урон или вызывать состояния, если только не указано иное.</p><ul><li><strong>Создание:</strong> Вы достаете обычный, немагический кусочек выбранного элемента из его плана стихии. Элемент может быть использован для любых обычных целей. Например, воздухом может дышать существо, дышащее воздухом, а огонь излучает свет и может поджигать воспламеняющиеся вещества.</li><li><strong>Передвижение:</strong> Передвигаете имеющийся кусочек элемента в любом направлении на расстояние вплоть до 20 футов. Если вы доставите его в свое пространство, то можете поймать его в свободной рукой. Вы можете <i>Поддерживать</i> импульс, чтобы продолжать перемещать элемент.</li><li><strong>Подавление:</strong> Вы уничтожаете кусочек существующего элемента, например, гасите пламя или испаряете воду из чашки. Это касается только естественных форм стихии, а не прочных, созданных вручную вещей, таких как каменная статуя, металлический замок или деревянная дверь.<hr><strong>Уровень (+4):</strong> Дистанция увеличивается на 15 футов, а максимальная Масса увеличивается на 1 (на 5-м уровне позволяя манипулировать Массой 1).</li></ul><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Извлечение стихии</a></h4><p>Существа, сильно связанные с вашей стихией, могут доставить вам немало хлопот, по крайней мере, до тех пор, пока вы не научитесь обращать их элементальную природу себе на пользу. Вы получаете действие <i>Извлечении стихии</i>.</p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Порог врат</a></h4><p>Вы достигли новой вехи в своей одиссее по обретению единства с кинетическими вратами и должны решить как расширить их мощь. На 5-м уровне и каждые 4 уровня после него вы выбираете либо расширение портала, либо разветвление пути.</p><ul><li><strong>Разветвление пути:</strong> Ваши врата достигают другого плана стихии. Добавьте к своим кинетическим стихиям новый элемент на свой выбор. Получите импульсную способность вашего уровня или ниже с признаком этой стихии. При выборе этой способности вы не можете выбрать способность составного импульса.</li><li><strong>Расширение портала:</strong> Ваши врата более точно настраиваются на одну из ваших стихий. Получите импульсную способность вашего уровня или ниже для одной из ваших кинетических стихий; если у вас более одной стихии, вы можете выбрать составной импульс. Также вы получаете сопряжение врат для одной из своих кинетических стихий. Если у вас нет подходящих вариантов способности — как правило, потому что вы владеете одной кинетической стихией и выделили свои классовые способности на получение импульсов этой стихии, — то вместо этого можете выбрать любую классовую способность кинетика вашего уровня или ниже, для которой вы соответствуете предварительным условиям.</li></ul><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Кинетическая прочность</a></h4><p>Подпитка ваших внутренних врат предотвращает вред, который может быть нанесен вашему телу. Ваше мастерство спасбросков Стойкости улучшается до мастера. Когда при спасброске Стойкости вы получаете успех, результат считается критическим успехом.</p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Кинетическая быстрота</a></h4><p>Ваше тело струится с элегантностью пламени, волны, ветерка. Ваше мастерство спасбросков Рефлекса улучшается до мастера. Когда при спасброске Рефлекса вы получаете успех, результат считается критическим успехом.</p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Перенаправление стихий</a></h4><p>Вы превращаете один из изученных вами импульсов в другую, но все еще похожую магию. Во время своих ежедневных приготовлений, вы можете заменить одну из своих импульсных способностей на другую импульсную способность, имеющую признак такой же стихии. Вы можете перенаправить только те импульсные способности, которые имеют признак только одной стихии, но не составные импульсные способности, либо способности, которые различаются по стихии. При этом действуют те же правила, что и при переобучении; вы можете заменять импульсные способности, полученные с помощью классовых способностей или классовых особенностей, которые дают вам импульсные способности.</p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Кинетическое мастерство</a></h4><p>Струящейся из вас энергии становится еще труднее сопротивляться. Ваше мастерство КС класса кинетика улучшается до мастера.</p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Двойное перенаправление</a></h4><p>Ваши кинетические врата становятся еще более приспосабливающимися. Когда вы используете <i>Перенаправление стихий</i> то можете заменить не 1, а 2 импульсные способности.</p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Последние врата</a></h4><p>Ваши кинетические врата достигают совершенной формы, их мощь постоянно борется за высвобождение. Если ваша кинетическая аура неактивна, то первым же действием своего хода, вы автоматически применяете <i>Проведение стихий</i> свободным действием. Вы можете сознательно подавить этот эффект. Если вы не можете действовать, финальные врата продолжают функционировать, но вы не получаете возможности использовать <i>Удар стихии</i> или стойки импульсов, которые вы обычно получаете от использования \"Проведение стихий\".</p><hr><h4 class=\"sub-ability\"><a href=\"https://pf2e.ru\">Кинетическая легенда</a></h4><p>Вашим стихиям становится почти невозможно сопротивляться. Ваше мастерство КС класса кинетика улучшается до легенды.</p>",
+  "url": "https://2e.aonprd.com/Classes.aspx?ID=23"
  },
  "group-element": {
   "name": "Стихии",
-  "html": "<p>As a kineticist, you've awakened or opened a kinetic gate, a supernatural conduit within your body that can channel elemental forces straight from the elemental planes. You can choose either a single gate (one element) or dual gate (two elements) at 1st level.</p><p>When selecting an element for your kinetic gate, you can pick from six elements—air, earth, fire, metal, water, and wood. Elements you can channel are referred to as your kinetic elements. Your kinetic elements function even in environments where they normally wouldn't. For example, you could use fire actions underwater even though that's normally not possible, and you could create air in a vacuum.</p><p>Your kinetic gate gives you impulse feats, magical actions that let you shape and control your elements in awesome ways. You can select more impulse feats using your kineticist class feats, as described under Impulses. At higher levels, the gate's threshold class feature gives you more impulse feats and lets you choose whether to improve with one element or access new kinetic elements.</p><p>Your kinetic gate links to a single elemental plane, starting you with a single element but giving you greater power with it. Choose one element to be your kinetic element, and select two 1st-level impulse feats that have that element's trait.</p><p>In addition, you gain an impulse junction, a benefit that occurs when you use an impulse of the chosen element that takes 2 actions or more. This happens before the other effects of the impulse, unless noted otherwise. You can gain only one impulse junction per round; they are described in full below. <ul><li><b>Air</b> Before or after the other effects of the impulse, you can either Stride up to half your Speed or Step. If you have a fly Speed, you can Fly up to half your fly Speed instead.</li><li><b>Earth</b> Fragments of stone float around you, granting you a +1 circumstance bonus to AC until the start of your next turn.</li><li><b>Fire</b> Increase the damage die size of fire damage dealt by the impulse by one step.</li><li><b>Metal</b> Choose acid, electricity, or piercing. Until the start of your next turn, each time a creature touches you or damages you with an unarmed melee attack or non-reach melee weapon, it takes damage of the chosen type equal to half your level (minimum 1 damage).</li><li><b>Water</b> After the impulse's other effects, you can move one creature targeted by the impulse or in its area 5 feet in any direction, or 10 feet if it's in a body of water. This can't move the creature into the air. You can choose only a creature that's willing to be moved, that failed its save against the impulse, or that you succeeded at an impulse attack roll against.</li><li><b>Wood</b> You gain temporary Hit Points equal to your level that last until the start of your next turn.</li></ul></p><p>Your kinetic gate is a harmonious conduit between two planes, allowing you to combine their elements to give you a versatile set of abilities. Select two elements to be your kinetic elements. Then, select two 1st-level impulse feats, one with the trait of the first element and one with the trait of the other.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=23"
+  "html": "<p>Как кинетик, вы пробудили или открыли кинетические врата — сверхъестественный канал в своем теле, способный проводить силы элементов прямо из стихийных планов. На 1-м уровне вы можете выбрать одиночные врата (1 стихия) или двойные врата (2 стихии).</p><p>При выборе стихии для своих кинетических врат вы можете выбрать 1 из 6 элементов — вода, воздух, дерево, земля, металл и огонь. Элементы, которые вы можете проводить, называются вашими кинетическими стихиями. Ваши кинетические стихии действуют даже в том окружении, в котором они обычно не действуют. Например, вы можете использовать огненные действия под водой, хотя обычно это невозможно, и можете создавать воздух в вакууме.</p><p>Кинетические врата дают вам импульсные способности — магические действия, позволяющие удивительным образом формировать и контролировать ваши элементы. Вы можете выбрать больше импульсных способностей, используя свои классовые способности кинетика, как описано в подразделе <i>Импульсы</i>. На более высоких уровнях, особенность класса <i>Порог врат</i> даёт больше импульсных способностей и позволяет выбирать, улучшать ли один элемент или получить доступ к новым кинетическим стихиям.</p><p><strong><strong>Одиночные врата</strong></strong></p><p>Ваши кинетические врата связаны с одним планом стихии и вы начинаете с одним элементом, но получаете от них бо́льшую силу. Выберите 1 элемент, который будет вашей кинетической стихией, и выберите 2 импульсные способности 1-го уровня, имеющие признак этой стихии.</p><p>Кроме того, вы получаете сопряжение импульса — преимущество, которое возникает, когда вы применяете импульс выбранной стихии, использующийся за 2 действия (активность из 2-х действий) или более. Это происходит перед другими эффектами данного импульса, если только не указано иначе. Вы можете получить только 1 сопряжение импульса в раунд; их полное описание приведено далее.</p><p><strong>Вода:</strong> После других эффектов этого импульса вы можете переместить 1 существо, выбранное целью импульса или находящееся в его области, на 5 футов в любом направлении или на 10 футов, если оно находится в водоеме. Этим способом нельзя переместить существо в воздух. Вы можете выбрать только то существо, которое согласно быть перемещённым, которое провалило спасбросок против импульса или по которому вы совершили успешный бросок атаки импульса.</p><p><strong>Воздух:</strong> До или после других эффектов этого импульса вы можете либо <i>Переместиться</i> вплоть до половины своей Скорости, либо <i>Шагнуть</i>. Если у вас есть Скорость полета, то вместо этого можете <i>Лететь</i> вплоть до половины своей Скорости полета.</p><p><strong>Дерево:</strong> Вы получаете временные ОЗ, равные вашему уровню, которые длятся до начала вашего следующего хода.</p><p><strong>Земля:</strong> Вокруг вас парят кусочки камня, давая вам бонус обстоятельства +1 к КБ до начала вашего следующего хода.</p><p><strong>Металл:</strong> Выберите кислоту, электричество или колющий. До начала вашего следующего хода, каждый раз, когда существо касается вас или наносит вам урон безоружной атакой ближнего боя или не длинным оружием ближнего боя, оно получает урон выбранного типа, равный половине вашего уровня (минимум 1 урона).</p><p><strong>Огонь:</strong> Увеличьте кость урона огнем, нанесённого этим импульсом, на один шаг.</p><p><strong><strong>Двойные врата</strong></strong></p><p>Ваши кинетические врата — гармоничный канал между двумя планами, позволяющий вам объединять их элементы для получения универсального набора умений. Выберите 2 элемента в качестве своих кинетических стихий. Затем выберите 2 импульсные способности 1-го уровня, одну с признаком первой стихии, другую — с признаком второй стихии.</p>",
+  "url": "https://pf2e.ru"
  },
  "element-air": {
   "name": "Air",
@@ -86,8 +85,8 @@
   "html": "Impulses of two elements: each needs both."
  },
  "feat-4206": {
-  "name": "Aerial Boomerang",
-  "html": "<p>A blade of shearing wind races away from you in a 60-foot line. Each creature in the area takes 2d4 slashing damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. In the final square of the line, the boomerang whirls in place until the end of your next turn. Any creature that ends its turn in that square has to save against the boomerang.</p><p>On your next turn, you can use a single action, which has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=32\">concentrate</a> trait, to return the boomerang to you. It returns in a line from its square to your current location, with the same effect as the initial line, then the impulse ends. You must have line of effect to the boomerang and be within 60 feet of it.</p><hr><p><b>Level (+2)</b> The damage increases by 1d4.</p>",
+  "name": "Воздушный бумеранг",
+  "html": "<p>Лезвие разрезающего ветра мчится от вас по 60-футовой линии. Каждое существо в этой области получает  с простым спасброском Рефлекса против вашего КС класса. В последнем квадрате линии бумеранг вращается на месте, до конца вашего следующего хода. Любое существо, заканчивающее свой ход в этом квадрате, должно совершить спасбросок против бумеранга.</p><p>В свой следующий ход вы можете использовать одиночное действие, имеющее признак концентрация, чтобы вернуть бумеранг себе. Он возвращается по линии из своего квадрата до вашего текущего местоположения с тем же эффектом, что и первоначальная линия, после чего импульс заканчивается. Вы должны иметь линию эффекта до бумеранга и быть в радиусе 60 футов от него.</p><hr><p><strong>Уровень (+2):</strong> Урон увеличивается на 1d4.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -106,16 +105,15 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4206",
-  "source": "Rage of Elements pg. 24",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 24"
  },
  "feat-4207": {
-  "name": "Air Cushion",
-  "html": "<p>Air currents flow upward to slow the target's fall to 60 feet per round. The cushion ends when the target reaches the ground, and the creature takes no damage from the fall. The cushion expires if the creature doesn't reach the ground within 1 minute, but any distance it fell during that minute doesn't count for any damage the creature would take from the fall. You can't use Air Cushion again while you have one in effect.</p><hr><p><b>Level (8th)</b> The range is 120 feet, and you can create cushions for up to 5 falling creatures with one reaction.</p>",
+  "name": "Воздушная подушка",
+  "html": "<p>Воздушные потоки устремляются вверх, замедляя падение цели до 60 футов в раунд. Действие подушки заканчивается, когда цель достигает земли, и существо не получает урона от падения. Действие подушки истекает, если существо не достигает земли за 1 минуту, но расстояние, на которое оно падало за эту минуту, не засчитывается в урон, который существо получит от падения. Вы не можете снова использовать \"Воздушную подушку\" пока она уже действует.</p><hr><p><strong>Уровень (8-й):</strong> Дистанция 120 футов и вы одной реакцией можете создать подушки для вплоть до 5 падающих существ.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "A creature within 60 feet is falling."
+   "Триггер": "Существо в радиусе 60 футах <i>Падает</i>"
   },
   "traits": [
    {
@@ -132,12 +130,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4207",
-  "source": "Rage of Elements pg. 24",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 24"
  },
  "feat-4221": {
-  "name": "Armor in Earth",
-  "html": "<p>Stone encases you like armor. The stone armor is medium armor but uses your highest armor proficiency. The stone armor's statistics are: <i>AC Bonus</i> +4; Dex Cap +1; <i>Check Penalty</i> –2; <i>Speed Penalty</i> –10 feet; <i>Strength</i> +3; <i>Bulk</i> 1; <i>Group</i> <a href=\"https://2e.aonprd.com/ArmorGroups.aspx?ID=4\">plate</a>. You gain its <a href=\"https://2e.aonprd.com/Rules.aspx?ID=211\">armor specialization effect</a>. Any bonuses, runes, and magical abilities of your actual armor are suppressed, but any runes that could apply to the stone armor are replicated onto it. The stone armor lasts for 10 minutes, and you can Dismiss this impulse. If you use this impulse again, any existing one ends.</p><hr><p><b>Level (3rd)</b> The armor becomes heavy armor. Its AC Bonus becomes +5, and it gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=202\">bulwark</a> armor trait.</p>",
+  "name": "Земляной доспех",
+  "html": "<p>Вы закованы в камень как в доспехи. Эти каменные доспехи являются средним доспехом, но использующим ваше наивысшее мастерство ношения доспехов. Показатели у каменных доспехов следующие: бонус КБ +4; ограничение Ловкости +1; штраф проверок -2; штраф Скорости -10 футов; Сила +3; Масса 1; группа латные. Вы получаете эффект специализации этого доспеха. Все бонусы, руны и магические возможности вашего настоящего доспеха подавляются, но все руны, которые могут быть применимы к каменному доспеху, копируются на него. Каменные доспехи действуют 10 минут, и Вы можете <i>Развеять</i> этот импульс. Если вы снова используете этот импульс, то действие уже существующего заканчивается.</p><hr><p><strong>Уровень (3-й):</strong> Доспех становится тяжелым. Его бонус КБ становится +5 и он получает признак защитный.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -156,12 +153,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4221",
-  "source": "Rage of Elements pg. 26",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 26"
  },
  "feat-4236": {
-  "name": "Burning Jet",
-  "html": "<p>A condensed burst of flame shoots behind you, propelling you forward with its sheer force. Stride up to 40 feet in a straight line. Movement from this impulse ignores <a href=\"https://2e.aonprd.com/Rules.aspx?ID=453\">difficult terrain</a> and doesn't trigger reactions.</p><hr><p><b>Level (6th)</b> The maximum distance of the Stride is 60 feet. You can choose to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=81\">Leap</a> up to 40 feet in any direction instead of Striding. If you're in the air at the end of this Leap, you fall normally.</p><p><b>Level (10th)</b> As 6th level, but you hover briefly after leaping into the air. If you Leap, you don't fall until the end of your next turn. If you use Burning Jet again on a subsequent turn, you remain airborne.</p>",
+  "name": "Горящая струя",
+  "html": "<p>Сжатая струя пламени вырывается позади вас, толкая вас вперед своей мощью. <i>Переместитесь</i> на расстояние вплоть до 40 футов по прямой линии. Движение от этого импульса игнорирует <i>Сложную местность</i> и не провоцирует реакции.</p><hr><p><strong>Уровень (6-й):</strong> Максимальное расстояние \"Перемещения\" равно 60 футов. Вместо \"Перемещения\" вы можете сделать <i>Прыжок</i> вплоть до 40 футов в любом направлении. Если вы в воздухе по окончании этого \"Прыжка\", то <i>Падаете</i> как обычно.</p><p><strong>Уровень (10-й):</strong> Как у 6-го уровня, но после прыжка вы ненадолго зависаете в воздухе. Если вы \"Прыгнули\", то не падаете до окончания своего следующего хода. Если вы снова используете \"Горящую струю\" в последующий ход, то остаетесь в воздухе.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -180,17 +176,16 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4236",
-  "source": "Rage of Elements pg. 28",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 28"
  },
  "feat-4266": {
-  "name": "Deflecting Wave",
-  "html": "<p>A cascade of water blunts or disperses the incoming attack. You gain resistance to damage from the triggering effect equal to your level if it's bludgeoning or slashing, or double your level if it's acid or fire damage. If the effect deals more than one applicable type of damage, apply the highest resistance, but apply it only once.</p>",
+  "name": "Отклоняющая волна",
+  "html": "<p>Каскад воды приостанавливает или рассеивает надвигающуюся атаку. Вы получаете сопротивление урону от спровоцировавшего эффекта, равное вашему уровню, если это дробящий или рубящий урон, либо удвоенному уровню, если это урон кислотой или огнем. Если эффект наносит более одного подходящего типа урона, то применяется наибольшее сопротивление, но только 1 раз.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're aware of the hostile effect, and you aren't <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> against it.",
-   "Trigger": "You would take acid, bludgeoning, fire, or slashing damage from an enemy's attack, spell, or other hostile effect."
+   "Триггер": "Вы получите урон кислотой, огнем, дробящий или рубящий, от атаки или заклинания врага, либо от иного враждебного эффекта",
+   "Требования": "Вы осведомлены о враждебном эффекте и не <i>Застигнуты врасплох</i> для него"
   },
   "traits": [
    {
@@ -207,23 +202,21 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4266",
-  "source": "Rage of Elements pg. 32",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 32"
  },
  "feat-4183": {
-  "name": "Elemental Familiar (Kineticist)",
-  "html": "<p>A small creature made of elemental matter springs forth from your kinetic gate. This elemental <a href=\"https://2e.aonprd.com/Rules.aspx?ID=160\">familiar</a> appears to be made of one of your kinetic elements, though it might have unusual or distinguishing aspects. Like other familiars, your elemental familiar can assist you in various tasks and on adventures. You gain an <a href=\"https://2e.aonprd.com/Familiars.aspx?ID=93\">elemental familiar</a> with the trait of one of your kinetic elements. If you have more than one kinetic element, you can change the element you've selected for your familiar to a different one of your kinetic elements each time you make your daily preparations. The familiar uses your Constitution modifier to determine its Perception, <a href=\"https://2e.aonprd.com/Skills.aspx?ID=1\">Acrobatics</a>, and <a href=\"https://2e.aonprd.com/Skills.aspx?ID=15\">Stealth</a> modifiers.</p>",
+  "name": "Фамильяр-элементаль (Кинетик)",
+  "html": "<p>Из ваших кинетических врат появляется небольшое существо, созданное из стихийной материи. Этот фамильяр, выглядит состоящим из одной из ваших кинетических стихий, хотя у него могут быть необычные или отличительные черты. Как и другие фамильяры, ваш фамильяр может помогать вам с различными задачами и в приключениях. Вы получаете фамильяра-элементаля с признаком одной из ваших кинетических стихий. Если у вас несколько кинетических стихий, то вы можете менять выбранную для фамильяра стихию во время каждых ежедневных приготовлений. Для определения модификаторов Восприятия, Акробатики и Скрытности этот фамильяр использует ваш модификатор Телосложения.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4183",
-  "source": "Rage of Elements pg. 20",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 20"
  },
  "feat-4237": {
-  "name": "Eternal Torch",
-  "html": "<p>You open a connection to your kinetic gate, large enough for a torch flame to flow. You create a magical, <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=60\">torch</a>-like flame within 120 feet in any color you choose. It's as bright and hot as a torch. You can have it orbit a target willing creature or emit from a target object that's unattended or attended by a willing creature. If you create a flame on a weapon, you still need to use it as an <a href=\"https://2e.aonprd.com/Rules.aspx?ID=224\">improvised weapon</a> to attack with the flame, just as with a torch.</p><p>The flame has an unlimited duration. You can have a maximum number of Eternal Torches equal to your Constitution modifier, and you can Dismiss each torch individually.</p><hr><p><b>Level (8th)</b> All your torches—even ones you already created— shed <a href=\"https://2e.aonprd.com/Rules.aspx?ID=407\">bright light</a> in a 60-foot radius (and <a href=\"https://2e.aonprd.com/Rules.aspx?ID=408\">dim light</a> for the next 60 feet).</p>",
+  "name": "Вечный факел",
+  "html": "<p>Вы открываете связь с кинетическими вратами, достаточно большую, чтобы из них могло вырваться пламя факела. Вы создаете магическое, похожее на факел пламя в радиусе 120 футов, любого выбранного вами цвета. Оно такое же яркое и горячее, как <i>Факел</i>. Вы можете направить его на орбиту согласного существа или испускать из целевого объекта, который ничейный или находится у согласного существа. Если вы создаете пламя на оружии, то для атаки пламенем, как и в случае с факелом, его необходимо использовать как импровизированное оружие.</p><p>Пламя имеет неограниченную продолжительность. У вас может быть максимальное количество \"Вечных факелов\", равное вашему модификатору Телосложения, и Вы можете <i>Развеять</i> каждый факел по отдельности.</p><p><i>Эффект: Вечный факел</i></p><hr><p><strong>Уровень (8-й):</strong> Все ваши факелы, даже уже созданные, излучают яркий свет в радиусе 60 футов (и тусклый свет на следующие 60 футов).</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -250,23 +243,21 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4237",
-  "source": "Rage of Elements pg. 28",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 28"
  },
  "feat-4184": {
-  "name": "Extended Kinesis",
-  "html": "<p>You've refined the control you can exert over your elements. Add the following options to Base Kinesis. <ul><li><b>Proliferate</b> You cause an existing element to expand. This works like the generate option, except that you can either create an equal quantity of the element in the same square as its source or in an adjacent square, or cause the element to expand to fill its square (making a flame bigger or turning a twig into a small tree, for example). After you proliferate an element, it reacts to the environment naturally—water you proliferated into thin air would splash back down, for example. This affects only natural forms of the element, not durable, crafted goods.</li><li><b>Regulate</b> (air, fire, metal, or water only) You change the temperature of an existing element, making it colder or warmer. This can snuff out a flame or turn water to ice or steam. After this change, the element cools or warms naturally unless you Sustain the impulse. An item that gets cold or hot enough (as determined by the GM) can be used as an improvised weapon that deals 1 cold damage or 1 fire damage in addition to the damage the GM determines for the improvised weapon.</li><li><b>Sculpt</b> (earth, metal, or wood only) Reshape an existing element into a small object of a design you choose. It looks crude and artificial on close examination. The sculpted element can be shaped into a functional short tool (or a long tool if your Base Kinesis can affect 1 Bulk or greater). It's too fragile and artificial to be used as a weapon or have any monetary value.</li></ul></p>",
-  "prereqText": "Base Kinesis",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Actions.aspx?ID=2126\">Base Kinesis</a>",
+  "name": "Расширенный кинез",
+  "html": "<p>Вы развили возможности управления своими стихиями. Добавьте в <i>Базовый кинез</i> следующие варианты.</p><ul><li><strong>Распространение:</strong> Вы осуществляете расширение существующего элемента. Это работает аналогично Созданию, за исключением того, что вы можете либо создать равное количество элемента в том же квадрате где и его источник или в соседнем квадрате, либо заставить элемент расшириться и заполнить свой квадрат (например, сделать пламя больше или превратить веточку в маленькое дерево). После распространения элемента он естественным образом реагирует на окружающую среду — например, вода, которую вы распространили в воздух, с всплеском упадет вниз. Это касается только естественных форм элемента, а не долговечных, созданных ремесленниками вещей.</li><li><strong>Регулирование:</strong> (только вода, воздух, металл или огонь) Вы изменяете температуру существующего элемента, делая его холоднее или теплее. Так можно погасить пламя или превратить воду в лед или пар. После этого изменения элемент остывает или нагревается естественным образом, если только вы не <i>Поддерживаете</i> импульс. На усмотрение Мастера, предмет, ставший достаточно холодным или горячим, может быть использован в качестве импровизированного оружия, наносящего 1 урона холодом или 1 урона огнём в дополнение к урону, определяемому Мастером для импровизированного оружия.</li><li><strong>Формирование:</strong> (только дерево, земля или металл) Преобразуйте существующий элемент в небольшой объект выбранного вами дизайна. При ближайшем рассмотрении он выглядит грубо и искусственно. Сформированный элемент можно превратить в функциональный короткий инструмент (или длинный инструмент, если ваш <em>\"Базовый кинез\"</em> может воздействовать на 1 Массу или более). Он слишком хрупок и искусственен, чтобы использоваться в качестве оружия или иметь какую-либо денежную ценность.</li></ul>",
+  "prereqText": "Базовый кинез",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4184",
-  "source": "Rage of Elements pg. 20",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 20"
  },
  "feat-4251": {
-  "name": "Flash Forge",
-  "html": "<p>An artificial metal object forms in the hands of you or a willing ally within 30 feet. You can choose a level 0, common, handheld <a href=\"https://2e.aonprd.com/Weapons.aspx\">weapon</a> or piece of <a href=\"https://2e.aonprd.com/Equipment.aspx?Category=1\">adventuring gear</a> of 1 Bulk or less. The item is entirely made from metal, making some items impossible or impractical to use (if it's unclear, the GM decides). You can make items with simple moving parts or magnetism, like a compass, poor lock, or merchant's scale. The item lasts for 10 minutes, but each time it's used, the user must succeed at a DC 5 flat check or the item is destroyed after the action is completed.</p>",
+  "name": "Мгновенная ковка",
+  "html": "<p>В руках у вас или у согласного союзника в радиусе 30 футов образуется искусственный металлический объект. Вы можете выбрать обычное ручное оружие 0-го уровня или часть приключенческого снаряжения Массой 1 или меньше. Предмет сделан полностью из металла, что делает некоторые предметы невозможными или непрактичными для использования (если это неясно, то решение принимает Мастер). Вы можете изготовить предметы с простыми движущимися частями или магнетизмом, например, компас, ненадежный замок или весы торговца. Предмет остаётся на 10 минут, но каждый раз, когда он используется, пользователь должен преуспеть в Чистой проверке, иначе предмет уничтожается после завершения действия.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -285,12 +276,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4251",
-  "source": "Rage of Elements pg. 30",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 30"
  },
  "feat-4238": {
-  "name": "Flying Flame",
-  "html": "<p>A Tiny shape of flame appears, taking a form of your choice—such as a bird, an arrow, or a simple sphere. It Flies from you up to 30 feet in a path you choose. Each creature it passes through takes 1d6 fire damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. A creature attempts only one save, even if the flame passes through it multiple times.</p><hr><p><b>Level (+2)</b> The damage increases by 1d6.</p>",
+  "name": "Летящее пламя",
+  "html": "<p>Появляется крошечная фигура из пламени, принимающая форму по вашему выбору — птицы, стрелы или простой сферы. Она <i>Летит</i> от вас на расстояние вплоть до 30 футов по выбранному вами пути. Каждое существо, через которое она пролетает, получает  с простым спасброском Рефлекса против вашего КС класса. Существо совершает только 1 спасбросок, даже если пламя проходит через него несколько раз.</p><hr><p><strong>Уровень (+2):</strong> Урон увеличивается на 1d6.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -309,12 +299,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4238",
-  "source": "Rage of Elements pg. 28",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 28"
  },
  "feat-4208": {
-  "name": "Four Winds",
-  "html": "<p>Mimicking the <a href=\"https://2e.aonprd.com/Monsters.aspx?ID=2614\">anemoi</a>—monarchs of the four winds—you propel four creatures. Target up to four willing creatures within 30 feet of you. Each of those creatures can Stride up to half its Speed. If it has a fly Speed, it can instead Fly up to half its fly Speed.</p><hr><p><b>Level (10th)</b> The targets move up to full Speed instead of half.</p>",
+  "name": "Четыре ветра",
+  "html": "<p>Подражая анемам (anemoi, мн.ч.) — монархам четырех ветров — вы приводите в движение четырех существ. Выберите целями вплоть до 4 согласных существ в 30 футах от вас. Каждое из этих существ может <i>Переместиться</i> вплоть до половины своей Скорости. Если оно имеет Скорость полёта, то вместо этого может <i>Лететь</i> вплоть до половины своей Скорости полета.</p><hr><p><strong>Уровень (10-й):</strong> Цели передвигаются вплоть до полной Скорости, а не половины.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -333,12 +322,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4208",
-  "source": "Rage of Elements pg. 24",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 24"
  },
  "feat-4281": {
-  "name": "Fresh Produce",
-  "html": "<p>You grow a nourishing nut, vegetable, seed, or fruit. Choose a creature in your kinetic aura. The produce grows in their open hand, or at their feet if they have no open hands. The produce has light Bulk. A creature can eat it with an Interact action to regain 1d4 + 1 HP; this is a healing vitality effect. The creature feels full for 10 minutes, during which it has resistance 2 to void damage and can't eat another piece of produce. Produce not consumed by the start of your next turn withers away.</p><hr><p><b>Level (+2)</b> The healing increases by 1d4+5, and the resistance increases by 2.</p>",
+  "name": "Свежий плод",
+  "html": "<p>Вы выращиваете питательный орех, овощ, семя или фрукт. Выберите существо в своей кинетической ауре. Плод вырастает в его открытой руке или у его ног, если его руки заняты. Плод обладает лёгкой Массой. Существо может съесть его действием <i>Взаимодействовать</i>, чтобы восстановить  ОЗ; это жизненный исцеляющий эффект. Существо чувствует себя сытым на 10 минут, в течение которых оно имеет сопротивление 2 урону пустотой и не может съесть ещё один такой плод. Плод, не съеденный к началу вашего следующего хода, увядает.</p><p><i>Эффект: Свежий плод</i></p><hr><p><strong>Уровень (+2):</strong> Исцеление увеличивается на 1d4+5, а сопротивление — на 2.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -369,12 +357,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4281",
-  "source": "Rage of Elements pg. 34",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 34"
  },
  "feat-4222": {
-  "name": "Geologic Attunement",
-  "html": "<p>You tune to the earth and stone around you, extending your senses through it in rippling waves. You gain <a href=\"https://2e.aonprd.com/MonsterAbilities.aspx?ID=40\">tremorsense</a> (<a href=\"https://2e.aonprd.com/Rules.aspx?ID=412\">imprecise</a>) in your kinetic aura. Once per round, you can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=97\">Point Out</a> a creature you can sense with tremorsense as a free action.</p><hr><p><b>Level (13th)</b> The tremorsense becomes <a href=\"https://2e.aonprd.com/Rules.aspx?ID=411\">precise</a>.</p>",
+  "name": "Геологическая сонастройка",
+  "html": "<p><i>Стойка: Геологическая сонастройка</i></p><p>Вы настраиваетесь на землю и камень вокруг себя, распространяя свои чувства по ним в виде пульсирующих волн. Вы получаете <i>Виброчувствительность (неточное)</i> в своей кинетической ауре. Один раз в раунд вы можете <i>Указать</i> свободным действием на существо, которое можете почувствовать виброчувствительностию.</p><hr><p><strong>Уровень (13-й):</strong> Виброчувствительность становится точной.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -397,12 +384,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4222",
-  "source": "Rage of Elements pg. 26",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 26"
  },
  "feat-4282": {
-  "name": "Hail of Splinters",
-  "html": "<p>A fusillade of jagged splinters flies from you. Creatures in a 30-foot cone take 1d4 piercing damage and 1d4 <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent bleed damage</a> with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC.</p><hr><p><b>Level (+2)</b> Each type of damage increases by 1d4.</p>",
+  "name": "Град щепок",
+  "html": "<p>От вас летит залп зазубренных осколков. Существа в 30-футовом конусе получают  с простым спасброском Рефлекса против вашего КС класса.</p><hr><p><strong>Уровень (+2):</strong> Каждый тип урона увеличивается на 1d4.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -425,12 +411,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4282",
-  "source": "Rage of Elements pg. 34",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 34"
  },
  "feat-4283": {
-  "name": "Hardwood Armor",
-  "html": "<p>Wood and bark grow over your body like armor. This hardwood armor is medium armor but uses your highest armor proficiency. The wooden armor's statistics are: <i>AC Bonus</i> +3; <i>Dex Cap</i> +2; <i>Check Penalty</i> –2; <i>Speed Penalty</i> –5 feet; <i>Strength</i> +2; <i>Bulk</i> 1; <i>Group</i> <a href=\"https://2e.aonprd.com/ArmorGroups.aspx?ID=7\">wood</a>. Any bonuses, runes, and magical abilities of your actual armor are suppressed, but any runes that could apply to the hardwood armor are replicated onto it.</p><p>When you use this impulse, you can also create a <a href=\"https://2e.aonprd.com/Shields.aspx?ID=18\">wooden shield</a> in a free hand. You can <a href=\"https://2e.aonprd.com/Feats.aspx?ID=839\">Shield Block</a> with this shield even if you don't have that feat. The hand wielding this shield counts as a free hand for using impulses. The shield decays in an instant if it becomes <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=2\">broken</a> or leaves your grasp.</p><p>The armor lasts for 10 minutes, and you can Dismiss this impulse. If you use this impulse again, any existing one ends.</p><hr><p><b>Level (+3)</b> The shield's Hardness increases by 1, its HP by 4, and its BT by 2.</p>",
+  "name": "Древесный доспех",
+  "html": "<p>Древесина и кора покрывают ваше тело, как доспех. Этот деревянный доспех является средним доспехом, но использующим ваше наивысшее мастерство доспеха. Показатели деревянного доспеха следующие: бонус КБ +3; ограничение Ловкости +2; штраф проверок −2; штраф Скорости −5 футов; Сила +2; Масса 1; группа дерево. Все бонусы, руны и магические возможности вашего настоящего доспеха подавляются, но все, которые могут быть применимы к древесному доспеху, копируются на него.</p><p>Когда вы используете этот импульс, то также можете создать в свободной руке деревянный щит, который использует показатели обычного <i>Деревянного щита</i>. Вы можете использовать с ним <i>Блок щитом</i>, даже если у вас нет этой способности. Рука, владеющая этим щитом, считается свободной для использования импульсов. Если щит сломается или вы перестанете его держать, то он увядает.</p><p>Доспех существует 10 минут, и Вы можете <i>Развеять</i> этот импульс. Если вы снова используете этот импульс, то действие уже существующего заканчивается.</p><hr><p><strong>Уровень (+3):</strong> Твёрдость щита увеличивается на 1, его ОЗ на 4, а ПП на 2.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -449,12 +434,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4283",
-  "source": "Rage of Elements pg. 34",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 34"
  },
  "feat-4252": {
-  "name": "Magnetic Pinions",
-  "html": "<p>Small pieces of metal fly from you, propelled with magnetism at great velocity. Make ranged impulse attack rolls against up to three creatures within 60 feet of you; you gain a +1 circumstance bonus to your attack roll against any target wearing metal armor or made of metal. All three attacks count toward your multiple attack penalty, but it doesn't increase until after all the attacks. The metal pieces deal 1d4 bludgeoning damage and 1d4 piercing damage on a hit (or double damage on a critical hit).</p><hr><p><b>Level (+2)</b> Each type of damage increases by 1d4.</p>",
+  "name": "Магнитные перья",
+  "html": "<p>От вас с огромной скоростью летят маленькие кусочки металла, приводимые в движение магнетизмом. Совершите броски атак дальнего боя импульса по вплоть до 3 существам в радиусе 60 футов от вас; вы получаете бонус обстоятельства +1 к броскам атаки по любой цели в металлических доспехах или сделанной из металла. Все 3 атаки считаются к вашему штрафу множественных атак, но он увеличивается только после всех этих атак. При попадании металлические куски наносят  (или двойной урон при критическом попадании).</p><hr><p><strong>Уровень (+2):</strong> Каждый тип урона увеличивается на 1d4.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -481,12 +465,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4252",
-  "source": "Rage of Elements pg. 30",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 30"
  },
  "feat-4253": {
-  "name": "Metal Carapace",
-  "html": "<p>Sheets of bent and rusted metal cover you in an armored shell. The carapace is medium armor but uses your highest armor proficiency. The carapace's statistics are: <i>AC Bonus</i> +3; <i>Dex Cap</i> +2; <i>Check Penalty</i> –2; <i>Speed Penalty</i> –5 feet; <i>Strength</i> +2; <i>Bulk</i> 2; <i>Group</i> <a href=\"https://2e.aonprd.com/ArmorGroups.aspx?ID=4\">plate</a>; <i>Armor Traits</i> <a href=\"https://2e.aonprd.com/Traits.aspx?ID=205\">noisy</a>. Any bonuses, runes, and magical abilities of your actual armor are suppressed, but any that could apply to the metal carapace are replicated onto it.</p><p>When you use this impulse, you can also create a rusty steel shield in a free hand, which uses the statistics of a regular <a href=\"https://2e.aonprd.com/Shields.aspx?ID=19\">steel shield</a>. You can <a href=\"https://2e.aonprd.com/Feats.aspx?ID=839\">Shield Block</a> with this shield even if you don't have that feat. The hand wielding this shield counts as a free hand for using impulses. The shield crumbles to flakes of rust if it becomes <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=2\">broken</a> or leaves your grasp.</p><p>The impulse lasts for 10 minutes, and you can Dismiss this impulse. If you use this impulse again, any existing one ends. The metal is rusted and fragile. If you take damage from a critical hit, the metal shatters and the impulse ends.</p><hr><p><b>Level (+3)</b> The shield's Hardness increases by 1, its HP by 4, and its BT by 2.</p>",
+  "name": "Металлический панцирь",
+  "html": "<p>Листы гнутого и ржавого металла покрывают вас бронированным панцирем. Этот панцирь является средним доспехом, но использующим ваше наивысшее мастерство доспеха. Показатели у панциря следующие: бонус КБ +3; ограничение Ловкости +2; штраф проверок −2; штраф Скорости −5 футов; Сила +2; Масса 2; группа латные; признак шумный. Все бонусы, руны и магические возможности вашего настоящего доспеха подавляются, но все, которые могут быть применимы к металлическому панцирю, копируются на него.</p><p>Когда вы используете этот импульс, то также можете создать в свободной руке ржавый стальной щит, который использует показатели обычного <i>Стального щита</i>. Вы можете использовать с ним <i>Блок щитом</i>, даже если у вас нет этой способности. Рука, владеющая этим щитом, считается свободной для использования импульсов. Если щит сломается или вы перестанете его держать, то он рассыпается на частички ржавчины.</p><p>Импульс действует 10 минут, и Вы можете <i>Развеять</i> его. Если вы снова используете этот импульс, то действие уже существующего заканчивается. Металл ржавый и хрупкий. Если вы получаете урон от критического попадания, то металл разбивается и импульс заканчивается.</p><hr><p><strong>Уровень (+3):</strong> Твёрдость щита увеличивается на 1, его ОЗ на 4, а ПП на 2.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -505,12 +488,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4253",
-  "source": "Rage of Elements pg. 30",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 30"
  },
  "feat-4267": {
-  "name": "Ocean's Balm",
-  "html": "<p>A blessing of the living sea salves wounds and douses flames. Touch a willing living creature. It regains 1d8 Hit Points and gains resistance 2 to fire for 1 minute. If it has <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent fire damage</a>, it can attempt a flat check to remove it with especially appropriate help. The target is temporarily immune to healing from Ocean's Balm for 10 minutes.</p><hr><p><b>Level (+2)</b> The healing increases by 1d8, and the resistance increases by 1.</p>",
+  "name": "Бальзам океана",
+  "html": "<p>Благословение живого моря залечивает раны и гасит пламя. Коснитесь согласного живого существа. Оно восстанавливает  и получает сопротивление огню 2 на 1 минуту. Если у него есть продолжительный урон огнем, оно может совершить чистую проверку для избавления от него, как с особенно подходящей помощью. Цель временно иммунна к исцелению от <em>\"Бальзама океана\"</em> на 10 минут.</p><hr><p><strong>Уровень (+2):</strong> Исцеление увеличивается на 1d8, а сопротивление — на 1.</p><p><i>Эффект: Бальзам океана</i></p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -541,12 +523,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4267",
-  "source": "Rage of Elements pg. 32",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 32"
  },
  "feat-4239": {
-  "name": "Scorching Column",
-  "html": "<p>With an upward gesture, you shape a vertical column of extreme heat. The cylinder is 10 feet in diameter and 30 feet high, and the bottom must be within 60 feet of you. Each creature in the area takes 1d6 fire damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC.</p><p>The flame remains briefly, making all squares in the column <a href=\"https://2e.aonprd.com/Rules.aspx?ID=454\">hazardous terrain</a> until the end of your next turn, and you can Sustain the impulse up to 1 minute. A creature takes 1 fire damage each time it moves into one of these squares.</p><hr><p><b>Level (+3)</b> The initial damage increases by 1d6, and the hazardous terrain damage increases by 2.</p>",
+  "name": "Опаляющая колонна",
+  "html": "<p>Жестом вверх вы формируете вертикальную колонну сильного жара. Диаметр цилиндра составляет 10 футов, высота — 30 футов, а его дно должно находиться в радиусе 60 футов от вас. Каждое существо в этой области получает  с простым спасброском Рефлекса против вашего КС класса.</p><p>Пламя сохраняется недолго, делая все квадраты в колонне <i>Опасной местностью</i> до конца вашего следующего хода, и вы можете <i>Поддерживать</i> импульс вплоть до 1 минуты. Существо получает  каждый раз, когда двигается в один из этих квадратов.</p><hr><p><strong>Уровень (+3):</strong> Начальный урон увеличивается на 1d6, а урон опасной местности увеличивается на 2.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -569,12 +550,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4239",
-  "source": "Rage of Elements pg. 28",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 28"
  },
  "feat-4254": {
-  "name": "Shard Strike",
-  "html": "<p>Jagged metal shards form in the air and lash out from you. You choose shards or spines, which changes the area, damage type, and critical failure effect. Each creature in the area attempts a basic Reflex save against your class DC. Shards deal 1d6 slashing damage in a 15-foot cone, and a creature that critically fails takes 1d6 <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent bleed damage</a>. Spines deal 1d6 piercing damage in a 30-foot line, and a creature that critically fails is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=3\">clumsy 1</a> until the start of your next turn.</p><hr><p><b>Level (+2)</b> The damage increases by 1d6.</p>",
+  "name": "Осколочный удар",
+  "html": "<p>В воздухе образуются зазубренные металлические осколки, которые разлетаются от вас. Вы выбираете осколки или шипы, что меняет область, тип урона и эффект критического провала. Каждое существо в области совершает простой спасбросок Рефлекса против вашего КС класса.</p><p><strong>Осколки:</strong> Осколки наносят  в 15-футовом конусе, а при критическом провале существо получает 1d6 продолжительного урона кровотечением.</p><p><strong>Шипы:</strong> Шипы наносят  в 30-футовой линии, а при критическом провале существо <i>Неуклюжее 1</i> до начала вашего следующего хода.</p><hr><p><strong>Уровень (+2):</strong> Урон увеличивается на 1d6.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -593,12 +573,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4254",
-  "source": "Rage of Elements pg. 30",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 30"
  },
  "feat-4223": {
-  "name": "Stepping Stones",
-  "html": "<p>Disks of rock fly to points that you designate to make a new path. You can set them horizontally to make a path across the ground or atop a liquid, or anchor them into a vertical surface to make steps. The path can be up to 20 feet (4 squares) long, and steps can extend up to 10 feet up the side of the surface. All squares must be contiguous and within 60 feet of you. Moving across the path lets a creature ignore <a href=\"https://2e.aonprd.com/Rules.aspx?ID=453\">difficult terrain</a> and <a href=\"https://2e.aonprd.com/Rules.aspx?ID=454\">hazardous terrain</a> from the ground beneath it. The disks last until the end of your next turn, but you can Sustain the impulse.</p><hr><p><b>Level (+2)</b> Increase the length of the path by 10 feet or the height of the steps by 5 feet, and increase the maximum distance away from you a square can be by 10 feet.</p>",
+  "name": "Ступени",
+  "html": "<p>Диски из камня летят в указанные вами точки, чтобы образовать новый путь. Их можно расположить горизонтально, чтобы проложить дорожку по земле или по поверхности жидкости, либо закрепить на вертикальной поверхности, чтобы сделать ступеньки. Длина пути может быть вплоть до 20 футов (4 квадрата), а ступеньки могут подниматься по стороне поверхности на вплоть до 10 футов. Все квадраты должны быть смежными и находиться в радиусе 60 футов от вас. Передвигаясь по этому пути, существо игнорирует <i>Сложную</i> и <i>Опасную местность</i> на земле под ним. Диски существуют до конца вашего следующего хода, но вы можете <i>Поддерживать</i> этот импульс.</p><hr><p><strong>Уровень (+2):</strong> Увеличьте длину пути на 10 футов или высоту ступенек на 5 футов, и увеличьте на 10 футов максимальное расстояние, на котором от вас может находиться квадрат.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -621,12 +600,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4223",
-  "source": "Rage of Elements pg. 26",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 26"
  },
  "feat-4268": {
-  "name": "Tidal Hands",
-  "html": "<p>With an emphatic gesture, you create waves that rush out from you in the shape of your hands. You either form two 15-foot cones that don't overlap or you combine the hands into one 30-foot cone. Each creature in a wave takes 1d8 bludgeoning damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. If a creature critically fails, you also <a href=\"https://2e.aonprd.com/Rules.aspx?ID=451\">push</a> that creature 5 feet.</p><hr><p><b>Level (+2)</b> The damage increases by 1d8.</p>",
+  "name": "Руки прилива",
+  "html": "<p>Выразительным жестом вы создаете волны, расходящиеся от вас в форме рук. Вы либо формируете 2 непересекающихся 15-футовых конуса, либо объединяете руки в один 30-футовый конус. Каждое существо, попавшее в волну, получает  с простым спасброском Рефлекса против вашего КС класса. При критическом провале вы еще отталкиваете существо на 5 футов.</p><hr><p><strong>Уровень (+2):</strong> Урон увеличивается на 1d8.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -649,12 +627,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4268",
-  "source": "Rage of Elements pg. 32",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 32"
  },
  "feat-4284": {
-  "name": "Timber Sentinel",
-  "html": "<p>A slim, symmetrical tree travels from the Plane of Wood. You conjure a tree within 30 feet, as a <a href=\"https://2e.aonprd.com/Spells.aspx?ID=976\"><i>protector tree</i></a> spell of a rank equal to half your level rounded up. If you use this impulse again, any previous one ends, and an ordinary tree remains.</p>",
+  "name": "Деревянный страж",
+  "html": "<p>Из Плана Дерева появляется стройное, симметричное дерево. Вы создаёте дерево в радиусе 30 футов, как заклинание <i>Дерево-защитник</i> ранга, равного половине вашего уровня, округлённой вверх. Если вы снова используете этот импульс, предыдущий заканчивается, и остаётся обычное дерево.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -677,12 +654,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4284",
-  "source": "Rage of Elements pg. 34",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 34"
  },
  "feat-4224": {
-  "name": "Tremor",
-  "html": "<p>You unleash a small, localized tremor in a 10-foot burst within 30 feet. Each creature in the area takes 1d8 bludgeoning damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Fortitude save against your class DC. A creature that critically fails is knocked <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=31\">prone</a>. Earth and stone in the area is <a href=\"https://2e.aonprd.com/Rules.aspx?ID=453\">difficult terrain</a> until the start of your next turn.</p><hr><p><b>Level (+2)</b> The damage increases by 1d8.</p>",
+  "name": "Дрожь",
+  "html": "<p>Вы вызываете небольшое локальное сотрясение в 10-футовом взрыве в радиусе 30 футов. Каждое существо в области получает  с простым спасброском Стойкости против вашего КС класса. При критическом провале существо падает <i>Ничком</i>. Земля и камень в этой области становятся <i>Сложной местностью</i> до начала вашего следующего хода.</p><hr><p><strong>Уровень (+2):</strong> Урон увеличивается на 1d8.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -705,23 +681,21 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4224",
-  "source": "Rage of Elements pg. 26",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 26"
  },
  "feat-4185": {
-  "name": "Versatile Blasts",
-  "html": "<p>Accessing a wider realm of elemental manifestations, you can make blasts with rare forms of your elements. Add the following damage types to those you can choose for <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2125\">Elemental Blasts</a> of that element: <b>air</b> cold, <b>earth</b> poison, <b>fire</b> cold, <b>metal</b> electricity, <b>water</b> acid, <b>wood</b> poison.</p>",
+  "name": "Универсальные удары",
+  "html": "<p>Получив доступ к более широкой области проявлений стихий, вы можете наносить удары редких форм ваших стихий. К тем типам урона, которые можно выбрать для <i>Удара стихии</i> данного элемента, добавляются следующие:</p><ul><li><strong>Воздух:</strong> холод,</li><li><strong>Земля:</strong> яд,</li><li><strong>Огонь:</strong> холод,</li><li><strong>Металл:</strong> Электричество,</li><li><strong>Вода:</strong> кислота,</li><li><strong>Дерево:</strong> яд.</li></ul>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4185",
-  "source": "Rage of Elements pg. 21",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 21"
  },
  "feat-4186": {
-  "name": "Weapon Infusion",
-  "html": "<p>With a signature flair, you shape blasts of elemental power into the form of a weapon, such as a sword made of whirling wind or a bow that shoots flames. If your next action is an <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2125\">Elemental Blast</a>, choose a weapon shape for it to take. You can choose to change the blast's damage type to bludgeoning, piercing, or slashing—whichever suits the weapon shape—and you can choose other alterations depending on whether you make a melee or ranged blast.</p><p><b>Melee</b> Add one of the following traits of your choice: <a href=\"https://2e.aonprd.com/Traits.aspx?ID=170\">agile</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=173\">backswing</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=180\">forceful</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=192\">reach</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=194\">sweep</a>.</p><p><b>Ranged</b> Choose one of three options: <a href=\"https://2e.aonprd.com/Traits.aspx?ID=248\">range increment 100 feet</a> and the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=201\">volley 30 feet</a> trait, range increment 50 feet and the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=191\">propulsive</a> trait, or range increment 20 feet and the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=195\">thrown</a> trait.</p>",
+  "name": "Нагнетание оружия",
+  "html": "<p>С помощью своего фирменного таланта вы формируете удары стихийной мощи в форму оружия, например, меча, созданного из вихрящегося ветра, или лука, стреляющего пламенем. Если вашим следующим действием будет <i>Удар стихии</i>, выберите принимаемую им форму оружия. Вы можете изменить тип урона удара на дробящий, колющий или рубящий — в зависимости от того, что подходит форме оружия, а также можете выбрать другие изменения в зависимости от того, совершаете ли вы удар ближнего или дальнего боя.</p><ul><li><strong>Ближний бой:</strong> Добавьте один из следующих признаков на свой выбор: быстрое, досягаемость, обратный замах, размашистое, силовое.</li><li><strong>Дальний бой:</strong> Выберите одну из опций: шаг дистанции 100 футов и признак залповое 30 фт; шаг дистанции 50 футов и признак тяговое; или шаг дистанции 20 футов и признак метательное.</li></ul>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -732,12 +706,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4186",
-  "source": "Rage of Elements pg. 21",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 21"
  },
  "feat-4209": {
-  "name": "Whisper on the Wind",
-  "html": "<p>You speak in a whisper, a soft wind carrying your words far away. This has the effect of the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=190\"><i>message</i></a> spell with a range of 500 feet, and it can target only a creature surrounded by air. If you start your message with the target's name, you and the target don't need to be able to see each other, nor do you need line of effect.</p><hr><p><b>Level (4th)</b> The range is 1 mile.</p><p><b>Level (14th)</b> The range is planetary plus the <a href=\"https://2e.aonprd.com/Planes.aspx?ID=4\">Plane of Air</a>.</p>",
+  "name": "Шёпот на ветру",
+  "html": "<p>Вы говорите шепотом и легкий ветер уносит ваши слова вдаль. Это действует как эффект заклинания <i>Сообщение</i> с дистанцией 500 футов и может выбирать целью только существо, окружённое воздухом. Если вы начинаете свое сообщение с имени цели, то вам и цели не обязательно видеть друг друга, и вам не нужна линия эффекта.</p><hr><p><strong>Уровень (4-й):</strong> Дистанция 1 миля.</p><p><strong>Уровень (14-й):</strong> Дистанция планетарная + План Воздуха.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -768,12 +741,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4209",
-  "source": "Rage of Elements pg. 24",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 24"
  },
  "feat-4269": {
-  "name": "Winter's Clutch",
-  "html": "<p>Gleaming flakes of chilling snow fall in a 10-foot burst within 60 feet. Each creature in the area takes 2d4 cold damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. The ground in the area is covered in a snow drift, which is <a href=\"https://2e.aonprd.com/Rules.aspx?ID=453\">difficult terrain</a>. Each square of the drift lasts until it melts, either naturally or until fire damage is dealt in that square.</p><hr><p><b>Level (+2)</b> The damage increases by 1d4.</p>",
+  "name": "Хватка зимы",
+  "html": "<p>Сверкающие хлопья ледяного снега падают 10-футовым взрывом в радиусе 60 футов. Каждое существо в этой области получает  с простым спасброском Рефлекса против вашего КС класса. Земля в этой области покрыта снежным налетом, который является <i>Сложной местностью</i>. Каждый квадрат снега остается пока не растает, либо естественным образом, либо пока в этом квадрате не будет нанесен урон огнем.</p><hr><p><strong>Уровень (+2):</strong> Урон увеличивается на 1d4.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -796,34 +768,31 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4269",
-  "source": "Rage of Elements pg. 32",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 32"
  },
  "feat-4187": {
-  "name": "Kinetic Activation",
-  "html": "<p>Rather than incantations and gestures, you can use your kinetic gate to directly unlock the potential of elementally empowered magic items. You can Activate magic items that require you to be able to Cast a Spell, provided you activate them to Cast a Spell with the same trait as one of your kinetic elements; for example, if you can channel fire, you could Activate a <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=640\">scroll</a> of <a href=\"https://2e.aonprd.com/Spells.aspx?ID=119\"><i>fireball</i></a>. For any effects of these items that use a spell attack roll or spell DC, you can substitute your impulse attack roll or class DC.</p><p>You can also prepare a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=748\">staff</a> that has at least one spell with an appropriate trait, using half your level rounded up to determine the number of charges you add. This doesn't allow you to cast spells without the trait of one of your kinetic elements, and you don't get the extra benefits prepared and spontaneous spellcasters do.</p>",
+  "name": "Кинетическая активация",
+  "html": "<p>Вместо волшебных слов и жестов вы можете использовать свои кинетические врата для прямого раскрытия потенциала магических предметов, наделенных стихийной силой. Вы можете Активировать магические предметы, требующие от вас быть способным <i>Сотворить заклинание</i>, при условии, что вы активируете их для \"Сотворения заклинания\" с тем же признаком, что и у одной из ваших кинетических стихий; например, если вы можете проводить огонь, то можете \"Активировать\" свиток <i>Огненного шара</i>. Для любых эффектов этих предметов, использующих бросок атаки заклинания или КС заклинаний, вы можете подменить их своим броском атаки импульса или КС класса.</p><p>Еще вы можете подготовить посох, имеющий хотя бы 1 заклинание с подходящим признаком, для определения количества добавляемых зарядов используя половину своего уровня, округленную вверх. Это не позволяет вам творить заклинания без признака одной из ваших кинетических стихий, и вы не получаете дополнительных преимуществ, которые получают готовящиеся и спонтанные заклинатели.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4187",
-  "source": "Rage of Elements pg. 21",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 21"
  },
  "feat-4188": {
-  "name": "Voice of the Elements",
-  "html": "<p>You can speak with the secret tones of elements you channel, finding words in the crackle of flame, the grinding of stone. Your kinetic aura grants you these three benefits while active. <ul><li>You can speak all the languages of your kinetic elements (<a href=\"https://2e.aonprd.com/Languages.aspx?ID=111\">Sussuran</a> for air, <a href=\"https://2e.aonprd.com/Languages.aspx?ID=109\">Petran</a> for earth, <a href=\"https://2e.aonprd.com/Languages.aspx?ID=110\">Pyric</a> for fire, <a href=\"https://2e.aonprd.com/Languages.aspx?ID=112\">Talican</a> for metal, <a href=\"https://2e.aonprd.com/Languages.aspx?ID=113\">Thalassic</a> for water, <a href=\"https://2e.aonprd.com/Languages.aspx?ID=108\">Muan</a> for wood).</li><li>You can communicate with <a href=\"https://2e.aonprd.com/Traits.aspx?ID=108\">mindless</a> <a href=\"https://2e.aonprd.com/Traits.aspx?ID=57\">elementals</a> on a basic level if they have a trait that matches one of your kinetic elements or are made of one of those elements. This allows you to use <a href=\"https://2e.aonprd.com/Skills.aspx?ID=6\">Diplomacy</a> to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=50\">Make an Impression</a> on them and to make very simple <a href=\"https://2e.aonprd.com/Actions.aspx?ID=51\">Requests</a>.</li><li>You gain a +2 circumstance bonus to Charisma-based skill checks you attempt against elementals of one of your kinetic elements.</li></ul></p>",
+  "name": "Голос стихий",
+  "html": "<p>Вы можете говорить с помощью тайных тонов стихий, которые проводите, находя слова в потрескивании пламени или скрежете камня. Пока ваша кинетическая аура активна, она дает вам эти 3 преимущества:</p><ul><li>Вы можете говорить на всех языках своих кинетических стихий (Суссуранский для воздуха, Петранский для земли, Пайрикский для огня, Таликанский для металла, Талассийский для воды, Муанский для дерева).</li><li>Вы можете общаться на базовом уровне с неразумными элементалями, если у них есть признак, соответствующий одной из ваших кинетических стихий, или они сделаны из одного из этих элементов. Это позволяет вам использовать Дипломатию, чтобы <i>Произвести впечатление</i> на них, и обращаться к ним с очень простыми <i>Просьбами</i>.</li><li>Вы получаете бонус обстоятельства +2 к проверкам на основе Харизмы, совершаемых вами против элементалей одной из ваших кинетических стихий.</li></ul>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4188",
-  "source": "Rage of Elements pg. 21",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 21"
  },
  "feat-4210": {
-  "name": "Air Shroud",
-  "html": "<p>Turbulent air suffuses your kinetic aura. This doesn't displace other matter but provides air for creatures in your kinetic aura that need air to breathe. Attacks with ranged weapons take a –1 circumstance penalty to their attack rolls if their paths pass through your kinetic aura. Air in your kinetic aura is <a href=\"https://2e.aonprd.com/Rules.aspx?ID=453\">difficult terrain</a> for flying creatures other than yourself.</p>",
+  "name": "Воздушная завеса",
+  "html": "<p>Турбулентный воздух наполняет вашу кинетическую ауру. Он не вытесняет другую материю, но обеспечивает воздухом существ в вашей кинетической ауре, которым нужен воздух для дыхания. Атаки с помощью дистанционного оружия получают штраф обстоятельства −1 к броскам атаки, если их траектории проходят через вашу кинетическую ауру. Воздух в вашей кинетической ауре является <i>Сложной местностью</i> для летающих существ, но не для вас самих.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -846,12 +815,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4210",
-  "source": "Rage of Elements pg. 24",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 24"
  },
  "feat-4296": {
-  "name": "Ambush Bladderwort",
-  "html": "<p>You plant the seed of a giant bladderwort in an unoccupied square of ground or water within 30 feet. It lasts for 10 minutes. Using this impulse again ends any previous one. If a creature enters its square, the seed erupts into a voluminous, translucent plant that seals tight around the triggering creature and fills with water. Unless the creature succeeds at a Reflex save against your class DC, it's <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=24\">immobilized</a> within the bladderwort and must hold its breath or begin <a href=\"https://2e.aonprd.com/Rules.aspx?ID=468\">drowning</a>. The <a href=\"https://2e.aonprd.com/Actions.aspx?ID=79\">Escape</a> DC is also your class DC. The plant has AC 10 and 50 Hit Points.</p><p>If a creature dies inside it, the plant shrinks down, converting itself and the remains into a watery fruit. A creature can eat this consumable to regain 1d8+4 HP, after which that creature is temporarily immune for 10 minutes. This fruit rots after 1 hour.</p><hr><p><b>Level (+4)</b> The bladderwort's HP increase by 25 and the fruit's healing increases by 1d8+4.</p>",
+  "name": "Засада пузырника",
+  "html": "<p>Вы сажаете семя гигантского пузырника в свободный квадрат земли или воды в радиусе 30 футов. Оно остается на 10 минут. Повторное использование этого импульса прекращает действие предыдущего. Если в его квадрат попадает существо, семя разрастается в объемное полупрозрачное растение, которое плотно смыкается вокруг спровоцировавшего существа и наполняется водой. Существо должно преуспеть в спасброске Рефлекса против вашего КС класса, иначе оно будет <i>Обездвижено</i> внутри пузырника и должно <i>Задерживать дыхание</i>, иначе начнет тонуть. <i>Вырваться</i> равен вашему КС класса. Растение имеет КБ 10 и 50 ОЗ.</p><p>Если существо умирает внутри него, растение сжимается, превращая себя и останки в водянистый плод. Существо может съесть его, чтобы восстановить  ОЗ, после чего оно временно иммунно на 10 минут. Плод сгнивает через 1 час.</p><hr><p><strong>Уровень (+4):</strong> ОЗ пузырника увеличиваются на 25, а исцеление фрукта на 1d8+4.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -882,12 +850,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4296",
-  "source": "Rage of Elements pg. 36",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 36"
  },
  "feat-4240": {
-  "name": "Blazing Wave",
-  "html": "<p>Flames flow out of you in a cascade, engulfing everyone in a 30-foot cone. Each creature in the area takes 4d6 fire damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. A creature that critically fails its save is knocked <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=31\">prone</a>.</p><hr><p><b>Level (+2)</b> The damage increases by 1d6.</p>",
+  "name": "Пылающая волна",
+  "html": "<p>Из вас каскадом вырывается поток пламени, охватывая всех в 30-футовом конусе. Каждое существо в области получает  с простым спасброском Рефлекса против вашего КС класса. При критическом провале существо падает <i>Ничком</i>.</p><hr><p><strong>Уровень (+2):</strong> Урон увеличивается на 1d6.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -910,12 +877,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4240",
-  "source": "Rage of Elements pg. 28",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 28"
  },
  "feat-7624": {
-  "name": "Born to the Trees",
-  "html": "<p>You adapt a creature to live among the trees, improving its ability to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2374\">climb</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2369\">balance</a>, and <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2298\">leap</a>. Target a willing creature within 30 feet. For 10 minutes, it gains a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2349\">climb Speed</a> equal to its Speed and a +1 circumstance bonus to <a href=\"https://2e.aonprd.com/Skills.aspx?ID=34\">Acrobatics</a> checks to Balance and Athletics checks to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2378\">Long Jump</a> and <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2377\">High Jump</a>. When it Leaps, it increases the distance it can Leap horizontally by 5 feet and vertically by 2 feet. If you use Born to the Trees again, any existing one ends.</p><hr><p><b>Level (6th)</b> You can target up to 5 willing creatures.</p>",
+  "name": "Рождённый для деревьев",
+  "html": "<p>Вы приспосабливаете существо к жизни среди деревьев, улучшая его способности к карабканью, балансированию и прыжкам. Выберите согласное существо в радиусе 30 футов. На 10 минут оно получает Скорость карабканья, равную его наземной Скорости и бонус обстоятельства +1 к проверкам Акробатики для <i>Балансировать</i> и проверкам Атлетики для <i>Прыжок в длину</i> и <i>Прыжок в высоту</i>. Когда он \"Прыгает\", расстояние на которое он может прыгнуть горизонтально, увеличивается на 5 футов, а по вертикали на 2 фута. Если вы снова используете \"Рожденный для деревьев\", любое существующий эффект заканчивается.</p><p><i>Эффект: Рождённый для деревьев</i></p><hr><p><strong>Уровень (6-й):</strong> Вы можете нацелиться на 5 согласных существ.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -942,16 +908,15 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=7624",
-  "source": "Pathfinder #202: Severed at the Root pg. 73",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Pathfinder #202: Severed at the Root pg. 73"
  },
  "feat-4225": {
-  "name": "Calcifying Sand",
-  "html": "<p>Your flesh gives way as you're struck, becoming coarse sand that can magically turn your enemy to stone. You gain resistance equal to your level to physical damage from the triggering attack. The attacking creature must attempt a Fortitude save against your class DC. Regardless of the result, that creature can't trigger Calcifying Sand again for 1 hour.</p><p><b>Success</b> The creature is unaffected.</p><p><b>Failure</b> The creature is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=35\">slowed 1</a> until the end of its next turn.</p><p><b>Critical Failure</b> The creature is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=30\">petrified</a> until the end of its next turn.</p>",
+  "name": "Затвердевающий песок",
+  "html": "<p>При ударе ваша плоть рассыпается, превращаясь в крупный песок, способный магическим образом превратить противника в камень. Вы получаете сопротивление физическому урону от спровоцировавшей атаки, равное вашему уровню. Атакующее существо должно совершить спасбросок Стойкости против вашего КС класса. Независимо от результата, это существо не может снова спровоцировать \"Затвердевающий песок\" в течение 1 часа.</p><hr><p><strong>Успех:</strong> Существо невредимо.</p><p><strong>Провал:</strong> Существо становится <i>Замедленным 1</i> до конца своего следующего хода.</p><p><strong>Критический провал:</strong> Существо <i>Каменеет</i> до конца своего следующего хода.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "A creature damages you with an attack using an unarmed attack or a non-reach melee weapon."
+   "Триггер": "Существо наносит вам урон безоружной атакой или оружием ближнего боя без досягаемости"
   },
   "traits": [
    {
@@ -976,12 +941,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4225",
-  "source": "Rage of Elements pg. 26",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 26"
  },
  "feat-4189": {
-  "name": "Command Elemental",
-  "html": "<p>You grasp the animating force within an elemental creature and bend it to your will. Choose a trait matching one of your kinetic elements and target an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=57\">elemental</a> creature within 30 feet that has the chosen trait. The elemental becomes <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=6\">controlled</a> by you if its level is equal to or lower than your level — 3, or <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=35\">slowed 1</a> for as long as you Sustain the effect if its level is equal to your level — 2 or higher. It can attempt a Will saving throw against your class DC to resist being controlled by you or to end the slowed effect. If the target is already under someone else's command, it can't be slowed by this ability, and the controlling creature also rolls a saving throw, with the elemental using the better result.</p><p><b>Critical Success</b> The target is unaffected and is temporarily immune for 24 hours.</p><p><b>Success</b> The target is unaffected.</p><p><b>Failure</b> The elemental creature is controlled or slowed as long as you Sustain the impulse, up to 1 minute. This effect ends if you or an ally attacks the elemental.</p><p><b>Critical Failure</b> As failure, but you can Sustain the impulse up to 1 hour.</p>",
+  "name": "Повелевать элементалем",
+  "html": "<p>Вы постигаете оживляющую силу в стихийном существе и подчиняете его своей воле. Выберите признак, соответствующий одной из ваших кинетических стихий, и выберите целью элементальное существо в 30 футах, имеющее этот признак. Элементаль становится <i>Под вашим контролем</i>, если его уровень меньше или равен вашему уровню — 3, или <i>Замедлен 1</i> пока вы <i>Поддерживаете</i> этот эффект, если его уровень больше или равен вашему уровню — 2. Оно может совершить спасбросок Воли против вашего КС класса, чтобы сопротивляться вашему контролю или прекратить действие эффекта замедления. Если цель уже находится под чьим-то управлением, она не может быть замедлена этой способностью, и управляющее им существо тоже совершает спасбросок, а элементаль использует лучший результат.</p><hr><p><strong>Критический успех:</strong> Цель невредима и временно иммунна на 24 часа.</p><p><strong>Успех:</strong> Цель невредима.</p><p><strong>Провал:</strong> Стихийное существо <i>Под контролем</i> или <i>Замедлено 1</i> пока вы <i>Поддерживаете</i> этот импульс вплоть до 1 минуты. Эффект заканчивается если вы или союзник атакуете этого элементаля.</p><p><strong>Критический провал:</strong> Как провал, но вы можете <i>Поддерживать</i> этот импульс вплоть до 1 часа.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -996,12 +960,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4189",
-  "source": "Rage of Elements pg. 21",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 21"
  },
  "feat-4226": {
-  "name": "Igneogenesis",
-  "html": "<p>You can create a permanent stone object, either sculpting stone pulled directly from your kinetic gate or manipulating earth and stone around you. It must fit within one 5-foot cube that's adjacent to you and on solid ground, and you can make the object large enough to occupy the square. If you create the object underneath you or another willing creature, you cause the target to rise on top of the object; you can't create it under an unwilling creature. This impulse has an unlimited duration, but if you use Igneogenesis again, the object returns to its original location or form. You can spend 1 hour to use Igneogenesis as an <a href=\"https://2e.aonprd.com/Skills.aspx?ID=23\">exploration</a> activity; in this case, the object is permanent and non-magical.</p><p>The object can't include any intricate parts or moving pieces. You can attempt a <a href=\"https://2e.aonprd.com/Skills.aspx?ID=4\">Crafting</a> skill check as part of using this impulse to add details to your creation, such as a symbol, short message, or pattern (with the DC determined by the GM).</p><hr><p><b>Level (+3)</b> You can add an additional 5-foot cube to the object. Each cube must be contiguous.</p>",
+  "name": "Игнеогенез",
+  "html": "<p>Вы можете создать постоянный каменный объект, либо изваяв камень непосредственно из своих кинетических врат, либо манипулируя землей и камнем вокруг вас. Он должен помещаться в одном 5-футовом кубе, который находится рядом с вами и на твердой земле, и вы можете сделать объект достаточно большим, чтобы он занял весь квадрат. Если вы создаете объект под собой или под другим согласным существом, то оно поднимается над объектом; вы не можете создать его под несогласным существом. Этот импульс имеет неограниченную продолжительность, но если вы снова используете Игнеогенез, объект возвращается в исходное положение или форму. Вы можете потратить 1 час на использование Игнеогенеза в качестве активности исследования; в этом случае объект будет постоянным и немагическим.</p><p>В объекте не может быть никаких замысловатых деталей или движущихся частей. При использовании этого импульса вы можете совершить проверку навыка Ремесла, чтобы добавить к своему творению детали, например, символ, короткое сообщение или узор (КС определяется Мастером).</p><hr><p><strong>Уровень (+3):</strong> Вы можете добавить к объекту дополнительный 5-футовый куб. Все кубы должны быть смежными.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -1024,12 +987,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4226",
-  "source": "Rage of Elements pg. 26",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 26"
  },
  "feat-4297": {
-  "name": "Lava Leap",
-  "html": "<p>You wreath yourself in molten stone and hurtle toward your enemy. <a href=\"https://2e.aonprd.com/Actions.aspx?ID=81\">Leap</a> up to your Speed. At the end of your Leap, a wave of lava crashes onto all creatures in a 10-foot emanation. Each creature in the area takes 1d6 bludgeoning damage and 2d6 fire damage, with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC.</p><p>The cooling remains of the lava form a temporary protective shell around you, granting you a +2 circumstance bonus to AC until the start of your next turn.</p><hr><p><b>Level (+3)</b> Each type of damage increases by 1d6.</p>",
+  "name": "Лавовый прыжок",
+  "html": "<p>Вы окутываете себя расплавленным камнем и устремляетесь на врага. <i>Прыгните</i> вплоть до своей Скорости. В конце \"Прыжка\" волна лавы обрушивается на всех существ в 10-футовой эманации. Каждое существо в этой области получает  с простым спасброском Рефлекса против вашего КС класса.</p><p>Остывающие остатки лавы образуют вокруг вас временную защитную оболочку, дающую вам бонус обстоятельства +2 к КБ до начала вашего следующего хода.</p><hr><p><strong>Уровень (+3):</strong> Каждый тип урона увеличивается на 1d6.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -1060,12 +1022,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4297",
-  "source": "Rage of Elements pg. 36",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 36"
  },
  "feat-4211": {
-  "name": "Lightning Dash",
-  "html": "<p>For an instant, you transform yourself into a being of pure lightning and fly forward, shocking anyone in your way. You propel yourself forward in a 30-foot line. You can move through creatures during this movement, and this movement doesn't trigger reactions that are triggered by movement. Each creature you move through takes 2d12 electricity damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. You return to your normal form in the final square of the line. If you're in the air, you fall unless you have a fly Speed.</p><hr><p><b>Level (+3)</b> The length of the line increases by 5 feet, and the damage increases by 1d12.</p>",
+  "name": "Молниеносный рывок",
+  "html": "<p>На мгновение, вы превращаетесь в сущность из чистой молнии и летите вперед, поражая всех на своем пути. Вы проноситесь вперед по 30-футовой линии. Во время этого передвижения вы можете двигаться сквозь существ, и оно не провоцирует реакции срабатывающие на передвижение. Каждое существо, через которое вы движетесь, получает  с простым спасброском Рефлекса против вашего КС класса. Вы возвращаетесь в свою обычную форму в последнем квадрате линии. Если вы находитесь в воздухе, то <i>Падаете</i>, если только у вас нет Скорости полета.</p><hr><p><strong>Уровень (+3):</strong> Длина линии увеличивается на 5 футов, а урон увеличивается на 1d12.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -1100,12 +1061,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4211",
-  "source": "Rage of Elements pg. 24",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 24"
  },
  "feat-4298": {
-  "name": "Living Bonfire",
-  "html": "<p>Roots and branches of living wood writhe in elemental fire at your command, forming a bonfire fearsome enough to scare off predators in the night. You conjure a bonfire in an unoccupied 10-foot-square space within 30 feet. The bonfire burns for 10 hours, providing all the benefits of a normal campfire. If you use this impulse again, any previous one ends.</p><p>When you make a wood ranged <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2125\"><i>Elemental Blast</i></a>, you can have it come from the bonfire instead of you, flinging burning logs. This blast deals an additional 1d6 fire damage. Each time you do this, the size of the bonfire is reduced by one 5-foot square. If all the squares are removed, the impulse ends.</p><hr><p><b>Level (+5)</b> The fire damage increases by 1d6.</p>",
+  "name": "Живой костёр",
+  "html": "<p>По вашему приказу, корни и ветви живого дерева извиваются в стихийном огне, образуя костёр, достаточно пугающий, чтобы отпугнуть хищников в ночи. Вы создаёте в радиусе 30 футов костёр в свободном 10-футовом квадрате. Костёр горит 10 часов, обеспечивая все преимущества обычного костра. Если вы снова используете этот импульс, то действие предыдущего заканчивается.</p><p>Когда вы наносите древесный <i>Удар стихии</i> дальнего боя, то можете сделать так, чтобы он исходил не от вас, а от костра, разбрасывая горящие поленья. Этот удар наносит дополнительные . Каждый раз, когда вы так делаете, размер костра уменьшается на один 5-футовый квадрат. Если все квадраты кончаются, импульс заканчивается.</p><hr><p><strong>Уровень (+5):</strong> Урон огнём увеличивается на 1d6.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -1132,12 +1092,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4298",
-  "source": "Rage of Elements pg. 36",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 36"
  },
  "feat-4255": {
-  "name": "Magnetic Field",
-  "html": "<p>A magnetic field surrounds you. Choose a polarity when you take this action. You can switch the polarity as a free action at the start of each of your turns while you remain in this stance.</p><p><b>Attract</b> A creature that is wearing metal armor, has the metal trait, or is made of metal treats squares in your kinetic aura as <a href=\"https://2e.aonprd.com/Rules.aspx?ID=453\">difficult terrain</a> when moving away from you. You pull unattended metal objects of light Bulk or less in your kinetic aura to you. They gather in your space and move with you.</p><p><b>Repel</b> A creature that is wearing metal armor, has the metal trait, or is made of metal treats squares in your kinetic aura as difficult terrain when moving closer to you. You push unattended metal objects of light Bulk or less in your kinetic aura away. They stop moving once they're outside your aura.</p>",
+  "name": "Магнитное поле",
+  "html": "<p>Вас окружает магнитное поле. При использовании этого действия выберите полярность. Вы можете поменять полярность свободным действием в начале каждого своего хода, пока остаётесь в этой стойке.</p><p><strong>Притягивание:</strong> Существо, одетое в металлический доспех, имеющее признак металл или сделанное из металла, при движении от вас считает квадраты в вашей кинетической ауре <i>Сложной местностью</i>. В своей кинетической ауре вы притягиваете к себе ничейные металлические предметы лёгкой Массы или меньше. Они собираются в вашем пространстве и двигаются вместе с вами.</p><p><strong>Отталкивание:</strong> Существо, одетое в металлический доспех, имеющее признак металл или сделанное из металла, при приближении к вам считает квадраты в вашей кинетической ауре <i>Сложной местностью</i>. В своей кинетической ауре вы отталкиваете от себя ничейные металлические предметы лёгкой Массы или меньше. Они перестают двигаться, как только оказываются за пределами вашей ауры.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -1160,12 +1119,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4255",
-  "source": "Rage of Elements pg. 30",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 30"
  },
  "feat-4256": {
-  "name": "Plate in Treasure",
-  "html": "<p>Precious metal flows from your fingers to plate an object. This has the effects of a <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1366\"><i>clad in metal</i></a> spell with a rank equal to half your level rounded up. While you're wearing or holding an item of light Bulk or greater that's Plated in Treasure, any metal created by one of your impulses is plated with the metal. If you use Plate in Treasure again, any previous one ends.</p>",
+  "name": "Покрыть сокровищем",
+  "html": "<p>Драгоценный металл стекает с ваших пальцев и покрывает предмет. Это имеет эффект заклинания <i>Покрытие металлом</i> с рангом, равным половине вашего уровня, округлённой вверх. Пока вы носите надетым или держите в руках предмет легкой Массы или более, который <em>\"Покрыт сокровищем\"</em>, то любой металл, созданный одним из ваших импульсов, покрывается этим металлом. Если вы снова используете <em>\"Покрыть сокровищем\"</em>, то действие предыдущего заканчивается.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -1184,12 +1142,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4256",
-  "source": "Rage of Elements pg. 30",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 30"
  },
  "feat-4299": {
-  "name": "Rain of Rust",
-  "html": "<p>You conjure a red raincloud in a 10-foot burst within 60 feet, which pours rust-colored rain directly below it. Any creature in the rain with the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=505\">metal</a> trait, that is made of metal, or is wearing metal armor is covered in corrosive build-up. Any such creature is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=3\">clumsy 1</a> as long as it remains in the area. If such a creature is in the rain at the start of its turn, it takes 3d6 damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Fortitude save against your class DC, plus 1d6 <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent damage</a> if it fails. Damage from this impulse ignores Hardness. The cloud lasts 1 minute but ends if you use the impulse again.</p><hr><p><b>Level (+2)</b> The initial damage increases by 1d6.</p>",
+  "name": "Ржавый дождь",
+  "html": "<p>Вы вызываете красное дождевое облако в 10-футовом взрыве в радиусе 60 футов, из которого льётся дождь цвета ржавчины. Любое существо под дождём, имеющее признак металл, сделанное из металла или облаченное в металлические доспехи, покрывается коррозийным налетом. Любое такое существо становится <i>Неуклюжим 1</i> пока находится в этой области. Если такое существо находится под дождём в начале своего хода, оно получает  с простым спасброском Стойкости против вашего КС класса, плюс 1d6 продолжительного урона при провале. Урон от этого импульса игнорирует Твёрдость. Облако существует 1 минуту, но исчезает, если вы применяете этот импульс снова.</p><hr><p><strong>Уровень (+2):</strong> Начальный урон увеличивается на 1d6.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -1216,12 +1173,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4299",
-  "source": "Rage of Elements pg. 36",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 36"
  },
  "feat-4285": {
-  "name": "Ravel of Thorns",
-  "html": "<p>Thorny vines grow in geometric patterns on surfaces in your kinetic aura. A creature that starts its turn in the thorns takes a –10-foot circumstance penalty to its Speeds until it leaves the area. The thorns are <a href=\"https://2e.aonprd.com/Rules.aspx?ID=454\">hazardous terrain</a>. A creature takes 2 piercing damage each time it moves into one of these squares. If any square the thorns grow on is water or soil, double the hazardous terrain damage for all thorns. If you move, the thorns disappear; new thorns grow at the end of your turn.</p><hr><p><b>Level (+4)</b> The damage increases by 1.</p>",
+  "name": "Терновая путаница",
+  "html": "<p>Колючие лозы вырастают в виде геометрических узоров на поверхностях в вашей кинетической ауре. Существо, которое начинает свой ход в колючках, получает штраф обстоятельства −10 футов к своим Скоростям, пока не покинет область. Терновые лозы являются <i>Опасной местностью</i>. Существо получает  каждый раз, когда передвигается в один из этих квадратов. Если хотя бы в одном из квадратов, на котором растут колючки, есть вода или почва, то урон опасной местности всех шипов удваивается. Если вы двигаетесь, колючки исчезают; новые колючки вырастают в конце вашего хода.</p><hr><p><strong>Уровень (+4):</strong> Урон увеличивается на 1.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -1248,12 +1204,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4285",
-  "source": "Rage of Elements pg. 34",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 34"
  },
  "feat-4270": {
-  "name": "Return to the Sea",
-  "html": "<p>You adapt a creature to living and moving in water. Target a willing creature within 30 feet. For 10 minutes, it gains the effects of a <a href=\"https://2e.aonprd.com/Spells.aspx?ID=113\"><i>feet to fins</i></a> spell, can breathe water, and gets a +1 status bonus to AC and saves against any creature with the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=207\">amphibious</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=168\">aquatic</a>, or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=165\">water</a> trait. In addition, its attacks ignore the effects water normally has on bludgeoning and slashing attacks. If you use Return to the Sea again, any existing one ends.</p><hr><p><b>Level (6th)</b> You can target up to 5 willing creatures.</p>",
+  "name": "Возвращение в море",
+  "html": "<p>Вы приспосабливаете существо к жизни и передвижению в воде. Выберите целью согласное существо в радиусе 30 футов. На 10 минут оно получает эффект заклинания <i>Ноги-ласты</i>, может дышать водой и получает бонус состояния +1 к КБ и спасброскам против любого существа с признаком земноводный, водный или вода. Кроме того, его атаки игнорируют эффекты, которые вода обычно оказывает на дробящие и рубящие атаки. Если вы снова используете \"Возвращение к морю\", то действие предыдущего заканчивается.</p><hr><p><strong>Уровень (6-й):</strong> Вы можете выбирать целями вплоть до 5 согласных существ.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -1276,23 +1231,21 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4270",
-  "source": "Rage of Elements pg. 32",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 32"
  },
  "feat-4190": {
-  "name": "Safe Elements",
-  "html": "<p>Elements are wild and dangerous, but you've found ways to reduce their risk. When you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2124\">Channel Elements</a> or use a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=152\">stance</a> <a href=\"https://2e.aonprd.com/Traits.aspx?ID=502\">impulse</a> that affects your kinetic aura, you can designate a number of creatures up to your Constitution modifier (minimum 1 creature). Choose whether they are immune to the benefits of your kinetic aura or immune to its damage and drawbacks. You don't have to be able to see a creature to designate it, nor does it need to be in your kinetic aura, but you can't designate a creature that's <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=41\">unnoticed</a> by you.</p><p>In addition, you gain the Pacifying Infusion action.</p><p><b>Pacifying Infusion</b> <span class=\"action-icon\">1</span> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=503\">infusion</a>) If your next action is an impulse, it gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=188\">nonlethal</a> trait. If it has an area, you can exclude creatures you've designated with Safe Elements from its effects.</p>",
+  "name": "Безопасные стихии",
+  "html": "<p>Стихии дики и опасны, но вы нашли способ уменьшить риск их использования. Когда вы Проводите стихии (Channel Elements) или используете стойку импульса, влияющую на вашу кинетическую ауру, вы можете указать количество существ, равное вплоть до вашего модификатора Телосложения (минимум 1 существо). Выберите будут ли они иммунны к преимуществам вашей кинетической ауры или иммунны к её урону и недостаткам. Для обозначения существа его не обязательно видеть, и оно не обязано находится в вашей кинетической ауре, но вы не можете обозначить незамеченное вами существо.</p><p>Еще вы получаете действие <i>Умиротворяющее нагнетание</i>.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4190",
-  "source": "Rage of Elements pg. 22",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 22"
  },
  "feat-4241": {
-  "name": "Thermal Nimbus",
-  "html": "<p>You direct waves of warmth into or out of your kinetic gate to drastically shift the temperature around you. Choose cold or fire. You and allies in your kinetic aura gain resistance equal to your level to damage of that type. Any creature that starts its turn in your kinetic aura or moves into your aura during its turn takes damage equal to half your level of the chosen type. Elemental resistance from a gate junction is cumulative with resistance from Thermal Nimbus.</p>",
+  "name": "Термальный нимб",
+  "html": "<p>Вы направляете волны тепла в свои кинетические врата или из них, чтобы резко изменить температуру вокруг себя. Выберите холод или огонь. Вы и союзники в вашей кинетической ауре получаете сопротивление урону этого типа, равное вашему уровню. Любое существо, начинающее свой ход в вашей кинетической ауре или входящее в вашу ауру во время своего хода, получает . Сопротивление стихиям от сопряжения врат суммируется с сопротивлением от <em>\"Термального нимба\"</em>.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -1315,12 +1268,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4241",
-  "source": "Rage of Elements pg. 28",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 28"
  },
  "feat-4286": {
-  "name": "Tumbling Lumber",
-  "html": "<p>A slew of logs eject from the <a href=\"https://2e.aonprd.com/Planes.aspx?ID=25\">Plane of Wood</a> and slam into your enemies. They roll in a 10-foot-wide, 30-foot-long line. Non-magical <a href=\"https://2e.aonprd.com/Rules.aspx?ID=453\">difficult terrain</a> on any ground the logs roll over is smashed flat; greater difficult terrain remains. Each creature in the area takes 2d8 bludgeoning damage and might be moved by the logs, depending on its Reflex save against your class DC.</p><p><b>Critical Success</b> The creature is unaffected.</p><p><b>Success</b> The creature takes half damage.</p><p><b>Failure</b> The creature takes full damage and is <a href=\"https://2e.aonprd.com/Rules.aspx?ID=451\">pushed</a> out of the line in the most direct path available.</p><p><b>Critical Failure</b> The creature takes double damage and is knocked <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=31\">prone</a>.</p><hr><p><b>Level (+3)</b> The damage increases by 1d8.</p>",
+  "name": "Катящиеся бревна",
+  "html": "<p>Из Плана Дерева вылетает множество бревен, которые врезаются в противников. Они катятся по 30-футовой линии с 10-футовой шириной. Катящиеся бревна разравнивают немагическую <i>Сложную местность</i> на любой земле, по которой катятся; особо сложная местность остается. Каждое существо в этой области получает  и может быть передвинуто бревнами, в зависимости от спасброска Рефлекса против вашего КС класса.</p><hr><p><strong>Критический успех:</strong> Существо невредимо.</p><p><strong>Успех:</strong> Существо получает половину урона.</p><p><strong>Провал:</strong> Существо получает полный урон и выталкивается с линии по самому прямому из доступных путей.</p><p><strong>Критический провал:</strong> Существо получает двойной урон и сбито <i>Ничком</i>.</p><hr><p><strong>Уровень (+3):</strong> Урон увеличивается на 1d8.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -1339,12 +1291,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4286",
-  "source": "Rage of Elements pg. 34",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 34"
  },
  "feat-4300": {
-  "name": "Whirling Grindstone",
-  "html": "<p>A whirling grindstone made of flint appears in an unoccupied square within 30 feet. The grindstone shreds flesh and shoots sparks. Attempt an impulse attack roll against the AC of a creature adjacent to the grindstone. On a hit, the creature takes 2d6 slashing damage and 1d6 fire damage (or double damage on a critical hit). The grindstone lasts until the end of your next turn, and you can Sustain the impulse up to 1 minute. On subsequent turns, the first time you Sustain the impulse that turn, you can roll the grindstone up to 20 feet and can repeat the attack.</p><p>A creature within reach of the grindstone can Interact with it to sharpen a metal weapon. This grants a +2 circumstance bonus to the next damage roll made with that weapon within 1 minute.</p><hr><p><b>Level (+5)</b> The grindstone's damage increases by 1d6 slashing and 1d6 fire, and the bonus to weapons increases by 1.</p>",
+  "name": "Вращающийся точильный камень",
+  "html": "<p>В свободном квадрате в радиусе 30 футов появляется вращающийся точильный камень из кремня. Этот точильный камень кромсает плоть и высекает искры. Совершите бросок атаки импульса против КБ существа, находящегося рядом с точильным камнем. При попадании существо получает  (или двойной урон при критическом попадании). Точильный камень остается до конца вашего следующего хода и вы можете <i>Поддерживать</i> этот импульс вплоть до 1 минуты. В последующие ходы, когда вы \"Поддерживаете\" этот импульс первый раз в ход, можете перекатить точильный камень на расстояние вплоть до 20 футов и повторить атаку.</p><p>Существо находящееся в досягаемости точильного камня может <i>Взаимодействовать</i> с ним, чтобы заточить металлическое оружие. Это дает бонус обстоятельства +2 к следующему броску урона, наносимому этим оружием в течение 1 минуты.</p><hr><p><strong>Уровень (+5):</strong> Урон точильного камня увеличивается на 1d6 рубящего и 1d6 урона огнем, а бонус к оружию увеличивается на 1.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -1375,12 +1326,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4300",
-  "source": "Rage of Elements pg. 36",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 36"
  },
  "feat-4271": {
-  "name": "Winter Sleet",
-  "html": "<p>Bone-chilling, swirling sleet surrounds you, cruel as deepest winter. Surfaces in your kinetic aura are coated in slippery ice. A creature that moves on the ice immediately falls unless it succeeds at an Acrobatics check or Reflex save against your impulse DC – 2. A creature that Steps or Crawls doesn’t have to attempt a check or save. You’re immune to this effect.</p><p>If a creature on the ice is critically hit by one of your water <a href=\"https://2e.aonprd.com/Traits.aspx?ID=502\">impulses</a> or critically fails at a save against one, that creature is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=35\">slowed 1</a> until the end of its next turn.</p>",
+  "name": "Зимняя наледь",
+  "html": "<p>Вас окружает пробирающий до костей, кружащийся снег, жестокий, как самая холодная зима. Поверхности в вашей кинетической ауре покрываются скользким льдом. Существо, движущееся по этому льду, мгновенно падает, если только не совершает успешную проверку Акробатики или спасбросок Рефлекса против вашего КС импульсов−2. Существу, которое делает <i>Шаг</i> или <i>Ползёт</i>, не нужно совершать эту проверку или спасбросок. Вы иммунны к этому эффекту.</p><p>Если существо на льду критически поражено одним из ваших водных импульсов или критически проваливает спасбросок против него, то это существо <i>Замедлено 1</i> до конца своего следующего хода.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -1407,12 +1357,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4271",
-  "source": "Rage of Elements pg. 32",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 32"
  },
  "feat-4301": {
-  "name": "Ash Strider",
-  "html": "<p>You discorporate into a cloud of whirling ash and Stride. If you have a fly Speed, you can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=94\">Fly</a> instead. This movement doesn't trigger reactions, you can move through occupied spaces and tiny cracks, and you ignore any <a href=\"https://2e.aonprd.com/Rules.aspx?ID=453\">difficult terrain</a> and greater difficult terrain that wouldn't impede smoke. The first creature you pass through during this movement takes 3d6 fire damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. Ash lingers around you after your movement is complete, granting you <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=4\">concealment</a> until the start of your next turn.</p><hr><p><b>Level (+2)</b> The damage increases by 1d6.</p>",
+  "name": "Пепельный странник",
+  "html": "<p>Вы превращаетесь в облако кружащегося пепла и <i>Перемещаетесь</i>. Если у вас есть Скорость полёта, вы вместо этого можете <i>Лететь</i>. Это движение не провоцирует реакций, вы можете передвигаться через занятые пространства и крошечные щели, а также игнорировать любую <i>Сложную и особо сложную местность</i>, которая не мешают дыму. Первое существо, через которое вы пройдете во время этого передвижения, получает  с простым спасброском Рефлекса против вашего КС класса. После завершения вашего передвижения, вокруг вас остается пепел, давая вам <i>Сокрытие</i> до начала вашего следующего хода.</p><hr><p><strong>Уровень (+2):</strong> Урон увеличивается на 1d6.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -1447,12 +1396,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4301",
-  "source": "Rage of Elements pg. 36",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 36"
  },
  "feat-4212": {
-  "name": "Clear as Air",
-  "html": "<p>Compact layers of air diffract and bend light around your body, making you appear as clear as the sky on a perfect day. You become <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=26\">invisible</a> until the end of your next turn. You can Sustain the impulse. If you use a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=300\">hostile action</a>, the impulse ends after that action is completed. If you activate your kinetic aura, the impulse conceals its elements, though any special effects of your aura might give away your location.</p><p>This impulse weakens if you use it too frequently. Using it again within 10 minutes makes you <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=4\">concealed</a> instead of invisible.</p><hr><p><b>Level (10th)</b> The impulse doesn't end if you take a hostile action, but if you're invisible, you become concealed instead of invisible until the start of your next turn.</p><p><b>Level (16th)</b> Taking a hostile action has no effect on the impulse.</p>",
+  "name": "Прозрачный как воздух",
+  "html": "<p>Плотные слои воздуха рассеивают и преломляют свет вокруг вашего тела, благодаря чему вы кажетесь таким же прозрачным, как небо в погожий день. Вы становитесь <i>Невидимы</i> до конца своего следующего хода. Вы можете <i>Поддерживать</i> этот импульс. Если вы используете враждебное действие, то данный импульс заканчивается после завершения этого действия. Если вы активируете свою кинетическую ауру, импульс скрывает её стихии, однако любые особые эффекты вашей ауры могут выдать ваше местоположение.</p><p>Этот импульс ослабевает, если использовать его слишком часто. Если вы используете его снова в течение 10 минут, то становитесь <i>Скрыты</i>, а не невидимы.</p><hr><p><strong>Уровень (10-й):</strong> Импульс не заканчивается если вы совершаете враждебное действие, но если вы <i>Невидимы</i>, то становитесь <i>Скрыты</i>, а не невидимы до начала своего следующего хода.</p><p><strong>Уровень (16-й):</strong> Совершение враждебного действия не влияет на этот импульс.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -1479,16 +1427,15 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4212",
-  "source": "Rage of Elements pg. 24",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 24"
  },
  "feat-4257": {
-  "name": "Consume Power",
-  "html": "<p>You absorb energy and hold it in your kinetic gate. You gain resistance equal to your level to the triggering damage—choose one eligible type of resistance. If this reaction prevents any damage, you gain a status bonus equal to half your level to the damage roll of the next metal impulse you use before the end of your next turn.</p>",
+  "name": "Поглощение мощи",
+  "html": "<p>Вы поглощаете энергию и удерживаете её в своих кинетических вратах. Вы получаете против спровоцировавшего урона сопротивление, равное своему уровню — выберите один подходящий тип сопротивления. Если эта реакция предотвращает любой урон, то вы получаете бонус состояния, равный половине вашего уровня, к броску урона следующего металлического импульса, который вы используете до конца своего следующего хода.</p><p><i>Эффект: Поглощение мощи</i></p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You would take acid, electricity, fire, or sonic damage."
+   "Триггер": "Вы получите урон звуком, кислотой, огнем или электричеством"
   },
   "traits": [
    {
@@ -1505,16 +1452,15 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4257",
-  "source": "Rage of Elements pg. 30",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 30"
  },
  "feat-4191": {
-  "name": "Counter Element",
-  "html": "<p>Your absolute dedication to a single element lets you attempt to gain control over it, even when the element is in service to another entity. You attempt to <a href=\"https://2e.aonprd.com/Rules.aspx?ID=371\">counteract</a> the effect, using your kineticist class DC – 10 as your counteract check modifier and half this impulse's level rounded up as the counteract rank. If you counteract the effect, you protect only yourself unless you got a critical success on your counteract check.</p><hr><p><b>Level (12th)</b> If you successfully counteract the effect, you can have it target or affect a different creature within 30 feet of you. If you got a critical success on the counteract check, you can choose the effect's targets or entire area.</p>",
-  "prereqText": "exactly one kinetic element",
-  "prereqHtml": "exactly one kinetic element",
+  "name": "Противодействие стихии",
+  "html": "<p>Ваша абсолютная преданность одной стихии позволяет пытаться получить над ней контроль, даже если эта стихия во служении у другой сущности. Вы пытаетесь <i>Противодействовать</i> эффекту, используя в качестве модификатора противодействия свой КС класса кинетика — 10, а в качестве ранга противодействия половину уровня этого импульса, округленную вверх. При критическом успехе проверки противодействия вы полностью нейтрализуете эффект, а при успехе защищаете только себя.</p><hr><p><strong>Уровень (12-й):</strong> Если вы успешно противодействуете эффекту, то можете заставить его выбрать целью или воздействовать на другое существо в 30 футах от вас. При критическом успехе проверки противодействия вы можете выбрать цели эффекта или целую область.</p>",
+  "prereqText": "Только одна стихия кинетика",
+  "prereqHtml": "",
   "fields": {
-   "Trigger": "You're targeted by or in the area of an effect that has the trait matching your kinetic element and originates from an enemy or hazard."
+   "Триггер": "Вы являетесь целью эффекта или находитесь в области эффекта, имеющего признак, совпадающий с вашей кинетической стихией, и исходящего от врага или опасности"
   },
   "traits": [
    {
@@ -1523,12 +1469,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4191",
-  "source": "Rage of Elements pg. 22",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 22"
  },
  "feat-4242": {
-  "name": "Crawling Fire",
-  "html": "<p>You mimic the motions of a beast of your devising, and it becomes real, with a flaming pelt and searing claws. It is Small and appears in an unoccupied space within 30 feet. You can sense from the crawling fire's space as well as your own, using your senses. When you use a fire <a href=\"https://2e.aonprd.com/Traits.aspx?ID=502\">impulse</a>, you can have it originate from the crawling fire instead of you (with the exception of impulses that affect your kinetic aura).</p><p>The creation lasts until the end of your next turn, but you can Sustain it up to 1 minute. Each time you Sustain it, you can have the crawling fire Stride up to 40 feet. The crawling fire can be attacked. It uses your statistics for defenses but is immune to fire. Any damage that would be dealt to the crawling fire is dealt to you instead, though you take damage only once from any ability that includes both you and the creation in the area of effect. If you use Crawling Fire again, any previous one ends.</p><hr><p><b>Level (8th)</b> The fire can be Small or Medium.</p><p><b>Level (10th)</b> The fire can be Small, Medium, or Large.</p><p><b>Level (14th)</b> The fire can be Small, Medium, Large, or Huge.</p>",
+  "name": "Ползущий огонь",
+  "html": "<p>Вы имитируете движения придуманного вами чудовища, и оно становится реальным, с пылающей шкурой и обжигающими когтями. Оно маленькое и появляется в свободном пространстве в радиусе 30 футов. Вы можете ощущать из пространства ползущего огня так же, как и из своего собственного, используя свои чувства. Когда вы используете огненный импульс, то можете сделать так, чтобы он исходил не от вас, а от ползущего огня (за исключением импульсов воздействующих на вашу кинетическую ауру).</p><p>Создание остается до конца вашего следующего хода, но вы можете <i>Поддерживать</i> его вплоть до 1 минуты. Каждый раз, когда вы \"Поддерживаете\" его, ползущий огонь может <i>Переместиться</i> на расстояние вплоть до 40 футов. Ползущий огонь может быть атакован. Он использует ваши показатели для защиты, но иммунен к огню. Любой урон, который будет нанесен ползущему огню, наносится вам, но если в эффект по области попадаете вы оба, то получаете урон только один раз. Если вы снова используете \"Ползущий огонь\", то предыдущий заканчивается.</p><hr><p><strong>Уровень (8-й):</strong> Огонь может быть Маленьким или Средним.</p><p><strong>Уровень (10-й):</strong> Огонь может быть Маленьким, Средним или Большим.</p><p><strong>Уровень (14-й):</strong> Огонь может быть Маленьким, Средним, Большим или Огромным.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -1551,12 +1496,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4242",
-  "source": "Rage of Elements pg. 28",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 28"
  },
  "feat-4287": {
-  "name": "Dash of Herbs",
-  "html": "<p>A small cloud of medicinal herbs heal a creature. The type of herbs depends on which malady you decide to treat: <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=5\">confused</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=46\">disease</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=126\">poison</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=34\">sickened</a>, or injuries. Target one living creature within 30 feet, who regains 2d8+4 HP and can attempt a new save against one malady of the chosen kind. If you chose injuries, instead increase the healing dice to d10s. The creature becomes temporarily immune to Dash of Herbs for 10 minutes.</p><p>Alternatively, you can add the herbs to a dish of food being prepared for up to six people. Creatures who partake in the meal gain the benefits. The herbs' healing effects wear off if not eaten within an hour, though their flavor remains.</p><hr><p><b>Level (+2)</b> The healing increases by 1d8.</p>",
+  "name": "Щепотка трав",
+  "html": "<p>Небольшое облако лекарственных трав исцеляет существо. Тип трав зависит от того, какое недомогание вы решили лечить: <i>Замешательство</i>, болезнь, яд, <i>Тошноту</i> или раны. Выберите целью 1 живое существо в радиусе 30 футов, которое восстанавливает  и может попытаться совершить новый спасбросок против одного недомогания выбранного вида. Если вы выбрали раны, то вместо этого увеличьте исцеляющие кости до d10. Существо становится временно иммунно к <em>\"Щепотке трав\"</em> на 10 минут.</p><p>Помимо этого, можно добавить травы в блюдо, приготовленное для вплоть до 6 человек. Существа, принимающие участие в трапезе, получают эти преимущества. Целебные эффекты трав исчезают, если их не съесть в течение часа, но их вкус остаётся.</p><hr><p><strong>Уровень (+2):</strong> Исцеление увеличивается на 1d8.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -1587,12 +1531,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4287",
-  "source": "Rage of Elements pg. 34",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 34"
  },
  "feat-4302": {
-  "name": "Desert Wind",
-  "html": "<p>A vortex of sand and dust surrounds you. Each creature inside your kinetic aura (including you) is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=4\">concealed</a> from any creature outside your kinetic aura, and creatures outside the aura are concealed from creatures inside the aura other than you. Your air impulses carry sands that cut at great speed. When you use a damaging air <a href=\"https://2e.aonprd.com/Traits.aspx?ID=502\">impulse</a> that affects at least one creature in your kinetic aura, that impulse deals 1 additional slashing damage, or 2 if the impulse has a single target.</p><hr><p><b>Level (+2)</b> The extra damage increases by 1, or 2 if the impulse has a single target.</p>",
+  "name": "Пустынный ветер",
+  "html": "<p>Вас окружает вихрь песка и пыли. Каждое существо в вашей кинетической ауре (включая вас) <i>Скрыто</i> от любого существа вне вашей кинетической ауры, а существа вне ауры скрыты от существ внутри ауры, кроме вас. Ваши воздушные импульсы переносят песок, который режет с огромной скоростью.</p><p>Когда вы используете наносящий урон воздушный импульс, влияющий хотя бы на 1 существо в вашей кинетической ауре, этот импульс наносит дополнительный 1 рубящий урон или 2, если у импульса только одна цель.</p><hr><p><strong>Уровень (+2):</strong> Дополнительный урон увеличивается на 1, или на 2 если у импульса одна цель.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -1623,12 +1566,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4302",
-  "source": "Rage of Elements pg. 36",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 36"
  },
  "feat-4272": {
-  "name": "Driving Rain",
-  "html": "<p>Heavy drops of rain batter down, hitting like sling stones and impeding vision. Each creature in a 15-foot burst within 120 feet takes 3d8 bludgeoning damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. Until the start of your next turn, all creatures are <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=4\">concealed</a> while in the area, and all creatures outside the area are concealed to creatures within it.</p><hr><p><b>Level (+2)</b> The damage increases by 1d8.</p>",
+  "name": "Проливной дождь",
+  "html": "<p>Тяжелые капли дождя бьют, словно камни из пращи, и мешают зрению. Каждое существо в 15-футовом взрыве в радиусе 120 футов получает  с простым спасброском Рефлекса против вашего КС класса. До начала вашего следующего хода все существа <i>Скрыты</i> находясь в этой области, а все существа вне области скрыты для существ, находящихся в ней.</p><hr><p><strong>Уровень (+2):</strong> Урон увеличивается на 1d8.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -1651,12 +1593,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4272",
-  "source": "Rage of Elements pg. 32",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 32"
  },
  "feat-4303": {
-  "name": "Elemental Artillery",
-  "html": "<p>Spinning wood and metal together, you create a rugged wooden ballista. The ballista is Medium and appears in an unoccupied space within 30 feet. It immediately shoots a bolt with a jagged tip of elemental metal. Make an impulse attack roll against the AC of a target within 120 feet. The target takes 3d12 piercing damage on a hit (or double damage on a critical hit).</p><p>The ballista can be shot again, but it must first be reloaded with two Interact actions. The ballista lasts until the end of your next turn, and you can Sustain the impulse. Each time you Sustain it, you can roll the ballista up to 20 feet, shoot it if it's loaded, or contribute 1 action toward reloading it.</p><hr><p><b>Level (+3)</b> The damage increases by 1d12.</p>",
+  "name": "Стихийная баллиста",
+  "html": "<p>Сворачивая вместе дерево и металл, вы создаете прочную деревянную баллисту. Баллиста имеет Средний размер и появляется в свободном пространстве в радиусе 30 футов. Она сразу выстреливает болт с зазубренным наконечником из стихийного металла. Совершите бросок атаки импульса по КБ цели в радиусе 120 футов. При попадании цель получает  (или двойной урон при критическом попадании).</p><p>Из баллисты можно выстрелить снова, но сначала её нужно перезарядить 2 действиями <i>Взаимодействовать</i>. Баллиста остается до конца вашего следующего хода, и вы можете <i>Поддерживать</i> этот импульс. Каждый раз, когда вы \"Поддерживаете\" его, вы можете перекатить баллисту на расстояние вплоть до 20 футов, выстрелить из нее, если она заряжена, либо поспособствовать её перезарядке на 1 действие.</p><hr><p><strong>Уровень (+3):</strong> Урон увеличивается на 1d12.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -1687,14 +1628,13 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4303",
-  "source": "Rage of Elements pg. 36",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 36"
  },
  "feat-4192": {
-  "name": "Fearsome Familiar",
-  "html": "<p>Your familiar trades places with an elemental from its elemental plane. Summon a common creature that has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=57\">elemental</a> trait and a level no greater than your level – 4. This creature gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=706\">summoned</a> trait. This creature appears in the same space as your familiar, which disappears for the duration of this impulse. You can Sustain this impulse up to 1 minute. When the impulse ends, the familiar appears in the space the summoned elemental occupied. A familiar can endure this process only so often—if you use this impulse on your familiar more than once per day, it dies as soon as it returns the second time.</p>",
-  "prereqText": "a familiar",
-  "prereqHtml": "a familiar",
+  "name": "Устрашающий фамильяр",
+  "html": "<p>Ваш фамильяр меняется местами с элементалем из своего плана стихии. Призовите обычное существо, имеющее признак элементаля и уровень не больше вашего уровня — 4. Это существо имеет признак призванное и появляется в том же пространстве, что и ваш фамильяр, который пропадает на время действия этого импульса. Элементаль может появиться в недостижимом для него пространстве — например, элементаль, не умеющий летать, заменяющий собой летающего фамильяра. Однако это не дает ему никаких умений, которых у него не было, так что элементаль без Скорости полета все равно будет падать, а элементаль, который не может дышать водой, начнет тонуть — и так далее. Вы можете <i>Поддерживать</i> этот импульс вплоть до 1 минуты. Когда этот импульс заканчивается, фамильяр появляется в том же пространстве, которое занимал призванный элементаль с теми же особенностями и ограничениями, что и при появлении элементаля. Фамильяр может выдержать этот процесс не очень часто — если вы используете этот импульс на своего фамильяра более 1 раза в день, он умирает как только возвращается во второй раз.</p>",
+  "prereqText": "Фамильяр",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
@@ -1707,12 +1647,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4192",
-  "source": "Rage of Elements pg. 22",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 22"
  },
  "feat-4213": {
-  "name": "Flinging Updraft",
-  "html": "<p>A speeding wind heeds your call, picking someone up and depositing them nearby. Choose a creature within 60 feet of you. The target jumps in any direction, up to a maximum of 30 feet. If the target doesn't land on a space of solid ground within 30 feet of where it started, it falls unless it has a fly Speed but doesn't take any damage from the fall. You choose the distance and direction of the jump.</p><p>If you target an unwilling creature, it attempts a Reflex save against your class DC with the following results.</p><p><b>Success</b> The creature is unaffected.</p><p><b>Failure</b> You make the creature jump up to half the maximum distance.</p><p><b>Critical Failure</b> You make the creature jump up to the maximum distance.</p><hr><p><b>Level (+2)</b> The maximum distance increases by 15 feet.</p>",
+  "name": "Отбрасывающий восходящий поток",
+  "html": "<p>Ускоряющийся ветер откликается на ваш зов, подхватывая кого-нибудь и бросая его поблизости. Выберите существо в радиусе 60 футов от вас. Цель прыгает в любом направлении, вплоть до максимальных 30 футов. Если цель не приземляется в пространство с твердой землей в 30 футах от начального места, то она падает, если только у нее нет Скорости полета, но не получает урона от падения. Вы сами выбираете расстояние и направление прыжка. Если вы выбираете целью несогласное существо, оно совершает спасбросок Рефлекса против вашего КС класса со следующими результатами.</p><hr><p><strong>Успех:</strong> Существо невредимо.</p><p><strong>Провал:</strong> Вы заставляете существо прыгнуть на расстояние вплоть до половины от максимального.</p><p><strong>Критический провал:</strong> Вы заставляете существо прыгнуть на расстояние вплоть до максимального.</p><hr><p><strong>Уровень (+2):</strong> Максимальное расстояние увеличивается на 15 футов.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -1731,12 +1670,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4213",
-  "source": "Rage of Elements pg. 24",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 24"
  },
  "feat-4304": {
-  "name": "Jagged Berms",
-  "html": "<p>You conjure up to six cube-shaped mounds of packed earth. Each appears in an unoccupied square within 120 feet, fills its square, and provides cover. A mound has AC 10, Hardness 10, and 20 HP, and is immune to critical hits and precision damage. If destroyed, a mound becomes <a href=\"https://2e.aonprd.com/Rules.aspx?ID=453\">difficult terrain</a>. The mounds last for an unlimited duration, but if you use the impulse again, any previous one ends.</p><p>Sharpened wooden stakes protrude from each mound into adjacent squares. They can project from any of its sides; you choose which sides for each mound. For each square of wooden stakes a creature enters, that creature takes 2d6 piercing damage. Destroying a mound also destroys its stakes.</p><hr><p><b>Level (+2)</b> The HP of each section of the wall increases by 10, and the piercing damage increases by 1d6.</p>",
+  "name": "Зубчатые насыпи",
+  "html": "<p>Вы создаете вплоть до 6 кубических насыпей утрамбованной земли. Каждая из них появляется в свободном квадрате в радиусе 120 футов, заполняет свой квадрат и служит <i>Укрытием</i>. Насыпь имеет КБ 10, Твёрдость 10, 20 ОЗ и иммунна к критическим попаданиям и точному урону. Если насыпь уничтожена, то становится <i>Сложной местностью</i>. Насыпи существуют неограниченное время, но если вы снова используете этот импульс, то действие предыдущего заканчивается.</p><p>Из каждой насыпи в соседние квадраты торчат заостренные деревянные колья. Они могут выступать с любой из сторон насыпи; вы выбираете стороны для каждой насыпи. За каждый квадрат с деревянными кольями, в который попадает существо, оно получает . Разрушение насыпи также уничтожает и её колья.</p><hr><p><strong>Уровень (+2):</strong> ОЗ каждого участка стены увеличивается на 10, а колющий урон увеличивается на 1d6.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -1767,12 +1705,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4304",
-  "source": "Rage of Elements pg. 37",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 37"
  },
  "feat-4305": {
-  "name": "Lightning Rod",
-  "html": "<p>You smash a metal rod into your foe and call lightning to it. Attempt a 2-action melee or ranged Elemental Blast using the metal element. On a hit, the target takes an additional 1d12 electricity damage and is skewered with a metal rod, which gives it a –1 circumstance penalty to AC and saves against electricity; the penalty is –2 if the creature also has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=505\">metal</a> trait, is made of metal, or is wearing metal armor. The creature can attempt to pull the rod free using an Interact action, but must succeed at a DC 10 Athletics check.</p><hr><p><b>Level (+6)</b> The electricity damage increases by 1d12.</p>",
+  "name": "Громоотвод",
+  "html": "<p>Вы вонзаете в противника металлический стержень и призываете в него молнию. Совершите <i>Удар стихии</i> ближнего боя за 2 действия с помощью стихии металла. При попадании цель получает дополнительно 1d12 урона электричеством и оказывается пронзенной металлическим стержнем, что дает ей штраф обстоятельства −1 к КБ и спасброскам от электричества; штраф равняется -2, если существо еще имеет признак металл, сделано из металла или одето в металлический доспех. Существо может попытаться вытащить стержень действием <i>Взаимодействия</i>, но должно преуспеть в проверке Атлетики с КС 10.</p><hr><p><strong>Уровень (+6):</strong> Урон электричеством увеличивается на 1d12.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -1799,12 +1736,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4305",
-  "source": "Rage of Elements pg. 37",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 37"
  },
  "feat-4306": {
-  "name": "Molten Wire",
-  "html": "<p>Spinning molten iron through a vortex of fire, you trap your foe in searing wires. Make an impulse attack roll against a creature within 15 feet. On a success, the target takes 2d6 slashing damage and is wrapped in molten wire for 1 minute. It is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=3\">clumsy 1</a> and takes 2d4 fire damage at the start of each of its turns, with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save. The wire's <a href=\"https://2e.aonprd.com/Actions.aspx?ID=79\">Escape</a> DC is your class DC. The wire has AC 10 and 75 HP. The impulse ends if the creature Escapes or the wire is destroyed.</p><hr><p><b>Level (+4)</b> The slashing damage increases by 1d6, the fire damage increases by 1d4, and the wire's HP increases by 25.</p>",
+  "name": "Расплавленная проволока",
+  "html": "<p>Вращая расплавленное железо в огненном вихре, вы опутываете противника обжигающей проволокой. Совершите Бросок атаки импульса по существу в радиусе 15 футов. При успехе цель получает  и на 1 минуту опутана расплавленной проволокой. Она <i>Неуклюжа 1</i> и в начале каждого своего хода получает  с простым спасброском Рефлекса. КС <i>Вырваться</i> равняется вашему КС класса. Проволока имеет КБ 10 и 75 ОЗ. Импульс заканчивается если существо \"Вырывается\" или проволока будет уничтожена.</p><hr><p><strong>Уровень (+4):</strong> Рубящий урон увеличивается на 1d6, урон огнём увеличивается на 1d4, а ОЗ проволоки — на 25.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -1835,12 +1771,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4306",
-  "source": "Rage of Elements pg. 37",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 37"
  },
  "feat-4307": {
-  "name": "Rising Hurricane",
-  "html": "<p>A hurricane lifts your enemies into the air before bringing them crashing down in a bloody rain. Your hurricane appears in a cylinder that's 40 feet tall, has a 30-foot diameter, and is within 120 feet. All creatures in the area take 2d6 bludgeoning damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Fortitude save against your class DC. Lift any creature that fails its save to any height you choose within the area, move it up to 5 feet in any direction, then drop it. It takes falling damage normally unless it has a fly Speed.</p><hr><p><b>Level (+3)</b> The rain damage increases by 1d6, and the cylinder's height increases by 5 feet.</p>",
+  "name": "Поднимающий ураган",
+  "html": "<p>Ураган поднимает ваших врагов в воздух, после чего обрушивает их кровавым дождем. Ваш ураган появляется в радиусе 120 футов, в виде цилиндра высотой 40 футов и диаметром 30 футов. Все существа в этой области получают  с простым спасброском Стойкости. Поднимите любое существо, провалившее спасбросок, на любую выбранную вами высоту в пределах области, при желании переместите его на 5 футов в любом направлении, а затем сбросьте. Оно получает обычный урон от <i>Падения</i>, если только не обладает Скоростью полёта.</p><hr><p><strong>Уровень (+3):</strong> Урон от дождя увеличивается на 1d6, а высота цилиндра увеличивается на 5 футов.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -1871,12 +1806,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4307",
-  "source": "Rage of Elements pg. 37",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 37"
  },
  "feat-4308": {
-  "name": "Roiling Mudslide",
-  "html": "<p>You form water and earth into a mudslide that smashes your opponents and coats them in mud. Each creature in a 30-foot cone takes 2d8 bludgeoning damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Fortitude save against your class DC. A creature that fails is also <a href=\"https://2e.aonprd.com/Rules.aspx?ID=451\">pushed</a> 5 feet (or 10 feet on a critical failure) and coated in mud until the end of its next turn. While coated in mud, the creature falls <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=31\">prone</a> at the end of its movement any time it ends a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=114\">move</a> action other than a Crawl or Step. The creature can attempt an <a href=\"https://2e.aonprd.com/Skills.aspx?ID=1\">Acrobatics</a> check or Reflex save against your class DC, avoiding the fall if it succeeds.</p><hr><p><b>Level (+4)</b> The damage increases by 1d8.</p>",
+  "name": "Бурлящий оползень",
+  "html": "<p>Вы собираете воду и землю в оползень, который врезается в ваших противников и покрывает их грязью. Каждое существо в 30-футовом конусе получает  с простым спасброском Стойкости против вашего КС класса. При провале существо еще отталкивается на 5 футов (или 10 футов при критическом провале) и покрыто грязью до конца своего следующего хода. Пока существо покрыто грязью, оно падает <i>Ничком</i> в конце своего передвижения всякий раз, когда завершает действие движения, не являющееся <i>Ползти</i> или <i>Шаг</i>. Существо может совершить проверку Акробатики или спасбросок Рефлекса против КС вашего класса, и в случае успеха избежать падения.</p><hr><p><strong>Уровень (+4):</strong> Урон увеличивается на 1d8.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -1903,12 +1837,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4308",
-  "source": "Rage of Elements pg. 37",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 37"
  },
  "feat-4227": {
-  "name": "Sand Snatcher",
-  "html": "<p>A figure of sand with grasping arms arises in an unoccupied square within 30 feet. You can choose to make it Small or Medium size, and it can flank. When the sand snatcher appears, you can have it attempt to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=35\">Grapple</a> one creature adjacent to it that's no more than one size larger than it. This Grapple uses your impulse attack roll instead of an <a href=\"https://2e.aonprd.com/Skills.aspx?ID=3\">Athletics</a> check and shares your multiple attack penalty. The sand snatcher lasts until the end of your next turn, and you can Sustain the impulse up to 1 minute. Each time you Sustain the impulse, you can have the sand snatcher either Grapple again or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=93\">Burrow</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=33\">Climb</a>, or Stride up to 20 feet. Attempts to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=79\">Escape</a> its grasp use your class DC.</p><hr><p><b>Level (10th)</b> You can also choose Large size.</p><p><b>Level (14th)</b> You can also choose Large or Huge size.</p>",
+  "name": "Песчаный похититель",
+  "html": "<p>В свободном квадрате в радиусе 30 футов возникает песчаная фигура с хватающими руками. Вы можете сделать её Маленького или Среднего размера, и она может брать в тиски. Когда песчаный похититель появляется, вы можете заставить его <i>Захватить</i> 1 существо рядом с ним, и которое не более чем на один размер больше него. Вместо проверки Атлетики, этот \"Захват\" использует бросок атаки импульса, и на него распространяется ваш штраф множественных атак. Песчаный похититель длится до конца вашего следующего хода, и вы можете <i>Поддерживать</i> этот импульс вплоть до 1 минуты. Каждый раз, когда вы \"Поддерживаете\" этот импульс, песчаный похититель может либо снова \"Захватить\", либо <i>Роет</i>, <i>Карабкается</i> или <i>Перемещается</i> на расстояние вплоть до 20 футов. При попытках <i>Вырваться</i> из его хватки используется ваш КС класса.</p><hr><p><strong>Уровень (10-й):</strong> Вы также можете выбрать Большой размер.</p><p><strong>Уровень (14-й):</strong> Вы также можете выбрать Большой или Огромный размер.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -1927,12 +1860,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4227",
-  "source": "Rage of Elements pg. 26",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 26"
  },
  "feat-4258": {
-  "name": "Scrap Barricade",
-  "html": "<p>Ragged pieces of metal weld together into a ramshackle structure. The barricade is up to 30 feet long, 15 feet high, and 1/2 inch thick. It must form within 120 feet in a straight line in an unbroken open space that doesn't pass through any creatures or objects, or the impulse fails. Each 10-foot-by-10-foot section of the wall has AC 10, Hardness 10, and 20 Hit Points, and it's immune to critical hits and precision damage. If any section is destroyed, the entire wall collapses, and each creature adjacent to the wall takes 2d8 slashing damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against  your class DC. The wall lasts until the end of your next turn, but you can Sustain it up to 1 minute.</p><hr><p><b>Level (+2)</b> The maximum length of the wall increases by 10 feet, the HP of each section increases by 10, and the damage when it's destroyed increases by 1d8.</p>",
+  "name": "Баррикада из металлолома",
+  "html": "<p>Потрепанные куски металла сплавляются в ветхую конструкцию в радиусе 120 футов от вас. Длина баррикады составляет вплоть до 30 футов, высота — 15 футов, а толщина — 1/2 дюйма. Она должна образовывать прямую линию на свободном пространстве, не проходя через каких-либо существ или объекты, иначе импульс проваливается. Каждый участок стены размером 10 на 10 футов имеет КБ 10, Твёрдость 10 и 20 ОЗ, иммунен к критическим попаданиям и точному урону. Если какой-либо участок уничтожен, вся стена рушится, и каждое существо рядом со стеной получает  с простым спасброском Рефлекса против вашего КС класса. Стена держится до конца вашего следующего хода, но вы можете <i>Поддерживать</i> её вплоть до 1 минуты.</p><hr><p><strong>Уровень (+2):</strong> Максимальная длина стены увеличивается на 10 футов, ОЗ каждого участка увеличивается на 10, а урон от уничтожения увеличивается на 1d8.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -1959,12 +1891,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4258",
-  "source": "Rage of Elements pg. 30",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 30"
  },
  "feat-4309": {
-  "name": "Steam Knight",
-  "html": "<p>You shape your kinetic aura into swirling armor of steam that scalds your enemies and propels you on super-heated jet streams. A creature can take damage from Steam Knight only once per round. Your steam armor has the following effects. <ul><li>You gain a +10-foot status bonus to your Speed.</li><li>When you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=81\">Leap</a>, you can jump up to your Speed. You don't immediately fall at the end of a jump, provided you Leap again with your next action. If you Leap over a creature and come within 10 feet, that creature takes 2d6 fire damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC.</li><li>At the start of each of your turns, you can emit steam as a free action. It deals 2d6 fire damage to each creature in your kinetic aura with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. A creature that fails is also <a href=\"https://2e.aonprd.com/Rules.aspx?ID=451\">pushed</a> 5 feet.</li></ul></p><hr><p><b>Level (+5)</b> The fire damage from a jump or blast of steam increases by 1d6.</p>",
+  "name": "Паровой рыцарь",
+  "html": "<p>Вы формируете свою кинетическую ауру в вихрящийся доспех из пара, который ошпаривает ваших врагов и двигает вас перегретыми струями. Существо может получить урон от <em>\"Парового рыцаря\"</em> только 1 раз в раунд. Ваш паровой доспех обладает следующими эффектами.</p><ul><li>Вы получаете бонус состояния +10 футов к своей Скорости.</li><li>Когда вы <i>Прыгаете</i>, то можете прыгнуть вплоть до своей Скорости. Вы не падаете сразу же в конце прыжка, при условии, что снова \"Прыгнете\" следующим действием. Если вы \"Прыгаете\" через существо и оказываетесь в радиусе 10 футах от него, то оно получает  с простым спасброском Рефлекса против вашего КС класса.</li><li>В начале каждого своего хода, вы можете выпустить пар свободным действием. Это наносит  всем существам в вашей кинетической ауре, с простым спасброском Рефлекса против вашего КС класса. При провале существо также отталкивается на 5 футов.</li></ul><hr><p><strong>Уровень (+5):</strong> Урон огнём от прыжка или удара паром увеличивается на 1d6.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -1995,12 +1926,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4309",
-  "source": "Rage of Elements pg. 37",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 37"
  },
  "feat-4273": {
-  "name": "Torrent in the Blood",
-  "html": "<p>A healing wave splashes across creatures in a 30-foot cone, its cleansing water driving afflictions from the body. Each creature in the area regains 3d8 Hit Points and can attempt a new save against one <a href=\"https://2e.aonprd.com/Traits.aspx?ID=126\">poison</a> or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=46\">disease</a> affliction affecting it; on a failed save, the condition doesn't worsen.</p><p>Each creature that benefited from this impulse becomes temporarily immune to Torrent in the Blood for 10 minutes.</p><hr><p><b>Level (+2)</b> The healing increases by 1d8.</p>",
+  "name": "Поток в крови",
+  "html": "<p>Исцеляющая волна расплескивается по существам в 30-футовом конусе, изгоняя из тела недуги очищающей водой. Каждое существо в области восстанавливает  и может совершить новый спасбросок против одного поразившего недуга яда или болезни; при провале спасброска состояние не ухудшается.</p><p>Каждое существо, получившее преимущества этого импульса, становится временно иммунно к \"Потоку в крови\" на 10 минут.</p><hr><p><strong>Уровень (+2):</strong> Исцеление увеличивается на 1d8.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -2035,12 +1965,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4273",
-  "source": "Rage of Elements pg. 32",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 32"
  },
  "feat-4310": {
-  "name": "Tree of Duality",
-  "html": "<p>An ephemeral tree bursts forth, floating on air in an unoccupied square of your choice within 60 feet. Blooming flowers and fungal growths shed pollen and spores, which a swirling gust of air spreads in a 10-foot emanation around it. The tree lasts until the end of your next turn, and you can Sustain it up to 1 minute. <ul><li><b>Cleansing Pollen</b> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=89\">healing</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=509\">vitality</a>) Each living ally that's in the area or enters it regains 3d4 HP and is then temporarily immune to regaining HP from Tree of Duality for 10 minutes.</li><li><b>Hallucinogenic Spores</b> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=106\">mental</a>) Enemies in the area are <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=7\">dazzled</a>. An enemy that leaves the area remains dazzled until the start of its next turn.</li></ul><details class=\"clarification\"><details-summary> Paizo Clarification</details-summary>For the Tree of Duality impulse, you don't choose just one effect—you get both each time you use the impulse. The different entries are separated with bullets so its effect on allies is clearly separated from its effect on enemies.</details></p><hr><p><b>Level (+2)</b> The healing increases by 1d4.</p>",
+  "name": "Древо двойственности",
+  "html": "<p>Эфемерное дерево распускается, паря в воздухе на свободном квадрате по вашему выбору в радиусе 60 футов. Распускающиеся цветы и грибковые наросты выбрасывают пыльцу и споры, которые вихревым порывом воздуха разносятся в 10-футовой эманации вокруг него. Дерево остается до конца вашего следующего хода, и вы можете <i>Поддерживать</i> его вплоть до 1 минуты. Вы получаете следующие эффекты:</p><ul><li><strong>Очищающая пыльца:</strong> (исцеление, жизненность) Каждый живой союзник в области или попадающий в нее, восстанавливает  ОЗ и затем временно иммунен к восстановлению ОЗ от \"Древа двойственности\" на 10 минут.</li><li><strong>Галлюциногенные споры:</strong> (ментальный) Враги в области <i>Ослеплены</i>. Враг покидающий область остается ослеплён до начала своего следующего хода.<hr><p><strong>Уровень (+2):</strong> Исцеление увеличивается на 1d4.</p></li></ul>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -2067,14 +1996,13 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4310",
-  "source": "Rage of Elements pg. 37",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 37"
  },
  "feat-4193": {
-  "name": "Two-Element Infusion",
-  "html": "<p>Slamming one element into another, you combine their strengths. If the next action you use is an <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2125\">Elemental Blast</a>, choose two of your kinetic elements instead of one. The blast gains the traits of both elements and uses the highest range and damage die among the two elements. Half the blast's damage is the damage type of one element, and the other half is the damage type of the other element. If the total damage is an odd number, you choose which element deals the higher damage. Determine the damage amounts before altering the amount due to halving, doubling, resistances, weaknesses, and other calculations. If either element can deal more than one type of damage, you can still choose which damage type to use. You gain any added effects of both elements, such as their critical blast junction effects.</p>",
-  "prereqText": "two or more kinetic elements",
-  "prereqHtml": "two or more kinetic elements",
+  "name": "Двухстихийное нагнетание",
+  "html": "<p>Вы объединяете сильные стороны стихий, сталкивая их друг с другом. Если ваше следующее действие — <i>Удар стихии</i>, выберите 2 из своих кинетических стихии, вместо одной. Этот удар получает признаки обеих стихий и использует наибольшую дистанцию и кость урона среди двух стихий. Половина урона от удара относится к типу урона одной стихии, а другая половина — к типу урона другой стихии. Если суммарный урон нечетный, то вы выбираете, какая стихия наносит больше урона. Определите количество урона, прежде чем изменять его из-за деления пополам, умножения вдвое, сопротивлений, слабостей и других расчетов. Если одна из стихий может наносить более одного типа урона, вы можете выбрать, какой тип урона использовать. Вы получаете все дополнительные эффекты обоих стихий, такие как эффект сопряжения критического удара.</p>",
+  "prereqText": "Две или более стихии кинетика",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
@@ -2083,16 +2011,15 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4193",
-  "source": "Rage of Elements pg. 22",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 22"
  },
  "feat-4243": {
-  "name": "Volcanic Escape",
-  "html": "<p>Lava reflexively explodes underneath you and the creature that hurt you. The triggering enemy takes 1d6 fire damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. You <a href=\"https://2e.aonprd.com/Actions.aspx?ID=81\">Leap</a> up to half your Speed in any direction; this movement doesn't trigger reactions.</p><hr><p><b>Level (+4)</b> The damage increases by 1d6.</p>",
+  "name": "Вулканическое бегство",
+  "html": "<p>Лава рефлекторно вырывается под вами и под навредившим вам существом. Спровоцировавший враг получает  с простым спасброском Рефлекса против вашего КС класса. Вы <i>Прыгаете</i> в любом направлении, на расстояние вплоть до половины своей Скорости; это движение не провоцирует реакции.</p><hr><p><strong>Уровень (+4):</strong> Урон увеличивается на 1d6.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "An enemy in your kinetic aura damages you."
+   "Триггер": "Враг в вашей кинетической ауре наносит вам урон"
   },
   "traits": [
    {
@@ -2113,12 +2040,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4243",
-  "source": "Rage of Elements pg. 28",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 28"
  },
  "feat-4228": {
-  "name": "Weight of Stone",
-  "html": "<p>A packed cloud of thundering boulders descends from the sky, beating down everyone in its path. The rain of stone falls in a cylinder 20 feet in diameter and 80 feet high, and the bottom must be within 120 feet of you. Each creature in the area takes 4d8 bludgeoning damage and might be pushed downward, depending on its Reflex save against your class DC.</p><p><b>Critical Success</b> The creature is unaffected.</p><p><b>Success</b> The creature takes half damage.</p><p><b>Failure</b> The creature takes full damage and is <a href=\"https://2e.aonprd.com/Rules.aspx?ID=451\">pushed</a> downward 40 feet without taking falling damage. If it reaches the bottom of the cylinder or the ground, the push ends. If the creature is pushed to the ground, it can't <a href=\"https://2e.aonprd.com/Actions.aspx?ID=94\">Fly</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=170\"><i>levitate</i></a>, or otherwise leave the ground for 1 round.</p><p><b>Critical Failure</b> As failure, but double damage and the distance the creature is pushed is 80 feet.</p><hr><p><b>Level (+2)</b> The damage increases by 1d8.</p>",
+  "name": "Тяжесть камня",
+  "html": "<p>С неба спускается туча грохочущих валунов, которые обрушиваются на всех, кто оказывается на их пути. Каменный дождь падает в форме цилиндра диаметром 20 футов и высотой 80 футов, основание которого должно находиться в радиусе 120 футов от вас. Каждое существо в этой области получает  и может быть протолкнуто вниз, в зависимости от спасброска Рефлекса против вашего КС класса.</p><hr><p><strong>Критический успех:</strong> Существо невредимо.</p><p><strong>Успех:</strong> Существо получает половину урона.</p><p><strong>Провал:</strong> Существо получает полный урон и проталкивается вниз на 40 футов без получения урона от падения. Если оно достигает низа цилиндра или земли, то проталкивание заканчивается. Если существо было опущено до земли, оно не может <i>Лететь</i>, <i>Левитировать</i> или как-то иначе покидать землю 1 раунд.</p><p><strong>Критический провал:</strong> Как провал, но двойной урон и существо проталкивается на 80 футов.</p><hr><p><strong>Уровень (+2):</strong> Урон увеличивается на 1d8.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -2141,12 +2067,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4228",
-  "source": "Rage of Elements pg. 26",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 26"
  },
  "feat-4288": {
-  "name": "Wooden Palisade",
-  "html": "<p>Planks of wood, embellished with carvings, spring forth to form a wall. The palisade is up to 30 feet long, 20 feet high, and 1 inch thick. It must form within 120 feet in a straight line in an unbroken open space that doesn't pass through any creatures or objects, or the impulse fails. When you create the wall, you can choose to create ledges on one side of the wall, 4 feet from the top, with ladders reaching to them from the bottom of the wall.</p><p>Each 10-foot-by-10-foot section of the wall has AC 10, Hardness 10, and 20 Hit Points, and is immune to critical hits and precision damage. The wall lasts until the end of your next turn, but you can Sustain it up to 1 minute.</p><hr><p><b>Level (+2)</b> The maximum length of the wall increases by 10 feet, and the HP of each section increase by 10.</p>",
+  "name": "Деревянный частокол",
+  "html": "<p>Деревянные брусья, украшенные резьбой, выскакивают вперед, образуют стену в радиусе 120 футов от вас. Частокол имеет длину вплоть до 30 футов, высоту 20 футов, толщину 1 дюйм. Он должен формироваться по прямой линии на свободном пространстве, не проходящем через существ или объекты, иначе импульс проваливается. При создании стены вы можете выбрать создание уступов с одной стороны стены, в 4 футах от верха, с лестницами, ведущими к ним от низа стены.</p><p>Каждый участок стены размером 10 на 10 футов имеет КБ 10, Твёрдость 10 и 20 ОЗ, а также иммунитет к критическим попаданиям и точному урону. Стена действует до конца вашего следующего хода, но вы можете <i>Поддерживать</i> её вплоть до 1 минуты.</p><hr><p><strong>Уровень (+2):</strong> Максимальная длина стены увеличивается на 10 футов, а ОЗ каждого участка увеличивается на 10.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -2173,12 +2098,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4288",
-  "source": "Rage of Elements pg. 34",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 34"
  },
  "feat-4274": {
-  "name": "Call the Hurricane",
-  "html": "<p>Massive waves spiral around you, with you as the eye of the hurricane. The waves appear in a 20-foot emanation, or a 30-foot emanation if you're in a body of water. Each creature in the area takes 6d8 bludgeoning damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. A creature that fails its save is battered by the waves and <a href=\"https://2e.aonprd.com/Rules.aspx?ID=451\">pushed</a> 10 feet (or 20 feet on a critical failure).</p><hr><p><b>Level (+2)</b> The damage increases by 1d8.</p>",
+  "name": "Призыв урагана",
+  "html": "<p>Вокруг вас, по спирали, закручиваются массивные волны и вы становитесь эпицентром урагана. Волны появляются в 20-футовой эманации, либо, если вы находитесь в водоеме, то 30-футовой эманации. Каждое существо в этой области получает  с простым спасброском Рефлекса против вашего КС класса. При провале существо сбивается волнами и отталкивается на 10 футов (или на 20 футов при критическом провале).</p><hr><p><strong>Уровень (+2):</strong> Урон увеличивается на 1d8.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -2201,12 +2125,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4274",
-  "source": "Rage of Elements pg. 32",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 32"
  },
  "feat-4259": {
-  "name": "Conductive Sphere",
-  "html": "<p>A floating metal ball forms in a space within 30 feet, flashing with electricity. It can't be targeted or damaged. Any of your allies adjacent to it gain resistance to electricity equal to your level and add the <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=303\"><i>shock</i></a> rune to all their Strikes with metal objects. The sphere lasts until the end of your next turn, but you can Sustain it up to 1 minute.</p><p>When you conjure the sphere and the first time you Sustain the impulse on subsequent rounds, you can either have it <a href=\"https://2e.aonprd.com/Actions.aspx?ID=94\">Fly</a> up to 20 feet or deal 1d12 electricity damage to an adjacent creature with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC.</p><hr><p><b>Level (+3)</b> The damage dealt by the sphere increases by 1d12.</p>",
+  "name": "Проводящая сфера",
+  "html": "<p>В пространстве в радиусе 30 футов образуется парящий металлический шар, вспыхивающий электричеством. В него нельзя целиться или наносить ему урон. Все ваши союзники, находящиеся рядом с ним, получают сопротивление электричеству, равное вашему уровню, и ко всем своим <i>Ударам</i> металлическими объектами добавляют <i>Шоковую руну</i>. Сфера действует до конца вашего следующего хода, но вы можете <i>Поддерживать</i> её вплоть до 1 минуты.</p><p>Когда вы создаете сферу и когда в первый раз \"Поддерживаете\" этот импульс в последующие раунды, вы можете либо заставить её <i>Лететь</i> вплоть до 20 футов, либо нанести  находящемуся рядом существу с простым спасброском Рефлекса против вашего КС класса.</p><p><i>Эффект: Проводящая сфера</i></p><hr><p><strong>Уровень (+3):</strong> Урон сферы увеличивается на 1d12.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -2233,12 +2156,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4259",
-  "source": "Rage of Elements pg. 31",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 31"
  },
  "feat-4214": {
-  "name": "Cyclonic Ascent",
-  "html": "<p>Whorls of wind surround your lower body, forming a cyclone that lifts you into the air. You gain a fly Speed equal to your land Speed or 30 feet, whichever is greater, for 10 minutes. Unlike with a normal fly Speed, you can move upward without treating it as difficult terrain. In addition, you can remain in the air at the end of your turn if you used an air <a href=\"https://2e.aonprd.com/Traits.aspx?ID=502\">impulse</a> during that turn, even if you didn't use a Fly action that turn.</p><hr><p><b>Level (14th)</b> You can target up to five additional creatures, each of which gains a fly Speed equal to its land Speed or 30 feet, whichever is greater. They don't gain the other benefits.</p>",
+  "name": "Подъем циклона",
+  "html": "<p>Вихри ветра окружают нижнюю часть вашего тела, образуя циклон, который поднимает вас в воздух. Вы на 10 минут получаете Скорость полёта, равную вашей наземной Скорости или 30 футам, в зависимости от того, что больше. В отличие от обычной Скорости полета, вы можете двигаться вверх, не считая это <i>Сложной местностью</i>. Кроме того, вы можете оставаться в воздухе в конце своего хода, если в этот ход использовали воздушный импульс, даже если в этот ход не использовали действие <i>Лететь</i>.</p><p><i>Эффект: Подъем циклона</i></p><hr><p><strong>Уровень (14-й):</strong> Вы можете выбрать целями вплоть до 5 дополнительных существ, каждое из которых получает Скорость полёта, равную своей наземной Скорости или 30 футам, в зависимости от того, что больше. Они не получают других преимуществ.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -2257,12 +2179,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4214",
-  "source": "Rage of Elements pg. 25",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 25"
  },
  "feat-4289": {
-  "name": "Drifting Pollen",
-  "html": "<p>A haze of pollen floats around you. A creature in your kinetic aura when you enter the stance, or who later enters the aura or ends its turn in the aura, attempts at a Fortitude save against your class DC. On a failure, it's <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=34\">sickened 1</a> (sickened 2 on a critical failure) and <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=7\">dazzled</a> until it's no longer sickened. A creature attempts this save no more than once per round and doesn't attempt a new save if already affected.</p>",
+  "name": "Парящая пыльца",
+  "html": "<p>Вокруг вас летает марево пыльцы. Существо, находящееся в вашей кинетической ауре, когда вы встаете в эту стойку, или то, которое позже попадет в ауру или закончит в ней свой ход, совершает спасбросок Стойкости против вашего КС класса. При провале оно получает <i>Тошноту 1</i> (<i>Тошноту 2</i> при критическом провале) и <i>Ослеплено</i>, пока сохраняется тошнота. Существо совершает этот спасбросок не более 1 раза в раунд и не совершает новый спасбросок, если оно уже было подвержено эффекту.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -2289,23 +2210,21 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4289",
-  "source": "Rage of Elements pg. 35",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 35"
  },
  "feat-4194": {
-  "name": "Elemental Overlap",
-  "html": "<p>Though you've dedicated yourself to one element, you learn to mix that element with another. Gain a <a href=\"https://2e.aonprd.com/Feats.aspx?Traits=501\">composite impulse feat</a>  that includes your kinetic element. You can use that impulse even though you can't channel all its elements. The feat's level must be lower than the level at which you selected Elemental Overlap.</p><p><b>Special</b> You can select this feat more than once, choosing a different impulse feat each time.</p>",
-  "prereqText": "exactly one kinetic element",
-  "prereqHtml": "exactly one kinetic element",
+  "name": "Стихийное наложение",
+  "html": "<p>Хотя вы посвятили себя одной стихии, вы учитесь смешивать эту стихию с другой. Возьмите способность составного импульса у которой есть ваша кинетическая стихия. Вы можете использовать этот импульс, даже если не можете проводить все его стихии. Уровень способности должен быть меньше вашего уровня, на котором вы взяли \"Стихийное наложение\".</p><hr><p><strong>Особенность:</strong> Вы можете выбрать эту способность более 1 раза, каждый раз выбирая другую импульсную способность.</p>",
+  "prereqText": "Только одна стихия кинетика",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4194",
-  "source": "Rage of Elements pg. 22",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 22"
  },
  "feat-4275": {
-  "name": "Impenetrable Fog",
-  "html": "<p>Fog condenses in a chaotic, swirling pattern, thick enough that it seems to push back against you. You call forth a fog bank in a 10-foot burst within 120 feet. All creatures in the fog are <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=4\">concealed</a>, and all creatures outside the fog become concealed to creatures within it. The fog is so magically dense it impedes movement, making the area <a href=\"https://2e.aonprd.com/Rules.aspx?ID=453\">difficult terrain</a>. The fog lasts until the end of your next turn, and you can Sustain the impulse up to 1 minute.</p><hr><p><b>Level (+3)</b> You can make the radius of the burst larger. Increase its maximum size by 5 feet.</p>",
+  "name": "Непроходимый туман",
+  "html": "<p>Туман сгущается в хаотичный, клубящийся узор, настолько густой, что кажется, будто он отталкивается от вас. Вы призываете туман в 10-футовом взрыве в радиусе 120 футов. Все существа в тумане <i>Скрыт</i>, а все существа вне тумана становятся скрыты для существ внутри него. Туман настолько магически густой, что затрудняет движение, делая местность <i>Сложной</i>. Туман длится до конца вашего следующего хода, и вы можете <i>Поддерживать</i> этот импульс вплоть до 1 минуты.</p><hr><p><strong>Уровень (+3):</strong> Вы можете увеличить радиус взрыва. Увеличьте максимальный размер на 5 футов.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -2332,12 +2251,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4275",
-  "source": "Rage of Elements pg. 33",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 33"
  },
  "feat-4244": {
-  "name": "Kindle Inner Flames",
-  "html": "<p>As a candle can light another, you awaken the latent potential to channel fire in other creatures. You shed faint, glowing embers, as do your allies while they're in your kinetic aura. Anyone shedding these embers gains a +1 status bonus to Reflex saves and <a href=\"https://2e.aonprd.com/Skills.aspx?ID=1\">Acrobatics</a> checks and can Step as a free action once per round. When an affected creature takes a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=114\">move</a> action, its Strikes deal an extra 2 fire damage until the end of its turn.</p><hr><p><b>Level (12th)</b> The status bonus to Reflex saves and Acrobatics checks is +2, and the Strikes gain the <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=295\"><i>flaming</i></a> rune instead of the extra 2 fire damage.</p>",
+  "name": "Разжечь внутреннее пламя",
+  "html": "<p><i>Стойка: Разжечь внутреннее пламя</i></p><p>Как свеча может зажечь другую, так и вы пробуждаете в других существах скрытый потенциал проводить огонь. Вы испускаете небольшие светящиеся угольки, как и ваши союзники, пока они находятся в вашей кинетической ауре. Испускающий эти угольки получает бонус состояния +1 к спасброскам Рефлекса и проверкам Акробатики, и 1 раз в раунд может <i>Шагнуть</i> свободным действием. Когда подверженное эффекту существо совершает действие движения, его <i>Удары</i> наносят дополнительные 2 урона огнём до конца его хода.</p><hr><p><strong>Уровень (12-й):</strong> Бонус состояния к спасброскам Рефлекса и проверкам Акробатики равен +2, а \"Удары\" получают не 2 дополнительного урона огнем, а руну <i>Огненная</i>.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -2360,12 +2278,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4244",
-  "source": "Rage of Elements pg. 29",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 29"
  },
  "feat-4195": {
-  "name": "Purify Element",
-  "html": "<p>You turn an element into its purest form. Choose one of your kinetic elements and target up to 1 cubic foot of that element within 30 feet. (One cubic foot of liquid is roughly 8 gallons.) You remove toxins and pollutants from the element as well as anything intruding into the element, such as plant roots in soil. This can't change the grade of a material, alter the form of a manufactured object, or change the structural integrity of the element. If the purification would remove an alchemical or magical pollutant (such as a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=126\">poison</a> or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=38\">curse</a>), Purify Element attempts to <a href=\"https://2e.aonprd.com/Rules.aspx?ID=371\">counteract</a> that impurity, using your class DC — 10 for the counteract check. If it fails to counteract a particular impurity, any further attempt you make to counteract that impurity with Purify Element fails as well.</p>",
+  "name": "Очищение стихии",
+  "html": "<p>Вы превращаете стихию в её чистейшую форму. Выберите 1 из своих кинетических стихий и выберите целью вплоть до 1 кубического фута этой стихии в радиусе 30 футов. Вы удаляете из стихии токсины и загрязняющие вещества, а также всё, что проникает в неё, например, корни растений в почве. Это не может изменить качество материала, форму изготовленного объекта или структурную целостность стихии. Если очищение будет удалять алхимический или магический загрязнитель (например, яд или проклятие), то <em>\"Очищение стихии\"</em> пытается <i>Противодействовать</i> этой примеси, используя в качестве модификатора противодействия ваш КС класса кинетика − 10. Если вам не удаётся противодействовать конкретной примеси, то все дальнейшие попытки противодействия этой примеси с помощью <em>\"Очищения стихии\"</em> тоже проваливаются.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -2380,12 +2297,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4195",
-  "source": "Rage of Elements pg. 22",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 22"
  },
  "feat-4260": {
-  "name": "Retch Rust",
-  "html": "<p>You exhale tendrils formed from flakes of rusted metal. All creatures in a 30-foot cone take 4d10 slashing damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Fortitude save against your class DC. A metal creature that fails its save also takes 2d4 <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent slashing damage</a>.</p><hr><p><b>Level (+2)</b> The cloud's slashing damage increases by 1d10 and the persistent damage increases by 1d4.</p>",
+  "name": "Отрыгивание ржавчины",
+  "html": "<p>Вы выдыхаете усики, образованные из чешуек ржавого металла. Все существа в 30-футовом конусе получают  с простым спасброском Стойкости против вашего КС класса. Металлическое существо провалившее спасбросок еще получает .</p><hr><p><strong>Уровень (+2):</strong> Рубящий урон конуса увеличивается на 1d10, а продолжительный урон увеличивается на 1d4.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -2408,12 +2324,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4260",
-  "source": "Rage of Elements pg. 31",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 31"
  },
  "feat-4290": {
-  "name": "Sanguivolent Roots",
-  "html": "<p>Blood-drinking vines grow from the ground in a 15-foot burst within 120 feet. Each living enemy in the area has its blood drained, taking 3d6 piercing damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Fortitude save against your class DC. Each time the vines drink blood, living creatures in the area who aren't your enemies regain HP equal to half the damage a single creature took; calculate this using the highest damage a single creature took. This is a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=89\">healing</a> <a href=\"https://2e.aonprd.com/Traits.aspx?ID=509\">vitality</a> effect. Your enemies with <a href=\"https://2e.aonprd.com/MonsterAbilities.aspx?ID=42\">void healing</a> in the area take vitality damage in the same amount as the healing. The vines last until the end of your next turn, and you can Sustain the impulse. The first time you Sustain the impulse on subsequent turns, you can repeat the effect.</p><hr><p><b>Level (+2)</b> The damage increases by 1d6.</p>",
+  "name": "Кровожадные корни",
+  "html": "<p>Из земли, в 15-футовом взрыве в радиусе 120 футов, вырастают кровососущие лозы. У каждого живого врага в этой области высасывается кровь, он получает  с простым спасброском Стойкости против вашего КС класса. Каждый раз, когда лозы пьют кровь, живые существа в области, не являющиеся вашими врагами, восстанавливают ОЗ, равные половине урона, полученного одним существом; рассчитывайте его, используя самый высокий урон, полученный одним существом. Это жизненный исцеляющий эффект. Ваши враги с <i>Исцелением пустотой</i> в этой области получают урон жизненностью в количестве, равном исцелению.</p><p>Лозы держатся до конца вашего следующего хода, и вы можете <i>Поддерживать</i> импульс. При первом \"Поддержании\" импульса в последующих ходах вы можете повторить эффект.</p><hr><p><strong>Уровень (+2):</strong> Урон увеличивается на 1d6.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -2440,12 +2355,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4290",
-  "source": "Rage of Elements pg. 35",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 35"
  },
  "feat-4245": {
-  "name": "Solar Detonation",
-  "html": "<p>Blinding flames explode in a swirling sphere! The detonation fills a 20-foot burst within 60 feet of you. Each creature in the area takes 6d6 fire damage, plus 2d6 vitality damage if it has void healing, and can become <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=7\">dazzled</a> or <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=1\">blinded</a> depending on the result of its Reflex save. The light from Solar Detonation is sunlight for creatures with a particular vulnerability to sunlight. Each creature that attempts a save becomes temporarily immune to being dazzled or blinded by Solar Detonation for 10 minutes, but not the impulse's other effects.</p><p><b>Critical Success</b> The creature is unaffected.</p><p><b>Success</b> The creature takes half damage and is dazzled until the start of your next turn.</p><p><b>Failure</b> The creature takes full damage and is blinded until the start of your next turn.</p><p><b>Critical Failure</b> The creature takes double damage and is blinded for 1 minute.</p><hr><p><b>Level (+2)</b> Increase the fire damage by 1d6 and the vitality damage by 1d6.</p>",
+  "name": "Солнечная детонация",
+  "html": "<p>Ослепительные огни взрываются в клубящейся сфере. Детонация заполняет 20-футовый взрыв в радиусе 60 футов от вас. Каждое существо в этой области получает  при наличии у него <i>Пустотного исцеления</i>, и может стать <i>Ослеплено</i> или <i>Слепым</i> в зависимости от результата спасброска Рефлекса. Свет от \"Солнечной детонации\" является солнечным светом для существ с особой уязвимостью к солнечному свету. Каждое существо, совершившее спасбросок, становится временно иммунно к ослеплению или слепоте \"Солнечной детонацией\" на 10 минут, но не к другим эффектам данного импульса.</p><hr><p><strong>Критический успех:</strong> Существо невредимо.</p><p><strong>Успех:</strong> Существо получает половину урона и <i>Ослеплено</i> до начала вашего следующего хода.</p><p><strong>Провал:</strong> Существо получает полный урон и <i>Слепнет</i> до начала вашего следующего хода.</p><p><strong>Критический провал:</strong> Существо получает двойной урон и <i>Слепнет</i> на 1 минуту.</p><hr><p><strong>Уровень (+2):</strong> Урон огнем и жизненности увеличиваются на 1d6.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -2476,12 +2390,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4245",
-  "source": "Rage of Elements pg. 29",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 29"
  },
  "feat-4229": {
-  "name": "Spike Skin",
-  "html": "<p>You touch a willing creature, causing its skin to harden and form spiky protrusions. The target gains resistance 4 to all physical damage (except <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=374\">adamantine</a>). Whenever a creature damages the target with an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=199\">unarmed</a> attack or non-<a href=\"https://2e.aonprd.com/Traits.aspx?ID=192\">reach</a> melee weapon, the attacking creature takes 2 piercing damage.</p><p>This impulse lasts for 10 minutes, but each time the target takes physical damage, the duration decreases by 1 minute. The target is temporarily immune to this impulse for 1 hour. If you use Spike Skin again, any previous one ends.</p><hr><p><b>Level (+2)</b> The resistance and damage each increase by 2.</p>",
+  "name": "Колючая кожа",
+  "html": "<p>Вы касаетесь согласного существа, заставляя его кожу затвердеть и образовать шипастые выступы. Цель получает сопротивление 4 всему физическому урону (кроме <i>Адамантина</i>).</p><p><i>Эффект: Колючая кожа</i></p><p>Каждый раз, когда существо наносит по цели урон безоружной атакой или не длинным оружием ближнего боя, атакующее существо получает .</p><p>Этот импульс длится 10 минут, но каждый раз, когда цель получает физический урон, его продолжительность уменьшается на 1 минуту. Цель временно иммунна к этому импульсу на 1 час. Если вы снова используете <em>\"Колючую кожу\"</em>, то предыдущая заканчивается.</p><hr><p><strong>Уровень (+2):</strong> Сопротивление и урон увеличиваются на 2.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -2500,12 +2413,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4229",
-  "source": "Rage of Elements pg. 27",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 27"
  },
  "feat-4215": {
-  "name": "Storm Spiral",
-  "html": "<p>Dark thunderclouds swirl in a miniature storm, crisscrossed with lightning bolts; a tremendous thunderclap fills the air. The storm appears in a 20-foot burst within 60 feet. Each creature in the area takes 3d12 electricity damage and 1d10 sonic damage, with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. A creature that fails its save is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=8\">deafened</a> until the end of its next turn (or for 1 minute on a critical failure). A creature wearing metal armor or made of metal takes a –1 circumstance penalty to its save.</p><hr><p><b>Level (+3)</b> The electricity damage increases by 1d12.</p>",
+  "name": "Штормовая спираль",
+  "html": "<p>Темные грозовые тучи клубятся в миниатюрном шторме, пронзаемом ударами молний; воздух наполняется мощным громовым раскатом. Шторм появляется в 20-футовом взрыве в радиусе 60 футов. Каждое существо в этой области получает , с простым спасброском Рефлекса против вашего КС класса. Существо, провалившее спасбросок, получает <i>Глухоту</i> до конца своего следующего хода (или на 1 минуту при критическом провале). Существо в металлических доспехах или сделанное из металла, получает штраф обстоятельства −1 к своим спасброскам.</p><hr><p><strong>Уровень (+3):</strong> Урон электричеством увеличивается на 1d12.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -2536,12 +2448,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4215",
-  "source": "Rage of Elements pg. 25",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 25"
  },
  "feat-4230": {
-  "name": "Swim Through Earth",
-  "html": "<p>The earth parts before you, letting you swim through it. You gain a burrow Speed equal to your land Speed and can immediately <a href=\"https://2e.aonprd.com/Actions.aspx?ID=93\">Burrow</a> once. You don't gain the ability to breathe while in the earth, so you must <a href=\"https://2e.aonprd.com/Rules.aspx?ID=468\">hold your breath</a>. The impulse ends at the end of your next turn, but you can Sustain it up to 1 minute. If you're inside the earth when the impulse ends, you immediately return to the surface directly above you, fall <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=31\">prone</a> when you reach the surface, and are <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=35\">slowed 1</a> until the end of your next turn.</p><hr><p><b>Level (14th)</b> You can burrow through rock and similar dense earthen matter, leaving no tunnels or signs of your passing.</p>",
+  "name": "Плыть сквозь землю",
+  "html": "<p>Земля расступается перед вами, позволяя вам плыть сквозь нее. Вы получаете Скорость рытья, равную вашей наземной Скорости, и сразу можете <i>Рыть</i> один раз. Вы не получаете возможности дышать под землей, поэтому должны <i>Задерживать дыхание</i>. Импульс заканчивается в конце вашего следующего хода, но вы можете <i>Поддерживать</i> его вплоть до 1 минуты. Если в момент окончания импульса вы находитесь в земле, то немедленно возвращаетесь на поверхность прямо над собой, падаете <i>Ничком</i> при достижении поверхности и <i>Замедлены 1</i> до конца своего следующего хода.</p><hr><p><strong>Уровень (14-й):</strong> Вы можете рыть через камень и подобную плотную земляную материю, не оставляя туннеля или признаков своего прохода.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -2560,23 +2471,21 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4230",
-  "source": "Rage of Elements pg. 27",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 27"
  },
  "feat-4196": {
-  "name": "Aura Shaping",
-  "html": "<p>You control the size of your kinetic aura. You can make your kinetic aura's emanation any size from a 5-foot emanation to a 20-foot emanation (you must choose a multiple of 5). You choose the size when you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2124\">Channel Elements</a> and can change it when you use a stance impulse that affects your kinetic aura. Increase the maximum size you can choose by 5 feet at 15th and 20th levels.</p>",
+  "name": "Формирование ауры",
+  "html": "<p>Вы контролируете размер своей кинетической ауры. Вы можете сделать эманацию своей кинетической ауры любого размера — от 5 футов до 20 футов (необходимо выбрать значение кратное 5). Вы выбираете размер при <i>Проведении стихий</i> и можете изменить его при использовании стойки импульса, влияющей на кинетическую ауру. На 15-м и 20-м уровнях увеличьте максимальный размер ауры на 5 футов.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4196",
-  "source": "Rage of Elements pg. 23",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 23"
  },
  "feat-4197": {
-  "name": "Chain Infusion",
-  "html": "<p>The elemental matter in your blast keeps reconstituting itself to travel onward, no matter how many bodies it collides with. If your next action is an <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2125\">Elemental Blast</a> and it hits, attempt a new ranged Elemental Blast from the target against a different creature that's within the blast's range, measuring from the creature you hit. You can keep chaining the blast in this way each time you hit. Your multiple attack penalty applies normally to any blasts in the chain after the first. You can make up to five blasts total, but you can't target the same creature more than once. Roll damage only once and apply it to each creature you hit. (If you start with a melee blast, you still add your Strength to only that blast, not the successive ranged blasts.)</p>",
+  "name": "Цепное нагнетание",
+  "html": "<p>Стихийная материя в вашем ударе продолжает восстанавливаться, чтобы двигаться дальше, независимо от того, с каким количеством тел она столкнулась. Если ваше следующее действие — <i>Удар стихии</i> и он попадёт, совершите новый <em>\"Удар стихии\"</em> дальнего боя от цели по другому существу, находящемуся в дистанции этого удара, отмеряя её от того существа, в которое вы попали. Вы можете продолжать повторять цепочку ударов при каждом попадании. Ваш штраф множественных атак применяется как обычно к любым ударам в цепочке после первого. Всего можно сделать вплоть до 5 ударов, но вы не можете целиться в одно и то же существо более 1 раза. Урон кидается только 1 раз и применяется к каждому существу по которому попали (если вы начинаете с удара ближнего боя, то прибавляете свою Силу только к этому удару, но не к последующим <em>\"Стихийным ударам\"</em> дальнего боя).</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -2587,17 +2496,16 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4197",
-  "source": "Rage of Elements pg. 23",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 23"
  },
  "feat-4198": {
-  "name": "Elemental Transformation",
-  "html": "<p>You open your kinetic gate, but rather than activating your kinetic aura, you instead become overwhelmed with transformative elemental energy. You're affected by an <a href=\"https://2e.aonprd.com/Spells.aspx?ID=98\"><i>elemental form</i></a> spell with the same trait as your kinetic element. You can heighten it to any spell rank up to half your level rounded up.</p>",
-  "prereqText": "exactly one kinetic element",
-  "prereqHtml": "exactly one kinetic element",
+  "name": "Стихийная трансформация",
+  "html": "<p>Вы открываете кинетические врата, но вместо активации своей кинетической ауры, вы переполняетесь трансформирующей энергией стихии. Вы подвергаетесь заклинанию <i>Форма элементаля</i> с тем же признаком, что и у вашей кинетической стихии. Вы можете усилить его до любого ранга заклинания, вплоть до половины вашего уровня, округленной вверх.</p>",
+  "prereqText": "Только одна стихия кинетика",
+  "prereqHtml": "",
   "fields": {
-   "Requirements": "Your kinetic gate is deactivated.",
-   "Frequency": "once per day"
+   "Частота": "Раз в день",
+   "Требования": "Ваши кинетические врата не активны"
   },
   "traits": [
    {
@@ -2610,12 +2518,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4198",
-  "source": "Rage of Elements pg. 23",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 23"
  },
  "feat-4246": {
-  "name": "Architect of Flame",
-  "html": "<p>Flames rise and shape to your will, forming a wall or dome of your design. You create a <a href=\"https://2e.aonprd.com/Spells.aspx?ID=362\"><i>wall of fire</i></a> within 120 feet. In addition to the normal choices, you can make the wall up to 10 feet long and 60 feet high. The wall lasts until the end of your next turn, but you can Sustain it up to 1 minute.</p><hr><p><b>Level (+3)</b> The damage increases by 1d6.</p>",
+  "name": "Зодчий пламени",
+  "html": "<p>Пламя поднимается и формируется по вашей воле, образуя стену или купол по вашему замыслу в радиусе 120 футов от вас. Вы создаете <i>Огненная стена</i>. В дополнение к обычным вариантам, вы можете сделать стену длиной вплоть до 10 футов и высотой 60 футов. Стена держится до конца вашего следующего хода, но вы можете <i>Поддерживать</i> её вплоть до 1 минуты.</p><hr><p><strong>Уровень (+3):</strong> Урон увеличивается на 1d6.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -2642,12 +2549,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4246",
-  "source": "Rage of Elements pg. 29",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 29"
  },
  "feat-8977": {
-  "name": "Burning Demand",
-  "html": "<p>You create a faintly glowing sigil (shedding normal light in a 5-foot radius) on the target’s body, after which you command the target to approach you, run away (as if it had the <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=74\">fleeing</a> condition), release what it’s holding, drop <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=88\">prone</a>, or stand in place. The target then attempts a Fortitude save against your class DC.</p><p><b>Critical Success</b> The sigil immediately vanishes, and the creature is unaffected.</p><p><b>Success</b> The sigil acts as a magnet for your fiery attacks, granting the creature a –1 penalty to its saves and AC against your fire impulses. The sigil lasts until the end of your next turn or until the creature spends at least 1 action obeying your command, whichever happens first.</p><p><b>Failure</b> At the start of the creature’s next turn, if it doesn’t use their first action to obey the command, the sigil ignites as it vanishes, dealing 8d6 fire damage and 2d6 <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=86\">persistent fire damage</a> to the creature.</p><p><b>Critical Failure</b> The creature must spend the first action of its next turn to obey your command; it can’t <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2294\">Delay</a>. The sigil vanishes at the end of its turn; it ignites if the creature didn’t use all its remaining actions to continue to obey your command, dealing 8d6 fire damage and 2d6 persistent fire damage to the creature.</p><hr><p><b>Level (+2)</b> The damage increases by 1d6, and the persistent damage increases by 1d6.</p>",
+  "name": "Жгучее требование",
+  "html": "<p>Вы создаёте слабо светящийся сигил (излучающий обычный свет в 5 футах) на теле цели, после чего приказываете ей приблизиться к вам, убежать (как если бы у нее было состояние <i>Бегство</i>), отпустить то что она держит, упасть <i>Ничком</i> или стоять на месте. Затем цель совершает спасбросок Стойкости против вашего КС класса.</p><hr><p><strong>Критический успех:</strong> Сигил мгновенно исчезает, и существо остаётся невредимо.</p><p><strong>Успех:</strong> Сигил служит магнитом для ваших огненных атак, давая существу штраф −1 к спасброскам и КБ против ваших огненных импульсов. Сигил длится до конца вашего следующего хода или пока существо не использует хотя бы одно действие, следуя вашему приказу, в зависимости от того, что произойдёт раньше.</p><p><strong>Провал:</strong> В начале следующего хода существа, если оно не использует своё первое действия для выполнения приказа, сигил разгорается в процессе исчезновения, нанося существу .</p><p><strong>Критический провал:</strong> Существо должно тратить своё первое действие в следующий ход для выполнения вашего приказа — оно не может <i>Выжидать</i>. Сигил исчезает в конце хода существа; он разгорается если существо не использовала все свои оставшиеся действия, продолжая выполнять ваш приказ, нанося существу .</p><hr><p><strong>Уровень (+2):</strong> Урон увеличивается на 1d6, и продолжительный урон увеличивается на 1d6.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -2682,12 +2588,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=8977",
-  "source": "Pathfinder #223: Hell's Destiny pg. 228",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Pathfinder #223: Hell's Destiny pg. 228"
  },
  "feat-8978": {
-  "name": "Drowning Mist",
-  "html": "<p>Though not unique to Chelaxian kineticists, this <a href=\"https://2e.aonprd.com/Monsters.aspx?ID=2908\">sarglagon</a>-inspired technique floods enemies’ lungs. Your elemental gate exudes a faint mist that feels as thick as standing water. The moisture doesn’t just tug at limbs; it forcibly seeps into the nostrils and lungs of air-breathing creatures. While in this stance, your aura is difficult terrain for any creature that doesn’t have a swim Speed. Creatures that can’t breathe water must <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2439\">hold their breath</a> while in the aura, and when such creatures take an action that reduces their remaining air by 1 or more rounds, they must also attempt a Fortitude save against your class DC (maximum once per round). You’re immune to the effects of your own Drowning Mist.</p><p><b>Critical Success</b> The creature is unaffected and becomes temporarily immune to the effects of this impulse for 24 hours.</p><p><b>Success</b> The creature is unaffected.</p><p><b>Failure</b> Moisture seeps into the creature’s lungs, making the creature <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=91\">sickened</a> 1.</p><p><b>Critical Failure</b> As failure, but sickened 2.</p>",
+  "name": "Топящий туман",
+  "html": "<p>Хотя она и не является уникальной для челийских кинетиков, эта вдохновлённая сарлагонами техника затапливает лёгкие противника. Ваши стихийные врата испускают едва заметный туман, который кажется вязким как стоячая вода. Эта влага не просто сковывает конечности — она силой проникает в ноздри и лёгкие дышащим воздухом существам. Пока вы в этой стойке, ваша аура является <i>Сложной местностью</i> для всех существ, у которых нет Скорости плавания. Не способные дышать в воде существа должны <i>Задерживать дыхание</i> внутри этой ауры, и когда такие существа совершают действие, которое должно уменьшить их оставшийся воздух на 1 или более раундов, они также должны совершить спасбросок Стойкости против вашего КС класса (максимум раз за раунд). Вы иммунны к эффектам своего <em>\"Топящего тумана\"</em>.</p><hr><p><strong>Критический успех:</strong> Существо невредимо и временно иммунно к эффектам этого импульса на 24 часа.</p><p><strong>Успех:</strong> Существо невредимо.</p><p><strong>Провал:</strong> Влага проникает в лёгкие существа, и оно получает <i>Тошноту 1</i>.</p><p><strong>Критический провал:</strong> Как провал, но <i>Тошнота 2</i>.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -2714,25 +2619,23 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=8978",
-  "source": "Pathfinder #223: Hell's Destiny pg. 228",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Pathfinder #223: Hell's Destiny pg. 228"
  },
  "feat-4199": {
-  "name": "Effortless Impulse",
-  "html": "<p>A steady ripple from your kinetic gate maintains one of your impulses. You immediately Sustain one of your active impulses that can be sustained.</p>",
+  "name": "Непринужденный импульс",
+  "html": "<p>Устойчивая пульсация от ваших кинетических врат поддерживает один из ваших импульсов. Вы немедленно <i>Поддерживаете</i> один из своих активных импульсов, который может быть поддержан.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "Your turn begins."
+   "Триггер": "Вы начинаете свой ход"
   },
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4199",
-  "source": "Rage of Elements pg. 23",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 23"
  },
  "feat-4247": {
-  "name": "Furnace Form",
-  "html": "<p>Opening your kinetic gate, you allow flames to consume your form and leave you a living flame. You gain the benefits of the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=115\"><i>fiery body</i></a> spell (except the ability to cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=236\"><i>ignition</i></a>) until the end of your next turn. You can Sustain the impulse up to 1 minute, and when you do, you can Fly up to half your fly Speed. Your fire <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2125\">Elemental Blasts</a> deal an additional die of damage.</p><hr><p><b>Level (16th)</b> This duration is 1 minute, you can't Sustain the impulse, and you can Dismiss the impulse.</p>",
+  "name": "Огненная форма",
+  "html": "<p>Открывая свои кинетические врата, вы позволяете пламени поглотить вашу форму и превратить вас в живое пламя. Вы получаете преимущества заклинания <i>Огненное тело</i> до конца своего следующего хода (кроме возможности сотворять <i>Воспламенение</i>). Вы можете <i>Поддерживать</i> этот импульс вплоть до 1 минуты, и когда вы это делаете, то можете <i>Лететь</i> вплоть до половины своей Скорости. Ваши огненные <i>Удары стихии</i> наносят дополнительную кость урона.</p><hr><p><strong>Уровень (16-й):</strong> Продолжительность 1 минута, вы не можете \"Поддерживать\" этот импульс и можете <i>Развеять</i> его.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -2759,12 +2662,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4247",
-  "source": "Rage of Elements pg. 29",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 29"
  },
  "feat-4216": {
-  "name": "Ghosts in the Storm",
-  "html": "<p>Clouds, like eager pets, are drawn to you and to those in your good graces. Fast-moving gray clouds surround you, as well as your allies while they're in your kinetic aura. Anyone surrounded by these clouds gains a +2 status bonus to Reflex saves and <a href=\"https://2e.aonprd.com/Skills.aspx?ID=1\">Acrobatics</a> checks. When an affected creature uses a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=114\">move</a> action, clouds dance around it. Until the start of its next turn, it's <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=4\">concealed</a>, and its Strikes gain the <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=303\"><i>shock</i></a> rune.</p>",
+  "name": "Привидения в шторме",
+  "html": "<p>Облака, как нетерпеливые питомцы, тянутся к вам и к тем, кто находится в вашем расположении. Быстро движущиеся серые облака окружают вас, а также ваших союзников, пока они находятся в вашей кинетической ауре. Все, кто окружен этими облаками, получают бонус состояния +2 к спасброскам Рефлекса и проверкам Акробатики. Когда затронутое эффектом существо использует действие движения, облака танцуют вокруг него. Оно <i>Скрыто</i> до начала своего следующего хода, а его \"Удары\" получают руну <i>Шоковая</i></p><p><i>Эффект: Привидения в шторме (Движение)</i></p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -2791,12 +2693,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4216",
-  "source": "Rage of Elements pg. 25",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 25"
  },
  "feat-4276": {
-  "name": "Glacial Prison",
-  "html": "<p>Intense cold swirls around your foe, covering it in frost that slows it down and turns its body to ice. Target a creature you can observe within 120 feet. It must attempt a Fortitude save against your class DC. The creature is then temporarily immune for 24 hours.</p><p><b>Critical Success</b> The target is unaffected.</p><p><b>Success</b> The target is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=35\">slowed 1</a> until the end of its next turn.</p><p><b>Failure</b> The target is frozen solid. It can't act, its AC is 9, it has Hardness 5, and it's immune to other cold effects, critical hits, and precision damage. This lasts until the end of your next turn, but if the target is affected by a hostile action, this effect ends immediately after that action.</p><p><b>Critical Failure</b> As failure, but after becoming unfrozen, the creature is slowed 1 until the end of its next turn.</p>",
+  "name": "Ледниковая тюрьма",
+  "html": "<p>Вашего противника окутывает сильный холод, покрывая его инеем, который замедляет его движение и превращает тело в лед. Выберите целью существо, которое вы можете заметить в радиусе 120 футов. Оно должно совершить спасбросок Стойкости против вашего КС класса. После этого существо временно иммунна на 24 часа.</p><hr><p><strong>Критический успех:</strong> Цель невредима.</p><p><strong>Успех:</strong> Цель <i>Замедлена 1</i> до конца своего следующего хода.</p><p><strong>Провал:</strong> Цель полностью заморожена. Она не может действовать, её КБ равен 9, Твёрдость 5, и она иммунна к другим эффектам холода, <em>критическим попаданиям</em> и точному урону. Это длится до конца вашего следующего хода, но если цель подвергается враждебному действию, то после такого действия этот эффект мгновенно заканчивается.</p><p><strong>Критический провал:</strong> Как провал, но после разморозки существо <i>Замедлено 1</i> до конца своего следующего хода.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -2827,12 +2728,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4276",
-  "source": "Rage of Elements pg. 33",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 33"
  },
  "feat-4291": {
-  "name": "Hedge Maze",
-  "html": "<p>You sculpt a manicured maze of hedges. Up to 10 hedges spring from the ground where you choose in a 30-foot-square area within 120 feet. Each is 10 feet long, 5 feet wide, and 15 feet tall. The hedges grant standard cover, are difficult terrain, and have a Climb DC of 15. They last until the end of your next turn, and you can Sustain the impulse up to 1 minute</p><p>You can spend 10 minutes using this impulse as an <a href=\"https://2e.aonprd.com/Rules.aspx?ID=469\">exploration</a> activity to instead create a <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1474\"><i>cozy cabin</i></a> with hedges for walls. It lasts for 12 hours, but ends if you use the impulse again.</p>",
+  "name": "Лабиринт живой изгороди",
+  "html": "<p>Вы создаете ухоженный лабиринт из живых изгородей. До 10 изгородей возникают из земли там, где вы пожелаете, в области 30х30 футов в радиусе 120 футов от вас. Каждая изгородь имеет длину 10 футов, ширину 5 футов и высоту 15 футов. Изгороди предоставляют <i>Стандартное укрытие</i>, являются <i>Сложной местностью</i> и на них можно <i>Вскарабкаться</i> с КС 15. Они остаются до конца вашего следующего хода и вы можете <i>Поддерживать</i> импульс вплоть до 1 минуты.</p><p>Вы можете потратить 10 минут на применение этого импульса в качестве активности исследования, чтобы вместо этого создать <i>Уютная хижина</i> с живой изгородью в качестве стен. Действие такого импульса длится 12 часов, но заканчивается, если вы снова используете импульс.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -2863,12 +2763,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4291",
-  "source": "Rage of Elements pg. 35",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 35"
  },
  "feat-4261": {
-  "name": "Rain of Razors",
-  "html": "<p>Razor-sharp slivers of metal fall from the sky. Each creature in a 20-foot burst within 60 feet takes 9d6 slashing damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. The razors embed in all surfaces in the area, making them <a href=\"https://2e.aonprd.com/Rules.aspx?ID=454\">hazardous terrain</a> for 1 minute. A creature that moves through this hazardous terrain takes 3 slashing damage for every square of the area it moves into.</p><hr><p><b>Level (+2)</b> The initial damage increases by 1d6 and the hazardous terrain damage increases by 1.</p>",
+  "name": "Дождь из лезвий",
+  "html": "<p>С неба падают острые как бритва металлические осколки. Каждое существо в 20-футовом взрыве в радиусе 60 футов получает  с простым спасброском Рефлекса против вашего КС класса. Лезвия впиваются во все поверхности в этой области, делая её <i>Опасной местностью</i> на 1 минуту. Существо, перемещающееся по этой опасной местности, получает  за каждый квадрат области, в который оно передвигается.</p><hr><p><strong>Уровень (+2):</strong> Начальный урон увеличивается на 1d6, а урон опасной местности увеличивается на 1.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -2891,12 +2790,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4261",
-  "source": "Rage of Elements pg. 31",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 31"
  },
  "feat-4231": {
-  "name": "Rattle The Earth",
-  "html": "<p>Striking the ground with the gravity of the deepest rocks, you cause an earthquake. This has the effects of <a href=\"https://2e.aonprd.com/Spells.aspx?ID=95\"><i>earthquake</i></a> but comes from you, with an area of a 60-foot cone or an emanation with the same size as your kinetic aura. You and your space are unaffected by the quake. The fissures are only 10 feet deep, and the DC of the flat check for a collapse is 4 higher.</p><hr><p><b>Level (16th)</b> Fissures are 20 feet deep, and the DC of the flat check is 2 higher.</p><p><b>Level (20th)</b> The fissures and flat check are unchanged from the spell.</p>",
+  "name": "Грохот земли",
+  "html": "<p>Ударяя по земле с тяжестью самых глубоких скал, вы вызываете землетрясение. Это имеет эффект <i>Землетрясения</i>, но исходит от вас, с областью 60-футового конуса или эманации с размером вашей кинетической ауры. Землетрясение не влияет на вас и ваше пространство. Глубина <strong>разломов</strong> составляет всего 10 футов, а КС чистых проверок <strong>обрушения</strong> выше на 4.</p><hr><p><strong>Уровень (16-й):</strong> Разломы глубиной 20 футов, а КС чистых проверок выше на 2.</p><p><strong>Уровень (20-й):</strong> Разломы и чистые проверки как у заклинания.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -2919,12 +2817,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4231",
-  "source": "Rage of Elements pg. 27",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 27"
  },
  "feat-4232": {
-  "name": "Rock Rampart",
-  "html": "<p>Drawing on your connection to the <a href=\"https://2e.aonprd.com/Planes.aspx?ID=5\">Plane of Earth</a>, you form a wall of rock and earth. This has the effect of <a href=\"https://2e.aonprd.com/Spells.aspx?ID=365\"><i>wall of stone</i></a>, but the wall's maximum length is 40 feet. The wall lasts until the end of your next turn, but you can Sustain it up to 1 minute.</p><hr><p><b>Level (+4)</b> The maximum length of the wall increases by 10 feet, and the Hit Points of each section increase by 5.</p>",
+  "name": "Скальный вал",
+  "html": "<p>Используя свою связь с Планом Земли, вы формируете стену из камня и земли. Это имеет эффект <i>Стена из камня</i>, но максимальная длина стены составляет 40 футов. Стена держится до конца вашего следующего хода, но вы можете <i>Поддерживать</i> её вплоть до 1 минуты.</p><hr><p><strong>Уровень (+4):</strong> Максимальная длина стены увеличивается на 10 футов, а ОЗ каждого участка увеличиваются на 5.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -2951,12 +2848,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4232",
-  "source": "Rage of Elements pg. 27",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 27"
  },
  "feat-4277": {
-  "name": "Sea Glass Guardians",
-  "html": "<p>Eerily beautiful elemental water beings race around you, eager to protect and heal you and your allies. Their forms vary and might include eels formed of undulating water or ice crystals whirling in the shape of a jellyfish. The guardians flow around combatants and don't occupy a space. They attempt to intercept all dangers, granting you and your allies within your kinetic aura a +1 status bonus to AC and saving throws.</p><p>If any creature affected is critically hit or critically fails at a saving throw against an attack, effect from an enemy, or hazard and remains above 0 HP, the guardians reach out to heal that creature. The creature regains 4d8+8 Hit Points, and the impulse ends. If the creature is in water, the healing dice are d10s instead of d8s.</p><hr><p><b>Level (+3)</b> The healing increases by 1d8+4.</p>",
+  "name": "Хранители из морского стекла",
+  "html": "<p>Жутко красивые существа водной стихии мчатся вокруг вас, стремясь защищать и исцелять вас и ваших союзников. Их формы различаются и могут представлять собой угря из волнистой воды или кристаллы льда, кружащиеся в форме медузы. Эти хранители обтекают сражающихся, не занимая пространство. Они пытаются перехватывать все опасности, давая вам и вашим союзникам в кинетической ауре, бонус состояния +1 к КБ и спасброскам.</p><p>Если по любому подверженному этому эффекту существу критически попадают или оно критически проваливает спасбросок против атаки, эффекта противника или опасности и при этом его ОЗ остается выше 0, то хранители тянутся к нему, чтобы исцелить. Существо восстанавливает , и импульс заканчивается. Если существо находится в воде, то кости исцеления становятся d10, а не d8.</p><hr><p><strong>Уровень (+3):</strong> Исцеление увеличивается на 1d8+4.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -2979,12 +2875,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4277",
-  "source": "Rage of Elements pg. 33",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 33"
  },
  "feat-4262": {
-  "name": "Shattershields",
-  "html": "<p>Four plates of pitted metal float around you to intercept attacks. You and allies in your kinetic aura gain a +1 circumstance bonus to AC. When any creature with this bonus would take damage from a physical attack, one of the plates reduces the damage by its Hardness of 5. If the damage exceeds the Hardness, that plate is destroyed. You can replenish all destroyed plates as a single action that has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=32\">concentrate</a> trait.</p><hr><p><b>Level (+2)</b> The Hardness increases by 1.</p>",
+  "name": "Щиты из осколков",
+  "html": "<p>Вокруг вас парят 4 пластины из изъеденного металла, чтобы перехватывать атаки. Вы и союзники в вашей кинетической ауре, получаете бонус обстоятельства +1 к КБ. Когда любое существо с этим бонусом получит урон от физической атаки, одна из пластин уменьшает урон на значение своей Твердости 5. Если урон превышает Твёрдость, то пластина уничтожается. Вы можете восполнить все уничтоженные пластины одиночным действием (<span class=\"action-icon\">1</span>) с признаком концентрация.</p><hr><p><strong>Уровень (+2):</strong> Твёрдость увеличивается на 1.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -3007,12 +2902,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4262",
-  "source": "Rage of Elements pg. 31",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 31"
  },
  "feat-4217": {
-  "name": "Wiles on the Wind",
-  "html": "<p>Speaking lies, you set them loose upon a drifting wind. You create an auditory illusion that comes from a square within 500 feet and can be as loud as four normal humans talking. The sound can be intricate, including speech or music, though the GM might require you to attempt a check or know a language for it to be convincing. The illusion lasts until the end of your next turn, and you can Sustain the impulse.</p><p>You can have any creature within 40 feet of the illusion, or that comes within 40 feet of it during the duration, attempt a Will save against your class DC. This is a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=106\">mental</a> effect.</p><p><b>Success</b> The creature is unaffected, disbelieves the illusion, and is temporarily immune for 1 hour.</p><p><b>Failure</b> The creature is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=14\">fascinated</a> with the source of the sound until the end of its next turn. When the fascination ends, the creature is temporarily immune for 1 hour.</p><p><b>Critical Failure</b> As failure, but the creature is fascinated for 1 minute or until it <a href=\"https://2e.aonprd.com/Monsters.aspx?ID=267\">disbelieves</a>.</p>",
+  "name": "Козни по ветру",
+  "html": "<p>Произнося ложь, вы пускаете её по ветру. Вы создаете слуховую иллюзию, которая исходит из квадрата в радиусе 500 футов и может быть столь же громкой, как разговор четырех обычных людей. Звук может быть замысловатым, включая речь или музыку, хотя Мастер может потребовать от вас проверки или знания языка, чтобы иллюзия была убедительной. Иллюзия длится до конца вашего следующего хода, и вы можете <i>Поддерживать</i> этот импульс.</p><p>Во время продолжительности иллюзии, вы можете заставить любое существо уже находящееся в радиусе 40 футов от иллюзии или оказывающееся в радиусе 40 футов от нее, совершить спасбросок Воли против вашего КС класса. Это ментальный эффект.</p><hr><p><strong>Успех:</strong> Существо невредимо, не верит в иллюзию и временно иммунно на 1 час.</p><p><strong>Провал:</strong> Существо <i>Заворожено</i> источником звука до конца своего следующего хода. Когда завороженность заканчивается, существо временно иммунно на 1 час.</p><p><strong>Критический провал:</strong> Как провал, но существо <i>Заворожено</i> на 1 минуту или пока не разуверится в иллюзии.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -3039,12 +2933,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4217",
-  "source": "Rage of Elements pg. 25",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 25"
  },
  "feat-4292": {
-  "name": "Witchwood Seed",
-  "html": "<p>You touch a creature to implant a malignant seed in its body. The creature takes 5d10 piercing damage and other effects depending on its Fortitude save against your class DC. The creature is then temporarily immune for 24 hours. Creatures with the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=77\">fungus</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=125\">plant</a>, or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=508\">wood</a> trait are immune.</p><p><b>Critical Success</b> The creature is unaffected.</p><p><b>Success</b> The creature takes half damage and takes a –10-foot status penalty to all its Speeds until the end of its next turn.</p><p><b>Failure</b> The target takes full damage and is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=3\">clumsy 2</a> and <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=24\">immobilized</a> until the end of its next turn.</p><p><b>Critical Failure</b> The target takes double damage and is clumsy 2 and immobilized. It attempts a new save at the end of each of its turns, ending the effect if it succeeds.</p><hr><p><b>Level (+4)</b> The damage increases by 1d10.</p>",
+  "name": "Семя ведьмовского дерева",
+  "html": "<p>Вы прикасаетесь к существу, чтобы внедрить в его тело злокачественное семя. Существо получает  и другие эффекты в зависимости спасброска Стойкости против вашего КС класса. После этого существо временно иммунно к <em>\"Семени ведьмовского дерева\"</em> на 24 часа. Существа с признаком грибковый, дерево или растение иммунны.</p><hr><p><strong>Критический успех:</strong> Существо невредимо.</p><p><strong>Успех:</strong> Существо получает половину урона и штраф состояния −10 футов ко всем Скоростям до конца своего следующего хода.</p><p><strong>Провал:</strong> Цель получает полный урон и <i>Неуклюжесть 2</i> и <i>Обездвижено</i> до конца своего следующего хода.</p><p><strong>Критический провал:</strong> Цель получает двойной урон, <i>Неуклюжесть 2</i> и <i>Обездвижено</i>. Оно совершает новый спасбросок в конце каждого своего хода, при успехе завершая эффект.</p><hr><p><strong>Уровень (+4):</strong> Урон увеличивается на 1d10.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -3075,12 +2968,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4292",
-  "source": "Rage of Elements pg. 35",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 35"
  },
  "feat-4263": {
-  "name": "Alloy Flesh and Steel",
-  "html": "<p>Elemental energy replaces every cell of your body with raw metal. You gain the benefits of the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1369\"><i>ferrous form</i></a> spell (except you can't cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1375\"><i>needle darts</i></a>) until the end of your next turn. You can Sustain the impulse up to 1 minute, and when you do, you can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=98\">Raise</a> a metal Shield if you're wielding one. Your metal <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2125\">Elemental Blasts</a> deal an additional die of damage. If you suspend any conditions with Alloy Flesh and Steel, when it ends, you're temporarily immune to Alloy Flesh and Steel for 1 hour.</p><hr><p><b>Level (16th)</b> The resistance is 15.</p>",
+  "name": "Сплав плоти и стали",
+  "html": "<p>Стихийная энергия заменяет каждую клетку вашего тела необработанным металлом. Вы получаете преимущества заклинания <i>Железная форма</i> до конца своего следующего хода (за исключением того, что не можете творить <i>Иглы-дротики</i>). Вы можете <i>Поддерживать</i> этот импульс вплоть до 1 минуты, а когда это делаете, то можете <i>Поднять</i> металлический щит, если вы им владеете. Ваши металлические <i>Удары стихии</i> наносят дополнительную кость урона. Если вы приостановили какое-то состояния с помощью \"Сплава плоти и стали\", то по его окончании вы временно иммунны к \"Сплаву плоти и стали\" на 1 час.</p><hr><p><strong>Уровень (16-й):</strong> Сопротивление равно 15.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -3107,12 +2999,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4263",
-  "source": "Rage of Elements pg. 31",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 31"
  },
  "feat-4233": {
-  "name": "Assume Earth's Mantle",
-  "html": "<p>Enormous pieces of rock cluster around your body. You can Dismiss this impulse.</p><p><ul><li>You become Large if you were smaller. This increases your <a href=\"https://2e.aonprd.com/Traits.aspx?ID=192\">reach</a> by 5 feet (or by 10 feet if you started out Tiny).</li><li>You gain a climb Speed equal to your land Speed, but you can use it only to climb surfaces of earthen matter.</li><li>The armor grants you a +1 circumstance bonus to your Fortitude saves and a +2 circumstance bonus to your Fortitude or Reflex DCs against attempts to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=38\">Shove</a> you, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=40\">Trip</a> you, or knock you <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=31\">prone</a>.</li><li>If your Strength is below +4, this armor raises your Strength to +4. If your Strength is +4 or higher, this armor grants you a +1 item bonus to your Strength.</li><li>If you have the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4221\">Armor in Earth</a> impulse, you can add its effects to Assume Earth's Mantle.</li></ul></p>",
+  "name": "Надеть мантию земли",
+  "html": "<p>Вокруг вашего тела скапливаются огромные куски камня. Вы можете <i>Развеять</i> этот импульс.</p><ul><li>Вы становитесь Большого размера, если были меньше. Это увеличивает вашу досягаемость на 5 футов (или на 10 футов, если вы изначально были Крошечным).</li><li>Вы получаете Скорость карабканья, равную своей наземной Скорости, но можете использовать её только чтобы карабкаться по земляной материи.</li><li>Эта защита дает вам бонус обстоятельства +1 к спасброскам Стойкости и бонус обстоятельства +2 к КС Стойкости и Рефлекса против попыток <i>Толкнуть</i>, <i>Опрокинуть</i>, или сбить вас <i>Ничком</i>.</li><li>Если ваша Сила ниже +4, этот доспех поднимает её до +4. Если ваша Сила +4 или выше, то эта защита дает вам бонус предмета +1 к Силе.</li><li>Если у вас есть импульс <i>Земляной доспех</i>, то можете добавить его эффекты к <em>\"Надеванию мантии земли\"</em>.</li></ul>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -3135,12 +3026,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4233",
-  "source": "Rage of Elements pg. 27",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 27"
  },
  "feat-4278": {
-  "name": "Barrier of Boreal Frost",
-  "html": "<p>You form an intricate structure of ice, such as a wall of bricks made of packed snow or a screen of enormous icicles. This has the effect of a <a href=\"https://2e.aonprd.com/Spells.aspx?ID=364\"><i>wall of ice</i></a> spell with a spell rank equal to half your level rounded up. It can only be a wall (not a hemisphere), and you choose whether the ice is transparent or opaque. The wall lasts until the end of your next turn, but you can Sustain it up to 1 minute.</p>",
+  "name": "Преграда арктического мороза",
+  "html": "<p>Вы формируете сложную структуру из льда, например, стену из снежных кирпичей или ширму из огромных сосулек. Это имеет эффект заклинания <i>Стена льда</i> с рангом заклинания, равным половине вашего уровня, округлённой вверх. Это может быть только стена (не полусфера), и вы сами выбираете, будет ли лед прозрачным или непрозрачным. Стена держится до конца вашего следующего хода, но вы можете <i>Поддерживать</i> её вплоть до 1 минуты.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -3171,17 +3061,14 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4278",
-  "source": "Rage of Elements pg. 33",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 33"
  },
  "feat-4218": {
-  "name": "Body of Air",
-  "html": "<p>Your gathered air consumes your body, leaving only a cloud of living vapor. This has the same effects on you as <a href=\"https://2e.aonprd.com/Spells.aspx?ID=129\"><i>vapor form</i></a>. The effect lasts until the end of your next turn, but you can Sustain the form up to 5 minutes. If you activate your kinetic aura, Body of Air ends.</p><p>You can use Body of Air as a reaction only when the trigger is met, but you can use it as a 2-action activity without the trigger being met.</p><hr><p><b>Level (+1)</b> The resistance increases by 1.</p>",
+  "name": "Воздушное тело",
+  "html": "<p><span class=\"action-icon\">5</span> или <span class=\"action-icon\">2</span></p><p><strong>Триггер:</strong> Враг, которого вы можете наблюдать, целится в вас атакой или другим наносящим урон эффектом.</p><hr><p>Собранный вами воздух поглощает ваше тело, оставляя лишь облако живого пара. На вас действуют те же эффекты, что и от <i>Формы пара</i>. Этот эффект длится до конца вашего следующего хода, но вы можете <i>Поддерживать</i> форму вплоть до 5 минут. Если вы активируете свою кинетическую ауру, то действие <em>\"Воздушного тела\"</em> прекращается.</p><p>Вы можете использовать <em>\"Воздушное тело\"</em> реакцией (<span class=\"action-icon\">5</span>), только когда срабатывает триггер, а активностью за 2 действия (<span class=\"action-icon\">2</span>) можете использовать его без срабатывания триггера.</p><hr><p><strong>Уровень (+1):</strong> Сопротивление увеличивается на 1.</p>",
   "prereqText": "",
   "prereqHtml": "",
-  "fields": {
-   "Trigger": "An enemy you can observe targets you with an attack or other damaging effect."
-  },
+  "fields": {},
   "traits": [
    {
     "slug": "air",
@@ -3205,12 +3092,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4218",
-  "source": "Rage of Elements pg. 25",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 25"
  },
  "feat-8979": {
-  "name": "Liberating Dive",
-  "html": "<p>You sprout wings with steel feathers, resembling those of the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=551\">celestial</a> <a href=\"https://2e.aonprd.com/NPCs.aspx?ID=4835\">Talmandor</a>. With a powerful flap, the wings propel you across the battlefield, slicing foes and restraints along your path. Until the end of your turn, you gain a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2350\">fly Speed</a> equal to your land Speed or 40 feet, whichever is greater. You then <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2312\">Fly</a> up to your Speed, and this movement doesn't trigger reactions.</p><p>Choose one foe and one ally you're adjacent to at any point during this movement. Using one wing's sharpened edge, you can use a 1-action <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2125\">Elemental Blast</a> as a melee Strike using the metal element against the foe. With the other wing, you can help the ally break free of an effect <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=77\">grabbing</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=90\">restraining</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=81\">immobilizing</a>, or <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=85\">paralyzing</a> them; they either attempt a new save against one such effect that allows a save, or they attempt to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2296\">Escape</a> as a free action. The ally can use your <a href=\"https://2e.aonprd.com/Traits.aspx?ID=502\">impulse</a> attack modifier in place of their unarmed attack modifier or skill check modifier.</p>",
+  "name": "Освобождающее пикирование",
+  "html": "<p>У вас вырастают крылья со стальными перьями, напоминающие крылья небожителя Талмандора. Мощным взмахом крылья несут вас по полю боя, рассекая врагов и оковы на вашем пути. До конца вашего хода вы получаете Скорость полёта, равную вашей наземной Скорости или 40 футам, в зависимости от того, что больше. Затем вы <i>Летите</i> до своей Скорости, и это движение не провоцирует реакции.</p><p>Выберите одного врага и одного союзника, рядом с которыми вы будете находиться в любой точке своего движения. Острым краем одного крыла вы можете использовать <i>Удар стихии</i> стихии металла за 1 действие \"Ударом\" ближнего боя по врагу. Другим крылом вы можете помочь союзнику освободиться от <i>Обездвиживающего</i>, <i>Парализовавшего</i>, <i>Сдерживающего</i> или <i>Схватившего</i> его эффекта — он либо совершает новый спасбросок против эффекта, позволяющего совершать спасбросок, либо пытается <i>Вырваться</i> свободным действием. Этот союзник может использовать ваш модификатор атаки импульсом вместо своего модификатора атаки или проверки навыка.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -3241,23 +3127,21 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=8979",
-  "source": "Pathfinder #223: Hell's Destiny pg. 229",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Pathfinder #223: Hell's Destiny pg. 229"
  },
  "feat-4200": {
-  "name": "Nourishing Gate",
-  "html": "<p>You can sustain yourself on a single drop of elemental dew or the slightest spark from the <a href=\"https://2e.aonprd.com/Planes.aspx?ID=6\">Plane of Fire</a>. You gain a +2 status bonus to saving throws against <a href=\"https://2e.aonprd.com/Traits.aspx?ID=126\">poisons</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=145\">sleep</a>, and effects that would make you <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=28\">paralyzed</a>. You don't need to breathe, eat, or sleep, though you must still take a full night's rest every 24 hours to be able to make your daily preparations. During this time, you remain awake and alert, but you must spend the time meditating or attuning to your kinetic gate rather than engaging in other complex activities. Each kineticist attunes in their own individual way.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4203\">Elemental Apotheosis</a></p>",
+  "name": "Подпитывающие врата",
+  "html": "<p>Вы можете поддерживать себя одной каплей стихийной росы или малейшей искоркой из Плана Огня. Вы получаете бонус состояния +2 к спасброскам от ядов, сна и эффектов, которые могут <i>Парализовать</i> вас. Вам не нужно дышать, есть или спать, однако вам все еще нужен полноценный ночной отдых каждые 24 часа, чтобы сделать свои ежедневные приготовления. В это время вы бодрствуете и остаетесь на чеку, но не занимаетесь другой сложной деятельностью, а медитируете или сонастраиваетесь со своими кинетическими вратами. Каждый кинетик сонастраивается индивидуально и по-своему.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4200",
-  "source": "Rage of Elements pg. 23",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 23"
  },
  "feat-4293": {
-  "name": "Orchard's Endurance",
-  "html": "<p>Patches of bark appear on the skin of you and your nearby allies. You and your allies in your kinetic aura gain resistance 5 to bludgeoning and piercing damage. In addition, you and your affected allies roll flat checks to recover from <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent damage</a> twice and take the higher result; this is a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=76\">fortune</a> effect.</p><hr><p><b>Level (+4)</b> The resistance increases by 2.</p>",
+  "name": "Стойкость рощи",
+  "html": "<p>На коже у вас и у ваших ближайших союзников появляются участки коры. Вы и ваши союзники, находящиеся в вашей кинетической ауре, получаете сопротивление 5 дробящему и колющему урону. Кроме того, вы и ваши союзники, находящиеся под действием этого эффекта, совершаете чистые проверки восстановления от продолжительного урона дважды и берете наибольший результат; это эффект удачи.</p><hr><p><strong>Уровень (+4):</strong> Сопротивление увеличивается на 2.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -3284,14 +3168,13 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4293",
-  "source": "Rage of Elements pg. 35",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 35"
  },
  "feat-4201": {
-  "name": "Rapid Reattunement",
-  "html": "<p>You spend 10 minutes realigning your elemental connections in an elemental trance. Replace one of your impulse feats using the same process as reflow elements. If you have double reflow, you can replace two impulse feats instead of one.</p>",
-  "prereqText": "reflow elements",
-  "prereqHtml": "reflow elements",
+  "name": "Быстрая перестройка",
+  "html": "<p>Вы проводите в трансе 10 минут на перестройку своих стихийных связей. Замените одну из своих импульсных способностей, используя тот же процесс, что и при <i>Перенаправление стихий</i>. Если у вас есть <i>Двойное перенаправление</i>, то вы можете заменить не 1, а 2 импульсных способности.</p>",
+  "prereqText": "Перенаправление стихий",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
@@ -3304,12 +3187,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4201",
-  "source": "Rage of Elements pg. 23",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 23"
  },
  "feat-4248": {
-  "name": "Walk Through the Conflagration",
-  "html": "<p>You fall through your own kinetic gate, leaving behind an effigy of flame and reappearing majestically near another fire. You instantly transport yourself, and any items you're wearing and holding, from your current space to a clear space within 120 feet you can observe that's adjacent to an open flame or a creature taking <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent fire damage</a>. If this would bring another creature with you—even if you're carrying it in an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=67\">extradimensional</a> container—the action fails.</p><p>A whorl of fire surrounds you in a 5-foot emanation either before you depart or after you arrive. Each creature in the area takes 4d6 fire damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC.</p><hr><p><b>Level (+3)</b> The fire damage increases by 1d6.</p>",
+  "name": "Прогулка сквозь пожарище",
+  "html": "<p>Вы проваливаетесь сквозь собственные кинетические врата, оставляя после себя огненное чучело и вновь величественно появляясь возле другого огня. Вы мгновенно переноситесь со всеми надетыми и находящимися в руках предметами, из текущего пространства в свободное пространство в радиусе 120 футов, которое вы можете заменить и которое находится рядом с открытым пламенем или существом, получающим продолжительный урон огнем. Если это перенесет с вами другое существо, даже если переносите его в межпространственном контейнере, то действие проваливается.</p><p>Огненный вихрь окружает вас в 5-футовой эманации либо до вашего отбытия, либо после вашего прибытия. Каждое существо в этой области получает  с простым спасброском Рефлекса против вашего КС класса.</p><hr><p><strong>Уровень (+3):</strong> Урон огнём увеличивается на 1d6.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -3336,16 +3218,15 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4248",
-  "source": "Rage of Elements pg. 29",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 29"
  },
  "feat-4202": {
-  "name": "Imperious Aura",
-  "html": "<p>Your glowing and majestic kinetic aura marks you as a true child of the elements. Use a stance impulse that affects your kinetic aura.</p>",
-  "prereqText": "one or more stance impulses that affect your kinetic aura",
-  "prereqHtml": "one or more <a href=\"https://2e.aonprd.com/Traits.aspx?ID=152\">stance</a> <a href=\"https://2e.aonprd.com/Traits.aspx?ID=502\">impulses</a> that affect your kinetic aura",
+  "name": "Властная аура",
+  "html": "<p>Ваша светящаяся и величественная кинетическая аура отмечает вас как истинное дитя стихий. Используйте стойку импульса, воздействующую на вашу кинетическую ауру.</p>",
+  "prereqText": "Хотя бы один импульс стойки, влияющий на вашу ауру кинетика",
+  "prereqHtml": "",
   "fields": {
-   "Trigger": "Your turn begins."
+   "Триггер": "Ваш ход начинается"
   },
   "traits": [
    {
@@ -3358,12 +3239,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4202",
-  "source": "Rage of Elements pg. 23",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 23"
  },
  "feat-4249": {
-  "name": "All Shall End in Flames",
-  "html": "<p>White-hot fire consumes everything in a cataclysmic sphere of death. The fire fills your choice of a 30-foot burst within 500 feet or a 30-foot emanation. This deals 13d6 fire damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. Any creature dropped to 0 HP by this fire dies, reduced to a pile of ash.</p><p>If you die to this impulse, you return to life at the start of your next turn in the same space. When you return, you have Hit Points equal to double your level.</p><hr><p><b>Level (20th)</b> The damage is 15d6.</p>",
+  "name": "Все погибнет в пламени",
+  "html": "<p>Белое пламя поглощает все в катастрофической сфере смерти. Огонь заполняет по вашему выбору в 30-футовом взрыве в радиусе 500 футов или в 30-футовой эманации. Это наносит 13d6 урона огнём с простым спасброском Рефлекса против вашего КС класса. Любое существо, у которого ОЗ уменьшились до 0 от этого пламени, умирает, превращаясь в кучку пепла.</p><p>Если вы погибаете от этого импульса, то возвращаетесь к жизни в начале своего следующего хода в том же пространстве. Когда вы возвращаетесь, количество ваших ОЗ равно вашему удвоенному уровню.</p><hr><p><strong>Уровень (20-й):</strong> Урон равен 15d6 урона огнём.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -3390,12 +3270,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4249",
-  "source": "Rage of Elements pg. 29",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 29"
  },
  "feat-4264": {
-  "name": "Beasts of Slumbering Steel",
-  "html": "<p>You conjure metal elemental mounts made of interlocking metal pieces. Target up to 5 Medium or smaller willing creatures within 30 feet. Large mounts appear underneath them, and the targets can immediately <a href=\"https://2e.aonprd.com/Actions.aspx?ID=96\">Mount</a> the creatures. Each mount can take four different forms. One form has only a land Speed of 80 feet, and the other forms each have a land Speed of 30 feet with a climb, fly, or swim Speed of 60 feet. Each rider chooses the initial form and can change the form as a single action, which has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=32\">concentration</a> trait.</p><p>The mounts have AC 40, Fortitude +30, Reflex +30, Will +25, and 180 Hit Points. They're <a href=\"https://2e.aonprd.com/Traits.aspx?ID=108\">mindless</a> and immune to bleed, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=89\">healing</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=28\">paralyzed</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=126\">poison</a>, and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=145\">sleep</a>. They can't attack. They remain for 1 minute or until you use this impulse again. You can use this impulse as a 1-minute <a href=\"https://2e.aonprd.com/Skills.aspx?ID=23\">exploration</a> activity to make the duration 1 hour, but this halves the mounts' defenses and HP.</p>",
+  "name": "Чудовища дремлющей стали",
+  "html": "<p>Вы создаете скакунов из стихии металла, состоящих из скрепленных между собой металлических частей. Выберите целями вплоть до 5 существ Среднего размера или меньше, в радиусе 30 футов. Под ними появляются Большие скакуны, и цели могут сразу же <i>Оседлать</i> их. Каждый скакун может принимать 4 различные формы. Одна из форм имеет только наземную Скорость 80 футов, а остальные — наземную Скорость 30 футов, со Скоростью карабканья, полета или плавания 60 футов. Каждый всадник выбирает начальную форму и может изменить её одиночным действием, которое имеет признак концентрация.</p><p>У скакунов следующие показатели: КБ 40, Стойкость +30, Рефлекс +30, Воля +25 и 180 ОЗ. ни неразумными и иммунны к исцелению, кровотечению, <i>Параличу</i>, сну и яду. Они не могут атаковать. Они существуют 1 минуту или пока вы снова не используете этот импульс. Вы можете использовать этот импульс в виде 1-минутной активности исследования, чтобы сделать его продолжительность равной 1 часу, но это снижает защиты и ОЗ скакунов вдвое.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -3414,12 +3293,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4264",
-  "source": "Rage of Elements pg. 31",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 31"
  },
  "feat-4219": {
-  "name": "Crowned in Tempest's Fury",
-  "html": "<p>You become one with a devastating thunderstorm from the <a href=\"https://2e.aonprd.com/Planes.aspx?ID=4\">Plane of Air</a>, placing a crown of lightning upon your brow. Sparks flash in your eyes, and lightning strikes constantly in the air around you as howling winds lift you from the ground. <ul><li>Any creature that enters your kinetic aura or ends its turn there takes 2d12 electricity damage.</li><li>If you don't have a fly Speed, you gain a 20-foot fly Speed. If you have the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4214\">Cyclonic Ascent</a> impulse, you instead gain that fly Speed and the extra benefits.</li><li>You gain a +10-foot status bonus to all your Speeds.</li><li>Your air <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2125\">Elemental Blasts</a> deal an additional 1d12 electricity damage.</li></ul></p>",
+  "name": "Коронованный яростью бури",
+  "html": "<p>Вы становитесь единым целым с разрушительной грозой из Плана Воздуха, возлагая корону из молний на своё чело. В ваших глазах вспыхивают искры, а в воздухе вокруг вас постоянно сверкают молнии, а завывающие ветры поднимают вас с земли.</p><ul><li>Любое существо, попадающее в вашу кинетическую ауру или заканчивающее в ней свой ход, получает 2d12 урона электричеством.</li><li>Если у вас нет Скорости полета, то получаете Скорость полёта 20 футов. Если у вас есть импульс <i>Подъем циклона</i>, то вместо этого получаете его Скорость полёта и дополнительные преимущества.</li><li>Вы получаете бонус состояния +10 футов ко всем своим Скоростям.</li><li>Ваши воздушные <i>Удары стихии</i> наносят дополнительные 1d12 урона электричеством.</li></ul>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -3446,23 +3324,21 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4219",
-  "source": "Rage of Elements pg. 25",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 25"
  },
  "feat-4203": {
-  "name": "Elemental Apotheosis",
-  "html": "<p>You take on an elemental countenance, appearing like a type of elemental of your element. You gain any Speeds listed in the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=98\"><i>elemental form</i></a> spell for your element and gain <a href=\"https://2e.aonprd.com/Rules.aspx?ID=415\">darkvision</a> if you don't already have it. You also gain the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=57\">elemental</a> trait and the trait of your chosen element.</p>",
-  "prereqText": "Nourishing Gate; exactly one kinetic element",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4200\">Nourishing Gate</a>; exactly one kinetic element",
+  "name": "Стихийный апофеоз",
+  "html": "<p>Вы принимаете стихийный облик и выглядите как один из видов элементалей вашей стихии. Вы получаете все Скорости, указанные в заклинании <i>Форма элементаля</i> для вашей стихии, и получаете ночное зрение, если у вас его еще нет. Еще вы получаете признак элементаль и признак вашей стихии.</p>",
+  "prereqText": "Подпитывающие врата; Только одна стихия кинетика",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4203",
-  "source": "Rage of Elements pg. 23",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 23"
  },
  "feat-4265": {
-  "name": "Hell of 1,000,000 Needles",
-  "html": "<p>The landscape fills with monumental filaments of metal. The needles lance into a cube 30 feet on a side within 500 feet. Each creature in the area takes 13d6 piercing damage, with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. Each creature that fails its save is impaled, becoming <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=24\">immobilized</a> until it <a href=\"https://2e.aonprd.com/Actions.aspx?ID=79\">Escapes</a> (the DC is your class DC); a creature that critically failed is also <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> as long as it's impaled.</p><p>The hell remains until the end of your next turn, but you can Sustain it up to 1 minute. Using this impulse again ends any previous one. The first time you Sustain it each round, lightning crisscrosses the needles. Each creature in the area takes 3d12 electricity damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. Squares in the area are <a href=\"https://2e.aonprd.com/Rules.aspx?ID=454\">hazardous terrain</a>. A creature takes 6 piercing damage for every square of the area it moves through.</p><hr><p><b>Level (20th)</b> The initial damage is 17d6, and the hazardous terrain damage is 7.</p>",
+  "name": "Ад из миллиона игл",
+  "html": "<p>Ландшафт покрывается монументальными металлическими нитями. Иглы вонзаются в 30-футовый куб, в радиусе 500 футов. Каждое существо в этой области получает  с простым спасброском Рефлекса против вашего КС класса. При провале спасброска существо проколото и становится <i>Обездвижено</i> пока не сможет <i>Вырваться</i> (ваш КС класса); при критическом провале спасброска, оно еще <i>Застигнуто Врасплох</i> пока остается проколото.</p><p>Этот ад остается до конца вашего следующего хода, но вы можете <i>Поддерживать</i> его вплоть до 1 минуты. Повторное использование этого импульса прекращает действие предыдущего. Когда вы \"Поддерживаете\" его первый раз в раунд, по иглам проходит молния. Каждое существо в этой области получает 3d12 урона электричеством с простым спасброском Рефлекса против вашего КС класса. Квадраты в этой области являются <i>Опасной местностью</i>. Существо получает  за передвижение по каждому квадрату области.</p><hr><p><strong>Уровень (20-й):</strong> Начальный урон равен 17d6, а урон опасной местности равен 7.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -3485,12 +3361,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4265",
-  "source": "Rage of Elements pg. 31",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 31"
  },
  "feat-4250": {
-  "name": "Ignite the Sun",
-  "html": "<p>The fires of creation become yours to control. You create a miniature sun in a 5-foot burst within 500 feet. A creature takes 7d6 fire damage any time it's in the miniature sun, with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. A creature can take this damage no more than once per round. The sun sheds <a href=\"https://2e.aonprd.com/Rules.aspx?ID=407\">bright light</a> in a 500-foot emanation (and <a href=\"https://2e.aonprd.com/Rules.aspx?ID=408\">dim light</a> for another 500 feet); this is sunlight for creatures with a particular vulnerability to sunlight.</p><p>The sun lasts until the end of your next turn, but you can Sustain it up to 1 minute. The first time you Sustain the impulse each round, you can choose to increase the size of the sun's burst by 5 feet, then make it Fly up to 30 feet. The sun can move through creatures, damaging them as described above.</p><p>The sun continually channels fire into you and your allies. You and each of your allies within the sun's light deal an additional 1d6 fire damage with all Strikes, spells that deal fire damage, and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=502\">impulses</a> that deal fire damage (except for Ignite the Sun itself). These aren't cumulative with multiple suns.</p>",
+  "name": "Воспламенение солнца",
+  "html": "<p>Огни творения поддаются вашему контролю. Вы создаёте миниатюрное солнце в 5-футовом взрыве в радиусе 500 футов. Когда существо находится в миниатюрном солнце, оно получает 7d6 урона огнём с простым спасброском Рефлекса против вашего КС класса. Существо может получить этот урон не более 1 раза в раунд. Солнце излучает яркий свет в 500-футовой эманации (и тусклый свет на следующие 500 футов); это солнечный свет для существ с особой уязвимостью к солнечному свету.</p><p>Солнце длится до конца вашего следующего хода, но вы можете <i>Поддерживать</i> его вплоть до 1 минуты. При первом \"Поддержании\" этого импульса каждый раунд вы можете увеличить размер взрыва с солнцем на 5 футов, а затем заставить его <i>Лететь</i> на расстояние вплоть до 30 футов. Солнце может двигаться сквозь существ, нанося им урон, как описано выше.</p><p>Солнце постоянно проводит огонь в вас и ваших союзников. Вы и каждый ваш союзник, находящийся в свете этого солнца, наносите дополнительные 1d6 урона огнём всеми <i>Ударами</i>, заклинаниями, наносящими урон огнём, и импульсами, наносящими урон огнём (кроме самого <em>\"Воспламенения солнца\"</em>). Это не суммируется при использовании нескольких солнц.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -3513,12 +3388,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4250",
-  "source": "Rage of Elements pg. 29",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 29"
  },
  "feat-4220": {
-  "name": "Infinite Expanse of Bluest Heaven",
-  "html": "<p>An illusion of a limitless expanse with an impossibly blue sky makes all within feel the sensation of falling... forever. The vision appears in a 20-foot burst within 100 feet. The illusion lasts until the end of your next turn, but you can Sustain it up to 1 minute. Using this impulse again ends any previous one. Each creature in the area or that later enters it must attempt a Will save against your class DC. Creatures with the air trait are immune. Any effect of the illusion ends for a creature as soon as it leaves the illusion's area or the impulse ends, and the creature then becomes temporarily immune for 1 hour.</p><p><b>Critical Success</b> The creature is unaffected.</p><p><b>Success</b> The creature is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a>.</p><p><b>Failure</b> The creature is off-guard. It is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=17\">fleeing</a> from the illusory sky but is also disoriented; any time it uses an action to attempt to flee, it must succeed at a DC 11 flat check or flee to a space that's still within the illusion. The GM determines where the creatures ends up, but the creature can't stay stationary if it's able to move.</p>",
+  "name": "Бесконечные просторы голубых небес",
+  "html": "<p>Иллюзия безграничного простора с невероятно голубым небом вызывает у всех, находящихся внутри, ощущение вечного падения. Видение появляется в радиусе 100 футов в 20-футовом взрыве. Иллюзия длится до конца вашего следующего хода, но вы можете <i>Поддерживать</i> её вплоть до 1 минуты. Повторное использование этого импульса прекращает действие предыдущего.</p><p>Каждое существо, находящееся в этой области или попавшее в нее позднее, должно совершить спасбросок Воли против вашего КС класса. Существа с признаком воздух иммунны. Любой эффект иллюзии заканчивается для существа, как только оно покидает область иллюзии или импульс заканчивается, после чего существо становится временно иммунно на 1 час.</p><hr><p><strong>Критический успех:</strong> Существо невредимо.</p><p><strong>Успех:</strong> Существо <i>Застигнуто врасплох</i>.</p><p><strong>Провал:</strong> Существо <i>Застигнуто врасплох</i>. Оно в <i>Бегстве</i> от иллюзорного неба но еще дезориентировано; каждый раз, когда оно использует действие для попытки сбежать, оно должно преуспеть в Чистой проверке, иначе сбегает в пространство внутри иллюзии. Мастер решает где остановится существо, но если оно способно двигаться, то не может стоять смирно.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -3553,12 +3427,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4220",
-  "source": "Rage of Elements pg. 25",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 25"
  },
  "feat-4234": {
-  "name": "Rebirth in Living Stone",
-  "html": "<p>Rock overflows from within you to consume your form before cracking open to reveal your body transformed into living stone. You gain 40 temporary Hit Points. You're immune to critical hits and precision damage. You can't be <a href=\"https://2e.aonprd.com/Rules.aspx?ID=451\">pushed, pulled</a>, or tripped while you're standing on earth or stone. Your earth <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2125\">Elemental Blasts</a> deal an additional 1d10 damage of their normal type. These benefits last until the end of your next turn, but you can Sustain them up to 1 minute. After you gain temporary Hit Points from this impulse, you can't do so again for 10 minutes.</p><hr><p><b>Level (20th)</b> You gain 50 temporary Hit Points.</p>",
+  "name": "Перерождение живым камнем",
+  "html": "<p>Камень переполняет вас изнутри, поглощая вашу форму, а затем раскалывается, раскрывая ваше тело, превращённое в живой камень. Вы получаете 40 временных ОЗ. Вы иммунны к критическим попаданиям и точному урону. Пока вы стоите на земле или камне, вас нельзя толкнуть, потянуть или опрокинуть. Ваши земляные <i>Удары стихии</i> наносят дополнительные 1d10 урона своего обычного типа. Эти преимущества длятся до конца вашего следующего хода, но вы можете <i>Поддерживать</i> их вплоть до 1 минуты. После того, как вы получили временные ОЗ от этого импульса, вы не можете сделать это снова в течение 10 минут.</p><hr><p><strong>Уровень (20-й):</strong> Вы получаете 50 временных ОЗ.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -3581,12 +3454,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4234",
-  "source": "Rage of Elements pg. 27",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 27"
  },
  "feat-4279": {
-  "name": "Ride the Tsunami",
-  "html": "<p>Booming, crashing walls of water, enough to fill a harbor, smash out ahead of you, overwhelming all in their path. The waves move forward in your choice of a 60-foot cone or 120-foot line. If you're in water, you can increase these waves to a 90-foot cone or 180-foot line. Each creature in the area takes 10d10 bludgeoning damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. A creature that fails its save is <a href=\"https://2e.aonprd.com/Rules.aspx?ID=451\">pushed</a> 20 feet (or 40 feet on a critical failure). Any unattended object of 1 Bulk or less in the area is pushed to the far edge of the area. The sheer mass of water extinguishes all non-magical flames in the area.</p><p>As the wave crashes down, you can catch it to your destination. After the impulse deals damage, you can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=39\">Swim</a> in a straight line to any point in its area before the water disappears.</p>",
+  "name": "Верхом на цунами",
+  "html": "<p>Грохочущие, бушующие стены воды, способные заполнить гавань, обрушиваются перед вами, захлестывая все на своем пути. На ваш выбор, волны движутся вперед по 60-футовому конусу или 120-футовой линии. Если вы в воде, то можете увеличить эти волны до 90-футового конуса или 180-футовой линии. Каждое существо в области получает 10d10 дробящего урона с простым спасброском Рефлекса против вашего КС класса. При провале существо отталкивается на 20 футов (или на 40 футов при критическом провале). Любой, находящийся в области, ничейный объект Массой 1 или менее, отбрасывается к дальнему краю области. Огромная масса воды гасит все немагические огни в этой области.</p><p>Когда волна обрушивается, вы можете добраться на ней до места назначения. После того как импульс нанесет урон, вы можете <i>Плыть</i> по прямой линии к любой точке в области, прежде чем вода исчезнет.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -3609,12 +3481,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4279",
-  "source": "Rage of Elements pg. 33",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 33"
  },
  "feat-4294": {
-  "name": "Rouse the Forest's Fury",
-  "html": "<p>Terrifying trees attack your enemies. Three Large trees appear in unoccupied spaces within 500 feet, at least 15 feet from one another. Each tree has AC 40, Fortitude +33, Reflex +24, Will +30, and 200 HP. The trees can flank, but are unable to move. When the trees appear, each makes a Strike; they share a multiple attack penalty. The tree's melee Strike is a branch that has reach 10 feet; on a hit, the target is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=20\">grabbed</a> by the tree (<a href=\"https://2e.aonprd.com/Actions.aspx?ID=79\">Escape</a> DC 40). The ranged Strike is a hurled fruit, gourd, seed, or stone with a range increment of 60 feet. Either Strike has a +30 attack modifier and deals 4d10+9 bludgeoning damage.</p><p>The trees last until the end of your next turn, and you can Sustain the impulse. Each time you Sustain the impulse, you can have one tree make a Strike.</p><hr><p><b>Level (20th)</b> The attack modifier is +32 and the Strike damage is 5d10+9.</p>",
+  "name": "Пробудить ярость леса",
+  "html": "<p>Ваших врагов атакуют ужасающие деревья. В свободном пространстве в радиусе 500 футов появляются 3 Больших дерева, на расстоянии не менее 15 футов друг от друга. Каждое дерево имеет КБ 40, Стойкость +33, Рефлекс +24, Воля +30 и 200 ОЗ. Деревья могут брать в тиски, но не могут двигаться. Когда деревья появляются, каждое из них наносит <i>Удар</i>; они имеют общий штраф множественных атак. \"Удар\" дерева в ближнем бою — это ветка с досягаемостью 10 футов; при попадании цель <i>Схвачена</i> деревом (escape dc=40). \"Удар\" дальнего боя — это брошенный плод, тыква, семечко или камень с шагом дистанции 60 футов. Любой из этих \"Ударов\" имеет модификатор атаки +30 и наносит .</p><p>Деревья держатся до конца вашего следующего хода, и вы можете <i>Поддерживать</i> импульс. Каждый раз, когда вы \"Поддерживаете\" этот импульс, одно дерево может нанести \"Удар\".</p><hr><p><strong>Уровень (20-й):</strong> Модификатор атаки +32, а урон \"Удара\" 5d10+9.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -3641,12 +3512,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4294",
-  "source": "Rage of Elements pg. 35",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 35"
  },
  "feat-4235": {
-  "name": "The Shattered Mountain Weeps",
-  "html": "<p>A massive sphere of rock explodes, unleashing a cataclysm of falling debris and deadly shrapnel. Its destruction falls in a 20-foot burst within 120 feet. Creatures in the area take 9d10 bludgeoning damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Fortitude save against your class DC. Those who fail are knocked <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=31\">prone</a>. For the next minute, rocks continue to fall, making the area <a href=\"https://2e.aonprd.com/Rules.aspx?ID=453\">difficult terrain</a> and dealing 3d10 bludgeoning damage to any creature that ends its turn in the area. If you use this impulse again, any previous one ends.</p><hr><p><b>Level (20th)</b> The initial damage is 10d10, and the area damage is 4d10.</p>",
+  "name": "Плач расколотой горы",
+  "html": "<p>Массивная каменная сфера взрывается, вызывая катаклизм из падающих обломков и смертоносной шрапнели. Эти разрушения падают в радиусе 120 футов в виде 20-футового взрыва. Существа в области получают  с простым спасброском Стойкости против вашего КС класса. При провале существо падает <i>Ничком</i>. В течение следующей минуты камни продолжают падать, делая область <i>Сложной местностью</i> и нанося  любому существу, которое заканчивает свой ход в этой области. Если вы снова используете этот импульс, то действие предыдущего заканчивается.</p><hr><p><strong>Уровень (20-й):</strong> Начальный урон равен 10d10, а урон по области 4d10.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -3669,12 +3539,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4235",
-  "source": "Rage of Elements pg. 27",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 27"
  },
  "feat-7625": {
-  "name": "The Thousand Lashes of the Weeping Willow",
-  "html": "<p>You conjure a massive willow tree, which lashes your foes with a thousand branches. The trunk of the weeping willow tree is 10-feet in diameter and appears in an unoccupied space within 500 feet. The tree whips its branches at all your enemies within a 30-foot-radius <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2387\">emanation</a> centered on the willow’s trunk, dealing 10d8 slashing damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2297\">basic</a> Reflex save against your class DC. A creature that fails its save is also overcome with sorrow, becoming <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=92\">slowed</a> 1 for as long as the willow remains, as it weeps uncontrollably. The willow doesn’t target you or your allies.</p><p>The willow tree remains until the end of your next turn, but you can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2317\">Sustain</a> it up to 1 minute. The first time you Sustain the impulse each round, the weeping willow attacks again, dealing 4d8 slashing damage to all enemies in the area with a basic reflex save. If you use this impulse again, the previous one ends.</p><hr><p><b>Level (20th)</b> The initial damage is 14d8, and the Sustained damage is 5d8.</p>",
+  "name": "Тысяча ударов плакучей ивы",
+  "html": "<p>Вы воплощаете массивную иву, осыпающую ваших врагов тысячей ветвей. Ствол плакучей ивы имеет 10 футов в диаметре и появляется в свободном пространстве в радиусе 500 футов. Дерево хлещет своими ветвями по всем врагам в 30-футовой эманации от ствола ивы, нанося  с простым спасброском Рефлекса против вашего КС класса. Существо, провалившее спасбросок, также будет охвачено печалью и становится <i>Замедлено 1</i> пока существует ива, так как оно неудержимо плачет. Ива не нацеливается на вас или ваших союзников.</p><p>Ива остаётся до конца вашего следующего хода, но вы можете её <i>Поддерживать</i> вплоть до 1 минуты. Когда вы \"Поддерживаете\" этот импульс первый раз в раунд, плакучая ива атакует снова, нанося  всем врагам в области с простым спасброском Рефлекса. Если вы используете этот импульс снова, действие предыдущего заканчивается.</p><hr><p><strong>Уровень (20-й):</strong> Начальный урон увеличивается до 14d8, а урон при \"Поддержании\" — до 5d8.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -3705,12 +3574,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=7625",
-  "source": "Pathfinder #202: Severed at the Root pg. 73",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Pathfinder #202: Severed at the Root pg. 73"
  },
  "feat-4295": {
-  "name": "Turn the Wheel of Seasons",
-  "html": "<p>The seasons shift rapidly. This impulse affects a cube 100 feet in each dimension within 1,000 feet. Choose the starting season. The impulse lasts for 4 rounds, proceeding to the next season at the start of each of your turns. You can't use this impulse again until the previous one ends.</p><p><b>Spring</b> Each ally in the cube gains 20 temporary HP that last until the start of your next turn. Any <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=11\">dying</a> ally rolls a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=375\">recovery check</a>, but can't get worse than a success.</p><p><b>Summer</b> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=100\">light</a>) Each enemy in the area is exposed to sunlight and must attempt a Reflex save against your class DC. It's unaffected on a critical success, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=7\">dazzled</a> until the start of your next turn on a success, or <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=1\">blinded</a> until the start of your next turn on a failure.</p><p><b>Autumn</b> Leaves and rain make everything in the area <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=4\">concealed</a> until the start of your next turn, and a cold wind makes each enemy in the area <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=35\">slowed 1</a> until the start of your next turn unless it succeeds at a Fortitude save against your class DC.</p><p><b>Winter</b> Each enemy in the aura takes 5d6 cold damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. A creature that fails its save also takes 2d6 <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent cold damage</a>.</p>",
+  "name": "Поворот колеса сезонов",
+  "html": "<p>Времена года быстро меняются. Этот импульс воздействует на куб со сторонами по 100 футов на расстоянии в радиусе 1.000 футов. Выберите начальное время года. Импульс длится 4 раунда, переходя в следующее время года в начале каждого вашего хода. Вы не можете использовать этот импульс снова, пока не закончится действие предыдущего.</p><p><strong>Весна:</strong> Каждый союзник в области получает 20 временных ОЗ, длящихся до начала вашего следующего хода. Любой союзник <i>При смерти</i> бросает проверку восстановления, но не может получить результат хуже успеха.</p><p><strong>Лето:</strong> (свет) Каждый враг в области подвергается солнечному свету и должен совершить спасбросок Рефлекса против вашего КС класса. При критическом успехе он невредим, при успехе <i>Ослеплен</i> до начала вашего следующего хода, при провале <i>Слепнет</i> до начала вашего следующего хода.</p><p><strong>Осень:</strong> Листья и дождь делают всё в области <i>Скрытым</i> до начала вашего следующего хода, а холодный ветер делает каждого врага в области <i>Замедленным 1</i> до начала вашего следующего хода, если только он не совершит успешный спасбросок Стойкости против вашего КС класса.</p><p><strong>Зима:</strong> Каждый враг в ауре получает 5d6 урона холодом с спасброском Рефлекса против вашего КС класса. При провале существо еще получает 2d6 продолжительного урона холодом.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -3733,12 +3601,11 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4295",
-  "source": "Rage of Elements pg. 35",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 35"
  },
  "feat-4280": {
-  "name": "Usurp the Lunar Reins",
-  "html": "<p>The moon has always been connected to the tides, and now you can grasp that connection. You can create massive amounts of water and control these tides, subverting even the moon's sovereignty over the oceans and seas. Choose an area 50 feet long by 50 feet wide within 500 feet, and choose two different effects from the options provided below. The effects take place in the listed order. <ul><li><b>Flood</b> You create a pool of pure, clean water in the area, which coalesces from ambient moisture. This water must be created on a surface—not in air—and flows normally.</li><li><b>Control</b> You tug on the moon to raise or lower the level of bodies of water in the area by 10 feet. If you control a portion of a larger body of water, the water then equalizes normally.</li><li><b>Modulate</b> With a wave of your hand, you create or smooth ripples, making all bodies of water in the area either calm or turbulent. Making it calm turns <a href=\"https://2e.aonprd.com/Rules.aspx?ID=453\">difficult terrain</a> or greater difficult terrain to calm water, and making it turbulent turns calm water into difficult terrain.</li><li><b>Slow</b> By exercising your rightful control over all water, each creature with the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=165\">water</a> trait in the area must succeed at a Fortitude save against your class DC or be <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=35\">slowed 1</a> (or slowed 2 on a critical failure).</li></ul> Flood and control are permanent and non-magical. Modulate and slow last until the end of your next turn, but you can Sustain the impulse to continue them.</p>",
+  "name": "Присвоить бразды луны",
+  "html": "<p>Луна всегда была связана с приливами и отливами, и теперь вы можете уловить эту связь. Вы можете создавать огромные объемы воды и управлять этими приливами, подрывая даже владычество луны над океанами и морями. Выберите область 50-футового квадрата в радиусе 500 футов, и выберите 2 различных эффекта из предложенных далее вариантов. Эффекты происходят в указанном порядке.</p><ul><li><strong>Потоп:</strong> Вы создаете в области бассейн чистой, прозрачной воды, которая собирается из окружающей влаги. Эта вода должна быть создана на поверхности, а не в воздухе, и она течёт как обычно.</li><li><strong>Управление:</strong> Потянув за луну, вы поднимаете или опускаете уровень водоёмов в области на 10 футов. Если вы контролируете часть большого водоема, то затем уровень воды в нём выравнивается.</li><li><strong>Регулирование:</strong> Взмахом руки вы создаёте или сглаживаете рябь, делая все водоемы в области либо спокойными, либо бурными. Делая воду спокойной, вы превращаете сложную и особо сложную местности в спокойную воду, а делая её бурной превращаете спокойную воду в <i>Сложную местность</i>.</li><li><strong>Замедление:</strong> Осуществляя ваш полноправный контроль над всей водой, каждое существо с признаком вода, находящееся в этой области, должно преуспеть в спасброске Стойкости против вашего КС класса, иначе будет <i>Замедлено 1</i> (или <i>Замедлено 2</i> при критическом провале).</li></ul><p>Потоп и управление — постоянные и немагические. Регулирование и замедление длятся до конца вашего следующего хода, но вы можете \"Поддерживать\" этот импульс, чтобы продолжать их.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
@@ -3761,29 +3628,26 @@
    }
   ],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4280",
-  "source": "Rage of Elements pg. 33",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 33"
  },
  "feat-4204": {
-  "name": "Kinetic Pinnacle",
-  "html": "<p>No one can match the pace at which elements flow from you. You're permanently <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=32\">quickened</a>. You can use your extra action only to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2124\">Channel Elements</a>, use a 1-action <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2125\">Elemental Blast</a>, or use a 1-action <a href=\"https://2e.aonprd.com/Traits.aspx?ID=152\">stance</a> <a href=\"https://2e.aonprd.com/Traits.aspx?ID=502\">impulse</a>.</p>",
+  "name": "Кинетическая кульминация",
+  "html": "<p>Никто не может сравниться с темпом, с которым из вас струятся элементы. Вы постоянно <i>Ускорены</i>. Вы можете использовать свое дополнительное действие только на <i>Проведение стихий</i>, использование <i>Удара стихии</i> за 1 действие или стойки импульса за 1 действие.</p>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4204",
-  "source": "Rage of Elements pg. 23",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 23"
  },
  "feat-4205": {
-  "name": "Omnikinesis",
-  "html": "<p>You can realign your kinetic gate with a thought. Replace one of your <a href=\"https://2e.aonprd.com/Traits.aspx?ID=502\">impulse</a> feats using the same process as reflow elements. You can replace only one, even if you have double reflow.</p>",
-  "prereqText": "reflow elements",
-  "prereqHtml": "reflow elements",
+  "name": "Омникинез",
+  "html": "<p>Вы можете перенастроить свои кинетические врата лишь одной мыслью. Замените одну из своих импульсных способностей, используя тот же процесс, что и при <i>Перенаправлении стихий</i>. Вы можете заменить только 1 способность, даже если у вас есть <i>Двойное перенаправление</i>.</p>",
+  "prereqText": "Перенаправление стихий",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
   "url": "https://2e.aonprd.com/Feats.aspx?ID=4205",
-  "source": "Rage of Elements pg. 23",
-  "note": "Этой способности нет в переводе Дока и Юры — показан оригинал Archives of Nethys."
+  "source": "Rage of Elements pg. 23"
  }
 };

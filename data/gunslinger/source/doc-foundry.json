@@ -1,0 +1,1753 @@
+{
+ "source": "https://roll34.bayracraft.co.in",
+ "system": "8.7.2",
+ "babele": "2.9.1",
+ "pack": "pf2e.feats-srd",
+ "className": "gunslinger",
+ "fetchedAt": "2026-12-15T17:46:03.467Z",
+ "traitNames": {
+  "gunslinger": "Gunslinger",
+  "investigator": "Investigator",
+  "ranger": "Ranger",
+  "concentrate": "Concentrate",
+  "fortune": "Fortune",
+  "flourish": "Flourish",
+  "auditory": "Auditory",
+  "emotion": "Emotion",
+  "fear": "Fear",
+  "fighter": "Fighter",
+  "mental": "Mental",
+  "swashbuckler": "Swashbuckler",
+  "visual": "Visual",
+  "attack": "Attack",
+  "press": "Press",
+  "rogue": "Rogue",
+  "linguistic": "Linguistic"
+ },
+ "links": {
+  "Compendium.pf2e.spells-srd.Item.zlnXpME1T2uvn8Lr": "Исчезающие следы",
+  "Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk": "Прыжок",
+  "Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60": "Ничком",
+  "Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F": "Взаимодействовать",
+  "Compendium.pf2e.feats-srd.Item.xQMz6eDgX75WX2ce": "Запугивающий взгляд",
+  "Compendium.pf2e.feat-effects.Item.9yDGgsjW3vTZt0ez": "Эффект: Прицельный выстрел",
+  "Compendium.pf2e.classfeatures.Item.hmShTfPOcTaKgbf4": "Реагирующий удар",
+  "Compendium.pf2e.spells-srd.Item.HRb2doyaLtaoCfi3": "Фейское сияние [Legacy]",
+  "Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR": "Удар",
+  "Compendium.pf2e.actionspf2e.Item.2HJ4yuEFY1Cast4h": "Прыжок в высоту",
+  "Compendium.pf2e.actionspf2e.Item.JUvAvruz7yRQXfz2": "Прыжок в длину",
+  "Compendium.pf2e.feat-effects.Item.0kO3M46aK64a8ru8": "Эффект: Вызов пистольеро",
+  "Compendium.pf2e.classfeatures.Item.ULOAZWZEokbJC6Rq": "Стрелковая легенда",
+  "Compendium.pf2e.classfeatures.Item.a3pSIKkDVTvvNSRO": "Путь скитальца",
+  "Compendium.pf2e.classfeatures.Item.qRLRrHf0kzaJ7xt0": "Путь пистолеро",
+  "Compendium.pf2e.classfeatures.Item.QWXvksGJhOjXbBqi": "Путь снайпера",
+  "Compendium.pf2e.classfeatures.Item.vB0yVFxJVZwalt2g": "Путь авангарда",
+  "Compendium.pf2e.classfeatures.Item.YryaWAGcHeaRnXzS": "Путь триггербранда",
+  "Compendium.pf2e.classfeatures.Item.OmgtSDV1FubDUqWR": "Путь магического стрелка",
+  "Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.FJGPBhYmD7xTFsrW": "Магический стрелок",
+  "Compendium.pf2e.actionspf2e.Item.jSC5AYEfliOPpO3H": "Перезаряжающий удар",
+  "Compendium.pf2e.actionspf2e.Item.Uq2qy9aGNQ5JcPI1": "В бой",
+  "Compendium.pf2e.actionspf2e.Item.4IxCKbGaEM9nUhld": "Завершить начатое",
+  "Compendium.pf2e.actionspf2e.Item.YMhmebfXAoOFXeSB": "Пробуждение скитальца",
+  "Compendium.pf2e.actionspf2e.Item.RADNqsvAt4gP9FOX": "Перезарядка балагура",
+  "Compendium.pf2e.actionspf2e.Item.EeM0Czaep7G5ZSh5": "Десять шагов",
+  "Compendium.pf2e.actionspf2e.Item.bCDMuu3tE4d6KHrJ": "Ответный огонь пистолеро",
+  "Compendium.pf2e.actionspf2e.Item.rI2MSXR1MQzgQUO7": "Мрачное самодовольство",
+  "Compendium.pf2e.actionspf2e.Item.gBhWEy3ToxQeCLQm": "Перезарядка в укрытии",
+  "Compendium.pf2e.actionspf2e.Item.Tlrde2xh7AhesXNB": "Один выстрел — один труп",
+  "Compendium.pf2e.actionspf2e.Item.vO0Y1dVjNfbDyT4S": "Роковой выстрел",
+  "Compendium.pf2e.actionspf2e.Item.O1iircZOOCo42r9Y": "Призрачный выстрел",
+  "Compendium.pf2e.actionspf2e.Item.9kIvFxA5V9rvNWiH": "Вдумчивая перезарядка",
+  "Compendium.pf2e.actionspf2e.Item.TSDbyYRQwhIyY2Oq": "Энергетический выстрел",
+  "Compendium.pf2e.actionspf2e.Item.DYn1igFjCGJEiP22": "Возврат амуниции",
+  "Compendium.pf2e.actionspf2e.Item.Fe487XZBdqEI2InL": "Рассеивающая пуля",
+  "Compendium.pf2e.actionspf2e.Item.WpCs3QmPVn8SRbXy": "На волоске",
+  "Compendium.pf2e.actionspf2e.Item.DFRLID6lIRw7CzOT": "Поймать в ловушку",
+  "Compendium.pf2e.actionspf2e.Item.UyMkWfVqdabLTgkH": "Развести",
+  "Compendium.pf2e.actionspf2e.Item.NYR2IdfUiHevdt1V": "Сломить",
+  "Compendium.pf2e.actionspf2e.Item.tw1KDRPdBAkg5DlS": "Расчистить путь",
+  "Compendium.pf2e.actionspf2e.Item.9MJcQEMVVrmMyGyq": "Живое укрепление",
+  "Compendium.pf2e.actionspf2e.Item.6OZfIjiPjWTIe7Pr": "Вращающееся сокрушение",
+  "Compendium.pf2e.actionspf2e.Item.A4L90h7FIgO5EyBx": "Осадный разрушитель"
+ },
+ "rolls": {
+  "@Damage[1d6[persistent,untyped]]": "1d6 продолжительного урона",
+  "@Damage[1d6[untyped]]": "1d6 урона",
+  "@Damage[2d6[persistent,untyped]]": "2d6 продолжительного урона",
+  "@Damage[3d6[persistent,untyped]]": "3d6 продолжительного урона",
+  "@Damage[1d6[precision]]": "1d6 точного урона",
+  "@Check[reflex|against:class]": "СпасбросокРефлекса"
+ },
+ "features": {
+  "Slinger's Precision": {
+   "id": "vXbk7Nm1TOTTUNvF",
+   "pack": "pf2e.classfeatures",
+   "name": "Точность стрелка",
+   "description": "<p>Вы наносите дополнительные 2 точного урона \"Ударами\", используя не-@Trait[Repeating]{многозарядные} арбалеты, и дополнительные 1d4 точного урона \"Ударами\", используя не-@Trait[Repeating]{многозарядное} огнестрельное оружие.</p><p>Если у вас есть особенность класса @UUID[Compendium.pf2e.classfeatures.Item.ULOAZWZEokbJC6Rq], этот дополнительный точный урон увеличивается до +3 для не-@Trait[Repeating]{многозарядных} арбалетов и до 1d6 для не-@Trait[Repeating]{многозарядного} огнестрельного оружия.</p><p>Если вы используете @Trait[Combination]{комбинированное} оружие, дистанционной формой которого является арбалет или огнестрельное оружие, вы можете использовать своё мастерство обращения с арбалетами и огнестрельным оружием для атак, совершаемых этим оружием в форме ближнего боя.</p>"
+  },
+  "Stubborn": {
+   "id": "Wpdeh6EkcAKA60oH",
+   "pack": "pf2e.classfeatures",
+   "name": "Упрямство",
+   "description": "<p>Вам не нравится, когда вам указывают что делать, и вы не сдаетесь. Ваше мастерство спасбросков Воли улучшается до эксперта. При провале, но не критическом, спасброска Воли против эффекта, дающего вам состояние @UUID[Compendium.pf2e.conditionitems.Item.9qGBRpbX9NEwtAAr]{Под контролем}, вы можете в начале своего следующего хода совершить второй спасбросок против этого эффекта. В случае успеха второго спасброска состояние @Condition[Controlled]{под контролем} заканчивается, однако любые другие эффекты остаются. Как обычно, провал этого второго спасброска не позволяет вам совершить третий спасбросок в следующий ход.</p>"
+  },
+  "Gunslinger Weapon Mastery": {
+   "id": "9nRT8aq05Fy2D3i3",
+   "pack": "pf2e.classfeatures",
+   "name": "Оружейное мастерство стрелка",
+   "description": "<p>Вы полностью понимаете лучший способ применять свои уникальные оружия. Ваше мастерство обращения с простым и воинским огнестрельным оружием и арбалетами улучшается до мастера. Ваше мастерство безоружных атак, а также обращения с продвинутым огнестрельным оружием и арбалетами, простым оружием и воинским оружием улучшается до эксперта. Вы получаете доступ к эффектам критической специализации огнестрельного оружия и арбалетов.</p>"
+  },
+  "Advanced Deed": {
+   "id": "3JLW5vPshsJf3nCY",
+   "pack": "pf2e.classfeatures",
+   "name": "Продвинутый приём",
+   "description": "<p>Вы овладели новой мощной техникой выбранного пути. Вы получаете продвинутый приём пути стрелка, выбранного на 1-м уровне.</p>"
+  },
+  "Blast Dodger": {
+   "id": "Uz2Izzi5A8N6Dxjn",
+   "pack": "pf2e.classfeatures",
+   "name": "Уклонение от взрывов",
+   "description": "<p>Ваши рефлексы необычайно остры. Ваше мастерство спасбросков Рефлекса улучшается до мастера. Когда при спасброске Рефлекса вы получаете успех, результат считается критическим успехом.</p>"
+  },
+  "Gunslinging Legend": {
+   "id": "ULOAZWZEokbJC6Rq",
+   "pack": "pf2e.classfeatures",
+   "name": "Стрелковая легенда",
+   "description": "<p>Вы научились уникальным приемам владения огнестрельным оружием и арбалетами, что даёт вам непревзойденное мастерство в их использовании. Ваше мастерство обращения с простым и воинским огнестрельным оружием и арбалетами улучшается до легенды. Ваше мастерство обращения с продвинутым огнестрельным оружием и арбалетами улучшается до мастера. Ваше мастерство безоружных атак, а также обращения с простым и воинским оружием, улучшается до мастера.</p>"
+  },
+  "Greater Deed": {
+   "id": "yc9RuXXxmZ9YidH6",
+   "pack": "pf2e.classfeatures",
+   "name": "Выдающийся приём",
+   "description": "<p>Вы овладели исключительной техникой выбранного пути. Вы получаете выдающийся приём пути стрелка, выбранного на 1-м уровне.</p>"
+  },
+  "Lead Constitution": {
+   "id": "i7NKYQNGu5AaR1qb",
+   "pack": "pf2e.classfeatures",
+   "name": "Свинцовое тело",
+   "description": "<p>По вашим венам течёт порох. Ваше мастерство спасбросков Стойкости улучшается до мастера. Когда при спасброске Стойкости вы получаете успех, результат считается критическим успехом.</p>"
+  },
+  "Shootist's Edge": {
+   "id": "RkofVX55ciXZyfAA",
+   "pack": "pf2e.classfeatures",
+   "name": "Преимущество стрелка",
+   "description": "<p>Вы совершаете выстрелы, которые другие считают невозможными. Ваше мастерство КС класса стрелка улучшается до мастера. При использовании дистанционного оружия с которым вы мастер или лучше, вы игнорируете штраф атаки оружия во 2-м и 3-м шагах дистанции оружия.</p>"
+  },
+  "Gunslinger's Way": {
+   "id": "LDqVxLKrwEqSegiu",
+   "pack": "pf2e.classfeatures",
+   "name": "Путь стрелка",
+   "description": "<p>У всех стрелков есть свой конкретный путь, которому они следуют - сочетание философии и боевого стиля, определяющее как они сражаются, и оружие, которым они в совершенстве владеют. На 1-м уровне ваш путь даёт вам начальный приём - уникальное действие перезарядки, называемое перезарядкой стрелка, и мастерство определенного навыка. На последующих уровнях вы получаете продвинутый и выдающийся приёмы, а также доступ к уникальным способностям вашего пути.</p><p><strong>@UUID[Compendium.pf2e.classfeatures.Item.a3pSIKkDVTvvNSRO]</strong> Вы бродите по полю боя, чувствуя себя одинаково комфортно как в бою, так и вне его.</p><p><strong>@UUID[Compendium.pf2e.classfeatures.Item.qRLRrHf0kzaJ7xt0]</strong> Вы тщательно держите дистанцию в 10 шагов с пистолетом в руке.</p><p><strong>@UUID[Compendium.pf2e.classfeatures.Item.QWXvksGJhOjXbBqi]</strong> Вы практикуете методичный стиль стрельбы, совершая выстрелы из дальних укрытий.</p><p><strong>@UUID[Compendium.pf2e.classfeatures.Item.vB0yVFxJVZwalt2g]</strong> Вы полагаетесь на брутальный боевой стиль, в котором используется тяжёлое оружие и взрывные атаки.</p><p><strong>@UUID[Compendium.pf2e.classfeatures.Item.YryaWAGcHeaRnXzS]</strong> Вы предпочитаете огнестрельное оружие, хорошо работающее как в ближнем, так и в дальнем бою</p><p><strong>@UUID[Compendium.pf2e.classfeatures.Item.OmgtSDV1FubDUqWR]</strong> Вы дополняете свое стрелковое искусство магическими приемами. Этот путь относится к классовому архетипу @UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.FJGPBhYmD7xTFsrW]</p>"
+  }
+ },
+ "options": {
+  "Way of the Drifter": {
+   "id": "a3pSIKkDVTvvNSRO",
+   "pack": "pf2e.classfeatures",
+   "name": "Путь скитальца",
+   "description": "<p>Вы — странник, путешествующий по землям в компании со своим пистолетом и оружием ближнего боя. Возможно, вы учились сражаться клинком и пистолетом, будучи пиратом из Кандалов, осваивали ручницу и катану в Минкае или тренировались с топором и клановым пистолетом в Донган Холде. Вы выигрываете сражения, полагаясь на мобильность и гибкое использование своего оружия.</p><p><strong>Перезарядка стрелка:</strong> @UUID[Compendium.pf2e.actionspf2e.Item.jSC5AYEfliOPpO3H]</p><p><strong>Приёмы:</strong> <em>Начальный:</em> @UUID[Compendium.pf2e.actionspf2e.Item.Uq2qy9aGNQ5JcPI1]; <em>Продвинутый:</em> @UUID[Compendium.pf2e.actionspf2e.Item.4IxCKbGaEM9nUhld]; <em>Великий:</em> @UUID[Compendium.pf2e.actionspf2e.Item.YMhmebfXAoOFXeSB]</p><p><strong>Навык пути:</strong> Акробатика</p>"
+  },
+  "Way of the Pistolero": {
+   "id": "qRLRrHf0kzaJ7xt0",
+   "pack": "pf2e.classfeatures",
+   "name": "Путь пистолеро",
+   "description": "<p>Будь вы профессиональным дуэлянтом или артистом вертящим пистолетом, у вас шустрые ноги и быстрые руки, которые никогда вас не подводят, а также не менее острый ум и язык, чтобы подколоть ваших врагов. Вы можете держать одну руку свободной или выработать амбидекстрию для парных оружий. В любом случае, вы держитесь достаточно близко к врагам, чтобы использовать свои превосходные рефлексы, оставляя при этом достаточно пространства для безопасной стрельбы.</p><p><strong>Перезарядка стрелка:</strong> @UUID[Compendium.pf2e.actionspf2e.Item.RADNqsvAt4gP9FOX]</p><p><strong>Приёмы:</strong> <em>Начальный:</em> @UUID[Compendium.pf2e.actionspf2e.Item.EeM0Czaep7G5ZSh5]; <em>Продвинутый:</em> @UUID[Compendium.pf2e.actionspf2e.Item.bCDMuu3tE4d6KHrJ]; <em>Великий:</em> @UUID[Compendium.pf2e.actionspf2e.Item.rI2MSXR1MQzgQUO7]</p><p><strong>Навык пути:</strong> выберите Запугивание или Обман</p>"
+  },
+  "Way of the Sniper": {
+   "id": "QWXvksGJhOjXbBqi",
+   "pack": "pf2e.classfeatures",
+   "name": "Путь снайпера",
+   "description": "<p>Вы практикуете стиль стрельбы, основанный на безошибочной точности и идеальном попадании с первого выстрела. Вы прячетесь или находитесь на расстоянии, оставаясь в стороне от боя и неся незримую смерть своим врагам.</p><p><strong>Перезарядка стрелка:</strong> @UUID[Compendium.pf2e.actionspf2e.Item.gBhWEy3ToxQeCLQm]</p><p><strong>Приёмы:</strong> <em>Начальный:</em> @UUID[Compendium.pf2e.actionspf2e.Item.Tlrde2xh7AhesXNB]; <em>Продвинутый:</em> @UUID[Compendium.pf2e.actionspf2e.Item.vO0Y1dVjNfbDyT4S]; <em>Великий:</em> @UUID[Compendium.pf2e.actionspf2e.Item.O1iircZOOCo42r9Y]</p><p><strong>Навык пути:</strong> Скрытность</p>"
+  },
+  "Way of the Spellshot": {
+   "id": "OmgtSDV1FubDUqWR",
+   "pack": "pf2e.classfeatures",
+   "name": "Путь магического стрелка",
+   "description": "<p>Вы изучили тонкости магии и технологии, смешивая их вместе для смертоносных результатов. Вы совмещаете знание арканных теорий с сильной связью к избранному вами оружию, что позволяет вам проявлять уникальные эффекты, сочетая смертоносные навыки владения огнестрельным оружием с некоторым количеством заклинаний. Вы можете насыщать энергией своё оружие и создавать пули из воздуха. По мере развития вы научитесь фазировать пули сквозь стены или даже телепортироваться туда, куда летят ваши пули. При выборе этого классового архетипа, вы должны выбрать @UUID[Compendium.pf2e.feats-srd.Item.BwDIwjHasZwcd61Z]{Посвящение магического стрелка} в качестве классовой способности 2-го уровня.</p><p><strong>Предварительные условия:</strong> Вы должны быть стрелком.</p><p><strong>Изменения магического стрелка:</strong> Вместо выбора пути из вариантов, представленных в классе стрелка, у вас путь магического стрелка. Он обладает следующим навыком пути, перезарядкой стрелка и действиями. Вы получаете эти умения на тех же уровнях, что и ваш класс, как обычно. Вы используете Интеллект для своего КС класса.</p><p><strong>Навык пути:</strong> Аркана</p><p><strong>Перезарядка стрелка:</strong> @UUID[Compendium.pf2e.actionspf2e.Item.9kIvFxA5V9rvNWiH]</p><p><strong>Приёмы</strong> <em>Начальный:</em> @UUID[Compendium.pf2e.actionspf2e.Item.TSDbyYRQwhIyY2Oq]; <em>Продвинутый:</em> @UUID[Compendium.pf2e.actionspf2e.Item.DYn1igFjCGJEiP22]; <em>Великий:</em> @UUID[Compendium.pf2e.actionspf2e.Item.Fe487XZBdqEI2InL]</p>"
+  },
+  "Way of the Triggerbrand": {
+   "id": "YryaWAGcHeaRnXzS",
+   "pack": "pf2e.classfeatures",
+   "name": "Путь триггербранда",
+   "description": "<p>Вы предпочитаете огнестрельное оружие, которое хорошо работает как в ближнем, так и в дальнем бою, особенно такое, которое позволяет вам проявить немного стиля и изящества. Вы можете быть выжившим, собравшим свое оружие из уличного металлолома Города Смога, или знатным обладателем заказного оружия от мастера-кузнеца для дуэлей среди элиты Алкенстара. Вы получаете доступ к @Trait[Combination]{комбинированному} оружию.</p><p><strong>Перезарядка стрелка:</strong> @UUID[Compendium.pf2e.actionspf2e.Item.WpCs3QmPVn8SRbXy]</p><p><strong>Приёмы:</strong> <em>Начальный:</em> @UUID[Compendium.pf2e.actionspf2e.Item.DFRLID6lIRw7CzOT]; <em>Продвинутый:</em> @UUID[Compendium.pf2e.actionspf2e.Item.UyMkWfVqdabLTgkH]; <em>Великий:</em> @UUID[Compendium.pf2e.actionspf2e.Item.NYR2IdfUiHevdt1V]</p><p><strong>Навык пути:</strong> Воровство</p>"
+  },
+  "Way of the Vanguard": {
+   "id": "vB0yVFxJVZwalt2g",
+   "pack": "pf2e.classfeatures",
+   "name": "Путь авангарда",
+   "description": "<p>Вы практикуете уникальный стиль боя, зарождённый дварфийскими осадными инженерами, используя тяжёлое оружие с широкими зонами поражения, чтобы пробивать бреши в рядах противника, расчищать проход для своих союзников и защищать завоёванную территорию.</p><p><strong>Перезарядка стрелка:</strong> @UUID[Compendium.pf2e.actionspf2e.Item.tw1KDRPdBAkg5DlS]</p><p><strong>Приёмы:</strong> <em>Начальный:</em> @UUID[Compendium.pf2e.actionspf2e.Item.9MJcQEMVVrmMyGyq]; <em>Продвинутый:</em> @UUID[Compendium.pf2e.actionspf2e.Item.6OZfIjiPjWTIe7Pr]; <em>Великий:</em> @UUID[Compendium.pf2e.actionspf2e.Item.A4L90h7FIgO5EyBx]</p><p><strong>Навык пути:</strong> Атлетика</p>"
+  }
+ },
+ "feats": [
+  {
+   "id": "XLoRtMn48f2KKvsu",
+   "slug": "blast-lock",
+   "name": "Прострелить замок",
+   "nameEn": "Blast Lock",
+   "level": 1,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "attack",
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете заряженным огнестрельным оружием.</p><hr /><p>Иногда для преодоления кратчайшего расстояния между двумя точками необходимо устранить одно-два препятствия. Вы стреляете из своего огнестрельного оружия в замок в радиусе 10 футов. Совершите бросок атаки против его КС для @UUID[Compendium.pf2e.actionspf2e.Item.2EE4aF4SZpYf0R6H]{Вскрытия замка}.</p><hr /><p><strong>Критический успех:</strong> Вы открываете замок или получаете 2 успеха в открытии сложного замка.</p><p><strong>Успех:</strong> Вы открываете замок, или получаете 1 успех в открытии сложного замка.</p><p><strong>Провал:</strong> Вам не удается открыть замок и из-за вашего выстрела его сложнее открыть. Дальнейшие попытки \"Вскрыть замок\" или <em>\"Прострелить замок\"</em> получают штраф обстоятельства −2.</p><p><strong>Критический провал:</strong> Вам не удается открыть замок и из-за вашего выстрела его намного сложнее открыть. Дальнейшие попытки \"Вскрыть замок\" или <em>\"Прострелить замок\"</em> получают штраф обстоятельства −4.</p>"
+  },
+  {
+   "id": "IzkL60LlKzbKIhY1",
+   "slug": "cover-fire",
+   "name": "Огневая поддержка",
+   "nameEn": "Cover Fire",
+   "level": 1,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "value": 1,
+    "max": 1,
+    "per": "round"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в раунд</p><p><strong>Требования:</strong> Вы владеете заряженным арбалетом или огнестрельным оружием</p><hr /><p>Вы открываете огонь на подавление, чтобы защитить союзников, заставляя врагов укрываться от ваших диких атак. Совершите @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} с помощью арбалета или огнестрельного оружия; перед вашим броском атаки цель должна решить будет ли она уклоняться от него. Если цель уклоняется, то получает бонус обстоятельства +2 к КБ против вашей атаки, или бонус обстоятельства +4 к КБ если у нее есть @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#ukrytie]{Укрытие}. Еще она до конца своего следующего хода получает штраф обстоятельства −2 к броскам атаки дальнего боя. Если цель решает не уклоняться, то вы получаете бонус обстоятельства +1 к своему броску атаки этого \"Удара\".</p>"
+  },
+  {
+   "id": "s6h0xkdKf3gecLk6",
+   "slug": "crossbow-crack-shot",
+   "name": "Арбалетный знаток",
+   "nameEn": "Crossbow Crack Shot",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы исключительно искусны в обращении с арбалетами. Первый раз в раунд, когда вы @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Взаимодействуете}, чтобы перезарядить арбалет, которым владеете, включая действия \"Взаимодействовать\" в рамках перезарядки стрелка и подобные эффекты, вы увеличиваете шаг дистанции для следующего @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удара} этим оружием на 10 футов и наносите дополнительные 1 точного урона за кость урона оружия этим \"Ударом\". Если у вашего арбалета есть признак @Trait[Backstabber]{предательское} и вы атакуете @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнутую врасплох} цель, то вместо обычных преимуществ этой способности признак @Trait[Backstabber]{предательское} наносит дополнительные 2 точного урона за каждую кость урона оружия.</p>"
+  },
+  {
+   "id": "sjChYEuEWPqndCSK",
+   "slug": "dual-weapon-reload",
+   "name": "Перезарядка с двумя оружиями",
+   "nameEn": "Dual-Weapon Reload",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Стрелок или Посвящение воина с двойным оружием"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы носите свои боеприпасы таким образом, чтобы можно было заряжать их, удерживая два оружия. Если вы владеете двумя одноручными оружиями, каждое из которых находится в отдельной руке, вам не нужна свободная рука для перезарядки одноручного оружия дальнего боя, которым вы владеете.</p>"
+  },
+  {
+   "id": "6LFBPpPPJjDq07fg",
+   "slug": "hit-the-dirt",
+   "name": "На землю!",
+   "nameEn": "Hit the Dirt!",
+   "level": 1,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Существо, которое вы можете видеть, совершает по вам @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} дальнего боя</p><hr /><p>Вы уклоняетесь от опасности. Вы делаете @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]. Ваше движение дает вам бонус обстоятельства +2 к КБ против спровоцировавшей атаки. Независимо от попадания или промаха спровоцировавшей атаки, вы падаете @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60] после завершения \"Прыжка\".</p>"
+  },
+  {
+   "id": "lFVqejlf52cdYrZy",
+   "slug": "munitions-crafter",
+   "name": "Изготовитель боеприпасов",
+   "nameEn": "Munitions Crafter",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>В некоторых местах пули и бомбы могут быть дефицитом, поэтому вы научились делать свои собственные. Вы становитесь обучены Ремеслу и получаете @UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.Jkl5KOZih7MoMqAJ#preimushestva-prodvinutoj-alhimii]{Преимущества продвинутой алхимии}. Вы можете использовать их для создания ежедневных @Trait[Consumable]{расходуемых} предметов в количестве, равном 4 + половина вашего уровня (округлённой до большего целого); эти расходуемые предметы должны быть @Trait[Bomb]{бомбами} или @Trait[Alchemical]{алхимической} амуницией.</p><p>Вы также получаете @UUID[Compendium.pf2e.equipment-srd.Item.qCEOZ6109Yo34tRx]{Книгу формул} с формулами @UUID[Compendium.pf2e.equipment-srd.Item.AOOQJfSkTPiSzfB9]{Чёрного пороха} и 4 @Trait[Common]{обычных} или @Trait[Uncommon]{необычных} типов @Trait[Alchemical]{алхимической} амуниции или @Trait[Bomb]{бомб} 1-го уровня на ваш выбор.</p><p>Создавая @Trait[Alchemical]{алхимическую} амуницию (в том числе патроны с чёрным порохом или порции чёрного пороха) с помощью продвинутой алхимии, вы изготавливаете их партиями по 4 (это значит, что если вы 4-го уровня и использовали все свои расходуемые предметы от быстрой алхимии на создание @Trait[Alchemical]{алхимической} амуниции, вы можете создать максимум до 24 боеприпасов). Вы не можете использовать продвинутую алхимию, чтобы создавать @UUID[Compendium.pf2e.equipment-srd.Item.sHBk2pY0I6dCW2Mw]{Рожки} и @UUID[Compendium.pf2e.equipment-srd.Item.3bZcqRUWQcPe2y8M]{Бочонки} чёрного пороха.</p>"
+  },
+  {
+   "id": "dWbISC0di0r4oPCi",
+   "slug": "sword-and-pistol",
+   "name": "Меч и пистолет",
+   "nameEn": "Sword and Pistol",
+   "level": 1,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вам комфортно владеть арбалетом или огнестрельным оружием в одной руке и оружием ближнего боя в другой, совмещая атаки ближнего боя с выстрелами. Когда вы совершаете успешный @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} дальнего боя по противнику в вашей досягаемости, своим одноручным огнестрельным оружием или одноручным арбалетом, этот враг @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнут врасплох} против вашей следующей атаки ближнего боя одноручным оружием ближнего боя.</p><p>Когда вы совершаете успешный \"Удар\" по врагу своим одноручным оружием ближнего боя, то ваш следующий \"Удар\" дальнего боя по противнику одноручным огнестрельным оружием или одноручным арбалетом не провоцирует реакции, которые бы сработали на атаку дальнего боя, но не на ближний бой, как например @UUID[Compendium.pf2e.classfeatures.Item.hmShTfPOcTaKgbf4]. Любое из этих преимуществ пропадает, если не использовано до конца вашего следующего хода.</p>"
+  },
+  {
+   "id": "Id6C7qTQ3EX4ui2o",
+   "slug": "bullet-and-a-broadside",
+   "name": "Пуля и бортовой залп",
+   "nameEn": "Bullet and a Broadside",
+   "level": 2,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>@Glyph[Action 1] или @Glyph[Action 2]</p><p><strong>Требования:</strong> Вы владеете арбалетом или огнестрельным оружием и стоите рядом с осадным орудием.</p><hr /><p>Вы знакомы с оружием дальнего боя всех размеров и можете эффективно использовать его в паре. Если вы потратили одно действие, вы @UUID[Compendium.pf2e-ru.journals.JournalEntry.ea3hv2qXYKKeNphO.JournalEntryPage.3RZZM278MoFaJboD#strelьba]{Стреляете} из осадного оружия и \"Ударяете\" своим арбалетом или огнестрельным оружием, в любом порядке, используя один и тот же штраф множественных атак для обеих атак. Если вы потратили два действия, вы @UUID[Compendium.pf2e-ru.journals.JournalEntry.ea3hv2qXYKKeNphO.JournalEntryPage.3RZZM278MoFaJboD#zaryadka]{Заряжаете} осадную машину и \"Взаимодействуете\", чтобы перезарядить арбалет или огнестрельное оружие, в любом порядке, и вам не нужна свободная рука для этого.</p>"
+  },
+  {
+   "id": "corjPSTUKB02gkqN",
+   "slug": "defensive-armaments",
+   "name": "Защитное вооружение",
+   "nameEn": "Defensive Armaments",
+   "level": 2,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы используете увесистое арбалеты или огнестрельное оружие, чтобы защищаться. Любое двуручное огнестрельное оружие и двуручные арбалеты, которыми вы владеете, получают признак @Trait[Parry]{парирование}. Если подходящее оружие уже имеет признак @Trait[Parry]{парирование}, то увеличьте даваемый им бонус обстоятельства к КБ с +1 до +2. Пока вы парируете этим оружием, вы иммунны к урону @Trait[Splash]{брызгами}.</p>"
+  },
+  {
+   "id": "Stydu9VtrhQZFZxt",
+   "slug": "fake-out",
+   "name": "Одурачить",
+   "nameEn": "Fake Out",
+   "level": 2,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "gunslinger",
+    "visual"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Союзник готов использовать действие требующее броска атаки, целясь в существо в пределах 1-го шага дистанции вашего оружия</p><p><strong>Требования:</strong> Вы владеете заряженным арбалетом или огнестрельным оружием.</p><hr /><p>Умелым взмахом своего оружия, вы заставляете врага признать вас угрозой. Совершите бросок атаки, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.HCl3pzVefiv9ZKQW]{Помочь} спровоцировавшей атаке. Если вы с начала своего прошлого хода, нанесли урон этому врагу, этим же оружием, то получаете к этому броску бонус обстоятельства +1.</p>"
+  },
+  {
+   "id": "A2EBy2L4acrehiAA",
+   "slug": "pistol-twirl",
+   "name": "Крутить пистолетом",
+   "nameEn": "Pistol Twirl",
+   "level": 2,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Обучен Обману"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете заряженным одноручным дистанционным оружие</p><hr /><p>Ваши быстрые жесты и талант к выступлению отвлекают противника, делая его уязвимым для ваших последующих атак. Вы делаете @UUID[Compendium.pf2e.actionspf2e.Item.QNAVeNKtHA0EUw4X]{Финт} против противника в пределах 1-го шага дистанции требуемого оружия, а не в досягаемости ближнего боя. При успехе он @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнут врасплох} для ваших атак ближнего и дальнего боя. При критическом провале вы застигнуты врасплох для атак ближнего и дальнего боя этого противника.</p>"
+  },
+  {
+   "id": "qFt6zyWVX1njJf1l",
+   "slug": "quick-draw",
+   "name": "Быстрый выхват",
+   "nameEn": "Quick Draw",
+   "level": 2,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "gunslinger",
+    "ranger",
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы достаете оружие и атакуете одним движением. Вы используете @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F], чтобы достать оружие, и потом совершаете @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR] этим оружием.</p>"
+  },
+  {
+   "id": "BmAk6o14CutgnIOG",
+   "slug": "risky-reload",
+   "name": "Рискованная перезарядка",
+   "nameEn": "Risky Reload",
+   "level": 2,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "flourish",
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете огнестрельным оружием.</p><hr /><p>Вы практиковали технику быстрой перезарядки своего огнестрельного оружия, но её применение опасно для его функциональности. @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Взаимодействуйте} для перезарядки огнестрельного оружия, а затем совершите из него @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар}. Если этот \"Удар\" промахивается, оружие даёт осечку.</p>"
+  },
+  {
+   "id": "XQEoKoFtq8n3wgA3",
+   "slug": "warning-shot",
+   "name": "Предупредительный выстрел",
+   "nameEn": "Warning Shot",
+   "level": 2,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Обучен Запугиванию"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете заряженным огнестрельным оружием.</p><hr /><p>Кому нужны слова, когда грохот выстрела гораздо лаконичнее? Вы пытаетесь @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Деморализовать} противника, стреляя в воздух, используя максимальную дистанцию огнестрельного оружия вместо обычных 30 футов. Эта проверка не получает штраф обстоятельства –4, если цель не имеет с вами общего языка.</p>"
+  },
+  {
+   "id": "Q1O4P1YIkCfeedHH",
+   "slug": "alchemical-shot",
+   "name": "Алхимический заряд",
+   "nameEn": "Alchemical Shot",
+   "level": 4,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> У вас есть надетая или находящаяся в руке алхимическая бомба, и вы владеете арбалетом или огнестрельным оружием.</p><hr /><p>Вы отработали технику смешивания алхимических бомб с заряженным патроном. Вы @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Взаимодействуете}, чтобы достать бомбу (если она ещё не в руке) и выливаете её содержимое в амуницию, расходуя бомбу — затем вы возвращаете руку на требуемое оружие. Далее делаете @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} огнестрельным оружием. Этот \"Удар\" наносит урон того же типа, что и бомба (например, огненный для @UUID[Compendium.pf2e.equipment-srd.Item.yd3kEK21YknZLlcT]{Алхимического огня}) и дополнительные @Damage[1d6[persistent,untyped]] того же типа что и бомба. Если \"Удар\" проваливается, вы получаете @Damage[1d6[untyped]] типа использованной бомбы, а огнестрельное оружие даёт осечку.</p><p>Продолжительный урон увеличивается до @Damage[2d6[persistent,untyped]] если бомба 11-го уровня или выше, или @Damage[3d6[persistent,untyped]], если она 17-го уровня или выше.</p>"
+  },
+  {
+   "id": "vPZxFpq7XkRmE3Uc",
+   "slug": "black-powder-boost",
+   "name": "Ускорение чёрным порохом",
+   "nameEn": "Black Powder Boost",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете заряженным огнестрельным оружием.</p><hr /><p>Вы стреляете из своего оружия во время прыжка, используя отдачу, чтобы пролететь дальше. Вы делаете @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk] и разряжаете своё огнестрельное оружие, чтобы добавить бонус состояния +10 футов к преодолеваемому расстоянию. Если вы тратите 2 действия на <em>\"Ускорение чёрным порохом\"</em> то вы вместо этого делаете @UUID[Compendium.pf2e.actionspf2e.Item.2HJ4yuEFY1Cast4h] или @UUID[Compendium.pf2e.actionspf2e.Item.JUvAvruz7yRQXfz2].</p><hr /><p><strong>Особенность:</strong> Умение, позволяющее вам \"Прыгать\" в длину или в высоту за 1 действие (как способность навыка @UUID[Compendium.pf2e.feats-srd.Item.ZBhvJ9O8MvBFAlhq]{Быстрый прыжок} тоже дают вам использовать <em>\"Ускорение чёрным порохом\"</em> для этих прыжков за одно действие.</p>"
+  },
+  {
+   "id": "rPbh7sOhhL7i3j1z",
+   "slug": "greenwatch-initiate",
+   "name": "Посвящение Зеленой Стражи",
+   "nameEn": "Greenwatch Initiate",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "gunslinger",
+    "investigator",
+    "ranger"
+   ],
+   "rarity": "rare",
+   "prerequisites": [
+    "Обучен Выживанию"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы прошли базовую подготовку для рекрутов Зеленой Стражи. Вы становитесь экспертом Выживания и получаете способности навыков @UUID[Compendium.pf2e.feats-srd.Item.urQZwmzg2kS53vd5]{Опытный следопыт} и @UUID[Compendium.pf2e.feats-srd.Item.tGIXuk0XeWmG04CX]{Изучение дикой природы}.</p>"
+  },
+  {
+   "id": "dC14a0DZqDBA9B8g",
+   "slug": "instant-backup",
+   "name": "Мгновенный резерв",
+   "nameEn": "Instant Backup",
+   "level": 4,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Ваша атака огнестрельным оружием даёт осечку.</p><hr /><p>Даже если ваше огнестрельное оружие даёт осечку, вы быстро достаёте запасное. Если хотите, то @UUID[Compendium.pf2e.actionspf2e.Item.wQYmDStjdjn0I26t]{Отпустите} давшее осечку оружие и @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Взаимодействуете}, чтобы достать оружие, требующее для использования такое же или меньшее количество рук.</p>"
+  },
+  {
+   "id": "KU6nyh8DyQ7NoRQj",
+   "slug": "ostentatious-reload",
+   "name": "Показная перезарядка",
+   "nameEn": "Ostentatious Reload",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Обучен Выступлению"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете двумя одноручными огнестрельными оружиями.</p><hr /><p>Каждый хороший Смутьян знает, что стиль может быть так же важен, как и суть, если только вы не испортите подачу. Совершите проверку @Check[performance|dc:@self.level|adjustment:-2]{Выступления} с легким КС для вашего уровня, пока вы крутитесь вокруг своего оружия и жонглируете боеприпасами, чтобы перезарядить его.</p><hr /><p><strong>Критический успех:</strong> Вы @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F] чтобы перезарядить до двух огнестрельных оружий, которым вы владеете в данный момент.</p><p><strong>Успех:</strong> Вы @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F] чтобы перезарядить одно огнестрельное оружие, которым вы владеете в данный момент.</p><p><strong>Провал:</strong> Вы роняете одно из требуемых огнестрельных оружий и патрон на землю в своем пространстве.</p><p><strong>Критический провал:</strong> Вы роняете оба огнестрельных оружия и два патрона на землю в вашем пространстве.</p>"
+  },
+  {
+   "id": "zgljg4gVI6i1Fpb5",
+   "slug": "paired-shots",
+   "name": "Парные выстрелы",
+   "nameEn": "Paired Shots",
+   "level": 4,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете двумя оружиями, каждое из которых может быть либо заряженным одноручным огнестрельным либо заряженным одноручным арбалетом</p><hr /><p>Ваши выстрелы попадают одновременно. Сделайте 2 @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удара}, по одному из обоих дистанционных оружий, каждый используя ваш текущий штраф множественных атак. Оба \"Удара\" должны быть по одной цели.</p><p>Если обе атаки попадают, объедините их урон и потом добавьте любые применимые эффекты обоих оружий. Вы добавляете любой точный урон только 1 раз, к атаке на свой выбор. Сложите урон обоих \"Ударов\" и примените сопротивления и слабости только 1 раз. При расчете вашего штрафа множественных атак это считается двумя атаками.</p>"
+  },
+  {
+   "id": "meQJfsKVar9tm6c9",
+   "slug": "running-reload",
+   "name": "Перезарядка в движении",
+   "nameEn": "Running Reload",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "gunslinger",
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете перезаряжать свое оружие во время движения. Вы @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Перемещаетесь}, @UUID[Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB]{Шагаете} или @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Крадетесь}, после чего @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Взаимодействуете} для перезарядки оружия.</p>"
+  },
+  {
+   "id": "HBZSP3ABqmsV9FXH",
+   "slug": "advanced-shooter",
+   "name": "Продвинутый стрелок",
+   "nameEn": "Advanced Shooter",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы посвятили свою тренировку наиболее сложному и странному огнестрельному оружию и арбалетам со всего мира. Вы считаете продвинутое огнестрельное оружие и арбалеты воинским оружием.</p>"
+  },
+  {
+   "id": "9p4oFIn791VAmzUn",
+   "slug": "cauterize",
+   "name": "Прижигание",
+   "nameEn": "Cauterize",
+   "level": 6,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "flourish",
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете заряженным огнестрельным оружием и, вы или соседний союзник получаете продолжительный урон кровотечением</p><hr /><p>Вы используете дымящийся ствол своего оружия, чтобы прижечь кровоточащую рану. Совершите @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} своим огнестрельным оружием. После этого вы прижимаете нагретый ствол к своим ранами или своего союзника в досягаемости, получающего продолжительный урон кровотечения, что дает мгновенную чистую проверку для завершения кровотечения со сниженным КС за особенно эффективную помощь (см. <a href=https://clck.ru/aeVf6>Помощь в восстановлении</a>).</p>"
+  },
+  {
+   "id": "QUnN2wUfvOD6Tz69",
+   "slug": "defy-fey",
+   "name": "Вызов феям",
+   "nameEn": "Defy Fey",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "gunslinger",
+    "investigator",
+    "ranger"
+   ],
+   "rarity": "rare",
+   "prerequisites": [
+    "Посвящение Зеленой Стражи"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы хорошо разбираетесь в уловках фей и обычно можете избавиться от эффектов их магии. Когда вы получаете провал (но не критический провал) при спасброске против заклинания продолжительностью не менее 1 раунда, сотворенного существом с признаком @Trait[Fey]{фея}, вы можете совершить новый спасбросок против изначального КС в начале вашего следующего хода, чтобы закончить любые продолжительные эффекты, которые может иметь заклинание. Эта способность может окончить продолжительный урон, вызванный заклинанием, но не может отменить никакие эффекты, которые уже произошли (например, урон нанесенный при сотворении заклинания).</p>"
+  },
+  {
+   "id": "FNO2hfGmxqJngD4A",
+   "slug": "drifters-juke",
+   "name": "Зиг-заг скитальца",
+   "nameEn": "Drifter's Juke",
+   "level": 6,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "flourish",
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Путь скитальца"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете арбалетом или огнестрельным оружием в одной руке, а другая рука пуста, либо владеет одноручным оружием ближнего боя</p><hr /><p>Вы перемещаетесь в досягаемости, дополняя свои атаки. Вы @UUID[Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB]{Шагаете}, делаете @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар}, \"Шагаете\" и делаете другой \"Удар\". Один \"Удар\" должен быть дальнего боя с использованием вашего арбалета или огнестрельного оружия, а другой \"Удар\" оружием ближнего боя или безоружной атакой. Если хотите, то вы можете не делать один или оба \"Шага\".</p>"
+  },
+  {
+   "id": "grPtqWYbdXXo7yhP",
+   "slug": "fey-tracker",
+   "name": "Фейский следопыт",
+   "nameEn": "Fey Tracker",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "gunslinger",
+    "investigator",
+    "ranger"
+   ],
+   "rarity": "rare",
+   "prerequisites": [
+    "Посвящение Зеленой Стражи"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы невероятно искусны в обнаружении хитрых уловок, которые феи используют, чтобы скрываться. Вы получаете бонус обстоятельства +2 к проверкам Выживания, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.EA5vuSgJfiHH7plD]{Выслеживать} @Trait[Fey]{фей}, к проверкам Восприятия, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Искать} @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Спрятанных} @Trait[Fey]{фей}, и вашему КС Восприятия, чтобы противостоять попыткам @Trait[Fey]{фей} @UUID[Compendium.pf2e.actionspf2e.Item.GkmbTGfg8KcgynOA]{Отвлечь внимание}.</p>"
+  },
+  {
+   "id": "SVcaYXIj8rmvg096",
+   "slug": "fight-or-flight",
+   "name": "Бей или беги",
+   "nameEn": "Fight or Flight",
+   "level": 6,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "gunslinger",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы получаете состояние @Condition[Frightened]{Напуган}.</p><hr /><p>Вы научились использовать прилив адреналина, приходящий со страхом. Вы можете нанести \"Удар\" ближнего боя по существу, вызвавшему состояние @Condition[Frightened]{напуган} в вашей досягаемости или \"Переместиться\" вплоть до вашей Скорости от эффекта или существа вызвавшего у вас состояние @Condition[Frightened]{напуган}.</p>"
+  },
+  {
+   "id": "lh3STEvbGnP7jVMr",
+   "slug": "munitions-machinist",
+   "name": "Умелый сборщик боеприпасов",
+   "nameEn": "Munitions Machinist",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Изготовитель боеприпасов",
+    "Эксперт Ремесла"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы получаете преимущества @UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.Jkl5KOZih7MoMqAJ#preimushestva-bystroj-alhimii]{Преимущества быстрой алхимии}, создавая до 4 @UUID[Compendium.pf2e.equipment-srd.Item.ljT5pe8D7rudJqus]{Универсальных склянок} во время своих ежедневных приготовлений. Вы можете использовать @UUID[Compendium.pf2e.actionspf2e.Item.yzNJgwzV9XqEhKc6]{Быструю алхимию} только для создания @Trait[Bomb]{бомб} или @Trait[Alchemical]{алхимической} амуниции. Использование <em>\"Быстрой алхимии\"</em> для создания алхимической амуниции также считается использованием 1 действия для активации этой амуниции.</p>"
+  },
+  {
+   "id": "PMvwXlZHHFuPGrPD",
+   "slug": "nightwave-springing-reload",
+   "name": "Пружинная перезарядка Ночной волны",
+   "nameEn": "Nightwave Springing Reload",
+   "level": 6,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Тренируясь с экипажем \"Ночной волны\" вы научились их технике перезарядки при прыжке на борт другого корабля. Вы @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Прыгаете} и @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Взаимодействуете}, чтобы перезарядиться, или \"Взаимодействуете\" чтобы перезарядиться а затем \"Прыгаете\". Вы можете использовать эту способность как активность за 2 действия, чтобы использовать \"Прыжок\" для @UUID[Compendium.pf2e.actionspf2e.Item.2HJ4yuEFY1Cast4h]{Прыжка в высоту} или @UUID[Compendium.pf2e.actionspf2e.Item.JUvAvruz7yRQXfz2]{Прыжка в длину} без необходимости сначала \"Перемещаться\" на 10 футов.</p>"
+  },
+  {
+   "id": "BkEOwv3SRtefczpO",
+   "slug": "phalanx-breaker",
+   "name": "Разбиватель фаланг",
+   "nameEn": "Phalanx Breaker",
+   "level": 6,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Путь авангарда"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете двуручным огнестрельным оружием или двуручным арбалетом</p><hr /><p>Вы знаете, что для уничтожения вражеского формирования необходимо пробить дыру в его центре. Совершите @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} требуемым оружием по цели в пределах 1-го шага дистанции оружия. Цель отталкивается назад на 10 футов по прямой (на 20 футов при критическом попадании), и если это толкает цель в препятствие, то цель получает дробящий урон равный половине вашего уровня.</p>"
+  },
+  {
+   "id": "yOyMlFGAgLfRas8m",
+   "slug": "pistoleros-challenge",
+   "name": "Вызов пистольеро",
+   "nameEn": "Pistolero's Challenge",
+   "level": 6,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "auditory",
+    "flourish",
+    "gunslinger",
+    "linguistic",
+    "mental"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Путь пистолеро"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Суровым призывом, тщательно подобранной колкостью или другим вызывающим заявлением вы требуете внимания своего противника на дуэли. Выберите противника в радиусе 30 футов, которого вы можете воспринимать и который может слышать вас, и сделайте на свой выбор проверку @Check[deception|defense:will]{Обмана} или @Check[intimidation|defense:will]{Воли} против его КС Воли. Вне зависимости от результата этой проверки, враг временно иммунен вашему <em>\"Вызову пистольеро\"</em> до полудня следующего дня.</p><p><strong>Успех:</strong> Оба, вы и оппонент получаете бонус состояния +2 к броскам урона @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Ударами} друг по другу. Если вы являетесь мастером навыка, использованного для проверки, то бонус состояния к броскам урона увеличивается до +3, а если легенда, то до +4.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.0kO3M46aK64a8ru8]</p><p>У вас одновременно может быть только 1 вызов; вызов нового оппонента заканчивает этот эффект для текущей цели. В противном случае, эффект длится пока один из вас не будет побеждён, сбежит или не закончится столкновение.</p><p><strong>Критический провал:</strong> Вы становитесь @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Напуганы 1} и не можете снова использовать это умение 1 минуту.</p>"
+  },
+  {
+   "id": "L9sRaFl0tHT5AFIQ",
+   "slug": "scatter-blast",
+   "name": "Рассеянный взрыв",
+   "nameEn": "Scatter Blast",
+   "level": 6,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете заряженным огнестрельным оружием с признаком @Trait[Scatter]{разброс}.</p><hr /><p>Вы начиняете свое оружие дополнительным снарядом и порохом, создавая рискованную, но разрушительно опустошающую волну. Совершите @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} огнестрельным оружием. Шаг дистанции оружия увеличивается на 20 футов, и радиус его разброса увеличивается на 20 футов. Этот \"Удар\" получает следующие условия провала.</p><p><strong>Провал:</strong> Огнестрельное оружие даёт осечку, но это не вызывает других эффектов критической неудачи, перечисленных ниже.</p><p><strong>Критический провал:</strong> Огнестрельное оружие даёт осечку, а также взрывается. Оно становится @UUID[Compendium.pf2e.conditionitems.Item.6dNUvdb1dhToNDj3]{Сломано} и наносит свой обычный урон оружия всем существам в @Template[burst|distance:20]{20-футовом взрыве} с центром на огнестрельном оружии, с простым спасброском @Check[reflex|against:class|basic]{Рефлекса} против вашего КС класса. Этот урон включает в себя любой урон от основных рун и рун свойств оружия.</p>"
+  },
+  {
+   "id": "Z4fZuktYgozKUxVV",
+   "slug": "seize-an-advantage",
+   "name": "Воспользоваться преимуществом",
+   "nameEn": "Seize an Advantage",
+   "level": 6,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "gunslinger",
+    "press"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Грязный трюк"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вашим последним действием в этом ходу была попытка использования @UUID[Compendium.pf2e.feats-srd.Item.5eNKs6738aykAhK2]{Грязного трюка} против врага.</p><hr /><p>В грязном бою вы используете любое возможное временное преимущество. Вы наносите \"Удар\" дальнего боя или \"Взаимодействуете\" чтобы перезарядить оружие; это не вызывает никакой реакции со стороны противника, против которого вы пытались использовать требуемый \"Грязный трюк\". Если вы преуспели или критически преуспели в \"Грязном трюке\", нанесение \"Ударов\" дальнего боя или \"Взаимодействие\" чтобы перезарядить оружие не спровоцирует реакции у этого врага, пока он остаётся @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Неуклюжим} из-за вашего \"Грязного трюка\".</p>"
+  },
+  {
+   "id": "Wn3DWAXo2TRxrhI6",
+   "slug": "snipers-aim",
+   "name": "Меткость снайпера",
+   "nameEn": "Sniper's Aim",
+   "level": 6,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "concentrate",
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Путь снайпера"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы тратите дополнительное время, чтобы аккуратно синхронизировать прицеливание и дыхание, а затем производите выстрел с большой точностью. Совершите @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} дальнего боя оружием. Вы получаете бонус обстоятельства +2 к броску атаки этого \"Удара\", и игнорируете сокрытие цели. Если вы используете огнестрельное оружие с отдачей, то не получаете при этом \"Ударе\" обычный штраф обстоятельства за отсутствие требуемого модификатора Силы или стрельбу без стабилизатора.</p>"
+  },
+  {
+   "id": "SD3RlgQMVL6aWjtW",
+   "slug": "triggerbrand-salvo",
+   "name": "Залп триггербранда",
+   "nameEn": "Triggerbrand Salvo",
+   "level": 6,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "flourish",
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Путь триггербранда"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете @Trait[Combination]{комбинированным} оружием.</p><hr /><p>Вы режете, колете или бьете противника частью своего комбинированного оружия для ближнего боя, прежде чем нажать на курок в упор. Нанесите @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} ближнего боя своим @Trait[Combination]{комбинированным} оружием. Если \"Удар\" успешный, вы можете мгновенно совершить \"Удар\" дальнего боя по той же цели данным комбинированным оружием и получаете бонус обстоятельства +2 к этому броску атаки. Это считается 2 атаками для штрафа множественных атак, но он не применяется пока вы не совершите обе атаки.</p>"
+  },
+  {
+   "id": "vNIimhmP636VOP01",
+   "slug": "bullet-split",
+   "name": "Разделение пули",
+   "nameEn": "Bullet Split",
+   "level": 8,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "flourish",
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете арбалетом или огнестрельным оружием в одной руке и рубящим (или @Trait[Versatile S]{универсальным Р}) оружием ближнего боя в другой.</p><hr /><p>Вы аккуратно равняете свое оружие по краю клинка, в момент выстрела разделяя снаряд на 2 части, чтобы атаковать две разные цели. Совершите два @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удара}, каждый по разным целям. Цели должны находиться рядом друг с другом и в пределах максимальной дистанции вашего оружия. Каждая из этих атак получает штраф −2 к броску атаки, но при расчёте штрафа множественных атак они вместе считаются лишь как 1 атака.</p>"
+  },
+  {
+   "id": "pBlmJIHlSyt4zpHv",
+   "slug": "cannonball-fall",
+   "name": "Падение пушечным ядром",
+   "nameEn": "Cannonball Fall",
+   "level": 8,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter",
+    "gunslinger",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Обучен Акробатике или Атлетике"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы выше противника.</p><p>Вы научились быстро снижаться с внезапной остановкой - прямо на врага. Вы намеренно падаете на врага, находящегося в радиусе 10 футов от вас по горизонтали, и можете точно прицелиться в него с высоты равной (5 * ваш уровень) футов. Вы получаете урон как обычно; враг должен совершить спасбросок @Check[reflex|against:class] против вашего КС класса, со следующими результатами, вместо обычных правил падения на существо. Если способность уменьшает количество получаемого вами урона при падении, урон противника зависит от урона, которое вы получили бы до этого уменьшения. Кроме того, если у вас есть возможность контролировать свой спуск, например держась за веревку или сползая по находящейся рядом стене, вы не падаете @Condition[Prone]{ничком}, даже если получаете урон от падения.</p><hr /><p><strong>Критический успех:</strong> Враг не получает урона.</p><p><strong>Успех:</strong> Враг получает четверть дробящего урона, от того сколько вы получили бы при падении.</p><p><strong>Провал:</strong> Враг получает половину дробящего урона, от того сколько вы получили бы при падении, и падает @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Ничком}.</p><p><strong>Критический провал:</strong> Существо получает столько же дробящего урона, сколько вы получили бы при падении, падает @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Ничком} и @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ошеломлено 1}.</p>"
+  },
+  {
+   "id": "9EmJElnNVmXQ7Rzn",
+   "slug": "greenwatch-veteran",
+   "name": "Ветеран Зелёной Стражи",
+   "nameEn": "Greenwatch Veteran",
+   "level": 8,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "gunslinger",
+    "investigator",
+    "ranger"
+   ],
+   "rarity": "rare",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Начинается ваш ход и вы находитесь в бою против существа, которое вы @UUID[Compendium.pf2e.actionspf2e.Item.EA5vuSgJfiHH7plD]{Выслеживали} хотя бы 10 минут.</p><hr /><p>Время, потраченное на выслеживание цели, позволяет вам быстро определить её слабости и сообщить о них своим союзникам. Совершите проверку @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Вспомнить информацию} против существа, которое вы \"Выслеживали\". При успехе вы всегда узнаёте сильнейшую слабость существа и самое высокое сопротивление или иммунитет, в дополнение к любой другой информации, которую обычно раскрывает проверка. Вы немедленно используете серию быстрых жестов руками, чтобы передать эту информацию всем союзникам, которые могут вас видеть.</p>"
+  },
+  {
+   "id": "94PGauGdzrVARMLc",
+   "slug": "grit-and-tenacity",
+   "name": "Смелость и упорство",
+   "nameEn": "Grit and Tenacity",
+   "level": 8,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "fortune",
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "PT1H"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в час</p><p><strong>Триггер:</strong> Вы проваливаете спасбросок Стойкости или Воли</p><hr /><p>Вы используете глубокие резервы живучести и ментальной стойкости, чтобы преодолеть изнуряющий эффект. Перебросьте спровоцировавший спасбросок с бонусом обстоятельства +2; вы должны использовать второй результат.</p>"
+  },
+  {
+   "id": "8YLCu791osZNFKN2",
+   "slug": "leap-and-fire",
+   "name": "Прыжок с выстрелом",
+   "nameEn": "Leap and Fire",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "На землю!"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы достаточно быстры, чтобы прицелиться выстрелом, даже когда падаете на землю. Когда вы используете реакцию @UUID[Compendium.pf2e.feats-srd.Item.6LFBPpPPJjDq07fg]{На землю!}, то в любой момент во время @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Прыжка} вы еще можете совершить @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} дальнего боя заряженным арбалетом или огнестрельным оружием, целясь в существо, спровоцировавшее эту реакцию.</p>"
+  },
+  {
+   "id": "WDid62NmmC6NiTE6",
+   "slug": "smoke-curtain",
+   "name": "Дымовая завеса",
+   "nameEn": "Smoke Curtain",
+   "level": 8,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете заряженным огнестрельным оружием и носите или держите порцию черного пороха</p><hr /><p>Вы заряжаете в свой выстрел дополнительную порцию пороха, из-за чего вырывается облако дыма. Вы совершаете @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} своим огнестрельным оружием и создаете облако в @Template[emanation|distance:20]{20-футовой эманации} с центром в вашем месте. Существа, находящиеся внутри дыма @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Скрыты}, а существа за пределами области скрыты для существ в дыму. Дым развеивается в начале вашего следующего хода. Если ваш \"Удар\" критически промахивается, оружие дает осечку.</p>"
+  },
+  {
+   "id": "UIMZe4QDJQ9k4npN",
+   "slug": "stab-and-blast",
+   "name": "Удар и взрыв",
+   "nameEn": "Stab and Blast",
+   "level": 8,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "flourish",
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете огнестрельным оружием с прикрепленным @UUID[Compendium.pf2e.equipment-srd.Item.jm5gQnfvVeUiVfdW]{Штыком} или @UUID[Compendium.pf2e.equipment-srd.Item.tHIb3ynOHj7dGiCH]{Усиленным прикладом}, @UUID[Compendium.pf2e.equipment-srd.Item.WUA40bb01pSWv88I]{Огненным копьем} или <a href=https://clck.ru/ainTN>Комбинированным оружием</a></p><hr /><p>Вы режете или бьете противника с помощью части оружия для ближнего боя, прежде чем в упор спустить курок. Совершите @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} ближнего боя требуемым оружием. Если этот \"Удар\" успешен, то вы можете мгновенно совершить \"Удар\" дальнего боя по той же цели с бонусом обстоятельства +2 к броску атаки. Это считается 2 атаками для вашего штрафа множественных атак, но вы не применяете его, пока не совершите обе атаки.</p>"
+  },
+  {
+   "id": "2leK1eGVcIBTmx6J",
+   "slug": "unseen-passage",
+   "name": "Незримый проход",
+   "nameEn": "Unseen Passage",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "gunslinger",
+    "investigator",
+    "ranger"
+   ],
+   "rarity": "rare",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "day"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в день</p><hr /><p>Вы освоили магическую технику незаметного перемещения по опасным лесам. Вы можете сотворять @UUID[Compendium.pf2e.spells-srd.Item.zlnXpME1T2uvn8Lr] как врождённое природное заклинание, усиленное до ранга заклинания, равного половине вашего уровня, округленного до большего целого.</p>"
+  },
+  {
+   "id": "b7KZ7Fg5u5z2gqvt",
+   "slug": "called-shot",
+   "name": "Прицельный выстрел",
+   "nameEn": "Called Shot",
+   "level": 10,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "flourish",
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы целитесь в определенную область анатомии противника для ослабляющего эффекта. Обозначьте часть анатомии противника как цель и совершите @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} дальнего боя. Если вы попадаете и наносите урон, цель получает один из следующих эффектов, в зависимости от части тела в которую вы целились. Мастер должен использовать обозначенные эффекты в качестве руководства при атаке существ со странной анатомией — например, применять эффект для \"рук\" к щупальцам существа, если оно использует их для атаки.</p><ul><li><strong>Голова:</strong> Цель @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Одурманена 2} до конца вашего следующего хода. При критическом попадании она еще @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Одурманена 1} на 1 минуту.</li><li><strong>Крылья:</strong> Если цель летает при помощи крыльев, она мгновенно падает на 20 футов, или на 40 футов при критическом попадании. Падение достаточно постепенное, поэтому если цель ударится о землю, то не получает урон от падения.</li><li><strong>Ноги:</strong> Цель получает штраф состояния −10 футов к своим Скоростям до конца вашего следующего хода. При критическом попадании она еще получает штраф состояния −5 футов к своим Скоростям на 1 минуту.</li><li><strong>Руки:</strong> Цель @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Ослаблена 2} до конца вашего следующего хода. При критическом попадании она еще @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Ослаблена 1} на 1 минуту.</li></ul><p>@UUID[Compendium.pf2e.feat-effects.Item.9yDGgsjW3vTZt0ez]</p>"
+  },
+  {
+   "id": "ToZw6ZjB0JhWwMeR",
+   "slug": "deflecting-shot",
+   "name": "Отклоняющий выстрел",
+   "nameEn": "Deflecting Shot",
+   "level": 10,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Союзник в пределах 1-го шага дистанции вашего арбалета или огнестрельного оружия поражен атакой, и вы можете видеть атакующего.</p><p><strong>Требования:</strong> Вы владеете заряженным арбалетом или огнестрельным оружием.</p><hr /><p>Вы всегда готовы сделать быстрый выстрел, чтобы отклонить оружие или отвлечь противника достаточно, чтобы сбить его с цели. Союзник получает бонус обстоятельства +2 к своему КБ против спровоцировавшей атаки. Вы используете эту реакцию после раскрытия результата броска атаки, поэтому вы знаете будет ли +2 достаточно для изменений результата.</p>"
+  },
+  {
+   "id": "dnm6c3nzGDHt3A76",
+   "slug": "greenwatcher",
+   "name": "Зелёный Страж",
+   "nameEn": "Greenwatcher",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "gunslinger",
+    "investigator",
+    "ranger"
+   ],
+   "rarity": "rare",
+   "prerequisites": [
+    "Вызов феям"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>В том, что касается опыта борьбы против фей и вместе с ними, вам практически нет равных. Любое оружие, которым вы владеете, или любая безоружная атака, которую вы совершаете против существа с признаком @Trait[Fey]{фея}, считаются @UUID[Compendium.pf2e-ru.journals.JournalEntry.Vu0ZL4Lp4mxLAZHJ.JournalEntryPage.JqvMkGQ7pqdLpGwN#holodnoe-zhelezo]{Холодным железом}. Всякий раз, когда вы критически проваливаете спасбросок против заклинания, сотворенного @Trait[Fey]{феей}, результат считается обычным провалом. Всякий раз, когда вы критически попадаете @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Ударом} по @Trait[Fey]{фее}, цель немедленно подвергается эффектам заклинания @UUID[Compendium.pf2e.spells-srd.Item.HRb2doyaLtaoCfi3]. Для @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.E4Q7EiSG18sIvFwg]{Противодействия} этому эффекту, он считается врождённым природным заклинанием 2-го ранга.</p>"
+  },
+  {
+   "id": "SlwgsFXscR49tRio",
+   "slug": "halyard-strike",
+   "name": "Фальная атака",
+   "nameEn": "Halyard Strike",
+   "level": 10,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "fighter",
+    "flourish",
+    "gunslinger",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> В вашей досягаемости находится верёвка, или у вас в руках есть верёвка или абордажное орудие.</p><hr /><p>Вы научились уверенно драться, раскачиваясь на веревке. Вы хватаетесь за ближайшую веревку, цепляетесь веревкой за подходящую поверхность или стреляете из абордажного орудия в твердую поверхность, а затем раскачиваетесь вплоть до вашей удвоенной Скорости. Вы можете нанести \"Удар\" используя одноручное оружие или безоружную атаку в любой момент этого движения. Если вы критически проваливаете этот \"Удар\", ваше движение заканчивается в том месте, где вы пытались его нанести.</p><hr /><p><strong>Особенность:</strong> Если у вас есть @UUID[Compendium.pf2e.feats-srd.Item.l1eCHNahsBb7rUkT]{Посвящение пирата} и во время этого перемещения вы поднялись на борт или высадились с лодки или аналогичного транспорта, \"Удар\" наносит одну дополнительную кость урона оружия.</p>"
+  },
+  {
+   "id": "YlaLePtgDXGB0Fsf",
+   "slug": "penetrating-fire",
+   "name": "Пробивающий выстрел",
+   "nameEn": "Penetrating Fire",
+   "level": 10,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете заряженным арбалетом или огнестрельным оружием.</p><hr /><p>Вы пробиваете пулей одного врага и попадаете в другого. Выберите 2 цели, одна из которых будет давать другой @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#ukrytie]{Небольшое укрытие} от ваших атак дальнего боя. Совершите один @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} требуемым оружием по обеим целям. Эта атака игнорирует любое небольшое укрытие, которая ближайшая цель дает другой. Киньте бросок урона только один раз и примените его к каждому существу по которому попали. <em>\"Пробивающий выстрел\"</em> считается 2 атаками для вашего штрафа множественных атак.</p>"
+  },
+  {
+   "id": "vxDL78Yz0dPZdAJ5",
+   "slug": "precious-munitions",
+   "name": "Драгоценные боеприпасы",
+   "nameEn": "Precious Munitions",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Умелый сборщик боеприпасов"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы смешиваете частички драгоценных материалов собранных во время приключений в специальные пули, чтобы дать эти свойства своей временной амуниции. Вы можете использовать продвинутую алхимию для создания стандартной амуниции из @UUID[Compendium.pf2e-ru.journals.JournalEntry.Vu0ZL4Lp4mxLAZHJ.JournalEntryPage.JqvMkGQ7pqdLpGwN#adamantin]{Адамантина}, @UUID[Compendium.pf2e-ru.journals.JournalEntry.Vu0ZL4Lp4mxLAZHJ.JournalEntryPage.JqvMkGQ7pqdLpGwN#serebro]{Серебра} или @UUID[Compendium.pf2e-ru.journals.JournalEntry.Vu0ZL4Lp4mxLAZHJ.JournalEntryPage.JqvMkGQ7pqdLpGwN#holodnoe-zhelezo]{Холодного железа}, тратя 1 ежедневный расходуемый предмет. На 15-м уровне вы можете создавать высококачественную амуницию из адамантина, серебра или холодного железа.</p>"
+  },
+  {
+   "id": "lIr2kC561L7oX290",
+   "slug": "rebounding-assault",
+   "name": "Атака с отскоком",
+   "nameEn": "Rebounding Assault",
+   "level": 10,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете заряженным огнестрельным оружием или заряженным арбалетом в одной руке и дробящим или рубящим оружием ближнего боя в другой.</p><hr /><p>Вы бросаете своё оружие ближнего боя в противника, затем стреляете в рукоять оружия, из-за чего оно наносит дополнительный урон и отскакивает обратно к вам. Совершите метательный @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} дальнего боя оружием ближнего боя, потом \"Удар\" огнестрельным оружием. Это считается 2 атаками при подсчёте вашего штрафа множественных атак, но вы не применяете этот штраф до завершения обеих атак. Если оружие ближнего боя ещё не имеет признака @Trait[Thrown]{метательное}, то получает @Trait[Thrown]{метательное 10 фт} на время <em>\"Атаки с отскоком\"</em>.</p><p>Если обе атаки попадают, болт или пуля попадает в брошенное оружие ближнего боя, а не в цель, добавляя свою силу к атаке. Объедините урон обеих атак используя тип урона брошенного оружия и добавив дополнительные @Damage[1d6[precision]]. Столкновение заставляет оружие ближнего боя отскочить от цели обратно к вам в руку.</p><p>В любой ситуации, кроме как когда обе атаки попадают, применяйте отдельные \"Удары\" как обычно. Брошенное оружие не отскакивает обратно и как обычно для метательного оружия остаётся в пространстве цели.</p>"
+  },
+  {
+   "id": "HKNOA5WGBWGEpdmH",
+   "slug": "redirecting-shot",
+   "name": "Перенаправляющий выстрел",
+   "nameEn": "Redirecting Shot",
+   "level": 10,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "fortune",
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Союзник промахивается атакой дальнего боя метательным оружием или амуницией. Союзник должен быть согласен принять ваше содействие, вы должны видеть цель атаки, а цель атаки должна быть в пределах 1-го шага дистанции вашего арбалета или огнестрельного оружия.</p><p><strong>Требования:</strong> Вы владеете заряженным арбалетом или огнестрельным оружием.</p><hr /><p>Видя, что атака вашего союзника вот-вот сорвётся, вы стреляете из своего оружия, чтобы исправить её курс. Разрядите оружие и киньте d20. Ваш союзник использует этот бросок вместо своего собственного и эта атака игнорирует бонусы, которые бы получила цель от @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#ukrytie]{Небольшого или стандартного укрытия}, а также чистую проверку, если цель @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Скрыта}.</p>"
+  },
+  {
+   "id": "ySr510TkpUO3N6Ty",
+   "slug": "trick-shot",
+   "name": "Трюковый выстрел",
+   "nameEn": "Trick Shot",
+   "level": 10,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете заряженным арбалетом или огнестрельным оружием.</p><hr /><p>Вы стреляете не в своего противника, а в объект поблизости. Совершите @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} своим огнестрельным оружием против КБ, равного лёгкому КС вашего уровня (смотрите @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.pBS3DUjlzVuFgapv]{Таблица 10-5-1: КС по уровню} и @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.7zHsWW9q6YqiMIwy]{Таблица 10-6: Корректировки КС}). В случае успеха, вместо попадания в противника, ваша атака попадет в объект позади него или рядом с целью, производя один из следующих эффектов. Мастер может решить, что другой КБ более подходящий или что определённый эффект не подходит, как например вариант \"взрывоопасная бочка\", в то время, как на поле боя нет такого объекта. Мастер должен сообщить вам, возможен ли <em>\"Трюковой выстрел\"</em>, прежде чем вы потратите свои действия, поскольку ваш натренированный глаз может легко распознать незакрепленные или взрывчатые объекты.</p><ul><li><strong>Высвободить объект:</strong> Ваша атака сбивает ничейный объект не более 2 Масс с его места, сдвигая его вплоть до 10 футов в направлении по вашему выбору. Например, оружие может сбить со стола хрустальный шар волшебника.</li><li><strong>Взрывоопасная бочка:</strong> Ваша атака бьет по бочке или дорогому рому, бутыльку горючей алхимической жидкости, демоническому наросту из земли или подобному взрывоопасному объекту. Объект взрывается @Template[burst|distance:20]{20-футовым взрывом}, а существа в этой области получают @Damage[(6 + floor((@actor.level - 10) / 2))d6|options:area-damage] с простым спасброском @Check[reflex|against:gunslinger|basic|options:area-effect]{Рефлекса} против вашего КС класса. Тип урона выбирается Мастеров в зависимости от взрывающегося объекта. Увеличьте урон на 1d6 за каждые 2 уровня после 10-го.</li></ul>"
+  },
+  {
+   "id": "aWk0JaqVaUf2Cz9a",
+   "slug": "twin-shot-knockdown",
+   "name": "Нокдаун двойным выстрелом",
+   "nameEn": "Twin Shot Knockdown",
+   "level": 10,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете заряженным арбалетом или заряженным огнестрельным оружием в каждой руке</p><hr /><p>Вы стреляете во врага, целясь в часть его анатомии, которая выбьет его из равновесия. Совершите 2 @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удара} по одной и той же цели, по одному каждым из требуемых оружий. Если оба \"Удара\" попадают, цель падает @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Ничком}.</p>"
+  },
+  {
+   "id": "7spk6rZPiNk2S0yA",
+   "slug": "blood-in-the-air",
+   "name": "Кровь в воздухе",
+   "nameEn": "Blood in the Air",
+   "level": 12,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "concentrate",
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Враг, которому вы за последнюю минуту нанесли урон дистанционным оружием, @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Скрыт} или @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Спрятан} от вас.</p><hr /><p>Как только вы навелись на цель, мало что может помешать вашей меткости. Совершите @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} дальнего боя оружием по требуемой цели. Этот \"Удар\" игнорирует у цели состояние @Condition[Concealed]{скрыт} и снижает КС чистой проверки состояния @Condition[Hidden]{спрятан} с 11 до 5.</p>"
+  },
+  {
+   "id": "NJyyxInJ743OotKf",
+   "slug": "deadeye",
+   "name": "Зоркий глаз",
+   "nameEn": "Deadeye",
+   "level": 12,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "concentrate",
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы расслабляете глаза, улавливая мельчайшие движения объектов, шевеление травы и листьев, и другие признаки присутствия чего-то скрытого, что дает вам способность обнаруживать невидимых существ.</p><p>До начала своего следующего хода вы можете видеть @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Невидимых} существ и объекты в виде силуэтов очерчиваемых движением воздуха, небольшого прогиба земли и других знаков, которые проглядел бы проглядел менее зоркий глаз, что делает их для вас едва @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Скрытыми}.</p>"
+  },
+  {
+   "id": "Xdf00Kmv5C3qqrtK",
+   "slug": "flesh-wound",
+   "name": "Поверхностная рана",
+   "nameEn": "Flesh Wound",
+   "level": 12,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы стреляете наверняка, что даже если выстрел будет неточен, то он все равно пройдет достаточно близко, чтобы нанести немного урона. Совершите @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар}. При провале он получает следующий эффект (но не при критическом провале).</p><p><strong>Провал:</strong> Хотя ваша атака промахивается, она все еще наносит одну кость урона + любой урон от вашей классовой особенности @UUID[Compendium.pf2e.classfeatures.Item.9EqIasqfI8YIM3Pt]{Специализация в оружии}. Используется нормальная кость урона вашего оружия и его тип урона. Эта атака не добавляет дополнительный урон ни от какого другого источника или умения.</p>"
+  },
+  {
+   "id": "c7mCj6wUdb47rrnw",
+   "slug": "ricochet-shot",
+   "name": "Рикошетящий выстрел",
+   "nameEn": "Ricochet Shot",
+   "level": 12,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "concentrate",
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы стреляете так, чтобы выстрел отскочил от ближайшей поверхности и попал в противника под неожиданным углом. Совершите по цели @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} с помощью арбалета или огнестрельного оружия. При определении наличия у цели @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#ukrytie]{Укрытия} от этого удара, вы можете выбрать одну твёрдую поверхность в пределах 1-го шага дистанции оружия, чтобы срикошетить от неё выстрел. Если вы так делаете, то определяете наличие укрытия от точки рикошета выстрела, а не от себя.</p>"
+  },
+  {
+   "id": "7r79fZBr37qBN2EF",
+   "slug": "shattering-shot",
+   "name": "Разбивающий выстрел",
+   "nameEn": "Shattering Shot",
+   "level": 12,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете заряженным огнестрельным оружием или заряженным арбалетом, и держите или носите алхимическую бомбу.</p><hr /><p>Вы подбрасываете бомбу в воздух и прежде, чем она упадет, стреляете в неё из своего оружия, осыпая область под ней. При необходимости, вы @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Взаимодействуете}, чтобы достать бомбу и правильно перехватить оружие. Вы метаете бомбу в угол квадрата в пределах 1-го шага дистанции оружия и стреляете в неё. Все существа в @Template[burst|distance:15]{15-футовом взрыве} бомбы получают её нормальный урон с простым спасброском @Check[reflex|against:gunslinger|basic|options:area-effect]{Рефлекса} против вашего КС класса. Они не получают никакого урона брызгами или продолжительного урона, которые обычно нанесла бы бомба.</p>"
+  },
+  {
+   "id": "rqUJULinzDCUgimM",
+   "slug": "shooters-camouflage",
+   "name": "Камуфляж стрелка",
+   "nameEn": "Shooter's Camouflage",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Мастер Скрытности"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы специализируетесь на том, чтобы сливаться с определенным типом окружения, способные исчезать после выстрела. Выберите натуральную или городскую местность. Вы можете @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{Спрятаться} и @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Красться} в выбранной местности, даже без @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#ukrytie]{Укрытия} или не будучи @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Скрытыми}.</p>"
+  },
+  {
+   "id": "eGZzifQWCf5gSq2y",
+   "slug": "unshakable-grit",
+   "name": "Непоколебимая смелость",
+   "nameEn": "Unshakable Grit",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Смелость и упорство"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>После всего, с чем вам пришлось столкнуться, вы закалились в конфликтах и обладаете определенным непреодолимым упрямством. Если данный вам от реакции @UUID[Compendium.pf2e.feats-srd.Item.94PGauGdzrVARMLc]{Смелость и упорство} переброс успешен, результат считается критическим успехом; а если это критический провал, результат считается обычным провалом.</p>"
+  },
+  {
+   "id": "r4ZVpDjX2X0yrmhw",
+   "slug": "blast-tackle",
+   "name": "Взрывной захват",
+   "nameEn": "Blast Tackle",
+   "level": 14,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Путь авангарда"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете двуручным арбалетом или огнестрельным оружием с признаком @Trait[Kickback]{отдача} или @Trait[Scatter]{разброс}.</p><hr /><p>Вы бросаетесь на врага, упираясь в него своим оружием и прижимаясь вплотную, прежде чем выпустить разрушительный выстрел. Выполните @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Захват}; если вы владеете оружием обеими руками, то @UUID[Compendium.pf2e.actionspf2e.Item.wQYmDStjdjn0I26t]{Отпускаете} для этого одну руку. Если ваш \"Захват\" успешен, вы можете мгновенно совершить @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} требуемым оружием по цели \"Захвата\", даже если это двуручное оружие, удерживаемое одной рукой. Этот выстрел наносит дополнительные 3d6 точного урона.</p><p>Пока существо остается @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Схваченным} или @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Сдерживаемым}, вы можете использовать одну руку для перезарядки оружия и совершать \"Удары\" ею по этому существу.</p>"
+  },
+  {
+   "id": "MfvkZ9efD013H34Z",
+   "slug": "come-at-me",
+   "name": "Иди сюда!",
+   "nameEn": "Come at Me!",
+   "level": 14,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Вызов пистольеро"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы легендарный дуэлянт, приветствующий все вызовы, что позволяет вам вызывать много врагов, даже пока продолжаются другие вызовы. Теперь больше нет ограничения на количество одновременных @UUID[Compendium.pf2e.feats-srd.Item.yOyMlFGAgLfRas8m]{Вызовов пистолеро}.</p>"
+  },
+  {
+   "id": "bSC18SbdaNXfBHu9",
+   "slug": "dance-of-thunder",
+   "name": "Танец грома",
+   "nameEn": "Dance of Thunder",
+   "level": 14,
+   "actionType": "action",
+   "actions": 3,
+   "traits": [
+    "concentrate",
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "PT1M"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в минуту</p><p><strong>Требования:</strong> Вы владеете заряженным арбалетом или огнестрельным оружием и не @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Утомлены}.</p><hr /><p>Ваши шаги отдаются грохочущим эхом взрывающегося черного пороха, когда вы пляшете танец смерти. Совершите любые из следующих действий на свой выбор в любом порядке: @UUID[Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB]{Шаг}, @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} по цели в 1-м шаге дистанции оружия, и @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Взаимодействие} для перезарядки. Если вы совершили \"Удар\" и он успешен, то можете снова повторить эти 3 действия в любом порядке. Если ваш \"Удар\" во второй серии успешен, то можете повторить эти действия в последний раз.</p><p>После использования <em>\"Танца грома\"</em> вы становитесь @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Утомлены} на 1 минуту.</p>"
+  },
+  {
+   "id": "UzuMXY8G88ULDRex",
+   "slug": "disruptive-blur",
+   "name": "Разрушительное помутнение",
+   "nameEn": "Disruptive Blur",
+   "level": 14,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Путь скитальца"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы используете какофонию пистолетного грохота или отвлекающие выстрелы из арбалета, на мгновение отвлекающих внимание, что позволяет вам безнаказанно передвигаться по полю боя. После совершения вами @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удара} арбалетом или огнестрельным оружием, существа не могут до конца вашего хода использовать реакции, которые были бы спровоцированы вашим движением.</p>"
+  },
+  {
+   "id": "Q4NiHmThMtk8razS",
+   "slug": "headshot",
+   "name": "Выстрел в голову",
+   "nameEn": "Headshot",
+   "level": 14,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "concentrate",
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Путь снайпера"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете заряженным арбалетом или огнестрельным оружием.</p><hr /><p>Вы пытаетесь прикончить свою цель последним точным выстрелом. Совершите @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} с помощью арбалета или огнестрельного оружия. Если вы за последнюю минуту нанесли цели урон тем же оружием и получили критический успех броска атаки, то цель должна преуспеть в спасброске @Check[fortitude|against:gunslinger|traits:death,incapacitation]{Стойкости} против вашего КС класса, иначе умрёт; это эффект @Trait[Incapacitation]{недееспособности} и @Trait[Death]{смерти}. Выжившее существо временно иммунно к <em>\"Выстрелу в голову\"</em> на 1 день. Существа без головы (такие как дуллаханы или слизи) иммунны к этому умению, а существа с дополнительными головами (такие как эттины) могут пережить уничтожение головы.</p>"
+  },
+  {
+   "id": "UZpBsHE57rmS0x6S",
+   "slug": "showstopper",
+   "name": "Шоу-стоппер",
+   "nameEn": "Showstopper",
+   "level": 14,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Крутить пистолетом",
+    "Мастер Обмана"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваше кручение оружия так сильно отвлекает, что от него тяжело отвести взгляд. При использовании @UUID[Compendium.pf2e.feats-srd.Item.A2EBy2L4acrehiAA]{Крутить пистолетом} для @UUID[Compendium.pf2e.actionspf2e.Item.QNAVeNKtHA0EUw4X]{Финта}, вы можете выбрать целями в 1-м шаге дистанции своего оружия, всех врагов, которых вы можете воспринимать и которые могут видеть вас. Вы совершаете одну проверку @Check[deception|defense:perception]{Обмана} и сравниваете её с КС Восприятия каждой цели.</p>"
+  },
+  {
+   "id": "MpnYABI76mi1DlmQ",
+   "slug": "think-twice",
+   "name": "Подумай дважды",
+   "nameEn": "Think Twice",
+   "level": 14,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "auditory",
+    "concentrate",
+    "emotion",
+    "fear",
+    "fighter",
+    "gunslinger",
+    "mental"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Эксперт Запугивания"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> @Condition[Frightened]{Напуганное} существо нацеливается на вас атакой.</p><hr /><p>Вы внезапно угрожаете существу, собирающемуся атаковать вас, что заставляет его вздрогнуть и сбить прицел. Вы получаете бонус обстоятельства +4 к КБ против спровоцировавшей атаки. Эту реакцию можно использовать против одного и того же существа лишь раз в день.</p><hr /><p><strong>Особенность:</strong> Если у вас есть способность @UUID[Compendium.pf2e.feats-srd.Item.xQMz6eDgX75WX2ce], при использовании этой способности, вы можете убрать признак @Trait[Auditory]{слуховой}, заменив его признаком @Trait[Visual]{визуальный}.</p>"
+  },
+  {
+   "id": "A7uJCDT9odsuwlqW",
+   "slug": "triggerbrand-blitz",
+   "name": "Блиц триггербранда",
+   "nameEn": "Triggerbrand Blitz",
+   "level": 14,
+   "actionType": "action",
+   "actions": 3,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Путь триггербранда"
+   ],
+   "frequency": {
+    "max": 1,
+    "per": "PT1M"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в минуту</p><p><strong>Требования:</strong> Вы владеете @Trait[Combination]{комбинированным} оружием.</p><hr /><p>Вы танцуете сквозь врагов, нанося удары и стреляя. Вы @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Перемещаетесь}, нанося вплоть до 3 @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Ударов} своим @Trait[Combination]{комбинированным} оружием в любой момент своего передвижения, каждый по разным целям. Вы можете совершить любую комбинацию атак ближнего и дальнего боя без необходимости менять режим, хотя обычно вы не можете совершить более одной атаки дальнего боя из-за необходимости перезарядки. Это считается 3 атаками для штрафа множественных атак, но он не применяется пока вы не совершите все три атаки.</p><p>После использования \"Блица триггербранда\" вы @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Утомлены} на 1 минуту.</p>"
+  },
+  {
+   "id": "VW0Tp5rJDRjaJuSn",
+   "slug": "two-weapon-fusillade",
+   "name": "Пальба из двух оружий",
+   "nameEn": "Two-Weapon Fusillade",
+   "level": 14,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "flourish",
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете двумя оружиями, каждым в отдельной руке. Хотя бы одно из этих оружий должно быть заряженным огнестрельным оружием или заряженным арбалетом.</p><hr /><p>Вы атакуете яростным шквалом из обоих оружий. @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Ударьте} дважды, по разу каждым оружием.</p>"
+  },
+  {
+   "id": "qwnyuCsl5YvX0fdY",
+   "slug": "fatal-bullet",
+   "name": "Фатальная пуля",
+   "nameEn": "Fatal Bullet",
+   "level": 16,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы особенно талантливы в стрельбе по уязвимым местам противника. Когда вы критически попадаете фатальным огнестрельным оружием, то после удвоения урона оружия, вы наносите дополнительную кость и тип урона соответствующие этому признаку. Например, добившись критического попадания @Trait[Fatal]{фатальным d12} оружием, после удвоения урона оружия, вы добавляете к атаке суммарно 2d12 урона.</p>"
+  },
+  {
+   "id": "aviDW7htxA77iarV",
+   "slug": "hair-trigger",
+   "name": "Чувствительный курок",
+   "nameEn": "Hair Trigger",
+   "level": 16,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Начальное действие, которое позволяет вам \"Взаимодействовать\" чтобы выхватить оружие"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Никто не среагирует быстрее, чем вы можете нажать на курок. При использовании своего начального действия, вместо @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Взаимодействия} для выхвата оружия, вы можете совершить @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} с помощью арбалета или огнестрельного оружия, которым уже владеете. Если этот \"Удар\" попадает, то цель ещё @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнута врасплох} до конца вашего первого хода этого столкновения.</p><hr /><p><strong>Особенность:</strong> Если ваше начальное действие позволяет вам \"Взаимодействовать\", чтобы выхватить оружие более одного раза, то эта способность позволяет заменить одно из этих \"Взаимодействий\" и использовать другое для выхвата оружия. Вы не можете заменить оба \"Взаимодействия\" на \"Удары\", но вы можете выхватить заряженный арбалет или огнестрельное оружие одним из этих действий и сразу выстрелить другим.</p>"
+  },
+  {
+   "id": "mDczSj3GolIbkhGJ",
+   "slug": "instant-return",
+   "name": "Мгновенный возврат",
+   "nameEn": "Instant Return",
+   "level": 16,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Враг промахивается по вам атакой дальнего боя с использованием вида амуниции подходящего для вашего оружия (пули, если вы владеете огнестрельным оружием)</p><p><strong>Требования:</strong> Вы владеете разряженным арбалетом или огнестрельным оружием</p><hr /><p>Одним плавным жестом вы хватаете снаряд в воздухе, заряжаете в свое оружие и стреляете обратно в атакующего. @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Взаимодействуете}, чтобы зарядить снаряд в свое оружие, затем совершаете @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} требуемым оружием по спровоцировавшему оппоненту. Так как вы используете амуницию противника, этот \"Удар\" применяет любые специальные эффекты, которые имела бы амуниция (например, если это была @UUID[Compendium.pf2e.equipment-srd.Item.rKknk8odXDBpON5l]{Взрывающаяся амуниция}, то она взорвется если ваш \"Удар\" попадет).</p>"
+  },
+  {
+   "id": "qkHVva51N6H8NNGR",
+   "slug": "ricochet-master",
+   "name": "Мастер рикошетов",
+   "nameEn": "Ricochet Master",
+   "level": 16,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Рикошетящий выстрел"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>У вас талант к высчитыванию углов и вы можете находить такие выстрелы, которые другие считают невозможными. При использовании @UUID[Compendium.pf2e.feats-srd.Item.c7mCj6wUdb47rrnw]{Рикошетящего выстрела} вы можете срикошетить пулю от вплоть до 2 твёрдых поверхностей в пределах 1-го шага дистанции своего оружия. Ещё существо @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнуто врасплох} для вашей первой атаки по нему <em>\"Рикошетящим выстрелом\"</em> в столкновении.</p>"
+  },
+  {
+   "id": "K9hM3AdWGbU3VE8L",
+   "slug": "final-shot",
+   "name": "Финальный выстрел",
+   "nameEn": "Final Shot",
+   "level": 18,
+   "actionType": "action",
+   "actions": 3,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете разряженным огнестрельным оружием</p><hr /><p>Вы заряжаете тройной заряд черного пороха в свое оружие, чтобы сделать разрушительную, но рисковую и неточную атаку. @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Взаимодействуете} для перезарядки, тратя 3 порции черного пороха в дополнение к обычному количеству черного пороха или амуниции, затем @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Стреляете} своим огнестрельным оружием в существо в пределах 1-го шага дистанции оружия. Если вы при броске получаете успех, то он становится критическим успехом, но если при броске получаете провал, то оружие дает осечку. Вне зависимости от вашего броска, после этой атаки, вы @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнуты врасплох} до начала своего следующего хода и @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ошеломлены 1}.</p>"
+  },
+  {
+   "id": "G8iGrx1qBDwLk1HO",
+   "slug": "piercing-critical",
+   "name": "Пронзающий крит",
+   "nameEn": "Piercing Critical",
+   "level": 18,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Атаки вашим излюбленным оружием наносят особенно разрушительные раны. Когда вы совершаете @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар}, используя арбалет или огнестрельное оружие, ваше мастерство обращения с которым - легенда, при натуральной 19 на кости результат считается критическим успехом, если итоговый результат оказывается успехом.</p>"
+  },
+  {
+   "id": "GWnQMjSAIG6qcV8J",
+   "slug": "reach-for-the-stars",
+   "name": "Дотянуться до звёзд",
+   "nameEn": "Reach for the Stars",
+   "level": 18,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Ускорение чёрным порохом"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Нет ничего невозможного, пока у вас есть достаточно чёрного пороха. При использовании @UUID[Compendium.pf2e.feats-srd.Item.vPZxFpq7XkRmE3Uc]{Ускорение чёрным порохом} или вы можете израсходовать дополнительный черный порох или амуницию, чтобы ускориться еще сильнее. За каждую, дополнительно потраченную на выстрел, порцию черного пороха или единицу огнестрельной амуниции, вы добавляете еще 10 футов к высоте или расстоянию своего @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Прыжка}, до максимума в 5 ускорений (бонус состояния +50 футов). Вы должны носить порцию черного пороха или единицы амуниции, либо держать их в руке, чтобы детонировать их для ускорения.</p><p>Вы можете выбирать в какой момент своего \"Прыжка\" детонировать каждый заряд, что позволяет вам каждый раз менять направление. Потом вы должны двигаться по прямой линии, пока не ускоритесь снова или не закончите свой \"Прыжок\".</p>"
+  },
+  {
+   "id": "JSkaMCO6pzKYZrZe",
+   "slug": "unerring-shot",
+   "name": "Безошибочный выстрел",
+   "nameEn": "Unerring Shot",
+   "level": 18,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваши чувства так точно настроены на мельчайшие изменения воздуха, что вы можете стрелять именно туда, куда целитесь, с любого расстояния, возможного с вашим оружием. При атаке дистанционным оружием с которым вы мастер или лучше, игнорируйте штраф от его шага дистанции (максимальная дистанция оружия не меняется). Дополнительно, если цель имеет @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#ukrytie]{Укрытие} от вашей атаки таким оружием, она не получает бонус КБ от небольшого укрытия, получает только бонус небольшого укрытия от стандартного, или только бонус стандартного укрытия от большого.</p>"
+  },
+  {
+   "id": "Wukrctjz2e8W4bbS",
+   "slug": "perfect-readiness",
+   "name": "Идеальная готовность",
+   "nameEn": "Perfect Readiness",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы готовы стрелять с инстинктивной скоростью и мышечной памятью, которые выходят за рамки ваших сознательных мыслей. Вы постоянно @UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{Ускорены}. Вы можете использовать это дополнительное действие только на @UUID[Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB]{Шаг} или @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Взаимодействие} для перезарядки.</p>"
+  },
+  {
+   "id": "62USpCx1ewK03wzm",
+   "slug": "ricochet-legend",
+   "name": "Легенда рикошетов",
+   "nameEn": "Ricochet Legend",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Мастер рикошетов"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Чем больше препятствий между вами и целью, тем смертельнее становится выстрел, пока вы рикошетите его от нескольких поверхностей для попадания. При использовании @UUID[Compendium.pf2e.feats-srd.Item.c7mCj6wUdb47rrnw]{Рикошетящего выстрела} ваш выстрел может отскочить от любой поверхности в пределах первых 3-х шагов дистанции оружия и цель не может получать преимущества от @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#ukrytie]{Укрытия}, если только у нее не абсолютное укрытие со всех сторон. Дополнительно, существо должно совершить спасбросок @Check[will|against:gunslinger]{Воли} с вашим КС класса, когда вы первый раз за столкновение атакуете его <em>\"Рикошетящим выстрелом\"</em>. Если оно проваливает, то @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ошеломлено 2} и не может определить откуда был сделан ваш выстрел.</p>"
+  },
+  {
+   "id": "rMjlDss3Km1RQ8DE",
+   "slug": "slingers-reflexes",
+   "name": "Рефлексы стрелка",
+   "nameEn": "Slinger's Reflexes",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "gunslinger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы обладаете необычно тонким умением реагировать на неожиданные обстоятельства. В начале хода каждого существа вы получаете дополнительную реакцию, которую можете использовать только в этот ход на реакцию стрелка.</p>"
+  }
+ ]
+}

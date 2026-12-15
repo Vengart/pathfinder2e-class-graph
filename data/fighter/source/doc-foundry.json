@@ -1,0 +1,2432 @@
+{
+ "source": "https://roll34.bayracraft.co.in",
+ "system": "8.7.2",
+ "babele": "2.9.1",
+ "pack": "pf2e.feats-srd",
+ "className": "fighter",
+ "fetchedAt": "2026-12-15T17:14:29.528Z",
+ "traitNames": {
+  "fighter": "Fighter",
+  "guardian": "Guardian",
+  "flourish": "Flourish",
+  "press": "Press",
+  "stance": "Stance",
+  "teleportation": "Teleportation",
+  "champion": "Champion",
+  "commander": "Commander",
+  "exemplar": "Exemplar",
+  "manipulate": "Manipulate",
+  "barbarian": "Barbarian",
+  "ranger": "Ranger",
+  "rogue": "Rogue",
+  "concentrate": "Concentrate",
+  "auditory": "Auditory",
+  "emotion": "Emotion",
+  "fear": "Fear",
+  "gunslinger": "Gunslinger",
+  "mental": "Mental",
+  "swashbuckler": "Swashbuckler",
+  "alchemist": "Alchemist",
+  "monk": "Monk",
+  "investigator": "Investigator"
+ },
+ "links": {
+  "Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR": "Удар",
+  "Compendium.pf2e.feats-srd.Item.mf2cdCRV8uowOMOm": "Дуэльная контратака",
+  "Compendium.pf2e.actionspf2e.Item.lOE4yjUnETTdaf2T": "Перестановка",
+  "Compendium.pf2e.actionspf2e.Item.Dt6B1slsBy8ipJu9": "Разоружить",
+  "Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg": "Застигнут врасплох",
+  "Compendium.pf2e.feats-srd.Item.1p5ErCp33nGOzEsk": "Разоружающая стойка",
+  "Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8": "Блок щитом",
+  "Compendium.pf2e.feats-srd.Item.6xBu4BewIkOIt9M0": "Разрубить в полете",
+  "Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6": "Перемещение",
+  "Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk": "Прыжок",
+  "Compendium.pf2e.feats-srd.Item.to6s7QanfhHukW5r": "Нестись в атаку",
+  "Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W": "Скрыт",
+  "Compendium.pf2e.feats-srd.Item.n7nQQR940OvFbw7T": "Дуэльное парирование",
+  "Compendium.pf2e.feats-srd.Item.Y8LHfkzGyOhPlUou": "Парное парирование",
+  "Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl": "Ускорен",
+  "Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC": "Спрятан",
+  "Compendium.pf2e.feat-effects.Item.w6X7io56B2HHTOvs": "Эффект: Отражение защитника",
+  "Compendium.pf2e.feats-srd.Item.xQMz6eDgX75WX2ce": "Запугивающий взгляд",
+  "Compendium.pf2e.actionspf2e.Item.KAVf7AmRnbCAHrkT": "Реагирующий удар",
+  "Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa": "Спрятаться",
+  "Compendium.pf2e.actionspf2e.Item.ust1jJSCZQUhBZIz": "Укрыться",
+  "Compendium.pf2e.feats-srd.Item.hkdP5tsTAoqJDR8v": "Тройной выстрел",
+  "Compendium.pf2e.feat-effects.Item.zcJii1XyOne9EvMr": "Эффект: Вспомогательный выстрел",
+  "Compendium.pf2e.feats-srd.Item.WcY7H7mRiK2VDquV": "Экстравагантное парирование",
+  "Compendium.pf2e.feats-srd.Item.NMWXHGWUcZGoLDKb": "Реагирующий удар",
+  "Compendium.pf2e.feats-srd.Item.rTkr1EqpAN6YtnAh": "Выпад",
+  "Compendium.pf2e.feats-srd.Item.5eNKs6738aykAhK2": "Грязный трюк",
+  "Compendium.pf2e.feat-effects.Item.pwbFFD6NzDooobKo": "Эффект: Отражающий щит",
+  "Compendium.pf2e.feat-effects.Item.NMmsJyeMTawpgLVR": "Эффект: Потрясающая храбрость",
+  "Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm": "Поднять щит",
+  "Compendium.pf2e.feats-srd.Item.PwcmmJOLY8C9JHau": "Двойной выстрел",
+  "Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP": "Опрокинуть",
+  "Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731": "Толкнуть",
+  "Compendium.pf2e.feats-srd.Item.19OLlTrxvEtDAOHc": "Агрессивное блокирование",
+  "Compendium.pf2e.feats-srd.Item.gt9pvIicabSOe6pB": "Грубый толчок",
+  "Compendium.pf2e.classfeatures.Item.8g6HzARbhfcgilP8": "Боевая адаптация",
+  "Compendium.pf2e.feats-srd.Item.wdkbfWKEjAFXAxto": "Целеустремленность",
+  "Compendium.pf2e.classfeatures.Item.hmShTfPOcTaKgbf4": "Реагирующий удар",
+  "Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60": "Ничком",
+  "Compendium.pf2e.feats-srd.Item.2xk4jdwcCfmasYfT": "Жестокий взмах"
+ },
+ "rolls": {
+  "@Check[reflex|against:class]": "СпасбросокРефлекса"
+ },
+ "features": {
+  "Reactive Strike": {
+   "id": "hmShTfPOcTaKgbf4",
+   "pack": "pf2e.classfeatures",
+   "name": "Реагирующий удар",
+   "description": "<p>Всегда внимательный к уязвимостям, вы можете быстро атаковать неприятеля, который оставляет брешь в своей защите. Вы получаете реакцию @UUID[Compendium.pf2e.actionspf2e.Item.KAVf7AmRnbCAHrkT].</p>"
+  },
+  "Shield Block": {
+   "id": "eZNCckLzbH3GyncH",
+   "pack": "pf2e.classfeatures",
+   "name": "Блок щитом",
+   "description": "<p>Вы получаете общую способность @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8], это реакция для уменьшения урона с помощью щита.</p>"
+  },
+  "Battlefield Surveyor": {
+   "id": "TIvzBALymvb56L79",
+   "pack": "pf2e.classfeatures",
+   "name": "Оценка противника",
+   "description": "<p>Независимо от того, осматриваете ли вы вражескую армию или просто стоите на страже, вы преуспеваете в наблюдении за своими врагами. Ваше мастерство Восприятия улучшается до мастера. Дополнительно, вы получаете бонус обстоятельства +2 к проверкам Восприятия для инициативы, что позволяет вам быстрее реагировать в бою.</p>"
+  },
+  "Fighter Weapon Mastery": {
+   "id": "gApJtAdNb9ST4Ms9",
+   "pack": "pf2e.classfeatures",
+   "name": "Воинское мастерство оружия",
+   "description": "<p>Часы, потраченные на тренировки с вашим любимым оружием, изучение и разработку новых боевых приемов, сделали вас особенно эффективным с выбранным вами оружием. Выберите одну группу оружия. Ваше мастерство обращения с оружием этой группы улучшается до мастера для простого и воинского оржуия, и до эксперта для продвинутого оружия этой группы. Вы получаете доступ к <a href=https://clck.ru/c5qQz>Эффектам критической специализации</a> всего оружия и безоружных атак, мастером обращения с которыми вы являетесь.</p>"
+  },
+  "Combat Flexibility": {
+   "id": "8g6HzARbhfcgilP8",
+   "pack": "pf2e.classfeatures",
+   "name": "Боевая адаптация",
+   "description": "<p>Благодаря своему опыту в бою, вы можете проработать свою тактику для различных ситуаций. Когда вы делаете ежедневные приготовления, вы получаете 1 способность воина 8-го уровня или ниже, которой у вас еще нет. Вы можете использовать эту способность до своих следующих ежедневных приготовлений. Вы должны соответствовать всем предварительным условиям выбираемой способности.</p>"
+  },
+  "Improved Flexibility": {
+   "id": "W2rwudMNcAxs8VoX",
+   "pack": "pf2e.classfeatures",
+   "name": "Улучшенная адаптация",
+   "description": "<p>Ваш обширный опыт даёт вам еще большую способность адаптироваться к ежедневным трудностям. Когда вы используете @UUID[Compendium.pf2e.classfeatures.Item.8g6HzARbhfcgilP8]{Боевую адаптацию}, то можете получить 2 способности воина вместо 1. В то время, как первая способность все еще должна быть 8-го уровня или ниже, вторая может быть вплоть до 14-го уровня включительно, и вы можете использовать первую, чтобы соответствовать предварительным условия для второй. Вы должны соответствовать всем предварительным условиям способностей.</p>"
+  }
+ },
+ "options": {},
+ "feats": [
+  {
+   "id": "dFQj6gLrbQi7APiA",
+   "slug": "agile-shield-grip",
+   "name": "Хват быстрого щита",
+   "nameEn": "Agile Shield Grip",
+   "level": 1,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "champion",
+    "fighter"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете щитом с умбоном или шипами в одной руке.</p><hr /><p>Вы меняете хват щита, что позволяет вам сочетать быстрые атаки с помощью умбона или шипов и \"Удары\" вашего основного оружия в серии стремительных движений. Вы уменьшаете кость урона @UUID[Compendium.pf2e.equipment-srd.Item.dfum7DpOEkwxwTsT]{Умбона} и @UUID[Compendium.pf2e.equipment-srd.Item.nSO0Z662LkkLfa2u]{Шипов для щита} до 1d4. Пока кость урона этого оружия равна 1d4, \"Удары\" умбоном и шипами для щита приобретают признак @Trait[Agile]{быстрое}. Вы можете использовать <em>\"Хват быстрого щита\"</em> ещё раз, чтобы использовать обычный хват, вернув урон к обычному значению и убрав признак @Trait[Agile]{быстрое}.</p>"
+  },
+  {
+   "id": "5FyvwI24mnROzh61",
+   "slug": "combat-assessment",
+   "name": "Оценка боем",
+   "nameEn": "Combat Assessment",
+   "level": 1,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "commander",
+    "fighter"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы совершаете легко читаемую атаку, чтобы узнать о противнике. Совершите \"Удар\" ближнего боя. При попадании вы можете немедленно совершить проверку @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Вспомнить информацию} о цели. При критическом попадании вы получаете бонус обстоятельства +2 к этой проверке. Цель временно иммунна к <em>\"Оценке боем\"</em> на 1 день.</p>"
+  },
+  {
+   "id": "onde0SxLoxLBTnvm",
+   "slug": "double-slice",
+   "name": "Двойной разрез",
+   "nameEn": "Double Slice",
+   "level": 1,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "fighter"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете двумя оружиями ближнего боя, каждое в отдельной руке.</p><hr /><p>Вы набрасываетесь на врага с обоими оружиями. Совершите 2 @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удара}, по одному удару каждым из требуемых оружий ближнего боя, и для каждого используя ваш текущий штраф множественных атак. Оба \"Удара\" должны быть по одной и той же цели. Если второй \"Удар\" сделан оружием, без признака @Trait[Agile]{быстрое}, то он получает штраф −2.</p><p>Если обе атаки попадают, объедините их урон и потом добавляйте любые другие применимые эффекты от обоих оружий. Вы добавляете любой точный урон только один раз, к атаке на свой выбор. Объедините урон от обоих \"Ударов\" и примените сопротивления и слабости только один раз. При расчете штрафа множественных атак, это считается как 2 атаки.</p>"
+  },
+  {
+   "id": "6GN1zh3RcnZhrzxP",
+   "slug": "everstand-stance",
+   "name": "Эверстендская стойка",
+   "nameEn": "Everstand Stance",
+   "level": 1,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "champion",
+    "fighter",
+    "stance"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете щитом</p><hr /><p>Вы держите свой щит обеими руками, увеличивая его потенциал как для нападения, так и для защиты. В этой стойке вы владеете щитом обеими руками. Когда вы владеете щитом таким образом, то увеличиваете кость урона оружия для умбона или шипов щита на один шаг, и используя реакцию @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Блок щитом} увеличиваете Твёрдость щита на 2.</p>"
+  },
+  {
+   "id": "8tS5NzytLmgbq5hF",
+   "slug": "exacting-strike",
+   "name": "Точный удар",
+   "nameEn": "Exacting Strike",
+   "level": 1,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter",
+    "press"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы делаете контролируемую атаку, полностью учитывая её импульс. Сделайте @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]. Этот \"Удар\" получает следующий эффект провала.</p><p><strong>Провал:</strong> Эта атака не считается при учете штрафа множественных атак.</p>"
+  },
+  {
+   "id": "Yl2wYv24v5kw95aS",
+   "slug": "point-blank-stance",
+   "name": "Стойка выстрела в упор",
+   "nameEn": "Point Blank Stance",
+   "level": 1,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter",
+    "stance"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете дистанционным оружием.</p><hr /><p>Вы прицеливаетесь, чтобы быстро подстрелить ближайшего врага. Когда в этой стойке используете дистанционное оружие с признаком @Trait[Volley]{залповое}, то вы не получаете штраф к своим броскам атаки от признака @Trait[Volley]{залповое}. Когда используете дистанционное оружие, которое без признака @Trait[Volley]{залповое}, вы получаете бонус обстоятельства +2 к броскам урона, против целей в пределах 1-го шага дистанции оружия.</p>"
+  },
+  {
+   "id": "w8Ycgeq2zfyshtoS",
+   "slug": "reactive-shield",
+   "name": "Защитная реакция",
+   "nameEn": "Reactive Shield",
+   "level": 1,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "fighter",
+    "guardian"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Враг попадает по вам \"Ударом\" ближнего боя.</p><p><strong>Требования:</strong> Вы владеете щитом.</p><hr /><p>Вы можете внезапно поднять щит как раз перед получением удара, избегая попадания в последнюю секунду. Вы немедленно @UUID[Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm]{Поднимаете щит} и получаете бонус к КБ от своего щита. Бонус обстоятельства от щита применяется к вашему КБ при определении результата спровоцировавшей атаки.</p>"
+  },
+  {
+   "id": "mWCiu9Hl1WxajSLa",
+   "slug": "snagging-strike",
+   "name": "Удар с захватом",
+   "nameEn": "Snagging Strike",
+   "level": 1,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> У вас есть одна свободная рука, и цель в досягаемости этой руки</p><hr /><p>Вы совмещаете атаку с быстрыми движениями для захвата, чтобы вывести врага из равновесия, пока он остается в вашей досягаемости. Совершите @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR], имея одну свободную руку. Если этот \"Удар\" попадает, то цель @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнута врасплох} до начала вашего следующего хода, или пока она больше не будет в досягаемости вашей руки, в зависимости от того, что произойдёт раньше.</p>"
+  },
+  {
+   "id": "qQt3CMrhLkUV1wCv",
+   "slug": "sudden-charge",
+   "name": "Внезапное нападение",
+   "nameEn": "Sudden Charge",
+   "level": 1,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "barbarian",
+    "fighter",
+    "flourish"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>С быстрым рывком вы бросаетесь к врагу и наносите удар. @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Переместитесь} дважды. Если вы закончили своё движение в досягаемости ближнего боя хотя бы от одного врага, то можете совершить по нему @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} ближнего боя. Вы можете использовать <em>\"Внезапное нападение\"</em>, когда @UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{Карабкаетесь}, @UUID[Compendium.pf2e.actionspf2e.Item.cS9nfDRGD83bNU1p]{Летите}, @UUID[Compendium.pf2e.actionspf2e.Item.H6v1VgowHaKHnVlG]{Роете} или @UUID[Compendium.pf2e.actionspf2e.Item.c8TGiZ48ygoSPofx]{Плывёте} вместо \"Перемещения\", если у вас есть соответствующий вид движения.</p>"
+  },
+  {
+   "id": "2xk4jdwcCfmasYfT",
+   "slug": "vicious-swing",
+   "name": "Жестокий взмах",
+   "nameEn": "Vicious Swing",
+   "level": 1,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "fighter",
+    "flourish"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы проводите особенно мощную атаку, которая особенно сильно бьет вашего врага, но оставляет вас немного неустойчивым. Сделайте \"Удар\" ближнего боя. При подсчете вашего штрафа множественных атак, он считается как 2 атаки. Если этот \"Удар\" попадает, то вы наносите дополнительную кость урона оружия. Если вы хотя бы 10-го уровня, увеличьте количество дополнительных костей урона до 2, а если хотя бы 18-го уровня, то до 3.</p>"
+  },
+  {
+   "id": "19OLlTrxvEtDAOHc",
+   "slug": "aggressive-block",
+   "name": "Агрессивное блокирование",
+   "nameEn": "Aggressive Block",
+   "level": 2,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "fighter",
+    "guardian"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы используете реакцию @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Блок щитом}, и спровоцировавший противник вашего или меньшего размера находится рядом с вами</p><hr /><p>Вы даёте отпор, блокируя атаку, сбивая противника в сторону или выводя его из равновесия. Вы используете щит, либо автоматически @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Отталкивая} спровоцировавшее существо на 5 футов, либо делая его @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнутым врасплох} до начала вашего следующего хода. Спровоцировавшее существо выбирает, либо быть сдвинутым, либо стать @Condition[Off-Guard]{застигнутым врасплох}. Если оно выбирает быть сдвинутым, то вы выбираете направление. Если \"Толчок\" должен передвинуть существо в твёрдый объект, оно должно войти в квадрат со @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#mestnostь]{Сложной местностью} или пространство другого существа, вместо того, чтобы быть передвинутым, оно становится @Condition[Off-Guard]{застигнутым врасплох}.</p>"
+  },
+  {
+   "id": "UiQbjeqBUFjUtgUR",
+   "slug": "assisting-shot",
+   "name": "Вспомогательный выстрел",
+   "nameEn": "Assisting Shot",
+   "level": 2,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter",
+    "press"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете дистанционным оружием</p><hr /><p>Используя свой последний выстрел для оценки точности, вы можете сделать быстрый выстрел, чтобы помешать противнику в бою. Сделайте @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} дистанционным оружием. Если \"Удар\" попадает, то следующее существо, кроме вас, которое атакует ту же цель до начала вашего следующего хода получает бонус обстоятельства +1 к своему броску, или бонус обстоятельства +2, если ваш \"Удар\" был критическим попаданием.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.zcJii1XyOne9EvMr]</p>"
+  },
+  {
+   "id": "7BuL6JqHAqRQ0dQJ",
+   "slug": "blade-brake",
+   "name": "Тормозить клинком",
+   "nameEn": "Blade Brake",
+   "level": 2,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "fighter",
+    "manipulate"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы были перемещены эффектом принудительного движения.</p><p><strong>Требования:</strong> Вы держите оружие ближнего боя и твердая поверхность в вашей досягаемости.</p><hr /><p>Вы втыкаете оружие в пол, стену или другую прочную поверхность, закрепляя себя на месте. Если вас перемещает на 20 футов или более, вы перемещаетесь всего на 5 футов. В противном случае вы вообще не двигаетесь.</p>"
+  },
+  {
+   "id": "gt9pvIicabSOe6pB",
+   "slug": "brutish-shove",
+   "name": "Грубый толчок",
+   "nameEn": "Brutish Shove",
+   "level": 2,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter",
+    "press"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете двуручным оружием ближнего боя.</p><hr /><p>Используя импульс своей последней атаки, чтобы перебросить вес в другую, вы заставляете противника отступить назад. Сделайте @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR] двуручным оружием ближнего боя. Если вы попадаете по цели своего или меньшего размера, это существо @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнуто врасплох} до конца вашего текущего хода, и вы можете автоматически @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Толкнуть} его, с теми же преимуществами, что и действием \"Толкнуть\" (включая эффект критического успеха, если ваш \"Удар\" был критическим попаданием). Если вы двигаетесь следом за целью, то ваше движение не провоцирует реакции.</p><p>Этот \"Удар\" имеет следующий эффект провала.</p><p><strong>Провал:</strong> Цель становится @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнутой врасплох} до конца вашего текущего хода.</p>"
+  },
+  {
+   "id": "dF1HR6TqyMz03o6F",
+   "slug": "combat-grab",
+   "name": "Боевой захват",
+   "nameEn": "Combat Grab",
+   "level": 2,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter",
+    "press"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> У вас есть одна свободная рука, и цель в досягаемости этой руки</p><hr /><p>Используя свою предыдущую атаку, чтобы сместить защиту противника, вы делаете еще один замах и хватает его. Сделайте @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR] ближнего боя, имея одну свободную руку. Если атака попадает, то вы хватаете цель свободной рукой. Существо остается @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Схваченным} до конца вашего следующего хода или пока не сможет @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Вырваться}, в зависимости от того, что произойдёт раньше.</p>"
+  },
+  {
+   "id": "YwVdaszwpDJd6kf9",
+   "slug": "devoted-guardian",
+   "name": "Преданный страж",
+   "nameEn": "Devoted Guardian",
+   "level": 2,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "champion",
+    "fighter"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вышим последним действием было @UUID[Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm]{Поднятие щита}.</p><hr /><p>Вы принимаете широкую стойку, готовясь защищать как себя, так и выбранного вами подопечного. Выберите одно находящееся рядом существо. Пока ваш щит поднят и выбранное существо находится рядом с вами, оно получает бонус обстоятельства +1 к своему КБ, или бонус +2, если поднятый вами щит был башенным.</p>"
+  },
+  {
+   "id": "yAgFDUU8HfVK4KTy",
+   "slug": "dragging-strike",
+   "name": "Протаскивающий удар",
+   "nameEn": "Dragging Strike",
+   "level": 2,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter",
+    "press"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы прицеливаетесь своим оружием, чтобы зацепить доспех, одежду или плоть противника, для того, чтобы подтянуть его ближе. Сделайте @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} ближнего боя. Если вы попадете по цели своего размера или меньше, это существо @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнуто врасплох} до конца вашего текущего хода, и вы можете пододвинуть его к себе на 5 футов. Даже если вы рядом с целью, когда двигаете существо, вы можете сами передвинуться на ту же дистанцию и в том же направлении, что и оно. Это движение не провоцирует реакции. Этот \"Удар\" имеет следующий эффект провала.</p><p><strong>Провал:</strong> Цель становится @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнутой врасплох} до конца вашего текущего хода.</p>"
+  },
+  {
+   "id": "n7nQQR940OvFbw7T",
+   "slug": "dueling-parry",
+   "name": "Дуэльное парирование",
+   "nameEn": "Dueling Parry",
+   "level": 2,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете только одним одноручным оружием ближнего боя и ваша другая рука(и) свободны</p><hr /><p>Вы можете парировать атаки против вас, своим одноручным оружием. Вы получаете бонус обстоятельства +2 к КБ до начала вашего следующего хода, пока соответствуете требованиям.</p>"
+  },
+  {
+   "id": "lkcM4V3VDAtjlR9P",
+   "slug": "intimidating-strike",
+   "name": "Запугивающий удар",
+   "nameEn": "Intimidating Strike",
+   "level": 2,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "barbarian",
+    "emotion",
+    "fear",
+    "fighter",
+    "mental"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваш удар не только ранит существо, но так же вселяет в него неуверенность. Сделайте @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR] ближнего боя. Если вы попали и нанесли урон, цель получает состояние @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Напуган 1} или @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Напуган 2} при критическом попадании.</p>"
+  },
+  {
+   "id": "657SMUB2N9VZOgYp",
+   "slug": "lightning-swap",
+   "name": "Молниеносный обмен",
+   "nameEn": "Lightning Swap",
+   "level": 2,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "exemplar",
+    "fighter",
+    "flourish"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Воин:</strong> Вы практиковались быстро переключаться между стилями боя и необходимым для них снаряжением. Вы @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Взаимодействуете}, чтобы убрать любое количество предметов из своих рук, а затем достать до двух видов оружия или щит и оружие.</p><p><strong>Герой:</strong> Вы тренировались быстро переключаться между стилями боя и необходимым для них снаряжением, особенно если вы владеете более чем одной ипостасью-оружием. Вы @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Взаимодействуете}, чтобы убрать любое количество предметов из своих рук, а затем достать до двух видов оружия или щит и оружие.</p>"
+  },
+  {
+   "id": "rTkr1EqpAN6YtnAh",
+   "slug": "lunge",
+   "name": "Выпад",
+   "nameEn": "Lunge",
+   "level": 2,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете оружием ближнего боя</p><hr /><p>Вы атакуете противника на границе вашей досягаемости. Сделайте @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR] оружием ближнего боя, увеличивая досягаемость этой атаки на 5 футов. Если оружие имеет признак @Trait[Disarm]{разоружение}, @Trait[Shove]{толчок} или @Trait[Trip]{опрокидывание}, вы можете использовать соответствующее действие вместо \"Удар\".</p>"
+  },
+  {
+   "id": "5SBFayX7JqKYANwa",
+   "slug": "rebounding-toss",
+   "name": "Бросок с отскоком",
+   "nameEn": "Rebounding Toss",
+   "level": 2,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "fighter",
+    "flourish"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете метательным оружием</p><hr /><p>Вы метаете оружие, чтобы оно отскочило от одного врага и поразило другого. Сделайте @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} дальнего боя метательным оружием. Если этот \"Удар\" попадает, то оружие отскакивает во врага в радиусе 10 футов от изначальной цели. Сделайте дополнительный \"Удар\" по этой второй цели. Обе атаки считаются к вашему штрафу множественных атак, но штраф не увеличивается пока вы не сделаете обе атаки.</p>"
+  },
+  {
+   "id": "Bm8votckjbge54bl",
+   "slug": "sleek-reposition",
+   "name": "Плавная перестановка",
+   "nameEn": "Sleek Reposition",
+   "level": 2,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter",
+    "press"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете @Trait[Finesse]{точным} или древковым оружием.</p><hr /><p>Пока ваш противник еще не оправился от предыдущей атаки, вы цепляете его за броню, одежду или плоть, чтобы переместить его по своему усмотрению. Совершите \"Удар\" ближнего боя @Trait[Finesse]{точным} или древковым оружием. Если вы попали в цель вашего размера или меньше, вы можете автоматически @UUID[Compendium.pf2e.actionspf2e.Item.lOE4yjUnETTdaf2T] её, получая те же преимущества, что и при действии \"Перестановка\" (включая эффект критического успеха, если ваш \"Удар\" был критическим попаданием). Если вы использовали оружие с признаком @Trait[Reach]{досягаемость}, используйте досягаемость оружия для этой \"Перестановки\". Если вы владеете древковым оружием, вы игнорируете требование свободной руки для \"Перестановки\".</p><p>Этот \"Удар\" имеет следующий эффект провала.</p><p><strong>Провал:</strong> Цель становится @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнутой врасплох} до конца вашего текущего хода.</p>"
+  },
+  {
+   "id": "yYLVGhedXD7lFQMn",
+   "slug": "united-assault",
+   "name": "Единый натиск",
+   "nameEn": "United Assault",
+   "level": 2,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter",
+    "flourish",
+    "ranger"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>В ходе бесчисленных сражений вы поняли, что становитесь сильнее, когда работаете вместе со своими союзниками. Совершите \"Удар\". Ваш \"Удар\" получает бонус обстоятельства урону, равный количеству других существ, которые нанесли урон цели с конца последнего хода цели, до максимального бонуса обстоятельства +4.</p>"
+  },
+  {
+   "id": "to6s7QanfhHukW5r",
+   "slug": "barreling-charge",
+   "name": "Нестись в атаку",
+   "nameEn": "Barreling Charge",
+   "level": 4,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "barbarian",
+    "fighter",
+    "flourish"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Обучен Атлетике"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы несётесь вперед, расталкивая врагов в стороны, чтобы добраться до своего противника. Вы делаете @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Перемещение} пытаясь пройти через пространства ваших врагов. Совершите проверку @Check[athletics|defense:fortitude]{Атлетики} и сравните результат с КС Стойкости каждого существа, через чьё пространство вы пытаетесь пройти во время своего \"Перемещения\", проходя через него в случае успеха, но при провале заканчивая своё движение до вхождения в его пространство. Вы затем можете \"Ударить\", независимо от того, как закончилось ваше \"Перемещение\". Вы можете использовать <em>\"Нестись в атаку\"</em>, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{Карабкаться}, @UUID[Compendium.pf2e.actionspf2e.Item.cS9nfDRGD83bNU1p]{Лететь}, @UUID[Compendium.pf2e.actionspf2e.Item.c8TGiZ48ygoSPofx]{Плыть} или @UUID[Compendium.pf2e.actionspf2e.Item.H6v1VgowHaKHnVlG]{Рыть} вместо \"Перемещения\", пока у вас есть соответствующий вид перемещения.</p>"
+  },
+  {
+   "id": "a5Rvd3AFoORbewH5",
+   "slug": "cheaters-always-prosper",
+   "name": "Мошенники всегда процветают",
+   "nameEn": "Cheaters Always Prosper",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "fighter"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Грязный трюк"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы не поборник справедливости и готовы вести грязную борьбу, если это поможет вам выжить. Вы можете совершить проверку @UUID[Compendium.pf2e.feats-srd.Item.5eNKs6738aykAhK2] используя оружие ближнего боя, даже если у вас не будет свободной руки. Если вы критически провалили проверку \"Грязного трюка\" используя оружие, вы можете бросить оружие, чтобы получить эффект провала, а не критического провала.</p>"
+  },
+  {
+   "id": "PwcmmJOLY8C9JHau",
+   "slug": "double-shot",
+   "name": "Двойной выстрел",
+   "nameEn": "Double Shot",
+   "level": 4,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "fighter",
+    "flourish"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете дистанционным оружием с @Trait[Reload]{перезарядкой 0}.</p><hr /><p>Вы ослепительно быстро стреляете два раза подряд. Сделайте 2 @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удара}, каждый по отдельной цели и со штрафом −2. Обе атаки считаются к вашему штрафу множественных атак, но он не увеличивается, пока вы не закончите эти атаки.</p>"
+  },
+  {
+   "id": "HHAGiBYVv8nyUEsd",
+   "slug": "dual-handed-assault",
+   "name": "Двуручное нападение",
+   "nameEn": "Dual-Handed Assault",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter",
+    "flourish"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете одноручным оружием ближнего боя и имеете свободную руку</p><hr /><p>Вы фиксируете свободную руку на рукояти, чтобы сжать свое оружие достаточно долго, чтобы вложить больше силы, и нанести более мощный удар противнику. Совершите @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR] требуемым оружием. Вы быстро меняете хватку во время \"Удара\", чтобы сделать двуручную атаку. Если оружие обычно не имеет признака @Trait[Two Hand]{двуручное}, увеличьте его размер кости урона для этой атаки на один шаг (правила по увеличению размера кости урона описаны в сноске раздела <a href=https://clck.ru/YXuCc>Урон</a>). Если оружие имеет признак @Trait[Two Hand]{двуручное}, то вы получаете преимущество этого признака и бонус обстоятельства к урону, равный количеству костей урона оружия. Когда \"Удар\" завершен, вы продолжаете держать оружие только одной рукой. Это действие не заканчивает стойки или эффект способности воина, который требует от вас наличия свободной руки.</p>"
+  },
+  {
+   "id": "3y459uK2qfWtS9q4",
+   "slug": "everstand-strike",
+   "name": "Эверстендский удар",
+   "nameEn": "Everstand Strike",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "champion",
+    "fighter",
+    "press"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Эверстендская стойка"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете щитом двумя руками</p><hr /><p>Ваш последующий удар позволяет вам воспользоваться возможностью и поднять щит. Сделайте @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} щитом, которым владеете двумя руками. Если \"Удар\" попадает и наносит урон, то вы еще @UUID[Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm]{Поднимаете свой щит}.</p>"
+  },
+  {
+   "id": "PH5b61x3iJSKP3Xi",
+   "slug": "farabellus-flip",
+   "name": "Сальто Фарабелла",
+   "nameEn": "Farabellus Flip",
+   "level": 4,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "barbarian",
+    "fighter",
+    "ranger"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Обучен Акробатике и средним доспехам"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Враг атакует вас \"Ударом\" ближнего боя.</p><hr /><p>Удивительно ловкий даже в нагруднике и с полным рюкзаком, Маркос Фарабелла разработал этот манёвр уклонения во время одного из своих многочисленных приключений.</p><p>Бросая свое тело в крутящееся сальто, вы получаете бонус обстоятельства +2 к КБ против спровоцировавшей атаки. Если атака всё ещё попадает по вам, вы можете @UUID[Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB]{Шагнуть} в свободное пространство, всё ещё находящееся в досягаемости спровоцировавшей атаки, превратив воздействие удара в импульс.</p>"
+  },
+  {
+   "id": "pKNnFOuHBkJEvmS1",
+   "slug": "haft-striker-stance",
+   "name": "Стойка бьющего древком",
+   "nameEn": "Haft Striker Stance",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter",
+    "ranger",
+    "rogue",
+    "stance"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете двуручным молотом, копьем или древковым оружием.</p><hr /><p>Вы переходите в стойку, позволяющую вам использовать древко оружия в качестве эффективного и пугающе действенного оружия. Вы обращаетесь с древком оружия, как с простым оружием, наносящим 1d4 дробящего урона. Древко относится к группе `дубинка` и имеет признаки @Trait[Agile]{быстрое} и @Trait[Finesse]{точное}. Древко использует все основные руны, прикреплённые к оружию древка, пока соответствует их требованиям.</p><p>Находясь в <em>\"Стойке бьющего древком\"</em>, вы можете использовать способности и умения, которые обычно требуют, чтобы вы владели двумя оружиями ближнего боя в разных руках, считая древко вторым оружием, но вы не можете использовать умения, которые требуют, чтобы вы владели двуручным оружием.</p>"
+  },
+  {
+   "id": "gL7QZsSMldjwE6te",
+   "slug": "inured-to-alchemy",
+   "name": "Невосприимчивость к алхимии",
+   "nameEn": "Inured to Alchemy",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "alchemist",
+    "barbarian",
+    "fighter"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Эксперт спасбросков Стойкости"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Доступ:</strong> Вы из Алкенстара или Пустошей Маны.</p><hr /><p>Вы развили контроль над тем, как ваше тело перерабатывает алхимические яды и наркотики. Каждый ваш успешный спасбросок против алхимического яда, наркотика или зависимости снижает стадию на 2, или на 1 для @Trait[Virulent]{вирулентного} алхимического яда, наркотика или зависимости. Каждый критический успех снижает стадию на 3, или на 2 для @Trait[Virulent]{вирулентного} алхимического яда, наркотика или зависимости.</p>"
+  },
+  {
+   "id": "gVXefUaMzg7S1vpm",
+   "slug": "knock-sense",
+   "name": "Вразумить",
+   "nameEn": "Knock Sense",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "champion",
+    "fighter"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы осторожно атакуете, чтобы вразумить существо, которое не контролирует свои действия. Совершите \"Удар\" по союзнику в @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Замешательстве}. Этот \"Удар\" является несмертельным и не получает штраф -2 за использование оружия без признака @Trait[Nonlethal]{несмертельное}; если вы попали и нанесли урон, ваш союзник автоматически преуспевает в чистой проверке для избавления от этого состояния при получении урона.</p>"
+  },
+  {
+   "id": "4PvmSnyp3URIqJUM",
+   "slug": "parting-shot",
+   "name": "Выстрел с отскоком",
+   "nameEn": "Parting Shot",
+   "level": 4,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "fighter"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете заряженным дистанционным оружием или дистанционным оружием с @Trait[Reload]{перезарядкой 0}</p><hr /><p>Вы отпрыгиваете назад и делаете быстрый выстрел, который застает вашего врага врасплох. Вы делаете @UUID[Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB]{Шаг} и потом совершаете @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} требуемым оружием. Ваша цель @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнута врасплох} для этой атаки.</p>"
+  },
+  {
+   "id": "oIE88rIDEFNm83Mr",
+   "slug": "powerful-shove",
+   "name": "Мощный толчок",
+   "nameEn": "Powerful Shove",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "fighter"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Агрессивное блокирование или Грубый толчок"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Своей атакой, вы можете толкнуть противника бо́льшего размера. Вы можете использовать @UUID[Compendium.pf2e.feats-srd.Item.19OLlTrxvEtDAOHc] или @UUID[Compendium.pf2e.feats-srd.Item.gt9pvIicabSOe6pB] против существа вплоть до двух размеров больше вас.</p><p>Когда существо, которое вы @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Толкаете} или отбрасываете назад эффектом критической специализации щита, древкового или дубинки, и оно должно остановиться из-за столкновения с объектом, оно получает урон равный вашему модификатору Силы (минимально 1).</p>"
+  },
+  {
+   "id": "SnIx3FhBuuq6AZD0",
+   "slug": "quick-reversal",
+   "name": "Быстрый разворот",
+   "nameEn": "Quick Reversal",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter",
+    "flourish",
+    "press"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы взяты в тиски минимум двумя врагами</p><hr /><p>Быстрым разворотом, вы оборачиваете взятие вас в тиски против самих врагов. Сделайте @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} ближнего боя против одного из врагов, взявших вас в тиски, а потом второй \"Удар\", тем же оружием или безоружной атакой, по другому врагу взявшему вас в тиски. Второй \"Удар\" имеет тот же штраф множественных атак, что и начальная атака, и не считается к вашему штрафу множественных атак.</p>"
+  },
+  {
+   "id": "tHqlcgcxHXzqLHPZ",
+   "slug": "shielded-stride",
+   "name": "Защитное перемещение",
+   "nameEn": "Shielded Stride",
+   "level": 4,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "fighter"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Когда вы за щитом, удары врагов не могут попасть по вам. Когда у вас поднят щит, вы можете совершать @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6] вплоть до половины своей Скорости не провоцируя реакции, которые обычно срабатывают при движении (такие как @UUID[Compendium.pf2e.classfeatures.Item.hmShTfPOcTaKgbf4]). Вы можете использовать <em>\"Защитное перемещение\"</em> когда @UUID[Compendium.pf2e.actionspf2e.Item.cS9nfDRGD83bNU1p]{Летите} или @UUID[Compendium.pf2e.actionspf2e.Item.c8TGiZ48ygoSPofx]{Плывете} если у вас есть соответствующий вид перемещения.</p>"
+  },
+  {
+   "id": "39CqlOzlHjEhh0E4",
+   "slug": "slam-down",
+   "name": "Сбивающий сильный удар",
+   "nameEn": "Slam Down",
+   "level": 4,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "fighter",
+    "flourish"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Обучен Атлетике"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы делаете атаку, чтобы вывести противника из равновесия, а затем мгновенно продолжаете нападение, опрокидывая его. Сделайте \"Удар\" ближнего боя. Если он попадает и наносит урон, вы можете совершить проверку Атлетики, чтобы [[/act trip]]{Опрокинуть} это существо. Если вы владеете двуручным оружием ближнего боя, то можете игнорировать требование \"Опрокидывания\" о наличии свободной руки. Обе атаки считаются к вашему штрафу множественных атак, но он не увеличивается, пока вы не закончите эти атаки.</p>"
+  },
+  {
+   "id": "JbrVcOf82oFXk3mY",
+   "slug": "swipe",
+   "name": "Взмах",
+   "nameEn": "Swipe",
+   "level": 4,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "barbarian",
+    "fighter",
+    "flourish"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы делаете широкий удар по дуге. Сделайте 1 @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} ближнего боя и сравните результат броска атаки с КБ вплоть до 2 врагов, каждый из которых должен быть в досягаемости вашей атаки ближнего боя, и находиться рядом друг с другом. Сделайте бросок урона только 1 раз, и используйте это значение для каждого существа, по которому вы попали. <em>\"Взмах\"</em> считается как 2 атаки для вашего штрафа множественных атак.</p><p>Если вы используете оружие с признаком @Trait[Sweep]{размашистое}, то его модификатор применяется для всех атак <em>\"Взмаха\"</em>.</p>"
+  },
+  {
+   "id": "Y8LHfkzGyOhPlUou",
+   "slug": "twin-parry",
+   "name": "Парное парирование",
+   "nameEn": "Twin Parry",
+   "level": 4,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter",
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете двумя оружиями ближнего боя, по одному в каждой руке.</p><hr /><p>Вы можете использовать два оружия, чтобы парировать атаки. До начала своего следующего хода вы получаете бонус обстоятельства +1 к КБ, или бонус обстоятельства +2, если одно из оружий имеет признак @Trait[Parry]{парирование}. Вы теряете этот бонус обстоятельства, если больше не удовлетворяете требованиям способности.</p>"
+  },
+  {
+   "id": "nDjTJq7PEbvRktnb",
+   "slug": "advanced-weapon-training",
+   "name": "Тренировка с продвинутым оружием",
+   "nameEn": "Advanced Weapon Training",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "fighter"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы научились искусству владения продвинутым оружием. Выберите группу оружия. Вы получаете мастерство обращения с продвинутым оружием этой группы, как если бы оно было воинским оружием этой группы.</p>"
+  },
+  {
+   "id": "Y8Rdt4gHBGAUf2zL",
+   "slug": "advantageous-assault",
+   "name": "Выгодное нападение",
+   "nameEn": "Advantageous Assault",
+   "level": 6,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter",
+    "press"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Когда движение противника скомпрометировано, вы наносите более смертельный удар. Сделайте @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR] ближнего боя по существу, которое имеет состояние @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Схвачен}, @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Ничком}, или @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Сдерживаем}. Для этого \"Удара\" вы получаете бонус обстоятельства к урону, равный количеству костей урона оружия, или, если вы владеете оружием двумя руками, то такому же количеству + 2. \"Удар\" получает следующий эффект провала.</p><p><strong>Провал:</strong> Вы наносите цели урон, равный количеству костей урона оружия, или, если вы владеете оружием двумя руками, то такому же количеству + 2. Этот урон имеет тот же тип урона, что и оружие.</p>"
+  },
+  {
+   "id": "2HoDwBAmPIAoKUVF",
+   "slug": "dazing-blow",
+   "name": "Ошеломляющий удар",
+   "nameEn": "Dazing Blow",
+   "level": 6,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter",
+    "press"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> У вас есть @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Схваченное} существо</p><hr /><p>Вы бьете удерживаемого врага, надеясь ошеломить его. Сделайте @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR] ближнего боя по существу, которое @Condition[Grabbed]{схвачено} вами. Урон оружием от этого \"Удара\" является дробящим. Если \"Удар\" попадает, существо должно совершить спасбросок @Check[fortitude|against:fighter|traits:incapatication]{Стойкости} против вашего КС класса; это эффект с признаком @Trait[Incapacitation]{недееспособность}.</p><hr /><p><strong>Критический успех:</strong> Существо невредимо.</p><p><strong>Успех:</strong> Существо получает состояние @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ошеломлен 1}.</p><p><strong>Провал:</strong> Существо получает состояние @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ошеломлен 2}.</p><p><strong>Критический провал:</strong> Существо получает состояние @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ошеломлен 3}.</p>"
+  },
+  {
+   "id": "1p5ErCp33nGOzEsk",
+   "slug": "disarming-stance",
+   "name": "Разоружающая стойка",
+   "nameEn": "Disarming Stance",
+   "level": 6,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter",
+    "stance"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Обучен Атлетике"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете только одним одноручным оружием ближнего боя и ваша другая рука(и) свободна</p><hr /><p>Вы принимаете фехтовальную стойку, которая улучшает ваш контроль над оружием. Когда вы в этой стойке, то получаете бонус обстоятельства +1 к проверкам Атлетики, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.Dt6B1slsBy8ipJu9]{Разоружить} и бонус обстоятельства +2 к вашему КС Рефлекса, когда защищаетесь от попыток \"Разоружить\" вас самих. Еще, вы можете попытаться \"Разоружить\" существ, которые вплоть до двух размеров больше вас.</p>"
+  },
+  {
+   "id": "y61mDkTqk2k77b4x",
+   "slug": "furious-focus",
+   "name": "Яростное сосредоточение",
+   "nameEn": "Furious Focus",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "fighter"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Жестокий взмах"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы научились сохранять равновесие, даже когда яростно замахиваетесь. Когда вы совершаете @UUID[Compendium.pf2e.feats-srd.Item.2xk4jdwcCfmasYfT] оружием ближнего боя, которым владеете двумя руками, то для штрафа множественных атак, это считается как одна атака, вместо двух.</p>"
+  },
+  {
+   "id": "JdCRxwgtdQkJ1Ha6",
+   "slug": "guardians-deflection-fighter",
+   "name": "Отражение защитника (Воин)",
+   "nameEn": "Guardian's Deflection (Fighter)",
+   "level": 6,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "fighter"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> По союзнику в вашей досягаемости ближнего боя попали атакой, вы можете видеть атакующего, а для союзника, получающего бонус обстоятельства +2 к КБ, это превратит критическое попадание в обычное попадание или превратит обычное попадание в промах</p><p><strong>Требования:</strong> Вы владеете одним одноручным оружие ближнего боя и ваша другая рука(и) свободна</p><hr /><p>Вы используете свое оружие, чтобы отразить атаку по вашему союзнику, давая ему бонус обстоятельства +2 КБ против спровоцировавшей атаки. Это делает спровоцировавшее критическое попадание обычным попаданием, или делает обычное попадание промахом.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.w6X7io56B2HHTOvs]</p>"
+  },
+  {
+   "id": "FqrfyUtoBWJNnSi6",
+   "slug": "pain-tolerance",
+   "name": "Терпимость к боли",
+   "nameEn": "Pain Tolerance",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "barbarian",
+    "fighter"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Эксперт спасбросков Стойкости"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Доступ:</strong> Вы из Алкенстара или Пустошей Маны.</p><hr /><p>Вы получаете сопротивление ментальному урону, равное половине вашего уровня и бонус обстоятельства +1 к спасброскам против эффектов, которые сделали бы вас @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Истощённым}, @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Неуклюжим} или @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Ослабленным}.</p>"
+  },
+  {
+   "id": "dHUoQVzDa9Cf4QCG",
+   "slug": "reflexive-shield",
+   "name": "Отражающий щит",
+   "nameEn": "Reflexive Shield",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "fighter",
+    "guardian"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете использовать свой щит, чтобы защищаться от взрывов и подобных эффектов. Когда вы @UUID[Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm]{Поднимаете щит}, вы получаете бонус обстоятельства щита к спасброскам Рефлекса.</p><p>Если у вас есть реакция @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8], то урон, получаемый в результате спасброска Рефлекса, может служить триггером для этой реакции, даже если урон не является физическим.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.pwbFFD6NzDooobKo]</p>"
+  },
+  {
+   "id": "JHcvySfCM9uYNb9N",
+   "slug": "revealing-stab",
+   "name": "Демаскирующий удар",
+   "nameEn": "Revealing Stab",
+   "level": 6,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "fighter"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете оружием ближнего боя, которое наносит колющий урон</p><hr /><p>Вы вонзаете свое колющее оружие в неприметного противника, открывая его местоположение своим союзникам. Сделайте @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR] требуемым оружием ближнего боя. Вам не надо делать чистую проверку, чтобы попасть по существу с состоянием @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W], а для попадания в существо с состоянием @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC] надо сделать чистую проверку лишь с @Check[flat|dc:5|showDC:none]{КС 5}. Если вы попадаете и наносите урон, то можете вонзить требуемое оружие в материальную цель (не бестелесную), раскрывая её текущее местоположение. Вы @UUID[Compendium.pf2e.actionspf2e.Item.wQYmDStjdjn0I26t]{Отпускаете} оружие и оно торчит из цели. Если цель @Condition[Concealed]{скрыта}, то чтобы попасть по ней, другим существам не надо проходить чистую проверку. Если цель @Condition[Hidden]{спрятана}, то чтобы попасть по ней, другим существам надо пройти чистую проверку лишь с @Check[flat|dc:5|showDC:none]{КС 5}. Чтобы получить любые из этих преимуществ, существам надо быть способными видеть ваше оружие, и цель не может стать @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Необнаруженной} ни для кого, кто видит ваше оружие. Если цель @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Невидима}, оружие остается видимым пока воткнуто.</p><p>Это преимущество длится пока оружие не убрано из существа. Существо находящееся рядом, или сама цель, могут вытащить оружие 2 действиями @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Взаимодействовать}.</p>"
+  },
+  {
+   "id": "tRHjUCl0xqG97nok",
+   "slug": "ricochet-stance-fighter",
+   "name": "Рикошетящая стойка (Воин)",
+   "nameEn": "Ricochet Stance (Fighter)",
+   "level": 6,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter",
+    "stance"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы принимаете стойку, чтобы брошенное оружие отскочило к вам. Пока вы в этой стойке, любое метательное оружие, которое вы используете для @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удара} дальнего боя, чтобы нанести дробящий или рубящий урон, мгновенно возвращаются в вашу руку, что позволяет вам использовать их для дополнительных \"Ударов\". Вы должны быть в радиусе 1-го шага дистанции оружия и иметь свободную руку, чтобы поймать оружие. Если вы совершаете \"Удар\" дальнего боя метательным оружием за пределы его 1-го шага дистанции, то оно возвращается обратно к вам на расстояние, равное его указанному шагу дистанции и падает на землю.</p>"
+  },
+  {
+   "id": "zbxqYhmn7KbqR2Sb",
+   "slug": "shatter-defenses",
+   "name": "Поколебать защиту",
+   "nameEn": "Shatter Defenses",
+   "level": 6,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter",
+    "press"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Напуганное} существо в вашей досягаемости ближнего боя.</p><hr /><p>Ваше нападение использует страх противника. Сделайте @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR] ближнего боя по @Condition[Frightened]{напуганному} существу. Если вы попадаете и наносите урон, то цель становится @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнутой врасплох} пока не кончится состояние @Condition[Frightened]{напуган}. Если цель уже была @Condition[Off-guard]{застигнута врасплох} для вас, когда вы нанесли ей урон этим \"Ударом\", она не может снизить значение своего состояния @Condition[Frightened]{напуган} ниже 1 до начала вашего следующего хода.</p>"
+  },
+  {
+   "id": "QpRzvfWdj6YH9TyE",
+   "slug": "shield-wall",
+   "name": "Стена щитов",
+   "nameEn": "Shield Wall",
+   "level": 6,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "champion",
+    "fighter"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Ваш щит поднят и находящийся рядом союзник @UUID[Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm]{Поднимает щит}.</p><hr /><p>Вы используете свой щит в паре с союзником, образуя заграждение. Вы и спровоцировавшее существо @UUID[Compendium.pf2e.other-effects.Item.I9lfZUiCwMiGogVi]{Стандартное укрытие}, пока остаетесь рядом друг с другом и оба держите щиты поднятыми; когда эти условия перестают соблюдаться, эффект заканчивается. Вы и ваш союзник не можете использовать это укрытие, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa], так как очевидно, что вы стоите там, держа щиты, но вы и ваш союзник можете использовать его, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.ust1jJSCZQUhBZIz]. Обычно, если вы и ваш союзник не двигаетесь, эффект <em>\"Стены щитов\"</em> длится до начала вашего следующего хода, когда ваш щит больше не будет поднят.</p>"
+  },
+  {
+   "id": "5vXc2s2siR1ihpBT",
+   "slug": "shield-warden",
+   "name": "Щит стража",
+   "nameEn": "Shield Warden",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "champion",
+    "commander",
+    "fighter"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Блок щитом"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы используете свой щит, чтобы защитить своих союзников. Когда у вас поднят щит, вы можете использовать свою реакцию @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8] когда совершена атака по вашему союзнику, находящемуся рядом. Если вы это делаете, то щит защищает союзника от получения урона, а не вас, далее следуя обычным правилам <em>\"Блока щитом\"</em>.</p>"
+  },
+  {
+   "id": "kcWdo5zzldDTqCBP",
+   "slug": "spear-dancer",
+   "name": "Танцор с копьём",
+   "nameEn": "Spear Dancer",
+   "level": 6,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете оружием из группы `копий` или `древковое`</p><hr /><p>Вы предпочитаете оружие, которое позволяет вам наносить яростные удары и в то же время держать врагов на расстоянии, давая вам возможность наносить удары, не опасаясь возмездия. Вы делаете \"Шаг\", а затем наносите \"Удар\" копьём или древковым оружием, которым владеете, или наносите этот \"Удар\", а затем совершаете \"Шаг\".</p>"
+  },
+  {
+   "id": "hkdP5tsTAoqJDR8v",
+   "slug": "triple-shot",
+   "name": "Тройной выстрел",
+   "nameEn": "Triple Shot",
+   "level": 6,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "fighter"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Двойной выстрел"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете быстро выстрелить несколько раз, при этом сохраняя контроль. Когда вы используете @UUID[Compendium.pf2e.feats-srd.Item.PwcmmJOLY8C9JHau], то можете сделать атаки по одной и той же цели. Вы можете добавить к <em>\"Двойному выстрелу\"</em> дополнительное действие, чтобы сделать 3 атаки дальнего боя вместо 2. Если вы так делаете, то штраф будет −4. Все атаки считаются к вашему штрафу множественных атак, но он не увеличивается, пока вы не сделаете их все.</p>"
+  },
+  {
+   "id": "y2XeMe1F18lIyo59",
+   "slug": "blind-fight",
+   "name": "Бой вслепую",
+   "nameEn": "Blind-Fight",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "fighter",
+    "investigator",
+    "ranger",
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Мастер Восприятия"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Воин, Плут, Сыщик:</strong> Ваши боевые инстинкты делают вас более осведомлёнными о @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Скрытых} и @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Невидимых} противниках.</p><p><strong>Рейнджер:</strong> Ваши усиленные чувства позволяют вам инстинктивно обнаруживать невидимых противников.</p><hr /><p>Вам не надо делать чистую проверку, чтобы целиться в существ с состоянием @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]. Вы не @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнуты врасплох} для существ, которые имеют для вас состояние @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC] (если только вы не @Condition[Off-Guard]{застигнуты врасплох} для них по другим причинам, нежели только состояние @Condition[Hidden]{спрятан}), а чтобы целиться в существо с состоянием @Condition[Hidden]{спрятан}, вам нужно лишь преуспеть в @Check[flat|showDC:all|dc:5]{Чистой проверке}.</p><p>Пока вы находитесь рядом с @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Необнаруженным} существом вашего уровня или ниже, то для вас оно всего лишь @Condition[Hidden]{спрятано}.</p>"
+  },
+  {
+   "id": "pBlmJIHlSyt4zpHv",
+   "slug": "cannonball-fall",
+   "name": "Падение пушечным ядром",
+   "nameEn": "Cannonball Fall",
+   "level": 8,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter",
+    "gunslinger",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Обучен Акробатике или Атлетике"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы выше противника.</p><p>Вы научились быстро снижаться с внезапной остановкой - прямо на врага. Вы намеренно падаете на врага, находящегося в радиусе 10 футов от вас по горизонтали, и можете точно прицелиться в него с высоты равной (5 * ваш уровень) футов. Вы получаете урон как обычно; враг должен совершить спасбросок @Check[reflex|against:class] против вашего КС класса, со следующими результатами, вместо обычных правил падения на существо. Если способность уменьшает количество получаемого вами урона при падении, урон противника зависит от урона, которое вы получили бы до этого уменьшения. Кроме того, если у вас есть возможность контролировать свой спуск, например держась за веревку или сползая по находящейся рядом стене, вы не падаете @Condition[Prone]{ничком}, даже если получаете урон от падения.</p><hr /><p><strong>Критический успех:</strong> Враг не получает урона.</p><p><strong>Успех:</strong> Враг получает четверть дробящего урона, от того сколько вы получили бы при падении.</p><p><strong>Провал:</strong> Враг получает половину дробящего урона, от того сколько вы получили бы при падении, и падает @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Ничком}.</p><p><strong>Критический провал:</strong> Существо получает столько же дробящего урона, сколько вы получили бы при падении, падает @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Ничком} и @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ошеломлено 1}.</p>"
+  },
+  {
+   "id": "j4zGMRiTi5t6guMF",
+   "slug": "disorienting-opening",
+   "name": "Дезориентирующая возможность",
+   "nameEn": "Disorienting Opening",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "fighter"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Реагирующий удар"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы используете возможности для атаки своих врагов, чтобы сделать их еще уязвимее. Когда вы попадаете по существу во время использования @UUID[Compendium.pf2e.actionspf2e.Item.KAVf7AmRnbCAHrkT], это существо становится @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg] до начала вашего следующего хода.</p>"
+  },
+  {
+   "id": "mf2cdCRV8uowOMOm",
+   "slug": "dueling-riposte",
+   "name": "Дуэльная контратака",
+   "nameEn": "Dueling Riposte",
+   "level": 8,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "fighter"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Дуэльное парирование"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Существо в вашей досягаемости критически проваливает @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} по вам.</p><p><strong>Требования:</strong> Вы получаете преимущество от @UUID[Compendium.pf2e.feats-srd.Item.n7nQQR940OvFbw7T]{Дуэльного парирования}.</p><hr /><p>Вы делаете ответный удар по промахнувшемуся противнику. Сделайте @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} ближнего боя или попытайтесь @UUID[Compendium.pf2e.actionspf2e.Item.Dt6B1slsBy8ipJu9]{Разоружить} спровоцировавшее существо.</p>"
+  },
+  {
+   "id": "Ad0XBuETAkMD6doj",
+   "slug": "felling-strike",
+   "name": "Сбивающая атака",
+   "nameEn": "Felling Strike",
+   "level": 8,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "fighter"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваша атака может заставить опуститься на землю летающего противника. Сделайте @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]. Если он попадает и наносит урон летающей цели, она падает с высоты вплоть до 120 футов. Падение происходит плавно, так что если цель ударится о землю, то не получает урона от падения.</p><p>Если атака была критическим попаданием, то до конца вашего следующего хода цель не может использовать @UUID[Compendium.pf2e.actionspf2e.Item.cS9nfDRGD83bNU1p]{Лететь}, @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Прыжок}, левитировать или другим способом оторваться от земли.</p>"
+  },
+  {
+   "id": "YeyOqNFKaeuOTiJr",
+   "slug": "impassable-wall-stance",
+   "name": "Стойка непроходимой стены",
+   "nameEn": "Impassable Wall Stance",
+   "level": 8,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "champion",
+    "fighter",
+    "stance"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Реагирующий удар"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы отказываетесь пропускать врагов мимо своей защиты. Пока вы в этой стойке, когда критически попадаете с помощью @UUID[Compendium.pf2e.actionspf2e.Item.KAVf7AmRnbCAHrkT]{Реагирующего удара}, спровоцированного действием с признаком @Trait[Move]{движение}, то вы прерываете это действие.</p>"
+  },
+  {
+   "id": "DGO6kyjw2bQG7dbY",
+   "slug": "incredible-aim",
+   "name": "Невероятная меткость",
+   "nameEn": "Incredible Aim",
+   "level": 8,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "concentrate",
+    "fighter"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Потратив мгновение на то, чтобы сосредоточиться, вы можете гарантировать, что ваша атака будет точнее. Сделайте @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} дистанционным оружием. При этом выстреле, вы получаете бонус обстоятельства +2 к броску атаки и игнорируете состояние цели @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W].</p>"
+  },
+  {
+   "id": "jZy91ekcS9ZqmdEH",
+   "slug": "knights-retaliation",
+   "name": "Возмездие рыцаря",
+   "nameEn": "Knight's Retaliation",
+   "level": 8,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "fighter",
+    "swashbuckler"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Обучен Атлетике"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Существо-@Trait[Undead]{нежить} в вашей досягаемости критически промахивается по вам \"Ударом\".</p><hr /><p>Вы отбиваете удар противника в сторону и поворачиваетесь, выводя противника из равновесия. Вы пытаетесь @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP], @UUID[Compendium.pf2e.actionspf2e.Item.Dt6B1slsBy8ipJu9] или @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731] спровоцировавшее существо.</p>"
+  },
+  {
+   "id": "rByA8NDI6ZtNgBeT",
+   "slug": "mobile-shot-stance",
+   "name": "Подвижная стрелковая стойка",
+   "nameEn": "Mobile Shot Stance",
+   "level": 8,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter",
+    "stance"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваши выстрелы становятся легкими и смертельными. Пока вы в этой стойке, ваши @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удары} дальнего боя не провоцируют <em>\"Реагирующего удара\"</em> или другие реакции, которые провоцируются атаками дальнего боя.</p><hr /><p><strong>Особенность:</strong> Если у вас есть @UUID[Compendium.pf2e.actionspf2e.Item.KAVf7AmRnbCAHrkT], вы можете использовать её с заряженным дистанционным оружием, которым владеете. Для этого, спровоцировавшее существо должно быть в радиусе 5 футов от вас.</p>"
+  },
+  {
+   "id": "TEH73yqZBqByO624",
+   "slug": "positioning-assault",
+   "name": "Сдвигающее нападение",
+   "nameEn": "Positioning Assault",
+   "level": 8,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "fighter",
+    "flourish"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете двуручным оружием ближнего боя и цель в вашей досягаемости</p><hr /><p>Нанося сокрушительные удары, вы заставляете своего противника сдвинуться. Сделайте @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR] требуемым оружием. Если вы попадаете, то @UUID[Compendium.pf2e.actionspf2e.Item.lOE4yjUnETTdaf2T] цель на 5 футов.</p>"
+  },
+  {
+   "id": "pRqcm5P2ZFihSpVI",
+   "slug": "quick-shield-block",
+   "name": "Быстрый блок щитом",
+   "nameEn": "Quick Shield Block",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "champion",
+    "fighter"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Блок щитом"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете не задумываясь подставить свой щит на пути удара. В начале каждого своего хода, вы получаете дополнительную реакцию, которую можете использовать только для @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Блока щитом}.</p>"
+  },
+  {
+   "id": "dTO1ShJovbzrKUY4",
+   "slug": "resounding-bravery",
+   "name": "Потрясающая храбрость",
+   "nameEn": "Resounding Bravery",
+   "level": 8,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "fighter"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Храбрость"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Даже ваши страхи подпитывают ваш боевой дух. Когда вы критически успешно проходите спасбросок Воли против умения противника, то на 1 минуту получаете бонус состояния +1 к спасброскам и количество временных ОЗ, равное половине вашего уровня. Эти преимущества удваиваются если вы критически успешно прошли спасбросок против эффекта @Trait[Fear]{страха}.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.NMmsJyeMTawpgLVR]</p>"
+  },
+  {
+   "id": "hrmQgRygMTHlMyKL",
+   "slug": "rock-the-boat",
+   "name": "Раскачать лодку",
+   "nameEn": "Rock The Boat",
+   "level": 8,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "fighter"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Существо в досягаемости приведет к твоему падению или заставит тебя упасть @Condition[Prone]{ничком}.</p><hr /><p>Вы знаете, как легко падающий может сбить с ног другого, и как это использовать в своих интересах. Когда вы падаете, вы хватаете противника руками или ногами и тянете его за собой вниз. Совершите проверку @Check[athletics|defense:reflex]{Атлетики} против КС Рефлекса спровоцировавшего существа. При успехе, существо падает вместе с вами (хотя оно все еще может попытаться [[/act grab-an-edge]]{Схватиться за уступ}) или также падает @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Ничком}.</p>"
+  },
+  {
+   "id": "BkKWTt3ufaCN2ZdI",
+   "slug": "sudden-leap",
+   "name": "Внезапный прыжок",
+   "nameEn": "Sudden Leap",
+   "level": 8,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "barbarian",
+    "fighter"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Варвар:</strong> Вы атакуете врага во время прыжка.</p><p><strong>Воин:</strong> Вы делаете впечатляющий прыжок и замахиваетесь в полёте.</p><p>Сделайте @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Прыжок}, @UUID[Compendium.pf2e.actionspf2e.Item.2HJ4yuEFY1Cast4h]{Прыжок в высоту} или @UUID[Compendium.pf2e.actionspf2e.Item.JUvAvruz7yRQXfz2]{Прыжок в длину} и совершите 1 @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{удар} ближнего боя в любой момент прыжка. Сразу же после \"Удара\", если находитесь в воздухе то @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.QnqlEgRJdEsrdM9q]{Падаете} на землю, даже если вы не достигли максимальной дистанции прыжка. Если расстояние, которое вы падаете, не превышает высоты вашего прыжка, то вы не получаете урона и приземляетесь на ноги.</p><p>Когда во время <em>\"Внезапного прыжка\"</em> вы пытаетесь сделать \"Прыжок в высоту\" или \"Прыжок в длину\", определяя длину прыжка по правилам \"Прыжка в длину\" и измените вашу максимальную дистанцию до удвоенной Скорости.</p><hr /><p><strong>Особенность:</strong> Если у вас есть @UUID[Compendium.pf2e.feats-srd.Item.Ad0XBuETAkMD6doj]{Сбивающая атака}, вы можете использовать <em>\"Сбивающую атаку\"</em> вместо обычного \"Удара\". Это не меняет количество действий, затрачиваемых <em>\"Внезапным прыжком\"</em>.</p>"
+  },
+  {
+   "id": "BJKTUGplI9nwhJxg",
+   "slug": "agile-grace",
+   "name": "Грация скорости",
+   "nameEn": "Agile Grace",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "fighter"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваши грациозные движения с быстрым оружием не идут ни в какое сравнение. Ваш штраф множественных атак оружием и безоружными атаками, имеющими признак @Trait[Agile]{быстрое}, становится −3 для второй атаки и −6 для последующих атак (вместо −4 и −8).</p>"
+  },
+  {
+   "id": "h5DzKmKDADGhvmF9",
+   "slug": "certain-strike",
+   "name": "Уверенный удар",
+   "nameEn": "Certain Strike",
+   "level": 10,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter",
+    "press"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Даже когда вы не попали точно, то можете провести скользящий удар. Сделайте @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR] ближнего боя. Он получает следующий эффект провала.</p><hr /><p><strong>Провал:</strong> Ваша атака наносит такое же количество урона, котрое нанесла бы при попадании, за исключением всех костей урона. (В дополнение к костям урона оружия, это так же убирает кости урона от рун оружия, заклинаний и специальных умений).</p>"
+  },
+  {
+   "id": "yTh9QwAf0hadP91j",
+   "slug": "crashing-slam",
+   "name": "Разрушительный сильный удар",
+   "nameEn": "Crashing Slam",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "fighter"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Сбивающий сильный удар"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы можете сбить противника на землю одним ударом. Если \"Удар\", который вы совершаете @UUID[Compendium.pf2e.feats-srd.Item.39CqlOzlHjEhh0E4]{Сбивающим сильным ударом}, попадает, вы автоматически критически преуспевает в @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Опрокидывании} вместо совершения броска (и \"Удар\" и \"Опрокидывание\" учитываются в штрафе множественных атак).</p><p>Если при \"Ударе\" вы использовали двуручное оружие ближнего боя, то для урона от критического \"Опрокидывания\" можете использовать размер кости урона оружия, вместо обычного размера кости урона для этого действия.</p>"
+  },
+  {
+   "id": "6xBu4BewIkOIt9M0",
+   "slug": "cut-from-the-air",
+   "name": "Разрубить в полете",
+   "nameEn": "Cut From the Air",
+   "level": 10,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "fighter"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы являетесь целью физического \"Удара\" дальнего боя;</p><p><strong>Требования:</strong> Вы знаете об атаке, не @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg] против нее, и либо имеете свободную руку, либо владеете оружием ближнего боя</p><hr /><p>Вы можете отбивать в сторону атаки дальнего боя. Вы получаете бонус обстоятельства +4 к КБ против спровоцировавшей атаки. Если при этом атака промазывает, то вы сбиваете её или разрубаете в полете.</p>"
+  },
+  {
+   "id": "lk80TBn933RECRD7",
+   "slug": "dazzling-display",
+   "name": "Ослепительное зрелище",
+   "nameEn": "Dazzling Display",
+   "level": 10,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter",
+    "ranger",
+    "rogue",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Эксперт Запугивания"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы демонстрируете ошеломляющее мастерство, например, крутитесь и сверкаете оружием, что нервирует противников. Совершите проверки Запугивания, чтобы @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Деморализовать} каждого врага в радиусе 30 футов. Если ваше последнее действие было критическим попаданием по врагу или снизило его ОЗ до 0, вы получаете бонус обстоятельства +1 к проверкам Запугивания. Независимо от результатов проверки, каждое существо становится временно иммунно к <em>\"Ослепительному зрелищу\"</em> на 1 минуту.</p>"
+  },
+  {
+   "id": "gSc4ZUXkesN5vKrm",
+   "slug": "debilitating-shot",
+   "name": "Ослабляющий выстрел",
+   "nameEn": "Debilitating Shot",
+   "level": 10,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "fighter",
+    "flourish"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Целясь в слабое место, вы мешаете противнику точным выстрелом. Сделайте @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} дистанционным оружием. Если он попадает и наносит урон, то цель будет @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Замедлена 1} до конца своего следующего хода.</p>"
+  },
+  {
+   "id": "4VbfFPuFpbGLMMKF",
+   "slug": "disarming-twist",
+   "name": "Разоружающее движение",
+   "nameEn": "Disarming Twist",
+   "level": 10,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter",
+    "press"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Обучен Атлетике"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете только одним одноручным оружием ближнего боя и другая рука(и) свободна</p><hr /><p>После того, как ваша начальная атака смещает защиту противника, последующая атака вырывает оружие из его рук. Сделайте @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR] ближнего боя требуемым оружием. В дополнение к его другим эффектам, этот \"Удар\" получает эффекты успеха и критичекого успеха действия @UUID[Compendium.pf2e.actionspf2e.Item.Dt6B1slsBy8ipJu9]. Еще, этот \"Удар\" имеет следующий эффект провала.</p><p><strong>Провал:</strong> Цель @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg] до конца вашего текущего хода.</p><hr /><p><strong>Особенность:</strong> Если вы стоите в @UUID[Compendium.pf2e.feats-srd.Item.1p5ErCp33nGOzEsk], вы получаете бонус обстоятельства +1 к броску атаки.</p>"
+  },
+  {
+   "id": "OEGhbRgW6wRbccns",
+   "slug": "disruptive-stance",
+   "name": "Прерывающая стойка",
+   "nameEn": "Disruptive Stance",
+   "level": 10,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter",
+    "stance"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Малейшее отвлечение внимания может спровоцировать ваш гнев, и вы готовы сорвать действия врагов. Пока вы находитесь в этой стойке, то можете использовать @UUID[Compendium.pf2e.actionspf2e.Item.KAVf7AmRnbCAHrkT] когда существо в вашей досягаемости использует действие с признаком @Trait[Concentrate]{концентрация}, в дополнение к действиям с признаками @Trait[Move]{движение} и @Trait[Manipulate]{воздействие}. Более того, вы прерываете спровоцировавшее действие с признаком @Trait[Manipulate]{воздействие} или @Trait[Concentrate]{концентрация} если ваш @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR] попал (а не только при критическом попадании).</p>"
+  },
+  {
+   "id": "1k3H7cnARIzAVCsm",
+   "slug": "fearsome-brute",
+   "name": "Страшный громила",
+   "nameEn": "Fearsome Brute",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "fighter"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Страх делает ваших врагов слабее и уязвимее для ваших атак. Вы получаете бонус обстоятельства к броскам урона, для @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Ударов} по существам с состоянием @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Напуган} Бонус равен удвоенному значению состояния @Condition[Frightened]{напуган} у существа.</p><p>Если вы являетесь мастером Запугивания, то увеличиваете этот бонус до утроенного значения.</p>"
+  },
+  {
+   "id": "7UwXNTmPXIXps2sM",
+   "slug": "flinging-charge",
+   "name": "Метательный наскок",
+   "nameEn": "Flinging Charge",
+   "level": 10,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "fighter",
+    "flourish"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы метаете оружие, чтобы отвлечь противника, пока вы сокращаете дистанцию, чтобы напасть. Вы дважды @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]; в любой момент во время этого движения вы можете совершить \"Удар\" дальнего боя метательным оружием. Если \"Удар\" попадает, цель @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg] против вашей следующей атаки ближнего боя, предпринятой против нее до конца вашего следующего хода.</p>"
+  },
+  {
+   "id": "Csvjt2GiDhzBwhkb",
+   "slug": "haft-beatdown",
+   "name": "Избиение древком",
+   "nameEn": "Haft Beatdown",
+   "level": 10,
+   "actionType": "action",
+   "actions": 3,
+   "traits": [
+    "fighter",
+    "ranger",
+    "rogue"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Стойка бьющего древком"
+   ],
+   "frequency": {
+    "max": 1,
+    "per": "PT1M"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в минуту</p><p><strong>Требования:</strong> Вы в <em>\"Стойке бьющего древком\"</em>.</p><hr /><p>Импульс каждой вашей атаки передается следующему удару, создавая жесткий ритм, который позволяет вам наносить цели непрерывные удары. Совершите два \"Удара\", один — оружием, а другой — древком. Каждая атака засчитывается в штраф множественных атак, но штраф не увеличивается, пока вы не совершите обе атаки. Затем совершите ещё два \"Удара\", один — оружием, а другой — древком.</p>"
+  },
+  {
+   "id": "SlwgsFXscR49tRio",
+   "slug": "halyard-strike",
+   "name": "Фальная атака",
+   "nameEn": "Halyard Strike",
+   "level": 10,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "fighter",
+    "flourish",
+    "gunslinger",
+    "swashbuckler"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> В вашей досягаемости находится верёвка, или у вас в руках есть верёвка или абордажное орудие.</p><hr /><p>Вы научились уверенно драться, раскачиваясь на веревке. Вы хватаетесь за ближайшую веревку, цепляетесь веревкой за подходящую поверхность или стреляете из абордажного орудия в твердую поверхность, а затем раскачиваетесь вплоть до вашей удвоенной Скорости. Вы можете нанести \"Удар\" используя одноручное оружие или безоружную атаку в любой момент этого движения. Если вы критически проваливаете этот \"Удар\", ваше движение заканчивается в том месте, где вы пытались его нанести.</p><hr /><p><strong>Особенность:</strong> Если у вас есть @UUID[Compendium.pf2e.feats-srd.Item.l1eCHNahsBb7rUkT]{Посвящение пирата} и во время этого перемещения вы поднялись на борт или высадились с лодки или аналогичного транспорта, \"Удар\" наносит одну дополнительную кость урона оружия.</p>"
+  },
+  {
+   "id": "kQEIPYoKTt69yXxV",
+   "slug": "mirror-shield",
+   "name": "Зеркальный щит",
+   "nameEn": "Mirror Shield",
+   "level": 10,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "fighter"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Противник, целясь в вас сотворяемым заклинанием, критически промахивается атакой заклинанием по вашему КБ</p><p><strong>Требования:</strong> У вас поднят щит</p><hr /><p>Вы отражаете заклинание обратно в спровоцировавшего противника. Сделайте атаку дальнего боя против спровоцировавшего существа, используя ваше наилучшее мастерство владения дистанционным оружием. Если вы можете сотворять заклинания, то вместо этого можете сделать атаку заклинанием. Если вы преуспели, то противник получает эффекты успешной атаки своего заклинания (или эффекты критического успеха, если ваш бросок атаки был критическим успехом).</p>"
+  },
+  {
+   "id": "C0ozuEhrKh9A1wMO",
+   "slug": "overpowering-charge",
+   "name": "Непреодолимая атака",
+   "nameEn": "Overpowering Charge",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "barbarian",
+    "fighter"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Нестись в атаку"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы топчете своих врагов, когда пробегаете мимо них. Когда вы используете @UUID[Compendium.pf2e.feats-srd.Item.to6s7QanfhHukW5r] и успешно двигаетесь через пространство существа, оно получает @Damage[@actor.abilities.str.mod[bludgeoning]]{дробящий урон}, равный вашему модификатору Силы. При критическом успехе существо получает двойной урон и становится @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнуто врасплох} до конца вашего следующего хода.</p>"
+  },
+  {
+   "id": "rzaoi5Roef9zO22G",
+   "slug": "tactical-reflexes",
+   "name": "Тактические рефлексы",
+   "nameEn": "Tactical Reflexes",
+   "level": 10,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "fighter"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы особенно быстро наказываете врагов, которые оставляют вам такую возможность. В начале каждого вашего хода, когда вы восстанавливаете свои действия, вы получаете дополнительную реакцию, которую можно потратить только на @UUID[Compendium.pf2e.actionspf2e.Item.KAVf7AmRnbCAHrkT].</p>"
+  },
+  {
+   "id": "GJIAecRq1bD2r8O0",
+   "slug": "twin-riposte",
+   "name": "Двойная контратака",
+   "nameEn": "Twin Riposte",
+   "level": 10,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "fighter",
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Существо в вашей досягаемости критически проваливает \"Удар\" по вам</p><p><strong>Требования:</strong> Вы получаете преимущество от @UUID[Compendium.pf2e.feats-srd.Item.Y8LHfkzGyOhPlUou]</p><hr /><p>Умелое парирование одним оружием оставляет вашего противника открытым для атаки другим оружием. Сделайте @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR] ближнего боя или используйте @UUID[Compendium.pf2e.actionspf2e.Item.Dt6B1slsBy8ipJu9] против спровоцировавшего оппонента.</p>"
+  },
+  {
+   "id": "tGXJU6yx7bYuyLvd",
+   "slug": "brutal-finish",
+   "name": "Брутальное окончание",
+   "nameEn": "Brutal Finish",
+   "level": 12,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter",
+    "press"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы двумя руками владеете оружием ближнего боя</p><hr /><p>Ваш последний удар может оказать влияние, даже если он отскочит от защиты противника. Сделайте @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR] требуемым оружием. После \"Удара\" ваш ход заканчивается. \"Удар\" наносит 1 дополнительную кость урона оружия, или 2 дополнительных кости оружия если вы хотя бы 18-го уровня. Еще \"Удар\" получает следующий эффект провала.</p><p><strong>Провал:</strong> Вы наносите урон равный 1 кости урона требуемого оружия. Увеличьте его до 2 костей, если вы хотя бы 18-го уровня.</p>"
+  },
+  {
+   "id": "d1jQ0HyIOyUdCCaN",
+   "slug": "dashing-strike",
+   "name": "Атака с отскоком",
+   "nameEn": "Dashing Strike",
+   "level": 12,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter",
+    "press"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы находитесь рядом со врагом</p><hr /><p>Отскакивая от одного врага, вы наносите \"Удар\" другому. @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6] вплоть до вашей Скорости, но вы должны закончить это передвижение в досягаемости ближнего боя от другого врага. В конце вашего движения, нанесите \"Удар\" ближнего бою по противнику, который теперь в досягаемости. Вы можете использовать \"Атаку с отскока\" когда @UUID[Compendium.pf2e.actionspf2e.Item.H6v1VgowHaKHnVlG]{Роете}, @UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{Карабкаетесь}, @UUID[Compendium.pf2e.actionspf2e.Item.cS9nfDRGD83bNU1p]{Летите} или @UUID[Compendium.pf2e.actionspf2e.Item.c8TGiZ48ygoSPofx]{Плывете} вместо \"Перемещения\", если у вас есть соответствующий вид передвижения.</p>"
+  },
+  {
+   "id": "FYz5eQeTox9IDkSd",
+   "slug": "dueling-dance-fighter",
+   "name": "Дуэльный танец (Воин)",
+   "nameEn": "Dueling Dance (Fighter)",
+   "level": 12,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter",
+    "stance"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Дуэльное парирование"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете только одним одноручным оружием ближнего боя и ваша другая рука(и) свободна</p><hr /><p>Используя вашу свободную руку для опоры и равновесия, вы одновременно атакуете и защищаетесь оружием. Когда вы в этой стойке, то постоянно получаете преимущества от @UUID[Compendium.pf2e.feats-srd.Item.n7nQQR940OvFbw7T].</p>"
+  },
+  {
+   "id": "d6Vb8D9yOX93mdUI",
+   "slug": "flinging-shove",
+   "name": "Швыряющее отталкивание",
+   "nameEn": "Flinging Shove",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "fighter"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Агрессивное блокирование или Грубый толчок"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Как бы вы ни пихали противников — щитом или большим оружием, вы научились толкать их еще дальше. Увеличьте дистанцию на которую вы @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Толкаете} вашего противника с помощью @UUID[Compendium.pf2e.feats-srd.Item.19OLlTrxvEtDAOHc]{Агрессивного блокирования} или @UUID[Compendium.pf2e.feats-srd.Item.gt9pvIicabSOe6pB]{Грубого толчка} до 10 футов при успехе или 20 футов при критическом успехе. При использовании <em>\"Агрессивного блокирования\"</em> вы можете решить сделать цель @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнутой врасплох} или \"Оттолкнуть\" её. При использовании <em>\"Грубого толчка\"</em>, при провале вы ещё \"Толкаете\" цель на 5 футов.</p>"
+  },
+  {
+   "id": "mgs7vxq6d3hQoswa",
+   "slug": "improved-dueling-riposte",
+   "name": "Улучшенная дуэльная контратака",
+   "nameEn": "Improved Dueling Riposte",
+   "level": 12,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "fighter"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Дуэльная контратака"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваше оружие кружится и бьет, поражая противников всякий раз, когда представляется такая возможность. Вы можете использовать @UUID[Compendium.pf2e.feats-srd.Item.mf2cdCRV8uowOMOm]{Дуэльную контратаку}, даже если вы не получаете преимущество от @UUID[Compendium.pf2e.feats-srd.Item.n7nQQR940OvFbw7T]{Дуэльного парирования} (хотя вы должны владеть только одноручным оружием и больше ничем). В начале каждого своего хода, вы получаете дополнительную реакцию, которую можете использовать только для <em>\"Дуэльной контратаки\"</em>.</p>"
+  },
+  {
+   "id": "fCDC53WOOYrsyVIR",
+   "slug": "incredible-ricochet",
+   "name": "Невероятный рикошет",
+   "nameEn": "Incredible Ricochet",
+   "level": 12,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "concentrate",
+    "fighter",
+    "press"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Невероятная меткость"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>После того, как ваш первый выстрел выделяет позицию вашего противника, вы делаете другой, который рикошетит вокруг препятствий и безошибочно попадает. Сделайте @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} дистанционным оружием по существу, которое вы ранее атаковали в этом ходу. Вы игнорируете состояние цели @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W] и все @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.z68vgV2XWhi1KYEP#ukrytie]{Укрытия}.</p>"
+  },
+  {
+   "id": "ZghzLmYgeE19GqjP",
+   "slug": "lunging-stance",
+   "name": "Удлиняющая стойка",
+   "nameEn": "Lunging Stance",
+   "level": 12,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter",
+    "stance"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Выпад",
+    "Реагирующий удар"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете оружием ближнего боя</p><hr /><p>Ваше тело сжимается для удара, и вы можете наброситься на отдаленных врагов. Находясь в этой стойке, вы можете использовать @UUID[Compendium.pf2e.feats-srd.Item.NMWXHGWUcZGoLDKb] против существа, которое за пределами вашей досягаемости, но в досягаемости, которая была бы у вас с @UUID[Compendium.pf2e.feats-srd.Item.rTkr1EqpAN6YtnAh], увеличивая досягаемость вашего @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удара} от \"Реагирующего удара\" на 5 футов.</p>"
+  },
+  {
+   "id": "hPDerDCYmag3s0dP",
+   "slug": "paragons-guard",
+   "name": "Образцовый страж",
+   "nameEn": "Paragon's Guard",
+   "level": 12,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter",
+    "guardian",
+    "stance"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете щитом.</p><hr /><p>Когда у вас есть время встать в стойку, вы всегда держите щит наготове. Пока вы находитесь в этой стойке, у вас постоянно поднят щит, как если бы вы использовали действие @UUID[Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm].</p>"
+  },
+  {
+   "id": "nvPxCUOCMaYdhLp1",
+   "slug": "desperate-finisher",
+   "name": "Отчаянный сокрушающий удар",
+   "nameEn": "Desperate Finisher",
+   "level": 14,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "fighter",
+    "press"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы завершаете последнее действие в свой ход, и ваш ход еще не закончился</p><hr /><p>Вы вкладываете все в свою последнюю атаку. Как часть <em>\"Отчаянного сокрушающего удара\"</em>, используйте одиночное действие (@Glyph[Action 1]) из известных вам, которое имеет признак @Trait[Press]{натиск}. До начала вашего следующего хода, вы лишаетесь способности использовать реакции. В этом @Trait[Press]{натиске} используется обычный штраф множественных атак.</p>"
+  },
+  {
+   "id": "wdkbfWKEjAFXAxto",
+   "slug": "determination",
+   "name": "Целеустремленность",
+   "nameEn": "Determination",
+   "level": 14,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "concentrate",
+    "fighter"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": {
+    "max": 1,
+    "per": "day"
+   },
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Частота:</strong> Раз в день</p><hr /><p>Ваша тренировка позволяет вам, когда это очень необходимо, избавляться от заклинаний врагов и состояний. Выберите одно непостоянное заклинание или состояние, действующее на вас. Если вы выбираете состояние, то для вас его эффект заканчивается. Если вы выбираете заклинание, совершите проверку @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.E4Q7EiSG18sIvFwg]{Противодействия} заклинанию (ваш ранг противодействия равен половине вашего уровня, округленного до большего целого, а в качестве проверки противодействия вы совершаете спасбросок Воли).</p><p>Это не убирает любой урон ОЗ обычно наносимый заклинанием или состоянием, и не предотвращает заклинание или ослабляющий эффект от воздействия на других союзников, или окружение вокруг вас. Это не может убрать длящийся недуг или позднее предотвратить получения состояния от подобного недуга. Это не может убрать состояния зависящие от ситуаций (таких как @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60] или взят в тиски).</p>"
+  },
+  {
+   "id": "9t6Kfk8Yw8WJYY8Z",
+   "slug": "guiding-finish",
+   "name": "Направляющий финальный удар",
+   "nameEn": "Guiding Finish",
+   "level": 14,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter",
+    "press"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете только одним одноручным оружием ближнего боя и другая рука(и) свободна</p><hr /><p>Используя свое оружие в качестве рычага, вы заставляете своего противника оказаться именно там, где вы хотите. Сделайте @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} требуемым оружием. Если \"Удар\" попадает, то вы можете совершить @UUID[Compendium.pf2e.actionspf2e.Item.lOE4yjUnETTdaf2T]{Перестановку} вплоть до 10 футов. Во время этого движения вы можете двигать цель через ваше пространство. Ваш \"Удар\" получает следующий эффект провала.</p><p><strong>Провал:</strong> Вы можете силой сдвинуть существо как при успехе, но только на 5 футов.</p>"
+  },
+  {
+   "id": "1DaSVLJEdJWYOWek",
+   "slug": "guiding-riposte",
+   "name": "Направляющая контратака",
+   "nameEn": "Guiding Riposte",
+   "level": 14,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "fighter"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Дуэльная контратака"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Перемещая свой вес и меняя угол оружия, вы направляете противника в более выгодное положение. Когда вы совершаете @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR] во время использования @UUID[Compendium.pf2e.feats-srd.Item.mf2cdCRV8uowOMOm] и попадаете, то можете @UUID[Compendium.pf2e.actionspf2e.Item.lOE4yjUnETTdaf2T] вплоть до 10 футов.</p>"
+  },
+  {
+   "id": "w2v5LZmpJy0MBxo5",
+   "slug": "improved-twin-riposte-fighter",
+   "name": "Улучшенная двойная контратака (Воин)",
+   "nameEn": "Improved Twin Riposte (Fighter)",
+   "level": 14,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "fighter"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Двойная контратака"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваше оружие как стремительное размытое пятно, блокирующее атаки и ранящее противников. Вы можете использовать @UUID[Compendium.pf2e.feats-srd.Item.GJIAecRq1bD2r8O0]{Двойную контратаку}, даже если не получаете преимущество от @UUID[Compendium.pf2e.feats-srd.Item.Y8LHfkzGyOhPlUou]. В начале каждого своего хода вы получаете дополнительную реакцию, которую можете использовать, только чтобы выполнить <em>\"Двойную контратаку\"</em>.</p>"
+  },
+  {
+   "id": "yeSyGnYDkl2GUNmu",
+   "slug": "opening-stance",
+   "name": "Открывающая стойка",
+   "nameEn": "Opening Stance",
+   "level": 14,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "fighter",
+    "guardian"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Вы совершаете бросок инициативы</p><hr /><p>При первых признаках опасности вы сразу же встаёте в стойку, часто даже ещё не успев осознать угрозу. Вы используете действие с признаком @Trait[Stance]{стойка}.</p>"
+  },
+  {
+   "id": "MpnYABI76mi1DlmQ",
+   "slug": "think-twice",
+   "name": "Подумай дважды",
+   "nameEn": "Think Twice",
+   "level": 14,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "auditory",
+    "concentrate",
+    "emotion",
+    "fear",
+    "fighter",
+    "gunslinger",
+    "mental"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Эксперт Запугивания"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> @Condition[Frightened]{Напуганное} существо нацеливается на вас атакой.</p><hr /><p>Вы внезапно угрожаете существу, собирающемуся атаковать вас, что заставляет его вздрогнуть и сбить прицел. Вы получаете бонус обстоятельства +4 к КБ против спровоцировавшей атаки. Эту реакцию можно использовать против одного и того же существа лишь раз в день.</p><hr /><p><strong>Особенность:</strong> Если у вас есть способность @UUID[Compendium.pf2e.feats-srd.Item.xQMz6eDgX75WX2ce], при использовании этой способности, вы можете убрать признак @Trait[Auditory]{слуховой}, заменив его признаком @Trait[Visual]{визуальный}.</p>"
+  },
+  {
+   "id": "1SvBUzVH5tp0lmn5",
+   "slug": "two-weapon-flurry",
+   "name": "Шквал атак двумя оружиями",
+   "nameEn": "Two-Weapon Flurry",
+   "level": 14,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter",
+    "flourish",
+    "press"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете двумя оружиями, каждое в отдельной руке</p><hr /><p>Используя импульс предыдущей атаки, вы наносите атаку обоими оружиями с внезапным неистовством. Сделайте 2 @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удара}, по одному каждым оружием.</p>"
+  },
+  {
+   "id": "AGydz5DKJ2KHSO4S",
+   "slug": "whirlwind-strike",
+   "name": "Ураганный удар",
+   "nameEn": "Whirlwind Strike",
+   "level": 14,
+   "actionType": "action",
+   "actions": 3,
+   "traits": [
+    "barbarian",
+    "fighter",
+    "flourish"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы нападаете на всех ближайших противников. Сделайте \"Удар\" ближнего боя по каждому противнику в вашей досягаемости ближнего боя. Каждая атака считается к вашему штрафу множественных атак, но не увеличивайте свой штраф, пока не закончите все атаки.</p>"
+  },
+  {
+   "id": "rFaUJtB46scuAidY",
+   "slug": "graceful-poise",
+   "name": "Грациозная готовность",
+   "nameEn": "Graceful Poise",
+   "level": 16,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter",
+    "stance"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Двойной разрез"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>При правильном позиционировании, ваше второстепенное оружие может наносить удар, как жало скорпиона. Пока вы в этой стойке, если вы совершаете второй \"Удар\" от @UUID[Compendium.pf2e.feats-srd.Item.onde0SxLoxLBTnvm]{Двойного разреза} оружием с признаком @Trait[Agile]{быстрое}, то <em>\"Двойной разрез\"</em> считается как 1 атака при расчете вашего штрафа множественных атак.</p>"
+  },
+  {
+   "id": "fEfEabn53bubYVVT",
+   "slug": "improved-reflexive-shield",
+   "name": "Улучшенный отражающий щит",
+   "nameEn": "Improved Reflexive Shield",
+   "level": 16,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "fighter",
+    "guardian"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Отражающий щит"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваш щит может помочь спасти союзников поблизости от опасности. Когда вы используете @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8] против урона от спасброска Рефлекса, то находящиеся рядом союзники, которые получат урон от спасбросков Рефлекса того же самого эффекта что и вы, также получают преимущество снижения урона.</p>"
+  },
+  {
+   "id": "qX9ZtfaAj6rxrVA7",
+   "slug": "master-of-many-styles",
+   "name": "Мастер многих стилей",
+   "nameEn": "Master of Many Styles",
+   "level": 16,
+   "actionType": "free",
+   "actions": null,
+   "traits": [
+    "fighter",
+    "monk"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Открывающая стойка (Воин)",
+    "Рефлексивная стойка (Монах)"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Ваш ход начинается</p><hr /><p>Вы плавно переходите из одной стойки в другую, используя своё мастерство ведения боя, чтобы всегда выбирать оптимальную тактику. Вы используете действие с признаком @Trait[Stance]{стойка}.</p>"
+  },
+  {
+   "id": "RzhnxgiAopWILCvs",
+   "slug": "multishot-stance",
+   "name": "Стойка множественных выстрелов",
+   "nameEn": "Multishot Stance",
+   "level": 16,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter",
+    "stance"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Двойной выстрел"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете дистанционным оружием с @Trait[Reload]{перезарядкой 0}.</p><hr /><p>Вы фиксируете себя в устойчивом положении, чтобы стрелять быстро и точно. Пока вы в этой стойке, ваш штраф при @UUID[Compendium.pf2e.feats-srd.Item.PwcmmJOLY8C9JHau]{Двойном выстреле} снижается до −1. Если вы сдвигаетесь с вашей позиции, то стойка заканчивается.</p><hr /><p><strong>Особенность:</strong> Если у вас есть @UUID[Compendium.pf2e.feats-srd.Item.hkdP5tsTAoqJDR8v], то при использовании <em>\"Двойного выстрела\"</em> для совершения 3 \"Ударов\", штраф становится −2.</p>"
+  },
+  {
+   "id": "9gGObk9p4gnXf9co",
+   "slug": "needle-in-the-gods-eyes",
+   "name": "Игла в глазах богов",
+   "nameEn": "Needle in the Gods' Eyes",
+   "level": 16,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "fighter"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>С бронзовыми сухожилиями и железными пальцами вы прыгаете к небесам, пронзая надменные глаза богов. @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk] вплоть до своей максимальной Скорости по горизонтали или вертикали и нанесите два \"Удара\" в любой точке или точках \"Прыжка\". Каждая атака засчитывается в штраф множественных атак, но не увеличивает штраф, пока не совершите обе атаки.</p>"
+  },
+  {
+   "id": "eOwjwVAbl99ZTy5D",
+   "slug": "overwhelming-blow",
+   "name": "Сокрушительный удар",
+   "nameEn": "Overwhelming Blow",
+   "level": 16,
+   "actionType": "action",
+   "actions": 3,
+   "traits": [
+    "fighter"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Вы вкладываете свой вес в мощную атаку, которая оставляет вас уязвимым. Сделайте @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR] ближнего боя. Это считается как 3 атаки при расчете вашего штрафа множественных атак. Если этот \"Удар\" попадает, он становится критическим попаданием. Если при броске вы получили критическим попадание, то ваша атака также получает признак @Trait[Deadly]{смертельное d12} (или заменяет кость признака смертельное на d12). Независимо от того, попадаете вы или нет, вы становитесь @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ошеломлены 1}, и @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Застигнуты врасплох} до начала вашего следующего хода.</p>"
+  },
+  {
+   "id": "xjLbabfyQzBNT4y1",
+   "slug": "twinned-defense-fighter",
+   "name": "Парная защита (Воин)",
+   "nameEn": "Twinned Defense (Fighter)",
+   "level": 16,
+   "actionType": "action",
+   "actions": 1,
+   "traits": [
+    "fighter",
+    "stance"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Парное парирование"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете двумя оружиями ближнего боя, по одному в каждой руке</p><hr /><p>Вы всегда готовы использовать свое второстепенное оружие, чтобы прервать нападения на вас. Пока находитесь в этой стойке, вы постоянно получаете преимущества от @UUID[Compendium.pf2e.feats-srd.Item.Y8LHfkzGyOhPlUou]{Парного парирования}.</p>"
+  },
+  {
+   "id": "NY2AkQscVIHEC8hQ",
+   "slug": "impossible-volley",
+   "name": "Невероятный залп",
+   "nameEn": "Impossible Volley",
+   "level": 18,
+   "actionType": "action",
+   "actions": 3,
+   "traits": [
+    "fighter",
+    "flourish",
+    "ranger"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете дистанционным оружием с @Trait[Reload]{перезарядкой 0} и признаком @Trait[Volley]{залповое}</p><hr /><p>Вы стреляете залпом по всем врагам в области. Совершите один @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Удар} со штрафом -2, по каждому врагу в области @Template[burst|distance:10]{10-футового взрыва}, сосредоточенного внутри дистанции указанной в признаке оружия @Trait[Volley]{залповое}, или за её пределами. Сделайте бросок костей урона только один раз для всех целей.</p><p>Каждая атака считается к вашему штрафу множественных атак, но не увеличивает его, пока вы не закончите все свои атаки.</p>"
+  },
+  {
+   "id": "v88bFLoJEF3YfJKb",
+   "slug": "savage-critical",
+   "name": "Жестокое критическое попадание",
+   "nameEn": "Savage Critical",
+   "level": 18,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "fighter"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Раны, наносимые вами просто ужасны. Когда вы совершаете @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR] оружием или безоружной атакой, в обращении с которыми вы являетесь легендой, то вы получаете критическое попадание при натуральной 19 на кости, если итоговый результат является успешным. Это не имеет эффекта, если итоговый результат с натуральной 19 будет провалом.</p>"
+  },
+  {
+   "id": "7ATVpDUM6pRq6HOR",
+   "slug": "smash-from-the-air",
+   "name": "Разрушить в полете",
+   "nameEn": "Smash from the Air",
+   "level": 18,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "fighter"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Разрубить в полёте"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваш опыт позволяет вам отбивать атаки заклинаниями. Вы можете использовать @UUID[Compendium.pf2e.feats-srd.Item.6xBu4BewIkOIt9M0] против атак дальнего боя заклинаниями.</p>"
+  },
+  {
+   "id": "IMArawT1Sc2PTcYM",
+   "slug": "boundless-reprisals",
+   "name": "Безграничные контрмеры",
+   "nameEn": "Boundless Reprisals",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "fighter",
+    "guardian"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Воин:</strong> Ощущая течение боя шестым чувством, вы умеете быстро реагировать на любую ситуацию по мере необходимости. В начале хода каждого противника вы получаете реакцию, которую можете использовать только во время этого хода для применения реакции от особенности класса или способности воина.</p><p><strong>Защитник:</strong> Ощущая течение боя шестым чувством, вы умеете быстро реагировать на любую ситуацию по мере необходимости. В начале хода каждого противника вы получаете реакцию, которую можете использовать только во время этого хода для применения реакции от особенности класса или способности защитника.</p>"
+  },
+  {
+   "id": "Yec6UwJf5FLvAbZ4",
+   "slug": "reflecting-riposte",
+   "name": "Отражающая контратака",
+   "nameEn": "Reflecting Riposte",
+   "level": 20,
+   "actionType": "reaction",
+   "actions": null,
+   "traits": [
+    "fighter"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [
+    "Дуэльная контратака, Зеркальный щит или Двойная контратака"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Триггер:</strong> Противник сотворяет заклинание, и вы критически преуспели в спасброске против него.</p><p><strong>Требования:</strong> У вас поднят щит или вы получаете преимущества от @UUID[Compendium.pf2e.feats-srd.Item.WcY7H7mRiK2VDquV]/@UUID[Compendium.pf2e.feats-srd.Item.n7nQQR940OvFbw7T] или @UUID[Compendium.pf2e.feats-srd.Item.Y8LHfkzGyOhPlUou].</p><hr /><p>Вы пытаетесь парировать спровоцировавшее заклинание, используя мощные магически приемы, наблюдаемые в Горах Кортоса. Используйте свой модификатор броска атаки с помощью щита или парирующего оружия для противодействия. Если вы противодействуете заклинанию, оно отражается на его создателя. Если заклинание было направлено на отдельных существ, то оно действует только на заклинателя. Если заклинание было направлено на область, сосредточенную в точке, то новая область будет сосредоточена на заклинателе. Если заклинание имело форму конуса или линии, то конус или линия исходят от вас в сторону заклинателя. Если заклинание имеет КС спасброска, то используется ваш КС класса, а если оно требует броска атаки заклинаний, то используется тот же модификатор броска атаки, что и при проверке противодействия.</p>"
+  },
+  {
+   "id": "1sD5Gu8jQL09Yz2j",
+   "slug": "sever-space",
+   "name": "Разорвать пространство",
+   "nameEn": "Sever Space",
+   "level": 20,
+   "actionType": "action",
+   "actions": 2,
+   "traits": [
+    "fighter",
+    "flourish",
+    "teleportation"
+   ],
+   "rarity": "uncommon",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p><strong>Требования:</strong> Вы владеете оружием наносящим рубящий урон или наносите рубящий урон безоружным \"Ударом\".</p><hr /><p>Вы уничтожаете пространство между вами и вашими целями, что позволяет вам наносить \"Удары\" ближнего боя на большом расстоянии. Совершите \"Удар\" ближнего боя требуемым оружием или безоружной атакой. Атака получает досягаемость 80 футов.</p><p>После \"Удара\", независимо от того, был ли он успешным, мир спешит заполнить разрушенное вами пространство, в результате чего вы и цель оказываетесь рядом друг с другом. Вы можете выбрать телепортацию в ближайши квадрат, соседний с целью, или попытаться телепортировать цель в соседний с вами квадрат. Если вы выбираете телепортировать цель, она может отменить телепортацию, совершив спасбросок @Check[fortitude|against:class]{Стойкости} против вашего КС класса.</p>"
+  },
+  {
+   "id": "sayRIHE2V6vuxr4r",
+   "slug": "ultimate-flexibility",
+   "name": "Абсолютная гибкость",
+   "nameEn": "Ultimate Flexibility",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "fighter"
+   ],
+   "rarity": "common",
+   "prerequisites": [
+    "Улучшенная адаптация"
+   ],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваш опыт держит вас в напряжении, делая вас способными адаптироваться даже к самым опасным вызовам. Когда вы получаете способность воина используя @UUID[Compendium.pf2e.classfeatures.Item.8g6HzARbhfcgilP8], то получаете 3 способности воина вместо 2-х. В то время как 1-я способность всё ещё должна быть 8-го уровня или ниже, 2-я способность может быть вплоть до 14-го уровня, а 3-я может быть вплоть до 18-го уровня.</p><p>Вы можете использовать 1-ю способность, чтобы соответствовать предварительным условиям 2-й или 3-й способности, а 2-ю, чтобы соответствовать предварительным условиям 3-й способности. Вы должны соответствовать всем предварительным условиям способностей.</p><p>Дополнительно, вы можете адаптироваться к вызовам на поле боя потратив 1 час на тренировку. Если вы так делаете, то можете перевыбрать способности, выбранные с <em>\"Боевой адаптацией\"</em>, как будто вы делаете свои ежедневные приготовления. Вы не можете обменять способности с ограниченным количеством использований, которые вы уже потратили, как например @UUID[Compendium.pf2e.feats-srd.Item.wdkbfWKEjAFXAxto].</p>"
+  },
+  {
+   "id": "JEFPufbvaCeiA0Zo",
+   "slug": "weapon-supremacy",
+   "name": "Оружейное превосходство",
+   "nameEn": "Weapon Supremacy",
+   "level": 20,
+   "actionType": "passive",
+   "actions": null,
+   "traits": [
+    "fighter"
+   ],
+   "rarity": "common",
+   "prerequisites": [],
+   "frequency": null,
+   "trigger": "",
+   "requirements": "",
+   "description": "<p>Ваше умение обращаться с оружием позволяет вам всегда быстро атаковать. Вы постоянно @UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]. Вы можете использовать это дополнительное действие только на @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR].</p>"
+  }
+ ]
+}
