@@ -2,84 +2,73 @@
 (window.CLASS_TEXT = window.CLASS_TEXT || {})["pf2ru"] = {
  "root": {
   "name": "Магус",
-  "html": "A warrior-scholar who fuses spell and steel: Spellstrike delivers a spell through a weapon blow, Arcane Cascade channels leftover magic into further strikes. A hybrid study (chosen at 1st level, cards above the tree) sets the fighting style; some feats require a particular study.<hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=74\">Spellstrike</a></h4><p>You’ve learned the fundamental magus technique that lets you combine magical and physical attacks together. You gain the Spellstrike activity.</p><p>Though the base Spellstrike rules cover most spells, various modifications apply to more complicated spells when loaded into your fist, blade, or other attack.</p><p><b>One Target:</b> The spell targets only the target of your Strike, even if it normally allows more targets. This includes area spells, against which only the target attempts a saving throw. Any ongoing effects of the area, such as the <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2366\">difficult terrain</a> from <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2021\"><i>scatter scree</i></a>, affect only the target's space. Some feats let you affect more creatures.</p><p><b>Reach:</b> The coupled spell affects the target using the reach of the weapon or unarmed attack you use for your Spellstrike. For instance, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1546\"><i>gouging claw</i></a> would affect a creature beyond the reach of your hand if you used a weapon with reach, and <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1539\"><i>frostbite</i></a> would affect only a creature in your weapon's reach, even though the spell's range is longer.</p><p><b>Ancillary Effects:</b> Your spell still has any non-targeted effects that might affect creatures other than the target, as well as any ongoing effects starting from the moment you hit with the Strike. For example, <i>scatter scree</i> would still create difficult terrain in the target's space (as mentioned above), and <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1713\"><i>tangle vine's</i></a> circumstance penalty would last for its normal duration. The spell takes effect after the Strike deals damage; if the Strike has other special effects, the GM determines whether they happen before or after the spell.</p><p><b>Invalid or Immune Target:</b> If the target you hit wouldn't be a valid target for the spell, the spell is still expended but doesn't affect the target. If the target is immune to your attack but not the spell, it can still be affected by the spell.</p><p><b>Variable Actions:</b> Some spells have different effects based on the number of actions you spend to cast them. You choose whether to use the effects of the 1- or 2-action version of the spell when you use Spellstrike. A spell has to take exactly 1 or 2 actions; you can't use Spellstrike with a spell that takes a free action, reaction, or 3 or more actions.</p><p><b>Spellshape:</b> Even if you gain a spellshape action from outside the magus class, such as from a multiclass feat or an item, you typically can't use spellshape with Spellstrike. Spellshape actions require the next action you take to be Cast a Spell, and Spellstrike is a combined activity that doesn't qualify.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=74\">Arcane Cascade</a></h4><p>You can enter a special stance to blend magic into your attacks and defend against spells.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=74\">Conflux Spells</a></h4><p>You learn a conflux spell from your hybrid study, and you can cast additional conflux spells by selecting certain feats. Conflux spells are magus-specific spells created for combat and are a type of focus spell. It costs 1 Focus Point to cast a focus spell, and you start with a focus pool of 1 Focus Point. You refill your focus pool during your daily preparations, and you can regain 1 Focus Point by spending 10 minutes using the Refocus activity to both study your spellbook and perform a physical regimen.</p><p>Focus spells are automatically heightened to half your level rounded up, much like cantrips. Focus spells don't require spell slots, and you can't cast them using spell slots. Certain feats give you more focus spells. The maximum Focus Points your focus pool can hold is equal to the number of focus spells you have, but it can never be more than 3 points. The full rules for focus spells appear <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2228\">here</a>.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=74\">Double Spellstrike</a></h4><p>When adding a spell to an attack simply isn’t enough, you combine two spells with your attack instead. You gain the Double Spellstrike activity.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=74",
-  "note": "Описание есть только в оригинале Archives of Nethys."
+  "html": "<h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/magus\">Зачарованный удар</a></h4>Вы освоили фундаментальную технику колдуна, позволяющую сочетать магические и физические атаки. Вы получаете действие Зачарованный удар.\n<p><strong>Особенности Зачарованного удара</strong></p>\nХотя базовые правила Зачарованного удара охватывают большинство заклинаний, для более сложных заклинаний, вложенных в ваш кулак, клинок или другую атаку, применяются различные модификации.<br>\n<b>Одна цель:</b> заклинание нацелено только на цель вашего Удара, даже если обычно оно позволяет иметь больше целей. Это касается и заклинаний по области, против которых только цель совершает испытание. Любые длящиеся эффекты для области, такие как <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2366\" href=\"https://pf2.ru/rules/difficult terrain?rule=2366\">пересечённая местность</a> от <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2021\" href=\"https://pf2.ru/spells/scatter scree\">камнепада</a>, затрагивают только клетку цели. Некоторые черты позволяют вам затрагивать больше существ.<br>\n<b>Досягаемость:</b> связанное заклинание воздействует на цель с использованием досягаемости оружия или безоружной атаки, которую вы используете для своего Зачарованного удара. Например, <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1546\" href=\"https://pf2.ru/spells/gouging claw\">терзающий коготь</a> поразит существо за пределами досягаемости вашей руки, если вы используете <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/684\" href=\"https://pf2.ru/traits/reach\">длинное</a> оружие, а <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1539\" href=\"https://pf2.ru/spells/frostbite\">обморожение</a> поразит только существо в досягаемости вашего оружия, даже если дистанция заклинания больше.<br>\n<b>Дополнительные эффекты:</b> ваше заклинание по-прежнему имеет любые ненацеленные эффекты, которые могут влиять на существ, отличных от цели, а также любые длящиеся эффекты, начиная с момента попадания Ударом. Например, <i>разбросанный гравий</i> всё равно создаст пересечённую местность в клетке цели (как упоминалось выше), а штраф обстоятельств от <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1713\" href=\"https://pf2.ru/spells/tangle vine\">опутывающей лианы</a> будет длиться в течение своей обычной продолжительности. Заклинание срабатывает после того, как Удар наносит урон; если Удар имеет другие особые эффекты, ведущий определяет, происходят ли они до или после заклинания.<br>\n<b>Недействительная или невосприимчивая цель:</b> если цель, в которую вы попали, не является допустимой целью для заклинания, заклинание всё равно расходуется, но не воздействует на цель. Если цель невосприимчива к вашей атаке, но не к заклинанию, она всё равно может быть затронута заклинанием.<br>\n<b>Переменное количество действий:</b> некоторые заклинания имеют различные эффекты в зависимости от количества действий, затраченных на их сотворение. Вы выбираете, использовать ли эффекты версии заклинания за 1 или 2 действия, когда вы используете Зачарованный удар. Заклинание должно занимать ровно 1 или 2 действия; вы не можете использовать Зачарованный удар с заклинанием, которое совершается за свободное действие, ответным действием или за 3 и более действий.<br>\n<b>Формы заклинаний:</b> даже если вы получаете действие формы заклинания извне класса колдуна, например, от черты мультикласса или предмета, вы обычно не можете использовать формы заклинаний с Зачарованным ударом. Действия форм заклинаний требуют, чтобы следующим вашим действием было Сотворение заклинания, а Зачарованный удар является составным занятием, которое не подходит под это условие.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/magus\">Мистический каскад</a></h4>Вы можете войти в особую стойку, чтобы вплести магию в свои атаки и защищаться от заклинаний.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/magus\">Заклинания слияния</a></h4>Вы изучаете заклинание слияния из своего гибридного обучения и можете Сотворять дополнительные заклинания слияния, выбирая определённые черты. Заклинания слияния — это особые боевые заклинания колдуна, являющиеся разновидностью фокальных заклинаний. Сотворение фокального заклинания стоит 1 фокальный пункт, и вы начинаете с резервом фокальных пунктов, равным 1. Вы восполняете свой резерв фокальных пунктов во время ежедневных приготовлений и можете восстановить 1 фокальный пункт, потратив 10 минут на использование занятия Фокусировка, чтобы одновременно изучать свою книгу заклинаний и выполнять физические упражнения.<br>\nФокальные заклинания автоматически повышаются до значения круга, равного половине вашего уровня (с округлением вверх). Фокальные заклинания не требуют использования ячеек заклинаний, сотворить их с помощью ячеек нельзя. Определённые черты могут дать вам новые фокальные заклинания. Ваш максимум ФП равен числу известных вам фокальных заклинаний, но единовременно более 3 ФП у вас быть не может. Полные правила для фокальных заклинаний приведены в разделе <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2228\" href=\"https://pf2.ru/rules/focus spells?rule=2228\">фокальные заклинания</a>.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/magus\">Двойной зачарованный удар</a></h4>Когда одного заклинания для атаки недостаточно, вы комбинируете два заклинания со своей атакой. Вы получаете способность «Двойной зачарованный удар».\n        </div>\n      </div>\n      <div class=\"non-print\">\n        <br />\n        <i>Перевод выполнил: Beanshee</i>\n      </div>\n    </div>\n    <div class=\"tab-content\"",
+  "url": "https://2e.aonprd.com/Classes.aspx?ID=74"
  },
  "group-study": {
   "name": "Гибридное учение",
-  "html": "<p>Your extensive physical training and carefully chosen magic combine to form a unique and dangerous fighting style that's more than the sum of its parts. You choose one field of hybrid study to represent your particular combination of skills. Your hybrid study gives you a special ability, usually tied to Spellstrike or Arcane Cascade, and it determines your initial conflux spell. Your hybrid study will also grant you the listed studious spells, starting when you gain that class feature at 7th level. The hybrid studies can be found <a href=\"https://2e.aonprd.com/HybridStudies.aspx\">here</a>.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=74"
+  "html": "Ваши обширные физические тренировки и тщательно подобранная магия сочетаются, образуя уникальный и опасный боевой стиль, который представляет собой нечто большее, чем сумма его частей. Вы выбираете одно направление гибридного обучения, которое представляет ваше конкретное сочетание навыков. Ваше гибридное обучение даёт вам особую способность, обычно связанную с Зачарованным ударом или Мистическим каскадом, и определяет ваше начальное заклинание слияния. Ваше гибридное обучение также предоставит вам перечисленные заученные заклинания, начиная с того момента, когда вы получите эту классовую особенность на 7 уровне. Гибридные обучения можно найти <a class=\"item-link\" href=\"https://pf2.ru/classes/magus?tab=hybrid-studies\">здесь</a>.",
+  "url": "https://pf2.ru/classes/magus"
  },
  "study-aloof-firmament": {
-  "name": "Aloof Firmament",
-  "html": "<p>You're a philosopher of the sword who codifies your study of qinggong along principles arcane and martial. Your blade teaches morality and immortality, and you illustrate its lessons with an academician's rigor. Through your training, you've learned to move about with grace and create opportunity to strike foes.</p><p>You gain the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5131\">Cat Fall</a> general feat, though you benefit from it only as long as you aren't using a shield and are wearing light or no armor.</p><p>While in Arcane Cascade stance, your steps become even lighter, giving you the benefits of the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5196\">Quick Jump</a> general feat. When you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2312\">Fly</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2298\">Leap</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2377\">High Jump</a>, or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2378\">Long Jump</a> while in that stance, your movement doesn't trigger reactions. If you take one of these actions, the next Strike you make before the end of your turn with a one-handed weapon in the sword group has greater damage from Arcane Cascade. Increase the extra damage to 4; increase it to 6 if you have weapon specialization, or to 8 if you have greater weapon specialization. You must have your other hand completely free; the extra damage doesn't apply if you have a free-hand weapon or other item in that hand, even if you would normally be able to use the hand for other things.</p><p><b>Conflux Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2135\">Sky Laughs at Waves</a></p><p><b>Studious Spell (7th)</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1756\">Water Walk</a></p><p><b>Studious Spell (11th)</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1753\">Wall of Wind</a></p><p><b>Studious Spell (13th)</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1026\">Variable Gravity</a></p>",
-  "url": "https://2e.aonprd.com/HybridStudies.aspx?ID=7",
-  "source": "Tian Xia Character Guide",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Равнодушный небосвод",
+  "html": "Вы — философ меча, систематизирующий свои знания о цингуне в соответствии с мистическими и боевыми принципами. Ваш клинок учит нравственности и бессмертию, и вы иллюстрируете его уроки с академической скрупулёзностью.  Благодаря тренировкам вы научились двигаться грациозно и создавать возможности для нанесения ударов по противнику.<br>\n Вы получаете общую черту <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5131\" href=\"https://pf2.ru/feats/cat fall\">Кошачье приземление</a>, однако можете пользоваться этим преимуществом только в том случае, если не используете щит, носите лёгкую броню или обходитесь без неё.<br>\n В стойке «Мистического каскада» ваши шаги становятся ещё легче, даруя вам преимущества общей черты <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5196\" href=\"https://pf2.ru/feats/quick jump\">Быстрый прыжок</a>. Когда вы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2312\" href=\"https://pf2.ru/actions/fly\">Летите</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2298\" href=\"https://pf2.ru/actions/leap\">Прыгаете</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2377\" href=\"https://pf2.ru/actions/high jump\">Прыгаете в высоту</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2378\" href=\"https://pf2.ru/actions/long jump\">Прыгаете в длину</a>, находясь в этой стойке, ваше перемещение не провоцирует ответные действия. Если вы совершите одно из этих действий, то следующий удар, который вы нанесёте одноручным оружием из группы мечей до конца своего хода, нанесёт больший урон от «Мистического каскада». Увеличьте дополнительный урон до 4; увеличьте его до 6, если у вас есть особенность привычное оружие, или до 8, если у вас есть особенность улучшенное привычное оружие. Вторая рука должна быть полностью свободна; дополнительный урон не применяется, если в этой руке у вас находится оружие или другой предмет, даже если обычно вы можете использовать эту руку для других целей.<br>\n<b>Заклинание слияния:</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2135\" href=\"https://pf2.ru/spells/sky laughs at waves\">Небо смеётся над волнами</a>.<br>\n<b>Заученные заклинания (7 уровень):</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1756\" href=\"https://pf2.ru/spells/water walk\">Хождение по воде</a>.<br>\n<b>Заученные заклинания (11 уровень):</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1753\" href=\"https://pf2.ru/spells/wall of wind\">Стена ветра</a>.<br>\n<b>Заученные заклинания (13 уровень):</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1026\" href=\"https://pf2.ru/spells/variable gravity\">Переменная гравитация</a>.",
+  "url": "https://pf2.ruhttps://pf2.ru/magushybridstudies/aloof%20firmament",
+  "source": "Tian Xia Character Guide"
  },
  "study-inexorable-iron": {
-  "name": "Inexorable Iron",
-  "html": "<p>Once you begin along a path, nothing can stop you from reaching its end. You transform the mass of an enormous weapon into an unstoppable force to augment your own striking power or keep you standing on the battlefield.</p><p>When you enter <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4261\">Arcane Cascade</a> stance and at the start of each of your turns while you're in that stance, if you're wielding a melee weapon in two hands, you gain temporary Hit Points equal to half your level (minimum 1 temporary HP).</p><p><b>Conflux Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2885\">Thunderous Strike</a></p><p><b>Studious Spell (7th)</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1514\">Enlarge</a></p><p><b>Studious Spell (11th)</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1506\">Earthbind</a></p><p><b>Studious Spell (13th)</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1636\">Planar Tether</a></p>",
-  "url": "https://2e.aonprd.com/HybridStudies.aspx?ID=10",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Непоколебимое железо",
+  "html": "Единожды встав на этот путь, вы уже не свернёте с него. Вы превращаете вес огромного оружия в неудержимую силу, чтобы увеличить свою ударную мощь или поддержать себя на поле боя.<br>\n Находясь в стойке <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4261\" href=\"https://pf2.ru/actions/arcane cascade\">Мистического каскада</a>, в начале каждого своего хода, если вы используете оружие ближнего боя обеими руками, вы получаете временные ПЗ, равные половине вашего уровня (минимум 1 временный ПЗ).<br>\n<b>Заклинания слияния:</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2885\" href=\"https://pf2.ru/spells/thunderous strike\">громоподобный удар</a>.<br>\n<b>Заученное заклинание (7 уровень):</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1514\" href=\"https://pf2.ru/spells/enlarge\">увеличение</a>.<br>\n<b>Заученное заклинание (11 уровень):</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1506\" href=\"https://pf2.ru/spells/earthbind\">приземление</a>.<br>\n<b>Заученное заклинание (13 уровень):</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1636\" href=\"https://pf2.ru/spells/planar tether\">планарный якорь</a>.",
+  "url": "https://pf2.ruhttps://pf2.ru/magushybridstudies/inexorable%20iron",
+  "source": "Impossible Magic"
  },
  "study-laughing-shadow": {
-  "name": "Laughing Shadow",
-  "html": "<p>Magic is freeing, a means to your ends, and you can use it to go where you want, do as you please, and avoid the consequences. You are a laughing shadow of spell and blade, always one step ahead of your foes, always with a trick up your sleeve.</p><p>While in <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4261\">Arcane Cascade</a> stance, you gain a +5-foot status bonus to your Speeds, or a +10-foot bonus if you're unarmored. If you Strike an <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> creature while you're in the stance and have a free hand, that Strike's extra damage from Arcane Cascade is increased to 3. The increased extra damage is 5 if you have weapon specialization, or 7 if you have greater weapon specialization. You must have your other hand completely free; the extra damage doesn't apply if you have a free-hand weapon or other item in that hand, even if you would normally be able to use the hand for other things.</p><p><b>Conflux Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2877\">Dimensional Assault</a></p><p><b>Studious Spell (7th)</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1455\">Blur</a></p><p><b>Studious Spell (11th)</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1544\">Ghostly Weapon</a></p><p><b>Studious Spell (13th)</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1724\">Translocate</a></p>",
-  "url": "https://2e.aonprd.com/HybridStudies.aspx?ID=11",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Смеющаяся тень",
+  "html": "Магия освобождает, она — средство достижения ваших целей. С её помощью вы можете отправиться куда угодно, делать что вздумается и избегать последствий. Вы — смеющаяся тень заклинания и клинка, всегда на шаг впереди своих врагов, всегда с козырем в рукаве.<br>\n Находясь в стойке <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4261\" href=\"https://pf2.ru/actions/arcane cascade\">Мистического каскада</a>, вы получаете бонус состояния +5 футов к своей Скорости, а если вы без брони — бонус +10 футов. Если вы наносите Удар по <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнутому врасплох</a> существу, находясь в этой стойке, и ваша другая рука свободна, дополнительный урон от <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4261\" href=\"https://pf2.ru/actions/arcane cascade\">Мистического каскада</a> увеличивается до 3. Дополнительный урон увеличивается до 5, если у вас есть особенность \"Привычное оружие\", или до 7, если у вас есть особенность \"Улучшенное привычное оружие\". Ваша другая рука должна быть полностью свободна; дополнительный урон не применяется, если в этой руке у вас есть оружие или другой предмет, даже если обычно вы можете использовать эту руку для других целей.<br>\n<b>Заклинания слияния:</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2877\" href=\"https://pf2.ru/spells/dimensional assault\">пространственное нападение</a>.<br>\n<b>Заученное заклинание (7 уровень):</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1455\" href=\"https://pf2.ru/spells/blur\">расплывчатость</a>.<br>\n<b>Заученное заклинание (11 уровень):</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1544\" href=\"https://pf2.ru/spells/ghostly weapon\">оружие против призраков</a>.<br>\n<b>Заученное заклинание (13 уровень):</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1724\" href=\"https://pf2.ru/spells/translocate\">транслокация</a>.",
+  "url": "https://pf2.ruhttps://pf2.ru/magushybridstudies/laughing%20shadow",
+  "source": "Impossible Magic"
  },
  "study-resurgent-maelstrom": {
-  "name": "Resurgent Maelstrom",
-  "html": "<p>While fate may conspire to strip you of your armaments, you’re never helpless. For you, anything can be a dangerous weapon, bolstered by the might of towering waves and crushing tides. You know these tools are transient, and so you think nothing of shattering and reforming them with your magic.</p><p>Your attacks with <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2192\">improvised weapons</a> do not take the normal –2 item penalty. While you wield an improvised weapon, streams of water flow from your limbs to surround the weapon, granting it the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=732\">water</a> trait. These improvised weapons have a minimum damage die of 1d6, or 1d4 if the improvised weapon is <a href=\"https://2e.aonprd.com/Traits.aspx?ID=526\">agile</a>. Effects that apply runes to your unarmed attacks, like <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1657\"><i>runic body</i></a> and <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3086\"><i>handwraps of mighty blows</i></a>, also apply those runes to your non-magical improvised weapons. The improvised weapon also gains an additional trait, depending on how many hands it takes to wield. A one- handed improvised weapon gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=544\">backstabber</a> trait; if it would already have the backstabber trait, double the amount of additional precision damage. A two- handed improvised weapon gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=611\">forceful</a> trait; if it would already have the forceful trait, treat the number of weapon damage dice the weapon has as 1 higher for the purpose of calculating the additional damage.</p><p>While you’re in Arcane Cascade stance, you can manipulate the water around your improvised weapon, making it cut like a knife or bash with the force of falling rocks. The weapon gains the versatile traits for the types of damage that it doesn’t normally deal. For instance, an improvised weapon that normally deals bludgeoning damage gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=724\">versatile</a> P and versatile S traits.</p><p><b>Conflux Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2311\">Turbulent Tide</a></p><p><b>Studious Spell (7th)</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1756\">Water Walk</a></p><p><b>Studious Spell (11th)</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1443\">Aqueous Orb</a></p><p><b>Studious Spell (13th)</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1732\">Unfettered Movement</a></p>",
-  "url": "https://2e.aonprd.com/HybridStudies.aspx?ID=9",
-  "source": "Rival Academies",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Возрождающийся Мальстрём",
+  "html": "Хотя судьба может лишить вас оружия, вы никогда не беззащитны.\nДля вас что угодно может стать опасным оружием, усиленным мощью вздымающихся волн и сокрушительных приливов. Вы знаете,\nчто эти орудия недолговечны, и потому не задумываясь разрушаете и восстанавливаете их с помощью своей магии.<br>\nВаши\nатаки <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2192\" href=\"https://pf2.ru/rules/improvised weapons?rule=2192\">импровизированным оружием</a> не получают обычный штраф предмета –2. Когда вы держите импровизированное\nоружие, потоки воды струятся от ваших конечностей, окружая его и даруя ему дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/732\" href=\"https://pf2.ru/traits/water\">вода</a>. Такое\nимпровизированное оружие имеет минимальную кость урона 1d6, или 1d4, если оно <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/526\" href=\"https://pf2.ru/traits/agile\">быстрое</a>. Эффекты,\nнакладывающие руны на ваши безоружные атаки, такие как <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1657\" href=\"https://pf2.ru/spells/runic body\">рунное тело</a> и <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/3086\" href=\"https://pf2.ru/equipment/handwraps of mighty blows\">повязки могучих ударов</a>, также накладывают эти руны на ваше немагическое импровизированное оружие. Импровизированное оружие также\nполучает дополнительный дескриптор в зависимости от того, сколько рук требуется для его удержания. Одноручное\nимпровизированное оружие получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/544\" href=\"https://pf2.ru/traits/backstabber\">подлое</a>; если оно уже должно иметь дескриптор «подлое»,\nудвойте количество дополнительного урона за точность. Двуручное импровизированное оружие получает дескриптор\n<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/611\" href=\"https://pf2.ru/traits/forceful\">напористое</a>; если оно уже должно иметь дескриптор «напористое», считайте количество костей урона оружия на\n1 выше для расчёта дополнительного урона.<br>\nПока вы в стойке Мистического каскада, вы можете управлять водой вокруг\nсвоего импровизированного оружия, заставляя его резать как нож или крушить с силой падающих камней. Оружие получает\nдескрипторы «универсальное» для тех типов урона, которые оно обычно не наносит. Например, импровизированное оружие,\nобычно наносящее дробящий урон, получает дескрипторы <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/724\" href=\"https://pf2.ru/traits/versatile\">универсальное Ко</a> и универсальное\nР.<br>\n<b>Заклинание слияния:</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2311\" href=\"https://pf2.ru/spells/turbulent tide\">бурный прилив</a>.<br>\n<b>Заученные заклинания  (7 уровень):</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1756\" href=\"https://pf2.ru/spells/water walk\">хождение по воде</a>.<br>\n<b>Заученные заклинания  (11 уровень):</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1443\" href=\"https://pf2.ru/spells/aqueous orb\">водная сфера</a>.<br>\n<b>Заученные заклинания  (13 уровень):</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1732\" href=\"https://pf2.ru/spells/unfettered movement\">свобода движений</a>.",
+  "url": "https://pf2.ruhttps://pf2.ru/magushybridstudies/resurgent%20maelstrom",
+  "source": "Rival Academies"
  },
  "study-sparkling-targe": {
-  "name": "Sparkling Targe",
-  "html": "<p>You've studied the applications of magic, training yourself to perform not just offensive maneuvers but defensive tactics as well. When magic flows through you, your shield can block impossible things, even a dragon's breath or a <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1536\"><i>force barrage</i></a>.</p><p>You gain the general <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5212\">Shield Block</a> feat.</p><p>When you're in <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4261\">Arcane Cascade</a> stance with your shield raised, your circumstance bonus to AC from your shield also applies to your saves against spells and other magical effects. In addition, damage you take from a spell or other magical effect while you're in Arcane Cascade can trigger your Shield Block reaction, even if the damage isn't physical. When blocking damage from a magical effect in this way, increase your shield's Hardness by an amount equal to the resistance you have from Arcane Cascade. These benefits apply whether you're using an actual shield, the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1671\"><i>shield</i></a> spell, or something else that works like a shield (such as a raised tome if you have the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=9046\">Raise a Tome</a> feat).</p><p><b>Conflux Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2882\">Shielding Strike</a></p><p><b>Studious Spell (7th)</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1651\">Resist Energy</a></p><p><b>Studious Spell (11th)</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2860\">Warding Aggression</a></p><p><b>Studious Spell (13th)</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1610\">Mountain Resilience</a></p>",
-  "url": "https://2e.aonprd.com/HybridStudies.aspx?ID=12",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Сверкающий щит",
+  "html": "Вы изучали применение магии, тренируясь выполнять не только наступательные манёвры, но и оборонительные тактики. Когда магия течёт через вас, ваш щит может блокировать невозможное — даже дыхание дракона или <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1536\" href=\"https://pf2.ru/spells/force barrage\">силовой залп</a>.<br>\n Вы получаете общую черту <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5212\" href=\"https://pf2.ru/feats/shield block\">Блок щитом</a>.<br>\n Находясь в стойке <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4261\" href=\"https://pf2.ru/actions/arcane cascade\">Мистического каскада</a> с поднятым щитом, ваш ситуативный бонус к КБ от щита также применяется к испытаниям против заклинаний и других магических эффектов. Кроме того, урон, который вы получаете от заклинания или другого магического эффекта, пока находитесь в \"Мистическом каскаде\" может спровоцировать ваше ответное действие \"Блок щитом\", даже если является физическим. Блокируя урон от магического эффекта таким образом, увеличьте Твёрдость своего щита на величину, равную устойчивости от вашего \"Мистического каскада\". Эти преимущества применимы независимо от того, используете ли вы настоящий щит, заклинание <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1671\" href=\"https://pf2.ru/spells/shield\">Щит</a>  или что-то ещё, что работает как щит (например, поднятый том, если у вас есть черта <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/9046\" href=\"https://pf2.ru/feats/raise a tome\">Поднять том</a>).<br>\n<b>Заклинания слияния:</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2882\" href=\"https://pf2.ru/spells/shielding strike\">защищающий удар</a>.<br>\n<b>Заученное заклинание (7 уровень):</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1651\" href=\"https://pf2.ru/spells/resist energy\">устойчивость к энергии</a>.<br>\n<b>Заученное заклинание (11 уровень):</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2860\" href=\"https://pf2.ru/spells/warding aggression\">ограждающий натиск</a>.<br>\n<b>Заученное заклинание (13 уровень):</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1610\" href=\"https://pf2.ru/spells/mountain resilience\">Стойкость горы</a>.",
+  "url": "https://pf2.ruhttps://pf2.ru/magushybridstudies/sparkling%20targe",
+  "source": "Impossible Magic"
  },
  "study-starlit-span": {
-  "name": "Starlit Span",
-  "html": "<p>With magic, the sky's the limit, and you can't be bound by the confines of physical proximity. Your power reaches as far as your senses can perceive, transcending the space between you and your target even with spells that normally require direct physical contact.</p><p>When you use <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4260\">Spellstrike</a>, you can make a ranged weapon or ranged unarmed Strike, as long as the target is within the first range increment of your ranged weapon or ranged unarmed attack. This overrides the actual range of the spell.</p><p>While you're in <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4261\">Arcane Cascade</a> stance, your ranged attacks ignore any <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2372\">lesser cover</a> your allies would grant to your target.</p><p><b>Conflux Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2883\">Shooting Star</a></p><p><b>Studious Spell (7th)</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1717\">Telekinetic Maneuver</a></p><p><b>Studious Spell (11th)</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1753\">Wall of Wind</a></p><p><b>Studious Spell (13th)</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1732\">Unfettered Movement</a></p>",
-  "url": "https://2e.aonprd.com/HybridStudies.aspx?ID=13",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Звёздный диапазон",
+  "html": "Магия не знает границ, и вы не ограничены физическим расстоянием. Ваша сила простирается настолько далеко, насколько могут воспринимать ваши чувства, преодолевая пространство между вами и вашей целью даже при использовании заклинаний, которые обычно требуют прямого физического контакта.<br>\nКогда вы совершаете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4260\" href=\"https://pf2.ru/actions/spellstrike\">Зачарованный удар</a>, вы можете нанести удар дистанционным оружием или дистанционным безоружным ударом, если цель находится в пределах первого шага дистанции вашего дистанционного оружия или дистанционного безоружного удара. Это перекрывает фактический радиус действия заклинания.<br>\nПока вы находитесь в стойке <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4261\" href=\"https://pf2.ru/actions/arcane cascade\">Мистического каскада</a>, ваши дистанционные атаки игнорируют любое <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2372\" href=\"https://pf2.ru/rules/cover?rule=2372\">частичное укрытие</a>, которое ваши союзники могли бы предоставить вашей цели.<br>\n<b>Заклинания слияния:</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2883\" href=\"https://pf2.ru/spells/shooting star\">Падающая звезда</a>.<br>\n<b>Заученные заклинания (7 уровень):</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1717\" href=\"https://pf2.ru/spells/telekinetic maneuver\">Телекинетический манёвр</a>.<br>\n<b>Заученные заклинания (11 уровень):</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1753\" href=\"https://pf2.ru/spells/wall of wind\">Стена ветра</a>.<br>\n<b>Заученные заклинания (13 уровень):</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1732\" href=\"https://pf2.ru/spells/unfettered movement\">Свобода движений</a>.",
+  "url": "https://pf2.ruhttps://pf2.ru/magushybridstudies/starlit%20span",
+  "source": "Impossible Magic"
  },
  "study-twisting-tree": {
-  "name": "Twisting Tree",
-  "html": "<p>The staff is perhaps the simplest of weapons, but this simplicity belies its elegance and versatility. To you, a staff is casting implement and martial weapon alike—the foundation of a fighting style.</p><p>While you wield a staff in one hand, the staff adjusts in shape and weight, gaining the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=526\">agile</a> trait and increasing its damage die size to 1d6. While you wield a staff in both hands, it lengthens, twists, and reshapes, gaining the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=667\">parry</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=684\">reach</a>, and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=716\">trip</a> traits.</p><p>While you're in <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4261\">Arcane Cascade</a> stance, once per round you can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4174\">Interact</a> to change your grip on a staff as a free action.</p><p><b>Conflux Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2884\">Spinning Staff</a></p><p><b>Studious Spell (7th)</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1617\">Oaken Resilience</a></p><p><b>Studious Spell (11th)</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1677\">Slow</a></p><p><b>Studious Spell (13th)</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1532\">Flicker</a></p>",
-  "url": "https://2e.aonprd.com/HybridStudies.aspx?ID=14",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Извивающееся дерево",
+  "html": "Посох — пожалуй, самый простой из видов оружия, но эта простота не противоречит его элегантности и универсальности. Для вас посох — это и инструмент для сотворения заклинаний, и боевое оружие, основа стиля боя.<br>\nПока вы держите посох в одной руке, он меняет форму и вес, приобретая дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/526\" href=\"https://pf2.ru/traits/agile\">«быстрое»</a> и увеличивая размер наносимого им урона до 1d6. Когда вы держите посох обеими руками, он удлиняется, изгибается и меняет форму, приобретая дескрипторы <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/667\" href=\"https://pf2.ru/traits/parry\">«парирующее»</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/684\" href=\"https://pf2.ru/traits/reach\">«длинное»</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/716\" href=\"https://pf2.ru/traits/trip\">«сбивающее»</a>.<br>\nНаходясь в стойке <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4261\" href=\"https://pf2.ru/actions/arcane cascade\">Мистического каскада</a>, 1 в раунд вы можете совершить  <i>Взаимодействие</i> с посохом, чтобы изменить хват, в качестве свободного действия.<br>\n<b>Заклинания слияния:</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2884\" href=\"https://pf2.ru/spells/spinning staff\">Вращение посохом</a>.<br>\n<b>Заученные заклинания (7 уровень):</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1617\" href=\"https://pf2.ru/spells/oaken resilience\">Дубовая кожа</a>.<br>\n<b>Заученные заклинания (11 уровень):</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1677\" href=\"https://pf2.ru/spells/slow\">Замедление</a>.<br>\n<b>Заученные заклинания (13 уровень):</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1532\" href=\"https://pf2.ru/spells/flicker\">Мерцание</a>.",
+  "url": "https://pf2.ruhttps://pf2.ru/magushybridstudies/twisting%20tree",
+  "source": "Impossible Magic"
  },
  "study-twofold-tine": {
-  "name": "Twofold Tine",
-  "html": "<p>Magic dances between the two weapons you wield with equally deadly grace. Fighting groups of enemies takes full advantage of your capabilities as you move from one foe to another.</p><p>While in <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4261\">Arcane Cascade</a> stance, if you make a Strike with a melee weapon you're holding, you can intensify the stance's power for another melee weapon of your choice you're holding in a different hand. Until the end of your turn, any extra damage the chosen weapon gains from Arcane Cascade is increased to 2. The extra damage increases to 4 if you have weapon specialization or 6 if you have greater weapon specialization.</p><p><b>Conflux Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2879\">Force Fling</a></p><p><b>Studious Spell (7th)</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1455\">Blur</a></p><p><b>Studious Spell (11th)</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1997\">Gravity Well</a></p><p><b>Studious Spell (13th)</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1732\">Unfettered Movement</a></p>",
-  "url": "https://2e.aonprd.com/HybridStudies.aspx?ID=15",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Двойное лезвие",
+  "html": "Магия танцует между двумя видами оружия, которыми вы владеете с одинаковой смертоносной грацией. Сражаясь с группами врагов, вы в полной мере используете свои возможности, переходя от одного противника к другому.<br>\n Находясь в стойке <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4261\" href=\"https://pf2.ru/actions/arcane cascade\">Мистического каскада</a>, при нанесении удара оружием ближнего боя, которое вы держите в одной руке, вы можете усилить эффект стойки другим оружием ближнего боя по вашему выбору, которое держите в другой руке. До конца вашего хода любой дополнительный урон, наносимый выбранным оружием при использовании \"Мистического каскада\", увеличивается до 2. Дополнительный урон возрастает до 4, если у вас есть способность \"Привычное оружие\", или до 6, если у вас есть способность \"Улучшенное привычное оружие\".<br>\n<b>Заклинания слияния:</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2879\" href=\"https://pf2.ru/spells/force fling\">силовой бросок</a>.<br>\n<b>Заученное заклинание (7 уровень):</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1455\" href=\"https://pf2.ru/spells/blur\">расплывчатость</a>.<br>\n<b>Заученное заклинание (11 уровень):</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1997\" href=\"https://pf2.ru/spells/gravity well\">гравитационный колодец</a>.<br>\n<b>Заученное заклинание (13 уровень):</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1732\" href=\"https://pf2.ru/spells/unfettered movement\">свобода движений</a>.",
+  "url": "https://pf2.ruhttps://pf2.ru/magushybridstudies/twofold%20tine",
+  "source": "Impossible Magic"
  },
  "study-unfurling-brocade": {
-  "name": "Unfurling Brocade",
-  "html": "<p>You disdain others’ reliance on crude contrivances of iron, instead favoring the elegance of fabric, with thread and brocade your panoply. Your mastery of qinggong allows qi-infused fabric to tear flesh, bind blades, and pierce steel.</p><p>You can create a special weapon, qi-infused fabric, by Interacting to grip a length of cloth of 1 Bulk or less and filling it with your qi. If you Interact to draw the object, you can do this as part of that action. For most unfurling brocade magi, this item is a scarf, sash, ribbon, or a similarly voluminous article of worn clothing, such as long sleeves. You can use the fabric as a <a href=\"https://2e.aonprd.com/Weapons.aspx?ID=273\">bladed scarf</a>. Unlike a normal bladed scarf, you have the option to wield the fabric in one hand instead of two. Its damage die is d4 if held in one hand. If you’re wearing handwraps of mighty blows, you can apply any of its runes to the fabric, provided those runes could be added to a bladed scarf. This begins when you wield the fabric and ends when you cease doing so.</p><p>While in Arcane Cascade stance, the magical energy flowing through your fabric partially animates it to accomplish an even greater range of tricks.</p><p><ul><li>If you critically succeed at an Athletics check to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2383\">Disarm</a>, you can spend a single action immediately afterward to flick your fabric, causing the disarmed object to fall to the ground in your space rather than in your opponent’s.</li><li>Your fabric gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=619\">grapple</a> trait. If you succeed at an Athletics check to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2376\">Grapple</a> using your fabric, you can spend a single action immediately afterward to pull the creature 5 feet toward you.</li><li>When you attempt to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2382\">Trip</a> a foe using your fabric, the target can be two sizes larger than you instead of one.</li></ul></p><p><b>Conflux Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2134\">Home Among Mulberry Leaves</a></p><p><b>Studious Spell (7th)</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2045\">Web</a></p><p><b>Studious Spell (11th)</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=593\">Whirling Scarves</a></p><p><b>Studious Spell (13th)</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1636\">Planar Tether</a></p>",
-  "url": "https://2e.aonprd.com/HybridStudies.aspx?ID=8",
-  "source": "Tian Xia Character Guide",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Развевающаяся парча",
+  "html": "Вы презираете тех, кто полагается на грубые железные приспособления, и отдаёте предпочтение элегантным тканям, используя нити и парчу как оружие. Ваше мастерство в цингун позволяет пропитанной ци ткани разрывать плоть, сковывать клинки и пронзать сталь.<br>\n Вы можете создать особое оружие — ткань, пропитанную ци, — Взаимодействуя с длинным отрезком ткани весом 1 или меньше и наполняя его своей ци. Если вы Взаимодействуете с объектом, чтобы его достать, то можете сделать это как часть этого действия. Для большинства колдунов, использующих развевающуюся парчу, таким предметом является шарф, кушак, лента или другой объёмный элемент одежды, например длинные рукава. Вы можете использовать ткань как <a class=\"item-link quicklink link--popup item-link--weapon\" data-key=\"weapon/273\" href=\"https://pf2.ru/weapons/bladed scarf\">шарф с лезвиями</a>. В отличие от обычного шарфа с лезвиями, вы можете держать ткань в одной руке, а не в двух. Если вы держите его в одной руке, то кость урона равна d4. Если вы надели повязки могучих ударов, то можете нанести на ткань любую руну, при условии, что её можно нанести на шарф с лезвиями. Всё это происходит в тот момент, когда вы берёте ткань в руки, и заканчивается, когда вы убираете её.<br>\n В стойке «Мистического каскада» магическая энергия, проходящая через вашу ткань, частично оживляет её, позволяя выполнять ещё больше трюков.<ul><li>Если вы критически преуспеете в проверке Атлетики на <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2383\" href=\"https://pf2.ru/actions/disarm\">Разоружение</a>, то сразу после этого можете потратить одно действие на то, чтобы взмахнуть тканью и заставить разоружённый предмет упасть на землю в вашем пространстве, а не в пространстве противника.</li><li>Ваша ткань получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/619\" href=\"https://pf2.ru/traits/grapple\">хваткое</a>. Если вы преуспели в проверке Атлетики на <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2376\" href=\"https://pf2.ru/actions/grapple\">Захват</a>, используя свою ткань, то можете сразу же после этого потратить одно действие, чтобы притянуть существо на 5 футов к себе.</li><li>Когда вы пытаетесь <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2382\" href=\"https://pf2.ru/actions/trip\">Сбить противника с ног</a>,  используя свою ткань, мишень может быть на две ступени больше вас, а не на одну.</li></ul>\n<b>Заклинания слияния:</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2134\" href=\"https://pf2.ru/spells/home among mulberry leaves\">Дом среди листьев шелковицы</a>.<br>\n<b>Заученные заклинания (7й):</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2045\" href=\"https://pf2.ru/spells/web\">Паутина</a>.<br>\n<b>Заученные заклинания (11й):</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2374\" href=\"https://pf2.ru/spells/whirling scarves\">Кружащие шарфы</a>.<br>\n<b>Заученные заклинания (13й):</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1636\" href=\"https://pf2.ru/spells/planar tether\">Планарный якорь</a>.",
+  "url": "https://pf2.ruhttps://pf2.ru/magushybridstudies/unfurling%20brocade",
+  "source": "Tian Xia Character Guide"
  },
  "study-volatile-spark": {
-  "name": "Volatile Spark",
-  "html": "<p>Your crashing spells meet their match with booming gunshots in a magical fusillade. By modifying your shots with your magic, you create explosions and cut through defenses.</p><p>When you use <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4260\">Spellstrike</a>, you can make a ranged firearm Strike, as long as the target is within the first range increment of your firearm. This overrides the actual range of the spell. If your firearm has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=909\">concussive</a> trait, any damage from the spell you use in the Spellstrike uses the target's weakest resistance to any of the following: the spell's damage type, piercing, or bludgeoning. This benefit applies only to creatures you target with your firearm Strike during the Spellstrike, so it wouldn't apply to other creatures damaged with Expansive Spellstrike or similar abilities.</p><p>In addition, you gain the Reloading Cascade action. <b>Reloading Cascade</b> <span class=\"action-icon\">1</span> You use Arcane Cascade and <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4174\">Interact</a> to reload a firearm.</p><p><b>Conflux Spell</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2875\">Booming Blast</a></p><p><b>Studious Spell (7th)</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1515\">Entangling Flora</a></p><p><b>Studious Spell (11th)</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1506\">Earthbind</a></p><p><b>Studious Spell (13th)</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2024\">Seal Fate</a></p>",
-  "url": "https://2e.aonprd.com/HybridStudies.aspx?ID=16",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Летучая искра",
+  "html": "Ваши сокрушительные заклинания сопровождаются оглушительными выстрелами в магическом шквале. Видоизменяя выстрелы с помощью магии, вы создаёте взрывы и пробиваете защиту.<br>\nКогда вы используете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4260\" href=\"https://pf2.ru/actions/spellstrike\">Зачарованный удар</a>, вы можете совершить выстрел из дистанционного огнестрельного оружия, если цель находится в пределах первого шага дистанции вашего огнестрельного оружия. Это отменяет фактическую дальность действия заклинания. Если ваше огнестрельное оружие обладает дескриптором  <i>«сотрясающее»</i>, то при нанесении урона заклинанием, которое вы используете вместе с Зачарованным ударом, учитывается самая слабая устойчивость цели к одному из следующих типов урона: урону от самого заклинания, колющему урону или дробящему урону. Это преимущество применимо только к существам, по которым вы нанесли удар из огнестрельного оружия с помощью Зачарованного удара, поэтому оно не распространяется на других существ, получивших урон от Расширенного зачарованного удара или схожих способностей.<br>\nКроме того, вы получаете действие Перезаряжающийся каскад.\n<span class=\"in-box-ability\"><b>Перезаряжающийся каскад:</b> <span aria-label=\"Single Action\" class=\"action-icon\" role=\"img\" title=\"Single Action\">1</span> вы используете Мистический каскад и  <i>Взаимодействуете</i>, чтобы перезарядить огнестрельное оружие.</span>\n<b>Заклинания слияния:</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2875\" href=\"https://pf2.ru/spells/booming blast\">Гремящий взрыв</a>.<br>\n<b>Заученные заклинания (7 уровень):</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1515\" href=\"https://pf2.ru/spells/entangling flora\">Опутывание</a>.<br>\n<b>Заученные заклинания (11 уровень):</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1506\" href=\"https://pf2.ru/spells/earthbind\">Приземление</a>.<br>\n<b>Заученные заклинания (13 уровень):</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2024\" href=\"https://pf2.ru/spells/seal fate\">Приговор судьбы</a>.",
+  "url": "https://pf2.ruhttps://pf2.ru/magushybridstudies/volatile%20spark",
+  "source": "Impossible Magic"
  },
  "theme-spellstrike": {
   "name": "Удар заклинанием",
@@ -110,15 +99,14 @@
   "html": "Water magic of the resurgent maelstrom hybrid study."
  },
  "feat-9044": {
-  "name": "Arcane Fists",
-  "html": "<p>Your physical training encompasses unarmed combat forms. The damage die for your <a href=\"https://2e.aonprd.com/Weapons.aspx?ID=356\">fist</a> changes to 1d6 instead of 1d4. You don’t take the normal –2 circumstance penalty when making a lethal attack with your fist or any other unarmed attacks. Your unarmed attacks gain the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=534\">arcane</a> trait, making them magical. At 5th level, you also gain the <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2203\">critical specialization</a> effects of unarmed attacks in the <a href=\"https://2e.aonprd.com/WeaponGroups.aspx?ID=4\">brawling</a> group and weapons in the brawling group, using your spell DC instead of class DC.</p>",
+  "name": "Мистические кулаки",
+  "html": "Ваши физические тренировки охватывают техники безоружного боя. Кость урона для вашего <a class=\"item-link quicklink link--popup item-link--weapon\" data-key=\"weapon/356\" href=\"https://pf2.ru/weapons/fist\">кулака</a> меняется с 1d4 на 1d6. Вы не получаете обычный штраф обстоятельств –2 при нанесении смертельных ударов кулаком или любыми другими безоружными атаками. Ваши безоружные атаки получают дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/534\" href=\"https://pf2.ru/traits/arcane\">«мистический»</a>, что делает их магическими. Начиная с 5 уровня, вы также получаете эффекты <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2203\" href=\"https://pf2.ru/rules/critical specialization?rule=2203\">критических эффектов</a> для безоружных атак из группы <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/4\" href=\"https://pf2.ru/weapongroups/brawling\">кулачное</a> и оружия из группы «дробящее», используя вашу СЛ заклинаний вместо классовой СЛ.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9044",
-  "source": "Impossible Magic pg. 16",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/arcane%20fists",
+  "source": "Невозможная магия"
  },
  "feat-5024": {
   "name": "Фамильяр",
@@ -132,32 +120,34 @@
    {
     "slug": "wizard",
     "name": "Волшебник"
+   },
+   {
+    "slug": "sorcerer",
+    "name": "Чародей"
    }
   ],
   "url": "https://pf2.ru/feats/familiar",
   "source": "Основная книга игрока"
  },
  "feat-9045": {
-  "name": "Magus's Analysis",
-  "html": "<p>You make an assessment informed by your knowledge of how a creature fights. Attempt a check to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2367\">Recall Knowledge</a> about a creature, then recharge your Spellstrike. You gain a +1 circumstance bonus to your check if you previously hit the creature with a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=1167\">Strike</a> this turn. The subject of your check is temporarily immune to Magus’s Analysis for 1 day.</p>",
-  "prereqText": "Spellstrike",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Actions.aspx?ID=4260\">Spellstrike</a>",
+  "name": "Анализ колдуна",
+  "html": "Вы проводите оценку, основанную на вашем знании того, как существо сражается. Совершите проверку <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2367\" href=\"https://pf2.ru/actions/recall knowledge\">Вспомнить информацию</a> о существе, а затем перезарядите свой Зачарованный удар. Вы получаете ситуативный бонус +1 к этой проверке, если ранее в этом ходу попали по этому существу <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Ударом</a>. Цель вашей проверки становится временно невосприимчива к Анализу колдуна на 1 день.",
+  "prereqText": "Зачарованный удар",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4260\" href=\"https://pf2.ru/actions/spellstrike\">Зачарованный удар</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9045",
-  "source": "Impossible Magic pg. 17",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/magus's%20analysis",
+  "source": "Невозможная магия"
  },
  "feat-9046": {
-  "name": "Raise a Tome",
-  "html": "<p>You can flip open a book to simultaneously study and deflect attacks. When you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2316\">Raise a Shield</a>, you can raise a book you’re wielding instead of a <a href=\"https://2e.aonprd.com/WeaponGroups.aspx?ID=12\">shield</a>. While you have a book raised, you gain a +2 circumstance bonus to AC and a +1 circumstance bonus to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2367\">Recall Knowledge</a> checks to identify creatures using a skill related to the subject of the book (<a href=\"https://2e.aonprd.com/Skills.aspx?ID=35\">Arcana</a> if you’re using your spellbook). If consulting the book normally grants an item bonus to the check for consulting the book, you gain this bonus as well.</p><p>If you have <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5212\">Shield Block</a>, you can use a raised tome for that feat as though it were a shield. The tome has Hardness 3, HP 12, and BT 6.</p><p>In addition, you can inscribe the <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2811\"><i>reinforcing rune</i></a> into your spellbook to strengthen your tomes, using the same process as <a href=\"https://2e.aonprd.com/Rules.aspx?ID=3166\">transferring a rune</a>. The rune takes the form of a specialized diagram in your spellbook, occupying one page. The rune’s benefits apply to any one tome in your possession chosen during your daily preparations. If your spellbook leaves your possession, the rune-granting benefit is suppressed until you get the book back.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=9063\">Shielded Tome</a></p>",
+  "name": "Поднять том",
+  "html": "Вы можете распахнуть книгу, чтобы одновременно изучать её и отражать атаки. Когда вы совершаете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2316\" href=\"https://pf2.ru/actions/raise a shield\">Поднятие щита</a>, вы можете поднять книгу, которую удерживаете, вместо <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/12\" href=\"https://pf2.ru/weapongroups/shield\">щита</a>. Пока вы держите книгу поднятой, вы получаете ситуативный бонус +2 к КБ и ситуативный бонус +1 к проверкам <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2367\" href=\"https://pf2.ru/actions/recall knowledge\">Вспомнить информацию</a> для опознания существ с использованием навыка, связанного с тематикой книги (Мистицизм, если вы используете свою книгу заклинаний). Если изучение книги обычно даёт бонус предмета к проверке, вы получаете и этот бонус.<br>\nЕсли у вас есть черта <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5212\" href=\"https://pf2.ru/feats/shield block\">Блок щитом</a>, вы можете использовать поднятый том для этой черты так, как если бы это был щит. Том имеет Твёрдость 3, ПЗ 12 и ПП 6.<br>\nКроме того, вы можете внести <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2811\" href=\"https://pf2.ru/equipment/reinforcing rune\">армированную руну</a> в свою книгу заклинаний, чтобы укрепить свои тома, используя тот же процесс, что и для переноса рун. Руна принимает форму специализированной диаграммы в вашей книге заклинаний, занимая одну страницу. Преимущества руны применяются к любому одному тому в вашем распоряжении, выбранному во время ежедневных приготовлений. Если ваша книга заклинаний покидает ваши руки, преимущество, даруемое руной, подавляется, пока вы не вернёте книгу.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9046",
-  "source": "Impossible Magic pg. 17",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/raise%20a%20tome",
+  "source": "Невозможная магия"
  },
  "feat-4580": {
   "name": "Дополнительные фокусы",
@@ -166,6 +156,10 @@
   "prereqHtml": "",
   "fields": {},
   "traits": [
+   {
+    "slug": "bard",
+    "name": "Бард"
+   },
    {
     "slug": "witch",
     "name": "Ведьма"
@@ -191,24 +185,19 @@
   "source": "Основная книга игрока"
  },
  "feat-7466": {
-  "name": "Convergent Tides",
-  "html": "<p>Your footwork is like the convergence of tides, granting your body supernatural power and fluidity. While you’re in Arcane Cascade stance, you ignore difficult terrain caused by water, such as walking along a flooded path or swimming in rough water.</p>",
-  "prereqText": "Arcane Cascade",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Actions.aspx?ID=756\">Arcane Cascade</a>",
+  "name": "Сходящиеся потоки",
+  "html": "Ваша работа ног подобна слиянию потоков, даруя вашему телу сверхъестественную силу и текучесть. Пока вы в стойке\nМистического каскада, вы игнорируете пересечённую местность, созданную водой, например, при ходьбе по затопленной тропе\nили плавании в бурной воде.",
+  "prereqText": "Мистический каскад",
+  "prereqHtml": "<i>Мистический каскад</i>",
   "fields": {},
   "traits": [
    {
-    "slug": "uncommon",
-    "name": "Uncommon"
-   },
-   {
     "slug": "water",
-    "name": "Water"
+    "name": "Вода"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7466",
-  "source": "Rival Academies pg. 84",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/convergent%20tides",
+  "source": "Академии — соперницы"
  },
  "feat-4717": {
   "name": "Улучшенный фамильяр",
@@ -219,6 +208,10 @@
    "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/207\" href=\"https://pf2.ru/archetypes/elementalist\">Элементалист</a>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/250\" href=\"https://pf2.ru/archetypes/familiar master\">Хозяин фамильяра</a>,  <i>Shadowcaster</i>"
   },
   "traits": [
+   {
+    "slug": "animist",
+    "name": "Анимист"
+   },
    {
     "slug": "witch",
     "name": "Ведьма"
@@ -240,228 +233,208 @@
   "source": "Основная книга игрока"
  },
  "feat-9047": {
-  "name": "Expansive Spellstrike",
-  "html": "<p>You can blast the energy of a spell out around the target of your attack. When you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=755\">Spellstrike</a> with a spell that has an area of a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2385\">burst</a>, <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2386\">cone</a>, or <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2388\">line</a>, the spell creates an area instead of affecting only the target. The target must be in the area, and Expansive Spellstrike has no effect if your spell was disrupted (such as if you critically fail your <a href=\"https://2e.aonprd.com/Actions.aspx?ID=1167\">Strike</a>). A burst is centered on any corner you choose of the target’s square (or the corner of any square in its space for a Large or larger creature). A cone or line emits from you and must include the target; if you’re not adjacent to the target (using a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=684\">reach</a> weapon or <a href=\"https://2e.aonprd.com/HybridStudies.aspx?ID=4\">starlit span</a>, for example), choose any square adjacent to the target as the source. The spell affects all creatures in the area as normal, but the Strike still targets only one creature.</p>",
-  "prereqText": "Spellstrike",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Actions.aspx?ID=4260\">Spellstrike</a>",
+  "name": "Расширенный зачарованный удар",
+  "html": "Вы можете направить энергию заклинания вовне, вокруг цели вашей атаки. Когда вы совершаете  <i>Зачарованный удар</i> с заклинанием, имеющим область в виде <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2385\" href=\"https://pf2.ru/rules/burst?rule=2385\">взрыва</a>, <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2386\" href=\"https://pf2.ru/rules/cone?rule=2386\">конуса</a> или <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2388\" href=\"https://pf2.ru/rules/line?rule=2388\">линии</a>, это заклинание создаёт область вместо того, чтобы воздействовать только на цель. Цель должна находиться в этой области, а Расширенный зачарованный удар не срабатывает, если ваше заклинание было нарушено (например, при критическом провале вашего <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удара</a>). Взрыв центрируется на любом углу клетки цели по вашему выбору (или на углу любой клетки в её пространстве для существ Крупного размера или больше). Конус или линия исходят от вас и должны включать цель; если вы не находитесь смежно с целью (например, используя оружие с <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/684\" href=\"https://pf2.ru/traits/reach\">длинным</a> или  <i>Звёздный диапазон</i>), выберите любую клетку, смежную с целью, в качестве источника. Заклинание воздействует на всех существ в области как обычно, но Удар по-прежнему нацелен только на одно существо.",
+  "prereqText": "Зачарованный удар",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4260\" href=\"https://pf2.ru/actions/spellstrike\">Зачарованный удар</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9047",
-  "source": "Impossible Magic pg. 17",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/expansive%20spellstrike",
+  "source": "Невозможная магия"
  },
  "feat-9048": {
-  "name": "Force Fang",
-  "html": "<p>You can turn your attack into an unerring blur of force. You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2878\"><i>force fang</i></a> conflux spell.</p>",
+  "name": "Силовой клык",
+  "html": "Вы можете превратить свою атаку в неотвратимый размытый сгусток силы. Вы изучаете заклинание слияния <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2878\" href=\"https://pf2.ru/spells/force fang\">силовой клык</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9048",
-  "source": "Impossible Magic pg. 18",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/force%20fang",
+  "source": "Невозможная магия"
  },
  "feat-9049": {
-  "name": "Spell Parry",
-  "html": "<p>You infuse magical power into your body or armaments to parry both physical and magical assaults. You raise your guard, gaining a +1 circumstance bonus to AC and to saving throws against spells that target you until the start of your next turn, as long as you continue to meet the requirements.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=9085\">Preternatural Parry</a></p>",
+  "name": "Парирование заклинаний",
+  "html": "Вы вливаете магическую силу в своё тело или оружие, чтобы отражать как физические, так и магические атаки. Вы улучшаете свою защиту, получая ситуативный бонус +1 к КБ и к испытаниям против заклинаний, нацеленных на вас, до начала вашего следующего хода, при условии, что вы продолжаете соответствовать требованиям.",
   "prereqText": "",
   "prereqHtml": "",
-  "fields": {
-   "Requirements": "You have one or more hands free."
-  },
+  "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9049",
-  "source": "Impossible Magic pg. 18",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/spell%20parry",
+  "source": "Невозможная магия"
  },
  "feat-9050": {
-  "name": "Spirit Sheath",
-  "html": "<p>You’ve magically constructed an extradimensional sheath for your weapon that you access through your clothing, typically through a pocket, sleeve, or seam. This sheath is hard to notice, granting a +2 circumstance bonus to your <a href=\"https://2e.aonprd.com/Skills.aspx?ID=48\">Stealth</a> checks to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2403\">Conceal an Item</a> within it. A spirit sheath can hold up to 1 Bulk worth of weapons.</p><p>During a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=755\">Spellstrike</a>, you can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2297\">Interact</a> to draw one weapon from the sheath before you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2734\">Cast the Spell</a>. You can draw or return a weapon to a spirit sheath as an Interact action, as can anyone else holding or wearing the clothing that contains the sheath. A <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1493\"><i>dispel magic</i></a> spell or similar effect can be used against the spirit sheath to expel the weapon. The <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2250\">counteract</a> check is made against your spell DC and the counteract rank is half your level rounded up. The weapon is also expelled if you become <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=95\">unconscious</a>.</p>",
+  "name": "Призрачные ножны",
+  "html": "Вы магически создали межпространственные ножны для своего оружия, к которым получаете доступ через одежду — обычно через карман, рукав или шов. Эти ножны трудно заметить, что даёт вам ситуативный бонус +2 к проверкам Скрытности для действия <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2403\" href=\"https://pf2.ru/actions/conceal an object\">Спрятать объект</a> внутри них. Духовные ножны могут вмещать оружие общим весом до 1.<br>\nВо время  <i>Зачарованного удара</i> вы можете совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2297\" href=\"https://pf2.ru/actions/interact\">Взаимодействие</a>, чтобы извлечь одно оружие из ножен перед <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">Сотворением заклинания</a>. Вы можете извлечь или вернуть оружие в духовные ножны действием Взаимодействие, как и любой другой персонаж, держащий или носящий одежду, содержащую эти ножны. Заклинание <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1493\" href=\"https://pf2.ru/spells/dispel magic\">рассеивание магии</a> или аналогичный эффект может быть использован против духовных ножен, чтобы изгнать оружие. Проверка нейтрализации совершается против вашей СЛ заклинаний, а круг нейтрализации равен половине вашего уровня, округлённой вверх. Оружие также изгоняется, если вы теряете <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/95\" href=\"https://pf2.ru/conditions/unconscious\">сознание</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "arcane",
-    "name": "Arcane"
+    "slug": "extradimensional",
+    "name": "Межпространственный"
    },
    {
-    "slug": "extradimensional",
-    "name": "Extradimensional"
+    "slug": "arcane",
+    "name": "Мистический"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9050",
-  "source": "Impossible Magic pg. 18",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/spirit%20sheath",
+  "source": "Невозможная магия"
  },
  "feat-9051": {
-  "name": "Burning Cascade",
-  "html": "<p>Energy flares out around you when you drop into your signature stance. When you use <a href=\"https://2e.aonprd.com/Actions.aspx?ID=756\">Arcane Cascade</a>, each enemy in a 5-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2387\">emanation</a> takes damage equal to the extra damage from Arcane Cascade. This damage is the same type as that of Arcane Cascade. A creature that takes this damage is temporarily immune to further uses of Burning Cascade for 1 minute.</p>",
-  "prereqText": "Arcane Cascade",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Actions.aspx?ID=4261\">Arcane Cascade</a>",
+  "name": "Пылающий каскад",
+  "html": "Энергия вспыхивает вокруг вас, как только вы входите в свою фирменную стойку. Когда вы используете  <i>Мистический каскад</i>, каждое враждебное существо в 5-футовой <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2387\" href=\"https://pf2.ru/rules/emanation?rule=2387\">эманации</a> получает урон, равный дополнительному урону от Мистического каскада. Этот урон того же типа, что и у Мистического каскада. Существо, получившее этот урон, становится временно невосприимчивым к дальнейшим применениям «Пылающего каскада» на 1 минуту.",
+  "prereqText": "Мистический каскад",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4261\" href=\"https://pf2.ru/actions/arcane cascade\">Мистический каскад</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9051",
-  "source": "Impossible Magic pg. 18",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/burning%20cascade",
+  "source": "Невозможная магия"
  },
  "feat-9052": {
-  "name": "Devastating Spellstrike",
-  "html": "<p>Your <a href=\"https://2e.aonprd.com/Actions.aspx?ID=755\">Spellstrike</a> sweeps are so wide and devastating, they smash into nearby foes. Make a Spellstrike with a spell that can deal damage. Enemies in a 5-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2387\">emanation</a> around the target (not including the target) take 2 damage of the same damage type your spell could deal. This damage increases to 3 at 9th level, 4 at 14th level, and 5 at 19th level.</p><p>If you’re in the <a href=\"https://2e.aonprd.com/Actions.aspx?ID=756\">Arcane Cascade</a> stance, the emanation’s damage gains a status bonus to damage equal to the extra damage from your Arcane Cascade.</p>",
-  "prereqText": "inexorable iron hybrid study; Spellstrike",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/HybridStudies.aspx?ID=10\">inexorable iron hybrid study</a>; <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4260\">Spellstrike</a>",
+  "name": "Опустошающий зачарованный удар",
+  "html": "Ваши размашистые  <i>Зачарованные удары</i> настолько широки и сокрушительны, что задевают ближайших врагов. Совершите Зачарованный удар с заклинанием, которое может наносить урон. Враги в <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2387\" href=\"https://pf2.ru/rules/emanation?rule=2387\">эманации</a> радиусом 5 футов вокруг цели (не включая саму цель) получают 2 урона того же типа, который может наносить ваше заклинание. Этот урон увеличивается до 3 на 9 уровне, до 4 на 14 уровне и до 5 на 19 уровне. <br>\nЕсли вы находитесь в стойке  <i>Мистический каскад</i>, урон от эманации получает бонус состояния, равный дополнительному урону от вашего Мистического каскада.",
+  "prereqText": "непоколебимое железо; Зачарованный удар",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--magushybridstudy\" data-key=\"magushybridstudy/10\" href=\"https://pf2.ru/magushybridstudies/inexorable iron\">непоколебимое железо</a>; <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4260\" href=\"https://pf2.ru/actions/spellstrike\">Зачарованный удар</a>",
   "fields": {
-   "Requirements": "Your Spellstrike is charged."
+   "Условие": "ваш Зачарованный удар заряжен"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9052",
-  "source": "Impossible Magic pg. 19",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/devastating%20spellstrike",
+  "source": "Невозможная магия"
  },
  "feat-7081": {
-  "name": "Distant Waterbird's Poise",
-  "html": "<p>You flow around your foe, using the magic of your attack to carry you away. You <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2298\">Leap</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2377\">High Jump</a>, or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2378\">Long Jump</a>, and this movement doesn’t trigger reactions from the creature you hit. If you High Jump or Long Jump, you don’t have to perform the initial Stride (nor do you fall if you don’t Stride 10 feet).</p><p>The lightness of your steps persists after the jump, granting you the ability to land on or walk on the surface of water or other liquids until the end of your next turn.</p>",
-  "prereqText": "aloof firmament hybrid study; Spellstrike",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/HybridStudies.aspx?ID=7\">aloof firmament hybrid study</a>; <a href=\"https://2e.aonprd.com/Actions.aspx?ID=755\">Spellstrike</a>",
+  "name": "Грация далёкого журавля",
+  "html": "Вы обтекаете противника, используя магию своей атаки, чтобы уйти в сторону. Вы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2298\" href=\"https://pf2.ru/actions/leap\">Прыгаете</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2377\" href=\"https://pf2.ru/actions/high jump\">Прыгаете в высоту</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2378\" href=\"https://pf2.ru/actions/long jump\">Прыгаете в длину</a>, и это движение не провоцирует ответные действия у существа, по которому вы попали. Если вы прыгаете в высоту или в длину, вам не нужно выполнять Перемещение перед прыжком (и вы не упадёте, если не Переместитесь на 10 футов). <br>\nЛёгкость ваших шагов сохраняется и после прыжка, позволяя вам приземляться или ходить по поверхности воды или других жидкостей до конца вашего следующего хода.",
+  "prereqText": "равнодушный небосвод; Зачарованный удар",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--magushybridstudy\" data-key=\"magushybridstudy/7\" href=\"https://pf2.ru/magushybridstudies/aloof firmament\">равнодушный небосвод</a>;  <i>Зачарованный удар</i>",
   "fields": {
-   "Trigger": "You hit a target with a Spellstrike."
+   "Условие": "вы попали по цели Зачарованным ударом"
   },
   "traits": [
    {
     "slug": "arcane",
-    "name": "Arcane"
+    "name": "Мистический"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7081",
-  "source": "Tian Xia Character Guide pg. 113",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/distant%20waterbird's%20poise",
+  "source": "Тянь-Ша. Руководство по персонажам"
  },
  "feat-9053": {
-  "name": "Distracting Spellstrike",
-  "html": "<p>You weave distracting magic with one hand to enhance the efficacy of your <a href=\"https://2e.aonprd.com/Actions.aspx?ID=755\">Spellstrike</a>. Make a Spellstrike and <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2390\">Feint</a> against the target of your <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strike</a>. Execute your Feint immediately before making the Strike, but after choosing your target. The Feint gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=534\">arcane</a> and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=727\">visual</a> traits, and it always has the basic effects of a Feint, rather than applying any adjustments or alternate effects from other feats or abilities.</p><p>If you're in the <a href=\"https://2e.aonprd.com/Actions.aspx?ID=756\">Arcane Cascade</a> stance, you gain a status bonus to your <a href=\"https://2e.aonprd.com/Skills.aspx?ID=38\">Deception</a> check equal to your extra damage from Arcane Cascade (typically 1, increasing to 2 if you have weapon specialization and 3 if you have greater weapon specialization).</p>",
-  "prereqText": "laughing shadow hybrid study; Spellstrike",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/HybridStudies.aspx?ID=11\">laughing shadow hybrid study</a>; <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4260\">Spellstrike</a>",
+  "name": "Хитрый зачарованный удар",
+  "html": "Вы вплетаете отвлекающую магию одной рукой, чтобы повысить эффективность вашего  <i>Зачарованного удара</i>. Совершите Зачарованный удар и <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2390\" href=\"https://pf2.ru/actions/feint\">Отвлекающий манёвр</a> против цели вашего <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удара</a>. Вы выполняете Отвлекающий манёвр непосредственно перед Ударом, но после выбора цели. Отвлекающий манёвр получает дескрипторы <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/534\" href=\"https://pf2.ru/traits/arcane\">«мистический»</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/727\" href=\"https://pf2.ru/traits/visual\">«зрение»</a> и всегда имеет базовые эффекты Отвлекающего манёвра, без учёта каких-либо изменений или альтернативных эффектов от других черт или способностей.<br>\nЕсли вы находитесь в стойке  <i>Мистический каскад</i>, вы получаете бонус состояния к проверке Обмана, равный вашему дополнительному урону от Мистического каскада (обычно 1, увеличивается до 2, если у вас есть привычное оружие, и до 3, если у вас есть улучшенное привычное оружие).",
+  "prereqText": "смеющаяся тень; Зачарованный удар",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--magushybridstudy\" data-key=\"magushybridstudy/11\" href=\"https://pf2.ru/magushybridstudies/laughing shadow\">смеющаяся тень</a>; <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4260\" href=\"https://pf2.ru/actions/spellstrike\">Зачарованный удар</a>",
   "fields": {
-   "Requirements": "You have a hand free, and your Spellstrike is charged."
+   "Требования": "<a class=\"item-link quicklink item-link--magushybridstudy\" data-key=\"magushybridstudy/11\" href=\"https://pf2.ru/magushybridstudies/laughing shadow\">Смеющаяся тень</a>; <span class=\"rhombus-wrap\">",
+   "Условие": "у вас есть свободная рука, и ваш Зачарованный удар заряжен"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9053",
-  "source": "Impossible Magic pg. 19",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/distracting%20spellstrike",
+  "source": "Невозможная магия"
  },
  "feat-9054": {
-  "name": "Emergency Targe",
-  "html": "<p>You immediately <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2316\">Raise a Shield</a> or cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1671\"><i>shield</i></a>. The circumstance bonus applies to your defenses when determining the outcome of the triggering attack or spell.</p>",
-  "prereqText": "sparkling targe hybrid study",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/HybridStudies.aspx?ID=12\">sparkling targe hybrid study</a>",
+  "name": "Экстренный щит",
+  "html": "Вы немедленно совершаете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2316\" href=\"https://pf2.ru/actions/raise a shield\">Поднятие щита</a> или Сотворяете заклинание <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1671\" href=\"https://pf2.ru/spells/shield\">щит</a>. Ситуативный бонус применяется к вашей защите при определении результата спровоцировавшей атаки или заклинания.",
+  "prereqText": "сверкающий щит",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--magushybridstudy\" data-key=\"magushybridstudy/12\" href=\"https://pf2.ru/magushybridstudies/sparkling targe\">сверкающий щит</a>",
   "fields": {
-   "Requirements": "You are wielding a <a href=\"https://2e.aonprd.com/Implements.aspx?ID=11\">shield</a> or have the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1671\"><i>shield</i></a> spell prepared.",
-   "Trigger": "An enemy you’re aware of hits you with a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=1167\">Strike</a> or a spell attack, or you fail a save against an enemy’s spell."
+   "Условие": "враг, о котором вы осведомлены, попадает по вам <span class=\"rhombus-wrap\">",
+   "Требования": "вы удерживаете <a class=\"item-link quicklink item-link--thaumaturgeimplement\" data-key=\"thaumaturgeimplement/11\" href=\"https://pf2.ru/thaumaturgeimplements/shield\">щит</a> или подготовили заклинание <span class=\"rhombus-wrap\">"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9054",
-  "source": "Impossible Magic pg. 19",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/emergency%20targe",
+  "source": "Невозможная магия"
  },
  "feat-9055": {
-  "name": "Exploding Bullet",
-  "html": "<p>You load your gun with a bullet forged of magic instead of matter, barely contained in an arcane shell. <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2297\">Interact</a> to <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2196\">reload</a> your firearm, creating an arcane round made from your choice of <a href=\"https://2e.aonprd.com/Traits.aspx?ID=604\">fire</a> or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=697\">sonic</a> energy. When you shoot this round, the Strike gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=534\">arcane</a> trait and the corresponding energy trait. The firearm gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=848\">scatter 5 feet</a> trait, or gains a +1 status bonus to its splash damage if it already has the scatter trait. The scatter trait’s splash damage uses the energy type you chose. The bullet disappears if not fired by the end of your next turn.</p><p>If your firearm takes more than 1 action to reload, you need to use Exploding Bullet for all the actions needed to reload it to get the benefits.</p><p><b>Special</b> When you use volatile spark’s Reloading Cascade action, you can use Exploding Bullet instead of an Interact action to reload a firearm.</p>",
-  "prereqText": "volatile spark hybrid study",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/HybridStudies.aspx?ID=16\">volatile spark hybrid study</a>",
+  "name": "Взрывающаяся пуля",
+  "html": "Вы заряжаете своё ружьё пулей, выкованной из магии, а не из материи, едва удерживаемой в мистической оболочке. Вы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2297\" href=\"https://pf2.ru/actions/interact\">Взаимодействуйте</a>, чтобы <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2196\" href=\"https://pf2.ru/rules/reload?rule=2196\">перезарядить</a> своё огнестрельное оружие, создавая мистический патрон из выбранной вами энергии <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/604\" href=\"https://pf2.ru/traits/fire\">огня</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/697\" href=\"https://pf2.ru/traits/sonic\">звука</a>. Когда вы стреляете этим патроном, Удар получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/534\" href=\"https://pf2.ru/traits/arcane\">мистический</a> и соответствующий дескриптор энергии. Огнестрельное оружие получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/848\" href=\"https://pf2.ru/traits/scatter\">разброс 5 футов</a> или получает бонус состояния +1 к урону брызгами, если оно уже имеет дескриптор разброс. Урон брызгами от дескриптора разброс использует выбранный вами тип энергии. Пуля исчезает, если не выстрелить ею до конца вашего следующего хода.<br>\nЕсли ваше огнестрельное оружие требует более 1 действия для перезарядки, вам нужно использовать «Взрывную пулю» для всех действий, необходимых для его перезарядки, чтобы получить преимущества.<br>\n<b>Примечание:</b> когда вы используете действие «Перезарядный каскад» летучей искры, вы можете использовать «Взрывную пулю» вместо действия <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2297\" href=\"https://pf2.ru/actions/interact\">Взаимодействие</a>, чтобы перезарядить огнестрельное оружие.",
+  "prereqText": "летучая искра",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--magushybridstudy\" data-key=\"magushybridstudy/16\" href=\"https://pf2.ru/magushybridstudies/volatile spark\">летучая искра</a>",
   "fields": {
-   "Requirements": "You’re wielding an unloaded <a href=\"https://2e.aonprd.com/WeaponGroups.aspx?ID=16\">firearm</a>."
+   "Требования": "вы используете незаряженное <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/16\" href=\"https://pf2.ru/weapongroups/firearm\">огнестрельное оружие</a>"
   },
   "traits": [
    {
     "slug": "arcane",
-    "name": "Arcane"
+    "name": "Мистический"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9055",
-  "source": "Impossible Magic pg. 19",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/exploding%20bullet",
+  "source": "Невозможная магия"
  },
  "feat-7082": {
-  "name": "Heaven-Earth Encompassing Sleeves",
-  "html": "<p>Your magic extends to your garments. During your daily preparations, you can weave magic into a single suit of fine or high-fashioned fine clothing with long sleeves or a train, such as a robe or cloak. This clothing becomes a set of <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3110\">sleeves of storage</a>, allowing you to store items in either the sleeves or the train (you choose which during your daily preparations). This treatment also makes the clothing more durable; its <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2183\">Hardness</a> increases by an amount equal to your level, and its Hit Points increase by an amount equal to twice your level.</p><p>These benefits end if you prepare a new set of clothing, if someone else attempts to wear the clothing, or if you lose ownership of the clothing. When it ends, all items stored within the clothes fall into the nearest available space.</p><p>At 9th level, the clothing becomes greater sleeves of storage instead.</p>",
-  "prereqText": "unfurling brocade hybrid study",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/HybridStudies.aspx?ID=8\">unfurling brocade hybrid study</a>",
+  "name": "Рукава, охватывающие небо и землю",
+  "html": "Магия распространяется на вашу одежду. Во время ежедневной подготовки вы можете вплести магию в один комплект парадной или модной одежды с длинными рукавами или парчой, такую как мантия или плащ. Эта одежда становится набором <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/3110\" href=\"https://pf2.ru/equipment/sleeves of storage\">вместительных рукавов</a>, позволяя вам хранить предметы либо в рукавах, либо в парче (вы выбираете, где именно могут храниться предметы во время ежедневной подготовки). Это воздействие также делает одежду более прочной: её <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2183\" href=\"https://pf2.ru/rules/hardness?rule=2183\">Твёрдость</a> увеличивается на значение, равное вашему уровню, а ПЗ увеличиваются на значение, равное удвоенному значению вашего уровня.<br>\nЭти преимущества прекращаются, если вы подготавливаете новый комплект одежды, если кто-то другой пытается надеть эту одежду или если эта одежда больше не в вашем распоряжении. При прекращении действия преимуществ все предметы, хранящиеся в одежде, выпадают в ближайшее доступное пространство.<br>\nНа 9 уровне одежда становится улучшенными вместительными рукавами.",
+  "prereqText": "развевающаяся парча",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--magushybridstudy\" data-key=\"magushybridstudy/8\" href=\"https://pf2.ru/magushybridstudies/unfurling brocade\">развевающаяся парча</a>",
   "fields": {},
   "traits": [
    {
-    "slug": "arcane",
-    "name": "Arcane"
+    "slug": "extradimensional",
+    "name": "Межпространственный"
    },
    {
-    "slug": "extradimensional",
-    "name": "Extradimensional"
+    "slug": "arcane",
+    "name": "Мистический"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7082",
-  "source": "Tian Xia Character Guide pg. 113",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/heaven-earth%20encompassing%20sleeves",
+  "source": "Тянь-Ша. Руководство по персонажам"
  },
  "feat-9056": {
-  "name": "Recharging Flurry",
-  "html": "<p>The clash of steel fuels your magic, preparing you to unleash another magic-infused assault. Make one <a href=\"https://2e.aonprd.com/Actions.aspx?ID=1167\">Strike</a> with each of your weapons, then recharge your <a href=\"https://2e.aonprd.com/Actions.aspx?ID=755\">Spellstrike</a> (regardless of whether the Strikes hit). Your multiple attack penalty increases after each Strike as normal. If the second Strike targets a creature you haven’t attacked yet this turn, its multiple attack penalty is –4 if it’s your second attack this turn (–3 if you’re using an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=526\">agile</a> weapon) or –8 if it’s your third or further Strike (–6 with an agile weapon).</p>",
-  "prereqText": "twofold tine hybrid study",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/HybridStudies.aspx?ID=15\">twofold tine hybrid study</a>",
+  "name": "Перезаряжающий шквал",
+  "html": "Лязг стали питает вашу магию, готовя вас к новой атаке, насыщенной магией. Совершите по одному <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удару</a> каждым из своих оружий, затем перезарядите свой  <i>Зачарованный удар</i> (независимо от того, попали ли Удары). Ваш штраф за последовательные атаки увеличивается после каждого Удара как обычно. Если второй Удар нацелен на существо, по которому вы ещё не атаковали в этом ходу, его штраф за последовательные атаки составляет –4, если это ваша вторая атака в этом ходу (–3, если вы используете <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/526\" href=\"https://pf2.ru/traits/agile\">быстрое</a> оружие), или –8, если это ваша третья или последующая атака (–6 с быстрым оружием).",
+  "prereqText": "двойное лезвие",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--magushybridstudy\" data-key=\"magushybridstudy/15\" href=\"https://pf2.ru/magushybridstudies/twofold tine\">двойное лезвие</a>",
   "fields": {
-   "Requirements": "You’re wielding two melee weapons, each in a different hand."
+   "Требования": "вы используете два оружия ближнего боя, каждое в разных руках"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9056",
-  "source": "Impossible Magic pg. 19",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/recharging%20flurry",
+  "source": "Невозможная магия"
  },
  "feat-9057": {
-  "name": "Running Recharge",
-  "html": "<p>Preparing in every way for your next assault, you both relocate yourself and ready your <a href=\"https://2e.aonprd.com/Actions.aspx?ID=755\">Spellstrike</a>. You recharge your Spellstrike and either <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2305\">Stride</a> up to half your Speed or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2304\">Step</a>.</p>",
+  "name": "Перезарядка на бегу",
+  "html": "Готовясь к следующей атаке всеми возможными способами, вы и перемещаетесь, и подготавливаете свой  <i>Зачарованный удар</i>. Вы перезаряжаете Зачарованный удар и либо <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2305\" href=\"https://pf2.ru/actions/stride\">Перемещаетесь</a> на расстояние вплоть до половины вашей скорости, либо <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2304\" href=\"https://pf2.ru/actions/step\">Шагаете</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9057",
-  "source": "Impossible Magic pg. 19",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/running%20recharge",
+  "source": "Невозможная магия"
  },
  "feat-7467": {
-  "name": "Shattering Spellstrike",
-  "html": "<p>You intentionally channel a rampaging cascade of magic through your weapon, breaking it to deal more damage. Make a Spellstrike against a target with your improvised weapon. If the attack hits, it deals an additional 2d6 force damage as your improvised weapon breaks. If the spell used with the Spellstrike wasn’t a cantrip or focus spell, increase this additional damage by the spell’s rank.</p><p>If the item has a Hardness greater than your level, or if it’s an artifact, cursed item, or other item that’s difficult to break or destroy, it doesn’t break and you don’t deal additional damage.</p>",
-  "prereqText": "Resurgent Maelstrom Hybrid Study, Spellstrike",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/HybridStudies.aspx?ID=9\">Resurgent Maelstrom Hybrid Study</a>, Spellstrike",
+  "name": "Сокрушительный зачарованный удар",
+  "html": "Вы намеренно направляете бушующий каскад магии через ваше оружие, ломая его, чтобы нанести больше урона. Совершите\nЗачарованный удар против цели вашим импровизированным оружием. Если атака попадает, она наносит дополнительные 2d6 урона\nсилой, так как ваше импровизированное оружие ломается. Если заклинание, использованное для Зачарованного удара, не было\nфокусом или фокальным заклинанием, увеличьте этот дополнительный урон на значение, равное кругу заклинания.<br>\nЕсли\nпредмет имеет Твёрдость выше вашего уровня, или если это артефакт, проклятый предмет или другой предмет, который трудно\nсломать или уничтожить, он не ломается, и вы не наносите дополнительный урон.",
+  "prereqText": "возрождающийся Мальстрём, Зачарованный удар",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--magushybridstudy\" data-key=\"magushybridstudy/9\" href=\"https://pf2.ru/magushybridstudies/resurgent maelstrom\">возрождающийся Мальстрём</a>, Зачарованный удар",
   "fields": {
-   "Requirements": "You’re in Arcane Cascade stance and wielding an improvised weapon."
+   "Требования": "вы в стойке Мистического каскада и держите импровизированное оружие"
   },
   "traits": [
    {
-    "slug": "uncommon",
-    "name": "Uncommon"
-   },
-   {
     "slug": "force",
-    "name": "Force"
+    "name": "Сила"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7467",
-  "source": "Rival Academies pg. 83",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/shattering%20spellstrike",
+  "source": "Академии — соперницы"
  },
  "feat-9058": {
-  "name": "Starlit Eyes",
-  "html": "<p>Starlight shines in your sight, enhancing your perception and range. When you make a ranged <a href=\"https://2e.aonprd.com/Actions.aspx?ID=1167\">Strike</a>, you lower the DC of your <a href=\"https://2e.aonprd.com/Rules.aspx?ID=333\">flat check</a> to target a creature that’s <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=62\">concealed</a> or <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=79\">hidden</a> from you. The DC is reduced to 4 instead of 5 against a concealed creature and to 10 instead of 11 against a hidden one. If you’re in <a href=\"https://2e.aonprd.com/Actions.aspx?ID=756\">Arcane Cascade</a> stance, you instead reduce the DC to 3 against a concealed creature or 9 against a hidden one.</p><p>In addition, when you cast shooting star and target a hidden creature, you don’t have to attempt the flat check for targeting a hidden creature with a ranged Strike.</p>",
-  "prereqText": "starlit span hybrid study",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/HybridStudies.aspx?ID=13\">starlit span hybrid study</a>",
+  "name": "Звёздные глаза",
+  "html": "Звёздный свет сияет в ваших глазах, улучшая ваше внимание и остроту зрения. Когда вы совершаете дистанционный <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a>, вы снижаете СЛ вашей чистой проверки для попадания по существу, которое имеет для вас состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/62\" href=\"https://pf2.ru/conditions/concealed\">плохая видимость</a> или <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/79\" href=\"https://pf2.ru/conditions/hidden\">спрятанность</a>. СЛ снижается до 4 вместо 5 против существа с плохой видимостью и до 10 вместо 11 против спрятанного существа. Если вы находитесь в стойке  <i>Мистический каскад</i>, вы вместо этого снижаете СЛ до 3 против существа с плохой видимостью или до 9 против спрятанного существа. <br>\nКроме того, когда вы Сотворяете заклинание <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2883\" href=\"https://pf2.ru/spells/shooting star\">падающая звезда</a> и нацеливаетесь на спрятанное существо, вам не нужно совершать чистую проверку для нацеливания на спрятанное существо дистанционным Ударом.",
+  "prereqText": "звёздный диапазон",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--magushybridstudy\" data-key=\"magushybridstudy/13\" href=\"https://pf2.ru/magushybridstudies/starlit span\">звёздный диапазон</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9058",
-  "source": "Impossible Magic pg. 19",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/starlit%20eyes",
+  "source": "Невозможная магия"
  },
  "feat-2857": {
   "name": "Steady Spellcasting (Magus)",
@@ -475,48 +448,44 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-9059": {
-  "name": "Striker's Scroll",
-  "html": "<p>You can attach a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=688\">scroll</a> to your weapon or <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3086\"><i>handwraps of mighty blows</i></a> to blend its spell into an attack, carefully folding it around a part of the weapon or sealing it to the weapon’s surface. Attaching a scroll requires using the <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2632\">Affix a Talisman</a> action. You can have only one scroll affixed to a weapon at a time, and you can’t have both a talisman and scroll attached.</p><p>You can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2734\">Cast the Spell</a> from the scroll as part of a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=755\">Spellstrike</a>, provided the spell is one you could normally use with Spellstrike. You can’t Cast the Spell in any other way while it’s affixed, though you can use Affix a Talisman again to remove the scroll and use it as a normal—if a bit crumpled—scroll.</p>",
-  "prereqText": "Spellstrike",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Actions.aspx?ID=4260\">Spellstrike</a>",
+  "name": "Удар свитком",
+  "html": "Вы можете прикрепить <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/688\" href=\"https://pf2.ru/traits/scroll\">свиток</a> к своему оружию или <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/3086\" href=\"https://pf2.ru/equipment/handwraps of mighty blows\">повязкам могучих ударов</a>, чтобы вплести его заклинание в атаку, аккуратно обернув его вокруг части оружия или закрепив на его поверхности. Закрепление свитка требует использования действия <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2632\" href=\"https://pf2.ru/actions/affix a talisman\">Закрепление талисмана</a>. Одновременно на оружии может быть закреплён только один свиток, и вы не можете иметь одновременно закреплёнными талисман и свиток. <br>\nВы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">Сотворить заклинание</a> из свитка как часть  <i>Зачарованного удара</i>, при условии, что это заклинание можно использовать с Зачарованным ударом. Вы не можете Сотворить заклинание из закреплённого свитка каким-либо иным образом, однако вы можете снова использовать Закрепление талисмана, чтобы снять свиток и использовать его как обычный — пусть и немного помятый — свиток.",
+  "prereqText": "Зачарованный удар",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4260\" href=\"https://pf2.ru/actions/spellstrike\">Зачарованный удар</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9059",
-  "source": "Impossible Magic pg. 20",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/striker's%20scroll",
+  "source": "Невозможная магия"
  },
  "feat-9060": {
-  "name": "Student of the Staff",
-  "html": "<p>You’ve studied the <a href=\"https://2e.aonprd.com/Weapons.aspx?ID=367\">staff</a> extensively to learn the hidden capabilities of your chosen weapon. When you critically succeed at an attack roll using a staff, you can apply the <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2203\">critical specialization</a> effect of the <a href=\"https://2e.aonprd.com/Weapons.aspx?ID=357\">club</a> group. (If you use the critical specialization on a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=755\">Spellstrike</a>, the spell still affects the target even if you pushed the target out of reach.)</p><p>While you’re in <a href=\"https://2e.aonprd.com/Actions.aspx?ID=756\">Arcane Cascade</a> stance, your staff gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=570\">deadly d6</a> trait, with the damage from the deadly die being the same damage type as the extra damage from Arcane Cascade.</p><p>In addition, you can place <a href=\"https://2e.aonprd.com/Rules.aspx?ID=3168\">property runes</a> into a magic staff you prepare, even though a magic staff can’t typically hold property runes. You must first inscribe the property runes into your spellbook, using the same process as <a href=\"https://2e.aonprd.com/Rules.aspx?ID=3166\">transferring a rune</a>. The rune takes the form of a specialized diagram in your <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2753\">spellbook</a>, occupying one page. You can’t inscribe runes that can’t be placed on a non-magical staff, nor can you inscribe the <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2846\"><i>shifting</i></a> rune. When you prepare a staff, you can impart any number of property runes from your spellbook into the staff, up to the limit imposed by the staff’s <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2830\"><i>weapon potency</i></a> rune.</p>",
-  "prereqText": "twisting tree hybrid study",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/HybridStudies.aspx?ID=14\">twisting tree hybrid study</a>",
+  "name": "Ученик посоха",
+  "html": "Вы досконально изучили <a class=\"item-link quicklink link--popup item-link--weapon\" data-key=\"weapon/367\" href=\"https://pf2.ru/weapons/staff\">посох</a>, чтобы раскрыть скрытые возможности выбранного вами оружия. Когда вы критически успешно попадаете атакой, используя посох, вы можете применить <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2203\" href=\"https://pf2.ru/rules/critical specialization?rule=2203\">критические эффекты</a> для группы оружия <a class=\"item-link quicklink link--popup item-link--weapon\" data-key=\"weapon/357\" href=\"https://pf2.ru/weapons/club\">дубинка</a>. (Если вы используете критическую специализацию в составе  <i>Зачарованного удара</i>, заклинание всё равно воздействует на цель, даже если вы вытолкнули цель за пределы досягаемости.)<br>\nПока вы находитесь в стойке  <i>Мистического каскада</i>, ваш посох получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/570\" href=\"https://pf2.ru/traits/deadly\">смертоносный d6</a>, причём урон от смертоносного куба относится к тому же типу, что и дополнительный урон от Мистического каскада.<br>\nКроме того, вы можете наносить атрибутивные руны на магический посох, который вы подготавливаете, даже несмотря на то, что на магический посох обычно нельзя наносить руны свойств. Вы должны сначала нанести руны свойств в свою книгу заклинаний, используя тот же процесс, что и для переноса рун. Руна принимает форму специализированной диаграммы в вашей <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2753\" href=\"https://pf2.ru/equipment/spellbook (blank)\">книге заклинаний</a>, занимая одну страницу. Вы не можете наносить руны, которые нельзя разместить на немагическом посохе, а также вы не можете нанести руну <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2846\" href=\"https://pf2.ru/equipment/shifting\">изменчивая</a>. Когда вы подготавливаете посох, вы можете перенести на него любое количество рун свойств из вашей книги заклинаний, но не больше лимита, накладываемого руной <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2830\" href=\"https://pf2.ru/equipment/weapon potency\">усиления оружия</a> на посохе.",
+  "prereqText": "извивающееся дерево",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--magushybridstudy\" data-key=\"magushybridstudy/14\" href=\"https://pf2.ru/magushybridstudies/twisting tree\">извивающееся дерево</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9060",
-  "source": "Impossible Magic pg. 20",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/student%20of%20the%20staff",
+  "source": "Невозможная магия"
  },
  "feat-9061": {
-  "name": "Conjurer's Countermeasure",
-  "html": "<p>You can make yourself resistant to damaging spells. You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2876\"><i>conjurer’s countermeasure</i></a> conflux spell.</p>",
-  "prereqText": "focus pool",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Rules.aspx?ID=2228\">focus pool</a>",
+  "name": "Контрмера призывателя",
+  "html": "Вы можете сделать себя устойчивым к повреждающим заклинаниям. Вы изучаете заклинание слияния <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2876\" href=\"https://pf2.ru/spells/conjurer's countermeasure\">контрмера заклинателя</a>.",
+  "prereqText": "фокальные заклинания",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2228\" href=\"https://pf2.ru/rules/focus spells?rule=2228\">фокальные заклинания</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9061",
-  "source": "Impossible Magic pg. 21",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/conjurer's%20countermeasure",
+  "source": "Невозможная магия"
  },
  "feat-9062": {
-  "name": "Knowledge is Power (Magus)",
-  "html": "<p>When you critically succeed at a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2367\">Recall Knowledge</a> check about a creature, you can invoke your knowledge to make the creature take a –1 circumstance penalty to either AC and saves against the next attack you make against it, or the next spell you cast that it needs to defend against. The creature takes the same penalty to its attack or DC the next time it attacks against you or causes you to attempt a save against one of its effects.</p><p>If you share this information with your allies, they gain the benefits as well. If not used, the bonuses end after 1 minute.</p>",
+  "name": "Знание — сила",
+  "html": "Когда вы критически преуспеваете в проверке действия <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2367\" href=\"https://pf2.ru/actions/recall knowledge\">Вспомнить информацию</a> о существе, вы можете использовать свои знания, чтобы существо получило ситуативный штраф –1 либо к КБ и испытаниям против вашей следующей атаки по нему, либо к следующему заклинанию, которое вы Сотворяете и от которого оно должно защищаться. Существо получает тот же штраф к своей атаке или СЛ, когда в следующий раз атакует вас или вынуждает вас пройти испытание против одного из его эффектов.<br>\nЕсли вы делитесь этой информацией с союзниками, они также получают эти преимущества. Если не использовать их, бонусы заканчиваются через 1 минуту.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9062",
-  "source": "Impossible Magic pg. 21",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/knowledge%20is%20power%20(magus)",
+  "source": "Невозможная магия"
  },
  "feat-5832": {
   "name": "Внеочередная атака",
@@ -528,6 +497,10 @@
    "Условие": "существо в вашей зоне досягаемости использует действие с дескриптором <span class=\"rhombus-wrap\">"
   },
   "traits": [
+   {
+    "slug": "barbarian",
+    "name": "Варвар"
+   },
    {
     "slug": "guardian",
     "name": "Защитник"
@@ -553,404 +526,366 @@
   "source": "Основная книга игрока 2"
  },
  "feat-9063": {
-  "name": "Shielded Tome",
-  "html": "<p>You can magically fuse a <a href=\"https://2e.aonprd.com/WeaponGroups.aspx?ID=12\">shield</a> into your favorite book during your daily preparations or as a 10-minute activity with the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=645\">manipulate</a> trait. The shield appears in the book as an elaborate bookmark. The fusion lasts until you fuse a shield into a new book or the book is out of your possession for 24 hours. While the two are fused, the book shares the Hardness, Hit Points, and Broken Threshold of the shield. The fused item has the shield’s activations and benefits (such as a <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2826\"><i>spellguard shield</i></a>’s bonus to saving throws against magic), and it can still be consulted as normal for purposes like <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2367\">Recall Knowledge</a> and the benefits of <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2848\">Raise a Tome</a>. If the shield or your spellbook is etched with a <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2811\"><i>reinforcing rune</i></a>, the fused item gains the rune while they’re fused; if both have the rune, the highest-level rune applies.</p>",
-  "prereqText": "Raise a Tome",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=9046\">Raise a Tome</a>",
+  "name": "Защитный том",
+  "html": "Вы можете магически слить <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/12\" href=\"https://pf2.ru/weapongroups/shield\">щит</a> со своей любимой книгой во время ежедневных приготовлений или как занятие на 10 минут с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/645\" href=\"https://pf2.ru/traits/manipulate\">манипуляция</a>. Щит проявляется в книге как замысловатая закладка. Слияние длится, пока вы не сольёте щит с новой книгой или пока книга не будет вне вашего владения в течение 24 часов. Пока они слиты, книга разделяет твёрдость, ПЗ и предел прочности щита. Слитый предмет получает активации и преимущества щита (например, <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2826\" href=\"https://pf2.ru/equipment/spellguard shield\">щита обороны от магии</a> бонус к испытаниям против магии), и к нему всё ещё можно обращаться как обычно для таких целей, как <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2367\" href=\"https://pf2.ru/actions/recall knowledge\">Вспомнить информацию</a> и преимущества <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/9046\" href=\"https://pf2.ru/feats/raise a tome\">Поднять том</a>. Если щит или ваша книга заклинаний вырезана с <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2811\" href=\"https://pf2.ru/equipment/reinforcing rune\">армированной руной</a>, слитый предмет получает эту руну, пока они слиты; если оба имеют руну, применяется руна наивысшего уровня.",
+  "prereqText": "Поднять том",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/9046\" href=\"https://pf2.ru/feats/raise a tome\">Поднять том</a>",
   "fields": {},
   "traits": [
    {
     "slug": "arcane",
-    "name": "Arcane"
+    "name": "Мистический"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9063",
-  "source": "Impossible Magic pg. 21",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/shielded%20tome",
+  "source": "Невозможная магия"
  },
  "feat-9064": {
-  "name": "Spell Crash",
-  "html": "<p>Instead of blending a spell into an attack, you can funnel the spell’s magic into a pure blast that expands out from you. You smash your weapon or fist into the ground and expend a spell prepared in one of your spell slots. The magic of the spell explodes out in your choice of a 20-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2387\">emanation</a>, 30-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2386\">cone</a>, or 60-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2388\">line</a>. Each creature in the area takes 1d10 force damage per spell rank of the expended spell, with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2297\">basic</a> Reflex save against your spell DC. If your weapon has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=694\">shove</a> trait, you push any creature that fails its save 10 feet; if your weapon has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=716\">trip</a> trait, any creature that fails its save falls prone. Your <a href=\"https://2e.aonprd.com/Actions.aspx?ID=755\">Spellstrike</a> is no longer charged.</p><p>If the spell you expended could deal a type of damage other than force, you can change the explosion’s damage to that type and replace Spell Crash’s force trait with the corresponding trait.</p>",
-  "prereqText": "Your Spellstrike is charged, and you have at least one spell prepared in a spell slot.",
-  "prereqHtml": "Your <a href=\"https://2e.aonprd.com/Actions.aspx?ID=755\">Spellstrike</a> is charged, and you have at least one spell prepared in a spell slot.",
+  "name": "Обрушение заклинания",
+  "html": "Вместо того чтобы вплетать заклинание в атаку, вы можете направить магию заклинания в чистый взрыв, который распространяется от вас. Вы обрушиваете своё оружие или кулак в землю и истрачиваете заклинание, подготовленное в одной из ваших ячеек заклинаний. Магия заклинания взрывается на ваш выбор в виде 20-футовой <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2387\" href=\"https://pf2.ru/rules/emanation?rule=2387\">эманации</a>, 30-футового <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2386\" href=\"https://pf2.ru/rules/cone?rule=2386\">конуса</a> или 60-футовой <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2388\" href=\"https://pf2.ru/rules/line?rule=2388\">линии</a>. Каждое существо в области получает 1d10 урона силой за круг истраченного заклинания с <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2297\" href=\"https://pf2.ru/rules/basic saving throws?rule=2297\">обычным испытанием</a> Реакции против вашей СЛ заклинаний. Если ваше оружие имеет дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/694\" href=\"https://pf2.ru/traits/shove\">толкающее</a>, вы отталкиваете любое существо, провалившее испытание, на 10 футов; если ваше оружие имеет дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/716\" href=\"https://pf2.ru/traits/trip\">сбивающее</a>, любое существо, провалившее испытание, падает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/88\" href=\"https://pf2.ru/conditions/prone\">распластанным</a>. Ваш  <i>Зачарованный удар</i> больше не заряжен.<br>\nЕсли истраченное заклинание могло нанести тип урона, отличный от силового, вы можете изменить урон взрыва на этот тип и заменить дескриптор «сила» у «Обрушения заклинания» на соответствующий дескриптор.",
+  "prereqText": "Ваш Зачарованный удар заряжен, и у вас есть как минимум одно заклинание, подготовленное в ячейке заклинаний.",
+  "prereqHtml": "Ваш  <i>Зачарованный удар</i> заряжен, и у вас есть как минимум одно заклинание, подготовленное в ячейке заклинаний.",
   "fields": {},
   "traits": [
    {
     "slug": "arcane",
-    "name": "Arcane"
+    "name": "Мистический"
    },
    {
     "slug": "force",
-    "name": "Force"
+    "name": "Сила"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9064",
-  "source": "Impossible Magic pg. 21",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/spell%20crash",
+  "source": "Невозможная магия"
  },
  "feat-9065": {
-  "name": "Spell Retaliation",
-  "html": "<p>Battling other spellcasters is one of your major focuses, and harnessing magic from spells you defend against gives you everything you need to fight back. You recharge your <a href=\"https://2e.aonprd.com/Actions.aspx?ID=755\">Spellstrike</a>.</p>",
+  "name": "Магический отпор",
+  "html": "Противостояние другим заклинателям — один из ваших главных талантов, и умение черпать магию из заклинаний, от которых вы защищаетесь,, даёт вам всё необходимое для ответного удара. Вы перезаряжаете свой  <i>Зачарованный удар</i>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "Your <a href=\"https://2e.aonprd.com/Actions.aspx?ID=755\">Spellstrike</a> isn’t charged.",
-   "Trigger": "You succeed at a saving throw against an enemy’s spell, or an enemy fails a spell attack roll against you."
+   "Условие": "вы преуспеваете в испытании против заклинания врага, или враг проваливает проверку атаки заклинанием против вас",
+   "Требования": "ваш  <i>Зачарованный удар</i> не заряжен"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9065",
-  "source": "Impossible Magic pg. 21",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/spell%20retaliation",
+  "source": "Невозможная магия"
  },
  "feat-7468": {
-  "name": "Surface Tension",
-  "html": "<p>You encase the pieces of your broken weapon together with water you pull from the surrounding environment. The weapon’s broken condition is temporarily suppressed, and the weapon deals an additional amount of bludgeoning damage equal to twice the number of weapon damage dice; this damage can’t be changed to any other type. The weapon also gains the deadly d8 trait; if the weapon already had the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=570\">deadly</a> trait, the damage die increases by one step or to d8, whichever is higher. The first time you use this weapon to Spellstrike or get a critical success on an attack with it, the weapon is completely destroyed.</p><p>If the weapon has a Hardness greater than your level, or if it’s an artifact, cursed item, or other item that’s difficult to break or destroy, it is not destroyed, and this ability only lasts until the end of your turn.</p>",
-  "prereqText": "Resurgent Maelstrom Hybrid Study",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/HybridStudies.aspx?ID=9\">Resurgent Maelstrom Hybrid Study</a>",
+  "name": "Поверхностное натяжение",
+  "html": "Вы скрепляете куски вашего сломанного оружия водой, которую вытягиваете из окружающей среды. Состояние сломанности\nоружия временно подавляется, и оружие наносит дополнительное количество дробящего урона, равное удвоенному количеству\nкостей урона оружия; этот урон не может быть изменён на другой тип. Оружие также получает дескриптор «смертоносное d8»;\nесли оружие уже имело дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/570\" href=\"https://pf2.ru/traits/deadly\">смертоносное</a>, кость урона увеличивается на одну ступень или до d8, в\nзависимости от того, что выше. Когда вы впервые используете это оружие для Зачарованного удара или получаете критический\nуспех при атаке им, оружие полностью уничтожается.<br>\nЕсли оружие имеет Твёрдость выше вашего уровня, или если это\nартефакт, проклятый предмет или другой предмет, который трудно сломать или уничтожить, оно не уничтожается, и эта\nспособность действует только до конца вашего хода.",
+  "prereqText": "возрождающийся Мальстрём",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--magushybridstudy\" data-key=\"magushybridstudy/9\" href=\"https://pf2.ru/magushybridstudies/resurgent maelstrom\">возрождающийся Мальстрём</a>",
   "fields": {
-   "Requirements": "You’re wielding a broken weapon."
+   "Требования": "вы держите сломанное оружие"
   },
   "traits": [
    {
-    "slug": "uncommon",
-    "name": "Uncommon"
-   },
-   {
     "slug": "water",
-    "name": "Water"
+    "name": "Вода"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7468",
-  "source": "Rival Academies pg. 83",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/surface%20tension",
+  "source": "Академии — соперницы"
  },
  "feat-9066": {
-  "name": "Capture Magic",
-  "html": "<p>When you resist a spell, you capture some of its magic for your own use. You enter your <a href=\"https://2e.aonprd.com/Actions.aspx?ID=756\">Arcane Cascade</a> stance, using the triggering spell to determine what damage type your Arcane Cascade deals. Alternatively, if you’re already in Arcane Cascade, you can instead amplify its effects temporarily. Until the end of your next turn, you gain a +2 status bonus to the extra damage and resistance you gain from your Arcane Cascade.</p>",
-  "prereqText": "Arcane Cascade",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Actions.aspx?ID=4261\">Arcane Cascade</a>",
+  "name": "Магия пленения",
+  "html": "Когда вы сопротивляетесь заклинанию, вы улавливаете часть его магии для собственного использования. Вы входите в свою стойку  <i>Мистический каскад</i>, используя спровоцировавшее заклинание, чтобы определить тип урона вашего Мистического каскада. Как вариант, если вы уже находитесь в Мистическом каскаде, вы можете вместо этого временно усилить его эффекты. До конца вашего следующего хода вы получаете бонус состояния +2 к дополнительному урону и устойчивости, которые вы получаете от своего Мистического каскада.",
+  "prereqText": "Мистический каскад",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4261\" href=\"https://pf2.ru/actions/arcane cascade\">Мистический каскад</a>",
   "fields": {
-   "Trigger": "You succeed at your save against an enemy’s harmful spell, or an enemy fails a spell attack roll against you from a harmful spell."
+   "Условие": "вы преуспеваете в своём испытании против вредоносного заклинания врага, или враг проваливает проверку атаки заклинанием против вас от вредоносного заклинания"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9066",
-  "source": "Impossible Magic pg. 21",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/capture%20magic",
+  "source": "Невозможная магия"
  },
  "feat-7469": {
-  "name": "Crosscurrent Counter",
-  "html": "<p>You counter the creature with the power of elemental water, a tendril of it encasing your limb or weapon. You attempt an Athletics check to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2376\">Grapple</a> the triggering creature, even if it’s outside your reach or you don’t have a free hand. If you succeed, you also remove the triggering condition, and the tendril of water pulls the creature adjacent to you before dissipating.</p>",
+  "name": "Контратака перекрёстным потоком",
+  "html": "Вы контратакуете существо силой стихии воды, создавая водяное щупальце, обволакивающее вашу конечность или оружие.\nВы\nсовершаете проверку Атлетики, чтобы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2376\" href=\"https://pf2.ru/actions/grapple\">Захватить</a> спровоцировавшее существо, даже если оно вне вашей зоны\nдосягаемости или у вас нет свободной руки. При успехе вы также снимаете вызвавшее срабатывание состояние, и щупальце\nводы притягивает существо вплотную к вам, прежде чем рассеяться.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You become <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=77\">grabbed</a> or <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=90\">restrained</a> by a creature."
+   "Условие": "вы"
   },
   "traits": [
    {
-    "slug": "uncommon",
-    "name": "Uncommon"
-   },
-   {
     "slug": "water",
-    "name": "Water"
+    "name": "Вода"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7469",
-  "source": "Rival Academies pg. 83",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/crosscurrent%20counter",
+  "source": "Академии — соперницы"
  },
  "feat-9067": {
-  "name": "Fused Staff",
-  "html": "<p>You can use your arcane prowess to fuse a magical staff into a weapon during your daily preparations or as a 10-minute activity with the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=645\">manipulate</a> trait. The fusion lasts until you fuse the staff again or the weapon is out of your possession for 24 hours. The fused item has the staff’s activations and other benefits, and it can be used to cast spells if you prepare it. The staff and the weapon share their <a href=\"https://2e.aonprd.com/Rules.aspx?ID=3167\">fundamental runes</a>, using whichever <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2830\"><i>weapon potency</i></a> and whichever <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2829\"><i>striking</i></a> rune is higher level. If the staff has <a href=\"https://2e.aonprd.com/Rules.aspx?ID=3168\">property runes</a>, they’re suppressed while it’s fused.</p><p>The item’s fused abilities work for you alone. A different wielder can use the weapon normally, but they don’t get the benefit of the shared runes and can’t use the staff’s spells or abilities.</p>",
+  "name": "Слияние посоха",
+  "html": "Вы можете использовать своё мистическое мастерство, чтобы слить магический посох с оружием во время ежедневных приготовлений или как занятие на 10 минут с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/645\" href=\"https://pf2.ru/traits/manipulate\">манипуляция</a>. Слияние длится, пока вы не сольёте посох снова или пока оружие не будет вне вашего владения в течение 24 часов. Слитый предмет получает активации и другие преимущества посоха, и его можно использовать для сотворения заклинаний, если вы его подготовите. Посох и оружие разделяют свои фундаментальные руны, используя ту <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2830\" href=\"https://pf2.ru/equipment/weapon potency\">руну усиления оружия</a> и ту <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2829\" href=\"https://pf2.ru/equipment/striking\">разящую руну</a>, которые выше уровнем. Если посох имеет атрибутивные руны, они подавляются, пока он слит.<br>\nСлитые способности предмета работают только для вас. Другой владелец может использовать оружие как обычно, но он не получает преимущества общих рун и не может использовать заклинания или способности посоха.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "arcane",
-    "name": "Arcane"
+    "name": "Мистический"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9067",
-  "source": "Impossible Magic pg. 21",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/fused%20staff",
+  "source": "Невозможная магия"
  },
  "feat-9068": {
-  "name": "Runic Impression",
-  "html": "<p>You can temporarily replicate the effects of a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=3168\">property rune</a> for your weapon or unarmed attacks. You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2881\"><i>runic impression</i></a> conflux spell.</p>",
-  "prereqText": "focus pool",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Rules.aspx?ID=2228\">focus pool</a>",
-  "fields": {},
-  "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9068",
-  "source": "Impossible Magic pg. 21",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-9069": {
-  "name": "Spell Swipe",
-  "html": "<p>You attack in an arc and enact your spell against everyone you hit. Make a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=755\">Spellstrike</a>, but roll separate <a href=\"https://2e.aonprd.com/Actions.aspx?ID=1167\">Strikes</a> to attack two creatures, each of whom must be within your melee reach and adjacent to each other. If your spell could affect two or more targets or would normally have an area, your spell affects whichever foes you hit, not just the first target; otherwise, choose one target to affect with the spell. As Spellstrike, Spell Swipe counts as two attacks for your multiple attack penalty, but the penalty doesn’t increase until after you make both attacks.</p><p>If you’re using a weapon that has the sweep trait, its circumstance bonus applies against both targets. You can use this activity with only melee Strikes, even if you have the <a href=\"https://2e.aonprd.com/HybridStudies.aspx?ID=4\">starlit span</a> hybrid study or a similar ability.</p><p>If you use <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2849\">Expansive Spellstrike</a> to Spellstrike with an area spell, apply the area as described in Expansive Spellstrike, choosing one of the two targets to determine the area.</p>",
-  "prereqText": "Spellstrike",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Actions.aspx?ID=4260\">Spellstrike</a>",
+  "name": "Рунный оттиск",
+  "html": "Вы можете временно воспроизводить эффекты атрибутивных рун для своего оружия или безоружных атак. Вы изучаете заклинание слияния <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2881\" href=\"https://pf2.ru/spells/runic impression\">рунный оттиск</a>.",
+  "prereqText": "фокальные заклинания",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2228\" href=\"https://pf2.ru/rules/focus spells?rule=2228\">фокальные заклинания</a>",
   "fields": {
-   "Requirements": "Your Spellstrike is charged."
+   "Требования": "<a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2228\" href=\"https://pf2.ru/rules/focus spells?rule=2228\">фокальные заклинания</a>"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9069",
-  "source": "Impossible Magic pg. 22",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/runic%20impression",
+  "source": "Невозможная магия"
+ },
+ "feat-9069": {
+  "name": "Магический взмах",
+  "html": "Вы атакуете по дуге и применяете своё заклинание ко всем, по кому попали. Совершите  <i>Зачарованный удар</i>, но бросьте отдельный <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> для атаки по двум существам, каждое из которых должно находиться в пределах вашей зоны досягаемости в ближнем бою и рядом друг с другом. Если ваше заклинание может нацеливаться на двух или более целей или обычно имеет область, ваше заклинание воздействует на тех врагов, по которым вы попали, а не только на первую цель; в противном случае выберите одну цель для воздействия заклинанием. Как и Зачарованный удар, «Зачарованный размах» считается двумя атаками для вашего штрафа за последовательные атаки, но штраф не увеличивается, пока вы не совершите обе атаки.<br>\nЕсли вы используете оружие с дескриптором размашистое, его ситуативный бонус применяется против обеих целей. Вы можете использовать это действие только для Ударов в ближнем бою, даже если у вас есть гибридное обучение  <i>Starlit Span</i> или аналогичная способность.<br>\nЕсли вы используете <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/9047\" href=\"https://pf2.ru/feats/expansive spellstrike\">Расширенный зачарованный удар</a>, чтобы совершить Зачарованный удар с заклинанием по области, примените область, как описано в «Расширенном зачарованном ударе», выбрав одну из двух целей для определения области.",
+  "prereqText": "Зачарованный удар",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4260\" href=\"https://pf2.ru/actions/spellstrike\">Зачарованный удар</a>",
+  "fields": {
+   "Требования": "ваш Зачарованный удар заряжен"
+  },
+  "traits": [],
+  "url": "https://pf2.ru/feats/spell%20swipe",
+  "source": "Невозможная магия"
  },
  "feat-9070": {
-  "name": "Standby Spell",
-  "html": "<p>You’ve honed one spell as your favored combat technique, and you’ve practiced it enough that you no longer need to prepare it to cast it. Choose a spell in your spellbook that you could use with <a href=\"https://2e.aonprd.com/Actions.aspx?ID=755\">Spellstrike</a> and that has a rank no higher than the highest-rank magus spell slot you have. You can cast this spell without having it prepared ahead of time by expending a spell slot of a sufficient rank to cast your chosen spell. You can change this spell whenever you add new spells to your <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2753\">spellbook</a>, or by studying your spellbook for 1 hour.</p>",
+  "name": "Любимое заклинание",
+  "html": "Вы отточили одно заклинание как свою излюбленную боевую технику и практиковали его достаточно, чтобы больше не нуждаться в его подготовке для сотворения. Выберите заклинание в своей книге заклинаний, которое вы могли бы использовать с  <i>Зачарованным ударом</i> и круг которого не выше самого высокого круга ячейки заклинаний колдуна, которая у вас есть. Вы можете Сотворять это заклинание, не подготавливая его заранее, истратив ячейку заклинаний достаточного круга для сотворения выбранного заклинания. Вы можете менять это заклинание всякий раз, когда добавляете новые заклинания в свою <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2753\" href=\"https://pf2.ru/equipment/spellbook (blank)\">книгу заклинаний (пустую)</a>, или изучая свою книгу заклинаний в течение 1 часа.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9070",
-  "source": "Impossible Magic pg. 22",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/standby%20spell",
+  "source": "Невозможная магия"
  },
  "feat-7470": {
-  "name": "Whirlpool's Pull",
-  "html": "<p>You briefly conjure a tendril of water that allows you to grab an improvised weapon and then subsume that water to power your magic. You Interact to pick up an unattended object within 15 feet you could use as an improvised weapon and then Cast a Spell that is a cantrip or conflux spell that takes 1 action to cast.</p>",
-  "prereqText": "Resurgent Maelstrom Hybrid Study",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/HybridStudies.aspx?ID=9\">Resurgent Maelstrom Hybrid Study</a>",
+  "name": "Тяга водоворота",
+  "html": "Вы ненадолго призываете водное щупальце, которое позволяет вам схватить импровизированное оружие, а затем\nпоглощаете эту воду, чтобы усилить свою магию. Вы Взаимодействуете, чтобы поднять бесхозный предмет в пределах 15 футов,\nкоторый вы могли бы использовать как импровизированное оружие, а затем сотворяете заклинание, являющееся фокусом или\nзаклинанием слияния, сотворение которого занимает 1 действие.",
+  "prereqText": "возрождающийся Мальстрём",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--magushybridstudy\" data-key=\"magushybridstudy/9\" href=\"https://pf2.ru/magushybridstudies/resurgent maelstrom\">возрождающийся Мальстрём</a>",
   "fields": {},
   "traits": [
    {
-    "slug": "uncommon",
-    "name": "Uncommon"
-   },
-   {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7470",
-  "source": "Rival Academies pg. 83",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/whirlpool's%20pull",
+  "source": "Академии — соперницы"
  },
  "feat-9071": {
-  "name": "Cascading Ray",
-  "html": "<p>Magical energy spills out to extend beyond the creature you struck. The flowing energy forms a ray with a range of 120 feet originating from the creature you damaged. You can’t target any of the creatures you damaged with your <a href=\"https://2e.aonprd.com/Actions.aspx?ID=755\">Spellstrike</a> with the ray. Make a spell attack against the new target’s AC, at the same multiple attack penalty as the Strike. On a hit, the target of the ray takes 1d4 damage per spell rank of the spell you used for Spellstrike, or 1d8 damage per rank if you cast the spell from a spell slot. The ray uses the same damage type as the spell dealt (choose one if it dealt more than one type of damage). This ray has the attack trait, the tradition trait of the original spell, and the trait matching the damage type.</p>",
-  "prereqText": "Spellstrike",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Actions.aspx?ID=4260\">Spellstrike</a>",
+  "name": "Каскадный луч",
+  "html": "Магическая энергия выплёскивается наружу, выходя за пределы существа, по которому вы попали. Текущая энергия образует луч с дистанцией 120 футов, исходящий от существа, которому вы нанесли урон. Вы не можете выбирать целью луча ни одно из существ, которым нанесли урон своим  <i>Зачарованным ударом</i>. Совершите атаку заклинанием против КБ новой цели с тем же штрафом за последовательные атаки, что и у Удара. При попадании цель луча получает 1d4 урона за круг заклинания, которое вы использовали для Зачарованного удара, или 1d8 урона за круг, если вы сотворили заклинание из ячейки. Луч использует тот же тип урона, что и заклинание (выберите один, если оно нанесло более одного типа урона). Этот луч имеет дескриптор атака, дескриптор традиции исходного заклинания и дескриптор, соответствующий типу урона.",
+  "prereqText": "Зачарованный удар",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4260\" href=\"https://pf2.ru/actions/spellstrike\">Зачарованный удар</a>",
   "fields": {
-   "Requirements": "Your last action was a successful Spellstrike, and the spell you cast dealt energy damage (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=524\">acid</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=555\">cold</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=586\">electricity</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=604\">fire</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=610\">force</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=697\">sonic</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=509\">vitality</a>, or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=510\">void</a>)."
+   "Требования": "ваше последнее действие было успешным Зачарованным ударом, и заклинание, которое вы сотворили, нанесло энергетический урон (<span class=\"rhombus-wrap\">"
   },
   "traits": [
    {
     "slug": "attack",
-    "name": "Attack"
+    "name": "Атака"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9071",
-  "source": "Impossible Magic pg. 22",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/cascading%20ray",
+  "source": "Невозможная магия"
  },
  "feat-9072": {
-  "name": "Dazzling Block",
-  "html": "<p>As your shield blocks an assault, you create a flash of brilliant, multicolored light in a 15-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2386\">cone</a>. Each creature in the area must attempt a Fortitude save against your spell DC, with the following effects.</p><p><b>Critical Success</b> The creature is unaffected.</p><p><b>Success</b> The creature is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=65\">dazzled</a> for 1 round.</p><p><b>Failure</b> The creature is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=59\">blinded</a> for 1 round and dazzled for 1 minute. The creature can spend an <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2297\">Interact</a> action rubbing its eyes to end this blinded condition.</p><p><b>Critical Failure</b> The creature is blinded for 1 round and dazzled for 1 hour.</p>",
-  "prereqText": "sparkling targe hybrid study",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/HybridStudies.aspx?ID=12\">sparkling targe hybrid study</a>",
+  "name": "Ослепительный блок",
+  "html": "Когда ваш щит блокирует атаку, вы создаёте вспышку яркого многоцветного света в 15-футовом <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2386\" href=\"https://pf2.ru/rules/cone?rule=2386\">конусе</a>. Каждое существо в области должно пройти испытание Стойкости против вашей СЛ заклинаний со следующими эффектами.<br>\n<b>Критический успех:</b> существо избегает эффекта.<br>\n<b>Успех:</b> существо получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/65\" href=\"https://pf2.ru/conditions/dazzled\">растерянность</a> на 1 раунд.<br>\n<b>Провал:</b> существо получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/59\" href=\"https://pf2.ru/conditions/blinded\">слепоту</a> на 1 раунд и растерянность на 1 минуту. Существо может потратить действие <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2297\" href=\"https://pf2.ru/actions/interact\">Взаимодействие</a>, потерев глаза, чтобы окончить это состояние слепоты.<br>\n<b>Критический провал:</b> существо получает слепоту на 1 раунд и растерянность на 1 час.",
+  "prereqText": "сверкающий щит",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--magushybridstudy\" data-key=\"magushybridstudy/12\" href=\"https://pf2.ru/magushybridstudies/sparkling targe\">сверкающий щит</a>",
   "fields": {
-   "Trigger": "You use <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5212\">Shield Block</a>."
+   "Условие": "вы используете <span class=\"rhombus-wrap\">"
   },
   "traits": [
-   {
-    "slug": "light",
-    "name": "Light"
-   },
    {
     "slug": "visual",
-    "name": "Visual"
+    "name": "Зрение"
+   },
+   {
+    "slug": "light",
+    "name": "Свет"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9072",
-  "source": "Impossible Magic pg. 23",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/dazzling%20block",
+  "source": "Невозможная магия"
  },
  "feat-9073": {
-  "name": "Dimensional Disappearance",
-  "html": "<p>You take advantage of certain idiosyncrasies of <a href=\"https://2e.aonprd.com/Traits.aspx?ID=710\">teleportation</a> magic to better hide your position. When you cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1037\"><i>dimensional assault</i></a>, you’re affected by an <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1577\"><i>invisibility</i></a> spell at the end of the teleport. You can choose not to make the <a href=\"https://2e.aonprd.com/Actions.aspx?ID=1167\">Strike</a> that is normally part of dimensional assault. If you do make the Strike, your invisibility ends after the Strike, as normal for invisibility.</p>",
-  "prereqText": "_dimensional assault_ focus spell,; laughing shadow hybrid study",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Spells.aspx?ID=1037\"><i>dimensional assault</i></a> focus spell,; <a href=\"https://2e.aonprd.com/HybridStudies.aspx?ID=11\">laughing shadow hybrid study</a>",
+  "name": "Пространственное исчезновение",
+  "html": "Вы пользуетесь некоторыми причудами магии <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/710\" href=\"https://pf2.ru/traits/teleportation\">телепортации</a> чтобы лучше скрыть свои позиции. Когда вы Сотворяете <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2877\" href=\"https://pf2.ru/spells/dimensional assault\">пространственное нападение</a>, вы получаете эффект заклинания <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1577\" href=\"https://pf2.ru/spells/invisibility\">невидимость</a> до конца телепортации. Вы можете решить не совершать <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> который обычно является частью <i>пространственного нападения</i>. Если вы совершаете этот Удар, ваша <i>невидимость</i> заканчивается после Удара, как обычно для <i>невидимости</i>.",
+  "prereqText": "фокальное заклинание Пространственное нападение; смеющаяся тень",
+  "prereqHtml": "фокальное заклинание <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2877\" href=\"https://pf2.ru/spells/dimensional assault\">Пространственное нападение</a>; <a class=\"item-link quicklink item-link--magushybridstudy\" data-key=\"magushybridstudy/11\" href=\"https://pf2.ru/magushybridstudies/laughing shadow\">смеющаяся тень</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9073",
-  "source": "Impossible Magic pg. 23",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/dimensional%20disappearance",
+  "source": "Невозможная магия"
  },
  "feat-9074": {
-  "name": "Killshot's Report",
-  "html": "<p>As you drop an enemy, a loud echo issues out as you chain the spell’s energy to a nearby creature. Choose a secondary target within 10 feet of the creature you reduced to 0 HP. This secondary target is affected by the spell you used for your <a href=\"https://2e.aonprd.com/Actions.aspx?ID=755\">Spellstrike</a>. The creature gets any defense against the spell that Spellstrike normally allows, and you use your Strike result for a spell attack roll if needed. If the secondary target was already affected by the spell in some way (in the area of an <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2849\">Expansive Spellstrike</a>, for example), it can’t be affected a second time.</p>",
-  "prereqText": "Spellstrike; volatile spark hybrid study",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Actions.aspx?ID=4260\">Spellstrike</a>; <a href=\"https://2e.aonprd.com/HybridStudies.aspx?ID=16\">volatile spark hybrid study</a>",
+  "name": "Эхо смертельного удара",
+  "html": "Когда вы повергаете врага, раздаётся громкое эхо, так как вы привязываете энергию заклинания к ближайшему существу. Выберите вторичную цель в пределах 10 футов от существа, которому вы снизили ПЗ до 0. Эта вторичная цель подвергается воздействию заклинания, которое вы использовали для своего  <i>Зачарованного удара</i>. Существо получает любую защиту от заклинания, которую обычно допускает Зачарованный удар, и вы используете результат своего Удара для проверки атаки заклинанием, если это необходимо. Если вторичная цель уже была затронута заклинанием каким-либо образом (например, находилась в области <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/9047\" href=\"https://pf2.ru/feats/expansive spellstrike\">Расширенного зачарованного удара</a>), она не может быть затронута во второй раз.",
+  "prereqText": "Зачарованный удар; летучая искра",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4260\" href=\"https://pf2.ru/actions/spellstrike\">Зачарованный удар</a>; <a class=\"item-link quicklink item-link--magushybridstudy\" data-key=\"magushybridstudy/16\" href=\"https://pf2.ru/magushybridstudies/volatile spark\">летучая искра</a>",
   "fields": {
-   "Requirements": "Your Spellstrike reduces an enemy to 0 HP."
+   "Требования": "ваш Зачарованный удар снижает ПЗ врага до 0"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9074",
-  "source": "Impossible Magic pg. 23",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/killshot's%20report",
+  "source": "Невозможная магия"
  },
  "feat-9075": {
-  "name": "Lunging Spellstrike",
-  "html": "<p>Your spell unwinds the structure of your staff to make it exceptionally long, or even separate it into shards held together by magical power. Make a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=755\">Spellstrike</a> with a staff, with a spell that isn’t a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=550\">cantrip</a> or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=511\">focus</a> spell. Increase the staff’s reach by 5 feet × the spell’s rank.</p>",
-  "prereqText": "Spellstrike; twisting tree hybrid study",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Actions.aspx?ID=4260\">Spellstrike</a>; <a href=\"https://2e.aonprd.com/HybridStudies.aspx?ID=5\">twisting tree hybrid study</a>",
+  "name": "Заклинательный выпад",
+  "html": "Ваше заклинание разворачивает структуру вашего посоха, делая его необычайно длинным или даже разделяя его на осколки, удерживаемые вместе магической силой. Совершите  <i>Зачарованный удар</i> посохом с заклинанием, которое не является <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/550\" href=\"https://pf2.ru/traits/cantrip\">фокусом</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/511\" href=\"https://pf2.ru/traits/focus\">фокальным</a> заклинанием. Увеличьте зону досягаемости посоха на 5 футов × круг заклинания.",
+  "prereqText": "Зачарованный удар; Извивающееся дерево",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4260\" href=\"https://pf2.ru/actions/spellstrike\">Зачарованный удар</a>;  <i>Извивающееся дерево</i>",
   "fields": {
-   "Requirements": "You’re wielding a <a href=\"https://2e.aonprd.com/Weapons.aspx?ID=367\">staff</a>."
+   "Требования": "вы используете <span class=\"rhombus-wrap\">"
   },
   "traits": [
    {
     "slug": "arcane",
-    "name": "Arcane"
+    "name": "Мистический"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9075",
-  "source": "Impossible Magic pg. 23",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/lunging%20spellstrike",
+  "source": "Невозможная магия"
  },
  "feat-7471": {
-  "name": "Maelstrom Flow",
-  "html": "<p>You pour energy into an improvised weapon, speeding its destruction to grant it power. The overloaded energy grants your improvised weapon the effect of the <i><a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2832\">astral</a></i>, <i><a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2834\">corrosive</a></i>, <i><a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2836\">extending</a></i>, or <i><a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2839\">frost</a></i> rune for 1 minute, after which the item is destroyed. If the item has a Hardness greater than your level, or if it's an artifact, cursed item, or other item that's difficult to break or destroy, it is not destroyed, and this ability only lasts until the end of your turn.</p><p>This effect doesn't count against the number of property runes a weapon can have based on its potency rune, but a given weapon can only have one application of Maelstrom Flow at a time.</p>",
-  "prereqText": "Resurgent Maelstrom Hybrid Study",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/HybridStudies.aspx?ID=9\">Resurgent Maelstrom Hybrid Study</a>",
+  "name": "Течение Мальстрёма",
+  "html": "Вы вливаете энергию в импровизированное оружие, ускоряя его разрушение, чтобы даровать ему силу. Перегруженная\nэнергия даёт вашему импровизированному оружию эффект руны <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2832\" href=\"https://pf2.ru/equipment/astral\">астральная</a>, <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2834\" href=\"https://pf2.ru/equipment/corrosive\">кислотная</a>,\n<a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2836\" href=\"https://pf2.ru/equipment/extending\">удлиняющаяся</a> или <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2839\" href=\"https://pf2.ru/equipment/frost\">ледяная</a> на 1 минуту, после чего предмет уничтожается. Если\nпредмет имеет Твёрдость выше вашего уровня, или если это артефакт, проклятый предмет или другой предмет, который трудно\nсломать или уничтожить, он не уничтожается, и эта способность действует только до конца вашего хода.<br>\nЭтот эффект не\nучитывается в ограничении количества атрибутивных рун, которое оружие может иметь в зависимости от его руны усиления, но\nданное оружие может иметь только одно применение Течения Мальстрёма одновременно.",
+  "prereqText": "возрождающийся Мальстрём",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--magushybridstudy\" data-key=\"magushybridstudy/9\" href=\"https://pf2.ru/magushybridstudies/resurgent maelstrom\">возрождающийся Мальстрём</a>",
   "fields": {
-   "Requirements": "You’re wielding an improvised weapon.",
-   "Frequency": "once per hour"
+   "Частота": "1 в час",
+   "Требования": "вы держите импровизированное оружие"
   },
-  "traits": [
-   {
-    "slug": "uncommon",
-    "name": "Uncommon"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7471",
-  "source": "Rival Academies pg. 83",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "traits": [],
+  "url": "https://pf2.ru/feats/maelstrom%20flow",
+  "source": "Академии — соперницы"
  },
  "feat-9076": {
-  "name": "Meteoric Spellstrike",
-  "html": "<p>A trail of energy flows from your target back to you. Make a ranged <a href=\"https://2e.aonprd.com/Actions.aspx?ID=755\">Spellstrike</a> against a target within your ranged weapon or unarmed attack’s first range increment. The spell you cast for the Spellstrike can’t be a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=550\">cantrip</a> or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=511\">focus</a> spell. Each creature in a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2388\">line</a> between you and the target (not including you and the target) takes damage equal to double the spell’s rank. The damage type is the same as that dealt by the spell you cast (choose one type if the spell dealt multiple types of damage).</p>",
-  "prereqText": "Spellstrike; starlit span hybrid study",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Actions.aspx?ID=4260\">Spellstrike</a>; <a href=\"https://2e.aonprd.com/HybridStudies.aspx?ID=13\">starlit span hybrid study</a>",
+  "name": "Метеоритный зачарованный удар",
+  "html": "След энергии течёт от вашей цели обратно к вам. Совершите дистанционный  <i>Зачарованный удар</i> по цели в пределах первого шага дистанции вашего дистанционного оружия или безоружной атаки. Заклинание, которое вы сотворяете для Зачарованного удара, не может быть <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/550\" href=\"https://pf2.ru/traits/cantrip\">фокусом</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/511\" href=\"https://pf2.ru/traits/focus\">фокальным</a> заклинанием. Каждое существо на <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2388\" href=\"https://pf2.ru/rules/line?rule=2388\">линии</a> между вами и целью (не включая вас и цель) получает урон, равный удвоенному кругу заклинания. Тип урона совпадает с типом урона, нанесённым сотворённым вами заклинанием (выберите один тип, если заклинание нанесло несколько типов урона).",
+  "prereqText": "Зачарованный удар; звёздный диапазон",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4260\" href=\"https://pf2.ru/actions/spellstrike\">Зачарованный удар</a>; <a class=\"item-link quicklink item-link--magushybridstudy\" data-key=\"magushybridstudy/13\" href=\"https://pf2.ru/magushybridstudies/starlit span\">звёздный диапазон</a>",
   "fields": {
-   "Requirements": "You’re wielding a ranged or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=711\">thrown</a> weapon, or have a ranged unarmed attack."
+   "Требования": "вы используете дистанционное или <span class=\"rhombus-wrap\">"
   },
   "traits": [
    {
     "slug": "arcane",
-    "name": "Arcane"
+    "name": "Мистический"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9076",
-  "source": "Impossible Magic pg. 23",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/meteoric%20spellstrike",
+  "source": "Невозможная магия"
  },
  "feat-9077": {
-  "name": "Rapid Recharge",
-  "html": "<p>You tap into an arcane trick to recover your ability to meld spells and attacks. You recharge your <a href=\"https://2e.aonprd.com/Actions.aspx?ID=755\">Spellstrike</a>.</p>",
-  "prereqText": "Spellstrike",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Actions.aspx?ID=4260\">Spellstrike</a>",
+  "name": "Быстрая перезарядка",
+  "html": "Вы прибегаете к мистической хитрости, чтобы восстановить способность сочетать заклинания и атаки. Вы перезаряжаете свой  <i>Зачарованный удар</i>.",
+  "prereqText": "Зачарованный удар",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4260\" href=\"https://pf2.ru/actions/spellstrike\">Зачарованный удар</a>",
   "fields": {
-   "Frequency": "once per day"
+   "Частота": "1 в день",
+   "Требования": "<span class=\"rhombus-wrap\">"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9077",
-  "source": "Impossible Magic pg. 23",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/rapid%20recharge",
+  "source": "Невозможная магия"
  },
  "feat-9078": {
-  "name": "Split Spellstrike",
-  "html": "<p>Like knives slicing through magic itself, both your weapons carry your spell, delivering it to separate foes. Make a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=755\">Spellstrike</a> with a spell that can target at least 2 creatures or that has an area. You can make two melee <a href=\"https://2e.aonprd.com/Actions.aspx?ID=1167\">Strikes</a> instead of one, but each must be made with a different weapon and target a different creature. Increase your multiple attack penalty normally after each Strike rather than increasing it for Spellstrike as a whole. If you’re in <a href=\"https://2e.aonprd.com/Actions.aspx?ID=756\">Arcane Cascade</a>, you can apply twofold tine’s extra benefit between the two Strikes.</p>",
-  "prereqText": "Spellstrike; twofold tine hybrid study",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Actions.aspx?ID=4260\">Spellstrike</a>; <a href=\"https://2e.aonprd.com/HybridStudies.aspx?ID=15\">twofold tine hybrid study</a>",
+  "name": "Разделённый зачарованный удар",
+  "html": "Словно клинки, рассекающие саму магию, оба ваших оружия несут ваше заклинание, доставляя его разным врагам. Совершите  <i>Зачарованный удар</i> с заклинанием, которое может нацеливаться как минимум на 2 существ или имеет область. Вы можете совершить два <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удара</a> в ближнем бою вместо одного, но каждый должен быть нанесён разным оружием и нацелен на разное существо. Увеличивайте ваш штраф за последовательные атаки как обычно после каждого Удара, а не увеличивайте его за Зачарованный удар в целом. Если вы находитесь в  <i>Мистическом каскаде</i>, вы можете применить дополнительное преимущество «Двойного лезвия» между двумя Ударами.",
+  "prereqText": "Зачарованный удар; двойное лезвие",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4260\" href=\"https://pf2.ru/actions/spellstrike\">Зачарованный удар</a>; <a class=\"item-link quicklink item-link--magushybridstudy\" data-key=\"magushybridstudy/15\" href=\"https://pf2.ru/magushybridstudies/twofold tine\">двойное лезвие</a>",
   "fields": {
-   "Requirements": "You’re wielding two melee weapons, each in a different hand, and your <a href=\"https://2e.aonprd.com/Actions.aspx?ID=755\">Spellstrike</a> is charged."
+   "Требования": "вы используете два оружия ближнего боя, каждое в разных руках, и ваш  <i>Зачарованный удар</i> заряжен"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9078",
-  "source": "Impossible Magic pg. 23",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/split%20spellstrike",
+  "source": "Невозможная магия"
  },
  "feat-9079": {
-  "name": "Sustaining Steel",
-  "html": "<p>You pull magic from the surrounding area into your weapon, using its substance to transform the magic into restorative energy. You regain Hit Points equal to the triggering spell’s rank and roll to end any <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=86\">persistent void damage</a> you have. If you’re in the <a href=\"https://2e.aonprd.com/Actions.aspx?ID=756\">Arcane Cascade</a> stance, the healing is equal to double the spell’s rank.</p><p>If the spell had the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=509\">vitality</a> or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=510\">void</a> trait, any persistent vitality or void damage you have ends automatically, and you can change the damage type from Arcane Cascade to vitality or void if you wish. (Vitality damage typically damages only <a href=\"https://2e.aonprd.com/Traits.aspx?ID=722\">undead</a> or other creatures with <a href=\"https://2e.aonprd.com/MonsterAbilities.aspx?ID=83\">void healing</a>.)</p>",
-  "prereqText": "inexorable iron hybrid study",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/HybridStudies.aspx?ID=10\">inexorable iron hybrid study</a>",
+  "name": "Стальная поддержка",
+  "html": "Вы впитываете магию из окружающего пространства в своё оружие, используя его субстанцию, чтобы превратить магию в восстанавливающую энергию. Вы восстанавливаете ПЗ, равные кругу спровоцировавшего заклинания, и совершаете бросок, чтобы закончить получение любого <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительного урона пустотой</a>, который у вас есть. Если вы находитесь в стойке  <i>Мистический каскад</i>, исцеление равно удвоенному кругу заклинания.<br>\nЕсли заклинание имело дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/509\" href=\"https://pf2.ru/traits/vitality\">жизнь</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/510\" href=\"https://pf2.ru/traits/void\">пустота</a>, любой продолжительный урон жизнью или пустотой, который у вас есть, заканчивается автоматически, и вы можете изменить тип урона Мистического каскада на жизнь или пустоту, если пожелаете. (Урон жизнью обычно наносит урон только <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/722\" href=\"https://pf2.ru/traits/undead\">нежити</a> или другим существам с <a class=\"item-link quicklink link--popup item-link--monsterability\" data-key=\"monsterability/83\" href=\"https://pf2.ru/monsterabilities/void healing\">Пустотным исцелением</a>.)",
+  "prereqText": "непоколебимое железо",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--magushybridstudy\" data-key=\"magushybridstudy/10\" href=\"https://pf2.ru/magushybridstudies/inexorable iron\">непоколебимое железо</a>",
   "fields": {
-   "Trigger": "You <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2734\">Cast a Spell</a> using a spell slot."
+   "Условие": "вы <span class=\"rhombus-wrap\">"
   },
   "traits": [
    {
-    "slug": "arcane",
-    "name": "Arcane"
+    "slug": "vitality",
+    "name": "Жизнь"
    },
    {
     "slug": "healing",
-    "name": "Healing"
+    "name": "Исцеление"
    },
    {
-    "slug": "vitality",
-    "name": "Vitality"
+    "slug": "arcane",
+    "name": "Мистический"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9079",
-  "source": "Impossible Magic pg. 23",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/sustaining%20steel",
+  "source": "Невозможная магия"
  },
  "feat-7084": {
-  "name": "Unsheathing the Sword-Light",
-  "html": "<p>Honed through 10,000 battles, your sword’s mere light can shatter ambitions and break armies. Make a melee <a href=\"https://2e.aonprd.com/Actions.aspx?ID=755\">Spellstrike</a> with a sword, with a spell that isn’t a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=550\">cantrip</a> or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=511\">focus</a> spell. Countless copies of your sword, made of light, fall around you, dealing damage equal to double the spell’s rank to each creature within a 10-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2387\">emanation</a> of the target, excluding you and the target of the Spellstrike. The damage is of the same type dealt by your sword Strike and is treated as <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2916\">cold iron</a> and <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2920\">silver</a>.</p>",
-  "prereqText": "aloof firmament hybrid study; Spellstrike",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/HybridStudies.aspx?ID=7\">aloof firmament hybrid study</a>; <a href=\"https://2e.aonprd.com/Actions.aspx?ID=755\">Spellstrike</a>",
+  "name": "Обнажение Сияющего клинка",
+  "html": "Отточенный в 10 000 битв, один лишь свет вашего меча способен ломать амбиции и сокрушать армии. Совершите  <i>Зачарованный удар</i> ближнего боя мечом - заклинанием, которое не является <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/550\" href=\"https://pf2.ru/traits/cantrip\">фокусом</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/511\" href=\"https://pf2.ru/traits/focus\">фокальным</a> заклинанием. Бесчисленные копии вашего меча, созданные из света, обрушиваются вокруг вас, нанося урон, равный удвоенному уровню заклинания, каждому существу в пределах 10-футовой <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2387\" href=\"https://pf2.ru/rules/emanation?rule=2387\">эманации</a> от цели, исключая вас и цель Зачарованного удара. Урон имеет тот же тип, что и урон от <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удара</a> вашим мечом, и считается нанесённым <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2916\" href=\"https://pf2.ru/equipment/cold iron\">холодным железом</a> и <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2920\" href=\"https://pf2.ru/equipment/silver\">серебром</a>.",
+  "prereqText": "равнодушный небосвод; Зачарованный удар",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--magushybridstudy\" data-key=\"magushybridstudy/7\" href=\"https://pf2.ru/magushybridstudies/aloof firmament\">равнодушный небосвод</a>;  <i>Зачарованный удар</i>",
   "fields": {
-   "Requirements": "Your Spellstrike is charged, and you're wielding a one-handed weapon in the sword group."
+   "Требования": "ваш Зачарованный удар заряжен, и вы владеете одноручным оружием из группы мечи"
   },
   "traits": [
    {
     "slug": "arcane",
-    "name": "Arcane"
+    "name": "Мистический"
    },
    {
     "slug": "light",
-    "name": "Light"
+    "name": "Свет"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7084",
-  "source": "Tian Xia Character Guide pg. 113",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/unsheathing%20the%20sword-light",
+  "source": "Тянь-Ша. Руководство по персонажам"
  },
  "feat-7083": {
-  "name": "Vermilion Threads",
-  "html": "<p>Your Arcane Cascade sends threads to the four directions, creating a web of strings dyed by your skill and your enemies’ blood. The web fills a 15-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2385\">burst</a> centered on you and is <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2366\">difficult terrain</a>. You can ignore the difficult terrain, and the strings can support your weight, allowing you to walk on them as though you were benefiting from <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2312\">fly</a>.</p><p>The web lasts for 1 minute but ends early if your Arcane Cascade ends or you leave the web.</p><p>If you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2734\">Cast a Spell</a> from a spell slot while in the web, the strings glow red until the beginning of your next turn, dealing damage equal to the spell’s rank to any creature other than you that moves through the web. The damage occurs at the end of the creature’s movement, with a basic Reflex save against your spell DC. A creature can take this damage only once each round.</p>",
-  "prereqText": "Arcane Cascade; unfurling brocade hybrid study",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Actions.aspx?ID=756\">Arcane Cascade</a>; <a href=\"https://2e.aonprd.com/HybridStudies.aspx?ID=8\">unfurling brocade hybrid study</a>",
+  "name": "Алые нити",
+  "html": "Ваш Мистический каскад посылает нити в четыре стороны, создавая паутину из струн, окрашенных вашим мастерством и кровью врагов. Паутина заполняет 15-футовый <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2385\" href=\"https://pf2.ru/rules/burst?rule=2385\">взрыв</a> с центром на вас и является <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2366\" href=\"https://pf2.ru/rules/difficult terrain?rule=2366\">пересечённой местностью</a>. Вы можете игнорировать пересечённую местность, а струны могут выдерживать ваш вес, позволяя вам ходить по ним, как если бы вы получали преимущества от действия <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2312\" href=\"https://pf2.ru/actions/fly\">Полёт</a>.<br>\nПаутина  существует 1 минуту, но прекращается досрочно, если ваш Мистический каскад заканчивается или вы покидаете паутину.<br>\nЕсли вы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">Сотворяете заклинание</a> из ячейки заклинания, находясь в паутине, струны светятся красным до начала вашего следующего хода, нанося урон, равный кругу заклинания, любому существу, кроме вас, которое движется через паутину. Урон наносится в конце движения существа (обычное испытание Реакции против вашей СЛ заклинаний). Существо может получать этот урон только один раз за раунд.",
+  "prereqText": "Мистический каскад; развевающаяся парча",
+  "prereqHtml": "<i>Мистический каскад</i>; <a class=\"item-link quicklink item-link--magushybridstudy\" data-key=\"magushybridstudy/8\" href=\"https://pf2.ru/magushybridstudies/unfurling brocade\">развевающаяся парча</a>",
   "fields": {
-   "Trigger": "You use Arcane Cascade."
+   "Условие": "вы использовали Мистический каскад"
   },
   "traits": [
    {
     "slug": "arcane",
-    "name": "Arcane"
+    "name": "Мистический"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7083",
-  "source": "Tian Xia Character Guide pg. 113",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/vermilion%20threads",
+  "source": "Тянь-Ша. Руководство по персонажам"
  },
  "feat-9080": {
-  "name": "Conflux Focus",
-  "html": "<p>You imagine how you’ll weave magic and combat into future battles, improving your focus. Whenever you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2621\">Refocus</a>, you completely refill your <a href=\"https://2e.aonprd.com/Rules.aspx?ID=285\">focus</a> pool.</p>",
-  "prereqText": "conflux spells",
-  "prereqHtml": "conflux spells",
+  "name": "Фокальное слияние",
+  "html": "Вы представляете, как будете вплетать магию в грядущие сражения, улучшая свою концентрацию. Каждый раз, когда вы используете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2621\" href=\"https://pf2.ru/actions/refocus\">Фокусировку</a>, вы полностью восполняете свой резерв фокальных пунктов.",
+  "prereqText": "заклинания слияния",
+  "prereqHtml": "заклинания слияния",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9080",
-  "source": "Impossible Magic pg. 24",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/conflux%20focus",
+  "source": "Невозможная магия"
  },
  "feat-5044": {
   "name": "Магическое чутьё",
@@ -974,6 +909,10 @@
     "name": "Обнаружение"
    },
    {
+    "slug": "oracle",
+    "name": "Оракул"
+   },
+   {
     "slug": "sorcerer",
     "name": "Чародей"
    }
@@ -982,95 +921,88 @@
   "source": "Основная книга игрока"
  },
  "feat-9081": {
-  "name": "Overwhelming Spellstrike",
-  "html": "<p>You pierce through your foe’s resistance. Make a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=755\">Spellstrike</a>. The spell you cast as part of the Spellstrike ignores an amount of the target’s resistance to <a href=\"https://2e.aonprd.com/Traits.aspx?ID=524\">acid</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=555\">cold</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=586\">electricity</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=604\">fire</a>, or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=697\">sonic</a> damage equal to your level. This applies to all damage the spell deals, including <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=86\">persistent damage</a> and damage caused by an ongoing effect of the spell. A creature’s immunities are unaffected.</p>",
-  "prereqText": "Spellstrike",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Actions.aspx?ID=4260\">Spellstrike</a>",
+  "name": "Подавляющий зачарованный удар",
+  "html": "Вы пронзаете устойчивость своего врага. Совершите  <i>Зачарованный удар</i>. Заклинание, которое вы сотворяете в рамках Зачарованного удара, игнорирует количество устойчивости цели к урону <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/524\" href=\"https://pf2.ru/traits/acid\">кислотой</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/555\" href=\"https://pf2.ru/traits/cold\">холодом</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/586\" href=\"https://pf2.ru/traits/electricity\">электричеством</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/604\" href=\"https://pf2.ru/traits/fire\">огнём</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/697\" href=\"https://pf2.ru/traits/sonic\">звуком</a>, равное вашему уровню. Это применяется ко всему урону, который наносит заклинание, включая <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительный урон</a> и урон, вызванный длящимся эффектом заклинания. Невосприимчивость существа не затрагивается.",
+  "prereqText": "Зачарованный удар",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4260\" href=\"https://pf2.ru/actions/spellstrike\">Зачарованный удар</a>",
   "fields": {
-   "Requirements": "Your Spellstrike is charged."
+   "Требования": "ваш Зачарованный удар заряжен"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9081",
-  "source": "Impossible Magic pg. 24",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/overwhelming%20spellstrike",
+  "source": "Невозможная магия"
  },
  "feat-9082": {
-  "name": "Sprinting Spellstrike",
-  "html": "<p>Magic propels you across the battlefield as you speed toward your target. Make a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=755\">Spellstrike</a>, casting a spell that has a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2388\">line</a> area. Before making your <a href=\"https://2e.aonprd.com/Actions.aspx?ID=1167\">Strike</a>, you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2305\">Stride</a> in a straight line to a distance up to the line’s length; you can move through enemies during this movement, and your movement doesn’t trigger reactions. You can use Sprinting Spellstrike while <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2310\">Burrowing</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2374\">Climbing</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2312\">Flying</a>, or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2381\">Swimming</a> instead of Striding if you have the corresponding movement type.</p><p><b>Special</b> If you have the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2849\">Expansive Spellstrike</a> feat, the spell’s area uses the <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2388\">line</a> of your movement instead of the normal method of determining the line.</p>",
-  "prereqText": "Spellstrike",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Actions.aspx?ID=4260\">Spellstrike</a>",
+  "name": "Стремительный зачарованный удар",
+  "html": "Магия несёт вас сквозь поле боя, пока вы устремляетесь к своей цели. Совершите  <i>Зачарованный удар</i>, сотворяя заклинание, которое имеет область в виде <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2388\" href=\"https://pf2.ru/rules/line?rule=2388\">линии</a>. Прежде чем совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a>, вы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2305\" href=\"https://pf2.ru/actions/stride\">Перемещаетесь</a> по прямой на расстояние вплоть до длины этой линии; во время этого перемещения вы можете проходить сквозь врагов, и ваше перемещение не провоцирует ответные действия. Вы можете использовать «Стремительный зачарованный удар» при <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2310\" href=\"https://pf2.ru/actions/burrow\">Рытье</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2374\" href=\"https://pf2.ru/actions/climb\">Лазании</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2312\" href=\"https://pf2.ru/actions/fly\">Полёте</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2381\" href=\"https://pf2.ru/actions/swim\">Плавании</a> вместо Перемещения, если у вас есть соответствующий тип движения.<br>\n<b>Примечание:</b> если у вас есть черта <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/9047\" href=\"https://pf2.ru/feats/expansive spellstrike\">Расширенный зачарованный удар</a>, область заклинания использует <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2388\" href=\"https://pf2.ru/rules/line?rule=2388\">линию</a> вашего перемещения вместо обычного способа определения линии.",
+  "prereqText": "Зачарованный удар",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4260\" href=\"https://pf2.ru/actions/spellstrike\">Зачарованный удар</a>",
   "fields": {
-   "Requirements": "Your Spellstrike is charged."
+   "Требования": "ваш Зачарованный удар заряжен"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9082",
-  "source": "Impossible Magic pg. 24",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/sprinting%20spellstrike",
+  "source": "Невозможная магия"
  },
  "feat-9083": {
-  "name": "Arcane Shroud",
-  "html": "<p>Your magic has a powerful aftereffect, briefly granting you a certain spell. When you take this feat, choose three of <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1523\"><i>false vitality</i></a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1531\"><i>fleet step</i></a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1577\"><i>invisibility</i></a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1610\"><i>mountain resilience</i></a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1651\"><i>resist energy</i></a>, and <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1663\"><i>see the unseen</i></a>.</p><p>When you use <a href=\"https://2e.aonprd.com/Actions.aspx?ID=756\">Arcane Cascade</a>, choose one of the spells you selected with this feat. You’re affected by this aftereffect spell until the end of your next turn, though it ends early if the stance ends or another circumstance ends it (such as if you take a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2251\">hostile action</a> while affected by <i>invisibility</i>). If you’re 18th level or higher, a <i>false vitality</i> or <i>resist energy</i> you get from Arcane Shroud is heightened to 4th rank.</p><p><b>Special</b> You can select this feat a second time to add the remaining spells to your set of choices.</p>",
-  "prereqText": "Arcane Cascade",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Actions.aspx?ID=4261\">Arcane Cascade</a>",
+  "name": "Мистический покров",
+  "html": "Ваша магия создаёт мощный остаточный эффект, дарующий вам определённое заклинание. Когда вы берёте эту черту, выберите три из следующих заклинаний: <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1523\" href=\"https://pf2.ru/spells/false vitality\">ложная жизнь</a>, <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1531\" href=\"https://pf2.ru/spells/fleet step\">легконогость</a>, <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1577\" href=\"https://pf2.ru/spells/invisibility\">невидимость</a>, <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1610\" href=\"https://pf2.ru/spells/mountain resilience\">стойкость горы</a>, <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1651\" href=\"https://pf2.ru/spells/resist energy\">устойчивость к энергии</a> и <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1663\" href=\"https://pf2.ru/spells/see the unseen\">видение невидимого</a>. <br>\nКогда вы используете  <i>Мистический каскад</i>, выберите одно из заклинаний, выбранных вами с помощью этой черты. На вас действует эффект этого заклинания до конца вашего следующего хода, однако он заканчивается досрочно, если стойка заканчивается или другое обстоятельство прерывает его (например, если вы совершаете <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2251\" href=\"https://pf2.ru/rules/hostile actions?rule=2251\">враждебные действия</a>, находясь под эффектом <i>невидимости</i>). Если ваш уровень составляет 18 или выше, эффекты <i>ложной жизни</i> или <i>устойчивости к энергии</i>, полученные от Магической пелены, усиливаются до 4 круга.<br>\n<b>Примечание:</b> вы можете выбрать эту черту второй раз, чтобы добавить оставшиеся заклинания в ваш набор выбора.",
+  "prereqText": "Мистический каскад",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4261\" href=\"https://pf2.ru/actions/arcane cascade\">Мистический каскад</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9083",
-  "source": "Impossible Magic pg. 24",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/arcane%20shroud",
+  "source": "Невозможная магия"
  },
  "feat-9084": {
-  "name": "Hasted Assault",
-  "html": "<p>You can speed yourself up to move and attack more swiftly. You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2880\"><i>hasted assault</i></a> conflux spell.</p>",
+  "name": "Ускоренный натиск",
+  "html": "Вы можете ускорить себя, чтобы двигаться и атаковать быстрее. Вы изучаете заклинание слияния <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2880\" href=\"https://pf2.ru/spells/hasted assault\">ускоренный натиск</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9084",
-  "source": "Impossible Magic pg. 25",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/hasted%20assault",
+  "source": "Невозможная магия"
  },
  "feat-9085": {
-  "name": "Preternatural Parry",
-  "html": "<p>You snap your weapon or limb into place to ward off harm. You gain a +2 circumstance bonus to AC and saving throws against the triggering effect until the start of your next turn.</p>",
-  "prereqText": "Spell Parry",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=9049\">Spell Parry</a>",
+  "name": "Сверхъестественное парирование",
+  "html": "Вы резко выставляете своё оружие или конечность, чтобы отразить вред. Вы получаете ситуативный бонус +2 к КБ и испытаниям против спровоцировавшего эффекта до начала вашего следующего хода.",
+  "prereqText": "Парирование заклинаний",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/9049\" href=\"https://pf2.ru/feats/spell parry\">Парирование заклинаний</a>",
   "fields": {
-   "Requirements": "You have one or more hands free.",
-   "Trigger": "You’re targeted by a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=1167\">Strike</a> or a spell attack, or you’re about to roll a saving throw against a spell effect."
+   "Условие": "вы становитесь целью <span class=\"rhombus-wrap\">",
+   "Требования": "у вас есть одна или несколько свободных рук"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9085",
-  "source": "Impossible Magic pg. 25",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/preternatural%20parry",
+  "source": "Невозможная магия"
  },
  "feat-9086": {
-  "name": "Dispelling Spellstrike",
-  "html": "<p>The spell you deliver tries to force out magic affecting your enemy. Make a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=755\">Spellstrike</a>. If it hits, you also attempt to <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2250\">counteract</a> a single spell of your choice that is active on the target. The counteract rank is half your level rounded up, and the counteract check modifier is the standard modifier for counteracting with a spell (your Intelligence modifier plus your spellcasting proficiency bonus, plus any bonuses or penalties that specifically apply to counteract checks).</p>",
-  "prereqText": "Spellstrike",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Actions.aspx?ID=4260\">Spellstrike</a>",
+  "name": "Рассеивающий зачарованный удар",
+  "html": "Заклинание, которое вы связываете, пытается изгнать магию, действующую на вашего врага. Совершите  <i>Зачарованный удар</i>. Если он попадает, вы также пытаетесь нейтрализовать одно заклинание на ваш выбор, действующее на цель. Круг противодействия равен половине вашего уровня с округлением вверх, а модификатор проверки противодействия — стандартный модификатор для противодействия заклинанием (ваш модификатор Интеллекта плюс ваш бонус уровня умения в сотворении заклинаний, плюс любые бонусы или штрафы, которые специально применяются к проверкам противодействия).",
+  "prereqText": "Зачарованный удар",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4260\" href=\"https://pf2.ru/actions/spellstrike\">Зачарованный удар</a>",
   "fields": {
-   "Requirements": "Your Spellstrike is charged."
+   "Требования": "ваш Зачарованный удар заряжен"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9086",
-  "source": "Impossible Magic pg. 25",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/dispelling%20spellstrike",
+  "source": "Невозможная магия"
  },
  "feat-9087": {
-  "name": "Resounding Cascade",
-  "html": "<p>The magical reinforcement from your <a href=\"https://2e.aonprd.com/Actions.aspx?ID=756\">Arcane Cascade</a> extends to nearby allies. While you’re in Arcane Cascade stance, you grant its extra damage and resistance in an aura affecting all allies in a 5-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2387\">emanation</a>. This uses only the base values of your stance; it doesn’t use any increase you get from bonuses, the <a href=\"https://2e.aonprd.com/HybridStudies.aspx?ID=2\">laughing shadow hybrid study</a>, or the like. As normal for duplicate effects, multiple Arcane Cascades affecting the same creature aren’t cumulative.</p>",
-  "prereqText": "Arcane Cascade",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Actions.aspx?ID=4261\">Arcane Cascade</a>",
+  "name": "Гулкий каскад",
+  "html": "Магическое усиление от вашего  <i>Мистического каскада</i> распространяется на ближайших союзников. Пока вы находитесь в стойке Мистического каскада, вы даруете его дополнительный урон и устойчивость в ауре, воздействующей на всех союзников в 5-футовой <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2387\" href=\"https://pf2.ru/rules/emanation?rule=2387\">эманации</a>. При этом используются только базовые значения вашей стойки; это не учитывает никакие увеличения, которые вы получаете от бонусов,  <i>Смеющейся тени</i> или подобного. Как обычно для дублирующихся эффектов, несколько Мистических каскадов, воздействующих на одно и то же существо, не суммируются.",
+  "prereqText": "Мистический каскад",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4261\" href=\"https://pf2.ru/actions/arcane cascade\">Мистический каскад</a>",
   "fields": {},
   "traits": [
    {
     "slug": "aura",
-    "name": "Aura"
+    "name": "Аура"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9087",
-  "source": "Impossible Magic pg. 25",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/resounding%20cascade",
+  "source": "Невозможная магия"
  },
  "feat-2882": {
   "name": "Conflux Wellspring",
@@ -1084,52 +1016,48 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-9088": {
-  "name": "Stolen Spell",
-  "html": "<p>As you perfectly counter a spell, you re-aim its magic to use it yourself. You gain the ability to cast the triggering spell one time before the end of your next turn, even if it’s not on your spell list or is of a higher rank than you can cast. This doesn’t cost you a spell slot or other resource. If you cast it as part of a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=755\">Spellstrike</a> against the creature that originally cast it, that creature is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> against your <a href=\"https://2e.aonprd.com/Actions.aspx?ID=1167\">Strike</a>. Use your own spellcasting statistics for this spell, as you do for other spells you cast.</p>",
+  "name": "Украденное заклинание",
+  "html": "Идеально парируя заклинание, вы перенаправляете его магию, чтобы использовать её самостоятельно. Вы получаете возможность Сотворить спровоцировавшее заклинание один раз до конца своего следующего хода, даже если его нет в вашем списке заклинаний или его круг выше, чем вы можете сотворять. Это не стоит вам ячейки заклинаний или другого ресурса. Если вы сотворяете его в рамках  <i>Зачарованного удара</i> против существа, которое изначально его сотворило, это существо <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнуто врасплох</a> против вашего <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удара</a>. Используйте свои собственные характеристики сотворения заклинаний для этого заклинания, как и для других заклинаний, которые вы сотворяете.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You critically succeed at a saving throw against an enemy’s spell, or an enemy critically fails a spell attack roll against you.",
-   "Frequency": "once per 10 minutes"
+   "Частота": "1 в 10 минут",
+   "Условие": "вы критически преуспеваете в испытании против заклинания врага, или враг критически проваливает проверку атаки заклинанием против вас"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9088",
-  "source": "Impossible Magic pg. 25",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/stolen%20spell",
+  "source": "Невозможная магия"
  },
  "feat-9089": {
-  "name": "Versatile Spellstrike",
-  "html": "<p>You can channel the entire realm of possibilities of your spellbook into an attack. Once during your daily preparations, you can use a spell slot to hold that infinite potential, rather than using it to prepare a spell. When you make a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=755\">Spellstrike</a>, you can expend this special spell slot to immediately prepare and cast a spell from your spellbook at 2 ranks lower than the slot’s rank. (As normal for preparing spells, you can use a spell of an even lower rank, heightening it accordingly.) You don’t have any spell prepared in that slot until you cast from that slot.</p>",
-  "prereqText": "Spellstrike",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Actions.aspx?ID=4260\">Spellstrike</a>",
+  "name": "Универсальный зачарованный удар",
+  "html": "Вы можете направить всё разнообразие возможностей своей книги заклинаний в атаку. Один раз во время ежедневных приготовлений вы можете использовать ячейку заклинаний, чтобы удерживать этот бесконечный потенциал, вместо того чтобы использовать её для подготовки заклинания. Когда вы совершаете  <i>Зачарованный удар</i>, вы можете истратить эту особую ячейку, чтобы немедленно подготовить и сотворить заклинание из своей книги заклинаний на 2 круга ниже круга ячейки. (Как обычно при подготовке заклинаний, вы можете использовать заклинание ещё более низкого круга, повысив его соответствующим образом.) У вас нет подготовленного заклинания в этой ячейке, пока вы не сотворите из неё заклинание.",
+  "prereqText": "Зачарованный удар",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4260\" href=\"https://pf2.ru/actions/spellstrike\">Зачарованный удар</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9089",
-  "source": "Impossible Magic pg. 25",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/versatile%20spellstrike",
+  "source": "Невозможная магия"
  },
  "feat-9090": {
-  "name": "Supreme Spellstrike",
-  "html": "<p>For you, it is almost effortless to combine spells and attacks into devastating combinations. You’re permanently <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=89\">quickened</a>. You can use your extra action only to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=1167\">Strike</a> or to recharge <a href=\"https://2e.aonprd.com/Actions.aspx?ID=755\">Spellstrike</a>.</p>",
-  "prereqText": "Spellstrike",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Actions.aspx?ID=4260\">Spellstrike</a>",
+  "name": "Превосходный зачарованный удар",
+  "html": "Вы почти без усилий сочетаете заклинания и атаки в опустошительные комбинации. Вы постоянно <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/89\" href=\"https://pf2.ru/conditions/quickened\">ускорены</a>. Вы можете использовать своё дополнительное действие только для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удара</a> или для перезарядки  <i>Зачарованного удара</i>.",
+  "prereqText": "Зачарованный удар",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4260\" href=\"https://pf2.ru/actions/spellstrike\">Зачарованный удар</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9090",
-  "source": "Impossible Magic pg. 25",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/supreme%20spellstrike",
+  "source": "Невозможная магия"
  },
  "feat-9091": {
-  "name": "Whirlwind Spell",
-  "html": "<p>You combine the might of a multitarget spell with a whirling flurry of attacks. You use <a href=\"https://2e.aonprd.com/Actions.aspx?ID=755\">Spellstrike</a>, making a melee <a href=\"https://2e.aonprd.com/Actions.aspx?ID=1167\">Strike</a> against each enemy within your reach instead of against one enemy. If your spell can affect multiple targets or normally has an area, your spell affects all foes you hit, not just the first target, up to the spell’s normal maximum targets. If you Strike more enemies than the spell could target, choose which foes are affected by the spell. Each attack counts toward your multiple attack penalty but doesn’t increase your penalty until you’ve made all your attacks.</p><p>You can use this activity with only melee Strikes, even if you have the <a href=\"https://2e.aonprd.com/HybridStudies.aspx?ID=4\">starlit span hybrid study</a> or a similar ability.</p><p>If you use <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2849\">Expansive Spellstrike</a> to Spellstrike with an area spell, apply the area as described in Expansive Spellstrike, choosing one of the targets to determine the area.</p>",
-  "prereqText": "Spellstrike",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Actions.aspx?ID=4260\">Spellstrike</a>",
+  "name": "Вихрь заклинаний",
+  "html": "Вы сочетаете мощь заклинания с несколькими целями с вихревым шквалом атак. Вы используете  <i>Зачарованный удар</i>, совершая <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> в ближнем бою по каждому врагу в пределах вашей зоны досягаемости вместо одного врага. Если ваше заклинание может воздействовать на несколько целей или обычно имеет область, ваше заклинание воздействует на всех врагов, по которым вы попали, а не только на первую цель, вплоть до обычного максимума целей заклинания. Если вы попадаете по большему числу врагов, чем может нацелиться заклинание, выберите, на кого из врагов воздействует заклинание. Каждая атака учитывается при расчёте вашего штрафа за последовательные атаки, но не увеличивает штраф, пока вы не совершите все свои атаки.<br>\nВы можете использовать эту способность только для Ударов в ближнем бою, даже если у вас есть  <i>Звёздный диапазон</i> или аналогичная способность.<br>\nЕсли вы используете <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/9047\" href=\"https://pf2.ru/feats/expansive spellstrike\">Расширенный зачарованный удар</a>, чтобы совершить Зачарованный удар с заклинанием области, примените область, как описано в «Расширенном зачарованном ударе», выбрав одну из целей для определения области.",
+  "prereqText": "Зачарованный удар",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4260\" href=\"https://pf2.ru/actions/spellstrike\">Зачарованный удар</a>",
   "fields": {
-   "Requirements": "Your Spellstrike is charged."
+   "Требования": "ваш Зачарованный удар заряжен"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9091",
-  "source": "Impossible Magic pg. 25",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/whirlwind%20spell",
+  "source": "Невозможная магия"
  }
 };

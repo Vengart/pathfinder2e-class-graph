@@ -158,6 +158,10 @@
    {
     "slug": "wizard",
     "name": "Волшебник"
+   },
+   {
+    "slug": "sorcerer",
+    "name": "Чародей"
    }
   ],
   "url": "https://pf2.ru/feats/familiar",

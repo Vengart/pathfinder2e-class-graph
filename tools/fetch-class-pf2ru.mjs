@@ -95,7 +95,14 @@ async function fetchClass(cls) {
         const r = byId.get(f.id) || byName.get(f.nameEn);
         if (!r) { missing.push(f.nameEn); continue; }
         if (r.is_not_translated) { untranslated.push(f.nameEn); continue; }
-        const vb = parseViewbox(await cached(`${BASE}/viewbox/feats/${r.id}?lang=ru`, `feat-${r.id}.html`));
+        let page;
+        try { page = await cached(`${BASE}/viewbox/feats/${r.id}?lang=ru`, `feat-${r.id}.html`); } catch (e) {
+            // черта есть в таблице, но описания на pf2.ru нет (404) — считаем, что её нет
+            if (!/^404 /.test(e.message)) throw e;
+            missing.push(`${f.nameEn} (описание 404)`);
+            continue;
+        }
+        const vb = parseViewbox(page);
         const prereq = r.prerequisites && r.prerequisites !== '-' ? r.prerequisites : '';
         const fields = { ...vb.fields };
         delete fields['Источник'];

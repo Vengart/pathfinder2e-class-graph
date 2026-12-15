@@ -2,119 +2,103 @@
 (window.CLASS_TEXT = window.CLASS_TEXT || {})["pf2ru"] = {
  "root": {
   "name": "Призыватель",
-  "html": "A spellcaster bound to an eidolon — a being from beyond that shares your life and acts in tandem with you. The eidolon is chosen at 1st level (cards above the tree). At 1st level the summoner gains an evolution feat; class feats follow at 2nd level and every even level.<hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=77\">Summoner Spellcasting</a></h4><p>Your link to your eidolon grants you limited magic connected to your eidolon's nature. You are a spellcaster and can cast spells using the <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2734\">Cast a Spell</a> activity. As a summoner, when you cast spells, your incantations call upon forces related to the spellcasting tradition determined by your eidolon, and your gestures often echo the shape of the rune that you and your eidolon share.</p><p>Each day, you can cast one 1st-rank spell. You must know spells to cast them, and you learn them via the spell repertoire class feature. The number of spells you can cast each day is called your spell slots. As you increase in level as a summoner, the magical link with your eidolon grants you additional spell slots per day, as well as higher ranks of spells. Your total number of spell slots and the highest rank of spells you can cast are shown on the Summoner Spells per Day table. Some of your spells require you to attempt a spell attack to see how effective they are, or have your enemies roll against your spell DC (typically by attempting a saving throw). Since your key attribute is Charisma, your <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2292\">spell attack modifier</a> and <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2293\">spell DC</a> use your Charisma modifier.</p><p>When you gain spell slots of 2nd rank and higher, you can fill those slots with stronger versions of lower-rank spells. This increases the spell's rank, heightening it to match the spell slot. You must have a spell in your spell repertoire at the rank you want to cast it in order to heighten it to that rank. Many spells have specific improvements when they are heightened to certain ranks. The signature spells class feature lets you heighten certain spells freely.</p><p>Some of your spells are cantrips. A cantrip is a special type of spell that doesn't use spell slots. You can cast a cantrip at will, any number of times per day. A cantrip is always automatically heightened to half your level rounded up— this is usually equal to the highest rank of summoner spell slot you have. For example, as a 1st-level summoner, your cantrips are 1st-rank spells, and as a 5th-level summoner, your cantrips are 3rd-rank spells.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=77\">Link Spells</a></h4><p>Your connection to your eidolon allows you to cast link spells, special spells that have been forged through your shared connection with your eidolon. Link spells are a type of focus spell. It costs 1 Focus Point to cast a focus spell, and you start with a focus pool of 1 Focus Point. You refill your focus pool during your daily preparations, and you can regain 1 Focus Point by spending 10 minutes using the Refocus activity to specifically connect with your eidolon, such as by having a heart-to-heart conversation, playing together, or meditating in unison on the nature of your bond.</p><p>Focus spells are automatically heightened to half your level rounded up, much like cantrips. Focus spells don't require spell slots; you can't cast them using spell slots. Certain feats give you more focus spells. The maximum Focus Points your focus pool can hold is equal to the number of focus spells you have, but can never be more than 3 points. The full rules for focus spells appear <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2228\">here</a>.</p><p>You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2915\"><i>evolution surge</i></a> link spell, which allows you to grant your eidolon one of several useful benefits.</p><p>Link cantrips are special link spells that don't cost Focus Points, so you can cast them as often as you like. Link cantrips are in addition to the cantrips you choose from your tradition's spell list. Generally, only feats can give you more link cantrips. Unlike other cantrips, you can't swap out link cantrips gained from summoner feats at a later level, unless you swap out the specific feat via retraining. You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2913\"><i>boost eidolon</i></a> link cantrip, which briefly improves your eidolon's capabilities, allowing them to attack with greater power.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=77\">Evolution Feat</a></h4><p>Evolution feats are a special type of summoner class feat that allow you to customize your eidolon through your shared link. You select one <a href=\"https://2e.aonprd.com/Traits.aspx?ID=959\">evolution</a> feat for your eidolon at 1st level, representing the differences that make them unique from other eidolons of their type. If you retrain this feat, the feat you replace it with must also be an evolution feat.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=77\">Shared Vigilance</a></h4><p>You and your eidolon work together to remain alert to threats around you, allowing you to perceive far more together than you could individually. Your proficiency rank in Perception and your eidolon’s proficiency rank in Perception increase to expert.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=77\">Eidolon Symbiosis</a></h4><p>Your connection with your eidolon strengthens, granting your eidolon access to a new ability depending on their type, as described in Eidolon Abilities in each eidolon’s entry.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=77\">Twin Juggernauts</a></h4><p>You and your eidolon fight off physical hardship together with your shared life force. Your proficiency rank for Fortitude saves and your eidolon’s proficiency rank for Fortitude saves increase to master. When you roll a success on a Fortitude save, you get a critical success instead. When your eidolon rolls a success on a Fortitude save, they get a critical success instead.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=77\">Eidolon Transcendence</a></h4><p>Your connection with your eidolon approaches its peak, granting your eidolon access to a powerful new ability depending on their type, as described in Eidolon Abilities in each eidolon’s entry. In addition, choose one of your eidolon’s attribute modifiers to increase by 1.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=77\">Instant Manifestation</a></h4><p>You can manifest your eidolon with incredible speed. You can use Manifest Eidolon as a single action, instead of a three-action activity.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=77",
-  "note": "Описание есть только в оригинале Archives of Nethys."
+  "html": "<h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/summoner\">Сотворение заклинаний призывателя</a></h4>Ваша связь с эйдолоном дарует вам ограниченную магию, связанную с природой вашего эйдолона. Вы являетесь заклинателем и можете сотворять заклинания, используя действие <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">Сотворение заклинания</a>. Как призыватель, когда вы Сотворяете заклинания, ваши заклинания взывают к силам, связанным с традицией магии, определяемой вашим эйдолоном, а ваши жесты часто повторяют форму руны, которую вы и ваш эйдолон разделяете.<br>\nКаждый день вы можете сотворить одно заклинание 1 круга. Вы должны знать заклинания, чтобы их сотворять, и вы изучаете их через классовую особенность «репертуар заклинаний». Количество заклинаний, которые вы можете сотворять каждый день, называется ячейками заклинаний. По мере повышения уровня призывателя магическая связь с вашим эйдолоном даёт вам дополнительные ячейки заклинаний в день, а также заклинания более высоких кругов. Общее количество ваших ячеек заклинаний и наивысший круг заклинаний, которые вы можете сотворять, показаны в таблице «Заклинания призывателя в день». Некоторые из ваших заклинаний требуют, чтобы вы совершили проверку атаки заклинанием, чтобы определить их эффективность, или чтобы ваши враги совершали броски против вашей СЛ заклинаний (обычно с помощью испытания). Поскольку ваша ключевая характеристика — Харизма, ваши <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2292\" href=\"https://pf2.ru/rules/spell attack rolls?rule=2292\">проверка атаки заклинанием</a> и <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2293\" href=\"https://pf2.ru/rules/spell dc?rule=2293\">СЛ заклинаний</a> используют модификатор Харизмы.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/summoner\">Заклинания связки</a></h4>Ваша связь с эйдолоном позволяет вам сотворять заклинания связки — особые заклинания, созданные через вашу общую связь с эйдолоном. Заклинания связки являются разновидностью фокальных заклинаний. Чтобы сотворить фокальное заклинание, требуется 1 фокальный пункт, и вы начинаете с пулом фокальных пунктов размером в 1 фокальный пункт. Вы восполняете свой пул фокальных пунктов во время ежедневных приготовлений и можете восстановить 1 фокальный пункт, потратив 10 минут на действие <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2621\" href=\"https://pf2.ru/actions/refocus\">Фокусировка</a>, чтобы специально настроиться на связь с эйдолоном, например, проведя откровенный разговор, поиграв вместе или помедитировав в унисон над природой вашей связи.<br>\nФокальные заклинания автоматически усиливаются до половины вашего уровня с округлением вверх, как и фокусы. Фокальные заклинания не требуют ячеек; вы не можете сотворять их с помощью ячеек. Некоторые черты дают вам больше фокальных заклинаний. Максимальное количество фокальных пунктов, которое может вмещать ваш пул, равно числу имеющихся у вас фокальных заклинаний, но не может превышать 3. Полные правила фокальных заклинаний приведены в разделе <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2228\" href=\"https://pf2.ru/rules/focus spells?rule=2228\">фокальные заклинания</a>.<br>\nВы изучаете заклинание связки <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2915\" href=\"https://pf2.ru/spells/evolution surge\">всплеск эволюции</a>, которое позволяет вам даровать вашему эйдолону одно из нескольких полезных преимуществ.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/summoner\">Черта эволюции</a></h4>Черты эволюции — это особый тип классовых черт призывателя, которые позволяют вам настраивать вашего эйдолона через вашу общую связь. Вы выбираете одну черту <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/959\" href=\"https://pf2.ru/traits/evolution\">эволюции</a> для вашего эйдолона на 1 уровне, которая отражает отличия, делающие его уникальным среди других эйдолонов его типа. Если вы переучиваете эту черту, заменяющая черта также должна быть чертой эволюции.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/summoner\">Общая бдительность</a></h4>Вы и ваш эйдолон работаете вместе, чтобы оставаться бдительными к угрозам вокруг, что позволяет вам замечать гораздо больше вместе, чем по отдельности. Ваш уровень умения во Внимании и уровень умения вашего эйдолона во Внимании повышаются до экспертного.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/summoner\">Симбиоз эйдолона</a></h4>Ваша связь с эйдолоном укрепляется, давая вашему эйдолону доступ к новой способности в зависимости от его типа, как описано в разделе «Способности эйдолона» в записи каждого эйдолона.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/summoner\">Близнецы-исполины</a></h4>Вы и ваш эйдолон совместно противостоите физическим невзгодам с помощью вашей общей жизненной силы. Ваш уровень умения в испытаниях Стойкости и уровень умения вашего эйдолона в испытаниях Стойкости повышаются до мастерского. Когда вы получаете успех в испытании Стойкости, он считается для вас критическим успехом. Когда ваш эйдолон получает успех в испытании Стойкости, он считается для него критическим успехом.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/summoner\">Трансцендентность эйдолона</a></h4>Ваша связь с эйдолоном достигает пика, давая вашему эйдолону доступ к мощной новой способности в зависимости от его типа, как описано в разделе «Способности эйдолона» в записи каждого эйдолона. Вдобавок выберите один модификатор характеристики вашего эйдолона и увеличьте его на 1.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/summoner\">Мгновенное проявление</a></h4>Вы можете проявить своего эйдолона с невероятной скоростью. Вы можете «Проявить эйдолона» за одно действие вместо трёх действий.\n        </div>\n      </div>\n      <div class=\"non-print\">\n        <br />\n        <i>Перевод выполнил: Beanshee</i>\n      </div>\n    </div>\n    <div class=\"tab-content\"",
+  "url": "https://2e.aonprd.com/Classes.aspx?ID=77"
  },
  "group-eidolon": {
   "name": "Эйдолон",
-  "html": "<p>You have a connection with a powerful and usually otherworldly entity called an eidolon, and you can use your life force as a conduit to manifest this ephemeral entity into the mortal world. Magic also flows through this conduit from your eidolon into you, so your eidolon determines the type of spells you cast and the spell list you choose from.</p><p>Choose a type of <a href=\"https://2e.aonprd.com/Eidolons.aspx\">eidolon</a> from the options you have access to. When you choose your eidolon, you also determine their appearance and general form, within the parameters for that particular type of eidolon. Once you establish your eidolon's type and general appearance, these features can't be changed later, except by selecting special evolution feats that can cause your eidolon to develop new features.</p><p>Your magical connection with your eidolon takes the form of a sigil on each of your bodies. As long as your eidolon is manifested, the sigil glows with light and can't be covered or disguised via any means; it will shine through clothing, appear over cloaks, and remain unaffected by obfuscating magic. This, combined with the way that the two of you clearly act in tandem, makes it readily apparent to an intelligent observer that the two of you are connected in some way, even if the person has never encountered a summoner before.</p><p>You bring your eidolon into reality with the Manifest Eidolon action.</p><p>Your eidolon is no mere minion. They don't have the minion or summoned trait, and the two of you work together and coordinate your actions. You and your eidolon share your actions and multiple attack penalty. Each round, you can use any of your actions (including reactions and free actions) for yourself or your eidolon.</p><p>You coordinate your actions with your eidolon more efficiently when you Act Together.</p><p>Your connection with your eidolon allows you to communicate with them telepathically at all times, even when they aren't manifested. You also gain the Share Senses action.</p><p>Lastly, the connection between you and your eidolon means you both share a single pool of Hit Points. Damage taken by either you or the eidolon reduces your Hit Points, while healing either of you recovers your Hit Points. You share temporary Hit Points as well. Like with your actions, if you and your eidolon are both subject to the same effect that affects your Hit Points, you apply those effects only once (applying the greater effect, if applicable). For instance, if you and your eidolon get caught in an area effect that would heal or damage you both, only the greater amount of healing or damage applies.</p><p>Your eidolon can't wear or use magic items, except for items with the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=958\">eidolon</a> trait. An eidolon can have up to two items <a href=\"https://2e.aonprd.com/Rules.aspx?ID=3138\">invested</a>. Your eidolon's link to you means they can benefit from certain magic items invested by you. <ul><li>Your eidolon gains item bonuses to Perception and skills from any magical items that you have invested.</li><li>Your eidolon increases their item bonus to AC based on your armor's <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2785\"><i>armor potency rune</i></a> or <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3058\"><i>bands of force</i></a>. They also gain an item bonus to their saves from the <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2786\"><i>resilient rune</i></a> on your armor or from your bands of force. Other permanent items that grant or increase item bonuses to AC and saves might convey a similar benefit, as determined by the GM.</li><li>Your eidolon's Strikes benefit from the fundamental and property runes on your <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3086\"><i>handwraps of mighty blows</i></a>. Alternatively, you can Invest a magic weapon (even though magic weapons can't normally be Invested) to share its fundamental and property runes with your eidolon. You share these benefits only while you're holding the weapon, and you can have no more than one weapon invested in this way at a time. In either case, the eidolon gains only the benefits that can apply to their attacks, with the same limitations noted in <i>handwraps of mighty blows</i>.</li></ul></p><p>If you or your eidolon become <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=92\">slowed</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=93\">stunned</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=89\">quickened</a>, or otherwise affected by something that changes the actions you gain at the start of each turn, it affects your shared actions. However, if you are both subject to such an effect, apply only the more severe one. For instance, if either you or your eidolon were slowed 1, you would start your turn with one fewer action, but if you were both slowed 1, you would still lose only 1 action, rather than adding the two slowed effects together. However, if you were slowed 1 and your eidolon slowed 2, you'd have 2 fewer actions, because that's the more severe effect. If only one of you becomes restricted in how you can spend your actions, that restriction doesn't automatically extend to the other; for example, if your eidolon became <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=81\">immobilized</a> or <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=87\">petrified</a>, they wouldn't be able to move, but you could still use your actions to move. The GM resolves any situation that's unclear.</p><p>You, as the player, control both your summoner and your eidolon, and the two are generally considered to cooperate unless you decide for them not to. While a summoner's link with an eidolon is a partnership, ultimately the eidolon is linked to you, not the other way around. If there's ever a conflict of who should act, you win out over your eidolon. This means that if the eidolon comes under an effect that would take their actions out of your control, such as the <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=63\">confused</a> or <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=64\">controlled</a> condition, you can use all of your shared actions so your eidolon doesn't have any actions remaining to cause trouble (as long as you are able to act). However, if you came under such an effect, you would simply use all your shared actions, preventing your eidolon from acting.</p><p>While your eidolon is unmanifested, they typically can't be targeted or take any actions. The duration of anything affecting the eidolon still passes. Effects that change over time, such as the <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=76\">frightened</a> condition, still advance at the typical time; effects that can be adjusted using actions, such as reducing the <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=91\">sickened</a> condition, can't be reduced by an unmanifested eidolon. The GM makes the ruling for how specific effects work when it's unclear.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=77"
+  "html": "У вас есть связь с могущественной и обычно потусторонней сущностью, называемой эйдолоном, и вы можете использовать свою жизненную силу как проводник, чтобы проявить эту эфемерную сущность в мире смертных. Магия также течёт по этому каналу от вашего эйдолона к вам, поэтому ваш эйдолон определяет тип заклинаний, которые вы Сотворяете, и список заклинаний, из которого вы выбираете.<br>\nВыберите тип эйдолона из доступных вам вариантов. Когда вы выбираете эйдолона, вы также определяете его внешность и общую форму в рамках параметров, установленных для данного типа эйдолона. После того как вы установите тип и общий облик эйдолона, эти черты нельзя будет изменить впоследствии, за исключением выбора особых черт эволюции, которые могут дать вашему эйдолону новые особенности.<br>\nВаша магическая связь с эйдолоном принимает форму символа на каждом из ваших тел. Пока ваш эйдолон проявлен, символ светится и не может быть скрыт или замаскирован никакими средствами; он будет сиять сквозь одежду, появляться поверх плащей и оставаться не подверженным магии сокрытия. Это, в сочетании с тем, как вы оба действуете согласованно, делает очевидным для внимательного наблюдателя, что вы связаны друг с другом, даже если этот человек никогда раньше не встречал призывателя.<br>\nВы призываете своего эйдолона в реальность с помощью действия «Проявление эйдолона».\nВаш эйдолон — не просто прислужник. Он не обладает дескрипторами «подручный» или «призванный», и вы действуете сообща, координируя свои действия.\n<br>\nВы и ваш эйдолон используете общий запас действий и разделяете общий штраф за последовательные атаки. Каждый раунд вы можете использовать любые из ваших действий (включая ответные и свободные действия) как для себя, так и для своего эйдолона.\n<br>\nВы координируете свои действия с эйдолоном более эффективно, когда используете действие «Действовать сообща».\nВаша связь с эйдолоном позволяет вам в любое время телепатически общаться с ним, даже когда он не проявлен. Вы также получаете действие «Обмен чувствами».\nНаконец, связь между вами и вашим эйдолоном означает, что вы имеете общий запас Пунктов Здоровья (ПЗ). Урон, полученный вами или вашим эйдолоном, уменьшает ваши ПЗ, а исцеление любого из вас восстанавливает ваш общий запас. Вы также разделяете общие временные ПЗ. Как и в случае с действиями, если вы и ваш эйдолон одновременно подвергаетесь одному и тому же эффекту, влияющему на ваши ПЗ, этот эффект применяется только один раз (при необходимости применяется более сильный эффект).<br>\nНапример, если вы и ваш эйдолон попадаете в область действия эффекта, который исцеляет вас обоих или наносит вам обоим урон, применяется только наибольшее значение исцеления или урона.",
+  "url": "https://pf2.ru/classes/summoner"
  },
  "eidolon-aberrant": {
-  "name": "Aberrant",
-  "html": "<p><b>Size</b> Medium or Small</p><p><b>Suggested Attacks</b> claw (slashing), jaws (piercing), tentacle (bludgeoning)</p><ul><li>Str</li><li>Dex</li><li>Con 2</li><li>Int 1</li><li>Wis 1</li><li>Cha -1</li><li> AC ( Dex cap)</li></ul><p><b>Skills</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=36\">Athletics</a>, <a href=\"https://2e.aonprd.com/Skills.aspx?ID=44\">Occultism</a></p><p><b>Senses</b> <a href=\"https://2e.aonprd.com/MonsterAbilities.aspx?ID=59\">darkvision</a></p><p><b>Language</b> <a href=\"https://2e.aonprd.com/Languages.aspx?ID=164\">Aklo</a></p><p><b>Speed</b> 25 feet</p><hr><p><b>Eidolon Abilities</b></p><ul><li><b>Initial</b> Surprising Anatomy <span class=\"action-icon\">5</span></li><li><b>Symbiosis</b> Unfathomable Mind</li><li><b>Transcendence</b> Maddening Whispers</li></ul><p><b>Trigger</b> An enemy adjacent to your eidolon deals damage to your eidolon; <b>Effect</b> Your eidolon's form shifts horribly to retaliate against the attacker. Your eidolon makes a melee unarmed Strike against the triggering enemy.</p><p>Those who try to touch your eidolon's mind find their own minds shattered. When your eidolon succeeds at a saving throw against a mental effect from a creature, that creature takes 4d6 mental damage with a basic Will save against your spell DC. A creature who fails this save is also <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=94\">stupefied</a> 1 (stupefied 2 on a critical failure). At 9th level and every 2 levels thereafter, the damage increases by 1d6.</p><p>Your aberrant eidolon utters terrible secrets about the true nature of the universe. They can cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1731\"><i>unfathomable song</i></a> once per day as an innate occult spell. Your eidolon can Sustain this spell as a free action if they spend at least one action Striding toward one of the targets.</p>",
-  "url": "https://2e.aonprd.com/Eidolons.aspx?ID=14",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Абберация",
+  "html": "<b>Источник:</b> <a class=\"item-link quicklink item-link--source\" data-key=\"source/355\" href=\"https://pf2.ru/sources/impossible magic\">Невозможная магия</a>.<br/>\nВаш эйдолон — это ужасающий, непостижимый кошмар, созданный по образу и подобию существ, которые обязаны своим существованием Внешним богам и Великим Древним. Эйдолоны-абберации бывают самых разных форм, хотя их анатомия часто кажется искажённой и невозможной. Большинство смертных не могут даже взглянуть на эйдолонов-аббераций без того, чтобы у них не разболелась голова или не началась паническая атака, но ваши познания в оккультизме приучили вас справляться с этим страхом.<br/>\n<b>Традиция:</b> оккультная.<br/>\n<b>Родной план:</b> измерение Сна или <a class=\"item-link quicklink item-link--plane\" data-key=\"plane/26\" href=\"https://pf2.ru/planes/the universe\">Вселенная</a>.\n<hr/>\n<b>Размер:</b> средний или небольшой.<br/>\n<b>Рекомендуемые атаки:</b> когти (режущий), челюсти (колющий), щупальца (дробящий).<br/>\n<b>Характеристики эйдолона:</b> <i>вын</i> +2, <i>Инт</i> +1, <i>Мдр</i> +1, <i>Хар</i> -1.<br/>\n<b>Навыки:</b> Атлетика, Оккультизм.<br/>\n<b>Способы восприятия:</b> <a class=\"item-link quicklink link--popup item-link--monsterability\" data-key=\"monsterability/59\" href=\"https://pf2.ru/monsterabilities/darkvision\">Ночное зрение</a>.<br/>\n<b>Языки:</b> <i>акло</i>.<br/>\n<b>Скорость:</b> 25 футов.\n<hr/>\n<b>Способности эйдолона:</b> <i>начальные</i> — удивительная анатомия; <i>симбиоз</i> — непостижимый разум; <i>трансцендентность</i> — сводящий с ума шёпот.\n<h2 class=\"h2-header\">Удивительная анатомия <span aria-label=\"Reaction\" class=\"action-icon\" role=\"img\" title=\"Reaction\">5</span></h2>\n<div class=\"item-traits--text\">\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/958\" href=\"https://pf2.ru/traits/eidolon\" itemid=\"958\" itemtype=\"traits\">Эйдолон</a></span>\n</div>\n<b>Условие:</b> враг, находящийся рядом с вашим эйдолоном, наносит ему урон. <b>Эффект:</b> ваш эйдолон принимает жуткую форму, чтобы нанести ответный удар нападающему. Ваш эйдолон совершает безоружный удар в ближнем бою против спровоцировавшего его врага.\n<h2 class=\"h2-header\">Непостижимый разум\n<span class=\"item-type\">7 уровень</span>\n</h2>\n<div class=\"item-traits--text\">\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/647\" href=\"https://pf2.ru/traits/mental\" itemid=\"647\" itemtype=\"traits\">Ментальный</a></span>\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/661\" href=\"https://pf2.ru/traits/nonlethal\" itemid=\"661\" itemtype=\"traits\">Несмертельное</a></span>\n</div>\nТе, кто попытается проникнуть в разум вашего эйдолона, обнаружат, что их собственный разум разрушен. Когда ваш эйдолон успешно проходит испытание против ментального воздействия существа, это существо получает 4d6 ментального урона (обычное испытание Воли против вашего СЛ заклинания). Существо, провалившее это испытание, также становится <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/94\" href=\"https://pf2.ru/conditions/stupefied\">ошеломлённым</a> 1 (ошеломлённым 2 при критическом провале). На 9 уровне и каждые 2 уровня после ментальный урон увеличивается на 1d6.\n<h2 class=\"h2-header\">Сводящий с ума шёпот\n<span class=\"item-type\">17 уровень</span>\n</h2>\nВаш эйдолон-абберация раскрывает ужасные тайны об истинной природе мироздания. Он может сотворить <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1731\" href=\"https://pf2.ru/spells/unfathomable song\">непостижимую песнь</a> 1 в день как врождённое оккультное заклинание. Эйдолон может Поддержать действие в качестве свободного действия, если потратит хотя бы 1 действие на Перемещение в сторону цели.",
+  "url": "https://pf2.ruhttps://pf2.ru/summonereidolons/aberrant",
+  "source": "Impossible Magic"
  },
  "eidolon-angel": {
-  "name": "Angel",
-  "html": "<p><b>Size</b> Medium or Small</p><p><b>Suggested Attacks</b> fist (bludgeoning), wing (bludgeoning), unarmed attacks shaped like a weapon</p><ul><li>Str</li><li>Dex</li><li>Con 1</li><li>Int -1</li><li>Wis 1</li><li>Cha 2</li><li> AC ( Dex cap)</li></ul><p><b>Skills</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=39\">Diplomacy</a>, <a href=\"https://2e.aonprd.com/Skills.aspx?ID=46\">Religion</a></p><p><b>Senses</b> <a href=\"https://2e.aonprd.com/MonsterAbilities.aspx?ID=59\">darkvision</a></p><p><b>Language</b> <a href=\"https://2e.aonprd.com/Languages.aspx?ID=115\">Empyrean</a></p><p><b>Speed</b> 25 feet</p><hr><p><b>Eidolon Abilities</b></p><ul><li><b>Initial</b> Hallowed Strikes</li><li><b>Symbiosis</b> Traveler's Aura</li><li><b>Transcendence</b> Angelic Mercy</li></ul><p>Your eidolon's unarmed Strikes gain the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=517\">holy</a> trait and deal 1 extra spirit damage to unholy creatures and creatures with weakness to holy. Additionally, your eidolon can make <a href=\"https://2e.aonprd.com/Traits.aspx?ID=661\">nonlethal</a> attacks with their unarmed attacks without taking the usual –2 circumstance penalty.</p><p>Your eidolon emanates a powerful aura that protects creatures as they travel. Your eidolon and their allies (including you) within a 20-foot emanation are protected from severe heat and cold, and your eidolon is never <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> to creatures inside the aura that are of a lower level than you. When you gain the transcendence class feature, your eidolon and allies in the aura are protected from environmental damage from any plane, including severe and extreme heat and cold as well as more unusual dangers.</p><p>Your eidolon can cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1467\"><i>cleanse affliction</i></a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1469\"><i>clear mind</i></a>, and <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1554\"><i>heal</i></a> once per day each as 9th-rank divine innate spells.</p>",
-  "url": "https://2e.aonprd.com/Eidolons.aspx?ID=15",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Ангел",
+  "html": "<b>Источник:</b> <a class=\"item-link quicklink item-link--source\" data-key=\"source/355\" href=\"https://pf2.ru/sources/impossible magic\">Невозможная магия</a>.<br/>\nВаш эйдолон — небесный посланник, член ангельского воинства, обладающий уникальной связью с вами, которая позволяет ему нести послания небес в мир смертных вместе с вами. Большинство эйдолонов-ангелов имеют гуманоидную форму; у них есть оперённые крылья, светящиеся глаза, нимбы или иные ангельские черты. Однако некоторые из них принимают облик меньших по размеру ангельских служителей, таких как крылатый шлем-ангел <a class=\"item-link quicklink item-link--monster\" data-key=\"monster/2814\" href=\"https://pf2.ru/monsters/cassisian\">кассисиан</a>.  Вам двоим суждено сыграть важную роль в планах небесных сфер. Несмотря на то что ваш эйдолон — настоящий ангел, его связь с вами как со смертным не позволяет ему провести ритуал <a class=\"item-link quicklink link--popup item-link--ritual\" data-key=\"ritual/141\" href=\"https://pf2.ru/rituals/angelic messenger\">ангельский вестник</a>, даже если он каким-то образом узнает о нём.<br/>\n<b>Традиция:</b> сакральная.<br/>\n<b>Родной план:</b> <a class=\"item-link quicklink item-link--plane\" data-key=\"plane/40\" href=\"https://pf2.ru/planes/elysium\">Элизиум</a>, <a class=\"item-link quicklink item-link--plane\" data-key=\"plane/41\" href=\"https://pf2.ru/planes/heaven\">Небеса</a> или <a class=\"item-link quicklink item-link--plane\" data-key=\"plane/44\" href=\"https://pf2.ru/planes/nirvana\">Нирвана</a>.\n<hr/>\n<b>Размер:</b> средний или небольшой.<br/>\n<b>Рекомендуемые атаки:</b> кулак (дробящий), крыло (дробящий), безоружные атаки в форме оружия.<br/>\n<b>Характеристики эйдолона:</b> <i>вын</i> +1, <i>Инт</i> -1, <i>Мдр</i> +1, <i>Хар</i> +2.<br/>\n<b>Навыки:</b> Дипломатия, Религия.<br/>\n<b>Внимание:</b> <a class=\"item-link quicklink link--popup item-link--monsterability\" data-key=\"monsterability/59\" href=\"https://pf2.ru/monsterabilities/darkvision\">Ночное зрение</a>.<br/>\n<b>Языки:</b> <i>эмпирейский</i>.<br/>\n<b>Скорость:</b> 25 футов.\n<hr/>\n<b>Способности эйдолона:</b> <i>начальные</i> — священные удары; <i>симбиоз</i> — аура путешественника; <i>трансцендентность</i> — ангельское милосердие.\n<h2 class=\"h2-header\">Священные удары</h2>\nБезоружные атаки вашего эйдолона обретают дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/517\" href=\"https://pf2.ru/traits/holy\">священный</a> и наносят 1 дополнительный урона духом по нечестивым существам и существам с уязвимостью к дескриптору священный. В дополнение к этому он способен выполнять <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/661\" href=\"https://pf2.ru/traits/nonlethal\">несмертельные</a> атаки своими безоружными ударами без ситуативного штрафа –2.\n<h2 class=\"h2-header\">Аура путешественника\n<span class=\"item-type\">7 Уровень</span>\n</h2>\n<div class=\"item-traits--text\">\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/542\" href=\"https://pf2.ru/traits/aura\" itemid=\"542\" itemtype=\"traits\">Аура</a></span>\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/579\" href=\"https://pf2.ru/traits/divine\" itemid=\"579\" itemtype=\"traits\">Сакральный</a></span>\n</div>\nВаш эйдолон излучает мощную ауру, которая защищает существ во время их путешествия. Ваш эйдолон и его союзники (включая вас) в пределах 20-футовой эманации защищены от сильной жары и холода, а вашего эйдолона нельзя <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнуть врасплох</a> в отношении существ внутри ауры, чей уровень ниже вашего. Когда вы получаете классовую особенность Трансцендентность, ваш эйдолон и союзники в ауре получают защиту от урона окружающей среды на любом плане, в том числе от сильной и экстремальной жары и холода, а также от более необычных опасностей.\n<h2 class=\"h2-header\">Ангельское милосердие\n<span class=\"item-type\">17 Уровень</span>\n</h2>\nВаш эйдолон может сотворить <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1467\" href=\"https://pf2.ru/spells/cleanse affliction\">избавление от недуга</a>, <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1469\" href=\"https://pf2.ru/spells/clear mind\">очищение разума</a> и <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1554\" href=\"https://pf2.ru/spells/heal\">излечение</a> 1 в день как врождённое сакральное заклинание 9 круга.",
+  "url": "https://pf2.ruhttps://pf2.ru/summonereidolons/angel",
+  "source": "Impossible Magic"
  },
  "eidolon-anger-phantom": {
-  "name": "Anger Phantom",
-  "html": "<p><b>Size</b> Medium or Small</p><p><b>Suggested Attacks</b> fist (bludgeoning), tendril (bludgeoning), unarmed attacks shaped like a weapon</p><ul><li>Str</li><li>Dex</li><li>Con 3</li><li>Int 0</li><li>Wis -1</li><li>Cha 1</li><li> AC ( Dex cap)</li></ul><p><b>Skills</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=40\">Intimidation</a>, <a href=\"https://2e.aonprd.com/Skills.aspx?ID=44\">Occultism</a></p><p><b>Senses</b> <a href=\"https://2e.aonprd.com/MonsterAbilities.aspx?ID=59\">darkvision</a></p><p><b>Language</b> one common mortal language the eidolon spoke in life</p><p><b>Speed</b> 25 feet</p><hr><p><b>Eidolon Abilities</b></p><ul><li><b>Initial</b> Furious Strike <span class=\"action-icon\">2</span></li><li><b>Symbiosis</b> Seething Frenzy <span class=\"action-icon\">1</span></li><li><b>Transcendence</b> Anger Aura</li></ul><p>Your eidolon makes a melee Strike. This counts as two attacks when calculating your multiple attack penalty. If this Strike hits, your eidolon deals an extra die of weapon damage and gains a +1 circumstance bonus to the damage roll.</p><p>If you're at least 10th level, increase this to two extra dice with a +2 circumstance bonus, and if you're at least 18th level, increase it to three extra dice with a +3 circumstance bonus.</p><p>Your eidolon's fury boils over into a reckless, out-of-control frenzy. While frenzied, your eidolon is affected by <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2913\"><i>boost eidolon</i></a> and gains temporary Hit Points equal to your level, but takes a –1 penalty to AC. Your eidolon can't voluntarily end the frenzy or start another frenzy while in the frenzy. The frenzy and the accompanying temporary Hit Points last for 1 minute or until your eidolon is no longer manifested, whichever comes first, after which they can't start another frenzy for 1 minute.</p><p>When your eidolon makes a Furious Strike while in a Seething Frenzy, the status bonus from <i>boost eidolon</i> is 3 per damage die. The extra damage die from Furious Strike still doesn't count toward <i>boost eidolon's</i> bonus, as normal for weapon dice added by abilities.</p><p>Your eidolon exudes wrath in an aura, rousing the ire of nearby creatures and causing their defenses to crack as they seethe with rage. Your eidolon gains an anger aura in a 20-foot emanation. The resistances of any creature in the aura, including you, your allies, your enemies, and your eidolon, are reduced by 10. Your eidolon can hold in their rage by spending a single action, which has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=561\">concentrate</a> trait. This reduces the aura's effect to affect only your eidolon. They can take this action again to reinstate the full effect of their aura. Creatures in a barbarian Rage, Seething Frenzy, or similar ability that allows them to channel their anger (such as Blood Frenzy) aren't affected by the anger aura.</p>",
-  "url": "https://2e.aonprd.com/Eidolons.aspx?ID=16",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Фантом гнева",
+  "html": "<b>Источник:</b> <a class=\"item-link quicklink item-link--source\" data-key=\"source/355\" href=\"https://pf2.ru/sources/impossible magic\">Невозможная магия</a>.<br/>\nВаш эйдолон — призрак, потерянная душа, привязанная к миру смертных неугасающим гневом или горькой обидой. Большинство призраков-гуманоидов принимают обычную призрачную или эктоплазменную форму, хотя некоторые обретают гораздо более странный облик. Ваша связь с эйдолоном не даёт последнему поддаться порче и стать нежитью. Вместе вам предстоит решить, стоит ли работать со своим эйдолоном, чтобы тот научился контролировать свой гнев, или превратить его ярость в силу.<br/>\n<b>Традиция:</b> оккультная.<br/>\n<b>Родной план:</b> <a class=\"item-link quicklink item-link--plane\" data-key=\"plane/34\" href=\"https://pf2.ru/planes/ethereal plane\">Эфирный план</a>.\n<hr/>\n<b>Размер:</b> средний или небольшой.<br/>\n<b>Рекомендуемые атаки:</b> кулак (дробящий), щупальце (дробящий), безоружные атаки в форме оружия.<br/>\n<b>Характеристики эйдолона:</b> <i>вын</i> +3, <i>Инт</i> +0, <i>Мдр</i> -1, <i>Хар</i> +1.<br/>\n<b>Навыки:</b> Запугивание, Оккультизм.<br/>\n<b>Способы восприятия:</b> <a class=\"item-link quicklink link--popup item-link--monsterability\" data-key=\"monsterability/59\" href=\"https://pf2.ru/monsterabilities/darkvision\">Ночное зрение</a>.<br/>\n<b>Языки:</b> один обычный язык смертных народов, на котором эйдолон говорил при жизни.<br/>\n<b>Скорость:</b> 25 футов.\n<hr/>\n<b>Способности эйдолона:</b> <i>начальные</i> — яростный удар; <i>симбиоз</i> — бурлящее безумие; <i>трансцендентность</i> — аура гнева.\n<h2 class=\"h2-header\">Яростный удар <span aria-label=\"Two Actions\" class=\"action-icon\" role=\"img\" title=\"Two Actions\">2</span></h2>\n<div class=\"item-traits--text\">\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/958\" href=\"https://pf2.ru/traits/eidolon\" itemid=\"958\" itemtype=\"traits\">Эйдолон</a></span>\n</div>\nВаш эйдолон проводит удар в ближнем бою. При определении штрафа за последовательные атаки это считается двумя атаками. Если удар попадает, эйдолон наносит дополнительную кость урона оружия, а также получает ситуативный бонус +1 к броску урона.\n<h2 class=\"h2-header\">Бурлящее безумие <span aria-label=\"Single Action\" class=\"action-icon\" role=\"img\" title=\"Single Action\">1</span>\n<span class=\"item-type\">7 уровень</span>\n</h2>\n<div class=\"item-traits--text\">\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/561\" href=\"https://pf2.ru/traits/concentrate\" itemid=\"561\" itemtype=\"traits\">Концентрация</a></span>\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/958\" href=\"https://pf2.ru/traits/eidolon\" itemid=\"958\" itemtype=\"traits\">Эйдолон</a></span>\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/590\" href=\"https://pf2.ru/traits/emotion\" itemid=\"590\" itemtype=\"traits\">Эмоции</a></span>\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/647\" href=\"https://pf2.ru/traits/mental\" itemid=\"647\" itemtype=\"traits\">Ментальный</a></span>\n</div>\nЯрость вашего эйдолона перерастает в безрассудное, неконтролируемое безумие. В состоянии безумия ваш эйдолон подвергается действию фокуса <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2913\" href=\"https://pf2.ru/spells/boost eidolon\">усилить эйдолона</a> и получает временные ПЗ, равные вашему уровню, но также получает штраф –1 к КБ. Ваш эйдолон не может по своему желанию выйти из состояния безумия или войти в него снова. Безумие и сопутствующие ему временные ПЗ длятся 1 минуту или до тех пор, пока ваш эйдолон не исчезнет, в зависимости от того, что наступит раньше. После этого эйдолон не может впасть в безумие в течение 1 минуты.<br/>\n Когда эйдолон совершает «Яростный удар», находясь в «Бурлящем безумии», бонус состояния от <i>усилить эйдолона</i> равен +3 к каждой кости урона. Дополнительная кость урона от «Яростного удара» по-прежнему не учитывается при расчёте бонуса от <i>усилить эйдолона</i>, как и в случае со всеми костями оружия, добавляемыми способностями.\n<h2 class=\"h2-header\">Аура гнева\n<span class=\"item-type\">17 уровень</span>\n</h2>\n<div class=\"item-traits--text\">\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/542\" href=\"https://pf2.ru/traits/aura\" itemid=\"542\" itemtype=\"traits\">Аура</a></span>\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/590\" href=\"https://pf2.ru/traits/emotion\" itemid=\"590\" itemtype=\"traits\">Эмоции</a></span>\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/647\" href=\"https://pf2.ru/traits/mental\" itemid=\"647\" itemtype=\"traits\">Ментальный</a></span>\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/662\" href=\"https://pf2.ru/traits/occult\" itemid=\"662\" itemtype=\"traits\">Оккультный</a></span>\n</div>\nВаш эйдолон излучает гнев, вызывая ярость у ближайших существ и ослабляя их защиту. Ваш эйдолон создаёт ауру гнева в виде 20-футовой эманации. Какие-либо устойчивости любого существа в ауре, включая вас, ваших союзников, врагов и вашего эйдолона, снижаются на 10. Ваш эйдолон способен поддержать свой гнев, потратив одиночное действие с чертой <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/561\" href=\"https://pf2.ru/traits/concentrate\">концентрация</a>. Это ослабляет действие ауры, и она начинает влиять только на вашего эйдолона. Он может снова выполнить это действие, чтобы аура заработала в полную силу. Существа, находящиеся в «Ярости» варвара, «Бурлящем безумии» или любом другом состоянии, позволяющем им выплеснуть свой гнев (например, «Кровавое неистовство»), не подвержены влиянию «Ауры гнева».",
+  "url": "https://pf2.ruhttps://pf2.ru/summonereidolons/anger%20phantom",
+  "source": "Impossible Magic"
  },
  "eidolon-beast": {
-  "name": "Beast",
-  "html": "<p><b>Size</b> Medium</p><p><b>Suggested Attacks</b> claw (slashing), fangs (piercing), hoof (bludgeoning), horn (piercing), jaws (piercing)</p><ul><li>Str</li><li>Dex</li><li>Con 3</li><li>Int -1</li><li>Wis 1</li><li>Cha 0</li><li> AC ( Dex cap)</li></ul><p><b>Skills</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=40\">Intimidation</a>, <a href=\"https://2e.aonprd.com/Skills.aspx?ID=43\">Nature</a></p><p><b>Senses</b> <a href=\"https://2e.aonprd.com/MonsterAbilities.aspx?ID=69\">low-light vision</a></p><p><b>Language</b> <a href=\"https://2e.aonprd.com/Languages.aspx?ID=119\">Fey</a></p><p><b>Speed</b> 25 feet</p><hr><p><b>Eidolon Abilities</b></p><ul><li><b>Initial</b> Beast's Charge <span class=\"action-icon\">2</span></li><li><b>Symbiosis</b> Primal Roar <span class=\"action-icon\">2</span></li><li><b>Transcendence</b> Whirlwind Maul <span class=\"action-icon\">2</span></li></ul><p>Your eidolon rushes forward, using their momentum to increase the power of their attack. Your eidolon Strides twice and then Strikes. If the eidolon moved at least 20 feet away from their starting position and moved entirely in a straight line, they gain a +1 circumstance bonus to this attack roll.</p><p>Your eidolon unleashes a primal roar or other terrifying noise that fits your eidolon's form. Your eidolon attempts to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2395\">Demoralize</a> each enemy that can hear the roar, comparing the result of a single Intimidation check to the Will DC of each target; this check doesn't take any penalty for not sharing a language.</p><p>Your eidolon lashes out in all directions. They make a melee unarmed Strike against up to four enemies within reach. They can choose different unarmed attacks for each enemy. Each attack counts toward your multiple attack penalty, but you don't increase your penalty until the eidolon has made all their attacks.</p>",
-  "url": "https://2e.aonprd.com/Eidolons.aspx?ID=17",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Зверь",
+  "html": "<b>Источник:</b> <a class=\"item-link quicklink item-link--source\" data-key=\"source/355\" href=\"https://pf2.ru/sources/impossible magic\">Невозможная магия</a>.<br/>\nВаш эйдолон — это проявление жизненной силы природы в виде могущественного магического зверя, который часто имеет черты животного, возможно, даже нескольких видов. Возможно, вы научились соединяться с жизненной силой мира с помощью определённой философии или практики, например, следуя верованиям призывателей богов из Саркориса, или установили эту связь самостоятельно.  В любом случае, ваша связь с эйдолоном позволяет вам наращивать силу и влияние, чтобы защитить свой дом от тех, кто хочет разорить его.<br/>\n<b>Традиция:</b> Первобытная.<br/>\n<b>Родной план:</b> <a class=\"item-link quicklink item-link--plane\" data-key=\"plane/26\" href=\"https://pf2.ru/planes/the universe\">Вселенная</a>.\n<hr/>\n<b>Размер:</b> средний.<br/>\n<b>Рекомендуемые атаки:</b> когти (режущий), клыки (колющий), копыта (дробящий), рога (колющий), челюсти (колющий).<br/>\n<b>Характеристики эйдолона:</b> <i>вын</i> +3, <i>Инт</i> -1, <i>Мдр</i> +1, <i>Хар</i> +0.<br/>\n<b>Навыки:</b> Запугивание, Природа.<br/>\n<b>Внимание:</b> <a class=\"item-link quicklink link--popup item-link--monsterability\" data-key=\"monsterability/69\" href=\"https://pf2.ru/monsterabilities/low-light vision\">Сумеречное зрение</a>.<br/>\n<b>Языки:</b> <i>язык фей</i>.<br/>\n<b>Скорость:</b> 25 футов.\n<hr/>\n<b>Способности эйдолона:</b> <i>начальные</i> — звериный натиск; <i>симбиоз</i> — первобытный рёв; <i>трансцендентность</i> — ураганная колотушка.\n<h2 class=\"h2-header\">Звериный натиск  <span aria-label=\"Two Actions\" class=\"action-icon\" role=\"img\" title=\"Two Actions\">2</span> </h2>\n<div class=\"item-traits--text\">\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/958\" href=\"https://pf2.ru/traits/eidolon\" itemid=\"958\" itemtype=\"traits\">Эйдолон</a></span>\n</div>\nВаш эйдолон устремляется вперёд, используя инерцию движения, чтобы увеличить силу атаки. Ваш эйдолон перемещается дважды, а затем атакует. Если эйдолон отошёл от исходной позиции на расстояние не менее 20 футов, двигаясь по прямой, он получает ситуативный бонус +1 к этой проверке атаки.\n<h2 class=\"h2-header\">Первобытный рёв  <span aria-label=\"Two Actions\" class=\"action-icon\" role=\"img\" title=\"Two Actions\">2</span>\n<span class=\"item-type\">7 Уровень</span>\n</h2>\n<div class=\"item-traits--text\">\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/541\" href=\"https://pf2.ru/traits/auditory\" itemid=\"541\" itemtype=\"traits\">Слух</a></span>\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/958\" href=\"https://pf2.ru/traits/eidolon\" itemid=\"958\" itemtype=\"traits\">Эйдолон</a></span>\n</div>\nВаш эйдолон издаёт первобытный рёв или другой устрашающий звук, соответствующий его облику.  Ваш эйдолон пытается <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2395\" href=\"https://pf2.ru/actions/demoralize\">Деморализовать</a> каждого врага, который может услышать этот рёв, используя исходную проверку Запугивания против СЛ Воля каждой цели; эта проверка игнорируете штраф за отсутствие общего языка.\n<h2 class=\"h2-header\">Ураганная колотушка  <span aria-label=\"Two Actions\" class=\"action-icon\" role=\"img\" title=\"Two Actions\">2</span>\n<span class=\"item-type\">17 Уровень</span>\n</h2>\n<div class=\"item-traits--text\">\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/958\" href=\"https://pf2.ru/traits/eidolon\" itemid=\"958\" itemtype=\"traits\">Эйдолон</a></span>\n</div>\nВаш эйдолон наносит удары во всех направлениях. Он совершает безоружный удар в ближнем бою по четырём врагам в пределах досягаемости. Для каждого врага он может выбрать разные безоружные атаки. Каждая атака засчитывается в счёт штрафа за последовательные атаки, но штраф не увеличивается, пока эйдолон не совершит все свои атаки.",
+  "url": "https://pf2.ruhttps://pf2.ru/summonereidolons/beast",
+  "source": "Impossible Magic"
  },
  "eidolon-construct": {
-  "name": "Construct",
-  "html": "<p><b>Size</b> Medium</p><p><b>Suggested Attacks</b> fist (bludgeoning)</p><ul><li>Str</li><li>Dex</li><li>Con 3</li><li>Int 1</li><li>Wis 0</li><li>Cha -1</li><li> AC ( Dex cap)</li></ul><p><b>Skills</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=35\">Arcana</a>, <a href=\"https://2e.aonprd.com/Skills.aspx?ID=37\">Crafting</a></p><p><b>Senses</b> <a href=\"https://2e.aonprd.com/MonsterAbilities.aspx?ID=59\">darkvision</a></p><p><b>Language</b> one common mortal language</p><p><b>Speed</b> 25 feet</p><hr><p><b>Eidolon Abilities</b></p><ul><li><b>Initial</b> Construct Heart</li><li><b>Symbiosis</b> Reconfigured Evolution</li><li><b>Transcendence</b> Ultimate Reconfiguration</li></ul><p>Your construct eidolon has a link directly to your life force, which renders them a living creature and therefore susceptible to many ailments that bother only the living, though they do possess some resistances to these effects. They don't have a construct's normal immunities, but they do gain a +2 circumstance bonus to saving throws against <a href=\"https://2e.aonprd.com/Traits.aspx?ID=571\">death</a> effects, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=578\">disease</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=669\">poison</a>, and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=737\">spirit</a> effects, as well as effects causing the <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=73\">fatigued</a> or <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=91\">sickened</a> conditions. Additionally, their astral essence bleeds off slowly. The flat check to remove <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent bleed damage</a> from the eidolon is DC 10 (or DC 5 after receiving particularly effective aid).</p><p>Your construct eidolon is particularly easy to reconfigure, gaining an additional evolution that suits both of your whims. Choose one additional evolution feat of 6th level or lower. Your eidolon gains that feat. You can Retrain this feat for any other evolution feat of 6th level or lower with only a single day of downtime if you succeed at a Crafting check with a standard DC of your eidolon's level. If you fail, you can try again on a later day. Many summoners choose <a href=\"https://2e.aonprd.com/Feats.aspx?ID=9246\">Eidolon's Wrath</a> for this ability.</p><p>Your construct eidolon becomes even more customizable. Choose an evolution feat of 16th level or lower. Your eidolon gains that feat. You can spend downtime to adjust it using Crafting, just like the feat from reconfigured evolution. Many summoners select <a href=\"https://2e.aonprd.com/Feats.aspx?ID=9277\">Ever-Vigilant Senses</a> for this ability.</p>",
-  "url": "https://2e.aonprd.com/Eidolons.aspx?ID=18",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Конструкция",
+  "html": "Ваш эйдолон — это ментальная конструкция, основанная на астральной мыслеформе, которая обретает физическое присутствие и жизнь благодаря связи с вами. Его форма ограничена лишь вашим воображением. Внешний вид и физическая форма вашего эйдолона зависят от вашего общего представления о том, каким он должен быть: от часовых механизмов до плюшевых кукол и всего, что между ними. Нередко внешний вид эйдолона сильно меняется по мере его эволюции. Поскольку ваш эйдолон создан из астральной сущности, он не бездумный слуга, а полноценное мыслящее существо со своими идеями, целями и даже эмоциями. Эти сущности чрезвычайно разнообразны. Многие эйдолоны-конструкции возникают в результате мощной симбиотической связи с обитателями астрала, но есть и те, что появляются из забытых воспоминаний древних империй и ремесленных изделий, дрейфующих по Серебряному Морю Астрального плана.<br>\n<b>Традиция:</b> Мистическая.<br>\n<b>Родной план:</b> <a class=\"item-link quicklink item-link--plane\" data-key=\"plane/33\" href=\"https://pf2.ru/planes/astral plane\">Астральный план</a>.\n<hr>\n<b>Размер:</b> средний.<br>\n<b>Рекомендуемые атаки:</b> кулак (дробящий).<br>\n<b>Характеристики эйдолона:</b> <i>вын</i> +3, <i>Инт</i> +1, <i>Мдр</i> +0, <i>Хар</i> -1.<br>\n<b>Навыки:</b> Мистицизм, Ремесло.<br>\n<b>Способы восприятия:</b> <a class=\"item-link quicklink link--popup item-link--monsterability\" data-key=\"monsterability/59\" href=\"https://pf2.ru/monsterabilities/darkvision\">Ночное зрение</a>.<br>\n<b>Языки:</b> один обычный язык смертных.<br>\n<b>Скорость:</b> 25 футов.\n<hr>\n<b>Способности эйдолона:</b> <i>начальные</i> — сердце конструкции; <i>симбиоз</i> — реконфигурированная эволюция; <i>трансцендентность</i> — окончательная реконфигурация.\n<h2 class=\"h2-header\">Сердце конструкции</h2>\nВаш эйдолон-конструкт напрямую связан с вашей жизненной силой, что делает его живым существом и, следовательно, подверженным многим недугам, свойственным только живым существам, хотя он и обладает некоторой устойчивостью к этим эффектам. У него нет невосприимчивостей, привычных для других конструкций, но он получает ситуативный бонус +2 к испытаниям против эффектов с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/571\" href=\"https://pf2.ru/traits/death\">смерть</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/578\" href=\"https://pf2.ru/traits/disease\">болезнь</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/669\" href=\"https://pf2.ru/traits/poison\">яд</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/737\" href=\"https://pf2.ru/traits/spirit\">дух</a>, а также эффектов вызывающих состояния <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/73\" href=\"https://pf2.ru/conditions/fatigued\">утомление</a> и <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/91\" href=\"https://pf2.ru/conditions/sickened\">тошнота</a>. Кроме того, его астральная сущность медленно кровоточит энергией. СЛ чистой проверки для снятия <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительного урона от кровотечения</a> с эйдолона равна 10 (СЛ равна 5 после получения особо эффективной помощи).\n<h2 class=\"h2-header\">Реконфигурированная эволюция\n<span class=\"item-type\">7 уровень</span>\n</h2>\nВашего эйдолона-конструкцию особенно легко перенастроить, получив дополнительную эволюцию, которая удовлетворит желания вас обоих. Выберите одну дополнительную черту с дескриптором эволюция 6 уровня или ниже. Ваш эйдолон получает эту черту. Вы можете пройти Переподготовку этой черты и выбрать любую другую черту с дескриптором эволюция 6 уровня или ниже, потратив один день свободного времени, если успешно прошли проверку Ремесла, которая имеет стандартную СЛ для уровня вашего эйдолона. В случае провала вы можете попробовать ещё раз позже. Многие призыватели выбирают для этой способности черту <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/9246\" href=\"https://pf2.ru/feats/eidolon's wrath\">Гнев эйдолона</a>.\n<h2 class=\"h2-header\">Окончательная реконфигурация\n<span class=\"item-type\">17 уровень</span>\n</h2>\nВашего эйдолона-конструкцию становится ещё легче перенастроить. Выберите одну дополнительную черту с дескриптором эволюция 16 уровня или ниже. Ваш эйдолон получает эту черту. Вы можете потратить свободное время на его настройку, используя Ремесло, как и в случае с чертой от «Реконфигурированной эволюции». Многие призыватели выбирают для этой способности черту <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/9277\" href=\"https://pf2.ru/feats/ever-vigilant senses\">Вечно бдительные чувства</a>.",
+  "url": "https://pf2.ruhttps://pf2.ru/summonereidolons/construct",
+  "source": "Impossible Magic"
  },
  "eidolon-demon": {
-  "name": "Demon",
-  "html": "<p><b>Size</b> Medium or Small</p><p><b>Suggested Attacks</b> claw (slashing), horn (piercing), jaws (piercing), tail (bludgeoning), tentacle (bludgeoning), wing (bludgeoning)</p><ul><li>Str</li><li>Dex</li><li>Con 3</li><li>Int 0</li><li>Wis -1</li><li>Cha 1</li><li> AC ( Dex cap)</li></ul><p><b>Skills</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=40\">Intimidation</a>, <a href=\"https://2e.aonprd.com/Skills.aspx?ID=46\">Religion</a></p><p><b>Senses</b> <a href=\"https://2e.aonprd.com/MonsterAbilities.aspx?ID=59\">darkvision</a></p><p><b>Language</b> <a href=\"https://2e.aonprd.com/Languages.aspx?ID=114\">Chthonian</a></p><p><b>Speed</b> 25 feet</p><hr><p><b>Eidolon Abilities</b></p><ul><li><b>Initial</b> Demonic Strikes</li><li><b>Symbiosis</b> Visions of Sin <span class=\"action-icon\">2</span></li><li><b>Transcendence</b> Blasphemous Decree</li></ul><p>Your eidolon's attacks are corrupted by the Outer Rifts and imbued with pure malice and shifting chaos. Your eidolon's unarmed Strikes gain the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=521\">unholy</a> trait and deal an additional 1 spirit damage to holy creatures and creatures with weakness to unholy. Additionally, choose one of your eidolon's unarmed attacks that deals physical damage; it gains your choice of <a href=\"https://2e.aonprd.com/Traits.aspx?ID=724\">versatile</a> B, versatile P, or versatile S.</p><p><b>Frequency</b> once per 10 minutes; <b>Effect</b> Your eidolon summons images of their sin into the mind of a target creature within 30 feet, tormenting and confusing the target. The target must attempt a Will save against your spell DC with the following effects. The effects last until the end of your next turn, but your eidolon can Sustain the effects to a maximum duration of 1 minute. If the target is unholy, it takes a –2 circumstance penalty to its save. Regardless of whether it succeeds, the target becomes temporarily immune for 1 day.</p><p><b>Critical Success</b> The target is unaffected.</p><p><b>Success</b> The target can't use reactions.</p><p><b>Failure</b> The target is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=92\">slowed</a> 1 and can't use reactions.</p><p><b>Critical Failure</b> As failure, and the target is also <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=63\">confused</a> for 1 round. The confusion can't be extended, but the other effects can.</p><p>Your demon utters indescribable words writhing with their associated sin. They can cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1495\"><i>divine decree</i></a> once per day as a 9th-rank spell. You are unaffected by this decree. At 19th level, this becomes a 10th-rank <i>divine decree</i> instead.</p>",
-  "url": "https://2e.aonprd.com/Eidolons.aspx?ID=19",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Демон",
+  "html": "<b>Источник:</b> <a class=\"item-link quicklink item-link--source\" data-key=\"source/355\" href=\"https://pf2.ru/sources/impossible magic\">Невозможная магия</a>.<br/>\nВаш эйдолон — демон, порождение смертного греха, застывшее в хаосе и зле Дальних расселин. Он использует свою связь с вами, чтобы сеять хаос вокруг. Выберите грех, связанный с вашим демоном. Эйдолоны-демоны могут принимать самые разные обличья, как и бесконечные Дальние расселины. Демоны по своей природе не заслуживают доверия, но ваш эйдолон-демон заключил с вами соглашение и в целом его соблюдает, хотя это не значит, что он не пытается сделать всё возможное, чтобы погрузить вашу жизнь в пучину связанного с ним греха. Несмотря на то, что ваш эйдолон — настоящий демон, его связь с вами как со смертным не позволяет ему провести ритуал <a class=\"item-link quicklink link--popup item-link--ritual\" data-key=\"ritual/142\" href=\"https://pf2.ru/rituals/demonic pact\">сделка с демоном</a>, даже если он каким-то образом узнает о нём.<br/>\n<b>Традиция:</b> сакральная.<br/>\n<b>Родной план:</b> <a class=\"item-link quicklink item-link--plane\" data-key=\"plane/45\" href=\"https://pf2.ru/planes/outer rifts\">Дальние расселины</a>.\n<hr/>\n<b>Размер:</b> средний или небольшой.<br/>\n<b>Рекомендуемые атаки:</b> когти (режущий), рога (колющий), челюсти (колющий), хвост (дробящий), щупальце (дробящий), крыло (дробящий).<br/>\n<b>Характеристики эйдолона:</b> <i>вын</i> +3, <i>Инт</i> +0, <i>Мдр</i> -1, <i>Хар</i> +1.<br/>\n<b>Навыки:</b> Запугивание, Религия.<br/>\n<b>Внимание:</b> <a class=\"item-link quicklink link--popup item-link--monsterability\" data-key=\"monsterability/59\" href=\"https://pf2.ru/monsterabilities/darkvision\">Ночное зрение</a>.<br/>\n<b>Языки:</b> <i>хтонический</i>.<br/>\n<b>Скорость:</b> 25 футов.\n<hr/>\n<b>Способности эйдолона:</b> <i>начальные</i> — демонические удары; <i>симбиоз</i> — видения греха; <i>трансцендентность</i> — кощунственный указ.\n<h2 class=\"h2-header\">Демонические удары</h2>\nАтаки вашего эйдолона осквернены энергией Дальних расселин и пропитаны чистой злобой и изменчивым хаосом. Безоружные удары вашего эйдолона приобретают дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/521\" href=\"https://pf2.ru/traits/unholy\">нечестивый</a> и наносят 1 дополнительный урон духом священным существам и существам с уязвимостью к дескриптору нечестивый. Кроме того, выберите одну из безоружных атак вашего эйдолона, наносящую физический урон; она получает на ваш выбор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/724\" href=\"https://pf2.ru/traits/versatile\">универсальное</a> Д, универсальное Ко или универсальное Р.\n<h2 class=\"h2-header\">Видения греха <span aria-label=\"Two Actions\" class=\"action-icon\" role=\"img\" title=\"Two Actions\">2</span>\n<span class=\"item-type\">7 уровень</span>\n</h2>\n<div class=\"item-traits--text\">\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/579\" href=\"https://pf2.ru/traits/divine\" itemid=\"579\" itemtype=\"traits\">Сакральный</a></span>\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/958\" href=\"https://pf2.ru/traits/eidolon\" itemid=\"958\" itemtype=\"traits\">Эйдолон</a></span>\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/590\" href=\"https://pf2.ru/traits/emotion\" itemid=\"590\" itemtype=\"traits\">Эмоции</a></span>\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/647\" href=\"https://pf2.ru/traits/mental\" itemid=\"647\" itemtype=\"traits\">Ментальный</a></span>\n</div>\n<b>Частота:</b> 1 в 10 минут; <b>Эффект:</b> ваш эйдолон вызывает в сознании существа в радиусе 30 футов образы его грехов, мучая и сбивая цель с толку. Существо должно попытаться пройти испытание Воли против вашего СЛ заклинания со следующими эффектами. Эффекты действуют до конца вашего следующего хода, но ваш эйдолон может Поддержать их действие до 1 минуты. Если у существа есть дескриптор нечестивый, оно получает ситуативный штраф –2 к испытаниям. Независимо от результата, существо становится временно невосприимчиво к способности на 1 день.<br/>\n<b>Критический успех:</b> цель избегает эффекта.<br/>\n<b>Успех:</b> цель не может использовать ответные действия.<br/>\n<b>Провал:</b> цель <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/92\" href=\"https://pf2.ru/conditions/slowed\">замедлена</a> 1 и не может использовать ответные действия.<br/>\n<b>Критический провал:</b> аналогично провалу, но цель также получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/63\" href=\"https://pf2.ru/conditions/confused\">замешательство</a> на 1 раунд. Замешательство не может быть продлено, но другие эффекты могут быть.\n<h2 class=\"h2-header\">Кощунственный указ\n<span class=\"item-type\">17 уровень</span>\n</h2>\nВаш демон произносит неописуемые слова, из которых так и сквозит его грех. Он может сотворять <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1495\" href=\"https://pf2.ru/spells/divine decree\">божественное повеление</a> 1 в день как заклинание 9 круга. На вас это повеление не действует. На 19 уровне <i>божественное повеление</i> улучшается до 10 круга.\n<div class=\"sidebar sidebar--right\">\n<div class=\"sidebar-header\">Воплощения греха</div>\nХотя каждый эйдолон-демон олицетворяет свой грех, сами грехи могут быть невероятно разносторонними. Многие призыватели демонов вызывают легко узнаваемых эйдолонов, таких как демоны-искусители в облике обольстительных <a class=\"item-link quicklink item-link--monster\" data-key=\"monster/2897\" href=\"https://pf2.ru/monsters/succubus\">суккуб</a> или демоны-разрушители в облике разрушительных <a class=\"item-link quicklink item-link--monster\" data-key=\"monster/4318\" href=\"https://pf2.ru/monsters/abrikandilu\">абрикандил</a>, но на зов могут откликнуться и другие демоны, в том числе те, которых во Вселенной ещё никто не видел. Призыватель, чьё сердце полно порока, может призвать отвратительного демона-слизь, известного как <a class=\"item-link quicklink item-link--monster\" data-key=\"monster/2898\" href=\"https://pf2.ru/monsters/omox\">омокс</a>, а тот, чьи тайные грехи ещё более странны и ужасны, чем те, о которых может помыслить обычный человек, может призвать демона, чьего облика ещё не было в истории мира смертных.\n</div>",
+  "url": "https://pf2.ruhttps://pf2.ru/summonereidolons/demon",
+  "source": "Impossible Magic"
  },
  "eidolon-devotion-phantom": {
-  "name": "Devotion Phantom",
-  "html": "<p><b>Size</b> Medium or Small</p><p><b>Suggested Attacks</b> fist (bludgeoning), tendril (bludgeoning), unarmed attacks shaped like a weapon</p><ul><li>Str</li><li>Dex</li><li>Con 3</li><li>Int 0</li><li>Wis 0</li><li>Cha 0</li><li> AC ( Dex cap)</li></ul><p><b>Skills</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=42\">Medicine</a>, <a href=\"https://2e.aonprd.com/Skills.aspx?ID=44\">Occultism</a></p><p><b>Senses</b> <a href=\"https://2e.aonprd.com/MonsterAbilities.aspx?ID=59\">darkvision</a></p><p><b>Language</b> one common mortal language the eidolon spoke in life</p><p><b>Speed</b> 25 feet</p><hr><p><b>Eidolon Abilities</b></p><ul><li><b>Initial</b> Dutiful Retaliation <span class=\"action-icon\">5</span></li><li><b>Symbiosis</b> Steadfast Devotion</li><li><b>Transcendence</b> Devotion Aura</li></ul><p><b>Trigger</b> An enemy within 15 feet of you hits you with a Strike and deals damage to you; <b>Requirements</b> Your eidolon is within 15 feet of you; <b>Effect</b> Your eidolon instinctively flashes with ectoplasmic energy, allowing them to strike back against an enemy who dares to harm you. Your eidolon makes a melee unarmed Strike against the triggering enemy, even if that enemy isn't within your eidolon's reach.</p><p>Your eidolon's dedication makes it extremely challenging for your foes to bend their mind. Your eidolon gains a +2 circumstance bonus to saving throws against <a href=\"https://2e.aonprd.com/Traits.aspx?ID=647\">mental</a> effects, and if they roll a success against such an effect, they get a critical success instead. If you have the shared resolve class feature and your eidolon rolls a critical failure against a mental effect, they get a failure instead.</p><p>After fighting at your side for so long, your eidolon has become as devoted to protecting you and your allies as they are to their original cause. Your eidolon gains a 20-foot devotion aura. Whenever one of your eidolon's allies (including you) within the aura takes damage, you can reduce the damage by 6. You lose a number of Hit Points equal to half the amount by which the eidolon reduced the damage, rounded down. If the damage was lower than 6, base the damage you take on the actual amount of damage prevented. For instance, if the eidolon prevented 5 damage, you would lose 2 HP.</p>",
-  "url": "https://2e.aonprd.com/Eidolons.aspx?ID=20",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Преданный защитник",
+  "html": "<b>Источник:</b> <a class=\"item-link quicklink item-link--source\" data-key=\"source/355\" href=\"https://pf2.ru/sources/impossible magic\">Невозможная магия</a>.<br/>\nВаш эйдолон — потерянная душа, неспособная покинуть мир смертных из-за сильного чувства долга, бессмертной преданности или необходимости завершить дело, которое при жизни было жизненно важно для этой души. Большинство эйдолонов-призраков имеют гуманоидную форму с призрачной или эктоплазмической внешностью, хотя некоторые принимают куда более странные обличья. Ваша связь с эйдолоном не даёт ему поддаться разложению и стать нежитью, и вместе вы будете расти в силе и исполните преданность вашего призрака.<br/>\n<b>Традиция:</b> оккультная.<br/>\n<b>Родной план:</b> <a class=\"item-link quicklink item-link--plane\" data-key=\"plane/34\" href=\"https://pf2.ru/planes/ethereal plane\">Эфирный план</a>.\n<hr/>\n<b>Размер:</b> средний или маленький.<br/>\n<b>Рекомендуемые атаки:</b> кулак (дробящий), щупальце (дробящий), безоружные атаки в форме оружия.<br/>\n<b>Характеристики эйдолона:</b> <i>вын</i> +3, <i>Инт</i> +0, <i>Мдр</i> +0, <i>Хар</i> +0.<br/>\n<b>Навыки:</b> Медицина, Оккультизм.<br/>\n<b>Внимание:</b> <a class=\"item-link quicklink link--popup item-link--monsterability\" data-key=\"monsterability/59\" href=\"https://pf2.ru/monsterabilities/darkvision\">Ночное зрение</a>.<br/>\n<b>Языки:</b> один распространённый язык смертных, на котором эйдолон говорил при жизни.<br/>\n<b>Скорость:</b> 25 футов.\n<hr/>\n<b>Способности эйдолона:</b> <i>начальная</i> преданная контратака; <i>симбиоз</i> непоколебимая преданность; <i>трансцендентность</i> аура преданности.\n<h2 class=\"h2-header\">Преданная контратака <span aria-label=\"Reaction\" class=\"action-icon\" role=\"img\" title=\"Reaction\">5</span></h2>\n<div class=\"item-traits--text\">\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/958\" href=\"https://pf2.ru/traits/eidolon\" itemid=\"958\" itemtype=\"traits\">Эйдолон</a></span>\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/662\" href=\"https://pf2.ru/traits/occult\" itemid=\"662\" itemtype=\"traits\">Оккультный</a></span>\n</div>\n<b>Условие:</b> враг в пределах 15 футов от вас попадает по вам Ударом и наносит вам урон; <b>Требования:</b> ваш эйдолон находится в пределах 15 футов от вас; <b>Эффект:</b> ваш эйдолон инстинктивно вспыхивает эктоплазменной энергией, позволяя ему нанести ответный удар по врагу, посмевшему вам навредить. Ваш эйдолон совершает безоружную атаку в ближнем бою против атаковавшего врага, даже если этот враг не находится в зоне досягаемости вашего эйдолона.\n<h2 class=\"h2-header\">Непоколебимая преданность\n<span class=\"item-type\">7 уровень</span>\n</h2>\nПреданность вашего эйдолона делает крайне сложным для врагов искажение его разума. Ваш эйдолон получает ситуативный бонус +2 к испытаниям против эффектов с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/647\" href=\"https://pf2.ru/traits/mental\">ментальный</a>, и если он получает успех против такого эффекта, он вместо этого получает критический успех. Если у вас есть особенность класса «Общая стойкость» и ваш эйдолон получает критический провал против ментального эффекта, он вместо этого получает провал.\n<h2 class=\"h2-header\">Аура преданности\n<span class=\"item-type\">17 уровень</span>\n</h2>\n<div class=\"item-traits--text\">\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/542\" href=\"https://pf2.ru/traits/aura\" itemid=\"542\" itemtype=\"traits\">Аура</a></span>\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/662\" href=\"https://pf2.ru/traits/occult\" itemid=\"662\" itemtype=\"traits\">Оккультный</a></span>\n</div>\nПосле столь долгой битвы бок о бок ваш эйдолон стал так же предан защите вас и ваших союзников, как и своему изначальному делу. Ваш эйдолон получает ауру преданности с радиусом 20 футов. Когда один из союзников вашего эйдолона (включая вас) в пределах ауры получает урон, вы можете уменьшить этот урон на 6. Вы теряете количество ПЗ, равное половине от уменьшенного урона с округлением вниз. Если урон был меньше 6, базой для получаемого вами урона служит реальная величина предотвращённого урона. Например, если эйдолон предотвратил 5 урона, вы теряете 2 ПЗ.",
+  "url": "https://pf2.ruhttps://pf2.ru/summonereidolons/devotion%20phantom",
+  "source": "Impossible Magic"
  },
  "eidolon-dragon": {
-  "name": "Dragon",
-  "html": "<p><b>Size</b> Medium</p><p><b>Suggested Attacks</b> claw (slashing), horn (piercing), jaws (piercing), tail (bludgeoning), wing (bludgeoning)</p><ul><li>Str</li><li>Dex</li><li>Con 1</li><li>Int 1</li><li>Wis 0</li><li>Cha 1</li><li> AC ( Dex cap)</li></ul><p><b>Skills</b></p><p><b>Senses</b> <a href=\"https://2e.aonprd.com/MonsterAbilities.aspx?ID=59\">darkvision</a></p><p><b>Language</b> <a href=\"https://2e.aonprd.com/Languages.aspx?ID=156\">Draconic</a></p><p><b>Speed</b> 25 feet</p><hr><p><b>Eidolon Abilities</b></p><ul><li><b>Initial</b> Dragon Breath <span class=\"action-icon\">2</span></li><li><b>Symbiosis</b> Draconic Frenzy <span class=\"action-icon\">2</span></li><li><b>Transcendence</b> Empower Breath <span class=\"action-icon\">4</span></li></ul><p>Your eidolon exhales a blast of destructive energy that deals 1d6 damage to all creatures in an area with a basic Reflex save against your spell DC. Your eidolon then can't use Dragon Breath again for the next 1d4 rounds. At 3rd level and every 2 levels thereafter, the damage increases by 1d6.</p><p>When the eidolon gains this ability, you choose the area—a 60-foot line or a 30-foot cone—as well as the damage type—acid, cold, electricity, fire, piercing, poison, or void. You can instead choose force if your eidolon has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=534\">arcane</a> trait, spirit if they have the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=579\">divine</a> trait, or mental if they have the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=662\">occult</a> trait. If you model your eidolon after a specific type of dragon, your GM might allow you to choose from additional damage types.</p><p>Dragon Breath has the tradition trait of your eidolon and the trait matching the damage type chosen (unless you choose piercing damage).</p><p>Your eidolon makes one Strike with their primary unarmed attack and two Strikes with their secondary unarmed attack (in any order). If any of these attacks critically hits an enemy, your eidolon instantly recovers the use of their Dragon Breath.</p><p><b>Frequency</b> once per minute; <b>Effect</b> Your eidolon gathers the power of the mightiest archdragons to make their magical breath even more spectacular. If your eidolon's next action is to use Dragon Breath, both the number of damage dice and area of Dragon Breath are doubled.</p>",
-  "url": "https://2e.aonprd.com/Eidolons.aspx?ID=21",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Дракон",
+  "html": "<b>Источник:</b> <a class=\"item-link quicklink item-link--source\" data-key=\"source/355\" href=\"https://pf2.ru/sources/impossible magic\">Невозможная магия</a>.<br/>\nПоскольку драконы имеют сильную связь с магией, их разум часто оставляет эхо, парящее в Астральном плане. Такая сущность чрезвычайно могущественна, но неспособна взаимодействовать с внешним миром самостоятельно. Эйдолоны-драконы проявляются в тех же могучих чешуйчатых формах, которые они имели при жизни; большинство принимают облик великих драконов (хотя и меньшего размера), но некоторые проявляются как драконы или другие драконьи существа. Вы установили связь с таким эйдолоном-драконом и вместе стремитесь стать такими же могущественными, как архидракон.<br/>\n<b>Традиция:</b> выберите мистическую, сакральную, оккультную или первобытную.<br/>\n<b>Дескрипторы (переменные):</b> дескриптор, соответствующий традиции эйдолона.<br/>\n<b>Родной план:</b> <a class=\"item-link quicklink item-link--plane\" data-key=\"plane/33\" href=\"https://pf2.ru/planes/astral plane\">Астральный план</a>.\n<hr/>\n<b>Размер:</b> средний.<br/>\n<b>Рекомендуемые атаки:</b> коготь (режущий), рог (колющий), челюсти (колющий), хвост (дробящий), крыло (дробящий).<br/>\n<b>Характеристики эйдолона:</b> <i>вын</i> +1, <i>Инт</i> +1, <i>Мдр</i> +0, <i>Хар</i> +1.<br/>\n<b>Навыки:</b> запугивание и навык, соответствующий традиции эйдолона (Мистицизм для мистической, Религия для сакральной, Оккультизм для оккультной или Природа для первобытной).<br/>\n<b>Внимание:</b> <a class=\"item-link quicklink link--popup item-link--monsterability\" data-key=\"monsterability/59\" href=\"https://pf2.ru/monsterabilities/darkvision\">Ночное зрение</a>.<br/>\n<b>Языки:</b> <i>драконий</i>.<br/>\n<b>Скорость:</b> 25 футов.\n<hr/>\n<b>Способности эйдолона:</b> <i>начальная</i> драконье дыхание; <i>Симбиоз</i> драконья неистовство; <i>Трансцендентность</i> усиление дыхания.\n<h2 class=\"h2-header\">Драконье дыхание <span aria-label=\"Two Actions\" class=\"action-icon\" role=\"img\" title=\"Two Actions\">2</span></h2>\n<div class=\"item-traits--text\">\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/958\" href=\"https://pf2.ru/traits/eidolon\" itemid=\"958\" itemtype=\"traits\">Эйдолон</a></span>\n</div>\nВаш эйдолон выдыхает поток разрушительной энергии, нанося 1d6 урона всем существам в области с обычным испытанием Реакции против вашей СЛ заклинаний. Затем ваш эйдолон не может использовать Драконье дыхание в течение следующих 1d4 раундов. На 3 уровне и каждые 2 уровня после этого урон увеличивается на 1d6.<br/>\nКогда эйдолон получает эту способность, вы выбираете область — 60-футовую линию или 30-футовый конус — а также тип урона: кислотой, холодом, электричеством, огнём, колющим, ядом или пустотой. Вы можете вместо этого выбрать урон силой, если ваш эйдолон имеет дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/534\" href=\"https://pf2.ru/traits/arcane\">мистический</a>, урон духом, если он имеет дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/579\" href=\"https://pf2.ru/traits/divine\">сакральный</a>, или ментальный урон, если он имеет дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/662\" href=\"https://pf2.ru/traits/occult\">оккультный</a>. Если вы моделируете своего эйдолона по образцу конкретного типа дракона, ваш ведущий может разрешить вам выбирать из дополнительных типов урона.<br/>\nДраконье дыхание имеет дескриптор традиции вашего эйдолона и дескриптор, соответствующий выбранному типу урона (если только вы не выбрали колющий урон).\n<h2 class=\"h2-header\">Драконья неистовство <span aria-label=\"Two Actions\" class=\"action-icon\" role=\"img\" title=\"Two Actions\">2</span>\n<span class=\"item-type\">7 уровень</span>\n</h2>\n<div class=\"item-traits--text\">\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/958\" href=\"https://pf2.ru/traits/eidolon\" itemid=\"958\" itemtype=\"traits\">Эйдолон</a></span>\n</div>\nВаш эйдолон совершает один Удар своей основной безоружной атакой и два Удара своей вторичной безоружной атакой (в любом порядке). Если любая из этих атак наносит критическое попадание по врагу, ваш эйдолон мгновенно восстанавливает возможность использования Драконьего дыхания.\n<h2 class=\"h2-header\">Усиление дыхания <span aria-label=\"Free Action\" class=\"action-icon\" role=\"img\" title=\"Free Action\">4</span>\n<span class=\"item-type\">17 уровень</span>\n</h2>\n<div class=\"item-traits--text\">\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/561\" href=\"https://pf2.ru/traits/concentrate\" itemid=\"561\" itemtype=\"traits\">Концентрация</a></span>\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/958\" href=\"https://pf2.ru/traits/eidolon\" itemid=\"958\" itemtype=\"traits\">Эйдолон</a></span>\n</div>\n<b>Частота:</b> 1 в минуту; <b>Эффект:</b> ваш эйдолон собирает силу могущественнейших архидраконов, чтобы сделать своё магическое дыхание ещё более впечатляющим. Если следующим действием вашего эйдолона будет использование Драконьего дыхания, то и количество костей урона, и область действия Драконьего дыхания удваиваются.",
+  "url": "https://pf2.ruhttps://pf2.ru/summonereidolons/dragon",
+  "source": "Impossible Magic"
  },
  "eidolon-elemental": {
-  "name": "Elemental",
-  "html": "<p><b>Size</b> Medium</p><p><b>Suggested Attacks</b> branch (bludgeoning), fist (bludgeoning), spike (piercing), tendril (bludgeoning), wave (bludgeoning)</p><p><b>Adaptable Elemental</b></p><ul><li>Str 1</li><li>Dex 4</li><li>Con 3</li><li>Int 0</li><li>Wis 1</li><li>Cha 0</li><li>+1 AC (+4 Dex cap)</li></ul><p><b>Primordial Elemental</b></p><ul><li>Str 4</li><li>Dex 2</li><li>Con 3</li><li>Int -1</li><li>Wis 1</li><li>Cha 0</li><li>+2 AC (+3 Dex cap)</li></ul><p><b>Skills</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=10\">Nature</a>, <a href=\"https://2e.aonprd.com/Skills.aspx?ID=16\">Survival</a></p><p><b>Senses</b> <a href=\"https://2e.aonprd.com/MonsterAbilities.aspx?ID=12\">darkvision</a></p><p><b>Language</b> <a href=\"https://2e.aonprd.com/Languages.aspx?ID=111\">Sussuran</a> (air elemental), <a href=\"https://2e.aonprd.com/Languages.aspx?ID=109\">Petran</a> (earth elemental), <a href=\"https://2e.aonprd.com/Languages.aspx?ID=110\">Pyric</a> (fire elemental), <a href=\"https://2e.aonprd.com/Languages.aspx?ID=112\">Talican</a> (metal elemental), <a href=\"https://2e.aonprd.com/Languages.aspx?ID=113\">Thalassic</a> (water elemental), or <a href=\"https://2e.aonprd.com/Languages.aspx?ID=108\">Muan</a> (wood elemental)</p><p><b>Speed</b> 25 feet</p><hr><p><b>Eidolon Abilities</b></p><ul><li><b>Initial</b> Elemental Core</li><li><b>Symbiosis</b> Elemental Burst</li><li><b>Transcendence</b> Elemental Maelstrom</li></ul><p>Your elemental eidolon is an amalgam of elemental matter and mortal life force, which helps protect them from certain effects that are more harmful to mortals than elementals. They gain a +2 circumstance bonus to saving throws against <a href=\"https://2e.aonprd.com/Traits.aspx?ID=126\">poison</a> and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=145\">sleep</a> effects, as well as effects causing the <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=28\">paralyzed</a> condition. Additionally, their elemental essence bleeds less easily than flesh, so the DC of any flat check they make to remove <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent bleed damage</a> is 10 (or 5 after receiving particularly effective aid). Choose for your eidolon to be an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=5\">air</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=55\">earth</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=72\">fire</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=505\">metal</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=508\">wood</a>, or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=165\">water</a> elemental. Your eidolon and all their unarmed attacks gain the trait of the chosen element, and the eidolon gains additional effects based on your choice. <ul><li><b>Air</b>: Your eidolon is formed from elemental air and is light as a breeze. Your eidolon can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=81\">Leap</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=36\">High Jump</a>, and <a href=\"https://2e.aonprd.com/Actions.aspx?ID=37\">Long Jump</a> twice as far, and doesn't take falling damage.</li><li><b>Earth</b>: Your eidolon is formed from elemental earth, and is incredibly hard to move by force. Your eidolon gains a +2 circumstance bonus to their Fortitude or Reflex DCs against attempts to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=38\">Shove</a> or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=40\">Trip</a> them. This bonus also applies to saving throws against spells or effects that attempt to knock them <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=31\">prone</a>. In addition, if any effect would force them to <a href=\"https://2e.aonprd.com/Rules.aspx?ID=451\">move</a> 10 feet or more, they're moved only half the distance.</li><li><b>Fire</b>: Your eidolon is formed from elemental fire and burns with embers of flame. Your eidolon gains resistance equal to half your level (minimum 1) to fire and an equal amount of weakness to cold and water. Their unarmed attacks deal 1 additional fire damage.</li><li><b>Metal</b>: Your eidolon is formed from elemental metal and can adapt their metallic form to battle. One of your eidolon's starting melee unarmed attacks gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=200\">versatile bludgeoning, piercing, or slashing</a> trait, as your eidolon learns how to shift the metal into various weaponlike forms.</li><li><b>Water</b>: Your eidolon is formed from elemental water and swims with ease. Your eidolon gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=207\">amphibious</a> trait, allowing them to breathe in water and air and to avoid the normal –2 penalty for making bludgeoning and slashing unarmed Strikes underwater. Your eidolon's land Speed is reduced to 15 feet, and they gain a swim Speed of 25 feet. You can take the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2895\">Amphibious Form</a> feat to increase their land Speed back up to 25 feet, as described in the feat.</li><li><b>Wood</b>: Your eidolon is formed from elemental wood, and its living wooden form twists and regrows as you focus your elemental energies. You can choose to have your eidolon gain the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=125\">plant</a> trait. Whenever you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=71\">Refocus</a>, your eidolon regains a number of Hit Points equal to double your level.</li></ul></p><p>Your eidolon can form projectile attacks from their own body. Your eidolon gains the Elemental Burst activity.</p><p>Your eidolon can form a swirling vortex of elemental matter and move across the battlefield, damaging everything in their path. Your eidolon gains the Elemental Maelstrom activity.</p>",
-  "url": "https://2e.aonprd.com/Eidolons.aspx?ID=12",
-  "source": "Rage of Elements",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Стихийный эйдолон",
+  "html": "Ваш эйдолон — это первичный кусок стихийной материи, наполненный разумом, силой и идентичностью, но неспособный проявить свою истинную форму без жизненной силы, которую вы даёте через вашу связь. Большинство элементалей в своей естественной среде уже имеют разные виды форм, от смутно напоминающих человека или животное до простой массы их стихийного компонента. Поскольку ваша жизненная сила обеспечивает эйдолон инстинктами, необходимыми для принятия физической формы, их внешний вид варьируется в зависимости от силы их собственного представления о себе и ваших предыдущих контактов с элементалями.<br>\nКак правило, стихийные эйдолоны достигают своего необычного состояния — могущественного, но бесформенного, - в результате крупномасштабных событий или катаклизмов, таких как война во имя запечатывания благих Стихийных Владык, или их недавнее высвобождение. Есть ли у стихийных эйдолонов какие-либо воспоминания о прошлой жизни, или же их новый разум сформировался из остатков сущности могущественного слуги низвергнутых Стихийных Владык, — это варьируется от одного эйдолона к другому. Вместе вы можете можете отправиться в путь, чтобы понять таинственное прошлое своего эйдолона, либо распрощаться с прошлым и вершить новую, свою собственную судьбу.<br>\n<b>Традиция:</b> <u>Первобытная.</u><br>\n<b>Дескрипторы (варьируются):</b> плюс ещё один (см. Стихийное Ядро ниже).<br>\n<b>Родной план:</b> стихийный план, совпадающий с его Стихийным Ядром.\n<hr>\n<b>Размер:</b> средний.<br>\n<b>Предлагаемые атаки:</b> ветвь (дробящий), кулак (дробящий), шип (колющий), жгут (дробящий), волна (дробящий).<br>\n<b>Адаптируемый элементаль:</b> <i>сил</i> +1, <i>Лвк</i> +4, <i>Вын</i> +3, <i>Инт</i> +0, <i>Мдр</i> +1, <i>Хар</i> +0; +1 КБ (+4 Лвк макс.).<br>\n<b>Первобытный элементаль:</b> <i>сил</i> +4, <i>Лвк</i> +2, <i>Вын</i> +3, <i>Инт</i> +-1, <i>Мдр</i> +1, <i>Хар</i> +0; +2 КБ (+3 Лвк макс.).<br>\n<b>Навыки:</b> Природа, Выживание.<br>\n<b>Восприятие:</b> <a class=\"item-link quicklink link--popup item-link--monsterability\" data-key=\"monsterability/59\" href=\"https://pf2.ru/monsterabilities/darkvision\">ночное зрение</a>.<br>\n<b>Языки:</b>  <i>суссуран</i> (воздушный элементаль),  <i>петран</i> (земляной элементаль),  <i>пирийский</i> (огненный элементаль),  <i>таллический</i> (металлический элементаль),  <i>талассийский</i> (водный элементаль) или  <i>муан</i> (деревянный элементаль).<br>\n<b>Скорость:</b> 25 футов.\n<hr>\n<b>Способности эйдолона:</b> <i>начальная:</i> Стихийное ядро; <i>Симбиоз:</i> Стихийная вспышка; <i>Трансцендентная:</i> Стихийный Водоворот.\n<h2 class=\"h2-header\">Стихийное ядро</h2>\nВаш стихийный эйдолон — это сплав стихийной материи и смертной жизненной силы, и это защищает его от определённых эффектов, которые оказываются вреднее для смертных, чем для элементалей. Он получает ситуативный бонус +2 к проверкам против эффектам <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/669\" href=\"https://pf2.ru/traits/poison\">яда</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/696\" href=\"https://pf2.ru/traits/sleep\">сна</a>, а также эффектов, вызывающих состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/85\" href=\"https://pf2.ru/conditions/paralyzed\">паралича</a>. Кроме того, их стихийная сущность кровоточит не так легко, как плоть, поэтому СЛ любой чистой проверки на избавление от <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительного урона кровотечением</a> составляет 10 (или 5 после получения особенно эффективной помощи). На ваш выбор эйдолон может быть <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/527\" href=\"https://pf2.ru/traits/air\">воздушным</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/585\" href=\"https://pf2.ru/traits/earth\">земляным</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/604\" href=\"https://pf2.ru/traits/fire\">огненным</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/505\" href=\"https://pf2.ru/traits/metal\">металлическим</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/508\" href=\"https://pf2.ru/traits/wood\">деревянным</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/732\" href=\"https://pf2.ru/traits/water\">водяным</a> элементалем. Ваш эйдолон и его безоружные атаки получают дескриптор выбранной стихии, и эйдолон получает дополнительные эффекты в зависимости от вашего выбора.\n<ul>\n<li>\n<b>Воздух:</b> ваш эйдолон сформировался из воздушной стихии, и он лёгок, словно ветерок. Ваш эйдолон может совершать<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2298\" href=\"https://pf2.ru/actions/leap\">Прыжок</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2377\" href=\"https://pf2.ru/actions/high jump\">Прыжок в высоту</a> и <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2378\" href=\"https://pf2.ru/actions/long jump\">Прыжок в длину</a> вдвое дальше, и он не получает повреждений при падении.</li>\n<li>\n<b>Земля:</b> ваш эйдолон сформировался из земляной стихии, и его невероятно трудно свдинуть силой. Ваш эйдолон получает ситуативный бонус +2 к СЛ проверки Стойкости или Реакции при попытках его <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2380\" href=\"https://pf2.ru/actions/shove\">толкнуть</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2382\" href=\"https://pf2.ru/actions/trip\">сбить с ног</a>. Этот бонус также применяется к проверкам против заклинаний или эффектов, которые пытаются сделать их <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/88\" href=\"https://pf2.ru/conditions/prone\">распластанными</a>. Помимо этого, если любой эффект вынудит его переместиться на 10 футов или больше, он сдвинется только на половину расстояния.</li>\n<li>\n<b>Огонь:</b> ваш эйдолон сформировался из огненной стихии и обжигает языками пламени. Ваш эйдолон получает сопротивление, равное половине вашего уровня (минимум 1), к огню и равное значение уязвимости к холоду и воде. Его безоружные атаки наносят 1 урона огнём дополнительно.</li>\n<li>\n<b>Металл:</b> ваш эйдолон сформировался из металлической стихии и может адаптировать свою металлическую форму к битве. Одна из стартовых безоружных атак вашего эйдолона получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/724\" href=\"https://pf2.ru/traits/versatile\">универсальной дробящей, колющей или режущей</a> поскольку ваш эйдолон научился придавать металлу форму различного оружия.</li>\n<li>\n<b>Вода:</b> ваш эйдолон сформировался из водной стихии и легко плавает. Ваш эйдолон получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/529\" href=\"https://pf2.ru/traits/amphibious\">амфибия</a>, позволяющий ему дышать в воде и в воздухе и избегать обычного штрафа в -2 к нанесению дробящих и режущих безоружных Ударов под водой. Наземная скорость вашего эйдолона сокращается до 15 футов, и он получает скорость Плавания в 25 футов. Вы можете взять черту <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/9230\" href=\"https://pf2.ru/feats/amphibious form\">Земноводная форма</a>, чтобы увеличить его наземную скорость обратно до 25 футов, как это указано вописании черты.</li>\n<li>\n<b>Дерево:</b> ваш эйдолон сформировался из древесной стихии, и его живая древесная форма скручивается и прорастает по мере того, как вы фокусируете свою стихийную энергию. По вашему усмотрению ваш эйдолон может получить дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/668\" href=\"https://pf2.ru/traits/plant\">растение</a>. Когда вы выполняете действие <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2621\" href=\"https://pf2.ru/actions/refocus\">Фокусировки</a>, ваш эйдолон восстанавливает пункты здоровья в количестве, равном вашему удвоенному уровню.</li>\n</ul>\n<h2 class=\"h2-header\">Стихийная вспышка<span class=\"item-type\">7 уровень</span>\n</h2>\nВаш эйдолон может наносить дистанционные атаки, формируя заряды из своего тела. Ваш эйдолон получает занятие Стихийной вспышки.\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-2128-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-2128-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-2128-level-ru\"></span>\n    </div>\n    <div id=\"action-2128-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-2128-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-2128-text-ru\"> loading...</div>\n</div>\n</div>\n<h2 class=\"h2-header\">Стихийный Водоворот<span class=\"item-type\">17 уровень</span>\n</h2>\nВаш эйдолон может сформировать закрученную воронку стихийной материи и двинуться через поле боя, нанося урон всему, что попадётся на пути. Ваш эйдолон поулчает занятие Стихийного Водоворота.\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-2129-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-2129-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-2129-level-ru\"></span>\n    </div>\n    <div id=\"action-2129-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-2129-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-2129-text-ru\"> loading...</div>\n</div>\n</div>",
+  "url": "https://pf2.ruhttps://pf2.ru/summonereidolons/elemental%20eidolon",
+  "source": "Rage of Elements"
  },
  "eidolon-fey": {
-  "name": "Fey",
-  "html": "<p><b>Size</b> Small or Medium</p><p><b>Suggested Attacks</b> fist (bludgeoning), wing (bludgeoning), attacks shaped like a weapon</p><ul><li>Str</li><li>Dex</li><li>Con 0</li><li>Int 1</li><li>Wis -1</li><li>Cha 3</li><li> AC ( Dex cap)</li></ul><p><b>Skills</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=38\">Deception</a>, <a href=\"https://2e.aonprd.com/Skills.aspx?ID=43\">Nature</a></p><p><b>Senses</b> <a href=\"https://2e.aonprd.com/MonsterAbilities.aspx?ID=69\">low-light vision</a></p><p><b>Language</b> <a href=\"https://2e.aonprd.com/Languages.aspx?ID=119\">Fey</a></p><p><b>Speed</b> 25 feet</p><hr><p><b>Eidolon Abilities</b></p><ul><li><b>Initial</b> Fey Gift Spells</li><li><b>Symbiosis</b> Fey Mischief</li><li><b>Transcendence</b> Fey Chicanery</li></ul><p>Your eidolon expands your primal magic with illusion and mental magic, allowing both of you to wield the power of fey glamour. When you add spells to your repertoire, you can choose from the primal list as well as from spells that have the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=629\">illusion</a> or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=647\">mental</a> traits that appear on the <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=1\">arcane</a> spell list. As usual for when you add spells of a different tradition to your spell list, you're still a primal spellcaster, so all your spells are primal spells. Your eidolon gains the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=9231\">Magical Understudy</a> summoner feat, despite not meeting the prerequisite level, and can choose fey gift cantrips in addition to primal cantrips. As normal for a feat you are granted by name, you can't retrain Magical Understudy into another feat.</p><p>Your eidolon's fey magic becomes more powerful and mischievous. Your eidolon gains the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=9255\">Magical Adept</a> feat, despite not meeting the prerequisite level, and can choose from fey gift spells in addition to primal spells.</p><p>Ever full of tricks, your fey eidolon twists magical protections into your shared life force, granting them a <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1472\"><i>contingency</i></a> in their back pocket for desperate situations. During your daily preparations, your eidolon can cast a <i>contingency</i> spell. The 4th-rank spell they choose must come from the primal or fey gift list, and must either be common or be another spell you have access to.</p>",
-  "url": "https://2e.aonprd.com/Eidolons.aspx?ID=22",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Фея",
+  "html": "Ваш эйдолон — фея, капризное существо из таинственного Первого Мира. Многие феи выглядят похоже на смертных гуманоидов, с необычными чертами, такими как заострённые уши, крылья или тела, состоящие из природных элементов, но разнообразие фей бесконечно, и многие другие выглядят совершенно не по-человечески. Феи из Первого Мира никогда по-настоящему не умирают — вместо этого они в конечном итоге формируются в новое существо после уничтожения. Эйдолоны-феи обычно появляются, когда призыватель помогает стабилизировать трудное перерождение. Это означает, что ваш эйдолон-фея, вероятно, жил другой жизнью непосредственно перед встречей с вами и может помнить фрагменты своих старых воспоминаний. Вместе вам, возможно, придётся распутать воспоминание из прошлой жизни вашего эйдолона среди фей.<br>\n<b>Традиция:</b> первобытная.<br>\n<b>Родной план:</b> <a class=\"item-link quicklink item-link--plane\" data-key=\"plane/35\" href=\"https://pf2.ru/planes/first world\">Первый Мир</a>.<br>\n<b>Размер:</b> небольшой или средний.<br>\n<b>Рекомендуемые атаки:</b> кулак (дробящий), крыло (дробящий), атаки в форме оружия.<br>\n<b>Характеристики эйдолона:</b> <i>вын</i> +0, <i>Инт</i> +1, <i>Мдр</i> –1, <i>Хар</i> +3.<br>\n<b>Навыки:</b> обман, Природа.<br>\n<b>Внимание:</b> сумеречное зрение.<br>\n<b>Языки:</b> сильван.<br>\n<b>Скорость:</b> 25 футов.<br>\n<b>Способности эйдолона:</b> <i>начальные</i> — заклинания дара феи; <i>симбиоз</i> — фейское озорство; <i>трансцендентность</i> — фейское плутовство.\n<h2 class=\"h2-header\">Заклинания дара феи</h2>\nВаш эйдолон расширяет вашу первобытную магию иллюзиями и ментальной магией, позволяя вам обоим владеть силой фейского обаяния. Когда вы добавляете заклинания в свой репертуар, вы можете выбирать как из первобытного списка, так и из заклинаний с дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/622\" href=\"https://pf2.ru/traits/haunt\">«иллюзия»</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/647\" href=\"https://pf2.ru/traits/mental\">«ментальный»</a>, которые присутствуют в мистическом списке заклинаний. Как обычно, когда вы добавляете заклинания другой традиции в свой список заклинаний, вы всё равно остаётесь первобытным заклинателем, поэтому все ваши заклинания являются первобытными заклинаниями. Ваш эйдолон получает черту призывателя «Магический подмастерье», несмотря на то, что не соответствует требуемому уровню, и может выбирать фокусы дара феи в дополнение к первобытным фокусам. Как обычно для черты, дарованной вам по названию, вы не можете переучить Магического подмастерья в другую черту.\n<h2 class=\"h2-header\">Фейское озорство\n<span class=\"item-type\">7 уровень</span>\n</h2>\nФейская магия вашего эйдолона становится более могущественной и озорной. Ваш эйдолон получает черту «Магический адепт», несмотря на то, что не соответствует требуемому уровню, и может выбирать из заклинаний дара феи в дополнение к первобытным заклинаниям.\n<h2 class=\"h2-header\">Фейское плутовство\n<span class=\"item-type\">17 уровень</span>\n</h2>\nВечно полный уловок, ваш эйдолон-фея вплетает магические защиты в вашу общую жизненную силу, даруя им <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1580\" href=\"https://pf2.ru/spells/jump\">непредвиденное обстоятельство</a> в качестве запасного варианта для отчаянных ситуаций. Во время ваших ежедневных приготовлений ваш эйдолон может сотворить заклинание непредвиденное обстоятельство. Заклинание 4 круга, которое они выбирают, должно быть из первобытного списка или списка дара феи и должно быть либо обычным, либо другим заклинанием, к которому у вас есть доступ.",
+  "url": "https://pf2.ruhttps://pf2.ru/summonereidolons/fey",
+  "source": "Impossible Magic"
  },
  "eidolon-ooze": {
-  "name": "Ooze",
-  "html": "<p><b>Size</b> Medium</p><p><b>Suggested Attacks</b> pseudopod (bludgeoning)</p><ul><li>Str</li><li>Dex</li><li>Con 3</li><li>Int -1</li><li>Wis 1</li><li>Cha 0</li><li> AC ( Dex cap)</li></ul><p><b>Skills</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=35\">Arcana</a>, <a href=\"https://2e.aonprd.com/Skills.aspx?ID=36\">Athletics</a></p><p><b>Senses</b> motion sense (<a href=\"https://2e.aonprd.com/Rules.aspx?ID=2406\">precise</a>) 60 feet, no vision</p><p><b>Language</b></p><p><b>Speed</b> 20 feet</p><hr><p><b>Eidolon Abilities</b></p><ul><li><b>Initial</b> Ooze Physiology</li><li><b>Symbiosis</b> Stretching Pseudopods</li><li><b>Transcendence</b> Flowing Engulf <span class=\"action-icon\">3</span></li></ul><p>You and your ooze eidolon are directly connected in both body and mind, which renders your eidolon susceptible to effects that wouldn't normally bother an ooze. They don't have an ooze's normal immunities, but do gain resistance equal to half your level (minimum 1 resistance) against acid, critical hits, and precision damage and a +2 circumstance bonus to saving throws against <a href=\"https://2e.aonprd.com/Traits.aspx?ID=647\">mental</a> effects. Additionally, their surface closes quickly after being wounded. The flat check to remove <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent bleed damage</a> from the eidolon is DC 10 (or DC 5 after receiving particularly effective aid).</p><p>Your eidolon's pseudopods can stretch farther. All your eidolon's melee unarmed attacks gain the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=684\">reach</a> trait.</p><p>Your eidolon Strides up to double their Speed and can move through the spaces of any creatures in their path. Any creature of the eidolon's size or smaller whose space your eidolon moves through is engulfed unless it succeeds at a Reflex save against your spell DC. Your eidolon can attempt to engulf the same creature only once in a single use of Flowing Engulf, and they can contain as many creatures as can fit in their space.</p><p>An engulfed creature is pulled into your eidolon's body. It is grabbed, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=92\">slowed</a> 1, and moves along with your eidolon as long as it is engulfed. It can get free by <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2296\">Escaping</a> against your spell DC, moving to a space of its choice adjacent to your eidolon.</p>",
-  "url": "https://2e.aonprd.com/Eidolons.aspx?ID=23",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Жижа",
+  "html": "<b>Источник:</b> <a class=\"item-link quicklink item-link--source\" data-key=\"source/355\" href=\"https://pf2.ru/sources/impossible magic\">Невозможная магия</a>.<br/>\nВаш эйдолон — это простейшее существо из протоплазмы, скреплённое магией и силой вашего разума. Они часто выглядят как ползущие одноцветные сгустки, но это не значит, что у них не может быть отличительных особенностей, таких как мох или грибок, растущие на поверхности жижи, или кости и другой мусор, плавающий внутри. Поскольку эйдолон был создан из ваших мыслей, он не лишён разума, но, скорее всего, не обладает полноценной личностью. Хотя эйдолон не говорит на каком-либо языке, вам может казаться, что вы способны интерпретировать его постоянное бульканье и хлюпанье как форму речи.<br/>\n<b>Традиция:</b> Мистическая.<br/>\n<b>Родной план:</b> <a class=\"item-link quicklink item-link--plane\" data-key=\"plane/26\" href=\"https://pf2.ru/planes/the universe\">Вселенная</a>.\n<hr/>\n<b>Размер:</b> средний.<br/>\n<b>Рекомендуемые атаки:</b> ложноножка (дробящий).<br/>\n<b>Характеристики эйдолона:</b> <i>вын</i> +3, <i>Инт</i> -1, <i>Мдр</i> +1, <i>Хар</i> +0.<br/>\n<b>Навыки:</b> Мистицизм, Атлетика.<br/>\n<b>Способы восприятия:</b> чутьё на движение (точное) 60 футов, нет зрения.<br/>\n<b>Языки:</b> нет.<br/>\n<b>Скорость:</b> 20 футов.\n<hr/>\n<b>Способности эйдолона:</b> <i>начальные</i> — физиология жижи; <i>симбиоз</i> — растягивающиеся ложноножки; <i>трансцендентность</i> — поток поглощения.\n<h2 class=\"h2-header\">Физиология жижи</h2>\nВы и ваш эйдолон-жижа напрямую связаны как телесно, так и ментально, что делает вашего эйдолона восприимчивым к эффектам, которые обычно не действуют на обычных жиж. У него нет стандартных для жиж невосприимчивостей, но он получает устойчивость, равную половине вашего уровня (минимум 1) против урона кислотой, критических ударов и урона за точность, а также получает ситуативный бонус +2 к испытаниям против <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/647\" href=\"https://pf2.ru/traits/mental\">ментальных</a> эффектов. Кроме того, его поверхность быстро восстанавливается после получения ранений. СЛ чистой проверки для снятия <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительного урона от кровотечения</a> для эйдолона равна 10 (СЛ равна 5 после получения особо эффективной помощи).\n<h2 class=\"h2-header\">Растягивающиеся ложноножки\n<span class=\"item-type\">7 уровень</span>\n</h2>\nЛожноножки вашего эйдолона удлиняются. Все безоружные атаки эйдолона в ближнем бою получают дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/684\" href=\"https://pf2.ru/traits/reach\">длинное</a>.\n<h2 class=\"h2-header\">Поток поглощения <span aria-label=\"Three Actions\" class=\"action-icon\" role=\"img\" title=\"Three Actions\">3</span>\n<span class=\"item-type\">17 уровень</span>\n</h2>\n<div class=\"item-traits--text\">\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/958\" href=\"https://pf2.ru/traits/eidolon\" itemid=\"958\" itemtype=\"traits\">Эйдолон</a></span>\n</div>\nВаш эйдолон перемещается дважды на свою полную скорость и проходит сквозь существ, оказавшихся на его пути. Любое существо размером с эйдолона или меньше, через чьё пространство он проходит, поглощается, если только оно не пройдёт испытание Реакции против вашего СЛ заклинания. Эйдолон может попытаться поглотить одно и то же существо только один раз за одно применение «Потока поглощения», и он может поглотить столько существ, сколько сможет поместиться в его пространстве.<br/>\n Поглощённое существо втягивается в тело вашего эйдолона. Оно захвачено, <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/92\" href=\"https://pf2.ru/conditions/slowed\">замедлено</a> 1 и движется вместе с вашим эйдолоном до тех пор, пока остаётся поглощённым. Существо может <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2296\" href=\"https://pf2.ru/actions/escape\">Освободиться</a>, пройдя испытание против вашего СЛ заклинания и переместившись в любое пространство рядом с вашим эйдолоном.\n<div class=\"sidebar sidebar--right\">\n<div class=\"sidebar-header\">Чутьё на движение</div>\nЭйдолон-жижа обладает чутьём на движение, что позволяет ему точно воспринимать перемещения, поскольку у него нет глаз. Это даёт ему возможность улавливать даже малейшие колебания, например дыхание. Даже если существо замирает полностью, жижа обычно может определить его местоположение по последнему передвижению. Использование навыка Скрытность обычно помогает против эйдолона-жижи, но эффекты, основанные исключительно на визуальном внимании (например, заклинания, создающие <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/62\" href=\"https://pf2.ru/conditions/concealed\">плохую видимость</a>, такие как визуальные <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/629\" href=\"https://pf2.ru/traits/illusion\">иллюзии</a>), могут не сработать против чутья на движение. Границы этого восприятия определяет ведущий.</div>",
+  "url": "https://pf2.ruhttps://pf2.ru/summonereidolons/ooze",
+  "source": "Impossible Magic"
  },
  "eidolon-plant": {
-  "name": "Plant",
-  "html": "<p><b>Size</b> Medium</p><p><b>Suggested Attacks</b> branch (bludgeoning), root (bludgeoning), vine (bludgeoning)</p><ul><li>Str</li><li>Dex</li><li>Con 3</li><li>Int -1</li><li>Wis 1</li><li>Cha 0</li><li> AC ( Dex cap)</li></ul><p><b>Skills</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=43\">Nature</a>, <a href=\"https://2e.aonprd.com/Skills.aspx?ID=49\">Survival</a></p><p><b>Senses</b> <a href=\"https://2e.aonprd.com/MonsterAbilities.aspx?ID=69\">low-light vision</a></p><p><b>Language</b> <a href=\"https://2e.aonprd.com/Languages.aspx?ID=108\">Muan</a></p><p><b>Speed</b> 25 feet</p><hr><p><b>Eidolon Abilities</b></p><ul><li><b>Initial</b> Tendril Strike <span class=\"action-icon\">1</span></li><li><b>Symbiosis</b> Growing Vines</li><li><b>Transcendence</b> Field of Roots <span class=\"action-icon\">2</span></li></ul><p>Stretching to extend their body to its limits, your eidolon attacks a foe that would normally be beyond their reach. Your eidolon makes a melee unarmed Strike, increasing their reach by 5 feet for that Strike. If the unarmed attack has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=577\">disarm</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=694\">shove</a>, or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=716\">trip</a> trait, the eidolon can use the corresponding action instead of a Strike.</p><p>Your eidolon's vines and branches lengthen even more. All your eidolon's melee unarmed attacks gain the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=684\">reach</a> trait.</p><p>Your eidolon extends their roots underground to entangle and possibly damage all foes nearby. All enemies within your eidolon's reach take damage of the same type and amount as your eidolon's most damaging Strike, depending on their Reflex saves against your spell DC. Any ongoing effects of the save last until the enemy either Escapes (rolling against your spell DC) or leaves your eidolon's reach. After using Field of Roots, your eidolon is immobilized until they take an Interact action to detach from the ground; this also ends any remaining effects on enemies from Field of Roots.</p><p><b>Critical Success</b> The enemy is unaffected.</p><p><b>Success</b> The enemy takes no damage, but takes a –10 foot circumstance penalty to its Speeds.</p><p><b>Failure</b> The enemy takes half damage, takes a –10-foot circumstance penalty to its Speeds, and at the end of each of its turns, takes half damage again.</p><p><b>Critical Failure</b> The enemy is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=81\">immobilized</a>, takes full damage, and at the end of each of its turns, takes full damage again.</p>",
-  "url": "https://2e.aonprd.com/Eidolons.aspx?ID=24",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Растение",
+  "html": "<b>Источник:</b> <a class=\"item-link quicklink item-link--source\" data-key=\"source/355\" href=\"https://pf2.ru/sources/impossible magic\">Невозможная магия</a>.<br/>\nВаш эйдолон — разумное растение, образовавшееся из тех же бестелесных фрагментов жизненной энергии природы, которые впоследствии становятся лешими. Эйдолоны-растения, как правило, любопытны и легко приспосабливаются к новым условиям. Их темперамент зависит от того, к какой части культуры смертных они испытывают наибольшую симпатию. Несмотря на общее происхождение, растительные эйдолоны не всегда похожи на леших. Эйдолоны-растения могут принимать самые разные формы и выглядеть практически как любое существующее растение. Некоторые из них настолько необычны, что их невозможно идентифицировать. <br/>\n<b>Традиция:</b> Первобытная.<br/>\n<b>Родной план:</b> <a class=\"item-link quicklink item-link--plane\" data-key=\"plane/26\" href=\"https://pf2.ru/planes/the universe\">Вселенная</a>.\n<hr/>\n<b>Размер:</b> средний.<br/>\n<b>Рекомендуемые атаки:</b> ветка (дробящий), корень (дробящий), лоза (дробящий).<br/>\n<b>Характеристики эйдолона:</b> <i>вын</i> +3, <i>Инт</i> -1, <i>Мдр</i> +1, <i>Хар</i> +0.<br/>\n<b>Навыки:</b> Природа, Выживание.<br/>\n<b>Способы восприятия:</b> <a class=\"item-link quicklink link--popup item-link--monsterability\" data-key=\"monsterability/69\" href=\"https://pf2.ru/monsterabilities/low-light vision\">Сумеречное зрение</a>.<br/>\n<b>Языки:</b> <i>муан</i>.<br/>\n<b>Скорость:</b> 25 футов.\n<hr/>\n<b>Способности эйдолона:</b> <i>начальные</i> — удар стебля; <i>симбиоз</i> — растущие лозы; <i>трансцендентность</i> — поле корней.\n<h2 class=\"h2-header\">Удар стебля <span aria-label=\"Single Action\" class=\"action-icon\" role=\"img\" title=\"Single Action\">1</span></h2>\n<div class=\"item-traits--text\">\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/958\" href=\"https://pf2.ru/traits/eidolon\" itemid=\"958\" itemtype=\"traits\">Эйдолон</a></span>\n</div>\nВаш эйдолон вытягивает тело до предела и атакует врага, до которого в обычных условиях не смог бы дотянуться. Ваш эйдолон наносит безоружный удар в ближнем бою, увеличивая зону досягаемости этого удара на 5 футов. Если безоружная атака имеет дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/577\" href=\"https://pf2.ru/traits/disarm\">разоружающее</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/694\" href=\"https://pf2.ru/traits/shove\">толкающее</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/716\" href=\"https://pf2.ru/traits/trip\">сбивающее</a>, то эйдолон может вместо Удара использовать соответствующее дескриптору действие.\n<h2 class=\"h2-header\">Растущие лозы\n<span class=\"item-type\">7 уровень</span>\n</h2>\nЛозы и ветви вашего эйдолона удлиняются ещё больше. Все безоружные атаки эйдолона в ближнем бою получают дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/684\" href=\"https://pf2.ru/traits/reach\">длинное</a>.\n<h2 class=\"h2-header\">Поле корней <span aria-label=\"Two Actions\" class=\"action-icon\" role=\"img\" title=\"Two Actions\">2</span>\n<span class=\"item-type\">17 уровень</span>\n</h2>\n<div class=\"item-traits--text\">\n<span class=\"item-trait\"><a class=\"item-link item-link--traits-output quicklink item-link--trait\" data-key=\"trait/958\" href=\"https://pf2.ru/traits/eidolon\" itemid=\"958\" itemtype=\"traits\">Эйдолон</a></span>\n</div>\nВаш эйдолон пускает корни под землю, чтобы опутать и, возможно, нанести урон всем врагам поблизости. Все враги в пределах досягаемости вашего эйдолона получают урон того же типа и в том же количестве, что и при самой разрушительной атаке вашего эйдолона, в зависимости от результата испытания Реакции против вашей СЛ заклинания. Любые продолжающиеся эффекты испытаний действуют до тех пор, пока враг не Освободится (бросок против вашей СЛ заклинания) или не окажется вне досягаемости вашего эйдолона. После использования «Поля корней» ваш эйдолон обездвижен до тех пор, пока не совершит действие Взаимодействие, чтобы отцепиться от земли. Это также прекращает действие всех оставшихся эффектов «Поля корней» на врагов.<br/>\n<b>Критический успех:</b> враг не подвержен эффектам.<br/>\n<b>Успех:</b> враг не получает урона, но получает ситуативный штраф –10 футов к своей Скорости.<br/>\n<b>Провал:</b> враг получает половину урона, ситуативный штраф –10 футов к своей Скорости, а также под конец каждого своего хода получает ещё половину урона.<br/>\n<b>Критический провал:</b> враг становится <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/81\" href=\"https://pf2.ru/conditions/immobilized\">неподвижным</a>, получает весь урон, а под конец каждого своего хода вновь получает полный урон.",
+  "url": "https://pf2.ruhttps://pf2.ru/summonereidolons/plant",
+  "source": "Impossible Magic"
  },
  "eidolon-psychopomp": {
-  "name": "Psychopomp",
-  "html": "<p><b>Size</b> Medium</p><p><b>Suggested Attacks</b> beak (piercing), claw (slashing), fist (bludgeoning), jaws (piercing), unarmed attacks shaped like a weapon</p><ul><li>Str</li><li>Dex</li><li>Con 3</li><li>Int 0</li><li>Wis 1</li><li>Cha -1</li><li> AC ( Dex cap)</li></ul><p><b>Skills</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=40\">Intimidation</a>, <a href=\"https://2e.aonprd.com/Skills.aspx?ID=46\">Religion</a></p><p><b>Senses</b> <a href=\"https://2e.aonprd.com/MonsterAbilities.aspx?ID=59\">darkvision</a></p><p><b>Language</b> <a href=\"https://2e.aonprd.com/Languages.aspx?ID=34\">Requian</a></p><p><b>Speed</b> 25 feet</p><hr><p><b>Eidolon Abilities</b></p><ul><li><b>Initial</b> Shepherd’s Touch</li><li><b>Symbiosis</b> Hidden Watcher</li><li><b>Transcendence</b> Spirit Taker</li></ul><p>Your eidolon's attacks possess a psychopomp's ability to harm the living and the dead. Your eidolon's unarmed Strikes affect incorporeal creatures as though etched with a <i><a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2840\">ghost touch</a></i> property rune and deal an extra 1 void damage to living creatures and an extra 1 vitality damage to undead.</p><p>Your eidolon can render both of you unseen. Once per hour, they can cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1577\"><i>invisibility</i></a> as a divine innate spell targeting you, them, or both of you at once. If the spell targeted both of you, the spell ends for both of you if either of you uses a hostile action.</p><p>Your eidolon is particularly capable when it comes to handling bodiless spirits and putting undead to their final rest. Your eidolon can see incorporeal creatures inside of solid objects and can attack them with Strikes without penalty; an incorporeal creature in a solid object that takes damage from your eidolon's Strike is expelled from the object to the nearest available space, moving closer to your eidolon if possible.</p><p>Additionally, your eidolon can target or affect a creature projecting its consciousness (such as via project image) or possessing another creature, even if its body is elsewhere, though your eidolon must know about the possession or projection and choose to do so.</p><p>Finally, the spirit of an undead destroyed by your eidolon's Strikes is sent directly to the Boneyard for judgment; an undead with an ability to avoid such a fate automatically, such as a <a href=\"https://2e.aonprd.com/MonsterFamilies.aspx?ID=418\">ghost's rejuvenation</a>, can attempt a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=3280\">counteract</a> check against your spell DC to return via that ability as normal. In that case, the enemy uses its Will save modifier as its counteract modifier. When your eidolon destroys an undead (even if the undead later returns), they gain temporary Hit Points equal to your level that last for 1 minute.</p>",
-  "url": "https://2e.aonprd.com/Eidolons.aspx?ID=25",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Психопомп",
+  "html": "Ваш эйдолон — психопомп, существо, чей священный долг — безопасно провожать души в загробный мир и охранять чертоги мёртвых. Эйдолоны-психопомпы могут выглядеть по-разному, но, поскольку они часто общаются со смертными, их облик обычно включает в себя замысловатую маску. У вас с вашим эйдолоном-психопомпом общая важная судьба, будь то спасение вашей собственной души или миссия по защите душ других смертных.<br>\n<b>Традиция:</b> сакральная.<br>\n<b>Родной план:</b> <a class=\"item-link quicklink item-link--plane\" data-key=\"plane/39\" href=\"https://pf2.ru/planes/boneyard\">Костяной двор</a>.\n<hr>\n<b>Размер:</b> средний.<br>\n<b>Рекомендуемые атаки:</b> клюв (колющий), коготь (режущий), кулак (дробящий), челюсти (колющий), безоружные атаки в форме оружия.<br>\n<b>Характеристики эйдолона:</b> <i>вын</i> +3, <i>Инт</i> +0, <i>Мдр</i> +1, <i>Хар</i> -1.<br>\n<b>Навыки:</b> Запугивание, Религия.<br>\n<b>Способы восприятия:</b> <a class=\"item-link quicklink link--popup item-link--monsterability\" data-key=\"monsterability/59\" href=\"https://pf2.ru/monsterabilities/darkvision\">Ночное зрение</a>.<br>\n<b>Языки:</b>  <i>реквиан</i>.<br>\n<b>Скорость:</b> 25 футов.\n<hr>\n<b>Способности эйдолона:</b> <i>начальные</i> — прикосновение пастыря; <i>симбиоз</i> — скрытый наблюдатель; <i>трансцендентность</i> — забирающий души.\n<h2 class=\"h2-header\">Прикосновение пастыря</h2>\nАтаки вашего эйдолона обладают способностью психопомпов наносить урон как живым, так и мёртвым. Безоружные удары вашего эйдолона воздействуют на бестелесных существ так, будто они обладают эффектами руны <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2840\" href=\"https://pf2.ru/equipment/ghost touch\">призрачного касания</a>, и наносят 1 дополнительный урон пустотой живым существам и 1 дополнительный урон жизнью нежити.\n<h2 class=\"h2-header\">Скрытый наблюдатель\n<span class=\"item-type\">7 уровень</span>\n</h2>\nЭйдолон может сделать вас обоих невидимыми. 1 раз в час он может сотворять <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1577\" href=\"https://pf2.ru/spells/invisibility\">невидимость</a> как врождённое сакральное заклинание, нацеливая его на вас, себя или обоих одновременно. Если заклинание нацелено на вас обоих, оно перестаёт действовать, если кто-либо из вас совершает враждебное действие.\n<h2 class=\"h2-header\">Забирающий души\n<span class=\"item-type\">17 уровень</span>\n</h2>\nВаш эйдолон особенно хорош в борьбе с бестелесными духами и упокоении нежити. Он может видеть бестелесных существ внутри твёрдых объектов и атаковать их без каких-либо штрафов. Бестелесное существо в твёрдом объекте, получившее урон от удара вашего эйдолона, выбрасывается из объекта в ближайшее доступное пространство, по возможности ближе к вашему эйдолону.<br>\n Кроме того, ваш эйдолон может воздействовать на существо, проецирующее своё сознание (например, с помощью «проекции образа») или вселившееся в другое существо, даже если его тело находится в другом месте. Однако ваш эйдолон должен знать об одержимости или проекции и принять решение воздействовать на них.<br>\n Дух нежити, уничтоженный ударами вашего эйдолона, отправляется прямиком на Костяной двор для суда. Нежить, обладающая способностью избежать такой участи (например, способность <a class=\"item-link quicklink item-link--monsterfamily\" data-key=\"monsterfamily/418\" href=\"https://pf2.ru/monsterfamilies/ghost\">привидения</a> «Возрождение»), может попытаться пройти проверку <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/3280\" href=\"https://pf2.ru/rules/counteracting?rule=3280\">нейтрализации</a> против вашей СЛ заклинания, чтобы вернуться с помощью этой способности в норму. В этом случае противник использует свой модификатор Воли в качестве модификатора нейтрализации. Когда ваш эйдолон уничтожает нежить (даже если она потом возвращается), он получает временные ПЗ, равные вашему уровню, которые держатся в течение 1 минуты.",
+  "url": "https://pf2.ruhttps://pf2.ru/summonereidolons/psychopomp",
+  "source": "Impossible Magic"
  },
  "eidolon-swarm": {
-  "name": "Swarm",
-  "html": "<p><b>Size</b> Medium (condensed) and Large (dispersed)</p><p><b>Suggested Attacks</b> beaks (piercing), claws (slashing), jaws (piercing), talons (slashing)</p><p><b>Brazen Swarm</b></p><ul><li>Str 4</li><li>Dex 2</li><li>Con 3</li><li>Int 0</li><li>Wis 0</li><li>Cha 0</li><li>+2 AC (+3 Dex cap)</li></ul><p><b>Slinking Swarm</b></p><ul><li>Str 2</li><li>Dex 4</li><li>Con 3</li><li>Int 0</li><li>Wis 1</li><li>Cha -1</li><li>+1 AC (+4 Dex cap)</li></ul><p><b>Skills</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=43\">Nature</a>, <a href=\"https://2e.aonprd.com/Skills.aspx?ID=49\">Survival</a></p><p><b>Senses</b> <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2411\">low-light vision</a></p><p><b>Language</b> <a href=\"https://2e.aonprd.com/Languages.aspx?ID=155\">Common</a></p><p><b>Speed</b> 25 feet</p><hr><p><b>Eidolon Abilities</b></p><ul><li><b>Initial</b> Swarm Form</li><li><b>Symbiosis</b> Sudden Shift</li><li><b>Transcendence</b> Sickening Swarm</li></ul><p>Your eidolon is an intelligent swarm composed of hundreds of Tiny creatures, and it’s immune to the grabbed, prone, and restrained conditions. It can fit through tight spaces as though it were a Tiny creature. It has weakness to area damage equal to its level. Your eidolon has two forms: condensed and dispersed. When you Manifest Eidolon, it manifests condensed. It can switch between these two forms as a single action that has the concentrate trait.</p><p><b>Condensed Form:</b> When condensed, your eidolon draws all its component bodies into a single, condensed mound that functions as a Medium creature. It has a reach of 5 feet, can make Strikes, and can’t occupy the same space as other creatures. While condensed, it can use the Haunting Visage action.</p><p><b>Dispersed Form:</b> When dispersed, your eidolon scatters its component bodies across a wider area, increasing its size by one category (to Large for most swarm eidolons). It has a reach of 0 feet, can’t make Strikes, and can occupy the same space as other creatures. While dispersed, it can use the Swarming Assault activity.</p><p>Once per round, your eidolon can switch forms between condensed and dispersed as a free action, rather than a single action. In addition, your eidolon gains the Redistribute reaction.</p><p>Your eidolon is particularly good at distracting and hindering its foes while dispersed. While dispersed, spaces your eidolon occupies are difficult terrain for other creatures. In addition, your eidolon gains the Sickening Assault action.</p>",
-  "url": "https://2e.aonprd.com/Eidolons.aspx?ID=13",
-  "source": "Battlecry!",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Рой",
+  "html": "Ваш эйдолон — это совокупность первобытной энергии и духов природы, объединённых в единое фрагментарное существо. Это объединение природной энергии не имеет ни формы, ни индивидуальности, пока не установит связь с призывателем. Вы придаёте этим духам цель, устанавливая с ними связь и направляя их в физический мир. При материализации эти духи природы принимают самую простую форму, становясь похожими на множество маленьких животных. Каждое из этих животных — одно и то же существо, отмеченное меткой вашего призывателя. При воплощении духи временно объединяются в одно существо, стаю духов, превращая эйдолона в единую сущность — единый разум и личность, что говорит множеством голосов и действует сообща ради единой цели.<br>\n<b>Традиция:</b> Первобытная<br>\n<b>Родной план:</b> <a class=\"item-link quicklink item-link--plane\" data-key=\"plane/26\" href=\"https://pf2.ru/planes/the universe\">Вселенная</a>.\n<hr>\n<b>Размер:</b> средний (уплотнённая форма) и крупный (рассеянная форма).<br>\n<b>Рекомендуемые атаки:</b> клюв (колющий), когти (режущий), челюсти (колющий), когти (режущий).<br>\n<b>Дерзкая стая:</b> <i>сил</i> +4, <i>Лвк</i> +2, <i>Вын</i> +3, <i>Инт</i> +0, <i>Мдр</i> +0, <i>Хар</i> +0; КБ +2 (Макс. Лвк +3).<br>\n<b>Крадущаяся стая:</b> <i>сил</i> +2, <i>Лвк</i> +4, <i>Вын</i> +3, <i>Инт</i> +0, <i>Мдр</i> +1, <i>Хар</i> +-1; КБ +1 (Макс. Лвк +4).<br>\n<b>Навыки:</b> Природа, Выживание.<br>\n<b>Восприятие:</b> сумеречное зрение.<br>\n<b>Языки:</b>  <i>всеобщий</i>.<br>\n<b>Скорость:</b> 25 футов.\n<hr>\n<b>Способности эйдолона:</b> <i>начальные</i> — форма стаи; <i>симбиоз</i> — внезапное изменение; <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/842\" href=\"https://pf2.ru/traits/transcendence\">трансцендентность</a> — тошнотворная стая.\n<h2 class=\"h2-header\">Форма стаи</h2>\nВаш эйдолон — это разумная стая, состоящая из сотен маленьких существ. Он невосприимчив к состояниям «захват», «распластанность» и «обездвиженность». Он может протиснуться сквозь узкие пространства, словно маленькое существо. Он уязвим к урону по области, равному его уровню. У вашего эйдолона есть две формы: уплотнённая и рассеянная. При воплощении эйдолон принимает компактную форму. Он может переключаться между этими двумя формами одиночным действием, имеющим дескриптор концентрация. <br>\n<b>Уплотнённая форма:</b> В уплотнённой форме ваш эйдолон объединяет все свои тела в единую компактную кучу, которая функционирует как существо среднего размера. Его зона досягаемости составляет 5 футов, он может наносить удары и не может занимать пространство других существ. В уплотнённой форме он может использовать действие «Жуткий облик».<br>\n<b>Рассеянная форма:</b> В рассеянной форме ваш эйдолон рассеивает составляющие его тела по большей площади, увеличиваясь в размере на одну ступень (до «большого» для большинства эйдолонов стай). Его зона досягаемости составляет 0 футов, он не может наносить удары и может занимать пространство других существ. В рассеянной форме он может использовать действие «Атака роя».\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-3306-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-3306-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-3306-level-ru\"></span>\n    </div>\n    <div id=\"action-3306-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-3306-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-3306-text-ru\"> loading...</div>\n</div>\n</div>\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-3307-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-3307-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-3307-level-ru\"></span>\n    </div>\n    <div id=\"action-3307-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-3307-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-3307-text-ru\"> loading...</div>\n</div>\n</div>\n<h2 class=\"h2-header\">Внезапное изменение<span class=\"item-type\">7 уровень</span></h2>\nРаз в раунд ваш эйдолон может переключаться из уплотнённой формы в рассеянную и обратно в качестве свободного действия, а не отдельного действия. Кроме того, ваш эйдолон получает ответное действие «Перераспределение».\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-3308-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-3308-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-3308-level-ru\"></span>\n    </div>\n    <div id=\"action-3308-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-3308-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-3308-text-ru\"> loading...</div>\n</div>\n</div>\n<h2 class=\"h2-header\">Тошнотворная стая<span class=\"item-type\">17 уровень</span></h2>\nВаш эйдолон особенно хорош в том, чтобы отвлекать и мешать врагам, находясь в рассеянной форме. В рассеянной форме пространство, занимаемое вашим эйдолоном, становится пересечённой местностью для других существ. Кроме того, ваш эйдолон получает действие «Тошнотворная атака».\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-3309-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-3309-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-3309-level-ru\"></span>\n    </div>\n    <div id=\"action-3309-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-3309-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-3309-text-ru\"> loading...</div>\n</div>\n</div>",
+  "url": "https://pf2.ruhttps://pf2.ru/summonereidolons/swarm",
+  "source": "Battlecry!"
  },
  "eidolon-undead": {
-  "name": "Undead",
-  "html": "<p><b>Size</b> Medium or Small</p><p><b>Suggested Attacks</b> claw (slashing), fist (bludgeoning), jaws (piercing)</p><ul><li>Str</li><li>Dex</li><li>Con 3</li><li>Int -1</li><li>Wis 1</li><li>Cha 0</li><li> AC ( Dex cap)</li></ul><p><b>Skills</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=40\">Intimidation</a>, <a href=\"https://2e.aonprd.com/Skills.aspx?ID=46\">Religion</a></p><p><b>Senses</b> <a href=\"https://2e.aonprd.com/MonsterAbilities.aspx?ID=59\">darkvision</a></p><p><b>Language</b> <a href=\"https://2e.aonprd.com/Languages.aspx?ID=165\">Necril</a></p><p><b>Speed</b> 25 feet</p><hr><p><b>Eidolon Abilities</b></p><ul><li><b>Initial</b> Void Essence</li><li><b>Symbiosis</b> Drain Life <span class=\"action-icon\">2</span></li><li><b>Transcendence</b> Rejuvenation</li></ul><p>Your undead eidolon has a link directly to your life force, which grants them a twilight state between living and undead. This renders them a living creature and therefore susceptible to many ailments that bother only the living, though they possess some resistances to these effects. The eidolon has <a href=\"https://2e.aonprd.com/MonsterAbilities.aspx?ID=83\">void healing</a>, meaning they heal from void effects that heal undead and are damaged by vitality effects that damage undead. They don't have an undead's normal immunities, but they do gain a +2 circumstance bonus to saving throws against <a href=\"https://2e.aonprd.com/Traits.aspx?ID=571\">death</a> effects, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=578\">disease</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=669\">poison</a> effects, and non-damaging effects that target only undead. Additionally, their necrotic essence stanches their wounds easily. The flat check to remove <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent bleed damage</a> from the eidolon is DC 10 (or DC 5 after receiving particularly effective aid).</p><p>Your eidolon attacks a living creature and drains some of the creature's life force to feed your shared link. Your eidolon Strikes a living enemy. If the Strike hits and deals damage, the target must attempt a Fortitude save against your spell DC, with the following effects. On a critical hit, the enemy uses the result one degree worse than it rolled.</p><p><b>Critical Success</b> No effect.</p><p><b>Success</b> Your eidolon drains a small amount of life force. The enemy takes additional void damage equal to half your level.</p><p><b>Failure</b> Your eidolon drains enough life force to satisfy itself. The enemy takes additional void damage equal to half your level and is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=68\">drained</a> 1. Your eidolon gains temporary Hit Points equal to the enemy's level, which last for 1 minute.</p><p><b>Critical Failure</b> Your eidolon drains an incredible amount of life force and is thoroughly glutted with energy. As failure, but the enemy is drained 2 and the temporary Hit Points are equal to double the enemy's level.</p><p>Your eidolon's unusual connection with you allows you both to rejuvenate when defeated. The first time each day your turn begins while you're dying, you instantly regain a number of Hit Points equal to three times your level and wake up. (Increase your <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=99\">wounded</a> condition as normal.) You can immediately <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4267\">Manifest your Eidolon</a> as a free action. You can then take your turn as normal.</p>",
-  "url": "https://2e.aonprd.com/Eidolons.aspx?ID=26",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Нежить",
+  "html": "Ваш эйдолон — это дух нежити, извлечённый из Эфирного плана или Пустоты, воплощённый и связанный с вашей жизненной силой необычным, потенциально противоречивым образом, который не могут до конца понять даже другие призыватели. Эйдолоны-нежить могут принимать любые мыслимые формы, поскольку тело материализуется благодаря связи с вами. На их окончательную форму могут влиять отголоски и воспоминания об их прежней жизни до того, как они стали нежитью, причина их смерти, их опыт пребывания в загробном мире, а также частички вашей собственной сущности. Вам и вашему эйдолону предстоит вместе исследовать тайны жизни, смерти и нежизни, чтобы понять, что ваша связь значит для вашего совместного будущего.\n<br>\n<b>Традиция:</b> сакральная.<br>\n<b>Родной план:</b> <a class=\"item-link quicklink item-link--plane\" data-key=\"plane/34\" href=\"https://pf2.ru/planes/ethereal plane\">Эфирный план</a> или Пустота.\n<hr>\n<b>Размер:</b> средний или небольшой.<br>\n<b>Рекомендуемые атаки:</b> когти (режущий), кулак (дробящий), челюсти (колющий).<br>\n<b>Характеристики эйдолона:</b> <i>вын</i> +3, <i>Инт</i> -1, <i>Мдр</i> +1, <i>Хар</i> +0.<br>\n<b>Навыки:</b> Запугивание, Религия.<br>\n<b>Внимание:</b> <a class=\"item-link quicklink link--popup item-link--monsterability\" data-key=\"monsterability/59\" href=\"https://pf2.ru/monsterabilities/darkvision\">Ночное зрение</a>.<br>\n<b>Языки:</b>  <i>некрил</i>.<br>\n<b>Скорость:</b> 25 футов.\n<hr>\n<b>Способности эйдолона:</b> <i>начальные</i> — сущность пустоты; <i>симбиоз</i> — выпить жизнь; <i>трансцендентность</i> — возрождение.\n<h2 class=\"h2-header\">Сущность пустоты</h2>\nВаш эйдолон-нежить напрямую связан с вашей жизненной силой, что позволяет ему находиться в сумеречном состоянии между жизнью и смертью. Из-за этого у него проявляются черты живых существ, и, следовательно, он подвергается многим недугам, которые свойственны только живым существам, хотя он и обладает некоторой устойчивостью к этим эффектам. Эйдолон обладает <a class=\"item-link quicklink link--popup item-link--monsterability\" data-key=\"monsterability/83\" href=\"https://pf2.ru/monsterabilities/void healing\">Пустотным исцелением</a>: он исцеляется от эффектов пустоты, которые исцеляют нежить, и получает урон от эффектов жизни, которые наносят урон нежити. У него нет невосприимчивости, присущей другой нежити, но он получает ситуативный бонус +2 к испытаниям против эффектов с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/571\" href=\"https://pf2.ru/traits/death\">смерть</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/578\" href=\"https://pf2.ru/traits/disease\">болезнь</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/669\" href=\"https://pf2.ru/traits/poison\">яд</a> и эффектов, не наносящих урона, которые действуют только на нежить. Кроме того, его некротическая сущность быстрее залечивает раны. СЛ чистой проверки для снятия <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительного урона от кровотечения</a> для эйдолона равно 10 (СЛ равно 5 после получения особо эффективной помощи).\n<h2 class=\"h2-header\">Выпить жизнь <span aria-label=\"Free Action\" class=\"action-icon\" role=\"img\" title=\"Free Action\">4</span>\n<span class=\"item-type\">7 уровень</span>\n</h2>\nВаш эйдолон нападает на живое существо и вытягивает из него часть жизненной силы, чтобы подпитать вашу общую связь. Ваш эйдолон наносит удар по живому врагу. Если удар достигает цели и наносит урон, противник должен пройти испытание Стойкости против вашей СЛ заклинания со следующими последствиями. При критическом ударе противник получает результат на один уровень ниже, чем при броске.<br>\n<b>Критический успех:</b> никакого эффекта.<br>\n<b>Успех:</b> ваш эйдолон выпивает небольшое количество жизненной силы. Противник получает дополнительный урон пустотой, равный половине вашего уровня.<br>\n<b>Провал:</b> ваш эйдолон выпивает достаточно жизненной силы, чтобы насытиться. Противник получает дополнительный урон пустотой, равный половине вашего уровня, а также состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/68\" href=\"https://pf2.ru/conditions/drained\">истощение</a> 1. Ваш эйдолон получает временные ПЗ, равные уровню противника, на 1 минуту.<br>\n<b>Критический провал:</b> ваш эйдолон выпивает невероятное количество жизненной силы и переполняется энергией. Противник получает дополнительный урон пустотой, равный половине вашего уровня, и состояние «истощение» 2. Ваш эйдолон получает временные ПЗ, равные удвоенному уровню противника, на 1 минуту.\n<h2 class=\"h2-header\">Возрождение\n<span class=\"item-type\">17 уровень</span>\n</h2>\nНеобычная связь вашего эйдолона с вами позволяет вам обоим восстанавливаться после поражения. Каждый день в начале вашего хода, когда вы умираете, вы мгновенно восстанавливаете количество ПЗ, равное вашему уровню, помноженному на три, и приходите в себя (увеличьте состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/99\" href=\"https://pf2.ru/conditions/wounded\">ранение</a>, как обычно). Вы можете немедленно <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4267\" href=\"https://pf2.ru/actions/manifest eidolon\">Воплотить эйдолона</a> в качестве свободного действия, после этого вы можете действовать как обычно.",
+  "url": "https://pf2.ruhttps://pf2.ru/summonereidolons/undead",
+  "source": "Impossible Magic"
  },
  "theme-form": {
   "name": "Облик эйдолона",
@@ -133,933 +117,835 @@
   "html": "Spells shared with the eidolon, summoning mastery and link focus."
  },
  "feat-9221": {
-  "name": "Advanced Weaponry",
-  "html": "<p>Your eidolon’s attack evolves. Choose one of your eidolon’s starting melee unarmed attacks to gain one of the following traits, chosen when you gain the feat: <a href=\"https://2e.aonprd.com/Traits.aspx?ID=577\">disarm</a>; <a href=\"https://2e.aonprd.com/Traits.aspx?ID=619\">grapple</a>; <a href=\"https://2e.aonprd.com/Traits.aspx?ID=661\">nonlethal</a>; <a href=\"https://2e.aonprd.com/Traits.aspx?ID=694\">shove</a>; <a href=\"https://2e.aonprd.com/Traits.aspx?ID=716\">trip</a>; or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=724\">versatile B, P, or S</a>.</p>",
+  "name": "Продвинутое вооружение",
+  "html": "Атака вашего эйдолона развивается. Выберите одну из стартовых безоружных атак в ближнем бою вашего эйдолона, чтобы она получила один из следующих дескрипторов, выбираемый при получении черты: <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/577\" href=\"https://pf2.ru/traits/disarm\">разоружающее</a>; <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/619\" href=\"https://pf2.ru/traits/grapple\">хваткое</a>; <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/661\" href=\"https://pf2.ru/traits/nonlethal\">несмертельное</a>; <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/694\" href=\"https://pf2.ru/traits/shove\">толкающее</a>; <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/716\" href=\"https://pf2.ru/traits/trip\">сбивающее</a>; или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/724\" href=\"https://pf2.ru/traits/versatile\">универсальное Д, Ко или Р</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "evolution",
-    "name": "Evolution"
+    "name": "Эволюция"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9221",
-  "source": "Impossible Magic pg. 78",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/advanced%20weaponry",
+  "source": "Невозможная магия"
  },
  "feat-9222": {
-  "name": "Dual Studies",
-  "html": "<p>You and your eidolon learn different skills. Choose two skills. Your eidolon becomes trained in one of those skills, and you become trained in the other skill. At 7th level, you each become an expert in the chosen skills. Unlike other skill proficiencies, these proficiencies are not shared between you and your eidolon.</p>",
+  "name": "Спаренное обучение",
+  "html": "Вы и ваш эйдолон изучаете разные навыки. Выберите два навыка. Навык, выбранный для вашего эйдолона, становится для него изученным, а другой навык становится изученным для вас. На 7 уровне каждый из вас становится экспертом в выбранных навыках. В отличие от других уровней умения, эти уровни умения не разделяются между вами и вашим эйдолоном.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9222",
-  "source": "Impossible Magic pg. 78",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/dual%20studies",
+  "source": "Невозможная магия"
  },
  "feat-9223": {
-  "name": "Energy Heart",
-  "html": "<p>Your eidolon’s heart beats with energy. Choose <a href=\"https://2e.aonprd.com/Traits.aspx?ID=524\">acid</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=555\">cold</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=586\">electricity</a>, or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=604\">fire</a>. One of their unarmed attacks changes its damage type to the chosen type, and they gain <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2318\">resistance</a> to that type equal to half your level (minimum 1).</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=9237\">Dual Energy Heart</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=9253\">Energy Resistance</a></p>",
+  "name": "Энергетическое сердце",
+  "html": "Сердце вашего эйдолона пульсирует энергией. Выберите <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/524\" href=\"https://pf2.ru/traits/acid\">кислоту</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/555\" href=\"https://pf2.ru/traits/cold\">холод</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/586\" href=\"https://pf2.ru/traits/electricity\">электричество</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/604\" href=\"https://pf2.ru/traits/fire\">огонь</a>. Одна из его безоружных атак меняет свой тип урона на выбранный, и он получает <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2318\" href=\"https://pf2.ru/rules/resistance?rule=2318\">устойчивость</a> к этому типу, равную половине вашего уровня (минимум 1).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "evolution",
-    "name": "Evolution"
+    "name": "Эволюция"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9223",
-  "source": "Impossible Magic pg. 78",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/energy%20heart",
+  "source": "Невозможная магия"
  },
  "feat-9224": {
-  "name": "Expanded Senses",
-  "html": "<p>Your eidolon evolves more acute senses. Your eidolon gains <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2411\">low-light vision</a> and <a href=\"https://2e.aonprd.com/MonsterAbilities.aspx?ID=59\">darkvision</a>, as well as <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2412\">scent</a> as an <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2407\">imprecise sense</a> with a range of 30 feet.</p>",
+  "name": "Расширенные чувства",
+  "html": "Чувства вашего эйдолона становятся острее. Ваш эйдолон получает сумеречное зрение и <a class=\"item-link quicklink link--popup item-link--monsterability\" data-key=\"monsterability/59\" href=\"https://pf2.ru/monsterabilities/darkvision\">Ночное зрение</a>, а также нюх как вспомогательный способ восприятия с дистанцией 30 футов.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "evolution",
-    "name": "Evolution"
+    "name": "Эволюция"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9224",
-  "source": "Impossible Magic pg. 78",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/expanded%20senses",
+  "source": "Невозможная магия"
  },
  "feat-9225": {
-  "name": "Extend Boost",
-  "html": "<p>You can increase the duration of your eidolon’s boosts. You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2916\"><i>extend boost</i></a> link spell.</p>",
+  "name": "Расширенное усиление",
+  "html": "Вы можете увеличить длительность ваших усилений эйдолона. Вы изучаете заклинание связки <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2916\" href=\"https://pf2.ru/spells/extend boost\">расширенное усиление</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9225",
-  "source": "Impossible Magic pg. 78",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/extend%20boost",
+  "source": "Невозможная магия"
  },
  "feat-9226": {
-  "name": "Glider Form",
-  "html": "<p>Your eidolon evolves wings, a buoyant body, or some other means to control descent. They glide slowly toward the ground, 5 feet down and up to 25 feet forward through the air. As long as they spend at least 1 action gliding each round and have not yet reached the ground, they remain in the air at the end of your turn.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=9265\">Airborne Form</a></p>",
+  "name": "Форма планера",
+  "html": "У вашего эйдолона появляются крылья, лёгкое тело или иные средства для контролируемого спуска. Он медленно планирует к поверхности — на 5 футов вниз и до 25 футов вперёд по воздуху. Пока он тратит хотя бы 1 действие на планирование каждый раунд и ещё не достиг земли, он остаётся в воздухе в конце вашего хода.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
-   {
-    "slug": "eidolon",
-    "name": "Eidolon"
-   },
-   {
-    "slug": "evolution",
-    "name": "Evolution"
-   },
    {
     "slug": "move",
-    "name": "Move"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9226",
-  "source": "Impossible Magic pg. 78",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-9227": {
-  "name": "Meld Into Eidolon",
-  "html": "<p>Your physical form can combine with that of your eidolon. You Manifest your Eidolon, but instead of summoning them into an adjacent open space, you become them. You can also Meld into Eidolon while your eidolon is manifested in an adjacent space. While Manifested in this way, you use your eidolon’s statistics, and you can’t act except to direct the eidolon to use Manifest an Eidolon to unmanifest themself. Your eidolon is affected by <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1045\"><i>boost eidolon</i></a> while Manifested in this way.</p><p>Since you can’t act, you can’t cast spells, activate or benefit from magic items that normally benefit you and not your eidolon, perform actions that have the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=395\">tandem</a> trait, or use other abilities that require you, and not the eidolon, to act. You can’t be separately targeted while you are melded into the eidolon. When you reach 0 HP, your eidolon unmanifests, leaving your body behind, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=95\">unconscious</a> and <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=69\">dying</a>.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9227",
-  "source": "Impossible Magic pg. 78",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-9228": {
-  "name": "Unfetter Eidolon",
-  "html": "<p>You can allow your eidolon to travel far from your side. You learn the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2919\"><i>unfetter eidolon</i></a> link spell.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9228",
-  "source": "Impossible Magic pg. 79",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-9229": {
-  "name": "Alacritous Action",
-  "html": "<p>Your eidolon moves more quickly. Your eidolon’s <a href=\"https://2e.aonprd.com/Rules.aspx?ID=1611\">Speed</a> increases by 10 feet.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "evolution",
-    "name": "Evolution"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9229",
-  "source": "Impossible Magic pg. 79",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-9230": {
-  "name": "Amphibious Form",
-  "html": "<p>Your eidolon adapts to life on land and underwater. They gain the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=529\">amphibious</a> trait, allowing them to breathe in water and air and to avoid the normal –2 penalty for making bludgeoning and slashing unarmed Strikes underwater. They gain a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2351\">swim Speed</a> equal to their land Speed or 25 feet, whichever is less; if they’re normally aquatic, they gain a land Speed equal to their swim Speed or 25 feet, whichever is less.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "evolution",
-    "name": "Evolution"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9230",
-  "source": "Impossible Magic pg. 79",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-9231": {
-  "name": "Magical Understudy",
-  "html": "<p>Your eidolon evolves to cast spells. They gain the <a href=\"https://2e.aonprd.com/Actions.aspx?ID=3521\">Cast a Spell</a> activity and learn two cantrips of their tradition, which they can cast as <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2232\">innate spells</a>.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=9255\">Magical Adept</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=9274\">Share Eidolon Magic</a></p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "evolution",
-    "name": "Evolution"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9231",
-  "source": "Impossible Magic pg. 79",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-9232": {
-  "name": "Ranged Combatant",
-  "html": "<p>Spines, flame jets, and holy blasts are just some of the ways your eidolon might strike from a distance. Your eidolon gains a ranged unarmed attack with a range increment of 30 feet that deals 1d4 damage and has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=644\">magical</a> and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=677\">propulsive</a> traits. When you select this feat, choose a damage type for the attack: <a href=\"https://2e.aonprd.com/Traits.aspx?ID=524\">acid</a>, bludgeoning, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=555\">cold</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=586\">electricity</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=604\">fire</a>, piercing, slashing, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=737\">spirit</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=509\">vitality</a>, or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=510\">void</a>.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "evolution",
-    "name": "Evolution"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9232",
-  "source": "Impossible Magic pg. 79",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-9233": {
-  "name": "Reinforce Eidolon",
-  "html": "<p>You buffer your eidolon. You gain the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2918\"><i>reinforce eidolon</i></a> link cantrip.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9233",
-  "source": "Impossible Magic pg. 80",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-9234": {
-  "name": "Steed Form",
-  "html": "<p>Your eidolon changes to make them particularly effective as your mount. While you ride them, you get your full number of actions each round instead of reducing them to 2. This applies only when you ride your eidolon, not when anyone else does (see the Riding Sapient Creatures sidebar). Your eidolon still must be at least one size category larger than you to ride them. Since you work together to move, your eidolon’s move actions while you’re mounted gain the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=395\">tandem</a> trait.</p><p>Riding along on a sapient creature that isn’t a minion requires a lot of coordination and timing. Both the riding creature and the mount regain only 2 actions at the start of their turns each round, as both the mount and the riding creature interfere with one another’s actions. If you ride your eidolon, you reduce your total actions to 2 and continue to share actions normally—you don’t reduce the number of actions twice.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "evolution",
-    "name": "Evolution"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9234",
-  "source": "Impossible Magic pg. 80",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-9235": {
-  "name": "Bloodletting Claws",
-  "html": "<p>Your eidolon inflicts bleeding wounds on a telling blow. If your eidolon critically hits with a melee unarmed Strike that deals slashing or piercing damage, their target takes 1d6 <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=86\">persistent bleed damage</a>. Your eidolon gains an item bonus to this bleed damage equal to the unarmed attack’s item bonus to attack rolls. This is a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2203\">critical specialization</a> effect.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=9244\">Blood Frenzy</a></p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "evolution",
-    "name": "Evolution"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9235",
-  "source": "Impossible Magic pg. 80",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-9236": {
-  "name": "Defend Summoner",
-  "html": "<p>Your eidolon blocks attacks against you. After your eidolon uses this action, you gain a +2 circumstance bonus to AC until the beginning of your next turn. This bonus applies only while you’re within your eidolon’s reach (in most cases, this means your eidolon is adjacent to you or in your space).</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "eidolon",
-    "name": "Eidolon"
+    "name": "Движение"
    },
    {
     "slug": "evolution",
-    "name": "Evolution"
+    "name": "Эволюция"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9236",
-  "source": "Impossible Magic pg. 80",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/glider%20form",
+  "source": "Невозможная магия"
  },
- "feat-9237": {
-  "name": "Dual Energy Heart",
-  "html": "<p>A second energy dwells in your eidolon. Choose an additional damage type from the list in <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2888\">Energy Heart</a>. Your eidolon’s unarmed attack that deals energy damage gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=724\">versatile</a> trait for the second energy damage type, and your eidolon gains <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2318\">resistance</a> to the second type of energy damage equal to half your level.</p>",
-  "prereqText": "Energy Heart",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=9223\">Energy Heart</a>",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "evolution",
-    "name": "Evolution"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9237",
-  "source": "Impossible Magic pg. 80",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-9238": {
-  "name": "Lifelink Surge",
-  "html": "<p>You can tap into your shared connection to heal your eidolon. You gain the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1049\"><i>lifelink surge</i></a> link spell.</p>",
+ "feat-9227": {
+  "name": "Слияние с эйдолоном",
+  "html": "Ваша физическая форма может сливаться с формой вашего эйдолона. Вы Проявляете своего эйдолона, но вместо того чтобы призвать его в свободное пространство рядом, вы становитесь им. Вы также можете Сливаться с эйдолоном, пока ваш эйдолон проявлен в соседнем пространстве. Будучи проявленным таким образом, вы используете характеристики своего эйдолона и не можете действовать иначе, как направлять эйдолона на использование Проявления эйдолона, чтобы тот себя развоплотил. Ваш эйдолон находится под действием <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2913\" href=\"https://pf2.ru/spells/boost eidolon\">Усиления эйдолона</a>, пока проявлен таким образом.<br>\nПоскольку вы не можете действовать, вы не можете Сотворять заклинания, активировать или получать пользу от магических предметов, которые обычно приносят пользу вам, а не вашему эйдолону, совершать действия с дескриптором  <i>связка</i> или использовать другие способности, требующие действий от вас, а не от эйдолона. Пока вы слиты с эйдолоном, по вам нельзя нацеливаться отдельно. Когда у вас остаётся 0 ПЗ, ваш эйдолон развоплощается, оставляя ваше тело <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/95\" href=\"https://pf2.ru/conditions/unconscious\">без сознания</a> и <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/69\" href=\"https://pf2.ru/conditions/dying\">при смерти</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9238",
-  "source": "Impossible Magic pg. 80",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/meld%20into%20eidolon",
+  "source": "Невозможная магия"
+ },
+ "feat-9228": {
+  "name": "Освободить эйдолона",
+  "html": "Вы можете позволить эйдолону находиться вдалеке от вас. Вы изучаете заклинание связки <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2919\" href=\"https://pf2.ru/spells/unfetter eidolon\">освободить эйдолона</a>.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {},
+  "traits": [],
+  "url": "https://pf2.ru/feats/unfetter%20eidolon",
+  "source": "Невозможная магия"
+ },
+ "feat-9229": {
+  "name": "Стремительное действие",
+  "html": "Ваш эйдолон передвигается быстрее. Скорость вашего эйдолона увеличивается на 10 футов.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {},
+  "traits": [
+   {
+    "slug": "evolution",
+    "name": "Эволюция"
+   }
+  ],
+  "url": "https://pf2.ru/feats/alacritous%20action",
+  "source": "Невозможная магия"
+ },
+ "feat-9230": {
+  "name": "Форма амфибии",
+  "html": "Ваш эйдолон приспосабливается к жизни на суше и под водой. Он получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/529\" href=\"https://pf2.ru/traits/amphibious\">амфибия</a>, позволяющий ему дышать в воде и на воздухе и избегать обычного штрафа –2 за нанесение дробящих и режущих безоружных Ударов под водой. Он получает скорость плавания, равную его наземной скорости или 25 футам, в зависимости от того, что меньше; если он обычно водный, он получает наземную скорость, равную его скорости плавания или 25 футам, в зависимости от того, что меньше.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {},
+  "traits": [
+   {
+    "slug": "evolution",
+    "name": "Эволюция"
+   }
+  ],
+  "url": "https://pf2.ru/feats/amphibious%20form",
+  "source": "Невозможная магия"
+ },
+ "feat-9231": {
+  "name": "Мистический дублёр",
+  "html": "Ваш эйдолон развивается, чтобы Сотворять заклинания. Он получает занятие  <i>«Сотворение заклинания»</i> и изучает два фокуса своей традиции, которые может творить как <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2232\" href=\"https://pf2.ru/rules/innate spells?rule=2232\">врождённые заклинания</a>.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {},
+  "traits": [
+   {
+    "slug": "evolution",
+    "name": "Эволюция"
+   }
+  ],
+  "url": "https://pf2.ru/feats/magical%20understudy",
+  "source": "Невозможная магия"
+ },
+ "feat-9232": {
+  "name": "Дальнобойный боец",
+  "html": "Шипы, струи пламени и священные взрывы — лишь некоторые из способов, которыми ваш эйдолон может наносить удары на расстоянии. Ваш эйдолон получает дистанционную безоружную атаку с шагом дистанции 30 футов, наносящую 1d4 урона и имеющую дескрипторы <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/644\" href=\"https://pf2.ru/traits/magical\">магический</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/677\" href=\"https://pf2.ru/traits/propulsive\">убойное</a>. Когда вы выбираете эту черту, выберите тип урона для атаки: <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/524\" href=\"https://pf2.ru/traits/acid\">кислота</a>, дробящий, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/555\" href=\"https://pf2.ru/traits/cold\">холод</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/586\" href=\"https://pf2.ru/traits/electricity\">электричество</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/604\" href=\"https://pf2.ru/traits/fire\">огонь</a>, колющий, режущий, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/737\" href=\"https://pf2.ru/traits/spirit\">дух</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/509\" href=\"https://pf2.ru/traits/vitality\">жизнь</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/510\" href=\"https://pf2.ru/traits/void\">пустота</a>.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {},
+  "traits": [
+   {
+    "slug": "evolution",
+    "name": "Эволюция"
+   }
+  ],
+  "url": "https://pf2.ru/feats/ranged%20combatant",
+  "source": "Невозможная магия"
+ },
+ "feat-9233": {
+  "name": "Укрепить эйдолона",
+  "html": "Вы укрепляете своего эйдолона. Вы получаете фокус связки <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2918\" href=\"https://pf2.ru/spells/reinforce eidolon\">укрепить эйдолона</a>.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {},
+  "traits": [],
+  "url": "https://pf2.ru/feats/reinforce%20eidolon",
+  "source": "Невозможная магия"
+ },
+ "feat-9234": {
+  "name": "Форма скакуна",
+  "html": "Ваш эйдолон меняется, становясь особенно эффективным в качестве вашего ездового существа. Пока вы едете на нём, вы получаете полное число действий каждый раунд вместо того, чтобы сокращать их до 2. Это действует только когда вы едете на своём эйдолоне, а не когда на нём едет кто-то другой (см. врезку «Езда на разумных существах»). Чтобы ехать на эйдолоне, он всё ещё должен быть как минимум на одну категорию размера больше вас. Поскольку вы двигаетесь вместе, действия перемещения вашего эйдолона, пока вы на нём едете, получают дескриптор  <i>связка</i>.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {},
+  "traits": [
+   {
+    "slug": "evolution",
+    "name": "Эволюция"
+   }
+  ],
+  "url": "https://pf2.ru/feats/steed%20form",
+  "source": "Невозможная магия"
+ },
+ "feat-9235": {
+  "name": "Кровопускающие когти",
+  "html": "Ваш эйдолон наносит кровоточащие раны при решающем ударе. Если ваш эйдолон критически попадает безоружным Ударом в ближнем бою, наносящим режущий или колющий урон, его цель получает 1d6 <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительного урона от кровотечения</a>. Ваш эйдолон получает бонус предмета к этому урону от кровотечения, равный бонусу предмета безоружной атаки к проверкам атаки. Это <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2203\" href=\"https://pf2.ru/rules/critical specialization?rule=2203\">критический эффект</a>.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {},
+  "traits": [
+   {
+    "slug": "evolution",
+    "name": "Эволюция"
+   }
+  ],
+  "url": "https://pf2.ru/feats/bloodletting%20claws",
+  "source": "Невозможная магия"
+ },
+ "feat-9236": {
+  "name": "Защитить призывателя",
+  "html": "Ваш эйдолон блокирует атаки по вам. После того как ваш эйдолон использует это действие, вы получаете +2 ситуативный бонус к КБ до начала вашего следующего хода. Этот бонус действует только пока вы находитесь в пределах зоны досягаемости вашего эйдолона (в большинстве случаев это означает, что ваш эйдолон находится рядом с вами или в вашем пространстве).",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {},
+  "traits": [
+   {
+    "slug": "evolution",
+    "name": "Эволюция"
+   }
+  ],
+  "url": "https://pf2.ru/feats/defend%20summoner",
+  "source": "Невозможная магия"
+ },
+ "feat-9237": {
+  "name": "Двойное энергетическое сердце",
+  "html": "В вашем эйдолоне обитает вторая энергия. Выберите дополнительный тип урона из списка в <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/9223\" href=\"https://pf2.ru/feats/energy heart\">Энергетическом сердце</a>. Безоружная атака вашего эйдолона, наносящая урон энергией, получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/724\" href=\"https://pf2.ru/traits/versatile\">универсальное</a> для второго типа урона энергией, и ваш эйдолон получает <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2318\" href=\"https://pf2.ru/rules/resistance?rule=2318\">устойчивость</a> ко второму типу урона энергией, равную половине вашего уровня.",
+  "prereqText": "Энергетическое сердце",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/9223\" href=\"https://pf2.ru/feats/energy heart\">Энергетическое сердце</a>",
+  "fields": {},
+  "traits": [
+   {
+    "slug": "evolution",
+    "name": "Эволюция"
+   }
+  ],
+  "url": "https://pf2.ru/feats/dual%20energy%20heart",
+  "source": "Невозможная магия"
+ },
+ "feat-9238": {
+  "name": "Всплеск уз жизни",
+  "html": "Вы можете использовать вашу общую связь, чтобы исцелить эйдолона. Вы получаете заклинание <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2917\" href=\"https://pf2.ru/spells/lifelink surge\">всплеск уз жизни</a>.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {},
+  "traits": [],
+  "url": "https://pf2.ru/feats/lifelink%20surge",
+  "source": "Невозможная магия"
  },
  "feat-9239": {
-  "name": "Reactive Dismissal",
-  "html": "<p>You abruptly dismiss your eidolon to reduce the damage they take, though this makes summoning them again more difficult. Reduce the triggering damage to your eidolon by double your level, and your eidolon unmanifests. You can’t Manifest your Eidolon again until after the end of your next turn.</p>",
+  "name": "Внеочередное прекращение",
+  "html": "Вы внезапно отпускаете своего эйдолона, чтобы уменьшить получаемый им урон, хотя это затрудняет его повторный призыв. Уменьшите спровоцировавший урон вашего эйдолона вдвое от вашего уровня, и ваш эйдолон развоплощается. Вы не можете снова Проявить своего эйдолона до конца вашего следующего хода.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "Your eidolon would take damage."
+   "Условие": "ваш эйдолон должен получить урон"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9239",
-  "source": "Impossible Magic pg. 81",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/reactive%20dismissal",
+  "source": "Невозможная магия"
  },
  "feat-9240": {
-  "name": "Shrink Down",
-  "html": "<p>Your eidolon can shrink to fit into small spaces. Your eidolon reduces to a smaller size of your choosing, to a minimum of size Small. They can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2311\">Dismiss</a> this action to return to their normal size. Their reach becomes 5 feet, or 10 feet if shrinking to Large with Towering Size.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=9256\">Miniaturize</a></p>",
+  "name": "Съёжиться",
+  "html": "Ваш эйдолон может уменьшаться, чтобы помещаться в небольших пространствах. Ваш эйдолон уменьшается, вы сами выбираете его новый размер, но не меньше небольшого размера. Он может <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2311\" href=\"https://pf2.ru/actions/dismiss\">Прекратить</a> это действие, чтобы вернуться к своему обычному размеру. Его зона досягаемости становится 5 футов или 10 футов, если он уменьшается до крупного размера с чертой «Внушительный размер».",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
-   },
-   {
-    "slug": "eidolon",
-    "name": "Eidolon"
+    "name": "Концентрация"
    },
    {
     "slug": "evolution",
-    "name": "Evolution"
+    "name": "Эволюция"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9240",
-  "source": "Impossible Magic pg. 81",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/shrink%20down",
+  "source": "Невозможная магия"
  },
  "feat-9241": {
-  "name": "Skilled Partner",
-  "html": "<p>Your eidolon gains a 1st-level skill feat and a 2nd-level or lower skill feat. At 7th level, your eidolon gains an additional skill feat of 7th level or lower.</p>",
+  "name": "Искусный партнёр",
+  "html": "Ваш эйдолон получает черту навыка 1 уровня и черту навыка 2 уровня или ниже. На 7 уровне ваш эйдолон получает дополнительную черту навыка 7 уровня или ниже.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9241",
-  "source": "Impossible Magic pg. 81",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/skilled%20partner",
+  "source": "Невозможная магия"
  },
  "feat-9242": {
-  "name": "Tandem Movement",
-  "html": "<p>You and your eidolon move together. You each use a single action to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2305\">Stride</a>. Either of you that has the corresponding movement type can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2310\">Burrow</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2374\">Climb</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2312\">Fly</a>, or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2381\">Swim</a> instead.</p>",
+  "name": "Движение в тандеме",
+  "html": "Вы и ваш эйдолон двигаетесь вместе. Каждый из вас использует одиночное действие, чтобы совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2305\" href=\"https://pf2.ru/actions/stride\">Перемещение</a>. Любой из вас, обладающий соответствующим типом перемещения, может вместо этого <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2310\" href=\"https://pf2.ru/actions/burrow\">Рыть</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2374\" href=\"https://pf2.ru/actions/climb\">Лазать</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2312\" href=\"https://pf2.ru/actions/fly\">Летать</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2381\" href=\"https://pf2.ru/actions/swim\">Плавать</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "tandem",
-    "name": "Tandem"
+    "name": "Связка"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9242",
-  "source": "Impossible Magic pg. 81",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/tandem%20movement",
+  "source": "Невозможная магия"
  },
  "feat-9243": {
-  "name": "Vibration Sense",
-  "html": "<p>Your eidolon gains <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2413\">tremorsense</a> as an <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2407\">imprecise sense</a> with a range of 30 feet. If <a href=\"https://2e.aonprd.com/Traits.aspx?ID=533\">aquatic</a>, they instead gain <a href=\"https://2e.aonprd.com/MonsterAbilities.aspx?ID=84\">wavesense</a> as an imprecise sense with a range of 30 feet. If <a href=\"https://2e.aonprd.com/Traits.aspx?ID=529\">amphibious</a>, they gain both.</p>",
+  "name": "Чувство вибрации",
+  "html": "Ваш эйдолон получает виброчувствительность как вспомогательный способ восприятия с дистанцией 30 футов. Если он <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/533\" href=\"https://pf2.ru/traits/aquatic\">подводный</a>, он вместо этого получает <a class=\"item-link quicklink link--popup item-link--monsterability\" data-key=\"monsterability/84\" href=\"https://pf2.ru/monsterabilities/wavesense\">Волночувствительность</a> как вспомогательный способ восприятия с дистанцией 30 футов. Если он <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/529\" href=\"https://pf2.ru/traits/amphibious\">амфибия</a>, он получает и то, и другое.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "evolution",
-    "name": "Evolution"
+    "name": "Эволюция"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9243",
-  "source": "Impossible Magic pg. 81",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/vibration%20sense",
+  "source": "Невозможная магия"
  },
  "feat-9244": {
-  "name": "Blood Frenzy",
-  "html": "<p>Your eidolon flies into a frenzy. While in the frenzy, your eidolon is affected by <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1045\"><i>boost eidolon</i></a> and gains <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2321\">temporary HP</a> equal to your level, but takes a –1 penalty to AC. The temporary HP last until the frenzy ends. They can’t voluntarily end the frenzy or start another frenzy while in the frenzy. The frenzy lasts for 1 minute or until your eidolon is no longer manifested, whichever comes first, after which your eidolon can’t start another frenzy for 1 minute.</p>",
-  "prereqText": "Bloodletting Claws",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=9235\">Bloodletting Claws</a>",
+  "name": "Кровавое неистовство",
+  "html": "Ваш эйдолон впадает в исступление. Пока длится исступление, ваш эйдолон находится под действием <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2913\" href=\"https://pf2.ru/spells/boost eidolon\">Усиления эйдолона</a> и получает <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2321\" href=\"https://pf2.ru/rules/temporary hit points?rule=2321\">временные ПЗ</a>, равные вашему уровню, но получает штраф –1 к КБ. Временные ПЗ существуют до окончания исступления. Он не может добровольно прекратить исступление или начать новое, пока находится в исступлении. Исступление длится 1 минуту или до тех пор, пока ваш эйдолон не перестанет быть проявленным, в зависимости от того, что наступит раньше, после чего ваш эйдолон не может начать новое исступление в течение 1 минуты.",
+  "prereqText": "Кровопускающие когти",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/9235\" href=\"https://pf2.ru/feats/bloodletting claws\">Кровопускающие когти</a>",
   "fields": {
-   "Requirements": "Your eidolon’s last action dealt <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=86\">bleed</a> damage to a living creature."
+   "Требования": "последнее действие вашего эйдолона нанесло <span class=\"rhombus-wrap\">"
   },
   "traits": [
    {
-    "slug": "eidolon",
-    "name": "Eidolon"
-   },
-   {
     "slug": "evolution",
-    "name": "Evolution"
+    "name": "Эволюция"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9244",
-  "source": "Impossible Magic pg. 81",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/blood%20frenzy",
+  "source": "Невозможная магия"
  },
  "feat-9245": {
-  "name": "Eidolon's Retort",
-  "html": "<p>Your eidolon makes a melee <a href=\"https://2e.aonprd.com/Actions.aspx?ID=1167\">Strike</a> against the triggering creature. If the attack is a critical hit and the trigger was a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=645\">manipulate</a> action, your eidolon disrupts that action. This Strike doesn’t count toward your multiple attack penalty, and your multiple attack penalty doesn’t apply to this Strike.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=9271\">Guiding Retort</a></p>",
+  "name": "Возмездие эйдолона",
+  "html": "Ваш эйдолон совершает <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> в ближнем бою по спровоцировавшему существу. Если атака оказывается критическим ударом, а условием было действие с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/645\" href=\"https://pf2.ru/traits/manipulate\">манипуляция</a>, ваш эйдолон срывает это действие. Этот Удар не учитывается для вашего штрафа за последовательные атаки, и ваш штраф за последовательные атаки не применяется к этому Удару.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "A creature within your eidolon’s reach uses a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=645\">manipulate</a> action or a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=658\">move</a> action, makes a ranged attack, or leaves a square during a move action it’s using."
+   "Условие": "существо в пределах зоны досягаемости вашего эйдолона использует действие с дескриптором <span class=\"rhombus-wrap\">"
   },
   "traits": [
    {
-    "slug": "eidolon",
-    "name": "Eidolon"
-   },
-   {
     "slug": "evolution",
-    "name": "Evolution"
+    "name": "Эволюция"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9245",
-  "source": "Impossible Magic pg. 81",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/eidolon's%20retort",
+  "source": "Невозможная магия"
  },
  "feat-9246": {
-  "name": "Eidolon's Wrath",
-  "html": "<p>Your eidolon gains the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1046\"><i>eidolon’s wrath</i></a> link spell, which they cast, instead of you. You determine the damage type when you gain the feat: <a href=\"https://2e.aonprd.com/Traits.aspx?ID=524\">acid</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=555\">cold</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=586\">electricity</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=604\">fire</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=697\">sonic</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=737\">spirit</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=509\">vitality</a>, or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=510\">void</a>. As normal, your eidolon shares your Focus Points.</p>",
+  "name": "Гнев эйдолона",
+  "html": "Ваш эйдолон получает заклинание связки <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2914\" href=\"https://pf2.ru/spells/eidolon's wrath\">Гнев эйдолона</a>, которое Сотворяет он, а не вы. Вы определяете тип урона, когда получаете эту черту: <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/524\" href=\"https://pf2.ru/traits/acid\">кислота</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/555\" href=\"https://pf2.ru/traits/cold\">холод</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/586\" href=\"https://pf2.ru/traits/electricity\">электричество</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/604\" href=\"https://pf2.ru/traits/fire\">огонь</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/697\" href=\"https://pf2.ru/traits/sonic\">звук</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/737\" href=\"https://pf2.ru/traits/spirit\">дух</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/509\" href=\"https://pf2.ru/traits/vitality\">жизнь</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/510\" href=\"https://pf2.ru/traits/void\">пустота</a>. Как обычно, ваш эйдолон разделяет с вами ФП.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "evolution",
-    "name": "Evolution"
+    "name": "Эволюция"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9246",
-  "source": "Impossible Magic pg. 81",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/eidolon's%20wrath",
+  "source": "Невозможная магия"
  },
  "feat-9247": {
-  "name": "Master Summoner",
-  "html": "<p>During <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2575\">daily preparations</a>, you can designate one of your spell slots to become two summoning slots of the same spell rank, from which you can cast only spells with the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=520\">summon</a> or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=786\">incarnate</a> trait.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=9282\">Legendary Summoner</a></p>",
+  "name": "Мастер-призыватель",
+  "html": "Во время ежедневной подготовки вы можете превратить одну из своих ячеек заклинаний в две ячейки призыва того же круга, которые можно использовать для Сотворения заклинаний с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/520\" href=\"https://pf2.ru/traits/summon\">призыв</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/786\" href=\"https://pf2.ru/traits/incarnate\">воплощение</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9247",
-  "source": "Impossible Magic pg. 81",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/master%20summoner",
+  "source": "Невозможная магия"
  },
  "feat-9248": {
-  "name": "Ostentatious Arrival",
-  "html": "<p>If the next action you take is to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=757\">Manifest your Eidolon</a> as a three-action activity, or to Cast a 3-action <a href=\"https://2e.aonprd.com/Traits.aspx?ID=520\">summon</a> or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=786\">incarnate</a> Spell, the creature appears in an explosion. All creatures in a 10-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2387\">emanation</a> around the creature you summoned or manifested except you take 1d4 fire damage per spell rank for a summon or incarnate spell, or 1d4 fire damage per 2 levels for Manifesting your Eidolon. If the creature you summoned or manifested has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=524\">acid</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=555\">cold</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=586\">electricity</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=604\">fire</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=697\">sonic</a>, or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=732\">water</a> trait, the damage is that type instead (or bludgeoning damage for the water trait). If the creature has more than one of these traits, you choose which damage type to deal.</p>",
+  "name": "Показное прибытие",
+  "html": "Если ваше следующее действие —  <i>Проявление эйдолона</i> в качестве занятия на три действия или Сотворение заклинания с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/520\" href=\"https://pf2.ru/traits/summon\">призыв</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/786\" href=\"https://pf2.ru/traits/incarnate\">воплощение</a> за 3 действия, существо появляется во взрыве. Все существа в <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2387\" href=\"https://pf2.ru/rules/emanation?rule=2387\">эманации</a> 10 футов вокруг призванного или проявленного вами существа, кроме вас, получают 1d4 урона огнём за круг заклинания для заклинания призыва или воплощения либо 1d4 урона огнём за каждые 2 уровня для Проявления эйдолона. Если у призванного или проявленного вами существа есть дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/524\" href=\"https://pf2.ru/traits/acid\">кислота</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/555\" href=\"https://pf2.ru/traits/cold\">холод</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/586\" href=\"https://pf2.ru/traits/electricity\">электричество</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/604\" href=\"https://pf2.ru/traits/fire\">огонь</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/697\" href=\"https://pf2.ru/traits/sonic\">звук</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/732\" href=\"https://pf2.ru/traits/water\">вода</a>, урон вместо этого будет соответствующего типа (или дробящий урон для дескриптора воды). Если у существа больше одного из этих дескрипторов, вы выбираете, какой тип урона наносить.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Манипуляция"
    },
    {
     "slug": "spellshape",
-    "name": "Spellshape"
+    "name": "Метамагия"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9248",
-  "source": "Impossible Magic pg. 81",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/ostentatious%20arrival",
+  "source": "Невозможная магия"
  },
  "feat-9249": {
-  "name": "Phase Out",
-  "html": "<p>Your eidolon phases out of reality slightly, gaining resistance to all damage (except <a href=\"https://2e.aonprd.com/Traits.aspx?ID=610\">force</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=737\">spirit</a>, and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=509\">vitality</a>) equal to half your level. They’re not <a href=\"https://2e.aonprd.com/Traits.aspx?ID=632\">incorporeal</a>, but can’t use <a href=\"https://2e.aonprd.com/Actions.aspx?ID=1167\">Strikes</a> or actions that require a fully physical form, such as <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2376\">Grapple</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2379\">Reposition</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2380\">Shove</a>, or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2382\">Trip</a>. Your eidolon can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2311\">Dismiss</a> this effect to return to their normal form.</p>",
-  "prereqText": "Your eidolon is a phantom.",
-  "prereqHtml": "Your eidolon is a <a href=\"https://2e.aonprd.com/Eidolons.aspx?ID=2\">phantom</a>.",
+  "name": "Фазовый отход",
+  "html": "Ваш эйдолон слегка выходит из реальности, получая устойчивость ко всему урону (кроме <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/610\" href=\"https://pf2.ru/traits/force\">силы</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/737\" href=\"https://pf2.ru/traits/spirit\">духа</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/509\" href=\"https://pf2.ru/traits/vitality\">жизни</a>), равную половине вашего уровня. Он не является <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/632\" href=\"https://pf2.ru/traits/incorporeal\">бестелесным</a>, но не может использовать <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> или действия, требующие полностью физической формы, такие как <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2376\" href=\"https://pf2.ru/actions/grapple\">Захват</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2379\" href=\"https://pf2.ru/actions/reposition\">Перестановка</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2380\" href=\"https://pf2.ru/actions/shove\">Толчок</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2382\" href=\"https://pf2.ru/actions/trip\">Сбивание с ног</a>. Ваш эйдолон может <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2311\" href=\"https://pf2.ru/actions/dismiss\">Прекратить</a> этот эффект, чтобы вернуться к своей обычной форме.",
+  "prereqText": "ваш эйдолон — Фантом гнева.",
+  "prereqHtml": "ваш эйдолон —  <i>Фантом гнева</i>.",
   "fields": {},
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "evolution",
-    "name": "Evolution"
+    "name": "Эволюция"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9249",
-  "source": "Impossible Magic pg. 81",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/phase%20out",
+  "source": "Невозможная магия"
  },
  "feat-9250": {
-  "name": "Tandem Strike",
-  "html": "<p>You and your eidolon each attack, seamlessly targeting the same foe without interfering with each other’s movements. Your eidolon makes a melee <a href=\"https://2e.aonprd.com/Actions.aspx?ID=1167\">Strike</a>, and then you make a melee Strike against the same creature. If both Strikes hit, combine their damage for the purpose of <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2318\">resistances</a> and <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2317\">weaknesses</a>. Both attacks count toward your multiple attack penalty, but the penalty doesn’t increase until after both attacks have been made.</p>",
+  "name": "Удар в тандеме",
+  "html": "Вы и ваш эйдолон атакуете вместе, слаженно нацеливаясь на одного и того же врага, не мешая движениям друг друга. Ваш эйдолон совершает <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> в ближнем бою, а затем вы совершаете Удар в ближнем бою по тому же существу. Если оба Удара попадают, сложите их урон для целей <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2318\" href=\"https://pf2.ru/rules/resistance?rule=2318\">устойчивости</a> и <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2317\" href=\"https://pf2.ru/rules/weakness?rule=2317\">уязвимости</a>. Обе атаки учитываются для вашего штрафа за последовательные атаки, но штраф не увеличивается, пока не будут совершены обе атаки.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "A creature is in reach of both you and your eidolon."
+   "Требования": "существо находится в зоне досягаемости и вас, и вашего эйдолона"
   },
   "traits": [
    {
     "slug": "tandem",
-    "name": "Tandem"
+    "name": "Связка"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9250",
-  "source": "Impossible Magic pg. 82",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/tandem%20strike",
+  "source": "Невозможная магия"
  },
  "feat-9251": {
-  "name": "Boost Summons",
-  "html": "<p>Augmenting your eidolon extends to creatures you summon. When you cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1045\"><i>boost eidolon</i></a>, in addition to your eidolon, it also targets your <a href=\"https://2e.aonprd.com/Traits.aspx?ID=706\">summoned</a> creatures within 60 feet.</p>",
+  "name": "Усилить призывы",
+  "html": "Усиление вашего эйдолона распространяется и на существ, которых вы призываете. Когда вы творите <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2913\" href=\"https://pf2.ru/spells/boost eidolon\">Усиление эйдолона</a>, оно, помимо вашего эйдолона, также делает целью эффектов усиления ваших <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/706\" href=\"https://pf2.ru/traits/summoned\">призванных</a> существ в пределах 60 футов.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9251",
-  "source": "Impossible Magic pg. 82",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/boost%20summons",
+  "source": "Невозможная магия"
  },
  "feat-9252": {
-  "name": "Constricting Hold",
-  "html": "<p>Your eidolon constricts the creature, dealing bludgeoning damage equal to your eidolon’s level plus their Strength modifier, with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2297\">basic</a> Fortitude save against your spell DC.</p>",
+  "name": "Сдавливающий захват",
+  "html": "Ваш эйдолон сдавливает существо, нанося дробящий урон, равный уровню вашего эйдолона плюс его модификатор Силы, с <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2297\" href=\"https://pf2.ru/rules/basic saving throws?rule=2297\">обычным испытанием</a> Стойкости против вашей СЛ заклинаний.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "Your eidolon has a creature <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=77\">grabbed</a> or <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=90\">restrained</a>."
+   "Требования": "ваш эйдолон удерживает существо в состоянии <span class=\"rhombus-wrap\">"
   },
   "traits": [
    {
-    "slug": "eidolon",
-    "name": "Eidolon"
-   },
-   {
     "slug": "evolution",
-    "name": "Evolution"
+    "name": "Эволюция"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9252",
-  "source": "Impossible Magic pg. 82",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/constricting%20hold",
+  "source": "Невозможная магия"
  },
  "feat-9253": {
-  "name": "Energy Resistance",
-  "html": "<p>Your eidolon has stronger resistance. Their <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2318\">resistance</a> from <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2888\">Energy Heart</a> and <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2902\">Dual Energy Heart</a> increases to your level.</p>",
-  "prereqText": "Energy Heart",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=9223\">Energy Heart</a>",
+  "name": "Энергетическая устойчивость",
+  "html": "Ваш эйдолон обладает более сильной устойчивостью. Его <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2318\" href=\"https://pf2.ru/rules/resistance?rule=2318\">устойчивость</a> от <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/9223\" href=\"https://pf2.ru/feats/energy heart\">Энергетического сердца</a> и <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/9237\" href=\"https://pf2.ru/feats/dual energy heart\">Двойного энергетического сердца</a> увеличивается до вашего уровня.",
+  "prereqText": "Энергетическое сердце",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/9223\" href=\"https://pf2.ru/feats/energy heart\">Энергетическое сердце</a>",
   "fields": {},
   "traits": [
    {
     "slug": "evolution",
-    "name": "Evolution"
+    "name": "Эволюция"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9253",
-  "source": "Impossible Magic pg. 82",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/energy%20resistance",
+  "source": "Невозможная магия"
  },
  "feat-9254": {
-  "name": "Hulking Size",
-  "html": "<p>Your eidolon grows substantially. Your eidolon becomes Large, instead of their previous size, and their reach increases to 10 feet. This doesn’t change any of their other statistics.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=9270\">Towering Size</a></p>",
+  "name": "Внушительный размер",
+  "html": "Ваш эйдолон значительно увеличивается в размерах, становясь крупным. Его зона досягаемости увеличивается до 10 футов, однако другие характеристики остаются прежними.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "evolution",
-    "name": "Evolution"
+    "name": "Эволюция"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9254",
-  "source": "Impossible Magic pg. 82",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/hulking%20size",
+  "source": "Невозможная магия"
  },
  "feat-9255": {
-  "name": "Magical Adept",
-  "html": "<p>Your eidolon gains more magic. Choose one 2nd-rank spell and one 1st-rank spell of your eidolon’s tradition. Your eidolon can cast them each once per day as <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2232\">innate spells</a>. At every even level after you take this feat, your eidolon can swap one of these innate spells for a new innate spell that’s 2 or more ranks lower than your highest-rank spell slot.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=9279\">Magical Master</a></p>",
-  "prereqText": "Magical Understudy",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=9231\">Magical Understudy</a>",
+  "name": "Знаток магии",
+  "html": "Ваш эйдолон получает больше магии. Выберите одно заклинание 2 круга и одно заклинание 1 круга традиции вашего эйдолона. Ваш эйдолон может творить каждое из них 1 в день как <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2232\" href=\"https://pf2.ru/rules/innate spells?rule=2232\">врождённые заклинания</a>. На каждом чётном уровне после получения этой черты ваш эйдолон может заменить одно из этих врождённых заклинаний на новое врождённое заклинание, которое как минимум на 2 круга ниже вашей ячейки заклинаний самого высокого круга.",
+  "prereqText": "Мистический дублёр",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/9231\" href=\"https://pf2.ru/feats/magical understudy\">Мистический дублёр</a>",
   "fields": {},
   "traits": [
    {
     "slug": "evolution",
-    "name": "Evolution"
+    "name": "Эволюция"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9255",
-  "source": "Impossible Magic pg. 82",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/magical%20adept",
+  "source": "Невозможная магия"
  },
  "feat-9256": {
-  "name": "Miniaturize",
-  "html": "<p>Your eidolon can shrink even further. When using Shrink Down, your eidolon can reduce their size to Tiny. When Tiny, their reach is 0 feet.</p>",
-  "prereqText": "Shrink Down",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=9240\">Shrink Down</a>",
+  "name": "Миниатюризация",
+  "html": "Ваш эйдолон может уменьшиться ещё сильнее. При использовании черты «Съёжиться» он может стать маленького размера. В таком состоянии его зона досягаемости составляет 0 футов.",
+  "prereqText": "Съёжиться",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/9240\" href=\"https://pf2.ru/feats/shrink down\">Съёжиться</a>",
   "fields": {},
   "traits": [
    {
     "slug": "evolution",
-    "name": "Evolution"
+    "name": "Эволюция"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9256",
-  "source": "Impossible Magic pg. 83",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/miniaturize",
+  "source": "Невозможная магия"
  },
  "feat-7071": {
-  "name": "Protective Pose",
-  "html": "<p>Many physical poses can fortify one’s health, but some poses need more than one body to accomplish. As you and your eidolon pose in tandem, you each channel qi into a protective barrier in a 30-<a href=\"https://2e.aonprd.com/Rules.aspx?ID=2387\">emanation</a> until the start of your next turn. Creatures within range of either you or you eidolon gain <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2318\">resistance</a> to your choice of <a href=\"https://2e.aonprd.com/Traits.aspx?ID=524\">acid</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=555\">cold</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=586\">electricity</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=604\">fire</a>, or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=697\">sonic</a> damage equal to half your level. In addition, any Medicine check targeting a creature with this resistance gets a +1 status bonus (or a +2 status bonus if you’re a master in Medicine).</p>",
-  "prereqText": "Trained in Medicine",
-  "prereqHtml": "Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=42\">Medicine</a>",
+  "name": "Защитная поза",
+  "html": "Многие физические позы могут укрепить здоровье, но некоторые из них требуют более одного тела для выполнения. Когда вы и ваш эйдолон принимаете позу синхронно, каждый из вас направляет ци в защитный барьер в пределах 30-футовой <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2387\" href=\"https://pf2.ru/rules/emanation?rule=2387\">эманации</a> до начала вашего следующего хода. Существа в пределах дистанции либо вашей, либо вашего эйдолона получают <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2318\" href=\"https://pf2.ru/rules/resistance?rule=2318\">устойчивость</a> к урону по вашему выбору: <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/524\" href=\"https://pf2.ru/traits/acid\">кислоте</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/555\" href=\"https://pf2.ru/traits/cold\">холоду</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/586\" href=\"https://pf2.ru/traits/electricity\">электричеству</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/604\" href=\"https://pf2.ru/traits/fire\">огню</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/697\" href=\"https://pf2.ru/traits/sonic\">звуку</a>, равную половине вашего уровня. Кроме того, любая проверка Медицины, направленная на существо с этой устойчивостью, получает бонус состояния +1 (или бонус состояния +2, если вы владеете медициной на мастерском уровне).",
+  "prereqText": "Изученная Медицина",
+  "prereqHtml": "Изученная Медицина",
   "fields": {
-   "Requirements": "You and your <a href=\"https://2e.aonprd.com/Traits.aspx?ID=386\">eidolon</a> are within 30 feet of one another.",
-   "Access": "Tian Xia origin"
+   "Доступ": "персонаж родом из Тянь-Ша",
+   "Требования": "вы и ваш  <i>эйдолон</i> находитесь рядом друг с другом в пределах 30 футов"
   },
   "traits": [
    {
-    "slug": "uncommon",
-    "name": "Uncommon"
-   },
-   {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Манипуляция"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7071",
-  "source": "Tian Xia Character Guide pg. 109",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/protective%20pose",
+  "source": "Тянь-Ша. Руководство по персонажам"
  },
  "feat-9257": {
-  "name": "Surprising Leap",
-  "html": "<p>Your eidolon jumps into the air to attack a foe. Your eidolon makes a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2298\">Leap</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2377\">High Jump</a>, or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2378\">Long Jump</a> and attempts one melee <a href=\"https://2e.aonprd.com/Actions.aspx?ID=1167\">Strike</a> at any point during that jump. Immediately after the Strike, your eidolon falls to the ground if they’re in the air, even if they haven’t reached the maximum distance of their jump. If the distance your eidolon falls is no more than the height of their jump, your eidolon takes no damage and lands upright.</p><p>When attempting a High Jump or Long Jump during a Surprising Leap, determine the jump distance using Long Jump’s rules, and change your eidolon’s maximum distance to double their Speed.</p>",
+  "name": "Неожиданный прыжок",
+  "html": "Ваш эйдолон прыгает в воздух, чтобы атаковать врага. Ваш эйдолон совершает <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2298\" href=\"https://pf2.ru/actions/leap\">Прыжок</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2377\" href=\"https://pf2.ru/actions/high jump\">Прыжок в высоту</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2378\" href=\"https://pf2.ru/actions/long jump\">Прыжок в длину</a> и пытается совершить один <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> в ближнем бою в любой момент во время этого прыжка. Сразу после Удара ваш эйдолон падает на землю, если находится в воздухе, даже если не преодолел максимальную дистанцию своего прыжка. Если расстояние, которое пролетает ваш эйдолон при падении, не превышает высоту его прыжка, ваш эйдолон не получает урона и приземляется на ноги.<br>\nСовершая Прыжок в высоту или Прыжок в длину во время «Внезапного прыжка», определяйте дистанцию прыжка по правилам Прыжка в длину и измените максимальную дистанцию вашего эйдолона на удвоенную его скорость.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "eidolon",
-    "name": "Eidolon"
-   },
-   {
     "slug": "evolution",
-    "name": "Evolution"
+    "name": "Эволюция"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9257",
-  "source": "Impossible Magic pg. 83",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/surprising%20leap",
+  "source": "Невозможная магия"
  },
  "feat-9258": {
-  "name": "Burrowing Form",
-  "html": "<p>Your eidolon can burrow through loose dirt. Your eidolon gains a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2348\">burrow Speed</a> of 15 feet.</p>",
+  "name": "Роющая форма",
+  "html": "Ваш эйдолон может прорывать рыхлую землю. Ваш эйдолон получает скорость рытья 15 футов.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "evolution",
-    "name": "Evolution"
+    "name": "Эволюция"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9258",
-  "source": "Impossible Magic pg. 83",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/burrowing%20form",
+  "source": "Невозможная магия"
  },
  "feat-9259": {
-  "name": "Magical Onslaught",
-  "html": "<p>Your eidolon’s attack provides you an opening for one of your spells. Your eidolon makes a melee <a href=\"https://2e.aonprd.com/Actions.aspx?ID=1167\">Strike</a> against a creature, and then you cast a 1- or 2-action cantrip targeting the same creature. If your eidolon’s Strike hits, the creature is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> against your spell (if it requires a spell attack roll) or takes a –2 circumstance penalty to its save against your spell (if it requires a saving throw). If your eidolon’s Strike and the spell deal the same type of damage, combine the damage of both for the purpose of resistances and weaknesses. Both your eidolon’s attack and any spell attack roll you make count toward your multiple attack penalty, but the penalty doesn’t increase until after both attacks have been made.</p>",
+  "name": "Магический натиск",
+  "html": "Атака вашего эйдолона открывает вам возможность для одного из ваших заклинаний. Ваш эйдолон совершает <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> в ближнем бою по существу, а затем вы Сотворяете фокус на 1 или 2 действия, делая целью то же существо. Если Удар вашего эйдолона попадает, существо оказывается <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнутым врасплох</a> против вашего заклинания (если оно требует проверки атаки заклинанием) или получает ситуативный штраф –2 к своему испытанию против вашего заклинания (если оно требует испытания). Если Удар вашего эйдолона и заклинание наносят один и тот же тип урона, сложите урон от обоих для целей устойчивости и уязвимости. И атака вашего эйдолона, и любая проверка атаки заклинанием, которую вы совершаете, учитываются для вашего штрафа за последовательные атаки, но штраф не увеличивается, пока не будут совершены обе атаки.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "tandem",
-    "name": "Tandem"
+    "name": "Связка"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9259",
-  "source": "Impossible Magic pg. 83",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/magical%20onslaught",
+  "source": "Невозможная магия"
  },
  "feat-9260": {
-  "name": "Merciless Rend",
-  "html": "<p>Your eidolon rends their foes. They automatically deal the damage from their secondary attack to the enemy.</p>",
+  "name": "Беспощадное раздирание",
+  "html": "Ваш эйдолон раздирает своих врагов. Он автоматически наносит врагу урон от своей вторичной атаки.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "Your eidolon hit the same enemy with two consecutive unarmed Strikes this turn and dealt slashing damage with both."
+   "Требования": "ваш эйдолон успешно попал по одному и тому же противнику двумя последовательными безоружными Ударами в этом ходу и нанёс обоими режущий урон"
   },
   "traits": [
    {
-    "slug": "eidolon",
-    "name": "Eidolon"
-   },
-   {
     "slug": "evolution",
-    "name": "Evolution"
+    "name": "Эволюция"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9260",
-  "source": "Impossible Magic pg. 83",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/merciless%20rend",
+  "source": "Невозможная магия"
  },
  "feat-9261": {
-  "name": "Nimble Form",
-  "html": "<p>Your eidolon evolves into a figure of pure grace. Your multiple attack penalty from your eidolon’s <a href=\"https://2e.aonprd.com/Traits.aspx?ID=526\">agile</a> unarmed attacks becomes –3 for a second attack and –6 for subsequent attacks (rather than –4 and –8).</p>",
+  "name": "Проворная форма",
+  "html": "Ваш эйдолон превращается в воплощение чистого изящества. Ваш штраф за последовательные атаки для <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/526\" href=\"https://pf2.ru/traits/agile\">быстрых</a> безоружных атак вашего эйдолона становится –3 для второй атаки и –6 для последующих (вместо –4 и –8).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "evolution",
-    "name": "Evolution"
+    "name": "Эволюция"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9261",
-  "source": "Impossible Magic pg. 83",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/nimble%20form",
+  "source": "Невозможная магия"
  },
  "feat-9262": {
-  "name": "Protective Bond",
-  "html": "<p>The power of your bond can protect you and your eidolon from harm. If you and your eidolon would take different amounts of damage from the area effect, you take the lower amount of damage instead of the greater amount of damage.</p><p><b>Special</b> This feat has the trait matching your eidolon’s tradition (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=534\">arcane</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=579\">divine</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=662\">occult</a>, or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=676\">primal</a>).</p>",
+  "name": "Защитная связь",
+  "html": "Сила вашей связи может защитить вас и вашего эйдолона от вреда. Если вы и ваш эйдолон должны получить разное количество урона от эффекта области, вы получаете меньшее количество урона вместо большего.<br>\n<b>Примечание:</b> эта черта имеет дескриптор, соответствующий традиции вашего эйдолона (<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/534\" href=\"https://pf2.ru/traits/arcane\">мистический</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/579\" href=\"https://pf2.ru/traits/divine\">сакральный</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/662\" href=\"https://pf2.ru/traits/occult\">оккультный</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/676\" href=\"https://pf2.ru/traits/primal\">первобытный</a>).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You and your eidolon are in a damaging effect’s area."
+   "Условие": "вы и ваш эйдолон находитесь в области действия наносящего урон эффекта"
   },
   "traits": [
    {
     "slug": "evolution",
-    "name": "Evolution"
+    "name": "Эволюция"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9262",
-  "source": "Impossible Magic pg. 83",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/protective%20bond",
+  "source": "Невозможная магия"
  },
  "feat-9263": {
-  "name": "Transpose",
-  "html": "<p>You switch places with your eidolon. You each teleport to the other’s position.</p><p><b>Special</b> This feat has the trait matching your eidolon’s tradition (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=534\">arcane</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=579\">divine</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=662\">occult</a>, or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=676\">primal</a>).</p>",
+  "name": "Перестановка",
+  "html": "Вы меняетесь местами со своим эйдолоном. Каждый из вас телепортируется на позицию другого.<br>\n<b>Примечание:</b> эта черта имеет дескриптор, соответствующий традиции вашего эйдолона (<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/534\" href=\"https://pf2.ru/traits/arcane\">мистический</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/579\" href=\"https://pf2.ru/traits/divine\">сакральный</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/662\" href=\"https://pf2.ru/traits/occult\">оккультный</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/676\" href=\"https://pf2.ru/traits/primal\">первобытный</a>).",
   "prereqText": "",
   "prereqHtml": "",
-  "fields": {},
+  "fields": {
+   "Условие": "вы и ваш эйдолон находитесь в области действия наносящего урон эффекта"
+  },
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Манипуляция"
    },
    {
     "slug": "teleportation",
-    "name": "Teleportation"
+    "name": "Телепортация"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9263",
-  "source": "Impossible Magic pg. 83",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/transpose",
+  "source": "Невозможная магия"
  },
  "feat-9264": {
-  "name": "Weighty Impact",
-  "html": "<p>Your eidolon hurls enemies to the ground or across the battlefield. Choose one of the eidolon’s unarmed attacks that has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=694\">shove</a> or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=716\">trip</a> trait. The attack gains the other trait as well, and your eidolon gains the <a href=\"https://2e.aonprd.com/MonsterAbilities.aspx?ID=46\">Knockdown</a> and <a href=\"https://2e.aonprd.com/MonsterAbilities.aspx?ID=47\">Push</a> actions for that attack.</p>",
-  "prereqText": "Your eidolon has an unarmed attack with the shove or trip trait.",
-  "prereqHtml": "Your eidolon has an unarmed attack with the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=694\">shove</a> or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=716\">trip</a> trait.",
+  "name": "Весомый удар",
+  "html": "Ваш эйдолон отбрасывает врагов на землю или через всё поле боя. Выберите одну безоружную атаку эйдолона, имеющую дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/694\" href=\"https://pf2.ru/traits/shove\">толкающее</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/716\" href=\"https://pf2.ru/traits/trip\">сбивающее</a>. Эта атака также получает другой дескриптор, а ваш эйдолон получает действия <a class=\"item-link quicklink link--popup item-link--monsterability\" data-key=\"monsterability/46\" href=\"https://pf2.ru/monsterabilities/knockdown\">Нокдаун</a> и <a class=\"item-link quicklink link--popup item-link--monsterability\" data-key=\"monsterability/47\" href=\"https://pf2.ru/monsterabilities/push\">Отталкивание</a> для этой атаки.",
+  "prereqText": "Ваш эйдолон имеет безоружную атаку с дескриптором Толкающее или Сбивающее.",
+  "prereqHtml": "Ваш эйдолон имеет безоружную атаку с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/694\" href=\"https://pf2.ru/traits/shove\">Толкающее</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/716\" href=\"https://pf2.ru/traits/trip\">Сбивающее</a>.",
   "fields": {},
   "traits": [
    {
     "slug": "evolution",
-    "name": "Evolution"
+    "name": "Эволюция"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9264",
-  "source": "Impossible Magic pg. 83",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/weighty%20impact",
+  "source": "Невозможная магия"
  },
  "feat-9265": {
-  "name": "Airborne Form",
-  "html": "<p>Your eidolon can fly. They gain a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2350\">fly Speed</a> equal to their Speed.</p>",
-  "prereqText": "Glider Form",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=9226\">Glider Form</a>",
+  "name": "Воздушная форма",
+  "html": "Ваш эйдолон может летать. Он получает скорость полёта, равную своей скорости.",
+  "prereqText": "",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "evolution",
-    "name": "Evolution"
+    "name": "Эволюция"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9265",
-  "source": "Impossible Magic pg. 83",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/airborne%20form",
+  "source": "Невозможная магия"
  },
  "feat-9266": {
-  "name": "Flexible Transmogrification",
-  "html": "<p>You’ve learned how to transmogrify your eidolon to suit the circumstances of the day. Each day, choose one evolution feat of 6th level or lower during your <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2575\">daily preparations</a>. Your eidolon gains that feat until your next daily preparations.</p>",
+  "name": "Гибкая трансформация",
+  "html": "Вы научились преобразовывать своего эйдолона под задачи текущего дня. Каждый день во время вашей ежедневной подготовки выбирайте одну черту эволюции 6 уровня или ниже. Ваш эйдолон получает эту черту до вашей следующей ежедневной подготовки.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9266",
-  "source": "Impossible Magic pg. 83",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/flexible%20transmogrification",
+  "source": "Невозможная магия"
  },
  "feat-9267": {
-  "name": "Grasping Limbs",
-  "html": "<p>Your eidolon grabs enemies. Choose one of the eidolon’s unarmed attacks with the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=619\">grapple</a> trait. Your eidolon gains the <a href=\"https://2e.aonprd.com/MonsterAbilities.aspx?ID=45\">Grab</a> action on that unarmed attack.</p>",
+  "name": "Хваткие конечности",
+  "html": "Ваш эйдолон хватает врагов. Выберите одну безоружную атаку эйдолона с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/619\" href=\"https://pf2.ru/traits/grapple\">хваткое</a>. Ваш эйдолон получает действие <a class=\"item-link quicklink link--popup item-link--monsterability\" data-key=\"monsterability/45\" href=\"https://pf2.ru/monsterabilities/grab\">Хватка</a> для этой безоружной атаки.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "evolution",
-    "name": "Evolution"
+    "name": "Эволюция"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9267",
-  "source": "Impossible Magic pg. 83",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/grasping%20limbs",
+  "source": "Невозможная магия"
  },
  "feat-9268": {
-  "name": "Link Focus",
-  "html": "<p>Communing with your eidolon helps you achieve a deeper focus. Whenever you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2621\">Refocus</a>, you completely refill your focus pool.</p>",
-  "prereqText": "link spells",
-  "prereqHtml": "link spells",
+  "name": "Фокальная связь",
+  "html": "Общение с вашим эйдолоном помогает вам достичь более глубокой сосредоточенности. Каждый раз, когда вы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2621\" href=\"https://pf2.ru/actions/refocus\">Фокусируетесь</a>, вы полностью восполняете свой запас ФП.",
+  "prereqText": "Заклинание связки",
+  "prereqHtml": "Заклинание связки",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9268",
-  "source": "Impossible Magic pg. 83",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/link%20focus",
+  "source": "Невозможная магия"
  },
  "feat-9269": {
-  "name": "Summoner's Call",
-  "html": "<p>In a moment of danger, you call your eidolon to your side. Your eidolon teleports to an open space adjacent to you.</p><p><b>Special</b> This feat has the trait matching your eidolon’s tradition (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=534\">arcane</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=579\">divine</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=662\">occult</a>, or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=676\">primal</a>).</p>",
+  "name": "Зов призывателя",
+  "html": "В момент опасности вы призываете своего эйдолона к себе. Ваш эйдолон телепортируется в свободное пространство рядом с вами.<br>\n<b>Примечание:</b> эта черта имеет дескриптор, соответствующий традиции вашего эйдолона (<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/534\" href=\"https://pf2.ru/traits/arcane\">мистический</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/579\" href=\"https://pf2.ru/traits/divine\">сакральный</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/662\" href=\"https://pf2.ru/traits/occult\">оккультный</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/676\" href=\"https://pf2.ru/traits/primal\">первобытный</a>).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "Your eidolon is manifested and is more than 5 feet away from you.",
-   "Trigger": "You or your eidolon take damage from a foe or hazard."
+   "Условие": "вы или ваш эйдолон получаете урон от врага или опасности",
+   "Требования": "ваш эйдолон проявлен и находится более чем в 5 футах от вас"
   },
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "teleportation",
-    "name": "Teleportation"
+    "name": "Телепортация"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9269",
-  "source": "Impossible Magic pg. 84",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/summoner's%20call",
+  "source": "Невозможная магия"
  },
  "feat-9270": {
-  "name": "Towering Size",
-  "html": "<p>Your eidolon becomes even bigger. They become Huge, instead of Large, and the reach on all of their attacks increases to 15 feet.</p>",
-  "prereqText": "Hulking Size",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=9254\">Hulking Size</a>",
+  "name": "Возвышающийся размер",
+  "html": "Ваш эйдолон становится ещё больше. Он становится огромным вместо крупного, и зона досягаемости всех его атак увеличивается до 15 футов.",
+  "prereqText": "Внушительный размер",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/9254\" href=\"https://pf2.ru/feats/hulking size\">Внушительный размер</a>",
   "fields": {},
   "traits": [
    {
     "slug": "evolution",
-    "name": "Evolution"
+    "name": "Эволюция"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9270",
-  "source": "Impossible Magic pg. 84",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/towering%20size",
+  "source": "Невозможная магия"
  },
  "feat-9271": {
-  "name": "Guiding Retort",
-  "html": "<p>With a cunning twist of their unarmed attack, your eidolon shifts the position of a foe. When your eidolon uses Eidolon’s Retort to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=1167\">Strike</a> and hits, your eidolon can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2379\">Reposition</a> the target up to 10 feet.</p>",
-  "prereqText": "Eidolon's Retort",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=9245\">Eidolon's Retort</a>",
+  "name": "Смещающее возмездие",
+  "html": "Хитрым вывертом своей безоружной атаки ваш эйдолон меняет положение врага. Когда ваш эйдолон использует «Возмездие эйдолона», чтобы совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a>, и попадает, он может <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2379\" href=\"https://pf2.ru/actions/reposition\">Переставить</a> цель на расстояние до 10 футов.",
+  "prereqText": "Возмездие эйдолона",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/9245\" href=\"https://pf2.ru/feats/eidolon's retort\">Возмездие эйдолона</a>",
   "fields": {},
   "traits": [
    {
-    "slug": "eidolon",
-    "name": "Eidolon"
-   },
-   {
     "slug": "evolution",
-    "name": "Evolution"
+    "name": "Эволюция"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9271",
-  "source": "Impossible Magic pg. 84",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/guding%20retort",
+  "source": "Невозможная магия"
  },
  "feat-9272": {
-  "name": "Piercing Jab",
-  "html": "<p>Your eidolon runs an enemy through with a horn or similar attack. Your eidolon makes a melee <a href=\"https://2e.aonprd.com/Actions.aspx?ID=1167\">Strike</a> with their primary attack. If the Strike hits and deals damage, the target is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=77\">grabbed</a> by your eidolon until it successfully <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2296\">Escapes</a>, your eidolon attacks with their primary attack again, or your eidolon is no longer manifested, whichever comes first. When the target is no longer grabbed, it takes <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=86\">persistent bleed damage</a> equal to the primary attack’s number of weapon damage dice.</p>",
+  "name": "Пробивающий укол",
+  "html": "Ваш эйдолон пронзает врага рогом или подобной атакой. Ваш эйдолон совершает <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> в ближнем бою своей основной атакой. Если Удар попадает и наносит урон, цель оказывается <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/77\" href=\"https://pf2.ru/conditions/grabbed\">захваченной</a> вашим эйдолоном, пока она не <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2296\" href=\"https://pf2.ru/actions/escape\">Освободится</a>, ваш эйдолон не атакует основной атакой снова или ваш эйдолон не перестанет быть проявленным — в зависимости от того, что наступит раньше. Когда цель перестаёт быть захваченной, она получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительный урон от кровотечения</a>, равный числу костей урона оружия основной атаки.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "Your eidolon’s primary attack deals piercing damage."
+   "Требования": "основная атака вашего эйдолона наносит колющий урон"
   },
   "traits": [
    {
-    "slug": "eidolon",
-    "name": "Eidolon"
-   },
-   {
     "slug": "evolution",
-    "name": "Evolution"
+    "name": "Эволюция"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9272",
-  "source": "Impossible Magic pg. 84",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/piercing%20jab",
+  "source": "Невозможная магия"
  },
  "feat-9273": {
-  "name": "Resilient Shell",
-  "html": "<p>Your eidolon is resilient against attacks. They gain <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2318\">resistance</a> 5 to physical damage. At 17th level, the resistance increases to 6.</p>",
+  "name": "Укреплённый панцирь",
+  "html": "Ваш эйдолон устойчив к физическим атакам. Он получает <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2318\" href=\"https://pf2.ru/rules/resistance?rule=2318\">устойчивость</a> 5 к физическому урону. На 17 уровне устойчивость увеличивается до 6.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "evolution",
-    "name": "Evolution"
+    "name": "Эволюция"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9273",
-  "source": "Impossible Magic pg. 84",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/resilient%20shell",
+  "source": "Невозможная магия"
  },
  "feat-9274": {
-  "name": "Share Eidolon Magic",
-  "html": "<p>Your eidolon shares innate spells with you. You can cast the <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2232\">innate spells</a> your eidolon gained from Magical Understudy, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2920\">Magical Adept</a>, and <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2940\">Magical Master</a>. You and your eidolon share the same daily uses of these innate spells.</p>",
-  "prereqText": "Magical Understudy",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=9231\">Magical Understudy</a>",
+  "name": "Разделить магию с эйдолоном",
+  "html": "Ваш эйдолон делится с вами врождёнными заклинаниями. Вы можете творить <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2232\" href=\"https://pf2.ru/rules/innate spells?rule=2232\">врождённые заклинания</a>, которые ваш эйдолон получил от <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/9231\" href=\"https://pf2.ru/feats/magical understudy\">Мистического дублёра</a>, <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/9255\" href=\"https://pf2.ru/feats/magical adept\">Знатока магии</a> и <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/9279\" href=\"https://pf2.ru/feats/magical master\">Мастера магии</a>. Вы и ваш эйдолон разделяете одни и те же ежедневные использования этих врождённых заклинаний.",
+  "prereqText": "Мистический дублёр",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/9231\" href=\"https://pf2.ru/feats/magical understudy\">Мистический дублёр</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9274",
-  "source": "Impossible Magic pg. 84",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/share%20eidolon%20magic",
+  "source": "Невозможная магия"
  },
  "feat-9275": {
-  "name": "Spell-Repelling Form",
-  "html": "<p>Your eidolon evolves to protect itself from the danger of spells. They gain a +1 status bonus to all saving throws against magic.</p>",
+  "name": "Форма отторжения заклинаний",
+  "html": "Ваш эйдолон развивается, чтобы защищаться от опасности заклинаний. Он получает бонус состояния +1 ко всем испытаниям против магии.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "evolution",
-    "name": "Evolution"
+    "name": "Эволюция"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9275",
-  "source": "Impossible Magic pg. 85",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/spell-repelling%20form",
+  "source": "Невозможная магия"
  },
  "feat-4629": {
   "name": "Непринуждённая концентрация",
@@ -1070,6 +956,10 @@
    "Условие": "начинается ваш ход"
   },
   "traits": [
+   {
+    "slug": "bard",
+    "name": "Бард"
+   },
    {
     "slug": "witch",
     "name": "Ведьма"
@@ -1095,56 +985,49 @@
   "source": "Основная книга игрока"
  },
  "feat-9276": {
-  "name": "Eidolon's Trample",
-  "html": "<p>Your eidolon <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2305\">Strides</a> up to double their Speed and can move through the spaces of creatures at least one size smaller, <a href=\"https://2e.aonprd.com/MonsterAbilities.aspx?ID=81\">Trampling</a> each creature whose space they enter. They can attempt to Trample the same creature only once in a single Trample. Your eidolon deals bludgeoning damage equal to the damage of their secondary attack against these creatures, with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2297\">basic</a> Reflex save against your spell DC.</p>",
+  "name": "Затаптывание эйдолона",
+  "html": "Ваш эйдолон <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2305\" href=\"https://pf2.ru/actions/stride\">Перемещается</a> на расстояние вплоть до удвоенной своей скорости и может проходить через пространства существ как минимум на один размер меньше, <a class=\"item-link quicklink link--popup item-link--monsterability\" data-key=\"monsterability/81\" href=\"https://pf2.ru/monsterabilities/trample\">Затаптывая</a> каждое существо, в чьё пространство он входит. Он может попытаться Затоптать одно и то же существо только один раз за одно Затаптывание. Ваш эйдолон наносит дробящий урон, равный урону его вторичной атаки, по этим существам, с <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2297\" href=\"https://pf2.ru/rules/basic saving throws?rule=2297\">обычным испытанием</a> Реакции против вашей СЛ заклинаний.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "eidolon",
-    "name": "Eidolon"
-   },
-   {
     "slug": "evolution",
-    "name": "Evolution"
+    "name": "Эволюция"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9276",
-  "source": "Impossible Magic pg. 85",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/eidolon's%20trample",
+  "source": "Невозможная магия"
  },
  "feat-9277": {
-  "name": "Ever-Vigilant Senses",
-  "html": "<p>Your eidolon has enhanced senses. They gain a +2 circumstance bonus to <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2040\">Perception</a> and can’t be <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2375\">flanked</a> except by creatures that are higher level than them. They can see <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=83\">invisible</a> creatures and objects, which appear translucent and are <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=62\">concealed</a>. When your eidolon moves within 30 feet of an illusion that can be disbelieved, the GM rolls a secret check to disbelieve it, even if your eidolon didn’t spend an action to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2297\">Interact</a>.</p>",
+  "name": "Вечно бдительные чувства",
+  "html": "Ваш эйдолон обладает обострёнными чувствами. Он получает ситуативный бонус +2 к <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2040\" href=\"https://pf2.ru/rules/perception?rule=2040\">Вниманию</a> и не может быть <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2375\" href=\"https://pf2.ru/rules/flanking?rule=2375\">взят в тиски</a>, кроме как существами, чей уровень выше его собственного. Он может видеть существ и предметы в состоянии <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/83\" href=\"https://pf2.ru/conditions/invisible\">невидимость</a>, которые выглядят полупрозрачными и <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/62\" href=\"https://pf2.ru/conditions/concealed\">плохо видимы</a>. Когда ваш эйдолон приближается на 30 футов к иллюзии, в которую можно не поверить, ведущий совершает тайную проверку, чтобы не поверить в неё, даже если ваш эйдолон не потратил действие на <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2297\" href=\"https://pf2.ru/actions/interact\">Взаимодействие</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "evolution",
-    "name": "Evolution"
+    "name": "Эволюция"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9277",
-  "source": "Impossible Magic pg. 85",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/ever-vigilant%20senses",
+  "source": "Невозможная магия"
  },
  "feat-9278": {
-  "name": "Hobbling Criticals",
-  "html": "<p>Your eidolon’s unarmed attacks batter your foes into submission, hampering their movement. Whenever your eidolon gets a critical hit with one of their unarmed Strikes, the target must attempt a Fortitude save against your spell DC after taking the damage. This is a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2203\">critical specialization</a> effect.</p><p><b>Critical Success</b> The target takes no additional effect.</p><p><b>Success</b> The target takes a –10-foot circumstance penalty to its Speeds for 1 round.</p><p><b>Failure</b> The target is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=92\">slowed</a> 1 and takes a –10-foot circumstance penalty to its Speeds for 1 round.</p><p><b>Critical Failure</b> The target is slowed 2 and takes a –15-foot circumstance penalty to its Speeds for 1 round.</p>",
+  "name": "Мешающие критические удары",
+  "html": "Безоружные атаки вашего эйдолона заставляют врагов сдаться, сковывая их движения. Каждый раз, когда ваш эйдолон наносит критический удар безоружной атакой, цель после получения урона должна пройти испытание Стойкости против вашей СЛ заклинания. Это <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2203\" href=\"https://pf2.ru/rules/critical specialization?rule=2203\">критический эффект</a>.<br>\n<b>Критический успех:</b> цель не получает дополнительных эффектов.<br>\n<b>Успех:</b> цель получает ситуативный штраф —10 футов к своей скорости на 1 раунд.<br>\n<b>Провал:</b> цель <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/92\" href=\"https://pf2.ru/conditions/slowed\">замедлена</a> 1 и получает ситуативный штраф —10 футов к своей скорости на 1 раунд.<br>\n<b>Критический провал:</b> цель замедлена 2 и получает ситуативный штраф —15 футов к своей скорости на 1 раунд.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "evolution",
-    "name": "Evolution"
+    "name": "Эволюция"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9278",
-  "source": "Impossible Magic pg. 85",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/hobbling%20criticals",
+  "source": "Невозможная магия"
  },
  "feat-2939": {
   "name": "Link Wellspring",
@@ -1158,68 +1041,63 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-9279": {
-  "name": "Magical Master",
-  "html": "<p>Your eidolon gains a bevy of lower-rank spells. Choose an <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2232\">innate spell</a> of your eidolon’s tradition of each of the spell ranks from 1 to 7 in which your eidolon doesn’t currently have an innate spell from <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2920\">Magical Adept</a>. Your eidolon can cast each once per day as innate spells. You can swap these spells at every even level, but your eidolon can never know more than one spell of each spell rank 1 through 7.</p>",
-  "prereqText": "Magical Adept",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=9255\">Magical Adept</a>",
+  "name": "Мастер магии",
+  "html": "Ваш эйдолон получает множество заклинаний низших кругов. Выберите по одному <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2232\" href=\"https://pf2.ru/rules/innate spells?rule=2232\">врождённому заклинанию</a> традиции вашего эйдолона для каждого из кругов заклинаний с 1 по 7, для которых у вашего эйдолона в данный момент нет врождённого заклинания от <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/9255\" href=\"https://pf2.ru/feats/magical adept\">Знатока магии</a>. Ваш эйдолон может Сотворить каждое из них раз в день как врождённое заклинание. Вы можете заменять эти заклинания на каждом чётном уровне, но ваш эйдолон никогда не может знать больше одного заклинания каждого круга с 1 по 7.",
+  "prereqText": "Знаток магии",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/9255\" href=\"https://pf2.ru/feats/magical adept\">Знаток магии</a>",
   "fields": {},
   "traits": [
    {
     "slug": "evolution",
-    "name": "Evolution"
+    "name": "Эволюция"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9279",
-  "source": "Impossible Magic pg. 85",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/magical%20master",
+  "source": "Невозможная магия"
  },
  "feat-9280": {
-  "name": "True Transmogrification",
-  "html": "<p>You transmogrify your eidolon each day. During your <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2575\">daily preparations</a>, you can swap out any number of your evolution feats, each for a different evolution feat of an appropriate level for which you meet the prerequisites. These swaps last until your next daily preparations.</p>",
+  "name": "Истинная трансформация",
+  "html": "Вы преобразуете своего эйдолона каждый день. Во время вашей ежедневной подготовки вы можете заменить любое количество своих черт эволюции, каждую — на другую черту эволюции подходящего уровня, критериям которой вы соответствуете. Эти замены действуют до вашей следующей ежедневной подготовки.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9280",
-  "source": "Impossible Magic pg. 85",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/true%20transmogrification",
+  "source": "Невозможная магия"
  },
  "feat-9281": {
-  "name": "Eternal Boost",
-  "html": "<p>Your link with your eidolon is so intense that you continuously reinforce their abilities. You are permanently <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=89\">quickened</a>; you can use your extra action only to cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1045\"><i>boost eidolon</i></a> or <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1050\"><i>reinforce eidolon</i></a>. While in <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2006\">exploration</a> mode, you can declare that you are also continually casting <i>boost eidolon</i> or <i>reinforce eidolon</i> even while using a different exploration activity. If you do, even before your first turn in a combat encounter, that cantrip is active as if you had cast it on your previous turn.</p>",
+  "name": "Вечное усиление",
+  "html": "Ваша связь с эйдолоном настолько сильна, что вы непрерывно усиливаете его способности. Вы постоянно находитесь в состоянии <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/89\" href=\"https://pf2.ru/conditions/quickened\">ускорение</a>; вы можете использовать своё дополнительное действие только для сотворения <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2913\" href=\"https://pf2.ru/spells/boost eidolon\">Усиления эйдолона</a> или <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2918\" href=\"https://pf2.ru/spells/reinforce eidolon\">Укрепления эйдолона</a>. Находясь в режиме <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2006\" href=\"https://pf2.ru/rules/exploration?rule=2006\">исследования</a>, вы можете объявить, что также непрерывно творите <i>усиление эйдолона</i> или <i>укрепление эйдолона</i>, даже используя другое занятие исследования. Если вы так делаете, ещё до вашего первого хода в боевой сцене этот фокус активен, как если бы вы сотворили его в свой предыдущий ход.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9281",
-  "source": "Impossible Magic pg. 85",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/eternal%20boost",
+  "source": "Невозможная магия"
  },
  "feat-9282": {
-  "name": "Legendary Summoner",
-  "html": "<p>Your ability to summon extends past your other spellcasting. When you sacrifice a 9th-rank spell slot to gain two summoning slots using <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2912\">Master Summoner</a>, you can use those slots to cast <a href=\"https://2e.aonprd.com/Traits.aspx?ID=520\">summon</a> or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=786\">incarnate</a> spells heightened to 10th rank. You can’t use these spell slots for any purpose other than casting the summon or incarnate spells, and you don’t count as having 10th-rank spell slots for other abilities or rules.</p>",
-  "prereqText": "Master Summoner",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=9247\">Master Summoner</a>",
+  "name": "Легендарный призыватель",
+  "html": "Ваша способность призывать выходит за пределы остального вашего заклинательства. Когда вы жертвуете ячейку заклинания 9 круга, чтобы получить две ячейки призыва с помощью <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/9247\" href=\"https://pf2.ru/feats/master summoner\">Мастера-призывателя</a>, вы можете использовать эти ячейки для сотворения заклинаний с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/520\" href=\"https://pf2.ru/traits/summon\">призыв</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/786\" href=\"https://pf2.ru/traits/incarnate\">воплощение</a>, повышенных до 10 круга. Вы не можете использовать эти ячейки заклинаний ни для какой другой цели, кроме сотворения заклинаний призыва или воплощения, и вы не считаетесь имеющим ячейки заклинаний 10 круга для других способностей или правил.",
+  "prereqText": "Мастер-призыватель",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/9247\" href=\"https://pf2.ru/feats/master summoner\">Мастер-призыватель</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9282",
-  "source": "Impossible Magic pg. 85",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/legendary%20summoner",
+  "source": "Невозможная магия"
  },
  "feat-9283": {
-  "name": "Twin Eidolon",
-  "html": "<p>You can transform to match your eidolon. When you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=757\">Manifest your Eidolon</a>, you can call upon their powers to transform yourself into a duplicate until your eidolon unmanifests. You can’t use this if you Manifest your Eidolon in an unusual way, such as <a href=\"https://2e.aonprd.com/Feats.aspx?ID=2892\">Meld into Eidolon</a>. While using Twin Eidolon, you use your eidolon’s statistics other than your own Intelligence, Wisdom, and Charisma attribute modifiers, including their evolutions. You can’t cast spells (except spells your eidolon could cast), Activate or otherwise benefit from magic items that normally benefit you and not your eidolon, or use other actions they can’t perform. Any of their spells you cast with limited uses count against your eidolon’s uses. You can Manifest your Eidolon again to end this effect.</p><p><b>Special</b> This feat has the trait matching your eidolon’s tradition (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=534\">arcane</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=579\">divine</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=662\">occult</a>, or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=676\">primal</a>).</p>",
+  "name": "Двойной эйдолон",
+  "html": "Вы можете преобразиться, чтобы стать похожим на своего эйдолона. Когда вы  <i>Проявляете эйдолона</i>, вы можете воззвать к его силам, чтобы превратиться в его двойника, пока ваш эйдолон не развоплотится. Вы не можете использовать это, если Проявляете своего эйдолона необычным способом, например с помощью <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/9227\" href=\"https://pf2.ru/feats/meld into eidolon\">Слияния с эйдолоном</a>. Используя «Двойника эйдолона», вы применяете характеристики своего эйдолона, кроме собственных модификаторов Интеллекта, Мудрости и Харизмы, включая его эволюции. Вы не можете Сотворять заклинания (кроме заклинаний, которые мог бы сотворить ваш эйдолон), активировать или иным образом получать пользу от магических предметов, которые обычно приносят пользу вам, а не вашему эйдолону, или использовать другие действия, которые он не может совершать. Любые его заклинания, которые вы Сотворяете с ограниченным числом использований, расходуются из запаса вашего эйдолона. Вы можете снова Проявить своего эйдолона, чтобы окончить этот эффект.<br>\n<b>Примечание:</b> эта черта имеет дескриптор, соответствующий традиции вашего эйдолона (<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/534\" href=\"https://pf2.ru/traits/arcane\">мистический</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/579\" href=\"https://pf2.ru/traits/divine\">сакральный</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/662\" href=\"https://pf2.ru/traits/occult\">оккультный</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/676\" href=\"https://pf2.ru/traits/primal\">первобытный</a>).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "polymorph",
-    "name": "Polymorph"
+    "name": "Полиморф"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9283",
-  "source": "Impossible Magic pg. 85",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/twin%20eidolon",
+  "source": "Невозможная магия"
  }
 };

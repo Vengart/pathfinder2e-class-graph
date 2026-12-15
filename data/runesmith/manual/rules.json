@@ -46,6 +46,24 @@
       }
     ]
   },
+  "pf2ru": {
+    "cards": "runes",
+    "features": {
+      "Runes": "Руны",
+      "Applying Runes": "Нанесение рун",
+      "Invoking Runes": "Воззвание к рунам",
+      "Runic Magic": "Руническая магия",
+      "Runic Repertoire": "Рунический репертуар",
+      "Runic Crafter": "Рунический ремесленник",
+      "Expert Runes": "Экспертные руны",
+      "Runic Optimization": "Руническая оптимизация",
+      "Assured Runic Crafter": "Уверенный рунический ремесленник",
+      "Forged Endurance": "Кованая выносливость",
+      "Greater Runic Optimization": "Большая руническая оптимизация",
+      "Masterful Runes": "Мастерские руны",
+      "Legendary Runes": "Легендарные руны"
+    }
+  },
   "themes": [
     "theme-invoke",
     "theme-trace",

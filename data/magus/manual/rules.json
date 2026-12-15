@@ -36,6 +36,16 @@
       "prereqSuffix": " hybrid study"
     }
   },
+  "pf2ru": {
+    "cards": "hybrid-studies",
+    "features": {
+      "Hybrid Study": "Гибридное обучение",
+      "Spellstrike": "Зачарованный удар",
+      "Arcane Cascade": "Мистический каскад",
+      "Conflux Spells": "Заклинания слияния",
+      "Double Spellstrike": "Двойной зачарованный удар"
+    }
+  },
   "themes": [
     "theme-spellstrike",
     "theme-cascade",

@@ -40,6 +40,23 @@
       "prereqSuffix": " eidolon"
     }
   },
+  "pf2ru": {
+    "cards": "eidolons",
+    "cardAlias": {
+      "Elemental": "elemental-eidolon"
+    },
+    "features": {
+      "Eidolon": "Эйдолон",
+      "Summoner Spellcasting": "Сотворение заклинаний призывателя",
+      "Link Spells": "Заклинания связки",
+      "Evolution Feat": "Черта эволюции",
+      "Shared Vigilance": "Общая бдительность",
+      "Eidolon Symbiosis": "Симбиоз эйдолона",
+      "Twin Juggernauts": "Близнецы-исполины",
+      "Eidolon Transcendence": "Трансцендентность эйдолона",
+      "Instant Manifestation": "Мгновенное проявление"
+    }
+  },
   "themes": [
     "theme-form",
     "theme-attack",

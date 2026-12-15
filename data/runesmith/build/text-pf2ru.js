@@ -2,322 +2,277 @@
 (window.CLASS_TEXT = window.CLASS_TEXT || {})["pf2ru"] = {
  "root": {
   "name": "Рунный кузнец",
-  "html": "A scholar-warrior who traces and invokes magical runes. Runes of the repertoire are cards above the tree: four at 1st level, six at 5th, eight at 9th, ten at 13th and twelve at 17th; Expanded Glossary adds two. A rune opens at its own level.<hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=76\">Runes</a></h4><p>Through meticulous study, you have carved the knowledge of secret runes into your mind and body. You can apply special <b>runesmith runes</b> onto objects and creatures, which grant the bearer magical effects. You must know a rune to use it, and you learn runes via the runic repertoire class feature.</p><p>All runes can be applied in one of two ways: a rune can be <b>etched</b> on or merely <b>traced</b>. An etched rune is carved, inked, or branded in; this application doesn't damage the creature or item. Etching runes requires an artisan's toolkit. Your magic can sustain up to two etched runes at a time, and this maximum increases as you go up in level. You can etch any number of runes up to your maximum during your daily preparations or by spending 10 minutes in exploration mode. Your etched runes remain indefinitely until they are expended or removed or until you etch more runes than your maximum, which causes your oldest rune to fade.</p><p>A traced rune is drawn lightly in dust, light, or a similar fleeting medium. You can trace a rune with the Trace Rune action.</p><p>Magic on your lips, you can pronounce the true name of a rune you have applied, calling it to power using invocation actions. You gain the below invocation action.</p><p>Runes are magical effects. Some runes have a specific tradition trait; for instance, the elemental ranshu, rune of thunder is a primal rune. If a rune has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=644\">magical</a> trait, you can choose to replace the magical trait with a specific tradition trait, provided you're trained in the skill matching that tradition. For instance, you could create an arcane <a href=\"https://2e.aonprd.com/RunesmithRunes.aspx?ID=10\"><i>pluuna, rune of illumination</i></a> if you were trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=35\">Arcana</a>.</p><p>Though runes aren't spells, some things that affect spells also affect runes. Abilities that restrict you from casting spells (such as being <a href=\"https://2e.aonprd.com/Traits.aspx?ID=670\">polymorphed</a> into a battle form) or protect against spells (such as a spell that protects against other spells or a creature's bonus to saves against spells) also apply to tracing or invoking runes, though you can continue to benefit from the effects of a rune that's already applied.</p><p>Any runes that require a saving throw use your runesmith class DC. Rune you etch or trace have the same level as you, even if this would increase the rune's initial level. For instance, if you're 5th level, your runes would be 5th level (and their counteract rank would be 3rd rank), even if you gained the rune at 1st level. Similar to spells, many runes get more powerful as you increase in level. In these cases, the rune ends with one or more Level entries. This either lists the levels the rune gets an upgrade or has an entry with a plus sign that describes a benefit that increases on a regular basis. For instance, a 1st-level rune with a “Level (+4)” entry would get stronger at 5th, 9th, 13th, and 17th levels.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=76\">Applying Runes</a></h4><p>All runes can be applied in one of two ways: a rune can be <b>etched</b> on or merely <b>traced</b>. An etched rune is carved, inked, or branded in; this application doesn't damage the creature or item. Etching runes requires an artisan's toolkit. Your magic can sustain up to two etched runes at a time, and this maximum increases as you go up in level. You can etch any number of runes up to your maximum during your daily preparations or by spending 10 minutes in exploration mode. Your etched runes remain indefinitely until they are expended or removed or until you etch more runes than your maximum, which causes your oldest rune to fade.</p><p>A traced rune is drawn lightly in dust, light, or a similar fleeting medium. You can trace a rune with the Trace Rune action.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=76\">Invoking Runes</a></h4><p>Magic on your lips, you can pronounce the true name of a rune you have applied, calling it to power using invocation actions. You gain the below invocation action.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=76\">Runic Magic</a></h4><p>Runes are magical effects. Some runes have a specific tradition trait; for instance, the elemental ranshu, rune of thunder is a primal rune. If a rune has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=644\">magical</a> trait, you can choose to replace the magical trait with a specific tradition trait, provided you're trained in the skill matching that tradition. For instance, you could create an arcane <a href=\"https://2e.aonprd.com/RunesmithRunes.aspx?ID=10\"><i>pluuna, rune of illumination</i></a> if you were trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=35\">Arcana</a>.</p><p>Though runes aren't spells, some things that affect spells also affect runes. Abilities that restrict you from casting spells (such as being <a href=\"https://2e.aonprd.com/Traits.aspx?ID=670\">polymorphed</a> into a battle form) or protect against spells (such as a spell that protects against other spells or a creature's bonus to saves against spells) also apply to tracing or invoking runes, though you can continue to benefit from the effects of a rune that's already applied.</p><p>Any runes that require a saving throw use your runesmith class DC. Rune you etch or trace have the same level as you, even if this would increase the rune's initial level. For instance, if you're 5th level, your runes would be 5th level (and their counteract rank would be 3rd rank), even if you gained the rune at 1st level. Similar to spells, many runes get more powerful as you increase in level. In these cases, the rune ends with one or more Level entries. This either lists the levels the rune gets an upgrade or has an entry with a plus sign that describes a benefit that increases on a regular basis. For instance, a 1st-level rune with a “Level (+4)” entry would get stronger at 5th, 9th, 13th, and 17th levels.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=76\">Runic Crafter</a></h4><p>Your study of secret runes leaves you well practiced in crafting their more common cousins. You gain the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5178\">Magical Crafting</a> skill feat, even if you don't meet the prerequisites. You automatically learn the formulas for the fundamental armor runes (<a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2785\">armor potency</a> and <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2786\">resilient</a>), fundamental shield rune (<a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2811\">reinforcing</a>), and fundamental weapon runes (<a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2830\">weapon potency</a> and <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2829\">striking</a>) as soon as your level equals each item's. You practice your runes so thoroughly you can draw them by heart and thus do not need a formula book to record the formula of any runes you learn how to create.</p><p>At 4th level and every 2 levels thereafter, you learn the formula for an <a href=\"https://2e.aonprd.com/Equipment.aspx?Category=23&amp;Subcategory=26\">armor</a> or <a href=\"https://2e.aonprd.com/Equipment.aspx?Category=23&amp;Subcategory=27\">weapon</a> property rune of your choice. The rune must be of your level or lower, and can be a common rune or another rune to which you have access.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=76\">Expert Runes</a></h4><p>Your expertise in magical scripting lends further power to your runic magic. Your proficiency rank for your runesmith class DC increases to expert.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=76\">Runic Optimization</a></h4><p>You've learned to draw upon the magic of weapon runes to deal greater damage. You deal 2 additional damage with weapons bearing a <i>striking rune</i>. This damage increases to 3 if the weapon bears a <i>greater striking rune</i> and 4 if it bears a <i>major striking rune</i>.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=76\">Assured Runic Crafter</a></h4><p>You're so used to tracing and etching runes in the field that when given the peace and quiet of a proper workshop, it's hard for things to go too astray. When you roll a check to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2385\">Craft</a> a magic item in downtime and that item is a permanent rune, you get the outcome one degree of success better than the result of your <a href=\"https://2e.aonprd.com/Skills.aspx?ID=37\">Crafting</a> check.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=76\">Forged Endurance</a></h4><p>Your body is toughened by long days immersed in crafting, without break for food or drink. Your proficiency rank for Fortitude saves increases to master. When you roll a success on a Fortitude save, you get a critical success instead.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=76\">Greater Runic Optimization</a></h4><p>Your weapon runes harmonize with your own innate magic, multiplying their damage even further. Your extra damage from runic optimization increases to 4 with weapons bearing a <i>striking rune</i>, 6 for a <i>greater striking rune</i>, and 8 for a <i>major striking rune</i>.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=76\">Masterful Runes</a></h4><p>You are a true master of the magical brush, quill, and engraver. Your proficiency rank for your runesmith class DC increases to master.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=76\">Legendary Runes</a></h4><p>The runes you carve are drawn with a legendary hand—each character precise, yet a style distinctly your own. Your proficiency rank for your runesmith class DC increases to legendary.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=76",
-  "note": "Описание есть только в оригинале Archives of Nethys."
+  "html": "<h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/runesmith\">Руны</a></h4>Благодаря скрупулёзному изучению вы выгравировали знание тайных рун в своём разуме и теле. Вы можете наносить особые <b>руны рунотворца</b> на предметы и существ, которые дарят носителю магические эффекты. Вы должны знать руну, чтобы использовать её, и вы изучаете руны через классовую особенность «рунический репертуар».<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/runesmith\">Нанесение рун</a></h4>Все руны можно наносить одним из двух способов: руну можно <b>вырезать</b> или просто <b>начертать</b>. Руну можно вырезать, нанести чернилами или выжечь; это нанесение не повреждает существо или предмет. Для вырезания или начертания рун требуется набор ремесленника. Ваша магия может поддерживать до двух вырезанных рун одновременно, и этот максимум увеличивается по мере повышения уровня. Вы можете вырезать любое количество рун вплоть до вашего максимума во время ежедневных приготовлений или потратив 10 минут в режиме исследования. Ваши вырезанные руны остаются неограниченно долго, пока они не будут израсходованы или удалены, или пока вы не вырежете больше рун, чем ваш максимум, что приведёт к исчезновению вашей самой старой руны.<br>\nНачерченная руна рисуется лёгкими штрихами с помощью пыли, света или аналогичной недолговечной среды. Вы можете начертить руну с помощью действия «Начертить руну».<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/runesmith\">Воззвание к рунам</a></h4>С магией на устах вы можете произнести истинное имя нанесённой вами руны, взывая к её силе с помощью действий воззвания. Вы получаете следующее действие воззвания.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/runesmith\">Руническая магия</a></h4>Руны являются магическими эффектами. Некоторые руны имеют дескриптор конкретной традиции; например, стихийная раншу, руна грома, является руной первобытной традиции. Если руна имеет дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/644\" href=\"https://pf2.ru/traits/magical\">магический</a>, вы можете заменить его на дескриптор конкретной традиции при условии, что у вас изучен навык, соответствующий этой традиции. Например, вы можете создать <a class=\"item-link quicklink item-link--runesmithrune\" data-key=\"runesmithrune/10\" href=\"https://pf2.ru/runesmithrunes/pluuna, rune of illumination\">плууну (руну озарения)</a> традиции тайной магии, если вы изучены Мистицизму.<br>\nХотя руны не являются заклинаниями, некоторые вещи, влияющие на заклинания, также влияют на руны. Способности, которые ограничивают вас в сотворении заклинаний (например, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/670\" href=\"https://pf2.ru/traits/polymorph\">полиморф</a> в боевую форму) или защищают от заклинаний (например, заклинание, защищающее от других заклинаний, или бонус существа к испытаниям против заклинаний), также применяются к начертанию или воззванию к рунам, хотя вы можете продолжать получать выгоду от эффектов уже нанесённой руны.<br>\nЛюбые руны, требующие прохождения испытания, используют вашу классовую СЛ рунотворца. Руны, которые вы вырезаете или начертаете, имеют тот же уровень, что и вы, даже если это повышает начальный уровень руны. Например, если вы 5 уровня, ваши руны будут 5 уровня (и их круг нейтрализации будет 3 круга), даже если вы получили руну на 1 уровне. Как и заклинания, многие руны становятся сильнее с повышением уровня. В таких случаях в описании руны в конце указаны одна или несколько записей «Уровень». Это либо перечисляет уровни, на которых руна улучшается, либо содержит запись со знаком «+», описывающую преимущество, которое увеличивается регулярно. Например, руна 1 уровня с записью «Уровень (+4)» будет усиливаться на 5, 9, 13 и 17 уровнях.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/runesmith\">Рунический ремесленник</a></h4>Ваше изучение тайных рун делает вас опытным в создании их более распространённых собратьев. Вы получаете черту навыка <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5178\" href=\"https://pf2.ru/feats/magical crafting\">Магическое ремесло</a>, даже если не соответствуете требованиям. Вы автоматически изучаете формулы для фундаментальных рун брони (<a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2785\" href=\"https://pf2.ru/equipment/armor potency\">усиления брони</a> и <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2786\" href=\"https://pf2.ru/equipment/resilient\">укреплённая</a>), фундаментальной руны щита (<a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2811\" href=\"https://pf2.ru/equipment/reinforcing rune\">армированная руна</a>) и фундаментальных рун оружия (<a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2830\" href=\"https://pf2.ru/equipment/weapon potency\">усиления оружия</a> и <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2829\" href=\"https://pf2.ru/equipment/striking\">разящая</a>), как только ваш уровень становится равным уровню каждого из этих предметов. Вы так тщательно практикуете свои руны, что можете наносить их по памяти, и поэтому вам не нужна книга формул для записи формул любых рун, которые вы научились создавать.<br>\nНа 4 уровне и каждые 2 уровня после этого вы изучаете формулу для руны свойства брони или оружия на ваш выбор. Руна должна быть вашего уровня или ниже и может быть обычной руной или другой руной, к которой у вас есть доступ.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/runesmith\">Экспертные руны</a></h4>Ваш опыт в магической письменности придаёт дополнительную силу вашей рунической магии. Ваша классовая СЛ рунотворца повышается до экспертной.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/runesmith\">Руническая оптимизация</a></h4>Вы научились черпать силу из рун оружия, чтобы наносить больший урон. Вы наносите дополнительные 2 урона оружием с <i>разящей руной</i>. Этот урон увеличивается до 3, если оружие несёт <i>улучшенную разящую руну</i>, и до 4, если оно несёт <i>высшую разящую руну</i>.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/runesmith\">Уверенный рунический ремесленник</a></h4>Вы настолько привыкли чертить и вырезать руны в полевых условиях, что, когда вам предоставляется спокойствие и тишина надлежащей мастерской, всё редко идёт наперекосяк. Когда вы совершаете проверку <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2385\" href=\"https://pf2.ru/actions/craft\">Создание предмета</a> магического предмета в период свободного времени, и этот предмет является постоянной руной, вы получаете результат на одну степень успеха лучше, чем результат вашей проверки Ремесла.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/runesmith\">Кованая выносливость</a></h4>Ваше тело закалено долгими днями, проведёнными за ремеслом, без перерыва на еду и питьё. Ваш уровень умения в испытаниях Стойкости повышается до мастерского. Когда вы получаете успех в испытании Стойкости, он считается для вас критическим успехом.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/runesmith\">Большая руническая оптимизация</a></h4>Ваши руны оружия гармонизуются с вашей собственной врождённой магией, умножая их урон. Ваш дополнительный урон от рунической оптимизации увеличивается до 4 для оружия для <i>разящей руны</i>, до 6 для <i>улучшенной разящей руны</i> и до 8 для <i>высшей разящей руны</i>.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/runesmith\">Мастерские руны</a></h4>Вы — истинный мастер магической кисти, пера и резца. Ваша классовая СЛ рунотворца повышается до мастерской.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/runesmith\">Легендарные руны</a></h4>Вырезаемые вами руны начертаны легендарной рукой — каждый символ точен, но при этом выдержан в вашем неповторимом стиле. Ваша классовая СЛ рунотворца повышается до легендарной.",
+  "url": "https://2e.aonprd.com/Classes.aspx?ID=76"
  },
  "group-rune": {
   "name": "Рунный репертуар",
-  "html": "<p>The collection of runes that you know is called your runic repertoire. At 1st level, you learn four 1st-level runes of your choice. You choose these from the common runes on the <a href=\"https://2e.aonprd.com/RunesmithRunes.aspx\">rune list</a> as well as any uncommon or rarer runes you have access to.</p><p>As you increase in level, you add more runes to your repertoire. You can add any rune to your repertoire as long as it is common (or you have access to it) and its level is equal to or less than your own.</p><h4>Runesmith Runic Repertoire</h4><p><table><tr><td>Your Level</td><td>Runic Repertoire</td><td>Max Etched Runes</td></tr><tr><td>1</td><td>4</td><td>2</td></tr><tr><td>2</td><td>4</td><td>2</td></tr><tr><td>3</td><td>4</td><td>2</td></tr><tr><td>4</td><td>4</td><td>2</td></tr><tr><td>5</td><td>6</td><td>3</td></tr><tr><td>6</td><td>6</td><td>3</td></tr><tr><td>7</td><td>6</td><td>3</td></tr><tr><td>8</td><td>6</td><td>3</td></tr><tr><td>9</td><td>8</td><td>4</td></tr><tr><td>10</td><td>8</td><td>4</td></tr><tr><td>11</td><td>8</td><td>4</td></tr><tr><td>12</td><td>8</td><td>4</td></tr><tr><td>13</td><td>10</td><td>5</td></tr><tr><td>14</td><td>10</td><td>5</td></tr><tr><td>15</td><td>10</td><td>5</td></tr><tr><td>16</td><td>10</td><td>5</td></tr><tr><td>17</td><td>12</td><td>6</td></tr><tr><td>18</td><td>12</td><td>6</td></tr><tr><td>19</td><td>12</td><td>6</td></tr><tr><td>20</td><td>12</td><td>6</td></tr></table></p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=76"
+  "html": "Набор рун, которые вы знаете, называется вашим руническим репертуаром. На 1 уровне вы изучаете четыре руны 1 уровня на ваш выбор. Вы выбираете их из обычных рун в <a class=\"item-link\" href=\"https://pf2.ru/classes/runesmith?tab=runes\">списке рун</a>, а также из любых необычных или более редких рун, к которым у вас есть доступ.<br>\nПо мере повышения уровня вы добавляете больше рун в ваш репертуар. Вы можете добавить любую руну в ваш репертуар, если она обычная (или у вас есть к ней доступ) и её уровень равен или меньше вашего собственного.\n<h5 class=\"h5-header\">Рунический репертуар рунотворца</h5>\n<table class=\"inner\">\n<tbody>\n<tr>\n<td>Ваш уровень</td>\n<td>Рунический репертуар</td>\n<td>Макс. вырезанных рун</td>\n</tr>\n<tr>\n<td>1</td>\n<td>4</td>\n<td>2</td>\n</tr>\n<tr>\n<td>2</td>\n<td>4</td>\n<td>2</td>\n</tr>\n<tr>\n<td>3</td>\n<td>4</td>\n<td>2</td>\n</tr>\n<tr>\n<td>4</td>\n<td>4</td>\n<td>2</td>\n</tr>\n<tr>\n<td>5</td>\n<td>6</td>\n<td>3</td>\n</tr>\n<tr>\n<td>6</td>\n<td>6</td>\n<td>3</td>\n</tr>\n<tr>\n<td>7</td>\n<td>6</td>\n<td>3</td>\n</tr>\n<tr>\n<td>8</td>\n<td>6</td>\n<td>3</td>\n</tr>\n<tr>\n<td>9</td>\n<td>8</td>\n<td>4</td>\n</tr>\n<tr>\n<td>10</td>\n<td>8</td>\n<td>4</td>\n</tr>\n<tr>\n<td>11</td>\n<td>8</td>\n<td>4</td>\n</tr>\n<tr>\n<td>12</td>\n<td>8</td>\n<td>4</td>\n</tr>\n<tr>\n<td>13</td>\n<td>10</td>\n<td>5</td>\n</tr>\n<tr>\n<td>14</td>\n<td>10</td>\n<td>5</td>\n</tr>\n<tr>\n<td>15</td>\n<td>10</td>\n<td>5</td>\n</tr>\n<tr>\n<td>16</td>\n<td>10</td>\n<td>5</td>\n</tr>\n<tr>\n<td>17</td>\n<td>12</td>\n<td>6</td>\n</tr>\n<tr>\n<td>18</td>\n<td>12</td>\n<td>6</td>\n</tr>\n<tr>\n<td>19</td>\n<td>12</td>\n<td>6</td>\n</tr>\n<tr>\n<td>20</td>\n<td>12</td>\n<td>6</td>\n</tr>\n</tbody>\n</table>",
+  "url": "https://pf2.ru/classes/runesmith"
  },
  "rune-aiuen-the-elf-gate-key": {
-  "name": "Aiuen, The Elf-Gate Key",
-  "html": "<p>This masterful circular rune is a key to the aiudara network of elf gates that stretch across the stars. Once per turn, when the rune-bearer <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2305\">Strides</a>, it can instead teleport a distance equal to its Speed.</p><p><b>Invocation</b> You teleport the rune-bearer to a location adjacent to any of your other runes, as long as it is on the same plane. An unwilling target can be teleported a maximum distance of 60 feet, and it avoids being teleported at all if it succeeds at a Will save against your class DC.</p><hr><p>If you have the ability to cast the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1673\"><i>sigil</i></a> cantrip, then you can use <i>aiuen, the elf-gate key's</i> invocation to teleport the rune-bearer to a location adjacent to any of your sigils on the same plane, in addition to any of your runes.</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=41",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Айюэн (ключ от врат эльфов)",
+  "html": "<b>Использование:</b> начертана на существе.\n<hr>\nЭта мастерски выполненная круглая руна — ключ к сети аюдара, эльфийских врат, раскинувшихся по звёздам. Раз в ход, когда носитель руны совершает <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2305\" href=\"https://pf2.ru/actions/stride\">Перемещение</a>, он может вместо этого телепортироваться на расстояние, равное его Скорости.\n<h2 class=\"h2-header\">Воззвание</h2>\nВы телепортируете носителя руны в место рядом с любой из ваших других рун, если она находится на том же плане. Нежелающую цель можно телепортировать на расстояние не более 60 футов, и она избегает телепортации, если преуспеет в испытании Воли против вашей классовой СЛ.\n<hr>\n<b>Примечание:</b> если у вас есть возможность сотворять фокус <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1673\" href=\"https://pf2.ru/spells/sigil\">метка</a>, вы можете использовать воззвание <i>Айюэн (ключа от врат эльфов)</i>, чтобы телепортировать носителя руны в место рядом с любой из ваших меток на том же плане, в дополнение к любым вашим рунам.",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/aiuen,%20the%20elf-gate%20key",
+  "source": "Impossible Magic"
  },
  "rune-astillu-rune-of-submersion": {
-  "name": "Astillu, Rune of Submersion",
-  "html": "<p>Originating from Thalassic script, this wavy rune is popular with iruxi practitioners of rune magic who want to easily traverse their watery environs. The rune-bearer can breathe underwater and gains a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2351\">swim Speed</a>  equal to its land Speed or 30 feet, whichever is greater. Its melee <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strikes</a> don't take the usual circumstance penalty for passing through water.</p><p><b>Invocation</b> The rune's power pushes the bearer forward in a surprising surge of speed. The rune-bearer can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2381\">Swim</a> up to 60 feet as a free action, and this movement doesn't trigger reactions.</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=25",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Астиллу (руна погружения)",
+  "html": "<b>Использование:</b> начертана на существе.\n<hr>\nЭта волнистая руна, происходящая из Талассийского алфавита, популярна среди практикующих рунную магию ирукси, которые хотят с лёгкостью перемещаться по водным просторам. Носитель руны может дышать под водой и получает скорость плавания, равную собственной скорости движения по земле или 30 футам, в зависимости от того, что больше. Его <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удары</a> в ближнем бою не получают ситуативных штрафов при прохождении через воду.\n<h2 class=\"h2-header\">Воззвание</h2>\nСила руны придаёт её носителю неожиданную скорость. Носитель руны может <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2381\" href=\"https://pf2.ru/actions/swim\">Проплыть</a> до 60 футов в качестве свободного действия, и это движение не провоцирует ответное действие.",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/astillu,%20rune%20of%20submersion",
+  "source": "Impossible Magic"
  },
  "rune-atryl-rune-of-fire": {
-  "name": "Atryl, Rune of Fire",
-  "html": "<p>This rune is often placed on a stone in a hearth, its power ensuring the stone remains warm through the night. The bearer’s fire <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2318\">resistance</a>, if any, is reduced by 5. Its <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2313\">immunities</a> are unaffected.</p><p><b>Invocation</b> The bearer takes 1d8 fire damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2297\">basic</a> Fortitude save. On a critical failure, it's also <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=65\">dazzled</a> for 1 round.</p><hr><p><b>Level (+2)</b> The reduction in fire resistance increases by 1, and the damage of the invocation increases by 1d8.</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=1",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Атрил (руна огня)",
+  "html": "<b>Использование:</b> начертана на существе или предмете.\n<hr>\nЭту руну часто кладут на камень в очаге, и благодаря её силе он остаётся тёплым всю ночь. <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2318\" href=\"https://pf2.ru/rules/resistance?rule=2318\">Устойчивость</a> носителя к огню, если таковая имеется, снижается на 5; <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2313\" href=\"https://pf2.ru/rules/immunity?rule=2313\">невосприимчивость</a> это не затрагивает.\n<h2 class=\"h2-header\">Воззвание</h2>\nНоситель получает 1d8 урона огнём (<a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2297\" href=\"https://pf2.ru/rules/basic saving throws?rule=2297\">обычное испытание</a> Стойкости). При критическом провале он также становится <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/65\" href=\"https://pf2.ru/conditions/dazzled\">растерянным</a> на 1 раунд.\n<hr>\n<b>Уровень (+2):</b> устойчивость к огню снижается ещё на 1, а урон от Воззвания увеличивается на 1d8.",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/atryl,%20rune%20of%20fire",
+  "source": "Impossible Magic"
  },
  "rune-av-diacritic-rune-of-succession": {
-  "name": "Av-, Diacritic Rune of Succession",
-  "html": "<p>This diacritic surrounds the base rune with similar-looking smaller runes to give the impression of distant echoes. When the base rune is invoked, you can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4265\">Invoke a single Rune</a> on a different rune-bearer within 15 feet of the original rune-bearer as a free action.</p><hr><p>You can have only one copy of <i>av-, diacritic rune of succession</i> applied at a given time, and once you invoke it, you can't etch or trace it again for 10 minutes.</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=17",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Ав- (диакритическая руна последования)",
+  "html": "<b>Использование:</b> начертана на руну.\n<hr>\nЭта диакритическая руна окружает основную руну похожими рунами меньшего размера, создавая впечатление отдалённого эха. После Воззвания основной руны вы можете свободным действием <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4265\" href=\"https://pf2.ru/actions/invoke rune\">Воззвать к руне</a> на другом носителе в радиусе 15 футов от оригинального носителя.\n<hr>\n<b>Примечание:</b> у вас одномоментно может быть активирована только одна <i>Ав- (диакритическая руна последования)</i>. После активации её нельзя нанести или активировать повторно в течение 10 минут.",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/av-,%20diacritic%20rune%20of%20succession",
+  "source": "Impossible Magic"
  },
  "rune-baruiel-rune-of-holds-bravery": {
-  "name": "Baruiel, Rune of Hold's Bravery",
-  "html": "<p>This scratched rune reminds the bearer to stand strong against fear when near allies. As long as the rune-bearer is within 10 feet of one of its allies, whenever it would reduce its <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=76\">frightened</a> condition by 1, it instead reduces it by 2.</p><p><b>Invocation</b> The essence of the rune is released outward, easing the minds of others. Each ally of the rune-bearer within a 10-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2387\">emanation</a> reduces their frightened condition by 2.</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=2",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Баруиэль (руна сохранения храбрости)",
+  "html": "<b>Использование:</b> начертана на согласном существе.\n<hr>\nЭта руна с царапинами напоминает носителю о том, что нужно быть стойким перед лицом страха, находясь рядом с союзниками. Пока носитель руны находится в пределах 10 футов от одного из своих союзников, всякий раз, когда его состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/76\" href=\"https://pf2.ru/conditions/frightened\">испуг</a> снижается на 1, оно снижается на 2.\n<h2 class=\"h2-header\">Воззвание</h2>\nСущность руны высвобождается, успокаивая разум окружающих. Каждый союзник носителя руны в пределах 10-футовой <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2387\" href=\"https://pf2.ru/rules/emanation?rule=2387\">эманации</a> снижает состояние \"испуг\" на 2.",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/baruiel,%20rune%20of%20hold&#39;s%20bravery",
+  "source": "Impossible Magic"
  },
  "rune-camonica-rune-of-perplexity": {
-  "name": "Camonica, Rune of Perplexity",
-  "html": "<p>This rune of looping swirls is difficult to look straight at and stirs up a psychic cacophony in a foe's mind. The first time each round the rune-bearer takes an action with the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=561\">concentrate</a> trait, the turmoil increases, dealing it 2 mental damage.</p><p><b>Invocation</b> The cacophony fragments and expands rapidly in a mental explosion, dealing 1d4 mental damage to the rune- bearer with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2297\">basic</a> Will save. On a failure, the rune-bearer is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=94\">stupefied 1</a>  for 1 round (or stupefied 2 on a critical failure).</p><hr><p><b>Level (+2)</b> The damage from the mental turmoil increases by 1 and the damage of the invocation increases by 1d4.</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=3",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Камоника (руна замешательства)",
+  "html": "<b>Использование:</b> начертана на существе.\n<hr>\nНа эту руну с закручивающимися спиралями трудно смотреть прямо: она вызывает психическую какофонию в сознании противника. Каждый раз, когда носитель руны совершает действие, с чертой <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/561\" href=\"https://pf2.ru/traits/concentrate\">концентрация</a>, в начале раунда какофония усиливается, нанося ему 2 ментального урона.\n<h2 class=\"h2-header\">Воззвание</h2>\nКакофония распадается на фрагменты и стремительно разрастается, вызывая ментальный взрыв, который наносит носителю руны 1d4 ментального урона (<a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2297\" href=\"https://pf2.ru/rules/basic saving throws?rule=2297\">обычное испытание</a> Воли). При провале носитель руны становится <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/94\" href=\"https://pf2.ru/conditions/stupefied\">ошеломлён 1</a> на 1 раунд (ошеломлён 2 при критическом провале).\n<hr>\n<b>Уровень (+2):</b> ментальный урон увеличивается на 1, а урон от Воззвания — на 1d4.",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/camonica,%20rune%20of%20perplexity",
+  "source": "Impossible Magic"
  },
  "rune-cruonign-rune-of-leeching": {
-  "name": "Cruonign, Rune of Leeching",
-  "html": "<p>The jagged shape of this rune resembles a vampire's fangs. <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strikes</a> with the rune-bearing weapon deal an additional 3 void damage. Whenever a living creature is damaged by one of these Strikes, the rune-bearer gains <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2321\">temporary Hit Points</a> equal to the void damage the target took (after applying <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2318\">resistances</a> and the like). These temporary Hit Points last 1 round.</p><p><b>Invocation</b> The rune lashes out in a 30-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2386\">cone</a> from the wielder of the weapon, dealing 4d10 void damage to each creature in the area, with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2297\">basic</a> Fortitude save. If any creatures take damage, the wielder regains 12 Hit Points.</p><hr><p><b>Level (+2)</b> The additional void damage increases by 1, the damage of the invocation increases by 1d10, and the healing increases by 3.</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=26",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Круонин (руна вытягивания)",
+  "html": "<b>Использование:</b> начертана на режущем или колющем оружии.\n<hr>\nЗубчатая форма этой руны напоминает клыки вампира. <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удары</a> оружием с этой руной наносят дополнительные 3 урона пустотой. Каждый раз, когда живое существо получает урон от одного из таких ударов, носитель руны получает <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2321\" href=\"https://pf2.ru/rules/temporary hit points?rule=2321\">временные ПЗ</a>, равные урону от пустоты, полученному целью (после учёта <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2318\" href=\"https://pf2.ru/rules/resistance?rule=2318\">устойчивости</a> и подобных состояний). Временные ПЗ сохраняются в течение 1 раунда.\n<h2 class=\"h2-header\">Воззвание</h2>\nРуна обрушивает поток пустоты в 30-футовом <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2386\" href=\"https://pf2.ru/rules/cone?rule=2386\">конусе</a> от владельца оружия, нанося 4d10 урона пустотой всем существам в области поражения (<a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2297\" href=\"https://pf2.ru/rules/basic saving throws?rule=2297\">обычное испытание</a> Стойкости). Если какие-либо существа получают урон, владелец оружия восстанавливает 12 ПЗ.\n<hr>\n<b>Уровень (+2):</b> дополнительный урон пустотой увеличивается на 1, урон от Воззвания увеличивается на 1d10, а лечащий эффект — также на 3.",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/cruonign,%20rune%20of%20leeching",
+  "source": "Impossible Magic"
  },
  "rune-eck-diacritic-rune-of-phantasma": {
-  "name": "Eck-, Diacritic Rune of Phantasma",
-  "html": "<p>This diacritic frames a base rune with almost invisible lines that turn the rune's effects against the bearer's soul. The damage dealt on the base rune becomes spirit damage, and each of your enemies adjacent to the rune-bearer takes 1d8 <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent spirit damage</a>.</p><hr><p><b>Level (17th)</b> The persistent spirit damage increases by 1d8.</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=37",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Эк- (диакритическая руна духа)",
+  "html": "<b>Использование:</b> начертана на руне, что наносит урон.\n<hr>\nЭта диакритическая руна обрамляет базовую руну почти невидимыми линиями, которые обращают эффекты руны против души носителя. Урон, наносимый основной руной, превращается в урон духом, и каждый враг рядом с носителем руны получает 1d8 <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительного урона духом</a>.\n<hr>\n<b>17 уровень:</b> продолжительный урон духом увеличивается на 1d8.",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/eck-,%20diacritic%20rune%20of%20phantasma",
+  "source": "Impossible Magic"
  },
  "rune-en-diacritic-rune-of-expansion": {
-  "name": "En-, Diacritic Rune of Expansion",
-  "html": "<p>This diacritic surrounds a rune with outward-facing arrows to magnify and direct power outward. When the base rune is invoked, the rune-bearer is affected by it as usual, and each other creature in a 15-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2387\">emanation</a> around the rune-bearer also takes the damage and other effects from the base rune (and can attempt a saving throw if possible). An individual creature can be affected by the rune only once, even if the rune could normally affect more creatures than just the rune-bearer.</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=18",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Эн- (диакритическая руна расширения)",
+  "html": "<b>Использование:</b> начертана на руне, что наносит урон.\n<hr>\nЭта диакритическая руна окружает основную руну направленными наружу стрелками, чтобы усилить и направить энергию вовне. Когда активируется основная руна, она воздействует на носителя, как обычно, а все остальные существа в 15-футовой <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2387\" href=\"https://pf2.ru/rules/emanation?rule=2387\">эманации</a> вокруг носителя также получают урон и другие эффекты от базовой руны (и могут попытаться пройти испытание, если это возможно). Одно существо может подвергнуться воздействию этой руны только один раз, даже если руна способна воздействовать не только на носителя.",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/en-,%20diacritic%20rune%20of%20expansion",
+  "source": "Impossible Magic"
  },
  "rune-esvadir-rune-of-whetstones": {
-  "name": "Esvadir, Rune of Whetstones",
-  "html": "<p>This cuspate rune, when placed on a blade, ensures it won't go dull. <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strikes</a> with the weapon or unarmed attack deal an extra 2 <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent bleed damage</a> per weapon damage die.</p><p><b>Invocation</b> A blast of cutting energy is released outward from the rune, dealing 1d8 slashing damage to a creature adjacent to the rune-bearer, with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2297\">basic</a> Reflex save.</p><hr><p><b>Level (+2)</b> The damage of the invocation increases by 1d8.</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=4",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Эсвадир (руна точильных камней)",
+  "html": "<b>Использование:</b> начертана на оружии или безоружной атаке, наносящей колющий или режущий урон.\n<hr>\nЭта остроконечная руна, нанесённая на клинок, предотвращает его затупление. <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> оружием или безоружная атака наносят дополнительно 2 <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительного урона от кровотечения</a> за каждую кость урона оружия.\n<h2 class=\"h2-header\">Воззвание</h2>\nИз руны вырывается поток энергии, режущий всё на своём пути и наносящий 1d8 режущего урона существу, находящемуся рядом с носителем руны (<a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2297\" href=\"https://pf2.ru/rules/basic saving throws?rule=2297\">обычное испытание</a> Реакции).\n<hr>\n<b>Уровень (+2):</b> урон Воззвания увеличивается на 1d8.",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/esvadir,%20rune%20of%20whetstones",
+  "source": "Impossible Magic"
  },
  "rune-feikris-rune-of-gravity": {
-  "name": "Feikris, Rune of Gravity",
-  "html": "<p>The lines of this rune overlap strangely, making it seem larger than it really is. The rune-bearer gains a +2 status bonus to <a href=\"https://2e.aonprd.com/Skills.aspx?ID=36\">Athletics</a> checks. They can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2383\">Disarm</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2376\">Grapple</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2379\">Reposition</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2380\">Shove</a>, or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2382\">Trip</a> creatures up to two sizes larger than themself, or three sizes larger if the rune-bearer is legendary in Athletics.</p><p><b>Invocation</b> All creatures in a 15-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2387\">emanation</a> around the rune-bearer must succeed at a Fortitude save or be <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2364\">pulled</a> 5 feet toward the rune-bearer (or 10 feet on a critical failure).</p><hr><p><b>Level (17th)</b> The status bonus increases to +3.</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=27",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Фейкрис (руна гравитации)",
+  "html": "<b>Использование:</b> начертана на существе в броне.\n<hr>\nЛинии этой руны странным образом накладываются друг на друга, из-за чего она кажется больше, чем есть на самом деле. Носитель руны получает бонус состояния +2 к проверкам Атлетики. Он может <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2383\" href=\"https://pf2.ru/actions/disarm\">Разоружить</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2376\" href=\"https://pf2.ru/actions/grapple\">Захватить</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2379\" href=\"https://pf2.ru/actions/reposition\">Переставить</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2380\" href=\"https://pf2.ru/actions/shove\">Толкнуть</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2382\" href=\"https://pf2.ru/actions/trip\">Сбить с ног</a> существ, которые на два размера больше его самого, или на три размера больше, если является легендой Атлетики.\n<h2 class=\"h2-header\">Воззвание</h2>\nВсе существа в 15-футовой <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2387\" href=\"https://pf2.ru/rules/emanation?rule=2387\">эманации</a> вокруг носителя руны должны пройти испытание Стойкости или будут <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2364\" href=\"https://pf2.ru/rules/forced movement?rule=2364\">принудительно перемещены</a> на 5 футов к нему (на 10 футов при критическом провале).\n<hr>\n<b>17 уровень:</b> бонус состояния увеличивается до +3.",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/feikris,%20rune%20of%20gravity",
+  "source": "Impossible Magic"
  },
  "rune-fob-diacritic-rune-of-doubling": {
-  "name": "Fob-, Diacritic Rune of Doubling",
-  "html": "<p>This diacritic consists of pairs of diamonds in opposite positions around the base rune. When the base rune is invoked, the rune-bearer is affected by it as usual, and you can choose to also be affected by the invocation if possible.</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=19",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Фоб- (диакритическая руна удвоения)",
+  "html": "<b>Использование:</b> начертана на руне, что не наносит урон.\n<hr>\nЭта диакритическая руна состоит из пары ромбов, расположенных в противоположных позициях вокруг основной руны. При Воззвании основной руны на носителя, она действует как обычно, и при желании вы также можете подвергнуться воздействию Воззвания, если это возможно.",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/fob-,%20diacritic%20rune%20of%20doubling",
+  "source": "Impossible Magic"
  },
  "rune-germantria-rune-of-partnership": {
-  "name": "Germantria, Rune of Partnership",
-  "html": "<p>When drawn, this knobby rune pulses with your own heartbeat, creating a vital connection between you and the bearer. While you are within 1 mile of the rune-bearer, it takes half damage from all effects that deal Hit Point damage, and you take the remainder of the damage. When you take this damage, you don't apply any <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2318\">resistances</a>, <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2317\">weaknesses</a>, or other abilities you have to that damage; you simply take that amount of damage. If either you or the rune-bearer is reduced to 0 Hit Points, the rune fades without being invoked.</p><p><b>Invocation</b> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=623\">healing</a>) The connection between you and the rune-bearer is severed in a burst of healing energy. Both you and the rune-bearer regain 20 Hit Points.</p><hr><p><b>Level (+2)</b> The amount of Hit Points healed by the invocation increases by 5.</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=28",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Германтрия (руна партнёрства)",
+  "html": "<b>Использование:</b> начертана на существе.\n<hr>\nКогда вы чертите эту узловатую руну, она пульсирует в такт вашему сердцебиению, создавая жизненную связь между вами и носителем. Пока вы находитесь в пределах 1 мили от носителя руны, он получает вдвое меньше урона от всех эффектов, наносящих урон по ПЗ, а вы получаете остальную часть урона. Когда вы получаете этот урон, вы не применяете к нему свои <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2318\" href=\"https://pf2.ru/rules/resistance?rule=2318\">устойчивости</a>, <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2317\" href=\"https://pf2.ru/rules/weakness?rule=2317\">уязвимости</a> или другие способности. Вы просто получаете это количество урона. Если у вас или у носителя руны остаётся 0 ПЗ, руна исчезает без активации Воззвания.\n<h2 class=\"h2-header\">Воззвание</h2>\n(<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/623\" href=\"https://pf2.ru/traits/healing\">исцеление</a>) Связь между вами и носителем руны разрывается в порыве исцеляющей энергии. И вы, и носитель руны восстанавливаете 20 ПЗ.\n<hr>\n<b>Уровень (+2):</b> количество исцелённых Воззванием ПЗ увеличивается на 5.",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/germantria,%20rune%20of%20partnership",
+  "source": "Impossible Magic"
  },
  "rune-holtrik-rune-of-dwarven-ramparts": {
-  "name": "Holtrik, Rune of Dwarven Ramparts",
-  "html": "<p>Similarity in the Dwarven words for “wall” and “shield” ensure that this angular rune, once used to shore up tunnels, can apply equally well in the heat of battle. A creature that has the shield raised gains a +1 status bonus to AC.</p><p><b>Invocation</b> You call the shield to its rightful place. You <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2316\">Raise the Shield</a> bearing the rune, as if the rune-bearer had used Raise a Shield, and the shield's status bonus to AC lasts until the beginning of the creature's next turn.</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=5",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Холтрик (руна дварфских оплотов)",
+  "html": "<b>Использование:</b> начертана на щите.\n<hr>\nСходство дварфийских слов «стена» и «щит» означает, что эта угловатая руна, некогда использовавшаяся для укрепления туннелей, столь же хорошо подходит и в пылу битвы. Существо, у которого поднят щит, получает бонус состояния +1 к КБ.\n<h2 class=\"h2-header\">Воззвание</h2>\nВы призываете щит на его законное место. Вы совершаете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2316\" href=\"https://pf2.ru/actions/raise a shield\">Поднятие щита</a>, несущего руну, как если бы носитель руны использовал Поднятие щита, и бонус состояния щита к КБ длится до начала следующего хода этого существа.",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/holtrik,%20rune%20of%20dwarven%20ramparts",
+  "source": "Impossible Magic"
  },
  "rune-ichelsu-rune-of-observation": {
-  "name": "Ichelsu, Rune of Observation",
-  "html": "<p>A ring of dotted circles, this rune allows a creature marked with it to see all. The target is affected by <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1663\"><i>see the unseen</i></a> and gains <a href=\"https://2e.aonprd.com/MonsterAbilities.aspx?ID=49\">all-around vision</a>, which prevents it from being flanked.</p><p><b>Invocation</b> The eyes of the rune fly outwards, attaching to all creatures in a 20-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2387\">emanation</a>. A creature with an eye attached to it that would be invisible is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=62\">concealed</a> instead, and one that would be concealed for any other reason is not concealed. This effect lasts for 2 rounds.</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=29",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Ичелсу (руна наблюдения)",
+  "html": "<b>Использование:</b> начертана на существе.\n<hr>\nЭта руна в виде кольца из пунктирных кругов позволяет существу, отмеченному ею, видеть всё. Цель получает эффекты заклинания <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1663\" href=\"https://pf2.ru/spells/see the unseen\">видение невидимого</a> и способность <a class=\"item-link quicklink link--popup item-link--monsterability\" data-key=\"monsterability/49\" href=\"https://pf2.ru/monsterabilities/all-around vision\">Круговой обзор</a>, благодаря чему его нельзя застать врасплох.\n<h2 class=\"h2-header\">Воззвание</h2>\nГлаза руны устремляются наружу и прикрепляются ко всем существам в пределах 20-футовой <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2387\" href=\"https://pf2.ru/rules/emanation?rule=2387\">эманации</a>. Существо, к которому прикреплён глаз и которое должно было быть невидимым, становится <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/62\" href=\"https://pf2.ru/conditions/concealed\">плохо видимым</a>, а существо, которое должно было быть плохо видимым по какой-либо другой причине, становится видимым.  Этот эффект длится 2 раунда.",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/ichelsu,%20rune%20of%20observation",
+  "source": "Impossible Magic"
  },
  "rune-inth-diacritic-rune-of-corruption": {
-  "name": "Inth-, Diacritic Rune of Corruption",
-  "html": "<p>This set of angular accents around the base rune channels the essence of fiendish corruption. The base rune gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=521\">unholy</a> trait, as does any damage it deals. If applied to a holy creature, that creature is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=71\">enfeebled 2</a> for as long as it bears the rune.</p><p><b>Invocation</b> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=604\">fire</a>) When the base rune is invoked, it burns away in unholy black fire that lingers on its target. In addition to the base rune's normal effect, the target takes 2d4 <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent fire damage</a>.</p><hr><p><b>Level (+2)</b> The persistent fire damage increases by 2d4.</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=38",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Инт- (диакритическая руна порчи)",
+  "html": "<b>Использование:</b> начертана на руне.\n<hr>\nЭтот набор угловатых акцентов вокруг основной руны воплощает в себе суть порчи бестий. Основная руна получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/521\" href=\"https://pf2.ru/traits/unholy\">нечестивый</a>, как и любой наносимый ею урон. Если нанести эту руну на священное существо, оно станет <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/71\" href=\"https://pf2.ru/conditions/enfeebled\">ослабленным 2</a> до тех пор, пока носит её.\n<h2 class=\"h2-header\">Воззвание</h2>\n(<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/604\" href=\"https://pf2.ru/traits/fire\">огонь</a>) При Воззвании основной руны она сгорает в нечестивом чёрном пламени, которое остаётся на цели. В дополнение к обычному эффекту основной руны цель получает 2d4 <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительного урона огнём</a>.\n<hr>\n<b>Уровень (+2):</b> продолжительный урон огнём увеличивается на 2d4.",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/inth-,%20diacritic%20rune%20of%20corruption",
+  "source": "Impossible Magic"
  },
  "rune-jurroz-rune-of-dragon-fury": {
-  "name": "Jurroz, Rune of Dragon Fury",
-  "html": "<p>This craggy rune channels the fury of dragon kind. Whenever an enemy <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strikes</a> or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2410\">Steals</a> from the rune-bearer, they become <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> for 1 round.</p><p><b>Invocation</b> As a free action, the rune-bearer can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2312\">Fly</a> up to 60 feet toward an enemy that has damaged it or stolen from it in the last minute. If it ends this movement adjacent to the enemy, the enemy becomes off-guard until the end of the rune-bearer's next turn. If the rune-bearer doesn't have a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2350\">fly Speed</a> and ends its movement in the air, it safely floats back to the ground at the end of its next turn.</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=30",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Юрроз (руна драконьей ярости)",
+  "html": "<b>Использование:</b> начертана на существе.\n<hr>\nЭта грубая руна воплощает ярость драконьего рода. Каждый раз, когда противник наносит <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2410\" href=\"https://pf2.ru/actions/steal\">Крадёт</a> что-то у носителя руны, он становится <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнут врасплох</a> на 1 раунд.\n<h2 class=\"h2-header\">Воззвание</h2>\nВ качестве свободного действия носитель руны может <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2312\" href=\"https://pf2.ru/actions/fly\">Пролететь</a> до 60 футов в направлении врага, который нанёс ему урон или что-то украл у него за последнюю минуту. Если он завершает это движение рядом с врагом, тот становится застигнутым врасплох до конца следующего хода носителя руны. Если у носителя руны нет скорости полёта и он завершает движение в воздухе, то в конце следующего хода он благополучно опускается на землю.",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/jurroz,%20rune%20of%20dragon%20fury",
+  "source": "Impossible Magic"
  },
  "rune-kit-diacritic-rune-of-mercy": {
-  "name": "Kit-, Diacritic Rune of Mercy",
-  "html": "<p>This diacritic frames a rune with soft curves that mitigate its deadlier effects but make them harder to resist. When the base rune is invoked, it has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=661\">nonlethal</a> trait, but the rune-bearer takes a –1 status penalty to any saving throw.</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=20",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Кит- (диакритическая руна смягчения)",
+  "html": "<b>Использование:</b> начертана руне, что наносит урон и не имеет дескрипторы <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/571\" href=\"https://pf2.ru/traits/death\">смерть</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/510\" href=\"https://pf2.ru/traits/void\">пустота</a>.\n<hr>\nЭта диакритическая руна обрамляет основную руну плавными изгибами, которые смягчают её смертоносное воздействие, но делают его более ощутимым. При Воззвании основная руна приобретает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/661\" href=\"https://pf2.ru/traits/nonlethal\">несмертельное</a>, но носитель руны получает штраф состояния -1 ко всем испытаниям.",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/kit-,%20diacritic%20rune%20of%20mercy",
+  "source": "Impossible Magic"
  },
  "rune-kojastri-rune-of-insulation": {
-  "name": "Kojastri, Rune of Insulation",
-  "html": "<p>This rune insulates from harmful energy of all kinds. The creature wearing the armor gains <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2318\">resistance</a> 4 to your choice of cold, electricity, or fire, and any creature that touches the rune-bearer or damages it with an unarmed attack or non-reach melee weapon takes 2 damage of the chosen type. The rune has the trait of the energy type chosen.</p><p><b>Invocation</b> Any creature that has the armor's wearer engulfed, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=77\">grabbed</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=90\">restrained</a>, or swallowed whole takes 8d4 damage of the rune's chosen type with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2297\">basic</a> Reflex save against your class DC. On a failure, it also releases the armor's wearer.</p><hr><p><b>Level (+2)</b> The resistance and damage granted by insulation both increase by 1, and the damage dealt by the invocation increases by 2d4.</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=31",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Коджастри (руна изоляции)",
+  "html": "<b>Использование:</b> начертана на броне.\n<hr>\nЭта руна защищает от всех видов вредной энергии. Существо, носящее броню, получает <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2318\" href=\"https://pf2.ru/rules/resistance?rule=2318\">устойчивость</a> 4 к холоду, электричеству или огню (на ваш выбор), а любое существо, которое коснётся носителя руны или нанесёт ему урон безоружной атакой либо оружием в ближнем бою, получает 2 урона выбранного типа. Руна обладает дескриптором выбранного типа энергии.\n<h2 class=\"h2-header\">Воззвание</h2>\nЛюбое существо, которое поглотило, <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/77\" href=\"https://pf2.ru/conditions/grabbed\">захватило</a>, <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/90\" href=\"https://pf2.ru/conditions/restrained\">обездвижило</a> или проглотило носящего броню, получает 8d4 урона выбранного руной типа (<a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2297\" href=\"https://pf2.ru/rules/basic saving throws?rule=2297\">обычное испытание</a> Реакции против вашей классовой СЛ). В случае провала существо также отпускает того, кто носит броню.\n<hr>\n<b>Уровень (+2):</b> устойчивость и урон, даруемые руной изоляции, увеличиваются на 1, а урон от Воззвания — на 2d4.",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/kojastri,%20rune%20of%20insulation",
+  "source": "Impossible Magic"
  },
  "rune-ledria-rune-of-appeal": {
-  "name": "Ledria, Rune of Appeal",
-  "html": "<p>No matter what skin, shell, or scale this rune is drawn on, it shines like gold. The rune-bearer gains a +1 status bonus to <a href=\"https://2e.aonprd.com/Skills.aspx?ID=38\">Deception</a>, <a href=\"https://2e.aonprd.com/Skills.aspx?ID=39\">Diplomacy</a>, and <a href=\"https://2e.aonprd.com/Skills.aspx?ID=45\">Performance</a> checks.</p><p><b>Invocation</b> The rune draws creatures closer to the bearer. Each creature within 30 feet of the rune-bearer can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2304\">Step</a> closer to the rune-bearer as a free action.</p><hr><p><b>Level (9th)</b> The bonus increases to +2.</p><p><b>Level (17th)</b> The bonus increases to +3.</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=6",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Ледрия (руна сближения)",
+  "html": "<b>Использование:</b> начертана на существе.\n<hr>\nНа какой бы коже, панцире или чешуе ни была начертана эта руна, она сияет, как золото. Носитель руны получает бонус состояния +1 к проверкам Обмана, Дипломатии и Исполнения.\n<h2 class=\"h2-header\">Воззвание</h2>\nРуна притягивает существ к своему носителю. Каждое существо пределах в 30 футов от носителя руны совершает <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2304\" href=\"https://pf2.ru/actions/step\">Шаг</a> к нему в качестве свободного действия.\n<hr>\n<b>9 уровень:</b> бонус увеличивается до +2.<br>\n<b>17 уровень:</b> бонус увеличивается до +3.",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/ledria,%20rune%20of%20appeal",
+  "source": "Impossible Magic"
  },
  "rune-lyskel-rune-of-frost": {
-  "name": "Lyskel, Rune of Frost",
-  "html": "<p>This rune is often placed on chests and boxes to keep their contents from spoiling, even in the hottest of climates. The rune-bearer takes a –5-foot circumstance penalty to its Speeds and becomes so cold that movement becomes dangerous; if the bearer takes a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=658\">move</a> action, it becomes <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=61\">clumsy 1</a> until the beginning of its next turn.</p><p><b>Invocation</b> The rune-bearer takes 1d4 cold damage, with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2297\">basic</a> Fortitude save. All squares on the ground in the bearer's space and adjacent squares are covered in snow, becoming <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2366\">difficult terrain</a> for 1 round.</p><hr><p><b>Level (+2)</b> The damage of the invocation increases by 1d4.</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=7",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Лизкель (руна холода)",
+  "html": "<b>Использование:</b> начертана на существе или предмете.\n<hr>\nЭту руну часто наносят на сундуки и шкатулки, чтобы защитить их содержимое от порчи даже в самых жарких странах. Носитель руны получает  ситуативный штраф -5 футов к своей Скорости и замерзает настолько, что любое движение становится для него опасным. Если носитель совершает действие <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/658\" href=\"https://pf2.ru/traits/move\">движение</a>, он становится <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/61\" href=\"https://pf2.ru/conditions/clumsy\">неуклюжим 1</a> до начала своего следующего хода.\n<h2 class=\"h2-header\">Воззвание</h2>\nНоситель руны получает 1d4 урона холодом (<a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2297\" href=\"https://pf2.ru/rules/basic saving throws?rule=2297\">обычное испытание</a> Стойкости). Все клетки на земле в пространстве носителя и все клетки рядом с ним покрываются снегом и становятся <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2366\" href=\"https://pf2.ru/rules/difficult terrain?rule=2366\">пересечённой местностью</a> на 1 раунд.\n<hr>\n<b>Уровень (+2):</b> урон воззвания увеличивается ещё на 1d4.",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/lyskel,%20rune%20of%20frost",
+  "source": "Impossible Magic"
  },
  "rune-marssyl-rune-of-impact": {
-  "name": "Marssyl, Rune of Impact",
-  "html": "<p>This rune magnifies force many times over as it passes through the rune's concentric rings. The weapon or unarmed attack deals 1 bludgeoning <a href=\"https://2e.aonprd.com/Traits.aspx?ID=699\">splash</a> damage per weapon damage die. If the rune is on a melee weapon or melee unarmed attack, you and the rune-bearer are immune to this splash damage.</p><p><b>Invocation</b> The rune vibrates as power concentrates within it. The next successful <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strike</a> made with the weapon or unarmed attack before the end of its wielder's next turn deals an additional die of damage, and the target must succeed at a Fortitude save against your class DC or be <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2364\">pushed</a> 10 feet away from the attacker (20 feet on a critical failure).</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=8",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Марссил (руна удара)",
+  "html": "<b>Использование:</b> начертана на оружии или безоружной атаке, что наносит дробящий урон.\n<hr>\nЭта руна многократно усиливает силу, проходящую через концентрические кольца. Оружие или безоружная атака наносят 1 дробящий урон <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/699\" href=\"https://pf2.ru/traits/splash\">брызгами</a> за каждую кость урона оружия. Если руна нанесена на оружие ближнего боя или используется при безоружной атаке в ближнем бою, вы и носитель руны невосприимчивы к этому урону брызг.\n<h2 class=\"h2-header\">Воззвание</h2>\nРуна вибрирует, концентрируя в себе силу. Следующий успешный <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> оружием или безоружной атакой с нанесённой на них руной до конца вашего следующего хода наносит дополнительную кость урона, а цель должна пройти испытание Стойкости против вашей классовой СЛ или будет <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2364\" href=\"https://pf2.ru/rules/forced movement?rule=2364\">принудительно перемещена</a> на 10 футов от атакующего (на 20 футов при критическом провале).",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/marssyl,%20rune%20of%20impact",
+  "source": "Impossible Magic"
  },
  "rune-nesh-diacritic-rune-of-contingency": {
-  "name": "Nesh-, Diacritic Rune of Contingency",
-  "html": "<p>The wavy lines of this diacritic seem to stretch the base rune into a wider area. When you draw this rune, choose a trigger that when met will invoke the base rune, using the same restrictions as for the trigger of a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2299\">Ready</a> action. When the trigger is met, you can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4265\">Invoke the base Rune</a> as a reaction; you can't invoke any additional runes with that reaction. If you define complicated conditions, as determined by the GM, the trigger might fail.</p><hr><p>You can have only one <i>nesh-, diacritic rune of contingency</i> applied at a given time, and once you invoke it, you can't etch or trace it again for 10 minutes.</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=39",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Неш- (диакритическая руна непредвиденного случая)",
+  "html": "<b>Использование:</b> начертана на руне.\n<hr>\nВолнистые линии этой диакритической руны как бы растягивают основную руну, увеличивая её площадь. Когда вы начертываете эту руну, выберите условие, при срабатывании которого активируется основная руна, с теми же ограничениями, что и для активации <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2299\" href=\"https://pf2.ru/actions/ready\">Подготовленного действия</a>. Когда условие соблюдено, вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4265\" href=\"https://pf2.ru/actions/invoke rune\">Воззвать к руне</a> в качестве ответного действия; с помощью этого ответного действия нельзя Воззвать к каким-либо другим рунам. Если вы задаёте сложные условия, определяемые ведущим, условие для руны может не сработать.\n<hr>\n<b>Примечание:</b> одновременно у вас может быть активирована только одна <i>Неш- (диакритическая руна непредвиденного случая)</i>. После активации её нельзя нанести или активировать повторно в течение 10 минут.",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/nesh-,%20diacritic%20rune%20of%20contingency",
+  "source": "Impossible Magic"
  },
  "rune-ochygholl-the-poisoned-star": {
-  "name": "Ochygholl, The Poisoned Star",
-  "html": "<p>This awe-inspiring rune of pointed curves is rumored to have been part of the magic that <a href=\"https://2e.aonprd.com/MonsterFamilies.aspx?ID=358\">alghollthus</a> used to call down the meteoroids of the Earthfall cataclysm. The rune-bearer senses a foreboding shadow overhead and that something terrible is about to happen. This dread is contagious. The rune-bearer becomes <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=67\">doomed 1</a>, and its allies that begin their turn adjacent to the rune-bearer also become doomed 1 for 1 round. Each creature doomed this way takes 10 mental damage the first time each round it attempts an attack roll or skill check.</p><p><b>Invocation</b> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=604\">fire</a>) The rune calls a meteorite down on the rune-bearer, fulfilling its terrible promise. Each creature in a 10-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2385\">burst</a> centered on a corner in the rune-bearer's space takes 3d10 bludgeoning damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2297\">basic</a> Reflex save. Then, each creature within a 40-foot burst centered on that same corner takes 8d6 fire damage, also with a basic Reflex save. This invocation has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=571\">death</a> trait for doomed creatures.</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=42",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Охиголл (отравленная звезда)",
+  "html": "<b>Использование:</b> начертана на существе.\n<hr>\nЭта внушающая благоговение руна из остроконечных кривых, по слухам, была частью магии, которую <a class=\"item-link quicklink item-link--monsterfamily\" data-key=\"monsterfamily/358\" href=\"https://pf2.ru/monsterfamilies/alghollthu\">альгольту</a> использовали, чтобы обрушить метеорит во время Низвержения. Носитель руны ощущает предвещающую тень над головой и чувство, что должно случиться нечто ужасное. Этот страх заразителен. Носитель руны получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/67\" href=\"https://pf2.ru/conditions/doomed\">обречённость 1</a>, а его союзники, начинающие свой ход рядом с носителем руны, также получают обречённость 1 на 1 раунд. Каждое существо, обречённое таким образом, получает 10 ментального урона при первой в каждом раунде попытке совершить бросок атаки или проверку навыка.\n<h2 class=\"h2-header\">Воззвание</h2>\n(<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/604\" href=\"https://pf2.ru/traits/fire\">огонь</a>)(<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/604\" href=\"https://pf2.ru/traits/fire\">огонь</a>) Руна призывает метеорит на носителя руны, исполняя своё ужасное обещание. Каждое существо в 10-футовом <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2385\" href=\"https://pf2.ru/rules/burst?rule=2385\">взрыве</a> с центром в одном из углов занимаемого носителем руны пространства получает 3d10 дробящего урона с <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2297\" href=\"https://pf2.ru/rules/basic saving throws?rule=2297\">обычным испытанием</a> Реакции. Затем каждое существо в 40-футовом взрыве с центром в том же углу получает 8d6 урона огнём, также с обычным испытанием Реакции. Это воззвание имеет дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/571\" href=\"https://pf2.ru/traits/death\">смерть</a> для обречённых существ.",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/ochygholl,%20the%20poisoned%20star",
+  "source": "Impossible Magic"
  },
  "rune-oljinex-rune-of-cowards-bane": {
-  "name": "Oljinex, Rune of Cowards' Bane",
-  "html": "<p>This rune resembles a broken arrow. The shield bearing the rune gains a +2 status bonus to its <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2160\">Hardness</a> against physical damage from ranged attacks.</p><p><b>Invocation</b> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=629\">illusion</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=647\">mental</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=727\">visual</a>) The rune creates an illusion in the minds of all creatures adjacent to the rune-bearer that lasts for 1 round. The illusion is of a large, impassable wall blocking all paths away from the rune-bearer. Creatures affected by this invocation can't willingly move farther away from the rune-bearer for 1 round or until they disbelieve the illusion, usually by using a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2301\">Seek</a> action.</p><hr><p><b>Level (+4)</b> The status bonus to Hardness increases by 1.</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=9",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Олджинекс (руна проклятия трусов)",
+  "html": "<b>Использование:</b> начертана на щите.\n<hr>\nЭта руна напоминает сломанную стрелу. Щит с этой руной получает бонус состояния +2 к <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2160\" href=\"https://pf2.ru/rules/item damage?rule=2160\">Твёрдости</a> против дистанционных физических атак.\n<h2 class=\"h2-header\">Воззвание</h2>\n(<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/727\" href=\"https://pf2.ru/traits/visual\">зрение</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/629\" href=\"https://pf2.ru/traits/illusion\">иллюзия</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/647\" href=\"https://pf2.ru/traits/mental\">ментальный</a>) Руна создаёт в сознании всех существ, находящихся рядом с носителем, иллюзию, которая длится 1 раунд. Она представляет собой большую непроходимую стену, преграждающую все пути от носителя руны. Существа, на которых действует это Воззвание, не могут добровольно отойти от носителя руны в течение 1 раунда или до тех пор, пока не перестанут верить в иллюзию (обычно с помощью действия <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2301\" href=\"https://pf2.ru/actions/seek\">Поиск</a>).\n<hr>\n<b>Уровень (+4):</b> бонус состояния к Твёрдости щита увеличивается на 1.",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/oljinex,%20rune%20of%20cowards&#39;%20bane",
+  "source": "Impossible Magic"
  },
  "rune-oraloq-rune-of-inarticulateness": {
-  "name": "Oraloq, Rune of Inarticulateness",
-  "html": "<p>This hard-to-read rune makes language difficult for the unfortunate rune-bearer. When the rune-bearer attempts a skill check or ability with the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=642\">linguistic</a> trait or attempts to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2734\">Cast a Spell</a> that doesn't have the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=522\">subtle</a> trait, they must succeed a DC 5 <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2278\">flat check</a>, or the action is lost.</p><p><b>Invocation</b> The rune-bearer must attempt a Will save as the rune puts a strong mental block on the part of their mind that interprets language. If the rune-bearer fails their save, they take 20 mental damage (or double damage on a critical failure) the first time they use any language, take a linguistic action, or Cast a Spell without the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=522\">subtle</a> trait. The rune-bearer is aware of this and knows what will trigger the damage. The effect ends once the damage is taken or at the end of the rune-bearer's next turn, whichever comes first.</p><hr><p><b>Level (+2)</b> The damage of the invocation increases by 5.</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=32",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Оралок (руна нечленораздельной речи)",
+  "html": "<b>Использование:</b> начертана на существо.\n<hr>\nЭта трудночитаемая руна затрудняет восприятие языка для того, кто её носит. Когда носитель руны пытается пройти проверку навыка или способности, имеющих дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/642\" href=\"https://pf2.ru/traits/linguistic\">язык</a>, или пытается <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">Сотворить заклинание</a>, не обладающее дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/522\" href=\"https://pf2.ru/traits/subtle\">незаметное</a>, он должен пройти чистую проверку со СЛ 5, иначе потеряет действие.\n<h2 class=\"h2-header\">Воззвание</h2>\nНоситель руны должен попытаться пройти испытание Воли, так как руна накладывает сильный ментальный блок на ту часть его разума, которая отвечает за восприятие языка.  Если носитель руны проваливает испытание, он получает 20 ментального урона (или вдвое больше при критическом провале) при первом использовании любого языка, попытке применить действие с дескриптором язык или сотворении заклинания без дескриптора <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/522\" href=\"https://pf2.ru/traits/subtle\">незаметное</a>. Носитель руны знает об этом и понимает, что именно приведёт к получению урона. Эффект заканчивается после получения урона или в конце следующего хода носителя руны, в зависимости от того, что произойдёт раньше.\n<hr>\n<b>Уровень (+2):</b> урон от воззвания увеличен на 5.",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/oraloq,%20rune%20of%20inarticulateness",
+  "source": "Impossible Magic"
  },
  "rune-per-diacritic-rune-of-continuum": {
-  "name": "Per-, Diacritic Rune of Continuum",
-  "html": "<p>This whirling diacritic recirculates the magic of the base rune onto another creature. After the base rune is invoked, it automatically traces itself on a different target of your choice within 15 feet of the original rune-bearer.</p><hr><p>You can have only one copy of <i>per-, diacritic rune of continuum</i> applied at a given time, and once you invoke it, you can't etch or trace it again for 10 minutes.</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=21",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Пер- (диакритическая руна непрерывности)",
+  "html": "<b>Использование:</b> начертана на руне.\n<hr>\nЭта закрученная диакритическая руна перенаправляет магию основной руны на другое существо. После Воззвания основной руны она автоматически переносится на другую цель по вашему выбору в пределах 15 футов от основного носителя руны.\n<hr>\n<b>Примечание:</b> у вас одномоментно может быть активирована только одна <i>Пер- (диакритическая руна непрерывности)</i>. После Воззвания её нельзя нанести или активировать повторно в течение 10 минут.",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/per-,%20diacritic%20rune%20of%20continuum",
+  "source": "Impossible Magic"
  },
  "rune-piteregrin-rune-of-transposition": {
-  "name": "Piteregrin, Rune of Transposition",
-  "html": "<p>The slanted lines and odd curls of this rune give the impression that it is trying to escape. The rune-bearer can use a single action to swap places with any other willing rune-bearer within 15 feet. (The other rune-bearer can be bearing any rune.) Each creature must have room to appear in its new location or the effect is disrupted. This action has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=561\">concentrate</a> and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=710\">teleportation</a> traits.</p><p><b>Invocation</b> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=710\">teleportation</a>) The rune grows to an enormous size, swallowing up the rune-bearer and each Large or smaller creature adjacent to them, and then immediately spits them back out. Choose a square within a 15-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2387\">emanation</a> from the rune-bearer's original position for each swallowed creature to reappear. A Large creature doesn't necessarily need to reappear completely within the emanation, as long as one of its squares is. An unwilling creature avoids being teleported if it succeeds at a Will save against your class DC.</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=33",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Питерегрин (руна перетасовки)",
+  "html": "<b>Использование:</b> начертана на существо.\n<hr>\nНаклонные линии и причудливые завитки этой руны создают впечатление, что она пытается вырваться. Носитель руны может одиночным действием поменяться местами с любым другим согласным носителем руны в пределах 15 футов (другой носитель может быть носителем любой руны). У каждого существа должно быть достаточно пространства, чтобы переместиться на новое место, иначе эффект будет сорван. Это действие имеет дескрипторы <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/561\" href=\"https://pf2.ru/traits/concentrate\">концентрация</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/710\" href=\"https://pf2.ru/traits/teleportation\">телепортация</a>.\n<h2 class=\"h2-header\">Воззвание</h2>\n(<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/710\" href=\"https://pf2.ru/traits/teleportation\">телепортация</a>) Руна вырастает до огромных размеров, поглощая носителя и всех размера крупный или меньше, находящихся рядом с ним, а затем тут же выплёвывает их обратно. Для каждого поглощённого существа выберите пространство в пределах 15-футовой <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2387\" href=\"https://pf2.ru/rules/emanation?rule=2387\">эманации</a> от исходного положения носителя руны, в котором оно появится. Существо размера «крупный» не обязательно должно полностью появиться в пределах этой эманации — достаточно, чтобы в ней оказался хотя бы один из занимаемых им квадратов. Существо, не желающее быть телепортированным, избежит этого, если успешно пройдёт испытание Воли против вашей классовой СЛ.",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/piteregrin,%20rune%20of%20transposition",
+  "source": "Impossible Magic"
  },
  "rune-pluuna-rune-of-illumination": {
-  "name": "Pluuna, Rune of Illumination",
-  "html": "<p>While many runes emit a faint glow, illumination is the focus of this simple rune. The rune sheds <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2401\">bright light</a> in a 20-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2387\">emanation</a> (and <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2403\">dim light</a> to 40 feet). Creatures in the emanation take a –1 item penalty to <a href=\"https://2e.aonprd.com/Skills.aspx?ID=48\">Stealth</a> checks.</p><p><b>Invocation</b> Each creature in the light must succeed at a Fortitude save against your class DC or be <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=65\">dazzled</a> for 1 round. The light fades, but the target still sheds dim light in a 20-foot emanation for 1 round.</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=10",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Плууна (руна озарения)",
+  "html": "<b>Использование:</b> начертана на существе или броне.\n<hr>\nВ то время как многие руны излучают слабое свечение, освещении является главной функцией этой простой руны. Она излучает <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2401\" href=\"https://pf2.ru/rules/light?rule=2401\">яркий свет</a> в 20-футовой <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2387\" href=\"https://pf2.ru/rules/emanation?rule=2387\">эманации</a> (и тусклый свет в 40 футов). Существа в эманации получают штраф предмета –1 к проверкам Скрытности.\n<h2 class=\"h2-header\">Воззвание</h2>\nКаждое существо, оказавшееся на свету, должно пройти испытание Стойкости против вашей классовой СЛ, иначе оно станет <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/65\" href=\"https://pf2.ru/conditions/dazzled\">растерянным</a> на 1 раунд. Свет тускнеет, но цель продолжает излучать тусклый свет в 20-футовой эманация, на протяжении 1 раунда.",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/pluuna,%20rune%20of%20illumination",
+  "source": "Impossible Magic"
  },
  "rune-ranshu-rune-of-thunder": {
-  "name": "Ranshu, Rune of Thunder",
-  "html": "<p>This vertical rune is often carved on tall towers to draw lightning and shield the buildings below it. If the rune-bearer doesn't take a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=658\">move</a> action at least once on its turn, a small bolt of static finds it, dealing 3 electricity damage.</p><p><b>Invocation</b> The preliminary streaks of lightning braid together into a powerful bolt. The rune-bearer takes 1d8 electricity damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2297\">basic</a> Fortitude save.</p><hr><p><b>Level (+2)</b> The damage from the bolt of static increases by 1, and the damage of the invocation increases by 1d8.</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=11",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Раншу (руна грома)",
+  "html": "<b>Использование:</b> начертана на существе или предмете.\n<hr>\nЭта вертикальная руна часто вырезается на высоких башнях, чтобы притягивать молнии и защищать здания под ними. Если носитель руны хотя бы раз за свой ход не совершает действие <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/658\" href=\"https://pf2.ru/traits/move\">движение</a> его поражает небольшой разряд статического электричества, наносящий 3 урона электричеством.\n<h2 class=\"h2-header\">Воззвание</h2>\nРазряды молний сплетаются в мощную шаровую молнию. Носитель руны получает 1d8 урона электричеством (<a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2297\" href=\"https://pf2.ru/rules/basic saving throws?rule=2297\">обычное испытание</a> Стойкости).\n<hr>\n<b>Уровень (+2):</b> урон от разряда статического электричества увеличивается на 1, а урон от Воззвания — на 1d8.",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/ranshu,%20rune%20of%20thunder",
+  "source": "Impossible Magic"
  },
  "rune-rehgog-rune-of-bestial-might": {
-  "name": "Rehgog, Rune of Bestial Might",
-  "html": "<p>The jagged edges of this rune evoke the claws and talons of mighty beasts. The target's nose becomes an animal-like snout, giving the rune-bearer scent as an <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2407\">imprecise scent</a> with a range of 30 feet.</p><p><b>Invocation</b> The rune-bearer's muscles bulge with the strength of a ferocious beast. The bearer can immediately <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2304\">Step</a> as a free action. The next unarmed <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strike</a> the bearer attempts before the start of your next turn deals an additional die of damage.</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=12",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Регог (руна звериной мощи)",
+  "html": "<b>Использование:</b> начертана на согласном существе.\n<hr>\nЗазубренные края этой руны напоминают когти и лапы могучих зверей. Нос цели превращается в звериное рыло, даруя носителю вспомогательный способ восприятия: нюх на расстоянии 30 футов.\n<h2 class=\"h2-header\">Воззвание</h2>\nМускулы носителя руны бугрятся, наливаясь силой свирепого зверя. Носитель может немедленно совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2304\" href=\"https://pf2.ru/actions/step\">Шаг</a> в качестве свободного действия. Следующий безоружный <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a>, который носитель совершит до начала вашего следующего хода, нанесёт дополнительную кость урона.",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/rehgog,%20rune%20of%20bestial%20might",
+  "source": "Impossible Magic"
  },
  "rune-rovan-seal-of-the-dead-vault": {
-  "name": "Rovan, Seal of the Dead Vault",
-  "html": "<p>This mighty, jagged rune is just one of several that keeps the Destroyer sealed in his prison, deep in Golarion's core. The creature takes a –20-foot status penalty to its land Speed and a –40-foot status penalty to all other Speeds as the rune attempts to bind the creature. If a creature's <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2350\">fly Speed</a> is reduced to 0 this way, it can't take the <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2312\">Fly</a> or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2308\">Arrest a Fall</a> actions.</p><p><b>Invocation</b> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=631\">incapacitation</a>) The ground in the rune-bearer's space and in a 10-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2387\">emanation</a> becomes <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2366\">difficult terrain</a> permanently, and the rune-bearer must attempt a Fortitude saving throw as the earth around it attempts to surround and imprison it. The rune-bearer is then immune to your <i>rovan, seal of the Dead Vault</i> runes for 24 hours.</p><p><b>Critical Success</b> The bearer is unaffected.</p><p><b>Success</b> The rune-bearer becomes <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=92\">slowed 1</a> for 1 round.</p><p><b>Failure</b> The rune-bearer becomes slowed 2 for 1 round.</p><p><b>Critical Failure</b> The bearer becomes <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=90\">restrained</a> and <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=59\">blinded</a> as it is trapped in a massive, compressed sphere of earth. While restrained, the bearer is also slowed 2. If the bearer is unable to escape the sphere within 3 rounds, it becomes petrified. Over the course of a year, the sphere forms a small hill around it, hiding its buried prisoner. At the top of the hill, a stone with the image of this rune remains. <a href=\"https://2e.aonprd.com/Rules.aspx?ID=3280\">Counteracting</a> the stone frees the prisoner.</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=43",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Рован (печать мёртвого хранилища)",
+  "html": "<b>Использование:</b> начертана на существе.\n<hr>\nЭта могучая, зазубренная руна — лишь одна из нескольких, что удерживают Разрушителя запечатанным в его темнице в глубинах ядра Голариона. Существо получает штраф состояния –20 футов к своей скорости по земле и штраф состояния –40 футов ко всем остальным Скоростям, пока руна пытается сковать существо. Если скорость полёта существа снижается таким образом до 0, оно не может использовать действия <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2312\" href=\"https://pf2.ru/actions/fly\">Полёт</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2308\" href=\"https://pf2.ru/actions/arrest a fall\">Мягкое приземление</a>.\n<h2 class=\"h2-header\">Воззвание</h2>\n(<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/631\" href=\"https://pf2.ru/traits/incapacitation\">устранение</a>) Земля в пространстве носителя руны и в 10-футовой <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2387\" href=\"https://pf2.ru/rules/emanation?rule=2387\">эманации</a> становится <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2366\" href=\"https://pf2.ru/rules/difficult terrain?rule=2366\">пересечённой местностью</a> навсегда, и носитель руны должен пройти испытание Стойкости, пока земля вокруг пытается окружить и заточить его. После этого носитель руны становится невосприимчив к вашим рунам <i>рован, печать Мёртвого хранилища</i> на 24 часа.<br>\n<b>Критический успех:</b> носитель не подвергается эффекту.<br>\n<b>Успех:</b> носитель руны получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/92\" href=\"https://pf2.ru/conditions/slowed\">замедление 1</a> на 1 раунд.<br>\n<b>Провал:</b> носитель руны получает замедление 2 на 1 раунд.<br>\n<b>Критический провал:</b> носитель получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/90\" href=\"https://pf2.ru/conditions/restrained\">обездвиженность</a> и <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/59\" href=\"https://pf2.ru/conditions/blinded\">слепоту</a>, так как оказывается в ловушке массивной сжатой сферы земли. Пока он обездвижен, он также получает замедление 2. Если носитель не может выбраться из сферы в течение 3 раундов, он становится окаменевшим. В течение года сфера образует вокруг него небольшой холм, скрывающий погребённого пленника. На вершине холма остаётся камень с изображением этой руны. <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/3280\" href=\"https://pf2.ru/rules/counteracting?rule=3280\">Нейтрализация</a> камня освобождает пленника.",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/rovan,%20seal%20of%20the%20dead%20vault",
+  "source": "Impossible Magic"
  },
  "rune-sar-diacritic-rune-of-righteousness": {
-  "name": "Sar-, Diacritic Rune of Righteousness",
-  "html": "<p>Clean arcs of gold faintly glow on the base rune, evoking celestial order and serenity. The base rune gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=517\">holy</a> trait, as does any damage it deals. If applied to an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=521\">unholy</a> creature, that creature is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=71\">enfeebled 2</a> for as long as it bears the rune.</p><p><b>Invocation</b> When the base rune is invoked, it shines with holy light that harshly judges the target for any of its sins. In addition to the base rune's normal effect, the target is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=68\">drained 1</a>.</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=40",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Сар- (диакритическая руна праведности)",
+  "html": "<b>Использование:</b> начертана на руне.\n<hr>\nЧистые золотые дуги слабо светятся на основной руне, вызывая образ небесного порядка и безмятежности. Основная руна получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/517\" href=\"https://pf2.ru/traits/holy\">священный</a>, как и любой урон, который она наносит. Если она нанесена на <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/521\" href=\"https://pf2.ru/traits/unholy\">нечестивое</a> существо, это существо получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/71\" href=\"https://pf2.ru/conditions/enfeebled\">слабость 2</a>, пока носит руну.\n<h2 class=\"h2-header\">Воззвание</h2>\nКогда основная руна взывается, она сияет священным светом, который сурово судит цель за любые её грехи. В дополнение к обычному эффекту основной руны цель получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/68\" href=\"https://pf2.ru/conditions/drained\">истощение 1</a>.",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/sar-,%20diacritic%20rune%20of%20righteousness",
+  "source": "Impossible Magic"
  },
  "rune-sertum-rune-of-preparedness": {
-  "name": "Sertum, Rune of Preparedness",
-  "html": "<p>The wavy lines of this rune evoke fields of reeds, the branches of trees blowing in the wind, or other natural phenomena. The rune-bearer gains a +1 status bonus to <a href=\"https://2e.aonprd.com/Skills.aspx?ID=49\">Survival</a> checks and to <a href=\"https://2e.aonprd.com/Skills.aspx?ID=41\">Lore</a> checks related to a type of terrain or specific natural location you choose as you draw the rune. The rune-bearer can use Survival to roll <a href=\"https://2e.aonprd.com/Rules.aspx?ID=3300\">initiative</a>, and the status bonus applies to this roll.</p><p><b>Invocation</b> The rune reaches out to the surrounding terrain, shifting it to the rune-bearer's advantage. The rune-bearer can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2304\">Step</a> up to three times as a free action.</p><hr><p><b>Level (9th)</b> The bonus increases to +2.</p><p><b>Level (17th)</b> The bonus increases to +3.</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=13",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Сертум (руна готовности)",
+  "html": "<b>Использование:</b> начертана на существо.\n<hr>\nВолнистые линии этой руны напоминают заросли тростника, ветви деревьев, колышущиеся на ветру, или другие природные явления. Носитель руны получает бонус состояния +1 к проверкам Выживания и Знания, связанным с типом местности или конкретным природным объектом, который вы выбираете при нанесении руны. Носитель руны может использовать Выживание для проверки инициативы; бонус состояния применяется к этой проверке.\n<h2 class=\"h2-header\">Воззвание</h2>\nРуна воздействует на окружающую местность, изменяя её в пользу носителя. Носитель может сделать <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2304\" href=\"https://pf2.ru/actions/step\">Шаг</a> до трёх раз в качестве свободного действия.\n<hr>\n<b>9 уровень:</b> бонус состояния увеличивается до +2.<br>\n<b>17 уровень:</b> бонус состояния увеличивается до +3.",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/sertum,%20rune%20of%20preparedness",
+  "source": "Impossible Magic"
  },
  "rune-sun-diacritic-rune-of-preservation": {
-  "name": "Sun-, Diacritic Rune of Preservation",
-  "html": "<p>This spiraling diacritic channels the magic of a rune outwards, then back to the same location, allowing a rune to reconstitute itself. After the base rune is invoked, the base rune automatically traces itself back upon the same target.</p><hr><p>You can have only one copy of <i>sun-, diacritic rune of preservation</i> applied at a given time, and once you invoke it, you can't Etch or Trace the Rune again for 10 minutes.</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=22",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Сун- (диакритическая руна сохранения)",
+  "html": "<b>Использование:</b> начертана на руне.\n<hr>\nЭта спиралевидная диакритическая руна направляет магию руны вовне, а затем обратно в то же место, позволяя основной руне восстанавливаться. После Воззвания основной руны она автоматически возвращается к той же цели.\n<hr>\n<b>Примечание:</b> у вас одномоментно может быть активирована только одна <i>Сун- (диакритическая руна сохранения)</i>. После Воззвания её нельзя нанести или активировать повторно в течение 10 минут.",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/sun-,%20diacritic%20rune%20of%20preservation",
+  "source": "Impossible Magic"
  },
  "rune-thullax-rune-of-corrosion": {
-  "name": "Thullax, Rune of Corrosion",
-  "html": "<p>The swooping lines of this rune seem to melt into each other as if their edges were hazy and indistinct, though the meaning is clear to you. The rune-bearer's <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2318\">resistance</a> to each physical damage type is reduced by 1 (if it has any such resistances). Its <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2313\">immunities</a> are unaffected.</p><p><b>Invocation</b> The bearer takes 1d6 acid damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2297\">basic</a> Fortitude save; on a critical failure, it takes 1 <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent acid damage</a>.</p><hr><p><b>Level (+2)</b>  The reduction in physical resistance increases by 1, the damage of the invocation increases by 1d6, and the persistent damage increases by 1.</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=14",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Тулакс (руна коррозии)",
+  "html": "<b>Использование:</b> начертана на существе или предмете.\n<hr>\nПлавные линии этой руны словно перетекают одна в другую, будто их края размытые и нечёткие, хотя её смысл вам ясен. <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2318\" href=\"https://pf2.ru/rules/resistance?rule=2318\">Устойчивость</a> к любому типу физического урона снижается на 1 (если она есть). <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2313\" href=\"https://pf2.ru/rules/immunity?rule=2313\">Невосприимчивости</a> это не затрагивает.\n<h2 class=\"h2-header\">Воззвание</h2>\nНоситель получает 1d6 урона кислотой (<a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2297\" href=\"https://pf2.ru/rules/basic saving throws?rule=2297\">обычное испытание</a> Стойкости). При критическом провале он получает 1 <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительный урон кислотой</a>.\n<hr>\n<b>Уровень (+2):</b> физические устойчивости носителя снижаются ещё на 1, урон от Воззвания увеличивается на 1d6, а продолжительный урон увеличивается — на 1.",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/thullax,%20rune%20of%20corrosion",
+  "source": "Impossible Magic"
  },
  "rune-ti-diacritic-rune-of-fundaments": {
-  "name": "Ti-, Diacritic Rune of Fundaments",
-  "html": "<p>This wavering diacritic encompasses the base rune to slightly change its meaning. When the base rune is invoked, you can alter the damage its invocation deals, choosing acid, cold, electricity, or fire.</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=23",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Ти- (диакритическая руна основы)",
+  "html": "<b>Использование:</b> начертана на руне, что наносит урон кислотой, холодом, электричеством или огнём.\n<hr>\nЭта диакритическая руна охватывает основную руну, немного изменяя её значение. При Воззвании основной руны вы можете изменить тип урона, который она наносит: кислота, холод, электричество или огонь.",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/ti-,%20diacritic%20rune%20of%20fundaments",
+  "source": "Impossible Magic"
  },
  "rune-tilus-rune-of-vocabulary": {
-  "name": "Tilus, Rune of Vocabulary",
-  "html": "<p>Upon close inspection, this rune comprises hundreds of smaller characters of various runic languages. When you etch or trace this rune, choose one language you know. The rune-bearer can speak and understand the chosen language and gains a +1 status bonus to <a href=\"https://2e.aonprd.com/Skills.aspx?ID=47\">Society</a> checks and to <a href=\"https://2e.aonprd.com/Skills.aspx?ID=41\">Lore</a> checks related to writing (such as Library Lore and Scribing Lore).</p><p><b>Invocation</b> The rune-bearer's voice rings clear and true, allowing them to automatically succeed at any <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2278\">flat check</a> that could disrupt an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=541\">auditory</a> action (such as the one imposed by the <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=66\">deafened</a> condition) for 1 round. During this time, the bearer can also speak their true mind even if they are currently <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=63\">confused</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=64\">controlled</a>, or otherwise unable to speak.</p><hr><p><b>Level (9th)</b> The bonus increases to +2.</p><p><b>Level (17th)</b> The bonus increases to +3.</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=15",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Тилус (руна понимая речи)",
+  "html": "<b>Использование:</b> начертана на существо.\n<hr>\nПри ближайшем рассмотрении эта руна состоит из сотен более мелких символов различных рунических языков. При нанесении или обведении этой руны выберите один из известных вам языков.  Носитель руны может говорить и понимать выбранный язык, а также получает бонус состояния +1 к проверкам Общества и Знания, связанных с письменностью (например, Знание (библиотеки) и Знание (гравировки)).\n<h2 class=\"h2-header\">Воззвание</h2>\nГолос носителя руны звучит ясно и отчётливо, что позволяет ему автоматически проходить любые проверки, которые могут помешать <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/541\" href=\"https://pf2.ru/traits/auditory\">услышать</a> его (например, состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/66\" href=\"https://pf2.ru/conditions/deafened\">глухота</a>), на 1 раунд. В это время носитель руны может говорить то, что думает, даже если он в <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/63\" href=\"https://pf2.ru/conditions/confused\">замешательстве</a>, под <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/64\" href=\"https://pf2.ru/conditions/controlled\">контролем</a> или по какой-то другой причине не может говорить.\n<hr>\n<b>9 уровень:</b> бонус состояния увеличен до +2.<br>\n<b>17 уровень:</b> бонус состояния увеличен до +3.",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/tilus,%20rune%20of%20vocabulary",
+  "source": "Impossible Magic"
  },
  "rune-trolistri-rune-of-forlorn-sorrow": {
-  "name": "Trolistri, Rune of Forlorn Sorrow",
-  "html": "<p>This rune calls to mind the beauty hidden in sorrow. While this rune is beautiful, sorrow is best admired from a distance, discouraging approach. Enemies within 20 feet of the rune-bearer treat all spaces between them and the rune-bearer as <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2366\">difficult terrain</a>.</p><p><b>Invocation</b> Sorrow blots out the capacity for any other action. Each enemy in a 15-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2387\">emanation</a> around the rune-bearer must succeed at a Will saving throw or be <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=92\">slowed 1</a> for 1 round as it spends the first action of its next turn sobbing (slowed 2 on a critical failure). Regardless of the outcome, the creature is then temporarily immune to the invocation of <i>trolistri, rune of forlorn sorrow</i> for 1 hour.</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=34",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Тролистри (руна безнадёжной печали)",
+  "html": "<b>Использование:</b> начертана на существе.\n<hr>\nЭта руна напоминает о красоте, скрытой в печали. Несмотря на то, что она прекрасна, печалью лучше всего любоваться издалека, не приближаясь к ней. Враги, находящиеся в пределах 20 футов от носителя руны, воспринимают всё пространство между собой и носителем как <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2366\" href=\"https://pf2.ru/rules/difficult terrain?rule=2366\">пересечённую местность</a>.\n<h2 class=\"h2-header\">Воззвание</h2>\nСкорбь лишает способности к любым другим действиям. Каждый враг в 15-футовой <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2387\" href=\"https://pf2.ru/rules/emanation?rule=2387\">эманации</a> от носителя руны должен пройти испытание Воли или будет <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/92\" href=\"https://pf2.ru/conditions/slowed\">замедлен 1</a> на 1 раунд, так как начнёт рыдать, расходуя на это первое действие своего следующего хода (замедлен 2 при критическом провале). Независимо от результата, существо становится временно невосприимчивым к Воззванию <i>Тролистри (руне безнадёжной печали)</i> на 1 час.",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/trolistri,%20rune%20of%20forlorn%20sorrow",
+  "source": "Impossible Magic"
  },
  "rune-ulgatus-rune-of-restraint": {
-  "name": "Ulgatus, Rune of Restraint",
-  "html": "<p>A faction of the constructed beings called automatons developed this rune to avoid the weaknesses of flesh. When the creature wearing the armor would gain or increase the value of their <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=68\">drained</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=71\">enfeebled</a>, or <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=91\">sickened</a> condition, the rune attempts to prevent the imposition. The bearer attempts a DC 15 <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2278\">flat check</a>. On a success, it doesn't gain or increase the value of that condition, but the rune goes temporarily dormant for 10 minutes. While dormant, the rune can't protect the bearer from conditions but can be invoked.</p><p><b>Invocation</b> The rune causes the armor to grow around the creature wearing it, fortifying any vulnerable spots. For 1 minute, the wearer gains <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2318\">resistance</a> 10 to critical hits.</p><hr><p><b>Level (17th)</b> The DC of the flat check decreases to 10 and the resistance to critical hits increases to 20.</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=35",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Ульгатус (руна сдерживания)",
+  "html": "<b>Использование:</b> начертана на броне.\n<hr>\nФракция сконструированных существ, называемых автоматонами, разработала эту руну, чтобы избежать слабостей, присущих плоти. Когда существо, носящее броню, должно получить или увеличить значение своего состояния <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/68\" href=\"https://pf2.ru/conditions/drained\">истощения</a>, <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/71\" href=\"https://pf2.ru/conditions/enfeebled\">слабости</a> или <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/91\" href=\"https://pf2.ru/conditions/sickened\">тошноты</a>, руна пытается предотвратить это. Носитель совершает чистую проверку со СЛ 15. При успехе он не получает и не увеличивает значение этого состояния, но руна переходит в спящее состояние на 10 минут. В неактивном состоянии руна не защищает носителя от состояний, но к ней всё ещё можно Воззвать.\n<h2 class=\"h2-header\">Воззвание</h2>\nРуна заставляет броню разрастаться вокруг носящего её существа, укрепляя уязвимые места. На 1 минуту носящий броню получает <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2318\" href=\"https://pf2.ru/rules/resistance?rule=2318\">устойчивость</a> 10 к критическим ударам.\n<hr>\n<b>17 уровень:</b> СЛ чистой проверки снижается до 10, а устойчивость к критическим ударам увеличивается до 20.",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/ulgatus,%20rune%20of%20restraint",
+  "source": "Impossible Magic"
  },
  "rune-ur-diacritic-rune-of-intensity": {
-  "name": "Ur-, Diacritic Rune of Intensity",
-  "html": "<p>This diacritic accentuates the base rune with bolder lines to give greater weight to its effects. When the base rune is invoked, its invocation gains a status bonus to damage equal to 2 plus half your level.</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=24",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Ур- (диакритическая руна выраженности)",
+  "html": "<b>Использование:</b> начертана на руне, что наносит урон.\n<hr>\nЭта диакритическая руна выделяет основную руну более жирными линиями, чтобы усилить её эффект. При Воззвании основной руны её Воззвание получает бонус состояния к урону, равный 2 плюс половина вашего уровня.",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/ur-,%20diacritic%20rune%20of%20intensity",
+  "source": "Impossible Magic"
  },
  "rune-xinsala-the-well-of-virtues": {
-  "name": "Xinsala, The Well of Virtues",
-  "html": "<p>This complex rune comprises many different ligatures from the ancient Thassilonian runes representing the seven virtues of rule, before they were corrupted by the runelords. When drawn, it creates a well of glowing energy that occupies the square it's drawn on and creates an aura of swirling, virtuous runes in a 30-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2387\">emanation</a>. While in the aura, you or any of your allies gain a +1 status bonus to AC against magic, a +1 status bonus to saving throws against magic, and <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2318\">resistance</a> 10 to damage from magical effects.</p><p><b>Invocation</b> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=623\">healing</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=509\">vitality</a>) The well explodes outward with invigorating force. The well heals any number of creatures in its area for a total of 70 Hit Points divided as you choose, and you and each of your allies in the area gain a +20-foot status bonus to your Speeds and are <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=89\">quickened</a> for 1 round. The extra action from quickened can be used only to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2305\">Stride</a> or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strike</a>.</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=44",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Зинсала (колодец добродетелей)",
+  "html": "<b>Использование:</b> начертана на свободной клетке.\n<hr>\nЭта сложная руна состоит из множества различных лигатур древних тассилонских рун, представляющих семь добродетелей правления до того, как они были искажены рунными властителями. Когда она начертана, она создаёт источник светящейся энергии, занимающий клетку, на которой начертана, и создаёт ауру из кружащихся добродетельных рун в 30-футовой <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2387\" href=\"https://pf2.ru/rules/emanation?rule=2387\">эманации</a>. Пока вы находитесь в ауре, вы или любой из ваших союзников получаете бонус состояния +1 к КБ против магии, бонус состояния +1 к испытаниям против магии и <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2318\" href=\"https://pf2.ru/rules/resistance?rule=2318\">устойчивость</a> 10 к урону от магических эффектов.\n<h2 class=\"h2-header\">Воззвание</h2>\n(<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/509\" href=\"https://pf2.ru/traits/vitality\">жизнь</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/623\" href=\"https://pf2.ru/traits/healing\">исцеление</a>) Источник взрывается, наполняя ауру бодрящей силой. Источник исцеляет любое количество существ в своей 30-футовой эманации на общее количество в 70 ПЗ, распределённых по вашему выбору, а вы и каждый из ваших союзников в области получаете бонус состояния +20 футов к вашим Скоростям и становитесь <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/89\" href=\"https://pf2.ru/conditions/quickened\">ускоренными</a> на 1 раунд. Дополнительное действие можно использовать только для Удара или Перемещения.",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/xinsala,%20the%20well%20of%20virtues",
+  "source": "Impossible Magic"
  },
  "rune-yudici-rune-of-remonstrance": {
-  "name": "Yudici, Rune of Remonstrance",
-  "html": "<p>This majestic rune grants the shield's wielder the conviction to aid their allies. While a shield bearing this rune is raised, its bearer emits an aura in a 10-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2387\">emanation</a> that grants their allies a +1 circumstance bonus to AC.</p><p><b>Invocation</b> The shield regains 40 Hit Points, and all of the bearer's allies in a 10-foot emanation gain a +1 status bonus to attack rolls and skill checks for 1 round.</p><hr><p><b>Level (+3)</b> The Hit Points restored increases by 10.</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=36",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Юдичи (руна возражения)",
+  "html": "<b>Использование:</b> начертана на щите.\n<hr>\nЭта величественная руна наделяет владельца щита решимостью помогать своим союзникам. Пока щит с этой руной поднят, его владелец излучает ауру в 10-футовой <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2387\" href=\"https://pf2.ru/rules/emanation?rule=2387\">эманации</a>, которая дарует союзникам ситуативный бонус +1 к КБ.\n<h2 class=\"h2-header\">Воззвание</h2>\nЩит восстанавливает 40 ПЗ, а все союзники владельца в 10-футовой эманации получают бонус состояния +1 к проверкам атаки и проверкам навыков на 1 раунд.\n<hr>\n<b>Уровень (+3):</b> ПЗ, которые восстанавливает щит, увеличены на 10.",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/yudici,%20rune%20of%20remonstrance",
+  "source": "Impossible Magic"
  },
  "rune-zohk-rune-of-homecoming": {
-  "name": "Zohk, Rune of Homecoming",
-  "html": "<p>This circular mark allows travelers to always find their way home. The rune-bearer gains a +15-foot status bonus to its Speeds, but only when its movement would end closer to you than where the creature started its turn.</p><p><b>Invocation</b> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=710\">teleportation</a>) You call the rune-bearer to your side. You teleport the target to any unoccupied square adjacent to you. If the bearer is unwilling, it must succeed at a Will save to negate the effect.</p>",
-  "url": "https://2e.aonprd.com/RunesmithRunes.aspx?ID=16",
-  "source": "Impossible Magic",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Зок (руна возвращения домой)",
+  "html": "<b>Использование:</b> начертана на существе.\n<hr>\nЭта круглая метка позволяет путешественникам всегда находить дорогу домой. Носитель руны получает бонус состояния +15 футов к своей Скорости, но только в том случае, если его движение закончится ближе к вам, чем к тому месту, где существо начало свой ход.\n<h2 class=\"h2-header\">Воззвание</h2>\n(<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/710\" href=\"https://pf2.ru/traits/teleportation\">телепортация</a>) Вы призываете носителя руны к себе. Вы телепортируете цель на любую незанятую клетку рядом с вами. Если носитель не хочет этого, он должен будет успешно пройти испытание Воли, чтобы отменить эффект.",
+  "url": "https://pf2.ruhttps://pf2.ru/runesmithrunes/zohk,%20rune%20of%20homecoming",
+  "source": "Impossible Magic"
  },
  "theme-invoke": {
   "name": "Призывы рун",
@@ -336,794 +291,741 @@
   "html": "Runestones, henges and the stone forge."
  },
  "feat-9168": {
-  "name": "Backup Runic Enhancement",
-  "html": "<p>While you are not a spellcaster, you have a working knowledge of the most fundamental runic magic. You can cast the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1673\"><i>sigil</i></a> cantrip as an <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2232\">innate spell</a> at will. In addition, choose either <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1657\"><i>runic body</i></a> or <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1658\"><i>runic weapon</i></a>. You can cast this spell once per day as an innate spell. The rank of these spells is equal to half your level, rounded up, and the tradition can be any tradition for which you are at least trained in the related skill (Arcana for <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=1\">arcane</a>, Nature for <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=4\">primal</a>, Occultism for <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=3\">occult</a>, and Religion for <a href=\"https://2e.aonprd.com/Traits.aspx?ID=579\">divine</a>).</p>",
-  "prereqText": "Trained in Arcana, Trained in Nature, Trained in Occultism, or Trained in Religion",
-  "prereqHtml": "Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=35\">Arcana</a>, Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=43\">Nature</a>, Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=44\">Occultism</a>, or Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=46\">Religion</a>",
+  "name": "Резервное руническое усиление",
+  "html": "Хоть вы и не заклинатель, вы обладаете базовыми знаниями в области рунической магии. Вы можете по желанию сотворить фокус <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1673\" href=\"https://pf2.ru/spells/sigil\">метка</a> как <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2232\" href=\"https://pf2.ru/rules/innate spells?rule=2232\">врождённое заклинание</a>. Кроме того, выберите <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1657\" href=\"https://pf2.ru/spells/runic body\">рунное тело</a> или <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1658\" href=\"https://pf2.ru/spells/runic weapon\">рунное оружие</a>. Вы можете Сотворить выбранное заклинание раз в день как врождённое заклинание. Круг этих заклинаний равен половине вашего уровня, округлённой в большую сторону, а традиция может быть любой, если навык хотя бы изучен (Мистицизм — для мистической, Природа — для первобытной, Оккультизм — для оккультной, Религия — для <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/579\" href=\"https://pf2.ru/traits/divine\">сакральной</a>).",
+  "prereqText": "Изученный Мистицизм, Изученная Природа, Изученный Оккультизм, или Изученная Религия",
+  "prereqHtml": "Изученный Мистицизм, Изученная Природа, Изученный Оккультизм, или Изученная Религия",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9168",
-  "source": "Impossible Magic pg. 47",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/backup%20runic%20enhancement",
+  "source": "Невозможная магия"
  },
  "feat-9169": {
-  "name": "Engraving Strike",
-  "html": "<p>You draw a rune onto the surface of your weapon in reverse, the mark branding or bruising itself into your target at the moment of impact. Make a melee <a href=\"https://2e.aonprd.com/Actions.aspx?ID=1167\">Strike</a> with the weapon. On a success, you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4264\">Trace a Rune</a> onto the target of the Strike</p>",
+  "name": "Гравированный удар",
+  "html": "Вы наносите на поверхность своего оружия зеркально отражённую руну, и в момент попадания её знак выжигается или отпечатывается синяком на вашей цели. Совершите <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> оружием ближнего боя. При успехе вы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4264\" href=\"https://pf2.ru/actions/trace rune\">Чертите руну</a> на цели Удара.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding a melee weapon."
+   "Требования": "вы используете оружие ближнего боя"
   },
   "traits": [
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9169",
-  "source": "Impossible Magic pg. 47",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/engraving%20strike",
+  "source": "Невозможная магия"
  },
  "feat-9170": {
-  "name": "Glyph Familiar",
-  "html": "<p>You have taken a living rune as a familiar to aid you in your adventures. You gain a <a href=\"https://2e.aonprd.com/Familiars.aspx\">familiar</a>. You choose one familiar or master ability per day instead of two, but your familiar also always has three additional familiar abilities: <a href=\"https://2e.aonprd.com/Familiars.aspx?ID=109\">construct</a>, <a href=\"https://2e.aonprd.com/Familiars.aspx?ID=145\">flier</a>, and <a href=\"https://2e.aonprd.com/Familiars.aspx?ID=148\">tough</a>.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=9176\">Enhanced Glyph Familiar</a></p>",
+  "name": "Фамильяр-глиф",
+  "html": "Вы взяли живую руну в качестве фамильяра, чтобы она помогала вам в приключениях. Вы получаете <a class=\"item-link\" href=\"https://pf2.ru/classes/familiars\">фамильяра</a>. Вы выбираете по одной способности фамильяра или хозяина в день вместо двух, но ваш фамильяр также всегда обладает тремя дополнительными способностями фамильяра: <a class=\"item-link quicklink link--popup item-link--familiarability\" data-key=\"familiarability/109\" href=\"https://pf2.ru/familiarabilities/construct\">конструкция</a>, <a class=\"item-link quicklink link--popup item-link--familiarability\" data-key=\"familiarability/145\" href=\"https://pf2.ru/familiarabilities/flier\">полёт</a> и <a class=\"item-link quicklink link--popup item-link--familiarability\" data-key=\"familiarability/148\" href=\"https://pf2.ru/familiarabilities/tough\">живучий</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9170",
-  "source": "Impossible Magic pg. 48",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/glyph%20familiar",
+  "source": "Невозможная магия"
  },
  "feat-9171": {
-  "name": "Remote Detonation",
-  "html": "<p>You whisper an invocation over your ammunition as you shoot it, and the hissing of the projectile sounds just like your murmured voice. Make a ranged <a href=\"https://2e.aonprd.com/Actions.aspx?ID=1167\">Strike</a> that uses physical ammunition against a target within the first range increment of your weapon. If it hits, you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4265\">Invoke Runes</a> on the target as whisper of the ammunition’s flight sets off the runes. You can invoke up to two runes this way, but all the runes must be on the target of your Strike. On a critical hit, the target takes a –1 circumstance penalty on any saving throws against the runes invoked by your Remote Detonation.</p>",
+  "name": "Дистанционная детонация",
+  "html": "Вы шепчете воззвание над своими боеприпасами, когда стреляете, и свист снаряда звучит точно как ваш бормочущий голос. Совершите дистанционный <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> с использованием физических боеприпасов по цели в пределах первого шага дистанции вашего оружия. Если он попадает, вы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4265\" href=\"https://pf2.ru/actions/invoke rune\">Воззываете к руне</a> на цели, так как шёпот полёта боеприпаса запускает руны. Вы можете воззвать к вплоть до двух рун таким образом, но все руны должны быть на цели вашего Удара. При критическом Ударе цель получает ситуативный штраф –1 ко всем испытаниям против рун, к которым вы воззвали с помощью «Дистанционного подрыва».",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
-   {
-    "slug": "flourish",
-    "name": "Flourish"
-   },
    {
     "slug": "invocation",
-    "name": "Invocation"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9171",
-  "source": "Impossible Magic pg. 48",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-9172": {
-  "name": "Rune Ward",
-  "html": "<p>You quickly sketch a rune in the air to gain a modicum of protection against the triggering magic. You gain a +1 circumstance bonus to your saving throw and AC against the spell.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {
-   "Requirements": "You are trained in the skill associated with the tradition of the triggering spell (<a href=\"https://2e.aonprd.com/Skills.aspx?ID=35\">Arcana</a> for <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=1\">arcane</a>, <a href=\"https://2e.aonprd.com/Skills.aspx?ID=43\">Nature</a> for <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=4\">primal</a>, <a href=\"https://2e.aonprd.com/Skills.aspx?ID=44\">Occultism</a> for <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=3\">occult</a>, and <a href=\"https://2e.aonprd.com/Skills.aspx?ID=46\">Religion</a> for <a href=\"https://2e.aonprd.com/Traits.aspx?ID=579\">divine</a>).",
-   "Trigger": "You are targeted by a spell."
-  },
-  "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9172",
-  "source": "Impossible Magic pg. 48",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-9173": {
-  "name": "Rune-Singer",
-  "html": "<p>You practice the lost art of using music to guide your runecarving, singing the runes into existence as much as crafting them. You can use Performance instead of <a href=\"https://2e.aonprd.com/Skills.aspx?ID=37\">Crafting</a> when attempting Crafting checks related to runes.</p><p>Once per 10 minutes, you can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4264\">Trace a Rune</a> with song alone. When you do, you use the 2-action version of Trace Rune as a single action without needing an <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2703\">artisan's toolkit</a>, and you remove the action's <a href=\"https://2e.aonprd.com/Traits.aspx?ID=645\">manipulate</a> trait. You don't need to be able to move your hands when Tracing a Rune using song, but you do need to be able to sing in a clear voice.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=9200\">Prodigal Rune-Singer</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=9183\">Song of Glorious Invocation</a></p>",
-  "prereqText": "Trained in Performance",
-  "prereqHtml": "Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=45\">Performance</a>",
-  "fields": {},
-  "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9173",
-  "source": "Impossible Magic pg. 48",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-9174": {
-  "name": "Seek the Hidden Glyphs",
-  "html": "<p>You are well-versed in the use of magical runes in traps and hazards. You gain a +1 circumstance bonus to <a href=\"https://2e.aonprd.com/Rules.aspx?ID=3303\">Perception</a> checks to find magical traps. Even if you aren’t <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2630\">Searching</a>, you get a check to find magical traps that normally require you to be Searching. You still need to meet any other requirements to find the trap. As long as you are holding or wearing an <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2703\">artisan’s toolkit</a>, you can use <a href=\"https://2e.aonprd.com/Skills.aspx?ID=37\">Crafting</a> instead of <a href=\"https://2e.aonprd.com/Skills.aspx?ID=50\">Thievery</a> to disable a magical trap, treating your proficiency in Crafting as your proficiency in Thievery for requirements.</p><p>In addition, if you trigger a trap by critically failing a check to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2411\">Disable</a> it, you can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4264\">Trace a Rune</a> on yourself as a reaction, gaining the benefits of the rune before the trap affects you.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9174",
-  "source": "Impossible Magic pg. 48",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-9175": {
-  "name": "Smithing Weapons",
-  "html": "<p>Though you are an artisan, you are well versed in using the tools of your trade to fend off enemies. While wielding a weapon in the <a href=\"https://2e.aonprd.com/WeaponGroups.aspx?ID=8\">hammer</a>, <a href=\"https://2e.aonprd.com/WeaponGroups.aspx?ID=9\">knife</a>, and <a href=\"https://2e.aonprd.com/WeaponGroups.aspx?ID=10\">pick</a> weapon group, you can use that weapon to etch runes without an <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2703\">artisan's toolkit</a>. Additionally, a <a href=\"https://2e.aonprd.com/Actions.aspx?ID=1167\">Strike</a> with a hammer, knife, or pick deals 1 additional fire damage to an enemy bearing one of your runes as sparks fly on impact like a hammer to an anvil.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9175",
-  "source": "Impossible Magic pg. 48",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-9176": {
-  "name": "Enhanced Glyph Familiar",
-  "html": "<p>Your living rune is imbued with more magical power. You can select two familiar or master abilities each day instead of one. In addition, when you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4264\">Trace a Rune</a> with a single action, your target can be adjacent to your familiar instead of adjacent to you. Your familiar must be within 30 feet of you for this benefit.</p>",
-  "prereqText": "Glyph Familiar",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=9170\">Glyph Familiar</a>",
-  "fields": {},
-  "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9176",
-  "source": "Impossible Magic pg. 48",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-9177": {
-  "name": "Fortifying Knock",
-  "html": "<p>Your shield is a natural canvas for your art. In one motion, you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2316\">Raise a Shield</a> and <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4264\">Trace a Rune</a> on your shield.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=9189\">Runic Reprisal</a></p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {
-   "Requirements": "You are wielding a <a href=\"https://2e.aonprd.com/WeaponGroups.aspx?ID=12\">shield</a>."
-  },
-  "traits": [
-   {
-    "slug": "flourish",
-    "name": "Flourish"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9177",
-  "source": "Impossible Magic pg. 48",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-9178": {
-  "name": "Invisible Ink",
-  "html": "<p>After your rune is drawn, it flares once and then fades, leaving only the barest mark. When you apply a rune on an object or creature, you can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2403\">Conceal an Object</a> as a free action to hide that rune. If a creature would get a chance to find the rune, the GM uses your <a href=\"https://2e.aonprd.com/Skills.aspx?ID=37\">Crafting</a> DC instead of your <a href=\"https://2e.aonprd.com/Skills.aspx?ID=48\">Stealth</a> DC.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9178",
-  "source": "Impossible Magic pg. 48",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-9179": {
-  "name": "Pattern Flight",
-  "html": "<p>You place a bit of magic in a physical projectile, causing it to fly in a runic pattern through the air once you loose it. Make a ranged <a href=\"https://2e.aonprd.com/Actions.aspx?ID=1167\">Strike</a> against a target within your weapon’s first <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2195\">range increment</a>. Because of the erratic nature of its flight, this Strike ignores any circumstance bonus to AC from <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2372\">cover</a>. After your Strike, you can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4264\">Trace a Rune</a> on one target in a straight line between you and the target of your Strike (including the original target).</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "flourish",
-    "name": "Flourish"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9179",
-  "source": "Impossible Magic pg. 48",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-9180": {
-  "name": "Runic Tattoo",
-  "html": "<p>By drawing your favorite rune in your flesh, you know you’ll never be without it. Choose one rune you know, which you apply as a tattoo to your body. The rune is always etched on your body and does not count toward your maximum limit of etched runes. You can invoke this rune like any of your other runes, but once invoked, the rune fades significantly and is drained of power until your next daily preparations.</p><p>You can magically alter your runic tattoo to change it to another rune you know (or remove it altogether) with 1 day of downtime.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=9192\">Words, Fly Free</a></p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9180",
-  "source": "Impossible Magic pg. 48",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-9181": {
-  "name": "Artist's Attendance",
-  "html": "<p>Your runes call you to better attend to your art. <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2305\">Stride</a> twice. If you end your movement within reach of a creature that is bearing one of your runes, you can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4264\">Trace a Rune</a> upon that creature or another target adjacent to you. You can use Artist’s Attendance while <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2310\">Burrowing</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2374\">Climbing</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2312\">Flying</a>, or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2381\">Swimming</a> instead of Striding if you have the corresponding movement type.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "flourish",
-    "name": "Flourish"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9181",
-  "source": "Impossible Magic pg. 49",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-9182": {
-  "name": "Ghostly Resonance",
-  "html": "<p>Your runes don’t just draw power from the world of the spirits— they can let even the most mundane objects harm spirits as well. When you etch or trace a <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=2\">divine</a> or <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=3\">occult</a> rune on a weapon or creature, you can grant it the <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2840\"><i>ghost touch</i></a> weapon property rune. For a weapon, this doesn’t count toward the weapon’s limit on property runes. For a creature, the rune applies to all unarmed Strikes the creature makes. This benefit lasts as long as the rune remains.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9182",
-  "source": "Impossible Magic pg. 49",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-9183": {
-  "name": "Song of Glorious Invocation",
-  "html": "<p>You weave the true names of several runes you’ve drawn into a beautiful song, invoking them all simultaneously. Choose up to three rune-bearers within 30 feet and Invoke one Rune on each of them. The song also inspires the rune-bearers, granting them a +1 status bonus to skill checks and saves against <a href=\"https://2e.aonprd.com/Traits.aspx?ID=598\">fear</a> effects for 1 minute.</p>",
-  "prereqText": "Rune-Singer",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=9173\">Rune-Singer</a>",
-  "fields": {
-   "Frequency": "once per 10 minutes"
-  },
-  "traits": [
-   {
-    "slug": "auditory",
-    "name": "Auditory"
+    "name": "Воззвание"
    },
    {
+    "slug": "flourish",
+    "name": "Усилие"
+   }
+  ],
+  "url": "https://pf2.ru/feats/remote%20detonation",
+  "source": "Невозможная магия"
+ },
+ "feat-9172": {
+  "name": "Руническая защита",
+  "html": "Вы быстро чертите руну в воздухе, чтобы получить толику защиты от спровоцировавшей магии. Вы получаете ситуативный бонус +1 к вашему испытанию и КБ против этого заклинания.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {
+   "Условие": "вы становитесь целью заклинания",
+   "Требования": "у вас изучен навык, связанный с традицией спровоцировавшего заклинания (Мистицизм — для мистической, Природа — для первобытной, Оккультизм — для оккультной, Религия — для <span class=\"rhombus-wrap\">"
+  },
+  "traits": [],
+  "url": "https://pf2.ru/feats/rune%20ward",
+  "source": "Невозможная магия"
+ },
+ "feat-9173": {
+  "name": "Рунный певец",
+  "html": "Вы практикуете утраченное искусство использования музыки для владения своим рунным ремеслом: пением вы создаёте руны ровно так же, как если бы творили их руками. Вы можете использовать Исполнение вместо Ремесла при совершении проверок Ремесла, связанных с рунами.<br>\nРаз в 10 минут вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4264\" href=\"https://pf2.ru/actions/trace rune\">Начертить руну</a> одной лишь песней. Когда вы делаете это, вы используете версию Начертания руны за 2 действия в качестве одиночного действия, не нуждаясь в <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2703\" href=\"https://pf2.ru/equipment/artisan's toolkit\">инструментах ремесленника</a>, и убираете у действия дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/645\" href=\"https://pf2.ru/traits/manipulate\">манипуляция</a>. Вам не нужно иметь возможность двигать руками, когда вы начертате руну песней, но вам нужно быть способным петь чётким голосом.",
+  "prereqText": "Изученное Исполнение",
+  "prereqHtml": "Изученное Исполнение",
+  "fields": {},
+  "traits": [],
+  "url": "https://pf2.ru/feats/rune-singer",
+  "source": "Невозможная магия"
+ },
+ "feat-9174": {
+  "name": "Поиск скрытых глифов",
+  "html": "Вы хорошо разбираетесь в использовании магических рун в ловушках и опасностях. Вы получаете ситуативный бонус +1 к проверкам Внимания для обнаружения магических ловушек. Даже если вы не используете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2630\" href=\"https://pf2.ru/actions/search\">Обыск</a>, вы совершаете проверку для обнаружения магических ловушек, которые обычно требуют от вас Обыска. Вам всё ещё нужно соответствовать любым другим требованиям для обнаружения ловушки. Пока вы держите или носите <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2703\" href=\"https://pf2.ru/equipment/artisan's toolkit\">инструменты ремесленника</a>, вы можете использовать Ремесло вместо Воровства, чтобы обезвредить магическую ловушку, считая ваш уровень умения в Ремесле вашим уровнем умения в Воровстве для требований.<br>\nКроме того, если ловушка срабатывает, из-за критического провала вашей попытки <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2411\" href=\"https://pf2.ru/actions/disable a device\">Отключить устройство</a>, вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4264\" href=\"https://pf2.ru/actions/trace rune\">Начертить руну</a> на себе в качестве ответного действия, получая преимущества руны до того, как ловушка подействует на вас.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {},
+  "traits": [],
+  "url": "https://pf2.ru/feats/seek%20the%20hidden%20glyphs",
+  "source": "Невозможная магия"
+ },
+ "feat-9175": {
+  "name": "Оружие кузнеца",
+  "html": "Хоть вы и ремесленник, вы умеете использовать ваши инструменты для того, чтобы дать отпор врагам. Пока вы владеете оружием из групп <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/8\" href=\"https://pf2.ru/weapongroups/hammer\">молоты</a>, <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/9\" href=\"https://pf2.ru/weapongroups/knife\">ножи</a> и <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/10\" href=\"https://pf2.ru/weapongroups/pick\">клевцы</a>, вы можете начертывать руны с помощью этого оружия, не держа и не нося <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2703\" href=\"https://pf2.ru/equipment/artisan's toolkit\">инструменты ремесленника</a>. Кроме того, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> молотом, ножом или клевцом наносит 1 дополнительный урон огнём врагу, несущему одну из ваших рун, так как при ваших ударах летят искры, словно от молота по наковальне.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {},
+  "traits": [],
+  "url": "https://pf2.ru/feats/smithing%20weapons",
+  "source": "Невозможная магия"
+ },
+ "feat-9176": {
+  "name": "Улучшенный фамильяр-глиф",
+  "html": "Ваша живая руна наделена большей магической силой. Вы можете выбирать по две способности фамильяра или хозяина в день вместо одной. Кроме того, когда вы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4264\" href=\"https://pf2.ru/actions/trace rune\">Начертываете руну</a> одиночным действием, вашей целью может быть не только вы, но и ваш фамильяр. Ваш фамильяр должен находиться в пределах 30 футов от вас, чтобы получить это преимущество.",
+  "prereqText": "Фамильяр-глиф",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/9170\" href=\"https://pf2.ru/feats/glyph familiar\">Фамильяр-глиф</a>",
+  "fields": {},
+  "traits": [],
+  "url": "https://pf2.ru/feats/enhanced%20glyph%20familiar",
+  "source": "Невозможная магия"
+ },
+ "feat-9177": {
+  "name": "Укрепляющий удар",
+  "html": "Ваш щит — естественный холст для вашего искусства. Одним движением вы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2316\" href=\"https://pf2.ru/actions/raise a shield\">Поднимаете щит</a> и <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4264\" href=\"https://pf2.ru/actions/trace rune\">Начертываете руну</a> на своём щите.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {
+   "Требования": "вы используете <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/12\" href=\"https://pf2.ru/weapongroups/shield\">щит</a>"
+  },
+  "traits": [
+   {
+    "slug": "flourish",
+    "name": "Усилие"
+   }
+  ],
+  "url": "https://pf2.ru/feats/fortifying%20knock",
+  "source": "Невозможная магия"
+ },
+ "feat-9178": {
+  "name": "Невидимые чернила",
+  "html": "После нанесения ваша руна вспыхивает один раз, а затем угасает, оставляя лишь едва заметный след. Когда вы наносите руну на предмет или существо, вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2403\" href=\"https://pf2.ru/actions/conceal an object\">Спрятать объект</a> в качестве свободного действия, чтобы скрыть эту руну. Если у существа появляется шанс найти руну, ведущий использует вашу СЛ Ремесла вместо вашей СЛ Скрытности.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {},
+  "traits": [],
+  "url": "https://pf2.ru/feats/invisible%20ink",
+  "source": "Невозможная магия"
+ },
+ "feat-9179": {
+  "name": "Шаблон полёта",
+  "html": "Вы вкладываете немного магии в физический снаряд, заставляя его лететь по воздуху руническим узором после того, как вы его выпустите. Совершите дистанционный <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> по цели в пределах первого <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2195\" href=\"https://pf2.ru/rules/range?rule=2195\">шага дистанции</a> вашего оружия. Из-за беспорядочного характера полёта этот Удар игнорирует любой ситуативный бонус к КБ от <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2372\" href=\"https://pf2.ru/rules/cover?rule=2372\">укрытия</a>. После вашего Удара вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4264\" href=\"https://pf2.ru/actions/trace rune\">Начертить руну</a> на одной цели по прямой линии между вами и целью вашего Удара (включая изначальную цель).",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {},
+  "traits": [
+   {
+    "slug": "flourish",
+    "name": "Усилие"
+   }
+  ],
+  "url": "https://pf2.ru/feats/pattern%20flight",
+  "source": "Невозможная магия"
+ },
+ "feat-9180": {
+  "name": "Руническая татуировка",
+  "html": "Нанося свою любимую руну на плоть, вы знаете, что никогда не останетесь без неё. Выберите одну известную вам руну, которую вы наносите как татуировку на своё тело. Руна всегда вырезана на вашем теле и не учитывается в вашем максимальном пределе вырезанных рун. Вы можете Воззвать к этой руне, как и к любой другой своей руне, но после Воззвания руна угасает и лишается силы до ваших следующих ежедневных приготовлений.<br>\nВы можете магически изменить свою рунную татуировку, чтобы заменить её на другую известную вам руну (или полностью удалить её), потратив 1 день отдыха.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {},
+  "traits": [],
+  "url": "https://pf2.ru/feats/runic%20tattoo",
+  "source": "Невозможная магия"
+ },
+ "feat-9181": {
+  "name": "Присутствие мастера",
+  "html": "Ваши руны призывают вас уделять больше внимания своему искусству. Совершите <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2305\" href=\"https://pf2.ru/actions/stride\">Перемещение</a> дважды. Если по завершении движения в пределах вашей зоны досягаемости будет существо, на котором есть одна из ваших рун, вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4264\" href=\"https://pf2.ru/actions/trace rune\">Начертать руну</a> на это существо или на другую цель рядом с вами. Вы можете использовать <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/9181\" href=\"https://pf2.ru/feats/artist's attendance\">Присутствие мастера</a> пока <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2310\" href=\"https://pf2.ru/actions/burrow\">Роете</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2374\" href=\"https://pf2.ru/actions/climb\">Лазаете</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2312\" href=\"https://pf2.ru/actions/fly\">Летите</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2381\" href=\"https://pf2.ru/actions/swim\">Плывёте</a>, вместо Перемещения, если у вас есть соответствующий тип передвижения.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {},
+  "traits": [
+   {
+    "slug": "flourish",
+    "name": "Усилие"
+   }
+  ],
+  "url": "https://pf2.ru/feats/artist's%20attendance",
+  "source": "Невозможная магия"
+ },
+ "feat-9182": {
+  "name": "Призрачный резонанс",
+  "html": "Ваши руны не просто черпают силу из мира духов — они позволяют даже самым обычным предметам наносить вред духам. Когда вы вырезаете или начертываете сакральную или оккультную руну на оружии или существе, вы можете даровать ему руну свойства оружия <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2840\" href=\"https://pf2.ru/equipment/ghost touch\">призрачное касание</a>. Для оружия это не учитывается в пределе рун свойств оружия. Для существа руна применяется ко всем безоружным Ударам, которые оно совершает. Это преимущество действует, пока руна сохраняется.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {},
+  "traits": [],
+  "url": "https://pf2.ru/feats/ghostly%20resonance",
+  "source": "Невозможная магия"
+ },
+ "feat-9183": {
+  "name": "Песнь славного воззвания",
+  "html": "Вы вплетаете истинные имена нескольких начертанных вами рун в прекрасную песнь, воззывая ко всем ним одновременно. Выберите до трёх носителей рун в пределах 30 футов и Воззовите к одной руне на каждом из них. Песнь также вдохновляет носителей рун, даруя им бонус состояния +1 к проверкам навыков и испытаниям против эффектов <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/598\" href=\"https://pf2.ru/traits/fear\">ужаса</a> на 1 минуту.",
+  "prereqText": "Рунный певец",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/9173\" href=\"https://pf2.ru/feats/rune-singer\">Рунный певец</a>",
+  "fields": {
+   "Частота": "1 в 10 минут"
+  },
+  "traits": [
+   {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
+   },
+   {
+    "slug": "mental",
+    "name": "Ментальный"
+   },
+   {
+    "slug": "auditory",
+    "name": "Слух"
    },
    {
     "slug": "emotion",
-    "name": "Emotion"
-   },
-   {
-    "slug": "mental",
-    "name": "Mental"
+    "name": "Эмоции"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9183",
-  "source": "Impossible Magic pg. 49",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/song%20of%20glorious%20invocation",
+  "source": "Невозможная магия"
  },
  "feat-9184": {
-  "name": "Terrifying Invocation",
-  "html": "<p>You spit and roar as you pronounce your rune's terrible name. You attempt to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2395\">Demoralize</a> a single target within 30 feet and then <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4265\">Invoke one Rune</a> upon that target. You don't take a penalty to your check if the creature doesn't understand your language.</p>",
+  "name": "Ужасающее воззвание",
+  "html": "Вы плюётесь и рычите, произнося ужасное имя своей руны. Вы пытаетесь <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2395\" href=\"https://pf2.ru/actions/demoralize\">Деморализовать</a> одну цель в пределах 30 футов, а затем <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4265\" href=\"https://pf2.ru/actions/invoke rune\">Воззвать к руне</a> на этой цели. Вы не получаете штраф к проверке, если существо не понимает ваш язык.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "invocation",
-    "name": "Invocation"
+    "name": "Воззвание"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9184",
-  "source": "Impossible Magic pg. 49",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/terrifying%20invocation",
+  "source": "Невозможная магия"
  },
  "feat-9185": {
-  "name": "Transpose Etching",
-  "html": "<p>With a pinching gesture, you pick up a word and move it elsewhere. You move any one of your runes within 30 feet to a different eligible target within 30 feet.</p>",
+  "name": "Перенести гравировку",
+  "html": "Щипковым жестом вы подхватываете слово и перемещаете его в другое место. Вы перемещаете любую одну из своих рун в пределах 30 футов на другую подходящую цель в пределах 30 футов.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Манипуляция"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9185",
-  "source": "Impossible Magic pg. 49",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/transpose%20etching",
+  "source": "Невозможная магия"
  },
  "feat-9186": {
-  "name": "Writing on the Wall",
-  "html": "<p>You place hidden messages written in a runic cipher of your devising. You can cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1511\"><i>embed message</i></a> once per day as an <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2232\">innate spell</a>. The rank of this spell is equal to half your level, rounded up, and the tradition can be any tradition for which you are at least expert in the related skill (Arcana for <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=1\">arcane</a>, Nature for <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=4\">primal</a>, Occultism for <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=3\">occult</a>, and Religion for <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=2\">divine</a>). When you cast <i>embed message</i>, instead of choosing a language you know for the message’s text and speech, you can choose to have the message be text only, written in a runic code that only you know. You can impart the knowledge of this code to up to 5 creatures over the course of 10 minutes; they retain this knowledge indefinitely, but you can devise a new runic code for subsequent messages you wish to be encoded.</p><p>A creature can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2363\">Decipher the Writing</a> of your runic code using the same skill associated with the chosen tradition against your class DC.</p>",
-  "prereqText": "Expert in Arcana, Expert in Nature, Expert in Occultism, or Expert in Religion",
-  "prereqHtml": "Expert in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=35\">Arcana</a>, Expert in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=43\">Nature</a>, Expert in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=44\">Occultism</a>, or Expert in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=46\">Religion</a>",
+  "name": "Письмена на стене",
+  "html": "Вы размещаете скрытые послания, написанные изобретённым вами руническим шифром. Вы можете Сотворять <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1511\" href=\"https://pf2.ru/spells/embed message\">начертание послания</a> 1 в день как <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2232\" href=\"https://pf2.ru/rules/innate spells?rule=2232\">врождённое заклинание</a>. Круг этого заклинания равен половине вашего уровня с округлением вверх, а традиция может быть любой, в связанном навыке которой вы как минимум эксперт (Мистицизм — для мистической, Природа — для первобытной, Оккультизм — для оккультной, Религия — для сакральной). Когда вы Сотворяете <i>начертание послания</i>, вместо выбора известного вам языка для текста и речи послания вы можете сделать послание только текстовым, написанным руническим кодом, известным только вам. Вы можете передать знание этого кода до 5 существам за 10 минут; они сохраняют это знание бессрочно, но вы можете разработать новый рунический код для последующих посланий, которые желаете зашифровать.<br>\nСущество может <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2363\" href=\"https://pf2.ru/actions/decipher writing\">Расшифровать</a> ваш рунический код, используя тот же навык, связанный с выбранной традицией, против вашей классовой СЛ.",
+  "prereqText": "Экспертный Мистицизм; Экспертная Природа; Экспертный Оккультизм; Экспертная Религия",
+  "prereqHtml": "Экспертный Мистицизм; Экспертная Природа; Экспертный Оккультизм; Экспертная Религия",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9186",
-  "source": "Impossible Magic pg. 49",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/writing%20on%20the%20wall",
+  "source": "Невозможная магия"
  },
  "feat-9187": {
-  "name": "Diacritic Fluency",
-  "html": "<p>When you intensify your attention, you can modify a rune with great speed. The next time you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4264\">Trace a Rune</a> this turn, you can also Trace a diacritic Rune on that rune.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=9219\">Shades of Meaning</a></p>",
-  "prereqText": "one or more diacritic runes",
-  "prereqHtml": "one or more <a href=\"https://2e.aonprd.com/Traits.aspx?ID=948\">diacritic</a> runes",
+  "name": "Плавные диакритические знаки",
+  "html": "Когда вы обостряете внимание, вы можете изменить руну с большой скоростью. В следующий раз, когда вы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4264\" href=\"https://pf2.ru/actions/trace rune\">Начертываете руну</a> в этот ход, вы также можете начертать диакритическую руну на этой руне.",
+  "prereqText": "одна или несколько Диакритических рун",
+  "prereqHtml": "одна или несколько <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/948\" href=\"https://pf2.ru/traits/diacritic\">Диакритических</a> рун",
   "fields": {
-   "Frequency": "once per 10 minutes"
+   "Частота": "1 в 10 минут"
   },
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9187",
-  "source": "Impossible Magic pg. 49",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/diacritic%20fluency",
+  "source": "Невозможная магия"
  },
  "feat-9188": {
-  "name": "Engraving Maneuver",
-  "html": "<p>After quickly drawing a rune on your weapon, you can transfer the rune to a foe as you knock them down, push them away, or disarm their weapon. Attempt to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2383\">Disarm</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2380\">Shove</a>, or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2382\">Trip</a> a target; your weapon must have the corresponding trait. If your skill check is successful, you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4264\">Trace a Rune</a> onto the target of the <a href=\"https://2e.aonprd.com/Actions.aspx?ID=1167\">Strike</a> even if the target is pushed out of range.</p>",
+  "name": "Гравированный манёвр",
+  "html": "Быстро начертив руну на своём оружии, вы можете перенести руну на врага, когда сбиваете его с ног, отталкиваете или обезоруживаете. Вы совершаете попытку <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2383\" href=\"https://pf2.ru/actions/disarm\">Разоружения</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2380\" href=\"https://pf2.ru/actions/shove\">Толчок</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2382\" href=\"https://pf2.ru/actions/trip\">Сбивание с ног</a> цели; ваше оружие должно иметь соответствующий дескриптор. Если ваша проверка навыка успешна, вы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4264\" href=\"https://pf2.ru/actions/trace rune\">Начертываете руну</a> на цели <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удара</a>, даже если цель оттолкнули за пределы досягаемости.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding a melee weapon with the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=577\">disarm</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=694\">shove</a>, or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=716\">trip</a> trait."
+   "Требования": "вы используете оружие ближнего боя с дескриптором <span class=\"rhombus-wrap\">"
   },
   "traits": [
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9188",
-  "source": "Impossible Magic pg. 49",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/engraving%20maneuver",
+  "source": "Невозможная магия"
  },
  "feat-9189": {
-  "name": "Runic Reprisal",
-  "html": "<p>When you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2316\">Raise your Shield</a>, you can bury a runic trap into it, which is set off by the clash of an enemy weapon. When you use Fortifying Knock, you can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4264\">Trace a Rune</a> with a damaging invocation on your shield, even if it normally couldn’t be applied to a shield. The traced rune doesn’t have its normal effect, instead fading into your shield. If you <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5212\">Shield Block</a> with the shield against a melee <a href=\"https://2e.aonprd.com/Actions.aspx?ID=1167\">Strike</a>, you can Invoke the Rune as part of the reaction, causing the rune to detonate outward and apply its invocation effect to the attacking creature.</p>",
-  "prereqText": "Fortifying Knock",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=9177\">Fortifying Knock</a>",
+  "name": "Руническое возмездие",
+  "html": "Когда вы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2316\" href=\"https://pf2.ru/actions/raise a shield\">Поднимаете щит</a>, вы можете запечатать в него руническую ловушку, срабатывающую от удара вражеского оружия. Когда вы используете Укрепляющий удар, вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4264\" href=\"https://pf2.ru/actions/trace rune\">Начертить руну</a> с наносящим урон воззванием на своём щите, даже если она обычно не может быть нанесена на щит. Начерченная руна не оказывает своего обычного эффекта, вместо этого впитываясь в ваш щит. Если вы <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5212\" href=\"https://pf2.ru/feats/shield block\">Блокируете щитом</a> <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> в ближнем бою, вы можете Воззвать к руне ответным действием, взрывая руну и применяя свой эффект воззвания к атакующему существу.",
+  "prereqText": "Укрепляющий удар",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/9177\" href=\"https://pf2.ru/feats/fortifying knock\">Укрепляющий удар</a>",
   "fields": {},
   "traits": [
    {
     "slug": "invocation",
-    "name": "Invocation"
+    "name": "Воззвание"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9189",
-  "source": "Impossible Magic pg. 49",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/runic%20reprisal",
+  "source": "Невозможная магия"
  },
  "feat-9190": {
-  "name": "Tracing Trance",
-  "html": "<p>Your hands flow unbidden, tracing runes as if by purest instinct. You become <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=89\">quickened</a> until the end of your turn and can use the extra action only to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4264\">Trace a Rune</a> (including to supply 1 action if using the 2-action version of Trace Rune). Focused on the act of creation, you can’t use invocation actions this turn.</p>",
+  "name": "Начертательный транс",
+  "html": "Ваши руки движутся сами собой, начертывая руны словно по чистейшему инстинкту. Вы становитесь <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/89\" href=\"https://pf2.ru/conditions/quickened\">ускоренным</a> до конца своего хода и можете использовать дополнительное действие только для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4264\" href=\"https://pf2.ru/actions/trace rune\">Начертания руны</a> (включая предоставление 1 действия при использовании версии Начертания руны за 2 действия). Сосредоточившись на акте творения, вы не можете использовать действия воззвания в этот ход.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Frequency": "Your turn begins."
+   "Частота": "начинается ваш ход"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9190",
-  "source": "Impossible Magic pg. 50",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/tracing%20trance",
+  "source": "Невозможная магия"
  },
  "feat-9191": {
-  "name": "Vital Compound Invocation",
-  "html": "<p>You can invoke runes from traditions that manipulate vital energy to restore flesh. You <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4265\">Invoke two Runes</a>—one must be a <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=2\">divine</a> rune, and one must be a <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=4\">primal</a> rune. In addition to the runes’ normal effects, one creature that’s within 30 feet of both invoked runes regains Hit Points equal to 5 + double your level.</p>",
+  "name": "Составное жизненное воззвание",
+  "html": "Вы можете воззывать к рунам традиций, управляющих жизненной энергией, чтобы восстановить плоть. Вы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4265\" href=\"https://pf2.ru/actions/invoke rune\">Воззываете к руне</a> — одна должна быть сакральной руной, а одна — первобытной. В дополнение к обычным эффектам рун одно существо в пределах 30 футов от обеих вызванных рун восстанавливает ПЗ, равные 5 + ваш удвоенный уровень.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "healing",
-    "name": "Healing"
-   },
-   {
     "slug": "invocation",
-    "name": "Invocation"
+    "name": "Воззвание"
    },
    {
     "slug": "vitality",
-    "name": "Vitality"
+    "name": "Жизнь"
+   },
+   {
+    "slug": "healing",
+    "name": "Исцеление"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9191",
-  "source": "Impossible Magic pg. 50",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/vital%20compound%20invocation",
+  "source": "Невозможная магия"
  },
  "feat-9192": {
-  "name": "Words, Fly Free",
-  "html": "<p>Just because your runes are tattooed on your very body doesn’t mean they need to remain there. You fling your hand out, the rune from your Runic Tattoo flowing down it and flying through the air in a crescent. You <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4264\">Trace the Rune</a> onto all targets within a 15-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2386\">cone</a> that match the rune’s usage requirement. The rune then returns to you, faded.</p>",
-  "prereqText": "Runic Tattoo",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=9180\">Runic Tattoo</a>",
+  "name": "Слова, летите свободно",
+  "html": "То, что ваши руны вытатуированы прямо на вашем теле, не значит, что они должны там оставаться. Вы выбрасываете руку вперёд, руна с вашей рунической татуировки стекает по ней и летит по воздуху полумесяцем. Вы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4264\" href=\"https://pf2.ru/actions/trace rune\">Начертываете руну</a> на все цели в пределах 15-футового <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2386\" href=\"https://pf2.ru/rules/cone?rule=2386\">конуса</a>, соответствующие требованию использования руны. Затем руна возвращается к вам угасшей.",
+  "prereqText": "Руническая татуировка",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/9180\" href=\"https://pf2.ru/feats/runic tattoo\">Руническая татуировка</a>",
   "fields": {
-   "Requirements": "Your Runic Tattoo is not faded."
+   "Требования": "ваша руническая татуировка не угасла"
   },
   "traits": [
    {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Манипуляция"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9192",
-  "source": "Impossible Magic pg. 50",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/words,%20fly%20free",
+  "source": "Невозможная магия"
  },
  "feat-9193": {
-  "name": "Drawn in Vital Ink",
-  "html": "<p>After striking the target, you run a brush or finger along your weapon to collect a bit of its blood. For the next minute, you can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4264\">Trace a Rune</a> targeting the creature you drew blood from at a range of 60 feet (even if you’re Tracing a Rune as a single action). Using Drawn in Vital Ink against a different creature requires you to wipe off the blood already on your weapon, ending the effect for the previous creature.</p>",
+  "name": "Начертание жизненными чернилами",
+  "html": "После удара по цели вы проводите кистью или пальцем по своему оружию, чтобы собрать немного её крови. В течение следующей минуты вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4264\" href=\"https://pf2.ru/actions/trace rune\">Начертить руну</a>, нацеливаясь на существо, у которого взяли кровь, на расстоянии 60 футов (даже если вы начертываете руну одиночным действием). Использование «Начертанного кровью» против другого существа требует стереть кровь, уже находящуюся на вашем оружии, что оканчивает эффект для предыдущего существа.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "During your last action, you succeeded at a melee <a href=\"https://2e.aonprd.com/Actions.aspx?ID=1167\">Strike</a> that dealt physical damage to a creature that can <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=86\">bleed</a>."
+   "Требования": "последним вашим действием был успешный <span class=\"rhombus-wrap\">"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9193",
-  "source": "Impossible Magic pg. 50",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/drawn%20in%20vital%20ink",
+  "source": "Невозможная магия"
  },
  "feat-9194": {
-  "name": "Edifying Trace",
-  "html": "<p>When you apply a rune to a foe, it reveals something about them to you. <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4264\">Trace a Rune</a> onto an adjacent enemy and then attempt a skill check to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2367\">Recall Knowledge</a> about that target. If you succeed, you leverage this knowledge when you invoke any of your runes on that target; that target takes a –1 status penalty to saving throws against your invocations for 1 minute. If you use Edifying Trace on another enemy, the effect ends for the previous enemy.</p>",
+  "name": "Назидательный след",
+  "html": "Когда вы наносите руну на врага, она раскрывает вам нечто о нём. <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4264\" href=\"https://pf2.ru/actions/trace rune\">Начертите руну</a> на враге рядом с вами и затем совершите проверку навыка, чтобы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2367\" href=\"https://pf2.ru/actions/recall knowledge\">Вспомнить информацию</a> об этой цели. Если вы преуспеваете, вы используете это знание, когда Воззываете к любой из своих рун на этой цели; эта цель получает штраф состояния –1 к испытаниям против ваших Воззваний на 1 минуту. Если вы используете «Назидательное начертание» на другом враге, эффект заканчивается для предыдущего врага.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9194",
-  "source": "Impossible Magic pg. 50",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/edifying%20trace",
+  "source": "Невозможная магия"
  },
  "feat-9195": {
-  "name": "Elemental Revision",
-  "html": "<p>You can scratch out and rewrite part of an elemental rune to temporarily change the type of power it channels. You touch an adjacent <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2834\"><i>corrosive</i></a>, <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2838\"><i>flaming</i></a>, <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2839\"><i>frost</i></a>, <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2847\"><i>shock</i></a>, or <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2850\"><i>thundering</i></a> rune on an unattended item or one held or worn by a willing creature, and you change it to any other rune from that list. You can also revise the greater version of any of the above runes into the greater version of any other rune on the list (for instance, <i>greater corrosive</i> into <i>greater frost</i>). The revision lasts for 1 minute before the rune’s original magic reasserts itself.</p>",
+  "name": "Стихийное изменение",
+  "html": "Вы можете выцарапать и переписать часть элементальной руны, чтобы временно изменить тип силы, который она проводит. Вы касаетесь <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2834\" href=\"https://pf2.ru/equipment/corrosive\">кислотной</a>, <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2838\" href=\"https://pf2.ru/equipment/flaming\">огненной</a>, <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2839\" href=\"https://pf2.ru/equipment/frost\">ледяной</a>, <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2847\" href=\"https://pf2.ru/equipment/shock\">грозовой</a> или <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2850\" href=\"https://pf2.ru/equipment/thundering\">громовой</a> руны на никем не удерживаемом предмете или на предмете, который держит или носит согласное существо, и меняете её на любую другую руну из этого списка. Вы также можете переделать улучшенную версию любой из вышеперечисленных рун в улучшенную версию любой другой руны из списка (например, <i>улучшенный кислотный</i> в <i>улучшенный ледяной</i>). Изменение длится 1 минуту, прежде чем исходная магия руны восстановится.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9195",
-  "source": "Impossible Magic pg. 51",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/elemental%20revision",
+  "source": "Невозможная магия"
  },
  "feat-9196": {
-  "name": "Swiping Trace",
-  "html": "<p>You prepare a rune on the end of your weapon so that it transfers to your enemies. Make a melee <a href=\"https://2e.aonprd.com/Actions.aspx?ID=1167\">Strike</a> and compare the attack roll to the AC of up to two enemies within your melee reach. Roll damage only once and apply it to each creature you hit. You can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4264\">Trace a Rune</a> on each creature you hit and deal damage to, but they must be the same rune. A Swiping Trace counts as two attacks for your multiple attack penalty.</p><p>If you’re using a weapon with the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=708\">sweep</a> trait, its bonus applies to your Swiping Trace attack.</p>",
+  "name": "Размашистое начертание",
+  "html": "Вы подготавливаете руну на кончике своего оружия, чтобы она перенеслась на ваших врагов. Совершите <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> в ближнем бою и сравните результат проверки атаки с КБ не более двух врагов в пределах вашей зоны досягаемости. Совершите обычный бросок урона только один раз и примените его к каждому существу, по которому попали. Вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4264\" href=\"https://pf2.ru/actions/trace rune\">Начертить руну</a> на каждом существе, по которому попали и нанесли урон, но это должна быть одна и та же руна. «Размашистое начертание» считается двумя атаками для вашего штрафа за последовательные атаки.<br>\nЕсли вы используете оружие с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/708\" href=\"https://pf2.ru/traits/sweep\">размашистое</a>, его бонус применяется к атаке «Размашистого начертания».",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9196",
-  "source": "Impossible Magic pg. 51",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/swiping%20trace",
+  "source": "Невозможная магия"
  },
  "feat-9197": {
-  "name": "Chain of Words",
-  "html": "<p>You see the thin lines of magic between your creations, and you can exploit that connection with a small shift of power from one rune to another. You <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4265\">Invoke two Runes</a> within 60 feet. In addition to the runes’ normal effects, a chain of glowing script flows between them, dealing 5d6 force damage to all creatures in a straight <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2388\">line</a> between them with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2297\">basic</a> Reflex saving throw; creatures bearing the invoked runes are not in the area of this line. A creature who critically fails its save is also <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=81\">immobilized</a> for 1 round or until it <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2296\">Escapes</a>, as the runes seal its movements. The DC to Escape is your class DC.</p><p>At 12th level, and every 2 levels thereafter, the damage increases by 1d6.</p>",
+  "name": "Цепь из слов",
+  "html": "Вы видите тонкие линии магии между своими творениями и можете использовать эту связь небольшим перетоком силы от одной руны к другой. Вы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4265\" href=\"https://pf2.ru/actions/invoke rune\">Воззываете к руне</a> в пределах 60 футов. В дополнение к обычным эффектам рун между ними течёт цепь светящихся письмён, наносящая 5d6 урона силой всем существам по прямой <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2388\" href=\"https://pf2.ru/rules/line?rule=2388\">линии</a> между ними с <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2297\" href=\"https://pf2.ru/rules/basic saving throws?rule=2297\">обычным испытанием</a> Реакции; существа, несущие вызванные руны, не находятся в области этой линии. Существо, критически провалившее испытание, также получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/81\" href=\"https://pf2.ru/conditions/immobilized\">неподвижность</a> на 1 раунд или до <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2296\" href=\"https://pf2.ru/actions/escape\">Освобождения</a>, так как руны сковывают его движения. СЛ для Освобождения — ваша классовая СЛ.<br>\nНа 12 уровне и каждые 2 уровня после этого урон увеличивается на 1d6.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Frequency": "once per 10 minutes"
+   "Частота": "1 в 10 минут"
   },
   "traits": [
    {
-    "slug": "force",
-    "name": "Force"
+    "slug": "invocation",
+    "name": "Воззвание"
    },
    {
-    "slug": "invocation",
-    "name": "Invocation"
+    "slug": "force",
+    "name": "Сила"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9197",
-  "source": "Impossible Magic pg. 51",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/chain%20of%20words",
+  "source": "Невозможная магия"
  },
  "feat-9198": {
-  "name": "Clashing Compound Invocation",
-  "html": "<p>As you invoke runes from disparate traditions of magic, their diametrically opposed effects repel each other in a destructive backlash. You <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4265\">Invoke two Runes</a>, which must be from opposed traditions of magic; either 1 <a href=\"https://2e.aonprd.com/Traits.aspx?ID=534\">arcane</a> and 1 <a href=\"https://2e.aonprd.com/Traits.aspx?ID=579\">divine</a> rune, or 1 <a href=\"https://2e.aonprd.com/Traits.aspx?ID=662\">occult</a> and 1 <a href=\"https://2e.aonprd.com/Traits.aspx?ID=676\">primal</a> rune. In addition to the runes’ normal effects, one creature within 30 feet of both invoked runes must also attempt a Fortitude saving throw as destructive magical harmonics clash.</p><p><b>Success</b> The target is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=91\">sickened</a> 1, but if it spends a single action attempting to recover, it automatically succeeds.</p><p><b>Failure</b> The target is sickened 1.</p><p><b>Critical Failure</b> The target is sickened 2.</p>",
+  "name": "Составное воззвание столкновения",
+  "html": "Когда вы воззываете к рунам из несовместимых традиций магии, их диаметрально противоположные эффекты отталкивают друг друга в разрушительной отдаче. Вы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4265\" href=\"https://pf2.ru/actions/invoke rune\">Воззываете к руне</a>, которая должна принадлежать к противоположным традициям магии: либо 1 <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/534\" href=\"https://pf2.ru/traits/arcane\">мистической</a> и 1 <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/579\" href=\"https://pf2.ru/traits/divine\">сакральной</a>, либо 1 <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/662\" href=\"https://pf2.ru/traits/occult\">оккультной</a> и 1 <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/676\" href=\"https://pf2.ru/traits/primal\">первобытной</a>. В дополнение к обычным эффектам рун одно существо в пределах 30 футов от обеих вызванных рун также должно пройти испытание Стойкости, так как сталкиваются разрушительные магические гармоники.<br>\n<b>Успех:</b> цель получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/91\" href=\"https://pf2.ru/conditions/sickened\">тошноту</a> 1, но если она тратит одно действие на попытку восстановиться, то автоматически преуспевает.<br>\n<b>Провал:</b> цель получает тошноту 1.<br>\n<b>Критический провал:</b> цель получает тошноту 2.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "invocation",
-    "name": "Invocation"
+    "name": "Воззвание"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9198",
-  "source": "Impossible Magic pg. 51",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/clashing%20compound%20invocation",
+  "source": "Невозможная магия"
  },
  "feat-9199": {
-  "name": "Overloaded Ammunition",
-  "html": "<p>You can tenuously bind power into arrows or sling stones to transform them into explosive missiles. During your daily preparations, you can lay power-containing runes upon two pieces of mundane ammunition to transform them into <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2923\"><i>explosive ammunition</i></a>. The DC of the explosive ammunition is equal to your class DC. The binding on the powder is unstable, and the ammunition burns itself to ash by your next daily preparations if not used. This ammunition has no value if sold.</p><p>At 14th level, you create <i>greater explosive ammunition</i> instead.</p>",
+  "name": "Перегруженный боеприпас",
+  "html": "Вы можете наскоро вплетать силу в стрелы или камни для пращи, превращая их во взрывные снаряды. Во время ваших ежедневных приготовлений вы можете нанести содержащие силу руны на два куска немагических боеприпасов, чтобы превратить их во <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2923\" href=\"https://pf2.ru/equipment/explosive ammunition\">взрывной боеприпас</a>. СЛ взрывного боеприпаса равна вашей классовой СЛ. Вплетение нестабильно, и боеприпас сгорает в пепел к вашим следующим ежедневным приготовлениям, если не был использован. Этот боеприпас не имеет ценности при продаже.<br>\nНа 14 уровне вы вместо этого создаёте <i>улучшенный взрывной боеприпас</i>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9199",
-  "source": "Impossible Magic pg. 51",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/overloaded%20ammunition",
+  "source": "Невозможная магия"
  },
  "feat-9200": {
-  "name": "Prodigal Rune-Singer",
-  "html": "<p>You have mastered the art of singing your runes. You can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4264\">Trace a Rune</a> with song once per round instead of once per 10 minutes.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=9218\">Generational Rune-Singer</a></p>",
-  "prereqText": "Rune-Singer; Expert in Performance",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=9173\">Rune-Singer</a>; Expert in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=45\">Performance</a>",
+  "name": "Исключительный рунный певец",
+  "html": "Вы овладели искусством пропевания своих рун. Вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4264\" href=\"https://pf2.ru/actions/trace rune\">Начертывать руну</a> песней 1 в раунд вместо 1 в 10 минут.",
+  "prereqText": "Рунный певец; Экспертное Исполнение",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/9173\" href=\"https://pf2.ru/feats/rune-singer\">Рунный певец</a>; Экспертное Исполнение",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9200",
-  "source": "Impossible Magic pg. 51",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/prodigal%20rune-singer",
+  "source": "Невозможная магия"
  },
  "feat-9201": {
-  "name": "Runic Correspondence",
-  "html": "<p>You can write a message that travels long distances at the speed of thought. Once per day, you can take 1 minute to write a message of 25 words or fewer anywhere that can, at least momentarily, hold writing (such as on a piece of parchment, drawn in the sand, or lightly scratched onto soft metal). When you are finished, mentally picture one creature you know well. If the target creature is on the same plane as you, your message appears in their line of sight on any surface that can hold writing. It can be seen by only the target, and the target can read the message even if you don’t share a language. The message disappears once the target reads it, but the creature can respond by spending 1 minute to write their own message of 25 words or fewer in the same way. You instantly receive that message when it is finished, and you can read it even if you don’t share a language.</p><p>If you spend 10 minutes writing your message instead, you can include a rune from your runic repertoire. If the target is willing, after reading your message, you Trace the Rune on the target to last for up to 10 minutes. When you receive the creature’s reply, you can Invoke that Rune as a free action.</p>",
-  "prereqText": "Master in Arcana, Master in Nature, Master in Occultism, or Master in Religion",
-  "prereqHtml": "Master in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=35\">Arcana</a>, Master in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=43\">Nature</a>, Master in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=44\">Occultism</a>, or Master in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=46\">Religion</a>",
+  "name": "Руническая переписка",
+  "html": "Вы можете написать сообщение, которое преодолеет любое расстояние со скоростью мысли. Раз в день вы можете потратить 1 минуту на то, чтобы написать сообщение из 25 слов или меньше на любой поверхности, на которой можно писать (например, на куске пергамента, на песке или на мягком металле, слегка царапая его). Когда закончите, мысленно представьте себе существо, которое хорошо знаете. Если это существо находится на том же плане, что и вы, ваше сообщение появится в поле его зрения на любой поверхности, пригодной для письма. Его увидит только адресат; он сможет прочитать сообщение, даже если вы говорите на разных языках. Сообщение исчезнет, как только адресат его прочитает, но существо может ответить, потратив 1 минуту на то, чтобы таким же образом написать собственное сообщение из 25 слов или меньше. Вы мгновенно получите этот ответ, как только он будет готов, и сможете прочитать его, даже если вы говорите на разных языках.<br>\nЕсли вместо этого вы потратите 10 минут на написание сообщения, то сможете добавить руну из своего рунического репертуара. Если адресат не против, то после прочтения вашего сообщения вы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4264\" href=\"https://pf2.ru/actions/trace rune\">Начертываете руну</a> на адресате, и она действует до 10 минут. Когда вы получите ответ от существа, вы сможете Воззвать к этой руне в качестве свободного действия.",
+  "prereqText": "Мастерский Мистицизм, мастерская Природа; мастерский Оккультизм; мастерская Религия;",
+  "prereqHtml": "Мастерский Мистицизм, мастерская Природа; мастерский Оккультизм; мастерская Религия;",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9201",
-  "source": "Impossible Magic pg. 51",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/runic%20correspondence",
+  "source": "Невозможная магия"
  },
  "feat-9202": {
-  "name": "Astral Compound Invocation",
-  "html": "<p>Invoking runes from two schools of magic that both manipulate the intangible realm of thought results in waves of mental interference that stagger your foes. You <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4265\">Invoke two Runes</a>; one must be an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=534\">arcane</a> rune, and one must be an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=662\">occult</a> rune. In addition to the runes’ normal effects, one creature within 30 feet of both invoked runes must attempt a Will saving throw.</p><p><b>Critical Success</b> The target is unaffected by the compound invocation.</p><p><b>Success</b> The target is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=94\">stupefied</a> 1 until the end of your next turn.</p><p><b>Failure</b> The target is stupefied 2 until the end of your next turn.</p><p><b>Critical Failure</b> The target is stupefied 3 until the end of your next turn.</p>",
+  "name": "Астральное составное воззвание",
+  "html": "Воззвание к рунам из двух школ магии, которые обе управляют нематериальным царством мысли, приводит к волнам ментальных помех, что ошеломляют ваших врагов. Вы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4265\" href=\"https://pf2.ru/actions/invoke rune\">Воззываете к руне</a>; одна должна быть <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/534\" href=\"https://pf2.ru/traits/arcane\">мистической</a>, а одна — <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/662\" href=\"https://pf2.ru/traits/occult\">оккультной</a>. В дополнение к обычным эффектам рун одно существо в пределах 30 футов от обеих вызванных рун должно пройти испытание Воли.<br>\n<b>Критический успех:</b> цель избегает эффекта составного воззвания.<br>\n<b>Успех:</b> цель получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/94\" href=\"https://pf2.ru/conditions/stupefied\">ошеломление</a> 1 до конца вашего следующего хода.<br>\n<b>Провал:</b> цель получает ошеломление 2 до конца вашего следующего хода.<br>\n<b>Критический провал:</b> цель получает ошеломление 3 до конца вашего следующего хода.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "invocation",
-    "name": "Invocation"
+    "name": "Воззвание"
    },
    {
     "slug": "mental",
-    "name": "Mental"
+    "name": "Ментальный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9202",
-  "source": "Impossible Magic pg. 52",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/astral%20compound%20invocation",
+  "source": "Невозможная магия"
  },
  "feat-9203": {
-  "name": "Distant Invocation",
-  "html": "<p>Your connection to your runes stretches over even greater distances. You add 30 feet to the range of any of your invocation abilities (typically increasing the range from 30 to 60 feet).</p>",
+  "name": "Дистанционное воззвание",
+  "html": "Ваша связь с рунами простирается на ещё большие расстояния. Вы добавляете 30 футов к дистанции любых ваших способностей воззвания (обычно увеличивая дистанцию с 30 до 60 футов).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9203",
-  "source": "Impossible Magic pg. 52",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/distant%20invocation",
+  "source": "Невозможная магия"
  },
  "feat-9204": {
-  "name": "Expanded Glossary",
-  "html": "<p>You have memorized more runes than many in your craft. Add <a href=\"https://2e.aonprd.com/RunesmithRunes.aspx\">two runes</a> of 9th level or lower to your runic repertoire.</p>",
+  "name": "Расширенный глоссарий",
+  "html": "Вы запомнили больше рун, чем многие в вашем ремесле. Добавьте <a class=\"item-link\" href=\"https://pf2.ru/classes/runesmith?tab=runes\">две руны</a> 9 уровня или ниже в свой рунический репертуар.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9204",
-  "source": "Impossible Magic pg. 52",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/expanded%20glossary",
+  "source": "Невозможная магия"
  },
  "feat-9205": {
-  "name": "Orbiting Runestone",
-  "html": "<p>You create a runestone that floats around you, and you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4264\">Trace a Rune</a> with a damaging invocation on it even if the rune could not normally be applied to an object. The runestone has 10 Hit Points. Each time a creature successfully <a href=\"https://2e.aonprd.com/Actions.aspx?ID=1167\">Strikes</a> you, attempt a DC 11 <a href=\"https://2e.aonprd.com/Rules.aspx?ID=333\">flat check</a>. On a success, the runestone blocks the attack, so the attack first damages the runestone and then applies any remaining damage to you. If this damage reduces the runestone to 0 Hit Points, it explodes outward toward the attacker. If the attacker is within 15 feet, the rune etched upon the runestone invokes automatically, applying its invocation effect to the attacker. The attacker is the only one affected by the invocation, even if the rune could normally affect multiple creatures.</p><p>The runestone’s magic is capable of maintaining the traced rune for up to 1 minute as it floats around you, at which point the rune fades and the runestone shatters. You can maintain only a single orbiting rune at any given time. If you try to create a second, the first one shatters.</p>",
+  "name": "Парящий рунный камень",
+  "html": "Вы создаёте парящий вокруг вас рунный камень и <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4264\" href=\"https://pf2.ru/actions/trace rune\">Начертываете на нём руну</a> с разрушительным Воззванием, даже если обычно эту руну нельзя применить к объекту. Рунный камень имеет 10 ПЗ. Каждый раз, когда существо наносит по вам <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a>, вы совершаете чистую проверку со СЛ 11. В случае успеха рунный камень блокирует атаку: она сначала наносит урон рунному камню, а затем распределяет оставшийся урон между вами. Если урон снижает количество ПЗ рунного камня до 0, он взрывается, и осколки разлетаются в сторону атакующего. Если атакующий находится в пределах 15 футов, начертанная на камне руна срабатывает автоматически, и её эффект применяется к атакующему. Воззвание действует только на атакующего, даже если обычно руна может воздействовать на нескольких существ.<br>\nМагия рунного камня позволяет удерживать начертанную руну до 1 минуты, пока она парит вокруг вас. Затем руна исчезает, а рунный камень разрушается. Вы можете удерживать только одну парящую руну. Если вы попытаетесь создать вторую, первая разрушится.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
+   {
+    "slug": "earth",
+    "name": "Земля"
+   },
    {
     "slug": "concentrate",
-    "name": "Concentrate"
-   },
-   {
-    "slug": "earth",
-    "name": "Earth"
+    "name": "Концентрация"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9205",
-  "source": "Impossible Magic pg. 52",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/orbiting%20runestone",
+  "source": "Невозможная магия"
  },
  "feat-9206": {
-  "name": "Dance of Bloody Ink",
-  "html": "<p>As you lash out, your weapon is your brush, wounds forming words of power in your target’s flesh. You <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4265\">Invoke a Rune</a> on a melee weapon you are wielding and <a href=\"https://2e.aonprd.com/Actions.aspx?ID=1167\">Strike</a>. Then, you can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2304\">Step</a> and Strike again with the same weapon. If the second Strike hits, you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4264\">Trace a Rune</a> onto the target of the Strike. Both attacks count toward your multiple attack penalty, but you do not increase your penalty until you have made all your attacks.</p>",
+  "name": "Танец кровавых чернил",
+  "html": "Нанося удары, вы используете оружие как кисть, а раны формируют слова силы на плоти вашей цели. Вы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4265\" href=\"https://pf2.ru/actions/invoke rune\">Воззываете к руне</a> на оружии ближнего боя, которое используете, и совершаете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a>. Затем вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2304\" href=\"https://pf2.ru/actions/step\">Шагнуть</a> и снова совершить Удар тем же оружием. Если второй Удар попадает, вы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4264\" href=\"https://pf2.ru/actions/trace rune\">Начертываете руну</a> на цели Удара. Обе атаки учитываются при расчёте вашего штрафа за последовательные атаки, но вы не увеличиваете штраф, пока не совершите все свои атаки.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You’re wielding a melee weapon that bears a rune."
+   "Требования": "вы используете оружие ближнего боя, несущее руну"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9206",
-  "source": "Impossible Magic pg. 52",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/dance%20of%20bloody%20ink",
+  "source": "Невозможная магия"
  },
  "feat-9207": {
-  "name": "Define the Canvas",
-  "html": "<p>You produce rune-inscribed stones, which whirl in the air before darting away to form a perimeter for a runic canvas. The canvas is a 20-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2385\">burst</a> on the ground centered on a corner in your space. As long as you’re in or adjacent to the canvas, you can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4264\">Trace a Rune</a> directly into the ground, which causes the rune to expand across the entire space, tracing it onto any number of eligible targets within the area. The canvas lasts for 1 minute.</p>",
+  "name": "Очертить холст",
+  "html": "Вы создаёте камни с рунами, которые кружатся в воздухе, а затем разлетаются в стороны, образуя периметр для рунического холста. Холст представляет собой 20-футовый <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2385\" href=\"https://pf2.ru/rules/burst?rule=2385\">взрыв</a> на земле, расположенный в углу вашего пространства. Пока вы находитесь на холсте или рядом с ним, вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4264\" href=\"https://pf2.ru/actions/trace rune\">Начертать руну</a> прямо на земле, и тогда она распространится по всему пространству, воздействуя на любое количество выбранных целей в этой области. Холст действует в течение 1 минуты.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Frequency": "once per 10 minutes"
+   "Частота": "1 в 10 минут"
   },
   "traits": [
    {
     "slug": "earth",
-    "name": "Earth"
+    "name": "Земля"
    },
    {
     "slug": "magical",
-    "name": "Magical"
+    "name": "Магический"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9207",
-  "source": "Impossible Magic pg. 52",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/define%20the%20canvas",
+  "source": "Невозможная магия"
  },
  "feat-9208": {
-  "name": "Henge Gate",
-  "html": "<p>You hold a rune in your heart and strike the earth, causing two standing stones to rise nearby, your chosen rune carved upon their surfaces and blazing in the air above them. The stones each appear in an unoccupied 5-foot space within 30 feet of you and within 15 feet of each other. When you raise the henge gate, choose one rune that can be drawn on a creature to carve into the stones. If you or an ally makes a successful ranged <a href=\"https://2e.aonprd.com/Actions.aspx?ID=1167\">Strike</a> using physical ammunition and that attack passes through the henge gate, the ammunition gains that rune in flight and automatically traces it on the target. The henge gate lasts for 1 minute.</p>",
+  "name": "Врата хенджа",
+  "html": "Вы держите в сердце руну и ударяете по земле, отчего рядом с вами поднимаются два менгира. На их поверхности вырезана выбранная вами руна, которая сияет в воздухе над ними. Каждый из менгиров появляется на незанятом пространстве размером 5 футов, в 30 футах от вас и в 15 футах друг от друга. Когда вы возводите \"Врата хенджа\", выберите одну руну, которую можно нанести на существо, и вырежьте её на менгирах. Если вы или ваш союзник совершаете успешный дистанционный <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a>, используя физические боеприпасы, и этот удар проходит через \"Врата хенджа\", руна наносится на боеприпас прямо в полёте и автоматически накладывается на цель. \"Врата хенджа\" действуют 1 минуту.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Frequency": "once per 10 minutes"
+   "Частота": "1 в 10 минут"
   },
   "traits": [
    {
     "slug": "earth",
-    "name": "Earth"
+    "name": "Земля"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9208",
-  "source": "Impossible Magic pg. 52",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/henge%20gate",
+  "source": "Невозможная магия"
  },
  "feat-9209": {
-  "name": "Unerring Runic Attraction",
-  "html": "<p>Your runes act as beacons for your arrows and bolts. Make a ranged <a href=\"https://2e.aonprd.com/Actions.aspx?ID=1167\">Strike</a> against a foe you’re aware of that’s currently bearing a rune and within your first <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2195\">range increment</a>. The ammunition homes in on your target, even going around corners. Your Strike doesn’t require <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2383\">line of sight</a>, ignores the target’s <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=62\">concealed</a> condition, and ignores all circumstance bonuses to AC granted from <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2372\">cover</a> and <a href=\"https://2e.aonprd.com/Rules.aspx?ID=3174\">shields</a>.</p>",
+  "name": "Безошибочное руническое притяжение",
+  "html": "Ваши руны служат маяками для стрел и арбалетных болтов. Совершите дистанционный <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> по противнику, на котором есть руна и который находится в пределах первого шага <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2195\" href=\"https://pf2.ru/rules/range?rule=2195\">дистанции</a> вашего оружия. Боеприпасы летят прямо в цель, огибая препятствия. Для нанесения удара вам не требуется <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2383\" href=\"https://pf2.ru/rules/line of sight?rule=2383\">линия видимости</a>; игнорируется состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/62\" href=\"https://pf2.ru/conditions/concealed\">плохая видимость</a>, а также любые ситуативные бонусы к КБ от <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2372\" href=\"https://pf2.ru/rules/cover?rule=2372\">укрытия</a> и <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/3174\" href=\"https://pf2.ru/rules/shields?rule=3174\">щита</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "magical",
-    "name": "Magical"
+    "name": "Магический"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9209",
-  "source": "Impossible Magic pg. 52",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/unerring%20runic%20attraction",
+  "source": "Невозможная магия"
  },
  "feat-9210": {
-  "name": "By Your Name",
-  "html": "<p>In a moment of inspiration, you understand the target perfectly, allowing you to craft a rune that draws effects to the target by their very name. Attempt a <a href=\"https://2e.aonprd.com/Skills.aspx?ID=37\">Crafting</a> check against a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2629\">standard DC</a> of the target creature’s level. Regardless of the outcome, you can’t attempt to use By Your Name against the target again for 24 hours.</p><p><b>Critical Success</b> You understand the target’s runic name and temporarily learn how to write their name as a special diacritic rune. This diacritic rune magnifies the effects of the base rune when targeting the named creature. When the rune is invoked, the target takes a –2 circumstance penalty to their saving throw against the effects of the base rune, and if the base rune deals damage, it gains a status bonus to its damage equal to half your level. The inspiration used to understand this diacritic rune fades quickly, and you forget how to use the diacritic rune after 1 minute.</p><p><b>Success</b> As critical success, but the rune doesn’t grant a bonus to damage.</p>",
+  "name": "Во имя твоё",
+  "html": "В момент вдохновения вы понимаете цель в совершенстве, что позволяет вам создать руну, привлекающую эффекты к цели по самому её имени. Совершите проверку Ремесла против <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2629\" href=\"https://pf2.ru/rules/level-based dcs?rule=2629\">СЛ в зависимости от уровня</a> существа цели. Независимо от результата, вы не можете снова попытаться использовать «Во имя твоё» против этой цели в течение 24 часов.<br>\n<b>Критический успех:</b> вы понимаете руническое имя цели и временно узнаёте, как записать её имя как особую диакритическую руну. Эта диакритическая руна усиливает эффекты основной руны при нацеливании на названное существо. Когда руна взывается, цель получает ситуативный штраф –2 к своему испытанию против эффектов основной руны, а если основная руна наносит урон, она получает бонус состояния к урону, равный половине вашего уровня. Вдохновение, использованное для понимания этой диакритической руны, быстро угасает, и вы забываете, как использовать диакритическую руну, через 1 минуту.<br>\n<b>Успех:</b> аналогично критическому успеху, но руна не даёт бонус к урону.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You must know the target’s name.",
-   "Frequency": "once per hour"
+   "Частота": "1 в час",
+   "Требования": "вы должны знать имя цели"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9210",
-  "source": "Impossible Magic pg. 52",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/by%20your%20name",
+  "source": "Невозможная магия"
  },
  "feat-9211": {
-  "name": "Maze of Runes",
-  "html": "<p>You can trap a foe in a twisting, extradimensional labyrinth of ever-shifting runes. You can cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1644\"><i>quandary</i></a> once per day as an <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2232\">innate spell</a>. The rank of this spell is equal to half your level rounded up, and the tradition can be any tradition for which you are at least legendary in the related skill. Instead of the usual skill checks to solve the puzzle, the target of your <i>quandary</i> can attempt a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2040\">Perception</a> check, a <a href=\"https://2e.aonprd.com/Skills.aspx?ID=47\">Society</a> check to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2363\">Decipher Writing</a>, or a check in the skill related to the tradition of the spell. When you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2317\">Sustain</a> this spell, you can also <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4264\">Trace a Rune</a> or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4265\">Invoke one Rune</a> on the target creature as if it were adjacent to you.</p>",
-  "prereqText": "Legendary in Arcana, Legendary in Nature, Legendary in Occultism, or Legendary in Religion",
-  "prereqHtml": "Legendary in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=35\">Arcana</a>, Legendary in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=43\">Nature</a>, Legendary in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=44\">Occultism</a>, or Legendary in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=46\">Religion</a>",
+  "name": "Лабиринт рун",
+  "html": "Вы можете заключить врага в извилистый межпространственный лабиринт из вечно меняющихся рун. Вы можете Сотворять <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1644\" href=\"https://pf2.ru/spells/quandary\">головоломку</a> раз в день как <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2232\" href=\"https://pf2.ru/rules/innate spells?rule=2232\">врождённое заклинание</a>. Круг этого заклинания равен половине вашего уровня с округлением вверх, а традиция может быть любой, в связанном навыке которой вы как минимум легендарны. Вместо обычных проверок навыков для решения головоломки цель вашей <i>головоломки</i> может совершить проверку <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2040\" href=\"https://pf2.ru/rules/perception?rule=2040\">Внимания</a>, проверку Общества для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2363\" href=\"https://pf2.ru/actions/decipher writing\">Расшифровки</a> или проверку навыка, связанного с традицией заклинания. Когда вы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддерживаете</a> это заклинание, вы также можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4264\" href=\"https://pf2.ru/actions/trace rune\">Начертить руну</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4265\" href=\"https://pf2.ru/actions/invoke rune\">Воззвать к руне</a> на существе-цели, как если бы оно находилось рядом с вами.",
+  "prereqText": "Легендарный Мистицизм; Легендарная Природа; Легендарный Оккультизм; Легендарная Религия",
+  "prereqHtml": "Легендарный Мистицизм; Легендарная Природа; Легендарный Оккультизм; Легендарная Религия",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9211",
-  "source": "Impossible Magic pg. 53",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/maze%20of%20runes",
+  "source": "Невозможная магия"
  },
  "feat-9212": {
-  "name": "Return Unto Runes",
-  "html": "<p>You attempt to deconstruct an incoming spell into its individual magical components, storing them temporarily as a rune. You gain a +4 circumstance bonus to AC against the triggering attack. If the attack misses, the spell becomes sealed in a rune, which floats around you. Until the end of your next turn, you can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4264\">Trace this Rune</a> onto a creature as normal. This rune doesn’t have an effect until it’s invoked.</p><p>When the rune is invoked, the rune-bearer is affected by the spell or magical attack captured in the rune. Make a check, using your class DC – 10 as the modifier against the rune‑bearer’s AC to determine the effects.</p>",
+  "name": "Вернуться к рунам",
+  "html": "Вы пытаетесь разобрать входящее заклинание на отдельные магические компоненты и временно сохранить их в виде руны. Вы получаете ситуативный бонус +4 к КБ против этой спровоцированной атаки. Если атака не достигает цели, заклинание запечатывается в руне, которая парит вокруг вас. До конца вашего следующего хода вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4264\" href=\"https://pf2.ru/actions/trace rune\">Начертать руну</a> на существо как обычно. Руна не действует, пока к ней не Воззовут.<br>\nКогда к руне Воззвали, на носителя руны начинает действовать заклинание или магическая атака, заключённая в ней. Совершите проверку, используя свою классовую СЛ – 10 (минус 10) в качестве модификатора, против КБ носителя руны, чтобы определить эффект.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "An enemy targets you with a spell attack or other magical attack against your AC.",
-   "Frequency": "once per 10 minutes"
+   "Частота": "1 в 10 минут",
+   "Условие": "враг выбирает вас целью заклинания или любой другой магической атаки против вашего КБ"
   },
   "traits": [
    {
     "slug": "magical",
-    "name": "Magical"
+    "name": "Магический"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9212",
-  "source": "Impossible Magic pg. 53",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/return%20unto%20runes",
+  "source": "Невозможная магия"
  },
  "feat-9213": {
-  "name": "Runesight",
-  "html": "<p>It is impossible for those bearing runes to hide from you. You can sense the presence of all rune-bearers within 60 feet as a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2406\">precise sense</a>.</p>",
+  "name": "Руническое зрение",
+  "html": "Невозможно скрыться от вас тем, кто несёт руны. Вы можете ощущать присутствие всех носителей рун в пределах 60 футов как точное чувство.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9213",
-  "source": "Impossible Magic pg. 53",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/runesight",
+  "source": "Невозможная магия"
  },
  "feat-9214": {
-  "name": "Annihilating Compound Invocation",
-  "html": "<p>Each tradition of magic holds sway over two of the four essences that make up all of creation, and so by invoking runes from each tradition at once, you can pull from the four corners of magic to unravel anything. You <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4265\">invoke four runes</a> of your choice, each of which must be from a different tradition of magic. In addition to the runes’ normal effects, one creature within 30 feet of all invoked runes must attempt a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2297\">basic</a> Fortitude saving throw, taking 10d4 force damage on a failure as destructive magical reverberations clash in their body. If reduced to 0 Hit Points by this damage or by the damage of any of the runes invoked, the creature’s body is torn apart into glowing script that describes the creature to the smallest detail, leaving no remains as the letters fade. The creature’s gear is unharmed.</p>",
+  "name": "Составное воззвание аннигиляции",
+  "html": "Каждая магическая традиция властвует над двумя из четырёх сущностей, составляющих всё мироздание. Призвав руны из каждой традиции одновременно, вы можете использовать все четыре направления магии, чтобы разрушить что угодно. <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4265\" href=\"https://pf2.ru/actions/invoke rune\">Воззвав</a> к четырём рунам на свой выбор, вы делаете так, что каждая из них будет принадлежать к отдельной магической традиции. В дополнение к обычным эффектам рун одно существо в 30 футах от всех призванных рун должно пройти <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2297\" href=\"https://pf2.ru/rules/basic saving throws?rule=2297\">обычное испытание</a> Стойкости. В случае провала оно получает 10d4 урона, так как разрушительные магические отголоски сталкиваются в его теле. Если в результате этого урона или урона от любой из призванных рун ПЗ существа опустятся до 0, его тело разрывается на светящиеся письмена, описывающие это существо до мельчайших деталей, и не оставляет останков, когда буквы исчезают. Снаряжение существа невредимо.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "force",
-    "name": "Force"
+    "slug": "invocation",
+    "name": "Воззвание"
    },
    {
-    "slug": "invocation",
-    "name": "Invocation"
+    "slug": "force",
+    "name": "Сила"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9214",
-  "source": "Impossible Magic pg. 53",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/annihilating%20compound%20invocation",
+  "source": "Невозможная магия"
  },
  "feat-9215": {
-  "name": "Living Lexicon",
-  "html": "<p>Your knowledge of runes knows no bounds. You add an <a href=\"https://2e.aonprd.com/RunesmithRunes.aspx\">additional rune</a> to your runic repertoire of any level. Additionally, each day during your <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2575\">daily preparations</a>, you can swap any one rune in your runic repertoire with another rune of the same level.</p>",
+  "name": "Живой лексикон",
+  "html": "Ваше знание рун не знает границ. Вы добавляете в свой рунический репертуар <a class=\"item-link\" href=\"https://pf2.ru/classes/runesmith?tab=runes\">дополнительную руну </a> любого уровня. Кроме того, каждый день во время ежедневной подготовки вы можете заменить любую руну в своём руническом репертуаре на другую руну того же уровня.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9215",
-  "source": "Impossible Magic pg. 53",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/living%20lexicon",
+  "source": "Невозможная магия"
  },
  "feat-9216": {
-  "name": "Unbounded Invocations",
-  "html": "<p>Your words can shake the very foundations of the world. When you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4265\">Invoke Runes</a>, you can invoke any number of runes within 30 feet instead of just two.</p>",
+  "name": "Неограниченный призыв",
+  "html": "Ваши слова могут пошатнуть сами основы мира. Когда вы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4265\" href=\"https://pf2.ru/actions/invoke rune\">Воззываете к руне</a>, вы можете воззвать к любому количеству рун в пределах 30 футов вместо всего двух.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9216",
-  "source": "Impossible Magic pg. 53",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/unbounded%20invocations",
+  "source": "Невозможная магия"
  },
  "feat-9217": {
-  "name": "Forge New Word",
-  "html": "<p>At the pinnacle of your art, you have forged a new great rune of power, a new ideal expression or utterance to be added to the craft. You create a rune and add it to your runic repertoire. When you gain this feat, choose a spell of 4th rank or lower. It must be common, or you must otherwise have access to it. The spell must take 1 or 2 actions to cast. You can choose a variable action spell, deciding when you create the rune whether the rune uses the 1-action or 2-action version of the spell. Name your rune. This rune has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=723\">unique</a> trait and a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=644\">magical</a> trait of your choosing (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=534\">arcane</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=579\">divine</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=662\">occult</a>, or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=676\">primal</a>).</p><p>This rune can be drawn on a creature or object, regardless of what the spell can target. When invoked, this rune has the effect of the chosen spell. The rune-bearer is the point of origin for the spell’s effect; calculate range and cover from its space. If the spell has targets, you decide who or what the spell targets, and the rune-bearer is a possible target if your chosen spell can target it. If the spell can affect only you (such as <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1724\"><i>translocate</i></a>), invoking it affects only you, and has no effect if the rune is drawn anywhere other than on you. If the spell requires a spell attack roll, use your class DC – 10 in place of the spell attack modifier. If your chosen spell has a duration and that duration is longer than 1 minute, the invoked rune’s duration is 1 minute instead.</p>",
+  "name": "Выковать новое слово",
+  "html": "Достигнув пика своего искусства, вы выковали новую великую руну силы — новое идеальное выражение или изречение, добавленное в ремесло. Вы создаёте руну и добавляете её в свой рунический репертуар. Когда вы получаете эту черту, выберите заклинание 4 круга или ниже. Оно должно быть обычным, или у вас должен быть к нему доступ. Заклинание должно требовать 1 или 2 действия для сотворения. Вы можете выбрать заклинание с переменным числом действий, решая при создании руны, использует ли руна версию заклинания за 1 действие или за 2 действия. Дайте вашей руне имя. Эта руна имеет дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/723\" href=\"https://pf2.ru/traits/unique\">уникальный</a> и дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/644\" href=\"https://pf2.ru/traits/magical\">магический</a> на ваш выбор (<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/534\" href=\"https://pf2.ru/traits/arcane\">мистический</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/579\" href=\"https://pf2.ru/traits/divine\">сакральный</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/662\" href=\"https://pf2.ru/traits/occult\">оккультный</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/676\" href=\"https://pf2.ru/traits/primal\">первобытный</a>).<br>\n Эту руну можно начертать на существе или предмете, независимо от того, на что может быть нацелено заклинание. При Воззвании эта руна оказывает эффект выбранного заклинания. Носитель руны является точкой начала эффекта заклинания; дистанция и укрытие рассчитываются от его пространства. Если заклинание имеет цели, вы решаете, кто или что является целью заклинания, и носитель руны может быть целью, если выбранное вами заклинание может нацеливаться на него. Если заклинание может влиять только на вас (например, <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1724\" href=\"https://pf2.ru/spells/translocate\">транслокация</a>), его воззвание влияет только на вас и не имеет эффекта, если руна начертана где-либо, кроме вас. Если заклинание требует проверки атаки заклинанием, используйте вашу классовую СЛ – 10 вместо модификатора атаки заклинанием. Если выбранное вами заклинание имеет длительность, превышающую 1 минуту, длительность вызванной руны будет равна 1 минуте.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9217",
-  "source": "Impossible Magic pg. 53",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/forge%20new%20word",
+  "source": "Невозможная магия"
  },
  "feat-9218": {
-  "name": "Generational Rune-Singer",
-  "html": "<p>You are a once-in-a-generation genius. You can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4264\">Trace a Rune</a> with song at will and at a range of 60 feet.</p>",
-  "prereqText": "Prodigal Rune-Singer; Legendary in Performance",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=9200\">Prodigal Rune-Singer</a>; Legendary in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=45\">Performance</a>",
+  "name": "Рунный певец-гений",
+  "html": "Вы гений, рождающийся раз в поколение. Вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4264\" href=\"https://pf2.ru/actions/trace rune\">Начертывать руну</a> песней по желанию и делать это на расстоянии 60 футов.",
+  "prereqText": "Исключительный рунный певец; Легендарное Исполнение",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/9200\" href=\"https://pf2.ru/feats/prodigal rune-singer\">Исключительный рунный певец</a>; Легендарное Исполнение",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9218",
-  "source": "Impossible Magic pg. 53",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/generational%20rune-singer",
+  "source": "Невозможная магия"
  },
  "feat-9219": {
-  "name": "Shades of Meaning",
-  "html": "<p>As the gap between your intention and your words becomes almost nothing, you find that you don't need to consciously draw the diacritic marks that would embellish or modify your runes. As you draw a rune, it continues to grow outward like a living thing, applying the exact accent or stress mark you intended for it to have. Whenever you etch or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=4264\">Trace a Rune</a>, you can choose to also apply one <a href=\"https://2e.aonprd.com/Traits.aspx?ID=948\">diacritic</a> rune you know to it as part of the same action.</p>",
-  "prereqText": "Diacritic Fluency",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=9187\">Diacritic Fluency</a>",
+  "name": "Оттенки смысла",
+  "html": "Когда разрыв между вашим намерением и вашими словами становится почти незаметным, вы обнаруживаете, что вам не нужно сознательно рисовать диакритические знаки, которые украшали бы или изменяли ваши руны. Когда вы чертите руну, она продолжает расти наружу, словно живое существо, применяя именно тот акцент или знак ударения, который вы задумали. Всякий раз, когда вы вырезаете или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/4264\" href=\"https://pf2.ru/actions/trace rune\">Начертываете руну</a>, вы можете также применить одну известную вам <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/948\" href=\"https://pf2.ru/traits/diacritic\">диакритическую</a> руну к ней как часть того же действия.",
+  "prereqText": "Плавные диакритические знаки",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/9187\" href=\"https://pf2.ru/feats/diacritic fluency\">Плавные диакритические знаки</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9219",
-  "source": "Impossible Magic pg. 53",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/shades%20of%20meaning",
+  "source": "Невозможная магия"
  },
  "feat-9220": {
-  "name": "Stone Forge of the First",
-  "html": "<p>You conjure forth a massive stone forge within 30 feet that occupies a 15-foot cube in empty spaces on the ground. The forge lasts for 1 minute before crumbling into dust. The forge amplifies the power of runes in a 60-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2387\">emanation</a>. The duration of a traced rune doesn’t elapse while it’s within the emanation but resumes once the rune is outside the emanation. Additionally, runes invoked within the forge’s emanation don’t fade, but instead become faint. Faint runes maintain their passive benefits but can’t be invoked again.</p>",
+  "name": "Каменная кузня первых",
+  "html": "Вы вызываете массивную каменную кузницу в пределах 30 футов, занимающую куб со стороной 15 футов на свободном пространстве на земле. Кузница существует 1 минуту, прежде чем рассыпается в пыль. Кузница усиливает мощь рун в 60-футовой <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2387\" href=\"https://pf2.ru/rules/emanation?rule=2387\">эманации</a>. Длительность начерченной руны не истекает, пока она находится в эманации, но возобновляется, как только руна оказывается за пределами эманации. Кроме того, руны, к которым Воззвали в эманации кузницы, не исчезают, а становятся тусклыми. Тусклые руны сохраняют свои пассивные преимущества, но к ним нельзя Воззвать снова.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Frequency": "once per day"
+   "Частота": "1 в день"
   },
   "traits": [
    {
     "slug": "earth",
-    "name": "Earth"
+    "name": "Земля"
    },
    {
     "slug": "magical",
-    "name": "Magical"
+    "name": "Магический"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=9220",
-  "source": "Impossible Magic pg. 54",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/stone%20forge%20of%20the%20first",
+  "source": "Невозможная магия"
  }
 };

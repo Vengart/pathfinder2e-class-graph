@@ -54,6 +54,29 @@
       }
     ]
   },
+  "pf2ru": {
+    "cards": [
+      "grim-fascinations",
+      "fatal-methods"
+    ],
+    "features": {
+      "Grim Fascination": "Мрачный интерес",
+      "Necromancer Spellcasting": "Заклинания некроманта",
+      "Dirge": "Панихида",
+      "Grave Spells": "Загробные заклинания",
+      "Fatal Method": "Фатальный метод",
+      "Mastery of Life and Death": "Власть над жизнью и смертью",
+      "Undead Lore": "Знание (нежить)",
+      "Inevitable Return": "Неотвратимое возвращение",
+      "Mental Wards": "Ментальные обереги",
+      "Expert Necromancy": "Некромант-эксперт",
+      "Unnatural Fortitude": "Неестественная стойкость",
+      "Master Necromancy": "Некромант-мастер",
+      "Undying Resilience": "Бессмертная Стойкость",
+      "Epitaph": "Эпитафия",
+      "Legendary Necromancy": "Некромант-легенда"
+    }
+  },
   "themes": [
     "theme-thrall",
     "theme-grave",
