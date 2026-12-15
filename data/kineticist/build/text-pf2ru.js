@@ -2,56 +2,49 @@
 (window.CLASS_TEXT = window.CLASS_TEXT || {})["pf2ru"] = {
  "root": {
   "name": "Кинетик",
-  "html": "A wielder of elemental power through a kinetic gate. The elements are cards above the tree: one or two at 1st level (single or dual gate), and each gate's threshold (5th, 9th, 13th, 17th level) can fork the path to a new element. An impulse needs every element in its traits.<hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=23\">Kinetic Aura</a></h4><p>Through your kinetic gate, elements flow from an elemental plane to orbit your person. The form and appearance of this kinetic aura are unique to you. Examples include a chaotic wind orbiting the body, fragments of floating gravel, colorful wicks of flame, stars of raw metal always changing shape, floating snowflakes, or splinters dancing in the air. If you can channel more than one element, pieces of all your kinetic elements appear in the aura.</p><p>You have the Channel Elements action, which lets you activate your kinetic aura.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=23\">Impulses</a></h4><p>An impulse is a special type of magical action available to kineticists, allowing them to wield or shape their element into diverse and powerful forms. To wield an element, you must have your kinetic aura active and have a free hand, as described in the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=502\">impulse</a> trait. You automatically gain the Elemental Blast and Base Kinesis impulses, and your kinetic gate selection gives you additional impulse feats. You can select more impulse feats with kineticist class feats, and at higher levels, you'll automatically get more with the gate's threshold class feature. You can select an impulse feat only if it matches one of your kinetic elements.</p><p>Impulses are magical, and though they aren't spells, some things that affect spells also affect impulses. Abilities that restrict you from casting spells (such as being polymorphed into a battle form) or protect against spells (such as a spell that protects against other spells or a creature's bonus to saves against spells) also apply to impulses.</p><p>Any impulse you use is the same level you are. For instance, if you're 5th level, your Elemental Blast would be 5th level (and its <a href=\"https://2e.aonprd.com/Rules.aspx?ID=371\">counteract</a> rank would be 3rd rank), even though you gained the action at 1st level.</p><p>Similar to spells, many impulses get more powerful as you increase in level. In these cases, the impulse ends with one or more “Level” entries. This either lists the levels at which the impulse gets an upgrade or has an entry with a plus sign that describes a benefit that increases on a regular basis. For instance, a 1st-level impulse with a “Level (+4)” entry would get stronger at 5th, 9th, 13th, and 17th levels.</p><p>An impulse that requires a saving throw uses your kineticist class DC. Some of your impulses require you to attempt an <b>impulse attack roll</b> to see how effective they are. Your impulse attack roll uses the same proficiency and attribute modifier as your kineticist class DC. Like a spell attack modifier, your impulse attack modifier uses the following formula: d20 roll + attribute modifier + proficiency bonus + other bonuses + penalties. This means your impulse attack roll is typically 10 lower than your class DC. The drained condition can reduce your impulse attack rolls and class DCs. You can acquire a <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2654\">gate attenuator</a> to gain a bonus to your impulse attack modifier.</p><p>The Elemental Blast impulse is a simple expression of your power, allowing you to attack with the pure matter of your kinetic element. Though each element has its own strengths and weaknesses, the basic principles to using them are the same. You can customize the appearance of your Elemental Blast and can even choose a different form each time you use the impulse.</p><p>The Base Kinesis impulse lets you perform simple alterations to an element.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Actions.aspx?ID=2125\">Elemental Blast</a></h4><p>With a wave of your hand, you collect elemental matter from your aura and swing or hurl it. Choose one of your kinetic elements and a damage type listed for that element, then make a melee or ranged impulse attack against the AC of one creature. Add your Strength modifier to the damage roll for a melee Elemental Blast. If you make a 2-action Elemental Blast, you gain a status bonus to the damage roll equal to your Constitution modifier.</p><p>The element determines the damage die, damage type, and range (for a ranged blast). A damage type other than a physical damage type adds its trait to the blast. <ul><li><b>Air</b> 1d6 electricity or slashing, 60 feet</li><li><b>Earth</b> 1d8 bludgeoning or piercing, 30 feet</li><li><b>Fire</b> 1d6 fire, 60 feet</li><li><b>Metal</b> 1d8 piercing or slashing, 30 feet</li><li><b>Water</b> 1d8 bludgeoning or cold, 30 feet</li><li><b>Wood</b> 1d8 bludgeoning or vitality, 30 feet</li></ul></p><p><b>Critical Success</b> The target takes double damage.</p><p><b>Success</b> The target takes full damage.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Actions.aspx?ID=2126\">Base Kinesis</a></h4><p>It's trivial for you to create some of your element or alter a portion of it that already exists. Choose one of your kinetic elements to affect. This impulse has a range of 30 feet, and the Bulk of the target must be negligible or light. The GM decides what Bulk the element is. You can't affect an element that's magical, secured in place (like a stone mortared in a wall), or attended by a creature unwilling to let you.</p><p>Choose one of the following options, though the GM might allow you to make similar small alterations. Base Kinesis can't deal damage or cause conditions unless otherwise noted. <ul><li><b>Generate</b> You bring an ordinary, non-magical piece of the chosen element from its elemental plane. The element can be used for any of its normal uses. For example, air can be breathed by an air-breathing creature, and fire casts light and can ignite flammable substances.</li><li><b>Move</b> Move an existing piece of the element up to 20 feet in any direction. If you bring it into your space, you can catch it in an open hand. You can Sustain the impulse to keep moving the element.</li><li><b>Suppress</b> You destroy an existing piece of element, such as snuffing out a flame or evaporating water from a cup. This affects only natural forms of the element, not durable, crafted goods like a stone statue, metal lock, or wooden door.</li></ul></p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=23\">Extract Element</a></h4><p>Creatures with a strong tie to your element might be troublesome for you to deal with, at least until you've learned to turn their elemental nature to your advantage. You gain the Extract Element action.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=23\">Gate's Threshold</a></h4><p>You reach a new milestone in your odyssey to become in tune with your kinetic gate and must decide how to expand the gate's power. At 5th level and every 4 levels thereafter, you choose to either expand the portal or fork the path. <ul><li><b>Expand the Portal</b>: Your gate attunes more precisely to one of your elements. Gain an impulse feat of your level or lower for one of your kinetic elements; if you have more than one element, you can choose a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=501\">composite</a> impulse. You also gain a gate junction for one of your kinetic elements. If you have no valid options for the feat—typically because you have one kinetic element and devoted your class feats to gaining that element's impulses—you can instead select any kineticist class feat of your level or lower for which you meet the prerequisites.</li><li><b>Fork the Path</b>: Your gate reaches to another elemental plane. Add a new element of your choice to your kinetic elements. Gain an impulse feat of your level or lower with the trait of that element. You can't select a composite impulse feat with this feat selection.</li></ul></p><p>When you gain a gate junction, you develop a specialized kinetic technique. Choose one benefit from the gate junction table for one of your kinetic elements. <ul><li>A <b>critical blast</b> junction happens when you get a critical success with an Elemental Blast of the kinetic element.</li><li>An <b>elemental resistance</b> grants you resistance to damage while your kinetic aura is active. This resistance is equal to your level, and it applies to damage of any listed type or that comes from a creature or effect that has any of the listed traits. At 17th level, you gain immunity to effects with any of the listed traits. This doesn't make you immune to creatures with such a trait. You can voluntarily forgo this resistance, immunity, or both if you want an effect to work on you.</li><li>You can choose an <b>impulse junction</b> instead of one of the listed junctions. Impulse junctions are listed under Single Gate class feature above.</li><li>An <b>aura junction</b> adds an effect to your kinetic aura when you Channel Elements.</li><li>A <b>skill junction</b> makes you trained in the listed skill and grants you the listed skill feat. If you were already trained in the listed skill, you instead become trained in a skill of your choice. While your kinetic aura is active, you gain a +1 status bonus to the listed skill; the bonus increases to +2 at 10th level and +3 at 17th level.</li></ul> You can select each gate junction only once, unless noted otherwise, but you can have the same type of junction for multiple elements. You can always choose not to use a gate junction when it would normally occur. If you have multiple junctions that would apply at the same time— such as kinetic aura junctions for different elements—you can apply any number of them. (Though note that you can use only one impulse junction per round.)</p><p>See <a href=\"https://2e.aonprd.com/Elements.aspx\">here</a> for all gate junctions by element</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=23\">Kinetic Durability</a></h4><p>The sustenance of your inner gate counters harm that would come to your body. Your proficiency rank for Fortitude saves increases to master. When you roll a success on a Fortitude save, you get a critical success instead.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=23\">Kinetic Quickness</a></h4><p>Your body flows with the elegance of a flame, a wave, a breeze. Your proficiency rank for Reflex saves increases to master. When you roll a success on a Reflex save, you get a critical success instead.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=23\">Reflow Elements</a></h4><p>You twist one of the impulses you've learned into a different but still similar magic. When you make your daily preparations, you can replace one of your <a href=\"https://2e.aonprd.com/Traits.aspx?ID=502\">impulse</a> feats with a different impulse feat that has the same elemental trait. You can reflow only impulse feats that have exactly one elemental trait, not composite impulse feats or feats that vary by element. This follows the same rules as retraining; you can replace impulse feats gained through your class feats or through class features that grant you impulse feats.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=23\">Kinetic Mastery</a></h4><p>The power flowing from you grows even difficult to resist. Your proficiency rank for your kineticist class DC increases to master.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=23\">Double Reflow</a></h4><p>Your kinetic gate becomes even more adaptable. When you use reflow elements, you can replace two impulse feats instead of one.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=23\">Final Gate</a></h4><p>Your kinetic gate reaches a perfect form, its power constantly fighting to be released. If your kinetic aura is inactive, you automatically use the first action of your turn to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2124\">Channel Elements</a> as a free action. You can deliberately suppress the effect. If you're unable to act, final gate still functions, but you don't get to use the <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2125\">Elemental Blast</a> or stance impulse you normally do from using Channel Elements.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=23\">Kinetic Legend</a></h4><p>Your elements become almost impossible to resist. Your proficiency rank for your kineticist class DC increases to legendary.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=23",
-  "note": "Описание есть только в оригинале Archives of Nethys."
+  "html": "<h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/kineticist\">Кинетическая аура</a></h4>Проникшие через ваши кинетические врата стихии постоянно кружат рядом с вами. Форма и внешний вид кинетической ауры уникальны для каждого кинетика. Например, это может быть безумствующий рядом с вами ветер, парящие осколки камней, разноцветные язычки пламени, постоянно меняющие форму кусочки ржавого металла, вихрящиеся снежинки или танцующие в воздухе щепки. Если вы способны направлять более одной стихии, в аура состоит из фрагментов всех ваших кинетических стихий.\n<br>\nВам доступно действие Проведение стихийной энергии, позволяющее вам активировать вашу кинетическую ауру.\n<a class=\"anchor\" id=\"импульсы\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/kineticist\">Импульсы</a></h4>Импульсы — это особые магические действия, доступные только кинетикам и позволяющие им оперировать своей стихией или придавать ей разнообразные могущественные формы. Чтобы вы могли управлять стихией, у вас должна быть активная кинетическая аура и хотя бы одна свободная рука, как это описано в дескрипторе <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/502\" href=\"https://pf2.ru/traits/impulse\">«импульс»</a>. Вы автоматически получаете импульсы Стихийный удар и Базовый кинез, а выбранные вами кинетические врата предоставляют вам доступ к дополнительным чертам импульсов. Вы можете получить дополнительные черты импульсов за счёт классовых черт кинетика, а на последующих уровнях вы автоматически получите новые импульсы благодаря классовой особенности порог врат. Вы можете выбрать черту импульса, только если она соответствует одной из ваших кинетических стихий.\n<br>\nИмпульсы — проявление магии, и хотя они не являются заклинаниями, некоторые влияющие на заклинания эффекты  также влияют на импульсы. Способности, которые препятствуют сотворению заклинаний (например, полиморф в боевую форму) или защищают от заклинаний (например заклинания, защищающие от других заклинаний, или бонус к испытаниям против заклинаний), аналогичным образом работают и на импульсы.\n<a class=\"anchor\" id=\"уровни-импульсов\">\n</a>\n<p><strong>Уровни импульсов</strong></p>\nВсе используемые вами импульсы имеют тот же уровень, что и вы. Например, если вы 5 уровня, ваш Стихийный удар также будет 5 уровня (и его круг нейтрализации будет равен 3), несмотря на то, что вы получили это действие на 1 уровне.\n<br>\nПодобно заклинаниям, с ростом вашего уровня многие импульсы становятся сильнее. В таких случаях описание импульса оканчивается одним или несколькими разделами «Уровень». В них либо перечислены уровни, на которых импульс получает новые преимущества, либо может быть указано число с плюсом — это описывает, раз во сколько уровней импульс становится сильнее. Например, если в описании импульса 1 уровня указано «Уровень (+4)», он станет сильнее на 5, 9, 13 и 17 уровнях.\n<a class=\"anchor\" id=\"атаки-импульсом-и-сл\">\n</a>\n<p><strong>Атаки импульсом и СЛ</strong></p>\nЕсли ваш импульс требует пройти испытание, вы используете свою классовую СЛ кинетика. Некоторые же импульсы с целью определения их эффективности требуют совершить.\n<b>проверку атаки импульсом</b>. Для проверки атаки импульсом вы используете тот же уровень умения и тот же модификатор характеристики, что и при определении классовой СЛ кинетика. Подобно атаке заклинанием, при атаке импульсом вы используете следующую формулу: бросок d20 + модификатор характеристики + бонус умения + прочие бонусы + штрафы. Это означает, что, как правило, ваши модификатор атаки импульсом на 10 меньше вашей классовой СЛ. Состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/68\" href=\"https://pf2.ru/conditions/drained\">истощение</a> может уменьшить ваш модификатор атаки импульсом и классовую СЛ. Вы можете приобрести <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2654\" href=\"https://pf2.ru/equipment/gate attenuator\">усилитель врат</a>, чтобы получить бонус к модификатору вашей атаки импульсом.\n<a class=\"anchor\" id=\"стихийный-удар\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/kineticist\">Стихийный удар</a></h4>Стихийный удар — простейший из существующих импульсов, представляющий собой атаку сгустком кинетической стихии. Хотя каждая стихия обладает своими преимуществами и недостатками, основные принципы их использования остаются неизменными. Внешний вид вашего Стихийного удара остаётся на ваше усмотрение, и при желании вы можете менять его при каждом использовании.\n<a class=\"anchor\" id=\"базовый-кинез\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/kineticist\">Базовый кинез</a></h4>Базовый кинез — импульс, который позволяет производить несложные манипуляции стихией.\n<a class=\"anchor\" id=\"черты-кинетика\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/kineticist\">Извлечение стихии</a></h4>Существа, неразрывно связанные с вашей стихией, способны доставить вам немало хлопот — по крайней мере до тех пор, пока вы не научитесь использовать их стихийную природу в своих интересах. Вы получаете действие Извлечение стихии.\n<a class=\"anchor\" id=\"общие-черты\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/kineticist\">Порог врат</a></h4>Вы достигаете новой вехи на пути обретения гармонии с кинетическими вратами, и должны решить, каким образом увеличить их силу. На 5 уровне и каждые 4 уровня после этого вы выбираете либо расширение портала, либо разветвление пути.\n<ul>\n<li>\n<b>Расширение портала:</b> ваши врата более точно настраиваются на одну из уже выбранных вами стихий. Вы получаете черту импульса вашего или меньшего уровня для одной из ваших кинетических стихий; если у вас есть больше одной кинетической стихии, вы можете выбрать импульс с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/501\" href=\"https://pf2.ru/traits/composite\">«композитный»</a>. Кроме того, вы получаете сопряжение врат для одной из ваших кинетических стихий. Если  доступных вам черт импульсов нет — как правило это происходит в том случае, когда вы владеете одной кинетической стихией и использовали свои классовые черты для получения импульсов этой стихии, — то вместо этого вы можете выбрать любую классовую черту кинетика вашего или меньшего уровня, критериям которой вы соответствуете.\n </li>\n<li>\n<b>Разветвление пути:</b> ваши врата достигают ещё одного стихийного плана. Добавьте новую стихию на выбор к уже известным вам кинетическим стихиям. Вы получаете черту импульса вашего или меньшего уровня с дескриптором этой стихии; выбрать композитный импульс вы при этом не можете.\n </li>\n</ul>\n<a class=\"anchor\" id=\"сопряжения-врат\">\n</a>\n<p><strong>Сопряжения врат</strong></p>\nПолучая сопряжение врат, вы изобретаете особый кинетический приём. Выберите одно преимущество из раздела «сопряжение врат» для одной из ваших кинетических стихий.\n<ul>\n<li>\n<b>:</b> эффект сопряжения критического взрыва:\n  вы получаете при критическом успехе Стихийного удара выбранной кинетической стихии.\n </li>\n<li>\n<b>Стихийная устойчивость:</b> даёт вам устойчивость к урону, пока активна ваша кинетическая аура. Величина этой устойчивости равна половине вашего уровня и применяется к урону всех указанных типов, а также к урону, исходящему от существа или эффекта, обладающего любым из указанных дескрипторов. На 17 уровне вы получаете невосприимчивость к эффектам, обладающим любым из указанных дескрипторов (это не даёт вам невосприимчивость к существам с этим дескриптором). Вы можете добровольно отказаться от этой устойчивости, невосприимчивости или от них обеих, если хотите, чтобы эффект на вас подействовал.\n </li>\n<li>\n  Вместо одного из указанных сопряжений вы можете выбрать.\n  <b>Сопряжение импульса</b> сопряжения импульса подробно описаны выше, в классовой особенности одиночные врата.\n </li>\n<li>\n<b>Сопряжение ауры:</b> добавляет определённый эффект к вашей кинетической ауре, когда вы совершаете Проведение стихийной энергии.\n </li>\n<li>\n<b>Сопряжение навыка:</b> позволяет изучить указанный навык, а также даёт вам указанную черту навыка. Если этот навык уже вами изучен, вы изучаете любой другой навык по своему выбору. Пока активна ваша кинетическая аура, вы получаете бонус состояния +1 к проверкам указанного навыка; на 10 уровне этот бонус повышается до +2, а на 18 уровне — до +3.\n </li>\n</ul>\nЕсли не указано обратное, вы можете выбрать каждое сопряжение врат лишь единожды,, однако вы можете получить сопряжение одного и того же типа для нескольких стихий. Вы всегда можете решить не использовать сопряжение врат даже в тех случаях, когда оно обычно применяется. Если вы владеете несколькими сопряжениями врат, которые можете применить в одном и том же случае — например сопряжения кинетической ауры разных стихий, — то вы можете применить любое их количество (однако учтите, что вы можете использовать только одно сопряжение импульса в раунд).\n<br>\nСопряжения врат подробно описаны в разделе «Стихии».\n<a class=\"anchor\" id=\"кинетик-эксперт\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/kineticist\">Кинетическая прочность</a></h4>Вашему телу не так-то просто навредить, ведь его подпитывает сила кинетических врат. Ваш уровень умения в испытаниях Стойкости повышается до мастерского. Когда вы получаете успех в испытании Стойкости, он считается для вас критическим успехом.\n<a class=\"anchor\" id=\"эксперт-внимания\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/kineticist\">Кинетическая стремительнось</a></h4>Вы движетесь с изяществом, не уступающим грации пламени, волн и лёгкого ветерка. Ваш уровень умения в испытаниях Реакции повышается до мастерского. Когда вы получаете успех в испытании Реакции, он считается для вас критическим успехом.\n<a class=\"anchor\" id=\"перенаправление-стихии\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/kineticist\">Перенаправление стихии</a></h4>Вы искажаете один из изученных вами импульсов, превращая его в иную, но всё ещё похожую магию. Во время вашей ежедневной подготовки вы можете заменить одну из ваших черт импульсов на другую черту импульса с дескриптором той же стихии. Вы можете заменять только те черты импульса, которые обладают дескриптором только одной стихии — это не работает для черт композитных импульсов или черт, стихия которых может различаться. Перенаправление использует те же правила, что и переподготовка; вы можете заменять как черты импульсов, полученные через классовые черты, так и те, которые получены благодаря классовым особенностям.\n<a class=\"anchor\" id=\"эксперт-оружия\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/kineticist\">Кинетик-мастер</a></h4>Сопротивляться источаемой вами мощи становится ещё труднее прежнего. Ваш уровень умения в классовой СЛ кинетика повышается до мастерского.\n<a class=\"anchor\" id=\"улучшенная-кинетическая-прочность\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/kineticist\">Двойное перенаправление</a></h4>Ваши кинетические врата становятся всё более гибкими. Когда вы используете перенаправление стихий, вы можете заменить две черты импульса вместо одной.\n<a class=\"anchor\" id=\"кинетик-легенда\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/kineticist\">Последние врата</a></h4>Ваши кинетические врата обретают идеальную форму, а их сила постоянно стремится высвободиться. Если ваша кинетическая аура неактивна, в начале каждого вашего хода вы автоматически совершаете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2124\" href=\"https://pf2.ru/actions/channel elements\">Проведение стихийной энергии</a> в качестве свободного действия. Вы можете сознательно подавить этот эффект. Если вы не способны действовать, последние врата по-прежнему функционируют, однако в таком случае вы не можете использовать <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2125\" href=\"https://pf2.ru/actions/elemental blast\">Стихийный удар</a> или импульс с дескриптором «стойка», которые обычно  используются в качестве части <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2124\" href=\"https://pf2.ru/actions/channel elements\">Проведения стихийной энергии</a>.\n        </div>\n      </div>\n      <div class=\"non-print\">\n        <br />\n        <i>Перевод выполнил: JoshuaWasDead</i>\n      </div>\n    </div>\n    <div class=\"tab-content\"<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/kineticist\">Кинетик-легенда</a></h4>Вашим стихиям почти невозможно противостоять. Ваш уровень умения в классовой СЛ кинетика повышается до легендарного.\n<a class=\"anchor\" id=\"мастер-лёгкой-брони\">\n</a>",
+  "url": "https://2e.aonprd.com/Classes.aspx?ID=23"
  },
  "group-element": {
   "name": "Стихии",
-  "html": "<p>As a kineticist, you've awakened or opened a kinetic gate, a supernatural conduit within your body that can channel elemental forces straight from the elemental planes. You can choose either a single gate (one element) or dual gate (two elements) at 1st level.</p><p>When selecting an element for your kinetic gate, you can pick from six elements—air, earth, fire, metal, water, and wood. Elements you can channel are referred to as your kinetic elements. Your kinetic elements function even in environments where they normally wouldn't. For example, you could use fire actions underwater even though that's normally not possible, and you could create air in a vacuum.</p><p>Your kinetic gate gives you impulse feats, magical actions that let you shape and control your elements in awesome ways. You can select more impulse feats using your kineticist class feats, as described under Impulses. At higher levels, the gate's threshold class feature gives you more impulse feats and lets you choose whether to improve with one element or access new kinetic elements.</p><p>Your kinetic gate links to a single elemental plane, starting you with a single element but giving you greater power with it. Choose one element to be your kinetic element, and select two 1st-level impulse feats that have that element's trait.</p><p>In addition, you gain an impulse junction, a benefit that occurs when you use an impulse of the chosen element that takes 2 actions or more. This happens before the other effects of the impulse, unless noted otherwise. You can gain only one impulse junction per round; they are described in full below. <ul><li><b>Air</b> Before or after the other effects of the impulse, you can either Stride up to half your Speed or Step. If you have a fly Speed, you can Fly up to half your fly Speed instead.</li><li><b>Earth</b> Fragments of stone float around you, granting you a +1 circumstance bonus to AC until the start of your next turn.</li><li><b>Fire</b> Increase the damage die size of fire damage dealt by the impulse by one step.</li><li><b>Metal</b> Choose acid, electricity, or piercing. Until the start of your next turn, each time a creature touches you or damages you with an unarmed melee attack or non-reach melee weapon, it takes damage of the chosen type equal to half your level (minimum 1 damage).</li><li><b>Water</b> After the impulse's other effects, you can move one creature targeted by the impulse or in its area 5 feet in any direction, or 10 feet if it's in a body of water. This can't move the creature into the air. You can choose only a creature that's willing to be moved, that failed its save against the impulse, or that you succeeded at an impulse attack roll against.</li><li><b>Wood</b> You gain temporary Hit Points equal to your level that last until the start of your next turn.</li></ul></p><p>Your kinetic gate is a harmonious conduit between two planes, allowing you to combine their elements to give you a versatile set of abilities. Select two elements to be your kinetic elements. Then, select two 1st-level impulse feats, one with the trait of the first element and one with the trait of the other.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=23"
+  "html": "Вы пробудили или иным образом открыли кинетические врата — сверхъестественный канал, который соединяет ваше тело со стихийными планами и позволяет вам черпать оттуда силу стихий. Вы можете выбрать либо одиночные врата (одна стихия), либо двойные врата (две стихии) на 1 уровне.\n<br>\nКогда вам требуется выбрать стихию для ваших кинетических врат, вы можете выбирать из шести стихий — вода, воздух, дерево, земля, металл и огонь. Стихии, которые вы можете проводить, называются вашими кинетическими стихиями. Ваши кинетические стихии способны воплотиться даже в том окружении, в котором они обычно не действуют. Например, вы можете использовать действия с дескриптором «огонь» под водой, хотя обычно это невозможно, или же создавать воздух в вакууме.\n<br>\nБлагодаря кинетическим вратам вы получаете черты импульсов — особые магические действия, которые позволяют вам управлять стихиями поистине удивительными способами. Вы можете получить дополнительные черты импульсов за счёт ваших классовых черт кинетика (подобнее описано в разделе «Импульсы»). На последующих уровнях вы получаете классовую особенность порог врат, которая даёт новые черты импульсов, а также предоставляет вам выбор — либо улучшить владение уже выбранной стихией, либо получить доступ к новым кинетическим стихиям.\n<a class=\"anchor\" id=\"одиночные-врата\">\n</a>\n<p><strong>Одиночные врата</strong></p>\nВаши кинетические врата связаны с одним определённым стихийным планом. Вы начинаете свой путь, владея только одной стихией, но зато она обладает бо́льшей силой. Выберите одну стихию, которая будет вашей кинетической стихией, и выберите две черты импульсов 1 уровня с дескриптором этой стихии.\n<br>\nКроме того, вам становится доступно сопряжение импульса — особое преимущество, которое вы получаете, когда используете требующий 2 или больше действий импульс выбранной стихии. Если не указано обратное, это происходит до других эффектов импульса. Вы можете получить преимущества только одного сопряжения импульса за раунд; их полное описание приведено ниже.\n<ul>\n<li>\n<b>Вода:</b> после срабатывания всех прочих эффектов импульса вы можете переместить одно являющееся целью импульса или оказавшееся в его области существо на 5 футов в любом направлении (на 10 футов, если оно находится в водоёме). Этот эффект не способен поднять существо в воздух. Вы можете выбрать целью только согласное на движение существо, существо, провалившее испытание против импульса, или существо, против которого вы успешно совершили проверку атаки импульсом.\n </li>\n<li>\n<b>Воздух:</b> до или после срабатываниях всех прочих эффектов импульса вы можете совершить либо <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2304\" href=\"https://pf2.ru/actions/step\">Шаг</a>, либо <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2305\" href=\"https://pf2.ru/actions/stride\">Перемещение</a> на расстояние вплоть до половины вашей скорости. Если у вас есть скорость <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2312\" href=\"https://pf2.ru/actions/fly\">Полёт</a>, вы можете вместо этого совершить Полёт на расстояние вплоть до половины вашей скорости полёта.\n </li>\n<li>\n<b>Дерево:</b> вы получаете временные ПЗ в количестве, равном вашему уровню, которые сохраняются до начала вашего следующего хода.\n </li>\n<li>\n<b>Земля:</b> вокруг вас парят обломки камней, предоставляя вам ситуативный бонус +1 к КБ до начала вашего следующего хода.\n </li>\n<li>\n<b>Металл:</b> выберите один из следующих типов урона: колющий урон, урон кислотой или урон электричеством. Каждый раз, когда существо касается вас или наносит вам урон безоружной атакой в ближнем бою или оружием ближнего боя без дескриптора «длинное», оно получает урон выбранного типа в количестве, равном половине вашего уровня (минимум 1); этот эффект сохраняется до начала вашего следующего хода.\n </li>\n<li>\n<b>Огонь:</b> кость наносимого импульсом урона огнём увеличивается на одну категорию.\n </li>\n</ul>\n<a class=\"anchor\" id=\"двойные-врата\">\n</a>\n<p><strong>Двойные врата</strong></p>\nВаши кинетические врата гармонично разделены между двумя планами, что позволяет вам совмещать их стихии, получая разносторонний набор способностей. Выберите две стихии, которые будут вашими кинетическими стихиями. Затем выберите две черты импульсов 1 уровня: одну — с дескриптором первой стихии, другую — с дескриптором второй.\n<a class=\"anchor\" id=\"кинетическая-аура\">\n</a>",
+  "url": "https://pf2.ru/classes/kineticist"
  },
  "element-air": {
-  "name": "Air",
-  "html": "<p><a href=\"https://2e.aonprd.com/Feats.aspx?Traits=504&amp;include-traits=air%3Bimpulse&amp;sort=level-asc%2Cname-asc&amp;display=full\">Click here</a> for a pre-filtered list of all Air impulse feats.</p><p>1d6 electricity or slashing, 60 feet</p><p>Before or after the other effects of the impulse, you can either Stride up to half your Speed or Step. If you have a fly Speed, you can Fly up to half your fly Speed instead.</p><p><b>Critical Blast</b> <a href=\"https://2e.aonprd.com/Rules.aspx?ID=451\">Push</a> the target up to 10 feet.</p><p><b>Elemental Resistance</b> air, electricity</p><p><b>Aura Junction</b> You and any ally that starts its turn in the aura gets a +10-foot status bonus to land Speed until the end of that turn, and to fly Speed if applicable.</p><p><b>Skill Junction</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=15\">Stealth</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=779\">Experienced Smuggler</a></p>",
-  "url": "https://2e.aonprd.com/Elements.aspx?ID=1",
-  "source": "Rage of Elements",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Воздух",
+  "html": "<b>Стихийная устойчивость:</b> воздух, электричество.\n<br>\n<b>Сопряжение ауры:</b> вы и начинающие свой ход в пределах ауры союзники получаете бонус состояния +10 футов к наземной скорости (и к скорости полёта, если она есть) до конца этого хода.\n<br>\n<b>Сопряжение навыка:</b> Скрытность, <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5145\" href=\"https://pf2.ru/feats/experienced smuggler\">Опытный контрабандист</a>.",
+  "url": "https://pf2.ruhttps://pf2.ru/kineticistelements/air",
+  "source": "Rage of Elements"
  },
  "element-earth": {
-  "name": "Earth",
-  "html": "<p><a href=\"https://2e.aonprd.com/Feats.aspx?Traits=504&amp;include-traits=earth%3Bimpulse&amp;sort=level-asc%2Cname-asc&amp;display=full\">Click here</a> for a pre-filtered list of all Earth impulse feats.</p><p>1d8 bludgeoning or piercing, 30 feet</p><p>Fragments of stone float around you, granting you a +1 circumstance bonus to AC until the start of your next turn.</p><p><b>Critical Blast</b> If the target is on the ground, it's knocked <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=31\">prone</a>; if it isn't on the ground, it descends up to 20 feet (you choose the distance).</p><p><b>Elemental Resistance</b> earth, poison</p><p><b>Aura Junction</b> Squares in the aura are <a href=\"https://2e.aonprd.com/Rules.aspx?ID=453\">difficult terrain</a> for your enemies, but only if moving into the square would make the enemy farther away from you.</p><p><b>Skill Junction</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=3\">Athletics</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=790\">Hefty Hauler</a></p>",
-  "url": "https://2e.aonprd.com/Elements.aspx?ID=2",
-  "source": "Rage of Elements",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Земля",
+  "html": "<b>Стихийная устойчивость:</b> земля, яд.<br>\n<b>Сопряжение ауры:</b> земля в пределах вашей ауры становится <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2366\" href=\"https://pf2.ru/rules/difficult terrain?rule=2366\">пересечённой местностью</a> для ваших врагов, но только тогда, когда враг пытается увеличить расстояние между вами.\n<br>\n<b>Сопряжение навыка:</b> Атлетика, <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5156\" href=\"https://pf2.ru/feats/hefty hauler\">Дюжий носильщик</a>.",
+  "url": "https://pf2.ruhttps://pf2.ru/kineticistelements/earth",
+  "source": "Rage of Elements"
  },
  "element-fire": {
-  "name": "Fire",
-  "html": "<p><a href=\"https://2e.aonprd.com/Feats.aspx?Traits=504&amp;include-traits=fire%3Bimpulse&amp;sort=level-asc%2Cname-asc&amp;display=full\">Click here</a> for a pre-filtered list of all Fire impulse feats.</p><p>1d6 fire, 60 feet</p><p>Increase the damage die size of fire damage dealt by the impulse by one step.</p><p><b>Critical Blast</b> The target takes 1d6 <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent fire damage</a>. You gain an item bonus to this persistent damage equal to your item bonus to impulse attack rolls, such as from a <i>gate attenuator</i>.</p><p><b>Elemental Resistance</b> cold, fire</p><p><b>Aura Junction</b> Enemies in your kinetic aura gain weakness to fire from your fire impulses. The weakness is equal to half your level (minimum weakness 1).</p><p><b>Skill Junction</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=7\">Intimidation</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=796\">Intimidating Glare</a></p>",
-  "url": "https://2e.aonprd.com/Elements.aspx?ID=3",
-  "source": "Rage of Elements",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Огонь",
+  "html": "<b>Стихийная устойчивость:</b> огонь, холод.<br>\n<b>Сопряжение ауры:</b> противники в вашей ауре получают уязвимость к огню для урона от ваших огненных импульсов, равную половине вашего уровня (минимум 1).\n<br>\n<b>Сопряжение навыка:</b> Запугивание, <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5162\" href=\"https://pf2.ru/feats/intimidating glare\">Устрашающий взгляд</a>.",
+  "url": "https://pf2.ruhttps://pf2.ru/kineticistelements/fire",
+  "source": "Rage of Elements"
  },
  "element-metal": {
-  "name": "Metal",
-  "html": "<p><a href=\"https://2e.aonprd.com/Feats.aspx?Traits=504&amp;include-traits=metal%3Bimpulse&amp;sort=level-asc%2Cname-asc&amp;display=full\">Click here</a> for a pre-filtered list of all Metal impulse feats.</p><p>1d8 piercing or slashing, 30 feet</p><p>Choose acid, electricity, or piercing. Until the start of your next turn, each time a creature touches you or damages you with an unarmed melee attack or nonreach melee weapon, it takes damage of the chosen type equal to half your level (minimum 1 damage).</p><p><b>Critical Blast</b> The target takes 1d6 <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent bleed damage</a>; if the creature has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=505\">metal</a> trait or is made of metal, it instead takes 1d6 persistent damage with no type from rust. You gain an item bonus to this persistent damage equal to your item bonus to impulse attack rolls, such as from a <i>gate attenuator</i>.</p><p><b>Elemental Resistance</b> electricity, metal</p><p><b>Aura Junction</b> Your enemies in the aura take a –1 status penalty to attacks with metal objects, and they take a –1 status penalty to AC if they're wearing metal armor, have the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=505\">metal</a> trait, or are made of metal.</p><p><b>Skill Junction</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=4\">Crafting</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=827\">Quick Repair</a></p>",
-  "url": "https://2e.aonprd.com/Elements.aspx?ID=5",
-  "source": "Rage of Elements",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Металл",
+  "html": "<b>Стихийная устойчивость:</b> металл, электричество.<br>\n<b>Сопряжение ауры:</b> враги в вашей ауре получают штраф состояния –1 к атакам металлическими объектами, а также штраф состояния –1 к КБ, если носят металлическую броню, обладают дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/505\" href=\"https://pf2.ru/traits/metal\">металл</a> или сделаны из металла.\n<br>\n<b>Сопряжение навыка:</b> Ремесло, <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5198\" href=\"https://pf2.ru/feats/quick repair\">Быстрая починка</a>.",
+  "url": "https://pf2.ruhttps://pf2.ru/kineticistelements/metal",
+  "source": "Rage of Elements"
  },
  "element-water": {
-  "name": "Water",
-  "html": "<p><a href=\"https://2e.aonprd.com/Feats.aspx?Traits=504&amp;include-traits=water%3Bimpulse&amp;sort=level-asc%2Cname-asc&amp;display=full\">Click here</a> for a pre-filtered list of all Water impulse feats.</p><p>1d8 bludgeoning or cold, 30 feet</p><p>After the impulse's other effects, you can move one creature targeted by the impulse or in its area 5 feet in any direction, or 10 feet if it's in a body of water. This can't move the creature into the air. You can choose only a creature that's willing to be moved, that failed its save against the impulse, or that you succeeded at an impulse attack roll against.</p><p><b>Critical Blast</b> The blast deals 2 <a href=\"https://2e.aonprd.com/Traits.aspx?ID=150\">splash</a> damage per damage die of the blast, with the same damage type.</p><p><b>Elemental Resistance</b> fire, water</p><p><b>Aura Junction</b> The aura becomes saturated with humidity, and water moves as you please. Non-magical fires in the aura are extinguished, and creatures in the aura gain fire resistance equal to half your level.</p><p><b>Skill Junction</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=3\">Athletics</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=858\">Underwater Marauder</a></p>",
-  "url": "https://2e.aonprd.com/Elements.aspx?ID=6",
-  "source": "Rage of Elements",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Вода",
+  "html": "<b>Стихийная устойчивость:</b> вода, огонь.<br>\n<b>Сопряжение ауры:</b> воздух в пределах ауры насыщается влагой, а вода в ней движется согласно желанию. Немагический огонь в ауре гаснет, а существа в ауре получают устойчивость к огню, равную половине вашего уровня.\n<br>\n<b>Сопряжение навыка:</b> Атлетика, <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5230\" href=\"https://pf2.ru/feats/underwater marauder\">Подводный мародёр</a>.",
+  "url": "https://pf2.ruhttps://pf2.ru/kineticistelements/water",
+  "source": "Rage of Elements"
  },
  "element-wood": {
-  "name": "Wood",
-  "html": "<p><a href=\"https://2e.aonprd.com/Feats.aspx?Traits=504&amp;include-traits=wood%3Bimpulse&amp;sort=level-asc%2Cname-asc&amp;display=full\">Click here</a> for a pre-filtered list of all Wood impulse feats.</p><p>1d8 bludgeoning or vitality, 30 feet</p><p>You gain temporary Hit Points equal to your level that last until the start of your next turn.</p><p><b>Critical Blast</b> If the target of the critical hit is adjacent to a surface, roots entangle it. The target is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=24\">immobilized</a> and must spend an Interact action to attempt a DC 10 <a href=\"https://2e.aonprd.com/Skills.aspx?ID=3\">Athletics</a> check to pull itself free. The target doesn't become stuck if it is incorporeal, is liquid, or could otherwise escape without effort.</p><p><b>Elemental Resistance</b> poison, wood</p><p><b>Aura Junction</b> Life-giving blossoms spring up around you. Any ally that begins its turn in the aura gains 1 temporary Hit Point that lasts until the start of its next turn. This increases to 2 temporary Hit Points if you're 10th level or higher and to 3 temporary Hit Points if you're 15th level or higher.</p><p><b>Skill Junction</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=16\">Survival</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=851\">Terrain Expertise (forest)</a></p>",
-  "url": "https://2e.aonprd.com/Elements.aspx?ID=7",
-  "source": "Rage of Elements",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Дерево",
+  "html": "<b>Стихийная устойчивость:</b> дерево, яд.<br>\n<b>Сопряжение ауры:</b> вокруг вас расцветают дарующие жизнь цветы. Когда ваш союзник начинает свой ход в пределах ауры, он получает 1 временный ПЗ, который сохраняется до начала его следующего хода. На 10 уровне количество временных ПЗ повышается до 2, а на 15 уровне — до 3.\n<br>\n<b>Сопряжение навыка:</b> Выживание, <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5223\" href=\"https://pf2.ru/feats/terrain expertise\">Знаток местности</a>.",
+  "url": "https://pf2.ruhttps://pf2.ru/kineticistelements/wood",
+  "source": "Rage of Elements"
  },
  "theme-kinesis": {
   "name": "Кинезис",
@@ -86,832 +79,795 @@
   "html": "Impulses of two elements: each needs both."
  },
  "feat-4206": {
-  "name": "Aerial Boomerang",
-  "html": "<p>A blade of shearing wind races away from you in a 60-foot line. Each creature in the area takes 2d4 slashing damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. In the final square of the line, the boomerang whirls in place until the end of your next turn. Any creature that ends its turn in that square has to save against the boomerang.</p><p>On your next turn, you can use a single action, which has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=32\">concentrate</a> trait, to return the boomerang to you. It returns in a line from its square to your current location, with the same effect as the initial line, then the impulse ends. You must have line of effect to the boomerang and be within 60 feet of it.</p><hr><p><b>Level (+2)</b> The damage increases by 1d4.</p>",
+  "name": "Воздушный бумеранг",
+  "html": "Вы метаете сотканное из ветра лезвие, способное рассекать плоть. Все существа на 60-футовой линии получают 2d4 режущего урона (обычное испытание Реакции против вашей классовой СЛ). Бумеранг зависает в последней клетке линии, где остаётся до конца вашего следующего хода. Любое существо, которое заканчивает свой ход в этой клетке, также проходит испытание против бумеранга.<br>\nВо время своего следующего хода вы можете использовать одиночное действие с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/561\" href=\"https://pf2.ru/traits/concentrate\">концентрация</a>, чтобы призвать бумеранг обратно к вам. Он возвращается по прямой линии, начиная из клетки, в которой находится, и заканчивая в вашем текущем пространстве; существа на линии вновь получают урон, как при первоначальном применении бумеранга, после чего действие импульса заканчивается. Вы можете призвать бумеранг только в том случае, если между вами и бумерангом есть линия досягаемости и если расстояние от вас до бумеранга составляет не более 60 футов.\n<hr>\n<b>Уровень (+2):</b> урон увеличивается на 1d4.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "air",
-    "name": "Air"
+    "name": "Воздух"
    },
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4206",
-  "source": "Rage of Elements pg. 24",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/aerial%20boomerang",
+  "source": "Ярость стихий"
  },
  "feat-4207": {
-  "name": "Air Cushion",
-  "html": "<p>Air currents flow upward to slow the target's fall to 60 feet per round. The cushion ends when the target reaches the ground, and the creature takes no damage from the fall. The cushion expires if the creature doesn't reach the ground within 1 minute, but any distance it fell during that minute doesn't count for any damage the creature would take from the fall. You can't use Air Cushion again while you have one in effect.</p><hr><p><b>Level (8th)</b> The range is 120 feet, and you can create cushions for up to 5 falling creatures with one reaction.</p>",
+  "name": "Воздушная подушка",
+  "html": "Вы заставляете воздушные потоки устремиться ввысь, замедляя скорость падения цели до 60 футов за раунд. Действие воздушной подушки заканчивается, как только цель достигает земли — в таком случае существо не получает урона от падения. Кроме того, действие подушки также заканчивается, если существо не достигает земли в течение 1 минуты, однако расстояние, которое оно пролетело в течение этой минуты, не учитывается при расчёте урона от падения. Вы можете повторно использовать Воздушную подушку даже пока сохраняется эффект от её предыдущего применения.\n<hr>\n<b>8 уровень:</b> дистанция увеличивается до 120 футов, и вы можете за одно ответное действие создать воздушные подушки для 5 или менее падающих существ.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "A creature within 60 feet is falling."
+   "Условие": "существо в пределах 60 футов от вас <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2352\" href=\"https://pf2.ru/rules/falling?rule=2352\">падает</a>"
   },
   "traits": [
    {
     "slug": "air",
-    "name": "Air"
+    "name": "Воздух"
    },
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4207",
-  "source": "Rage of Elements pg. 24",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/air%20cushion",
+  "source": "Ярость стихий"
  },
  "feat-4221": {
-  "name": "Armor in Earth",
-  "html": "<p>Stone encases you like armor. The stone armor is medium armor but uses your highest armor proficiency. The stone armor's statistics are: <i>AC Bonus</i> +4; Dex Cap +1; <i>Check Penalty</i> –2; <i>Speed Penalty</i> –10 feet; <i>Strength</i> +3; <i>Bulk</i> 1; <i>Group</i> <a href=\"https://2e.aonprd.com/ArmorGroups.aspx?ID=4\">plate</a>. You gain its <a href=\"https://2e.aonprd.com/Rules.aspx?ID=211\">armor specialization effect</a>. Any bonuses, runes, and magical abilities of your actual armor are suppressed, but any runes that could apply to the stone armor are replicated onto it. The stone armor lasts for 10 minutes, and you can Dismiss this impulse. If you use this impulse again, any existing one ends.</p><hr><p><b>Level (3rd)</b> The armor becomes heavy armor. Its AC Bonus becomes +5, and it gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=202\">bulwark</a> armor trait.</p>",
+  "name": "Каменная броня",
+  "html": "Вы обрастаете каменным доспехом. Этот доспех считается средней бронёй, но использует ваш наивысший уровень умения в обращении с бронёй. Каменная броня обладает следующими характеристиками: <b>бонус КБ</b> +4, <b>макс. Лвк</b> +1, <b>штраф к навыкам</b> –2, <b>штраф к скорости</b> –10 футов, <b>Сила</b> +3, <b>вес</b> 1; <b>группа брони</b> — <a class=\"item-link quicklink item-link--armorgroup\" data-key=\"armorgroup/4\" href=\"https://pf2.ru/armorgroups/plate\">латная</a>. Вы получаете <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2179\" href=\"https://pf2.ru/rules/armor specialization effects?rule=2179\">эффект привычной брони</a>. Все бонусы, руны и магические способности надетой на вас брони подавляются, однако все начертанные на ней руны, которые могли бы применяться к каменной броне, копируются на неё. Каменная броня действует 10 минут, и вы можете использовать <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2311\" href=\"https://pf2.ru/actions/dismiss\">Прекращение</a> для этого импульса. Если вы используете этот импульс снова, действие предыдущей Каменной брони немедленно заканчивается.\n<hr>\n<b>3 уровень:</b> броня становится тяжёлой. Её бонус КБ увеличивается до +5, и она получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/549\" href=\"https://pf2.ru/traits/bulwark\">закрытая</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "earth",
-    "name": "Earth"
+    "name": "Земля"
    },
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4221",
-  "source": "Rage of Elements pg. 26",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/armor%20in%20earth",
+  "source": "Ярость стихий"
  },
  "feat-4236": {
-  "name": "Burning Jet",
-  "html": "<p>A condensed burst of flame shoots behind you, propelling you forward with its sheer force. Stride up to 40 feet in a straight line. Movement from this impulse ignores <a href=\"https://2e.aonprd.com/Rules.aspx?ID=453\">difficult terrain</a> and doesn't trigger reactions.</p><hr><p><b>Level (6th)</b> The maximum distance of the Stride is 60 feet. You can choose to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=81\">Leap</a> up to 40 feet in any direction instead of Striding. If you're in the air at the end of this Leap, you fall normally.</p><p><b>Level (10th)</b> As 6th level, but you hover briefly after leaping into the air. If you Leap, you don't fall until the end of your next turn. If you use Burning Jet again on a subsequent turn, you remain airborne.</p>",
+  "name": "Пылающий прыжок",
+  "html": "У вас за спиной возникает поток ревущего пламени, с силой толкающий вас вперёд. Вы совершаете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2305\" href=\"https://pf2.ru/actions/stride\">Перемещение</a> по прямой линии на расстояние вплоть до 40 футов, во время которого игнорируете пересечённую местность; это движение не провоцирует ответных действий.\n<hr>\n<b>6 уровень:</b> максимальная дистанция Перемещения увеличивается до 60 футов. Кроме того, вместо Перемещения вы можете совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2298\" href=\"https://pf2.ru/actions/leap\">Прыжок</a> в любом направлении на расстояние вплоть до 40 футов. Если по окончании прыжка вы оказываетесь в воздухе, то немедленно падаете.<br>\n<b>10 уровень:</b> аналогично 6 уровню, однако по окончании прыжка вы можете зависнуть в воздухе. Если вы совершили Прыжок, то не падаете до конца вашего следующего хода. Если на следующем ходу вы используете этот импульс повторно, то останетесь в воздухе ещё на один ход.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "fire",
-    "name": "Fire"
+    "slug": "impulse",
+    "name": "Импульс"
    },
    {
-    "slug": "impulse",
-    "name": "Impulse"
+    "slug": "fire",
+    "name": "Огонь"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4236",
-  "source": "Rage of Elements pg. 28",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/burning%20jet",
+  "source": "Ярость стихий"
  },
  "feat-4266": {
-  "name": "Deflecting Wave",
-  "html": "<p>A cascade of water blunts or disperses the incoming attack. You gain resistance to damage from the triggering effect equal to your level if it's bludgeoning or slashing, or double your level if it's acid or fire damage. If the effect deals more than one applicable type of damage, apply the highest resistance, but apply it only once.</p>",
+  "name": "Отклоняющая волна",
+  "html": "Вы создаёте водяную завесу, которая смягчает удары, тушит огонь и смывает прочь кислоту. Вы получаете устойчивость к урону от спровоцировавшего эффекта, равную вашему уровню (для дробящего или режущего урона) или вашему удвоенному уровню (для урона кислотой или огнём). Если эффект наносит урон нескольких подходящих типов, то применяется наибольшая устойчивость, однако только один раз.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're aware of the hostile effect, and you aren't <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> against it.",
-   "Trigger": "You would take acid, bludgeoning, fire, or slashing damage from an enemy's attack, spell, or other hostile effect."
+   "Условие": "вы получаете дробящий урон, режущий урон, урон кислотой или урон огнём от атаки, заклинания или иного исходящего от противника враждебного эффекта",
+   "Требования": "вы осведомлены о враждебном эффекте и не <span class=\"rhombus-wrap\">"
   },
   "traits": [
    {
+    "slug": "water",
+    "name": "Вода"
+   },
+   {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "primal",
-    "name": "Primal"
-   },
-   {
-    "slug": "water",
-    "name": "Water"
+    "name": "Первобытный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4266",
-  "source": "Rage of Elements pg. 32",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/deflecting%20wave",
+  "source": "Ярость стихий"
  },
  "feat-4183": {
-  "name": "Elemental Familiar (Kineticist)",
-  "html": "<p>A small creature made of elemental matter springs forth from your kinetic gate. This elemental <a href=\"https://2e.aonprd.com/Rules.aspx?ID=160\">familiar</a> appears to be made of one of your kinetic elements, though it might have unusual or distinguishing aspects. Like other familiars, your elemental familiar can assist you in various tasks and on adventures. You gain an <a href=\"https://2e.aonprd.com/Familiars.aspx?ID=93\">elemental familiar</a> with the trait of one of your kinetic elements. If you have more than one kinetic element, you can change the element you've selected for your familiar to a different one of your kinetic elements each time you make your daily preparations. The familiar uses your Constitution modifier to determine its Perception, <a href=\"https://2e.aonprd.com/Skills.aspx?ID=1\">Acrobatics</a>, and <a href=\"https://2e.aonprd.com/Skills.aspx?ID=15\">Stealth</a> modifiers.</p>",
+  "name": "Стихийный фамильяр (кинетик)",
+  "html": "Ваши кинетические врата порождают небольшое существо, чьё тело соткано из стихийной материи. Это — ваш стихийный фамильяр, и он выглядит так, словно полностью состоит из одной из ваших кинетических стихий, хотя это и не мешает ему обладать какими-то отличительными чертами. Как и обычные фамильяры, стихийный фамильяр может помогать вам в выполнении всевозможных задач. Вы получаете <a class=\"item-link quicklink link--popup item-link--familiarability\" data-key=\"familiarability/112\" href=\"https://pf2.ru/familiarabilities/elemental\">стихийного фамильяра</a>, который обладает дескриптором одной из ваших кинетических стихий. Если вами выбрано более одной кинетической стихии, во время ежедневной подготовки вы можете заменить стихию фамильяра на иную доступную вам стихию. Для определения модификаторов Внимания, Акробатики и Скрытности фамильяр использует ваш модификатор Выносливости.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4183",
-  "source": "Rage of Elements pg. 20",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/elemental%20familiar%20(kineticist)",
+  "source": "Ярость стихий"
  },
  "feat-4237": {
-  "name": "Eternal Torch",
-  "html": "<p>You open a connection to your kinetic gate, large enough for a torch flame to flow. You create a magical, <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=60\">torch</a>-like flame within 120 feet in any color you choose. It's as bright and hot as a torch. You can have it orbit a target willing creature or emit from a target object that's unattended or attended by a willing creature. If you create a flame on a weapon, you still need to use it as an <a href=\"https://2e.aonprd.com/Rules.aspx?ID=224\">improvised weapon</a> to attack with the flame, just as with a torch.</p><p>The flame has an unlimited duration. You can have a maximum number of Eternal Torches equal to your Constitution modifier, and you can Dismiss each torch individually.</p><hr><p><b>Level (8th)</b> All your torches—even ones you already created— shed <a href=\"https://2e.aonprd.com/Rules.aspx?ID=407\">bright light</a> in a 60-foot radius (and <a href=\"https://2e.aonprd.com/Rules.aspx?ID=408\">dim light</a> for the next 60 feet).</p>",
+  "name": "Вечный огонь",
+  "html": "Вы создаёте ведущий к вашим кинетическим вратам канал, достаточно широкий, чтобы на другом его конце загорелся неугасимый огонь. Вы создаёте магическое пламя в пределах 120 футов от вас, по яркости и температуре аналогичное <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2760\" href=\"https://pf2.ru/equipment/torch\">факелу</a> и имеющее любой цвет по вашему выбору. Вы можете заставить его вращаться вокруг согласного существа или разместить его на бесхозном или находящемся у согласного существа объекте. Если вы размещаете пламя на оружии, то для того, чтобы атаковать пламенем, вам придётся использовать его в качестве импровизированного оружия, как если бы вы атаковали факелом.<br>\nПламя способно существовать неограниченно долго, однако количество вечных огней, горение которых вы можете единовременно поддерживать, равно вашему модификатору Выносливости. Вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2311\" href=\"https://pf2.ru/actions/dismiss\">Прекратить</a> существование каждого вечного огня по отдельности.\n<hr>\n<b>8 уровень:</b> все ваши Вечные огни, даже те, которые были созданы вами ранее, дают яркий свет в радиусе 60 футов (и тусклый свет ещё на 60 футов).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "fire",
-    "name": "Fire"
+    "slug": "impulse",
+    "name": "Импульс"
    },
    {
-    "slug": "impulse",
-    "name": "Impulse"
+    "slug": "manipulate",
+    "name": "Манипуляция"
+   },
+   {
+    "slug": "fire",
+    "name": "Огонь"
+   },
+   {
+    "slug": "primal",
+    "name": "Первобытный"
    },
    {
     "slug": "light",
-    "name": "Light"
-   },
-   {
-    "slug": "manipulate",
-    "name": "Manipulate"
-   },
-   {
-    "slug": "primal",
-    "name": "Primal"
+    "name": "Свет"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4237",
-  "source": "Rage of Elements pg. 28",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/eternal%20torch",
+  "source": "Ярость стихий"
  },
  "feat-4184": {
-  "name": "Extended Kinesis",
-  "html": "<p>You've refined the control you can exert over your elements. Add the following options to Base Kinesis. <ul><li><b>Proliferate</b> You cause an existing element to expand. This works like the generate option, except that you can either create an equal quantity of the element in the same square as its source or in an adjacent square, or cause the element to expand to fill its square (making a flame bigger or turning a twig into a small tree, for example). After you proliferate an element, it reacts to the environment naturally—water you proliferated into thin air would splash back down, for example. This affects only natural forms of the element, not durable, crafted goods.</li><li><b>Regulate</b> (air, fire, metal, or water only) You change the temperature of an existing element, making it colder or warmer. This can snuff out a flame or turn water to ice or steam. After this change, the element cools or warms naturally unless you Sustain the impulse. An item that gets cold or hot enough (as determined by the GM) can be used as an improvised weapon that deals 1 cold damage or 1 fire damage in addition to the damage the GM determines for the improvised weapon.</li><li><b>Sculpt</b> (earth, metal, or wood only) Reshape an existing element into a small object of a design you choose. It looks crude and artificial on close examination. The sculpted element can be shaped into a functional short tool (or a long tool if your Base Kinesis can affect 1 Bulk or greater). It's too fragile and artificial to be used as a weapon or have any monetary value.</li></ul></p>",
-  "prereqText": "Base Kinesis",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Actions.aspx?ID=2126\">Base Kinesis</a>",
+  "name": "Расширенный кинез",
+  "html": "Вы научились лучше управлять стихиями. Используя Базовой кинез, вы можете также выбрать один из следующих вариантов.\n<ul>\n<li>\n<b>Лепка:</b> (только дерево, земля или металл): вы изменяете очертания существующего фрагмента стихии, превращая его в небольшой объект желаемого вами вида. При близком рассмотрении он выглядит грубым и искусственным. Преобразованный таким образом элемент может быть использован в качестве короткого инструмента (или длинного инструмента, если ваш Базовый кинез может влиять на объекты весом 1 и более). Он слишком хрупок и слишком неестественно выглядит, чтобы его можно было использовать в качестве оружия или чтобы обладать какой-либо денежной ценностью.</li>\n<li>\n<b>Разрастание:</b> вы заставляете увеличиться в размерах уже существующий фрагмент стихии. Эта опция работает аналогично Созданию, но с некоторыми изменениями: вы можете либо создать новый фрагмент стихии в равном исходному количестве в той же клетке, в которой находится существующий фрагмент, или в соседней с ней, либо заставить элемент разрастись, чтобы полностью заполнить клетку (например, заставляя пламя разгореться или превращая веточку в небольшое дерево). После разрастания фрагмент реагирует на окружающую среду естественным образом — например, появившаяся в воздухе вода сольётся вниз. Разрастание можно использовать только на естественные формы стихии и нельзя на прочные рукотворные предметы.</li>\n<li>\n<b>Регуляция:</b> (только вода, воздух, металл или огонь): вы изменяете температуру существующего фрагмента стихии, остужая его или нагревая. Таким образом можно в том числе погасить пламя или обратить воду в лёд или пар. После регуляции фрагмент остывает или нагревается естественным образом, хотя вы можете сохранять изменённое состояние за счёт <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддержания</a> импульса. Предмет, который стал достаточно холодным или горячим (на усмотрение ведущего), может быть использован в качестве импровизированного оружия, которое помимо определённого ведущим урона импровизированного оружия дополнительно наносит 1 урон холодом или 1 урон огнём.</li>\n</ul>",
+  "prereqText": "Базовый кинез",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2126\" href=\"https://pf2.ru/actions/base kinesis\">Базовый кинез</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4184",
-  "source": "Rage of Elements pg. 20",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/extended%20kinesis",
+  "source": "Ярость стихий"
  },
  "feat-4251": {
-  "name": "Flash Forge",
-  "html": "<p>An artificial metal object forms in the hands of you or a willing ally within 30 feet. You can choose a level 0, common, handheld <a href=\"https://2e.aonprd.com/Weapons.aspx\">weapon</a> or piece of <a href=\"https://2e.aonprd.com/Equipment.aspx?Category=1\">adventuring gear</a> of 1 Bulk or less. The item is entirely made from metal, making some items impossible or impractical to use (if it's unclear, the GM decides). You can make items with simple moving parts or magnetism, like a compass, poor lock, or merchant's scale. The item lasts for 10 minutes, but each time it's used, the user must succeed at a DC 5 flat check or the item is destroyed after the action is completed.</p>",
+  "name": "Мгновенная ковка",
+  "html": "Вы воплощаете металлический предмет, который появляется в руках у вас или у находящегося в пределах 30 футов от вас согласного союзника. Это должен быть <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/557\" href=\"https://pf2.ru/traits/common\">обычный</a> предмет 0 уровня, являющийся удерживаемым в руке оружием или <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2208\" href=\"https://pf2.ru/rules/adventuring gear?rule=2208\">снаряжением искателя приключений</a> весом 1 или менее. Предмет целиком состоит из металла, что делает существование некоторых предметов невозможным, а некоторые возможные предметы непригодными к использованию (в спорных ситуациях решение остаётся за ведущим). Вы можете создавать предметы с несложными движущимися частями или обладающие магнитными свойствами, такие как <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2716\" href=\"https://pf2.ru/equipment/compass\">компас</a>, дешёвый <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2731\" href=\"https://pf2.ru/equipment/lock\">замок</a> или <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2734\" href=\"https://pf2.ru/equipment/merchant's scale\">торговые весы</a>. Предмет существует на протяжении 10 минут, однако при каждом его использовании персонаж должен пройти чистую проверку со СЛ 5, и при провале предмет разрушается сразу после использования.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "metal",
-    "name": "Metal"
+    "name": "Металл"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4251",
-  "source": "Rage of Elements pg. 30",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/flash%20forge",
+  "source": "Ярость стихий"
  },
  "feat-4238": {
-  "name": "Flying Flame",
-  "html": "<p>A Tiny shape of flame appears, taking a form of your choice—such as a bird, an arrow, or a simple sphere. It Flies from you up to 30 feet in a path you choose. Each creature it passes through takes 1d6 fire damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. A creature attempts only one save, even if the flame passes through it multiple times.</p><hr><p><b>Level (+2)</b> The damage increases by 1d6.</p>",
+  "name": "Летучее пламя",
+  "html": "Возле вас появляется маленький язычок пламени, принимающий желаемую вами форму — например, птицы, стрелы или обычной сферы. Пламя летит из вашей клетки по выбранному вами пути на расстояние вплоть до 30 футов. Существа, через пространство которых оно проходит, получают 1d6 урона огнём (обычное испытанием Реакции против вашей классовой СЛ). Каждое существо проходит только одно испытание и получает урон лишь единожды, даже если пламя проходит через него несколько раз.\n<hr>\n<b>Уровень (+2):</b> урон увеличивается на 1d6.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "fire",
-    "name": "Fire"
+    "slug": "impulse",
+    "name": "Импульс"
    },
    {
-    "slug": "impulse",
-    "name": "Impulse"
+    "slug": "fire",
+    "name": "Огонь"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4238",
-  "source": "Rage of Elements pg. 28",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/flying%20flame",
+  "source": "Ярость стихий"
  },
  "feat-4208": {
-  "name": "Four Winds",
-  "html": "<p>Mimicking the <a href=\"https://2e.aonprd.com/Monsters.aspx?ID=2614\">anemoi</a>—monarchs of the four winds—you propel four creatures. Target up to four willing creatures within 30 feet of you. Each of those creatures can Stride up to half its Speed. If it has a fly Speed, it can instead Fly up to half its fly Speed.</p><hr><p><b>Level (10th)</b> The targets move up to full Speed instead of half.</p>",
+  "name": "Четыре ветра",
+  "html": "Подражая <a class=\"item-link quicklink item-link--monster\" data-key=\"monster/2614\" href=\"https://pf2.ru/monsters/anemos\">анемосам</a> — повелителям четырёх ветров, — вы способны пробудить у окружающих желание двигаться вперёд. Выберите до четырёх согласных существ в пределах 30 футов от вас. Каждое из них может совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2305\" href=\"https://pf2.ru/actions/stride\">Перемещение</a> на расстояние вплоть до половины его скорости. Если у существа есть скорость полёта, оно вместо этого может совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2312\" href=\"https://pf2.ru/actions/fly\">Полёт</a> на расстояние вплоть до половины своей скорости полёта.\n<hr>\n<b>10 уровень:</b> цели могут переместиться на расстояние вплоть до своей полной скорости вместо половины.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "air",
-    "name": "Air"
+    "name": "Воздух"
    },
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4208",
-  "source": "Rage of Elements pg. 24",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/four%20winds",
+  "source": "Ярость стихий"
  },
  "feat-4281": {
-  "name": "Fresh Produce",
-  "html": "<p>You grow a nourishing nut, vegetable, seed, or fruit. Choose a creature in your kinetic aura. The produce grows in their open hand, or at their feet if they have no open hands. The produce has light Bulk. A creature can eat it with an Interact action to regain 1d4 + 1 HP; this is a healing vitality effect. The creature feels full for 10 minutes, during which it has resistance 2 to void damage and can't eat another piece of produce. Produce not consumed by the start of your next turn withers away.</p><hr><p><b>Level (+2)</b> The healing increases by 1d4+5, and the resistance increases by 2.</p>",
+  "name": "Свежий урожай",
+  "html": "Вы выращиваете питательный орех, овощ или фрукт. Выберите существо в вашей кинетической ауре. Плод появляется у него в свободной руке или у его ног, если руки заняты. Вес плода — лёгкий. Существо может съесть плод при помощи <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2297\" href=\"https://pf2.ru/actions/interact\">Взаимодействия</a>, при этом восстанавливая 1d4 + 1 ПЗ (это эффект обладает дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/623\" href=\"https://pf2.ru/traits/healing\">исцеление</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/509\" href=\"https://pf2.ru/traits/vitality\">жизнь</a>). В течение следующих 10 минут существо чувствует удивительную сытость, получая устойчивость 2 к урону пустотой, но лишаясь возможность съесть ещё один созданный при помощи Свежего урожая плод. Несъеденные до начала вашего следующего хода плоды рассыпаются в прах.\n<hr>\n<b>Уровень (+2):</b> исцеление увеличивается на 1d4 + 5, а устойчивость — на 2.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "healing",
-    "name": "Healing"
-   },
-   {
-    "slug": "impulse",
-    "name": "Impulse"
-   },
-   {
-    "slug": "plant",
-    "name": "Plant"
-   },
-   {
-    "slug": "primal",
-    "name": "Primal"
+    "slug": "wood",
+    "name": "Дерево"
    },
    {
     "slug": "vitality",
-    "name": "Vitality"
+    "name": "Жизнь"
    },
    {
-    "slug": "wood",
-    "name": "Wood"
+    "slug": "impulse",
+    "name": "Импульс"
+   },
+   {
+    "slug": "healing",
+    "name": "Исцеление"
+   },
+   {
+    "slug": "primal",
+    "name": "Первобытный"
+   },
+   {
+    "slug": "plant",
+    "name": "Растение"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4281",
-  "source": "Rage of Elements pg. 34",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/fresh%20produce",
+  "source": "Ярость стихий"
  },
  "feat-4222": {
-  "name": "Geologic Attunement",
-  "html": "<p>You tune to the earth and stone around you, extending your senses through it in rippling waves. You gain <a href=\"https://2e.aonprd.com/MonsterAbilities.aspx?ID=40\">tremorsense</a> (<a href=\"https://2e.aonprd.com/Rules.aspx?ID=412\">imprecise</a>) in your kinetic aura. Once per round, you can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=97\">Point Out</a> a creature you can sense with tremorsense as a free action.</p><hr><p><b>Level (13th)</b> The tremorsense becomes <a href=\"https://2e.aonprd.com/Rules.aspx?ID=411\">precise</a>.</p>",
+  "name": "Геологическая настройка",
+  "html": "Вы настраиваетесь на землю и камень вокруг, ощущая распространяющуюся по ним вибрацию. Вы получаете вспомогательный способ восприятия: <a class=\"item-link quicklink link--popup item-link--monsterability\" data-key=\"monsterability/82\" href=\"https://pf2.ru/monsterabilities/tremorsense\">виброчувствительность</a> в пределах вашей кинетической ауры. Один раз в раунд вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2315\" href=\"https://pf2.ru/actions/point out\">Указать</a> на существо, которое вы ощущаете с помощью виброчувствительности, в качестве свободного действия.\n<hr>\n<b>13 уровень:</b> виброчувствительность становится точным способом восприятия.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "earth",
-    "name": "Earth"
+    "name": "Земля"
    },
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    },
    {
     "slug": "stance",
-    "name": "Stance"
+    "name": "Стойка"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4222",
-  "source": "Rage of Elements pg. 26",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/geologic%20attunement",
+  "source": "Ярость стихий"
  },
  "feat-4282": {
-  "name": "Hail of Splinters",
-  "html": "<p>A fusillade of jagged splinters flies from you. Creatures in a 30-foot cone take 1d4 piercing damage and 1d4 <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent bleed damage</a> with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC.</p><hr><p><b>Level (+2)</b> Each type of damage increases by 1d4.</p>",
+  "name": "Град щепок",
+  "html": "Вы отправляете в полёт целый шквал зазубренных щепок. Все существа в 30-футовом конусе получают 1d4 колющего урона и 1d4 <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительного урона от кровотечения</a> (обычное испытание Реакции против вашей классовой СЛ).\n<hr>\n<b>Уровень (+2):</b> урон каждого типа увеличивается на 1d4.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "impulse",
-    "name": "Impulse"
+    "slug": "wood",
+    "name": "Дерево"
    },
    {
-    "slug": "overflow",
-    "name": "Overflow"
+    "slug": "impulse",
+    "name": "Импульс"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    },
    {
-    "slug": "wood",
-    "name": "Wood"
+    "slug": "overflow",
+    "name": "Переполнение"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4282",
-  "source": "Rage of Elements pg. 34",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/hail%20of%20splinters",
+  "source": "Ярость стихий"
  },
  "feat-4283": {
-  "name": "Hardwood Armor",
-  "html": "<p>Wood and bark grow over your body like armor. This hardwood armor is medium armor but uses your highest armor proficiency. The wooden armor's statistics are: <i>AC Bonus</i> +3; <i>Dex Cap</i> +2; <i>Check Penalty</i> –2; <i>Speed Penalty</i> –5 feet; <i>Strength</i> +2; <i>Bulk</i> 1; <i>Group</i> <a href=\"https://2e.aonprd.com/ArmorGroups.aspx?ID=7\">wood</a>. Any bonuses, runes, and magical abilities of your actual armor are suppressed, but any runes that could apply to the hardwood armor are replicated onto it.</p><p>When you use this impulse, you can also create a <a href=\"https://2e.aonprd.com/Shields.aspx?ID=18\">wooden shield</a> in a free hand. You can <a href=\"https://2e.aonprd.com/Feats.aspx?ID=839\">Shield Block</a> with this shield even if you don't have that feat. The hand wielding this shield counts as a free hand for using impulses. The shield decays in an instant if it becomes <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=2\">broken</a> or leaves your grasp.</p><p>The armor lasts for 10 minutes, and you can Dismiss this impulse. If you use this impulse again, any existing one ends.</p><hr><p><b>Level (+3)</b> The shield's Hardness increases by 1, its HP by 4, and its BT by 2.</p>",
+  "name": "Дубовая броня",
+  "html": "Ваше тело покрывается корой и древесиной, облекаясь в них словно в доспех. Этот доспех считается средней бронёй, но использует ваш наивысший уровень умения в обращении с бронёй. Дубовая броня обладает следующими характеристиками: <b>бонус к КБ</b> +3, <b>макс. Лвк</b> +2, <b>штраф к навыкам</b> –2, <b>штраф к скорости</b> –5 футов, <b>Сила</b> +2, <b>вес</b> 1; <b>группа брони</b> — <a class=\"item-link quicklink item-link--armorgroup\" data-key=\"armorgroup/7\" href=\"https://pf2.ru/armorgroups/wood\">деревянная</a>. Все бонусы, руны и магические способности надетой на вас брони подавляются, однако все начертанные на ней руны, которые могли бы применяться к дубовой броне, копируются на неё.<br>\nПри использовании импульса вы также можете создать в свободной руке деревянный щит. Вы можете использовать его для <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5212\" href=\"https://pf2.ru/feats/shield block\">Блока щитом</a>, даже если у вас нет соответствующей черты. Рука со щитом считается свободной для использования импульсов. При <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/60\" href=\"https://pf2.ru/conditions/broken\">поломке</a> щит немедленно рассыпается грудой гнили, также как и если вы выпускаете его из рук.<br>\nБроня существует 10 минут, и вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2311\" href=\"https://pf2.ru/actions/dismiss\">Прекратить</a> импульс досрочно. Если вы используете этот импульс снова, действие предыдущей Дубовой брони немедленно заканчивается.\n<hr>\n<b>Уровень (+3):</b> твёрдость щита увеличивается на 1, ПЗ на 4, ПП на 2.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
+    "slug": "wood",
+    "name": "Дерево"
+   },
+   {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "primal",
-    "name": "Primal"
-   },
-   {
-    "slug": "wood",
-    "name": "Wood"
+    "name": "Первобытный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4283",
-  "source": "Rage of Elements pg. 34",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/hardwood%20armor",
+  "source": "Ярость стихий"
  },
  "feat-4252": {
-  "name": "Magnetic Pinions",
-  "html": "<p>Small pieces of metal fly from you, propelled with magnetism at great velocity. Make ranged impulse attack rolls against up to three creatures within 60 feet of you; you gain a +1 circumstance bonus to your attack roll against any target wearing metal armor or made of metal. All three attacks count toward your multiple attack penalty, but it doesn't increase until after all the attacks. The metal pieces deal 1d4 bludgeoning damage and 1d4 piercing damage on a hit (or double damage on a critical hit).</p><hr><p><b>Level (+2)</b> Each type of damage increases by 1d4.</p>",
+  "name": "Стальные перья",
+  "html": "От вас с огромной скоростью разлетаются мелкие кусочки металла, которыми вы управляете при помощи магнетизма. Совершите проверки дистанционных атак импульсом по одному, двум или трём существам, находящимся в пределах 60 футов от вас. Вы получаете ситуативный бонус +1 к проверкам атак против целей, которые носят металлический доспех или состоят из металла. Все три атаки учитываются при определении штрафа за последовательные атаки, но его значение не увеличивается, пока вы не совершите все три. При попадании вы наносите 1d4 дробящего и 1d4 колющего урона (двойной урон при критическом попадании).\n<hr>\n<b>Уровень (+2):</b> урон каждого типа увеличивается на 1d4.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "attack",
-    "name": "Attack"
-   },
-   {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "metal",
-    "name": "Metal"
+    "name": "Металл"
+   },
+   {
+    "slug": "primal",
+    "name": "Первобытный"
    },
    {
     "slug": "overflow",
-    "name": "Overflow"
-   },
-   {
-    "slug": "primal",
-    "name": "Primal"
+    "name": "Переполнение"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4252",
-  "source": "Rage of Elements pg. 30",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/magnetic%20pinions",
+  "source": "Ярость стихий"
  },
  "feat-4253": {
-  "name": "Metal Carapace",
-  "html": "<p>Sheets of bent and rusted metal cover you in an armored shell. The carapace is medium armor but uses your highest armor proficiency. The carapace's statistics are: <i>AC Bonus</i> +3; <i>Dex Cap</i> +2; <i>Check Penalty</i> –2; <i>Speed Penalty</i> –5 feet; <i>Strength</i> +2; <i>Bulk</i> 2; <i>Group</i> <a href=\"https://2e.aonprd.com/ArmorGroups.aspx?ID=4\">plate</a>; <i>Armor Traits</i> <a href=\"https://2e.aonprd.com/Traits.aspx?ID=205\">noisy</a>. Any bonuses, runes, and magical abilities of your actual armor are suppressed, but any that could apply to the metal carapace are replicated onto it.</p><p>When you use this impulse, you can also create a rusty steel shield in a free hand, which uses the statistics of a regular <a href=\"https://2e.aonprd.com/Shields.aspx?ID=19\">steel shield</a>. You can <a href=\"https://2e.aonprd.com/Feats.aspx?ID=839\">Shield Block</a> with this shield even if you don't have that feat. The hand wielding this shield counts as a free hand for using impulses. The shield crumbles to flakes of rust if it becomes <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=2\">broken</a> or leaves your grasp.</p><p>The impulse lasts for 10 minutes, and you can Dismiss this impulse. If you use this impulse again, any existing one ends. The metal is rusted and fragile. If you take damage from a critical hit, the metal shatters and the impulse ends.</p><hr><p><b>Level (+3)</b> The shield's Hardness increases by 1, its HP by 4, and its BT by 2.</p>",
+  "name": "Металлический панцирь",
+  "html": "Вы покрываетесь ржавыми и изогнутыми металлическими пластинами, образующими защитный панцирь. Панцирь считается средней бронёй, но использует ваш наивысший уровень умения в обращении с бронёй. Панцирь обладает следующими характеристиками: <b>бонус к КБ</b> +3, <b>макс. Лвк</b> +2, <b>штраф к навыкам</b> –2, <b>штраф к скорости</b> –5 футов, <b>Сила</b> +2, <b>вес</b> 2; <b>группа брони</b> — <a class=\"item-link quicklink item-link--armorgroup\" data-key=\"armorgroup/4\" href=\"https://pf2.ru/armorgroups/plate\">латная</a>. Кроме того, он обладает дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/660\" href=\"https://pf2.ru/traits/noisy\">шумная</a>. Все бонусы, руны и магические способности надетой на вас брони подавляются, однако все начертанные на ней руны, которые могли бы применяться к металлическому панцирю, копируются на него.<br>\nПри использовании импульса вы также можете создать в свободной руке ржавый стальной щит, по характеристикам аналогичный обычному стальному щиту. Вы можете использовать его для <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5212\" href=\"https://pf2.ru/feats/shield block\">Блока щитом</a>, даже если у вас нет соответствующей черты. Рука со щитом считается свободной для использования импульсов. При <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/60\" href=\"https://pf2.ru/conditions/broken\">поломке</a> щит немедленно рассыпается грудой ржавой трухи, также как и если вы выпускаете его из рук.<br>\nБроня существует 10 минут, и вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2311\" href=\"https://pf2.ru/actions/dismiss\">Прекратить</a> импульс досрочно. Если вы используете этот импульс снова, действие предыдущего Металлического панциря немедленно заканчивается. Составляющий панцирь металл весьма хрупок, и при получении урона от критического удара панцирь разрушается, а действие импульса прекращается.\n<hr>\n<b>Уровень (+3):</b> твёрдость щита увеличивается на 1, ПЗ на 4, ПП на 2.\n--",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "metal",
-    "name": "Metal"
+    "name": "Металл"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4253",
-  "source": "Rage of Elements pg. 30",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/metal%20carapace",
+  "source": "Ярость стихий"
  },
  "feat-4267": {
-  "name": "Ocean's Balm",
-  "html": "<p>A blessing of the living sea salves wounds and douses flames. Touch a willing living creature. It regains 1d8 Hit Points and gains resistance 2 to fire for 1 minute. If it has <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent fire damage</a>, it can attempt a flat check to remove it with especially appropriate help. The target is temporarily immune to healing from Ocean's Balm for 10 minutes.</p><hr><p><b>Level (+2)</b> The healing increases by 1d8, and the resistance increases by 1.</p>",
+  "name": "Океанический бальзам",
+  "html": "Благословение полного жизни моря способно не только тушить пламя, но и залечивать раны. Вы касаетесь согласного живого существа, и оно восстанавливает 1d8 ПЗ и получает устойчивость к огню 2 на 1 минуту. Если существо получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительный урон</a> огнём, оно может пройти чистую проверку, чтобы немедленно прекратить его действие (это считается особо эффективной помощью). Затем цель становится временно невосприимчивой к исцелению от этого импульса на 10 минут.\n<hr>\n<b>Уровень (+2):</b> исцеление увеличивается на 1d8, а устойчивость к огню — на 1.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "healing",
-    "name": "Healing"
-   },
-   {
-    "slug": "impulse",
-    "name": "Impulse"
-   },
-   {
-    "slug": "manipulate",
-    "name": "Manipulate"
-   },
-   {
-    "slug": "primal",
-    "name": "Primal"
+    "slug": "water",
+    "name": "Вода"
    },
    {
     "slug": "vitality",
-    "name": "Vitality"
-   },
-   {
-    "slug": "water",
-    "name": "Water"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4267",
-  "source": "Rage of Elements pg. 32",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-4239": {
-  "name": "Scorching Column",
-  "html": "<p>With an upward gesture, you shape a vertical column of extreme heat. The cylinder is 10 feet in diameter and 30 feet high, and the bottom must be within 60 feet of you. Each creature in the area takes 1d6 fire damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC.</p><p>The flame remains briefly, making all squares in the column <a href=\"https://2e.aonprd.com/Rules.aspx?ID=454\">hazardous terrain</a> until the end of your next turn, and you can Sustain the impulse up to 1 minute. A creature takes 1 fire damage each time it moves into one of these squares.</p><hr><p><b>Level (+3)</b> The initial damage increases by 1d6, and the hazardous terrain damage increases by 2.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "fire",
-    "name": "Fire"
+    "name": "Жизнь"
    },
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
-    "slug": "overflow",
-    "name": "Overflow"
-   },
-   {
-    "slug": "primal",
-    "name": "Primal"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4239",
-  "source": "Rage of Elements pg. 28",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-4254": {
-  "name": "Shard Strike",
-  "html": "<p>Jagged metal shards form in the air and lash out from you. You choose shards or spines, which changes the area, damage type, and critical failure effect. Each creature in the area attempts a basic Reflex save against your class DC. Shards deal 1d6 slashing damage in a 15-foot cone, and a creature that critically fails takes 1d6 <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent bleed damage</a>. Spines deal 1d6 piercing damage in a 30-foot line, and a creature that critically fails is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=3\">clumsy 1</a> until the start of your next turn.</p><hr><p><b>Level (+2)</b> The damage increases by 1d6.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "impulse",
-    "name": "Impulse"
-   },
-   {
-    "slug": "metal",
-    "name": "Metal"
-   },
-   {
-    "slug": "primal",
-    "name": "Primal"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4254",
-  "source": "Rage of Elements pg. 30",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-4223": {
-  "name": "Stepping Stones",
-  "html": "<p>Disks of rock fly to points that you designate to make a new path. You can set them horizontally to make a path across the ground or atop a liquid, or anchor them into a vertical surface to make steps. The path can be up to 20 feet (4 squares) long, and steps can extend up to 10 feet up the side of the surface. All squares must be contiguous and within 60 feet of you. Moving across the path lets a creature ignore <a href=\"https://2e.aonprd.com/Rules.aspx?ID=453\">difficult terrain</a> and <a href=\"https://2e.aonprd.com/Rules.aspx?ID=454\">hazardous terrain</a> from the ground beneath it. The disks last until the end of your next turn, but you can Sustain the impulse.</p><hr><p><b>Level (+2)</b> Increase the length of the path by 10 feet or the height of the steps by 5 feet, and increase the maximum distance away from you a square can be by 10 feet.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "earth",
-    "name": "Earth"
-   },
-   {
-    "slug": "impulse",
-    "name": "Impulse"
+    "slug": "healing",
+    "name": "Исцеление"
    },
    {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Манипуляция"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4223",
-  "source": "Rage of Elements pg. 26",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/ocean's%20balm",
+  "source": "Ярость стихий"
  },
- "feat-4268": {
-  "name": "Tidal Hands",
-  "html": "<p>With an emphatic gesture, you create waves that rush out from you in the shape of your hands. You either form two 15-foot cones that don't overlap or you combine the hands into one 30-foot cone. Each creature in a wave takes 1d8 bludgeoning damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. If a creature critically fails, you also <a href=\"https://2e.aonprd.com/Rules.aspx?ID=451\">push</a> that creature 5 feet.</p><hr><p><b>Level (+2)</b> The damage increases by 1d8.</p>",
+ "feat-4239": {
+  "name": "Столп жара",
+  "html": "Воздев руку вверх, вы создаёте столп испепеляющего жара. Область действия импульса — цилиндр диаметром 10 футов и высотой 30 футов, основание которого должно находиться в пределах 60 футов от вас. Существа в области получают 1d6 урона огнём (обычное испытание Реакции против вашей классовой СЛ).\nВ течение непродолжительного времени жар сохраняется, делая область опасной местностью до конца вашего следующего хода; кроме того, вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддерживать</a> этот импульс вплоть до 1 минуты. Перемещающиеся по этой местности существа получают 1 урона огнём за каждую пройденную клетку.\n<hr>\n<b>Уровень (+3):</b> начальный урон увеличивается на 1d6, а урон от опасной местности — на 2.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
+   },
+   {
+    "slug": "fire",
+    "name": "Огонь"
+   },
+   {
+    "slug": "primal",
+    "name": "Первобытный"
    },
    {
     "slug": "overflow",
-    "name": "Overflow"
-   },
-   {
-    "slug": "primal",
-    "name": "Primal"
-   },
-   {
-    "slug": "water",
-    "name": "Water"
+    "name": "Переполнение"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4268",
-  "source": "Rage of Elements pg. 32",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/scorching%20column",
+  "source": "Ярость стихий"
  },
- "feat-4284": {
-  "name": "Timber Sentinel",
-  "html": "<p>A slim, symmetrical tree travels from the Plane of Wood. You conjure a tree within 30 feet, as a <a href=\"https://2e.aonprd.com/Spells.aspx?ID=976\"><i>protector tree</i></a> spell of a rank equal to half your level rounded up. If you use this impulse again, any previous one ends, and an ordinary tree remains.</p>",
+ "feat-4254": {
+  "name": "Осколочный удар",
+  "html": "В воздухе перед вами формируются зазубренные фрагменты металла, немедленно устремляющиеся вперёд. Вы можете придать им либо форму осколков, либо форму шипов, что влияет на область, тип урона и эффект при критическом провале. Существа в области проходят обычное испытание Реакции против вашей классовой СЛ. Осколки наносят 1d6 режущего урона в 15-футовом конусе, а при критическом провале существо получает 1d6 <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительного урона от кровотечения</a>. Шипы наносят 1d6 колющего урона по 30-футовой линии, а при критическом провале существо получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/61\" href=\"https://pf2.ru/conditions/clumsy\">неуклюжесть 1</a> до начала вашего следующего хода.\n<hr>\n<b>Уровень (+2):</b> урон увеличивается на 1d6.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
-    "slug": "plant",
-    "name": "Plant"
+    "slug": "metal",
+    "name": "Металл"
    },
    {
     "slug": "primal",
-    "name": "Primal"
-   },
-   {
-    "slug": "wood",
-    "name": "Wood"
+    "name": "Первобытный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4284",
-  "source": "Rage of Elements pg. 34",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/shard%20strike",
+  "source": "Ярость стихий"
  },
- "feat-4224": {
-  "name": "Tremor",
-  "html": "<p>You unleash a small, localized tremor in a 10-foot burst within 30 feet. Each creature in the area takes 1d8 bludgeoning damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Fortitude save against your class DC. A creature that critically fails is knocked <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=31\">prone</a>. Earth and stone in the area is <a href=\"https://2e.aonprd.com/Rules.aspx?ID=453\">difficult terrain</a> until the start of your next turn.</p><hr><p><b>Level (+2)</b> The damage increases by 1d8.</p>",
+ "feat-4223": {
+  "name": "Тропа из камней",
+  "html": "Вы воплощаете каменные диски, которые устремляются в указанные вами точки, образуя своеобразную тропу. Вы можете установить их горизонтально, чтобы создать тропу, ведущую по земле или по поверхности жидкости, или закрепить на вертикальной поверхности, чтобы сделать лестницу. Длина горизонтальной тропы — до 20 футов (4 клетки), а высота лестницы — до 10 футов. Все клетки тропы должны быть смежными и находиться в пределах 60 футов от вас. Двигаясь по тропе, существо игнорирует пересечённую местность и опасную местность, расположенные на земле под ним. Тропа существует до конца вашего следующего хода, но вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддерживать</a> действие импульса.\n<hr>\n<b>Уровень (+2):</b> максимальная длина тропы увеличивается на 10 футов, а высота лестницы — на 5 футов. Кроме того, дистанция импульса увеличивается на 10 футов.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "earth",
-    "name": "Earth"
+    "name": "Земля"
    },
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
-    "slug": "overflow",
-    "name": "Overflow"
+    "slug": "manipulate",
+    "name": "Манипуляция"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4224",
-  "source": "Rage of Elements pg. 26",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/stepping%20stones",
+  "source": "Ярость стихий"
+ },
+ "feat-4268": {
+  "name": "Ручные валы",
+  "html": "Решительным жестом вы создаёте устремляющиеся прочь от вас водяные волны, по форме напоминающие ваши руки. Вы можете создать два непересекающихся 15-футовых конуса или один 30-футовый конус. Существа в области получают 1d8 дробящего урона (обычное испытание Реакции против вашей классовой СЛ). При критическом провале существо также отталкивается на 5 футов от вас.\n<hr>\n<b>Уровень (+2):</b> урон увеличивается на 1d8.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {},
+  "traits": [
+   {
+    "slug": "water",
+    "name": "Вода"
+   },
+   {
+    "slug": "impulse",
+    "name": "Импульс"
+   },
+   {
+    "slug": "primal",
+    "name": "Первобытный"
+   },
+   {
+    "slug": "overflow",
+    "name": "Переполнение"
+   }
+  ],
+  "url": "https://pf2.ru/feats/tidal%20hands",
+  "source": "Ярость стихий"
+ },
+ "feat-4284": {
+  "name": "Древесный страж",
+  "html": "Вы призываете с <a class=\"item-link quicklink item-link--plane\" data-key=\"plane/25\" href=\"https://pf2.ru/planes/plane of wood\">Плана дерева</a> стройное деревце с симметрично расположенными ветвями. Оно появляется в пределах 30 футов от вас; эффект аналогичен эффекту заклинания <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2015\" href=\"https://pf2.ru/spells/protector tree\">древо-защитник</a> с кругом заклинания, равным половине вашего уровня (с округлением вверх). Если вы используете этот импульс снова, действие предыдущего Древесного стража немедленно заканчивается; дерево при этом остаётся на месте, хотя и лишается магических свойств.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {},
+  "traits": [
+   {
+    "slug": "wood",
+    "name": "Дерево"
+   },
+   {
+    "slug": "impulse",
+    "name": "Импульс"
+   },
+   {
+    "slug": "primal",
+    "name": "Первобытный"
+   },
+   {
+    "slug": "plant",
+    "name": "Растение"
+   }
+  ],
+  "url": "https://pf2.ru/feats/timber%20sentinel",
+  "source": "Ярость стихий"
+ },
+ "feat-4224": {
+  "name": "Беспокойная твердь",
+  "html": "Вы создаёте точечное землетрясение в 10-футовом взрыве в пределах 30 футов от вас. Все существа в области получают 1d8 дробящего урона (обычное испытание Стойкости против вашей классовой СЛ). При критическом провале существо <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/88\" href=\"https://pf2.ru/conditions/prone\">распластывается</a>. Земля и камень в пределах области становятся пересечённой местностью до начала вашего следующего хода.\n<hr>\n<b>Уровень (+2):</b> урон увеличивается на 1d8.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {},
+  "traits": [
+   {
+    "slug": "earth",
+    "name": "Земля"
+   },
+   {
+    "slug": "impulse",
+    "name": "Импульс"
+   },
+   {
+    "slug": "primal",
+    "name": "Первобытный"
+   },
+   {
+    "slug": "overflow",
+    "name": "Переполнение"
+   }
+  ],
+  "url": "https://pf2.ru/feats/tremor",
+  "source": "Ярость стихий"
  },
  "feat-4185": {
-  "name": "Versatile Blasts",
-  "html": "<p>Accessing a wider realm of elemental manifestations, you can make blasts with rare forms of your elements. Add the following damage types to those you can choose for <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2125\">Elemental Blasts</a> of that element: <b>air</b> cold, <b>earth</b> poison, <b>fire</b> cold, <b>metal</b> electricity, <b>water</b> acid, <b>wood</b> poison.</p>",
+  "name": "Стихийная изобретательность",
+  "html": "Вы научились управлять необычными проявлениями избранных вами стихий, за счёт чего можете использовать нестандартные стихийные удары. Добавьте следующие типы урона к тем, которые вы можете выбирать для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2125\" href=\"https://pf2.ru/actions/elemental blast\">Стихийного удара</a>: <b>вода</b> — кислота, <b>воздух</b> — холод, <b>дерево</b> — яд, <b>земля</b> — яд, <b>металл</b> — электричество, <b>огонь</b> — холод.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4185",
-  "source": "Rage of Elements pg. 21",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/versatile%20blasts",
+  "source": "Ярость стихий"
  },
  "feat-4186": {
-  "name": "Weapon Infusion",
-  "html": "<p>With a signature flair, you shape blasts of elemental power into the form of a weapon, such as a sword made of whirling wind or a bow that shoots flames. If your next action is an <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2125\">Elemental Blast</a>, choose a weapon shape for it to take. You can choose to change the blast's damage type to bludgeoning, piercing, or slashing—whichever suits the weapon shape—and you can choose other alterations depending on whether you make a melee or ranged blast.</p><p><b>Melee</b> Add one of the following traits of your choice: <a href=\"https://2e.aonprd.com/Traits.aspx?ID=170\">agile</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=173\">backswing</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=180\">forceful</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=192\">reach</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=194\">sweep</a>.</p><p><b>Ranged</b> Choose one of three options: <a href=\"https://2e.aonprd.com/Traits.aspx?ID=248\">range increment 100 feet</a> and the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=201\">volley 30 feet</a> trait, range increment 50 feet and the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=191\">propulsive</a> trait, or range increment 20 feet and the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=195\">thrown</a> trait.</p>",
+  "name": "Оружейное смешение",
+  "html": "Формируя потоки стихийной силы, вы придаёте им особую индивидуальность. По вашему желанию они могут принять как форму сотканного из кружащегося ветра меча, так и форму стреляющего пламенем лука. Если вашим следующим действием будет <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2125\" href=\"https://pf2.ru/actions/elemental blast\">Стихийный удар</a>, он принимает форму выбранного вами оружия. Вы можете изменить тип его урона на дробящий, колющий или режущий — в зависимости от того, какой из них соответствует выбранному оружию. Вы также можете внести дополнительные изменения, которые зависят от того, используете вы Стихийный удар для атаки в ближнем бою или для дистанционной атаки.<br>\n<b>В ближнем бою:</b> добавьте один из следующих дескрипторов по вашему выбору: <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/526\" href=\"https://pf2.ru/traits/agile\">быстрое</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/684\" href=\"https://pf2.ru/traits/reach\">длинное</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/545\" href=\"https://pf2.ru/traits/backswing\">инерционное</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/611\" href=\"https://pf2.ru/traits/forceful\">напористое</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/708\" href=\"https://pf2.ru/traits/sweep\">размашистое</a>.<br>\n<b>Дистанционная:</b> выберите один из следующих вариантов: шаг дистанции 100 футов и дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/730\" href=\"https://pf2.ru/traits/volley\">залповое 30 футов</a>; шаг дистанции 50 футов и дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/677\" href=\"https://pf2.ru/traits/propulsive\">убойное</a>; шаг дистанции 20 футов и дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/711\" href=\"https://pf2.ru/traits/thrown\">метательное</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "infusion",
-    "name": "Infusion"
+    "name": "Смешение"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4186",
-  "source": "Rage of Elements pg. 21",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/weapon%20infusion",
+  "source": "Ярость стихий"
  },
  "feat-4209": {
-  "name": "Whisper on the Wind",
-  "html": "<p>You speak in a whisper, a soft wind carrying your words far away. This has the effect of the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=190\"><i>message</i></a> spell with a range of 500 feet, and it can target only a creature surrounded by air. If you start your message with the target's name, you and the target don't need to be able to see each other, nor do you need line of effect.</p><hr><p><b>Level (4th)</b> The range is 1 mile.</p><p><b>Level (14th)</b> The range is planetary plus the <a href=\"https://2e.aonprd.com/Planes.aspx?ID=4\">Plane of Air</a>.</p>",
+  "name": "Шёпот на ветру",
+  "html": "Хотя вы и еле шепчете, ваши слова подхватывает лёгкий ветерок, несущий их вдаль. Эффект импульса аналогичен эффекту заклинания <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1598\" href=\"https://pf2.ru/spells/message\">сообщение</a> с дистанцией 500 футов, однако цель обязана находиться в воздушном пространстве. Если вы начинаете своё сообщение с имени цели, то вам не нужно иметь ни линию видимости, ни линию досягаемости до неё.\n<hr>\n<b>4 уровень:</b> расстояние увеличивается до 1 мили.<br>\n<b>14 уровень:</b> вы можете отправить сообщение любому существу в пределах той же планеты или находящемуся где-либо на <a class=\"item-link quicklink item-link--plane\" data-key=\"plane/29\" href=\"https://pf2.ru/planes/plane of air\">Плане воздуха</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "air",
-    "name": "Air"
-   },
-   {
-    "slug": "auditory",
-    "name": "Auditory"
+    "name": "Воздух"
    },
    {
     "slug": "illusion",
-    "name": "Illusion"
+    "name": "Иллюзия"
    },
    {
     "slug": "impulse",
-    "name": "Impulse"
-   },
-   {
-    "slug": "linguistic",
-    "name": "Linguistic"
+    "name": "Импульс"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
+   },
+   {
+    "slug": "auditory",
+    "name": "Слух"
+   },
+   {
+    "slug": "linguistic",
+    "name": "Язык"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4209",
-  "source": "Rage of Elements pg. 24",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/whisper%20on%20the%20wind",
+  "source": "Ярость стихий"
  },
  "feat-4269": {
-  "name": "Winter's Clutch",
-  "html": "<p>Gleaming flakes of chilling snow fall in a 10-foot burst within 60 feet. Each creature in the area takes 2d4 cold damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. The ground in the area is covered in a snow drift, which is <a href=\"https://2e.aonprd.com/Rules.aspx?ID=453\">difficult terrain</a>. Each square of the drift lasts until it melts, either naturally or until fire damage is dealt in that square.</p><hr><p><b>Level (+2)</b> The damage increases by 1d4.</p>",
+  "name": "Дуновение зимы",
+  "html": "Вы призываете сверкающие на свету хлопья невообразимо холодного снега, осыпающиеся на землю в 10-футовом взрыве в пределах 60 футов от вас. Существа в области получают 2d4 урона холодом (обычное испытание Реакции против вашей классовой СЛ). Земля в области покрывается снегом, что делает её пересечённой местностью. Снег остаётся лежать до тех пор, пока не растает — естественным образом или из-за нанесённого в одном с ним пространстве урона огнём.\n<hr>\n<b>Уровень (+2):</b> урон увеличивается на 1d4.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "cold",
-    "name": "Cold"
+    "slug": "water",
+    "name": "Вода"
    },
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    },
    {
-    "slug": "water",
-    "name": "Water"
+    "slug": "cold",
+    "name": "Холод"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4269",
-  "source": "Rage of Elements pg. 32",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/winter's%20clutch",
+  "source": "Ярость стихий"
  },
  "feat-4187": {
-  "name": "Kinetic Activation",
-  "html": "<p>Rather than incantations and gestures, you can use your kinetic gate to directly unlock the potential of elementally empowered magic items. You can Activate magic items that require you to be able to Cast a Spell, provided you activate them to Cast a Spell with the same trait as one of your kinetic elements; for example, if you can channel fire, you could Activate a <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=640\">scroll</a> of <a href=\"https://2e.aonprd.com/Spells.aspx?ID=119\"><i>fireball</i></a>. For any effects of these items that use a spell attack roll or spell DC, you can substitute your impulse attack roll or class DC.</p><p>You can also prepare a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=748\">staff</a> that has at least one spell with an appropriate trait, using half your level rounded up to determine the number of charges you add. This doesn't allow you to cast spells without the trait of one of your kinetic elements, and you don't get the extra benefits prepared and spontaneous spellcasters do.</p>",
+  "name": "Кинетическая активация",
+  "html": "Пытаясь раскрыть потенциал наделённых силой стихий магических предметов, вы можете использовать кинетические врата вместо обычных жестов и слов силы. Вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/100\" href=\"https://pf2.ru/actions/activate an item\">Активировать</a> магические предметы, для которых необходимо обладать способностью <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2734\" href=\"https://pf2.ru/actions/cast a spell\">Сотворять заклинания</a>, при условии, что вы активируете их для Сотворения заклинания с дескриптором, соответствующим одной из ваших кинетических стихий; например, если вы умеете управлять огнём, вы можете Активировать <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2962\" href=\"https://pf2.ru/equipment/scroll\">свиток</a> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1530\" href=\"https://pf2.ru/spells/fireball\">огненного шара</a>. Если создаваемый таким предметом эффект требует пройти проверку атаки заклинанием или использует СЛ заклинания, вы можете вместо этого пройти проверку атаки импульсом или использовать свою классовую СЛ.<br>\nВы также можете подготавливать посохи, которые содержат хотя бы одно заклинание с соответствующим дескриптором; для определения количества получаемых посохом зарядов вы используя половину вашего уровня с округлением вверх. Это не позволяет вам творить заклинания, не имеющие соответствующих вашим кинетическим стихиям дескрипторов, и вы не получаете дополнительных вариантов использования посоха, характерных для спонтанных заклинателей и тех, кто подготавливает заклинания.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4187",
-  "source": "Rage of Elements pg. 21",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/kinetic%20activation",
+  "source": "Ярость стихий"
  },
  "feat-4188": {
-  "name": "Voice of the Elements",
-  "html": "<p>You can speak with the secret tones of elements you channel, finding words in the crackle of flame, the grinding of stone. Your kinetic aura grants you these three benefits while active. <ul><li>You can speak all the languages of your kinetic elements (<a href=\"https://2e.aonprd.com/Languages.aspx?ID=111\">Sussuran</a> for air, <a href=\"https://2e.aonprd.com/Languages.aspx?ID=109\">Petran</a> for earth, <a href=\"https://2e.aonprd.com/Languages.aspx?ID=110\">Pyric</a> for fire, <a href=\"https://2e.aonprd.com/Languages.aspx?ID=112\">Talican</a> for metal, <a href=\"https://2e.aonprd.com/Languages.aspx?ID=113\">Thalassic</a> for water, <a href=\"https://2e.aonprd.com/Languages.aspx?ID=108\">Muan</a> for wood).</li><li>You can communicate with <a href=\"https://2e.aonprd.com/Traits.aspx?ID=108\">mindless</a> <a href=\"https://2e.aonprd.com/Traits.aspx?ID=57\">elementals</a> on a basic level if they have a trait that matches one of your kinetic elements or are made of one of those elements. This allows you to use <a href=\"https://2e.aonprd.com/Skills.aspx?ID=6\">Diplomacy</a> to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=50\">Make an Impression</a> on them and to make very simple <a href=\"https://2e.aonprd.com/Actions.aspx?ID=51\">Requests</a>.</li><li>You gain a +2 circumstance bonus to Charisma-based skill checks you attempt against elementals of one of your kinetic elements.</li></ul></p>",
+  "name": "Голос стихий",
+  "html": "Вы умеете разговаривать на тайных наречиях избранных вами стихий, понимая язык треска пламени или скрежета камня. Пока ваша кинетическая аура активна, вы получаете следующие преимущества.\n<ul>\n<li>\nВы можете говорить на языках ваших кинетических стихий ( <i>талассийский</i> для воды,  <i>суссуран</i> для воздуха,  <i>петран</i> для земли,  <i>муан</i> для дерева,  <i>таллический</i> для металла,  <i>пирийский</i> для огня).</li>\n<li>\nВы можете общаться на примитивном уровне с <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/652\" href=\"https://pf2.ru/traits/mindless\">неразумными</a> <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/587\" href=\"https://pf2.ru/traits/elemental\">элементалями</a>, которые либо обладают дескрипторами, соответствующими вашим кинетическим стихиям, либо созданы из одной из этих стихий. Это позволяет вам использовать Дипломатию для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2392\" href=\"https://pf2.ru/actions/make an impression\">Улучшения их впечатления</a> и для простейших <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2393\" href=\"https://pf2.ru/actions/request\">Просьб</a>.</li>\n<li>\nВы получаете ситуативный бонус +2 к проверкам основанных на Харизме навыков, которые вы предпринимаете в отношении элементалей ваших кинетических стихий.</li>\n</ul>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4188",
-  "source": "Rage of Elements pg. 21",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/voice%20of%20the%20elements%20(roe)",
+  "source": "Ярость стихий"
  },
  "feat-4210": {
-  "name": "Air Shroud",
-  "html": "<p>Turbulent air suffuses your kinetic aura. This doesn't displace other matter but provides air for creatures in your kinetic aura that need air to breathe. Attacks with ranged weapons take a –1 circumstance penalty to their attack rolls if their paths pass through your kinetic aura. Air in your kinetic aura is <a href=\"https://2e.aonprd.com/Rules.aspx?ID=453\">difficult terrain</a> for flying creatures other than yourself.</p>",
+  "name": "Воздушный кокон",
+  "html": "Ваша кинетическая аура наполняется хаотичными потоками воздуха. Хотя это и не вытесняет другую материю, этого воздуха достаточно для того, чтобы обеспечить им всех дышащих воздухом существ в вашей кинетической ауре. Проверки атак дистанционным оружием, траектории которых проходят через вашу кинетическую ауру, получают ситуативный штраф –1. Воздух в пределах ауры считается труднопроходимой местностью для всех летающих существ, кроме вас.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "air",
-    "name": "Air"
+    "name": "Воздух"
    },
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    },
    {
     "slug": "stance",
-    "name": "Stance"
+    "name": "Стойка"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4210",
-  "source": "Rage of Elements pg. 24",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/air%20shroud",
+  "source": "Ярость стихий"
  },
  "feat-4296": {
-  "name": "Ambush Bladderwort",
-  "html": "<p>You plant the seed of a giant bladderwort in an unoccupied square of ground or water within 30 feet. It lasts for 10 minutes. Using this impulse again ends any previous one. If a creature enters its square, the seed erupts into a voluminous, translucent plant that seals tight around the triggering creature and fills with water. Unless the creature succeeds at a Reflex save against your class DC, it's <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=24\">immobilized</a> within the bladderwort and must hold its breath or begin <a href=\"https://2e.aonprd.com/Rules.aspx?ID=468\">drowning</a>. The <a href=\"https://2e.aonprd.com/Actions.aspx?ID=79\">Escape</a> DC is also your class DC. The plant has AC 10 and 50 Hit Points.</p><p>If a creature dies inside it, the plant shrinks down, converting itself and the remains into a watery fruit. A creature can eat this consumable to regain 1d8+4 HP, after which that creature is temporarily immune for 10 minutes. This fruit rots after 1 hour.</p><hr><p><b>Level (+4)</b> The bladderwort's HP increase by 25 and the fruit's healing increases by 1d8+4.</p>",
+  "name": "Прожорливая пузырчатка",
+  "html": "Вы высаживаете семя гигантской пузырчатки в свободной клетке, поверхность которой представляет собой землю или воду, в пределах 30 футов от вас. Семя существует на протяжении 10 минут. Если вы используете этот импульс снова, предыдущая Прожорливая пузырчатка немедленно исчезает. Если существо входит в клетку с пузырчаткой, семя мгновенно разрастается, превращаясь в массивное полупрозрачное растение, которое плотно смыкается вокруг спровоцировавшего существа, после чего наполняется водой. Если существо не преуспеет в испытании Реакции против вашей классовой СЛ, пузырчатка успешно его хватает; оно получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/81\" href=\"https://pf2.ru/conditions/immobilized\">неподвижность</a> и должно задержать дыхание, иначе начнёт тонуть. СЛ <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2296\" href=\"https://pf2.ru/actions/escape\">Освобождения</a> равна вашей классовой СЛ. Растение имеет КБ 10 и 50 ПЗ.<br>\nЕсли существо умирает внутри пузырчатки, та сжимается, превращаясь вместе с останками в водянистый фрукт. Существо может его съесть, чтобы восстановить 1d8 + 4 ПЗ, после чего оно становится временно становится невосприимчивым к исцелению от таких же фруктов на 10 минут. Фрукт превращается в бесполезную гниль через 1 час после появления.\n<hr>\n<b>Уровень (+4):</b> ПЗ пузырчатки увеличивается на 25, а исцеление от фрукта увеличивается на 1d8 + 4.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "composite",
-    "name": "Composite"
-   },
-   {
-    "slug": "impulse",
-    "name": "Impulse"
-   },
-   {
-    "slug": "plant",
-    "name": "Plant"
-   },
-   {
-    "slug": "primal",
-    "name": "Primal"
-   },
-   {
     "slug": "water",
-    "name": "Water"
+    "name": "Вода"
    },
    {
     "slug": "wood",
-    "name": "Wood"
+    "name": "Дерево"
+   },
+   {
+    "slug": "impulse",
+    "name": "Импульс"
+   },
+   {
+    "slug": "composite",
+    "name": "Композитный"
+   },
+   {
+    "slug": "primal",
+    "name": "Первобытный"
+   },
+   {
+    "slug": "plant",
+    "name": "Растение"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4296",
-  "source": "Rage of Elements pg. 36",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/ambush%20bladderwort",
+  "source": "Ярость стихий"
  },
  "feat-4240": {
-  "name": "Blazing Wave",
-  "html": "<p>Flames flow out of you in a cascade, engulfing everyone in a 30-foot cone. Each creature in the area takes 4d6 fire damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. A creature that critically fails its save is knocked <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=31\">prone</a>.</p><hr><p><b>Level (+2)</b> The damage increases by 1d6.</p>",
+  "name": "Пылающая волна",
+  "html": "Вы испускаете бурный поток пламени, охватывающего всех в 30-футовом конусе. Существа в области получают 4d6 урона огнём (обычное испытание Реакции против вашей классовой СЛ). При критическом провале существо <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/88\" href=\"https://pf2.ru/conditions/prone\">распластывается</a>.\n<hr>\n<b>Уровень (+2):</b> урон увеличивается на 1d6.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "fire",
-    "name": "Fire"
-   },
-   {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
-    "slug": "overflow",
-    "name": "Overflow"
+    "slug": "fire",
+    "name": "Огонь"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
+   },
+   {
+    "slug": "overflow",
+    "name": "Переполнение"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4240",
-  "source": "Rage of Elements pg. 28",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/blazing%20wave",
+  "source": "Ярость стихий"
  },
  "feat-7624": {
   "name": "Born to the Trees",
@@ -946,1704 +902,1641 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-4225": {
-  "name": "Calcifying Sand",
-  "html": "<p>Your flesh gives way as you're struck, becoming coarse sand that can magically turn your enemy to stone. You gain resistance equal to your level to physical damage from the triggering attack. The attacking creature must attempt a Fortitude save against your class DC. Regardless of the result, that creature can't trigger Calcifying Sand again for 1 hour.</p><p><b>Success</b> The creature is unaffected.</p><p><b>Failure</b> The creature is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=35\">slowed 1</a> until the end of its next turn.</p><p><b>Critical Failure</b> The creature is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=30\">petrified</a> until the end of its next turn.</p>",
+  "name": "Каменеющий песок",
+  "html": "В момент удара ваша плоть рассыпается, обращаясь в песок, который может магическим образом превратить вашего врага в камень. Вы получаете устойчивость к физическому урону от спровоцировавшей атаки, равную вашему уровню, а спровоцировавшее существо проходит испытание Стойкости против вашей классовой СЛ. Независимо от результата испытания это существо не может снова спровоцировать Каменеющий песок в течение 1 часа.<br>\n<b>Успех:</b> существо избегает эффекта.<br>\n<b>Провал:</b> существо получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/92\" href=\"https://pf2.ru/conditions/slowed\">замедление 1</a> до конца его следующего хода.<br>\n<b>Критический провал:</b> существо получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/87\" href=\"https://pf2.ru/conditions/petrified\">окаменение</a> до конца его следующего хода.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "A creature damages you with an attack using an unarmed attack or a non-reach melee weapon."
+   "Условие": "существо наносит вам урон безоружной атакой или оружием ближнего боя, не имеющим дескриптора <span class=\"rhombus-wrap\">"
   },
   "traits": [
    {
     "slug": "earth",
-    "name": "Earth"
+    "name": "Земля"
    },
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
+   },
+   {
+    "slug": "primal",
+    "name": "Первобытный"
+   },
+   {
+    "slug": "overflow",
+    "name": "Переполнение"
    },
    {
     "slug": "incapacitation",
-    "name": "Incapacitation"
-   },
-   {
-    "slug": "overflow",
-    "name": "Overflow"
-   },
-   {
-    "slug": "primal",
-    "name": "Primal"
+    "name": "Устранение"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4225",
-  "source": "Rage of Elements pg. 26",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/calcifying%20sand",
+  "source": "Ярость стихий"
  },
  "feat-4189": {
-  "name": "Command Elemental",
-  "html": "<p>You grasp the animating force within an elemental creature and bend it to your will. Choose a trait matching one of your kinetic elements and target an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=57\">elemental</a> creature within 30 feet that has the chosen trait. The elemental becomes <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=6\">controlled</a> by you if its level is equal to or lower than your level — 3, or <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=35\">slowed 1</a> for as long as you Sustain the effect if its level is equal to your level — 2 or higher. It can attempt a Will saving throw against your class DC to resist being controlled by you or to end the slowed effect. If the target is already under someone else's command, it can't be slowed by this ability, and the controlling creature also rolls a saving throw, with the elemental using the better result.</p><p><b>Critical Success</b> The target is unaffected and is temporarily immune for 24 hours.</p><p><b>Success</b> The target is unaffected.</p><p><b>Failure</b> The elemental creature is controlled or slowed as long as you Sustain the impulse, up to 1 minute. This effect ends if you or an ally attacks the elemental.</p><p><b>Critical Failure</b> As failure, but you can Sustain the impulse up to 1 hour.</p>",
+  "name": "Подчинение элементаля",
+  "html": "Вы способны подчинить своей воле ту силу, которая движет стихийными элементалями. Выберите существо в пределах 30 футов, обладающее дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/587\" href=\"https://pf2.ru/traits/elemental\">элементаль</a> и дескриптором, соответствующим одной из ваших кинетических стихий. Если уровень элементаля не выше, чем ваш уровень – 3, он попадает под ваш <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/64\" href=\"https://pf2.ru/conditions/controlled\">контроль</a>; в противном случае он получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/92\" href=\"https://pf2.ru/conditions/slowed\">замедление 1</a>. Элементаль может пройти испытание Воли против вашей классовой СЛ, чтобы противостоять вашему контролю или избавиться от замедления. Если цель уже находится под чьим-то контролем, она не может быть замедлена при помощи этой способности, а контролирующее её существо также проходит испытание, и элементаль использует лучший из двух результатов.<br>\n<b>Критический успех:</b> цель избегает эффекта и становится временно невосприимчивой к Подчинению элементаля на 24 часа.<br>\n<b>Успех:</b> цель избегает эффекта.<br>\n<b>Провал:</b> элементаль замедляется или попадает под ваш контроль. Эффекты сохраняются, пока вы Поддерживаете импульс, вплоть до 1 минуты. Кроме того, действие эффекта немедленно прекращается, если вы или ваш союзник атакуете элементаля.<br>\n<b>Критический провал:</b> аналогичен провалу, но вы можете Поддерживать импульс вплоть до 1 часа.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4189",
-  "source": "Rage of Elements pg. 21",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/command%20elemental",
+  "source": "Ярость стихий"
  },
  "feat-4226": {
-  "name": "Igneogenesis",
-  "html": "<p>You can create a permanent stone object, either sculpting stone pulled directly from your kinetic gate or manipulating earth and stone around you. It must fit within one 5-foot cube that's adjacent to you and on solid ground, and you can make the object large enough to occupy the square. If you create the object underneath you or another willing creature, you cause the target to rise on top of the object; you can't create it under an unwilling creature. This impulse has an unlimited duration, but if you use Igneogenesis again, the object returns to its original location or form. You can spend 1 hour to use Igneogenesis as an <a href=\"https://2e.aonprd.com/Skills.aspx?ID=23\">exploration</a> activity; in this case, the object is permanent and non-magical.</p><p>The object can't include any intricate parts or moving pieces. You can attempt a <a href=\"https://2e.aonprd.com/Skills.aspx?ID=4\">Crafting</a> skill check as part of using this impulse to add details to your creation, such as a symbol, short message, or pattern (with the DC determined by the GM).</p><hr><p><b>Level (+3)</b> You can add an additional 5-foot cube to the object. Each cube must be contiguous.</p>",
+  "name": "Вулканопластика",
+  "html": "Вы можете создать каменный объект, либо воплотив камень при помощи кинетических врат, либо манипулируя уже имеющимися землёй и камнями. Объект должен помещаться в один 5-футовый куб, который находится рядом с вами и прилегает к твёрдой поверхности; в остальном размеры объекта никак не ограничены, и он может занимать собой всю клетку. Если вы создаёте объект под собой или под другим согласным существом, появляющийся из земли объект поднимает вас или это существо вверх; вы не можете создать объект под несогласным существом. Эффект импульса обладает неограниченной длительностью, однако если вы используете Вулканопластику снова, предыдущий созданный вами объект возвращается в свою первоначальную форму (или испаряется, если вы воплотили камень при помощи врат). Вы можете потратить 1 час, чтобы использовать Вулканопластику в качестве <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2442\" href=\"https://pf2.ru/rules/exploration activities?rule=2442\">занятия исследования</a> — в таком случае создаваемый объект становится немагическим и постоянным, не исчезая при повторном использовании импульса.<br>\nОбъект не может включать в себя какие-либо сложные структуры или движущиеся механизмы. Вы можете добавить какие-то детали к своему творению, такие как символ, короткая надпись или узор, однако для этого необходимо проверку Ремесла в качестве части использования импульса (СЛ определяется ведущим).\n<hr>\n<b>Уровень (+3):</b> максимальный размер объекта увеличивается на ещё один 5-футовый куб. Эти кубы должны располагаться последовательно.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "earth",
-    "name": "Earth"
+    "name": "Земля"
    },
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Манипуляция"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4226",
-  "source": "Rage of Elements pg. 26",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/igneogenesis",
+  "source": "Ярость стихий"
  },
  "feat-4297": {
-  "name": "Lava Leap",
-  "html": "<p>You wreath yourself in molten stone and hurtle toward your enemy. <a href=\"https://2e.aonprd.com/Actions.aspx?ID=81\">Leap</a> up to your Speed. At the end of your Leap, a wave of lava crashes onto all creatures in a 10-foot emanation. Each creature in the area takes 1d6 bludgeoning damage and 2d6 fire damage, with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC.</p><p>The cooling remains of the lava form a temporary protective shell around you, granting you a +2 circumstance bonus to AC until the start of your next turn.</p><hr><p><b>Level (+3)</b> Each type of damage increases by 1d6.</p>",
+  "name": "Лавовый прыжок",
+  "html": "Окутав себя оболочкой из расплавленного камня, вы устремляетесь к врагу. Совершите <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2298\" href=\"https://pf2.ru/actions/leap\">Прыжок</a> на расстояние вплоть до вашей скорости. По окончании Прыжка в 10-футовой эманации от вас прокатывается волна лавы. Существа в области получают 1d6 дробящего урона и 2d6 урона огнём (обычное испытание Реакции против вашей классовой СЛ).<br>\nЗастывшая лава частично остаётся на вас, образуя недолговечную защитную оболочку. Вы получаете ситуативный бонус +2 к КБ до начала вашего следующего хода.\n<hr>\n<b>Уровень (+3):</b> урона каждого типа увеличивается на 1d6.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "composite",
-    "name": "Composite"
-   },
-   {
     "slug": "earth",
-    "name": "Earth"
-   },
-   {
-    "slug": "fire",
-    "name": "Fire"
+    "name": "Земля"
    },
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
-    "slug": "overflow",
-    "name": "Overflow"
+    "slug": "composite",
+    "name": "Композитный"
+   },
+   {
+    "slug": "fire",
+    "name": "Огонь"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
+   },
+   {
+    "slug": "overflow",
+    "name": "Переполнение"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4297",
-  "source": "Rage of Elements pg. 36",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/lava%20leap",
+  "source": "Ярость стихий"
  },
  "feat-4211": {
-  "name": "Lightning Dash",
-  "html": "<p>For an instant, you transform yourself into a being of pure lightning and fly forward, shocking anyone in your way. You propel yourself forward in a 30-foot line. You can move through creatures during this movement, and this movement doesn't trigger reactions that are triggered by movement. Each creature you move through takes 2d12 electricity damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. You return to your normal form in the final square of the line. If you're in the air, you fall unless you have a fly Speed.</p><hr><p><b>Level (+3)</b> The length of the line increases by 5 feet, and the damage increases by 1d12.</p>",
+  "name": "Молниеносный рывок",
+  "html": "На короткое мгновение вы превращаетесь в существо из чистой молнии, устремляясь вперёд и поражая всех на своём пути. Вы движетесь по 30-футовой линии; во время этого движения вы можете проходить сквозь существ, а также не провоцируете ответных действий, которые обычно провоцируются движением. Существа, через которых вы проходите, получают 2d12 урона электричеством (обычное испытание Реакции против вашей классовой СЛ). В последней клетке линии вы возвращаетесь в свою обычную форму. Если при этом вы оказываетесь в воздухе, то немедленно падаете, если только у вас нет скорости полёта.\n<hr>\n<b>Уровень (+3):</b> длина линии увеличивается на 5 футов, а урон увеличивается на 1d12.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "air",
-    "name": "Air"
-   },
-   {
-    "slug": "electricity",
-    "name": "Electricity"
-   },
-   {
-    "slug": "impulse",
-    "name": "Impulse"
+    "name": "Воздух"
    },
    {
     "slug": "move",
-    "name": "Move"
+    "name": "Движение"
+   },
+   {
+    "slug": "impulse",
+    "name": "Импульс"
+   },
+   {
+    "slug": "primal",
+    "name": "Первобытный"
    },
    {
     "slug": "overflow",
-    "name": "Overflow"
+    "name": "Переполнение"
    },
    {
     "slug": "polymorph",
-    "name": "Polymorph"
+    "name": "Полиморф"
    },
    {
-    "slug": "primal",
-    "name": "Primal"
+    "slug": "electricity",
+    "name": "Электричество"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4211",
-  "source": "Rage of Elements pg. 24",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/lightning%20dash",
+  "source": "Ярость стихий"
  },
  "feat-4298": {
-  "name": "Living Bonfire",
-  "html": "<p>Roots and branches of living wood writhe in elemental fire at your command, forming a bonfire fearsome enough to scare off predators in the night. You conjure a bonfire in an unoccupied 10-foot-square space within 30 feet. The bonfire burns for 10 hours, providing all the benefits of a normal campfire. If you use this impulse again, any previous one ends.</p><p>When you make a wood ranged <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2125\"><i>Elemental Blast</i></a>, you can have it come from the bonfire instead of you, flinging burning logs. This blast deals an additional 1d6 fire damage. Each time you do this, the size of the bonfire is reduced by one 5-foot square. If all the squares are removed, the impulse ends.</p><hr><p><b>Level (+5)</b> The fire damage increases by 1d6.</p>",
+  "name": "Живой костёр",
+  "html": "Вы призываете охваченные первозданным огнём корни и ветви, которые сами по себе складываются в костёр, достаточно крупный, чтобы отпугнуть ночных хищников. Костёр появляется в занимающем 10-футовый квадрат свободном пространстве в пределах 30 футов от вас и горит на протяжении 10 часов, предоставляя все преимущества обычного костра. Если вы используете этот импульс снова, предыдущие Живые костры немедленно исчезают. Когда вы используете дистанционный <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2125\" href=\"https://pf2.ru/actions/elemental blast\">Стихийный удар</a> дерева, вы можете сделать его начальной точкой костёр вместо вас самих, швыряя в цель горящие поленья и дополнительно нанося 1d6 урона огнём. При каждом таком Стихийном ударе размер костра уменьшается на один 5-футовый квадрат. Когда израсходованы все составляющие костёр квадраты, действие импульса заканчивается.\n<hr>\n<b>Уровень (+5):</b> урон огнём увеличивается на 1d6.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
+    "slug": "wood",
+    "name": "Дерево"
+   },
+   {
+    "slug": "impulse",
+    "name": "Импульс"
+   },
+   {
     "slug": "composite",
-    "name": "Composite"
+    "name": "Композитный"
    },
    {
     "slug": "fire",
-    "name": "Fire"
-   },
-   {
-    "slug": "impulse",
-    "name": "Impulse"
+    "name": "Огонь"
    },
    {
     "slug": "primal",
-    "name": "Primal"
-   },
-   {
-    "slug": "wood",
-    "name": "Wood"
+    "name": "Первобытный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4298",
-  "source": "Rage of Elements pg. 36",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/living%20bonfire",
+  "source": "Ярость стихий"
  },
  "feat-4255": {
-  "name": "Magnetic Field",
-  "html": "<p>A magnetic field surrounds you. Choose a polarity when you take this action. You can switch the polarity as a free action at the start of each of your turns while you remain in this stance.</p><p><b>Attract</b> A creature that is wearing metal armor, has the metal trait, or is made of metal treats squares in your kinetic aura as <a href=\"https://2e.aonprd.com/Rules.aspx?ID=453\">difficult terrain</a> when moving away from you. You pull unattended metal objects of light Bulk or less in your kinetic aura to you. They gather in your space and move with you.</p><p><b>Repel</b> A creature that is wearing metal armor, has the metal trait, or is made of metal treats squares in your kinetic aura as difficult terrain when moving closer to you. You push unattended metal objects of light Bulk or less in your kinetic aura away. They stop moving once they're outside your aura.</p>",
+  "name": "Магнитное поле",
+  "html": "Вас окружает магнитное поле. При использовании этого импульса вы выбираете полярность; пока вы остаётесь в стойке, в начале каждого своего хода вы можете изменить её в качестве свободного действия.<br>\n<b>Притяжение:</b> существа, носящие металлическую броню, имеющие дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/505\" href=\"https://pf2.ru/traits/metal\">металл</a> или состоящие из металла считают клетки в пределах вашей кинетической ауры пересечённой местностью при движении от вас. Вы притягиваете к себе бесхозные металлические предметы лёгкого и меньшего веса, оказавшиеся в вашей кинетической ауре; они собираются в вашем пространстве и перемещаются вместе с вами.<br>\n<b>Отталкивание:</b> существа, носящие металлическую броню, имеющие дескриптор металл или состоящие из металла считают клетки в пределах вашей кинетической ауры пересечённой местностью при движении к вам. Вы отталкиваете прочь от себя бесхозные металлические предметы лёгкого и меньшего веса, оказавшиеся в вашей кинетической ауре; они заканчивают движение, оказавшись вне вашей ауры.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "metal",
-    "name": "Metal"
+    "name": "Металл"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    },
    {
     "slug": "stance",
-    "name": "Stance"
+    "name": "Стойка"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4255",
-  "source": "Rage of Elements pg. 30",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/magnetic%20field",
+  "source": "Ярость стихий"
  },
  "feat-4256": {
-  "name": "Plate in Treasure",
-  "html": "<p>Precious metal flows from your fingers to plate an object. This has the effects of a <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1366\"><i>clad in metal</i></a> spell with a rank equal to half your level rounded up. While you're wearing or holding an item of light Bulk or greater that's Plated in Treasure, any metal created by one of your impulses is plated with the metal. If you use Plate in Treasure again, any previous one ends.</p>",
+  "name": "Драгоценное покрытие",
+  "html": "С ваших пальцев стекает драгоценный металл, покрывая тонкий слоем выбранный вами предмет. Эффект импульса аналогичен эффекту заклинания <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1366\" href=\"https://pf2.ru/spells/clad in metal\">облачить в металл</a> с кругом, равным половине вашего уровня (с округлением вверх). Пока вы носите или держите предмет лёгкого или большего веса с Драгоценным покрытием, весь металл, создаваемый вашими импульсами, считается тем же драгоценным металлом. Если вы используете этот импульс снова, действие предыдущего Драгоценного покрытия немедленно заканчивается.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "metal",
-    "name": "Metal"
+    "name": "Металл"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4256",
-  "source": "Rage of Elements pg. 30",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/plate%20in%20treasure",
+  "source": "Ярость стихий"
  },
  "feat-4299": {
-  "name": "Rain of Rust",
-  "html": "<p>You conjure a red raincloud in a 10-foot burst within 60 feet, which pours rust-colored rain directly below it. Any creature in the rain with the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=505\">metal</a> trait, that is made of metal, or is wearing metal armor is covered in corrosive build-up. Any such creature is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=3\">clumsy 1</a> as long as it remains in the area. If such a creature is in the rain at the start of its turn, it takes 3d6 damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Fortitude save against your class DC, plus 1d6 <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent damage</a> if it fails. Damage from this impulse ignores Hardness. The cloud lasts 1 minute but ends if you use the impulse again.</p><hr><p><b>Level (+2)</b> The initial damage increases by 1d6.</p>",
+  "name": "Ржавый дождь",
+  "html": "Вы воплощаете красное дождевое облако, из которого льётся ржаво-бурый дождь. Облако появляется в 10-футовом взрыве в пределах 60 футов от вас. Попавшие под дождь существа, которые обладают дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/505\" href=\"https://pf2.ru/traits/metal\">металл</a>, состоят из металла или носят металлические доспехи, покрываются коррозийным налётом и получают <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/61\" href=\"https://pf2.ru/conditions/clumsy\">неуклюжесть 1</a>, пока не покинут пределы области. Когда такое существо начинает свой ход в пределах дождя, оно получает 3d6 урона (обычное испытание Стойкости против вашей классовой СЛ); при провале испытания оно также получает 1d6 <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительного урона</a>. Урон от этого импульса игнорирует твёрдость. Облако существует 1 минуту и немедленно исчезает, если вы используете этот импульс снова.\n<hr>\n<b>Уровень (+2):</b> начальный урон увеличивается на 1d6.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "composite",
-    "name": "Composite"
+    "slug": "water",
+    "name": "Вода"
    },
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
+   },
+   {
+    "slug": "composite",
+    "name": "Композитный"
    },
    {
     "slug": "metal",
-    "name": "Metal"
+    "name": "Металл"
    },
    {
     "slug": "primal",
-    "name": "Primal"
-   },
-   {
-    "slug": "water",
-    "name": "Water"
+    "name": "Первобытный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4299",
-  "source": "Rage of Elements pg. 36",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/rain%20of%20rust",
+  "source": "Ярость стихий"
  },
  "feat-4285": {
-  "name": "Ravel of Thorns",
-  "html": "<p>Thorny vines grow in geometric patterns on surfaces in your kinetic aura. A creature that starts its turn in the thorns takes a –10-foot circumstance penalty to its Speeds until it leaves the area. The thorns are <a href=\"https://2e.aonprd.com/Rules.aspx?ID=454\">hazardous terrain</a>. A creature takes 2 piercing damage each time it moves into one of these squares. If any square the thorns grow on is water or soil, double the hazardous terrain damage for all thorns. If you move, the thorns disappear; new thorns grow at the end of your turn.</p><hr><p><b>Level (+4)</b> The damage increases by 1.</p>",
+  "name": "Переплетение шипов",
+  "html": "Все поверхности в пределах вашей кинетической ауры покрываются колючими лозами, сплетающимися в замысловатые узоры. Существо, начинающее ход среди этих колючек, получает ситуативный штраф –10 футов к скорости до тех пор, пока не покинет область. Колючки представляют собой <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2368\" href=\"https://pf2.ru/rules/hazardous terrain?rule=2368\">опасную местность</a>, и перемещающиеся по ним существа получают 2 колющего урона за каждую пройденную клетку. Если поверхность в хотя бы одной из занятых колючками клеток представляет собой воду или почву, урон от опасной местности удваивается для всей области. Когда вы перемещаетесь, старые колючки исчезают, однако в конце вашего хода возле вас вырастают новые.\n<hr>\n<b>Уровень (+4):</b> урон увеличивается на 1.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
+    "slug": "wood",
+    "name": "Дерево"
+   },
+   {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
+   },
+   {
+    "slug": "primal",
+    "name": "Первобытный"
    },
    {
     "slug": "plant",
-    "name": "Plant"
-   },
-   {
-    "slug": "primal",
-    "name": "Primal"
+    "name": "Растение"
    },
    {
     "slug": "stance",
-    "name": "Stance"
-   },
-   {
-    "slug": "wood",
-    "name": "Wood"
+    "name": "Стойка"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4285",
-  "source": "Rage of Elements pg. 34",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/ravel%20of%20thorns",
+  "source": "Ярость стихий"
  },
  "feat-4270": {
-  "name": "Return to the Sea",
-  "html": "<p>You adapt a creature to living and moving in water. Target a willing creature within 30 feet. For 10 minutes, it gains the effects of a <a href=\"https://2e.aonprd.com/Spells.aspx?ID=113\"><i>feet to fins</i></a> spell, can breathe water, and gets a +1 status bonus to AC and saves against any creature with the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=207\">amphibious</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=168\">aquatic</a>, or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=165\">water</a> trait. In addition, its attacks ignore the effects water normally has on bludgeoning and slashing attacks. If you use Return to the Sea again, any existing one ends.</p><hr><p><b>Level (6th)</b> You can target up to 5 willing creatures.</p>",
+  "name": "Возвращение в море",
+  "html": "Вы помогаете существу приспособиться к жизни и передвижению в толще воды. Выберите одно согласное существо в пределах 30 футов. Оно на 10 минут получает эффекты заклинания <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1525\" href=\"https://pf2.ru/spells/feet to fins\">ноги-ласты</a> и способность дышать под водой, а также бонус состояния +1 к КБ и испытаниям против существ с дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/529\" href=\"https://pf2.ru/traits/amphibious\">амфибия</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/732\" href=\"https://pf2.ru/traits/water\">вода</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/533\" href=\"https://pf2.ru/traits/aquatic\">подводный</a>. Кроме того, его атаки игнорируют обычные эффекты <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2438\" href=\"https://pf2.ru/rules/aquatic combat?rule=2438\">подводного боя</a>, касающиеся дробящих и режущих атак. Если вы используете этот импульс снова, действие предыдущего Возвращения в море немедленно заканчивается.\n<hr>\n<b>6 уровень:</b> вы можете выбрать целями до 5 согласных существ.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
+    "slug": "water",
+    "name": "Вода"
+   },
+   {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "morph",
-    "name": "Morph"
+    "name": "Метаморфоза"
    },
    {
     "slug": "primal",
-    "name": "Primal"
-   },
-   {
-    "slug": "water",
-    "name": "Water"
+    "name": "Первобытный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4270",
-  "source": "Rage of Elements pg. 32",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/return%20to%20the%20sea",
+  "source": "Ярость стихий"
  },
  "feat-4190": {
-  "name": "Safe Elements",
-  "html": "<p>Elements are wild and dangerous, but you've found ways to reduce their risk. When you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2124\">Channel Elements</a> or use a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=152\">stance</a> <a href=\"https://2e.aonprd.com/Traits.aspx?ID=502\">impulse</a> that affects your kinetic aura, you can designate a number of creatures up to your Constitution modifier (minimum 1 creature). Choose whether they are immune to the benefits of your kinetic aura or immune to its damage and drawbacks. You don't have to be able to see a creature to designate it, nor does it need to be in your kinetic aura, but you can't designate a creature that's <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=41\">unnoticed</a> by you.</p><p>In addition, you gain the Pacifying Infusion action.</p><p><b>Pacifying Infusion</b> <span class=\"action-icon\">1</span> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=503\">infusion</a>) If your next action is an impulse, it gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=188\">nonlethal</a> trait. If it has an area, you can exclude creatures you've designated with Safe Elements from its effects.</p>",
+  "name": "Безопасные стихии",
+  "html": "Пусть силы стихий необузданны и опасны, но вы нашли способы снизить риски. Когда вы используете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2124\" href=\"https://pf2.ru/actions/channel elements\">Проведение стихийной энергии</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/502\" href=\"https://pf2.ru/traits/impulse\">импульс</a> с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/701\" href=\"https://pf2.ru/traits/stance\">стойка</a>, который влияет на вашу кинетическую ауру, вы можете выбрать существ в количестве вплоть до значения вашего модификатора Выносливости (минимум 1 существо). Выберите, будут ли они невосприимчивы к преимуществам вашей кинетической ауры или невосприимчивы к наносимому ей урону и накладываемым ею негативным эффектам. Вам не обязательно видеть существо, чтобы выбрать его целью способности, и оно не обязано находиться в вашей кинетической ауре; тем не менее вы не можете выбрать целью существо, которое является для вас <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/98\" href=\"https://pf2.ru/conditions/unnoticed\">незамеченным</a>.<br>\nКроме того, вы получаете действие Успокаивающее смешение.\n<span class=\"in-box-ability\"><b>Успокаивающее смешение</b> <span aria-label=\"Single Action\" class=\"action-icon\" role=\"img\" title=\"Single Action\">1</span> (<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/503\" href=\"https://pf2.ru/traits/infusion\">смешение</a>): если вашим следующим действием будет импульс, он получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/661\" href=\"https://pf2.ru/traits/nonlethal\">несмертельное</a>. Если этот импульс обладает областью действия, вы можете исключить из его воздействия существ, которых вы обозначили чертой Безопасные стихии.</span>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4190",
-  "source": "Rage of Elements pg. 22",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/safe%20elements",
+  "source": "Ярость стихий"
  },
  "feat-4241": {
-  "name": "Thermal Nimbus",
-  "html": "<p>You direct waves of warmth into or out of your kinetic gate to drastically shift the temperature around you. Choose cold or fire. You and allies in your kinetic aura gain resistance equal to your level to damage of that type. Any creature that starts its turn in your kinetic aura or moves into your aura during its turn takes damage equal to half your level of the chosen type. Elemental resistance from a gate junction is cumulative with resistance from Thermal Nimbus.</p>",
+  "name": "Термальный ореол",
+  "html": "Вы заставляете ваши кинетические врата испускать волны тепла — либо, напротив, впитывать окружающее тепло, так или иначе радикально меняя температуру вокруг вас. Выберите огонь или холод. Вы и находящиеся в пределах ауры союзники получаете устойчивость к урону выбранного типа, равную вашему уровню. Существа, начинающие свой ход в вашей ауре или входящие в неё во время своего хода, получают урон выбранного типа, равный половине вашего уровня. Устойчивость от этого импульса суммируется со стихийной устойчивостью от сопряжения врат.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "fire",
-    "name": "Fire"
+    "slug": "impulse",
+    "name": "Импульс"
    },
    {
-    "slug": "impulse",
-    "name": "Impulse"
+    "slug": "fire",
+    "name": "Огонь"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    },
    {
     "slug": "stance",
-    "name": "Stance"
+    "name": "Стойка"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4241",
-  "source": "Rage of Elements pg. 28",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/thermal%20nimbus",
+  "source": "Ярость стихий"
  },
  "feat-4286": {
-  "name": "Tumbling Lumber",
-  "html": "<p>A slew of logs eject from the <a href=\"https://2e.aonprd.com/Planes.aspx?ID=25\">Plane of Wood</a> and slam into your enemies. They roll in a 10-foot-wide, 30-foot-long line. Non-magical <a href=\"https://2e.aonprd.com/Rules.aspx?ID=453\">difficult terrain</a> on any ground the logs roll over is smashed flat; greater difficult terrain remains. Each creature in the area takes 2d8 bludgeoning damage and might be moved by the logs, depending on its Reflex save against your class DC.</p><p><b>Critical Success</b> The creature is unaffected.</p><p><b>Success</b> The creature takes half damage.</p><p><b>Failure</b> The creature takes full damage and is <a href=\"https://2e.aonprd.com/Rules.aspx?ID=451\">pushed</a> out of the line in the most direct path available.</p><p><b>Critical Failure</b> The creature takes double damage and is knocked <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=31\">prone</a>.</p><hr><p><b>Level (+3)</b> The damage increases by 1d8.</p>",
+  "name": "Катящиеся брёвна",
+  "html": "По вашему приказу из <a class=\"item-link quicklink item-link--plane\" data-key=\"plane/25\" href=\"https://pf2.ru/planes/plane of wood\">Плана дерева</a> вырывается целый штабель обрушивающихся на ваших врагов брёвен. Брёвна катятся по линии шириной 10 футов и длиной 30 футов. Немагическая пересечённая местность на пути брёвен разравнивается; сильно пересечённая местность остаётся. Существа в области получают 2d8 дробящего урона и могут быть сдвинуты брёвнами в зависимости от результата испытания Реакции против вашей классовой СЛ.<br>\n<b>Критический успех:</b> существо избегает эффекта.<br>\n<b>Успех:</b> существо получает половину урона.<br>\n<b>Провал:</b> существо получает полный урон и выталкивается с линии по кратчайшему доступному пути.<br>\n<b>Критический провал:</b> существо получает двойной урон и <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/88\" href=\"https://pf2.ru/conditions/prone\">распластывается</a>.\n<hr>\n<b>Уровень (+3):</b> урон увеличивается на 1d8.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
+    "slug": "wood",
+    "name": "Дерево"
+   },
+   {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "primal",
-    "name": "Primal"
-   },
-   {
-    "slug": "wood",
-    "name": "Wood"
+    "name": "Первобытный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4286",
-  "source": "Rage of Elements pg. 34",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/tumbling%20lumber",
+  "source": "Ярость стихий"
  },
  "feat-4300": {
-  "name": "Whirling Grindstone",
-  "html": "<p>A whirling grindstone made of flint appears in an unoccupied square within 30 feet. The grindstone shreds flesh and shoots sparks. Attempt an impulse attack roll against the AC of a creature adjacent to the grindstone. On a hit, the creature takes 2d6 slashing damage and 1d6 fire damage (or double damage on a critical hit). The grindstone lasts until the end of your next turn, and you can Sustain the impulse up to 1 minute. On subsequent turns, the first time you Sustain the impulse that turn, you can roll the grindstone up to 20 feet and can repeat the attack.</p><p>A creature within reach of the grindstone can Interact with it to sharpen a metal weapon. This grants a +2 circumstance bonus to the next damage roll made with that weapon within 1 minute.</p><hr><p><b>Level (+5)</b> The grindstone's damage increases by 1d6 slashing and 1d6 fire, and the bonus to weapons increases by 1.</p>",
+  "name": "Неукротимое точило",
+  "html": "В свободной клетке в пределах 30 футов от вас появляется бешено вращающийся точильный камень, кромсающий плоть и разбрасывающий обжигающие искры. Совершите проверку атаки импульсом против КБ находящегося рядом с точилом существа. При успехе существо получает 2d6 рубящего урона и 1d6 урона огнём (двойной урон при критическом успехе). Точило исчезает в конце вашего следующего хода, но вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддерживать</a> импульс вплоть до 1 минуты. При первом использовании Поддержания в каждом последующем раунде вы можете переместить точило на расстояние вплоть до 20 футов и повторить атаку.\nСущество, у которого точильный камень находится в зоне досягаемости, может заточить об него металлическое оружие при помощи <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2297\" href=\"https://pf2.ru/actions/interact\">Взаимодействия</a>. Это даёт ситуативный бонус +2 к следующему броску урона этим оружием; эффект сохраняется на протяжении 1 минуты.\n<hr>\n<b>Уровень (+5):</b> наносимый точилом урон обоих типов увеличивается на 1d6, а бонус к урону заточенным оружием — на 1.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "attack",
-    "name": "Attack"
-   },
-   {
-    "slug": "composite",
-    "name": "Composite"
+    "name": "Атака"
    },
    {
     "slug": "earth",
-    "name": "Earth"
+    "name": "Земля"
    },
    {
     "slug": "impulse",
-    "name": "Impulse"
-   },
-   {
-    "slug": "metal",
-    "name": "Metal"
-   },
-   {
-    "slug": "primal",
-    "name": "Primal"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4300",
-  "source": "Rage of Elements pg. 36",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-4271": {
-  "name": "Winter Sleet",
-  "html": "<p>Bone-chilling, swirling sleet surrounds you, cruel as deepest winter. Surfaces in your kinetic aura are coated in slippery ice. A creature that moves on the ice immediately falls unless it succeeds at an Acrobatics check or Reflex save against your impulse DC – 2. A creature that Steps or Crawls doesn’t have to attempt a check or save. You’re immune to this effect.</p><p>If a creature on the ice is critically hit by one of your water <a href=\"https://2e.aonprd.com/Traits.aspx?ID=502\">impulses</a> or critically fails at a save against one, that creature is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=35\">slowed 1</a> until the end of its next turn.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "cold",
-    "name": "Cold"
-   },
-   {
-    "slug": "impulse",
-    "name": "Impulse"
-   },
-   {
-    "slug": "primal",
-    "name": "Primal"
-   },
-   {
-    "slug": "stance",
-    "name": "Stance"
-   },
-   {
-    "slug": "water",
-    "name": "Water"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4271",
-  "source": "Rage of Elements pg. 32",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-4301": {
-  "name": "Ash Strider",
-  "html": "<p>You discorporate into a cloud of whirling ash and Stride. If you have a fly Speed, you can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=94\">Fly</a> instead. This movement doesn't trigger reactions, you can move through occupied spaces and tiny cracks, and you ignore any <a href=\"https://2e.aonprd.com/Rules.aspx?ID=453\">difficult terrain</a> and greater difficult terrain that wouldn't impede smoke. The first creature you pass through during this movement takes 3d6 fire damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. Ash lingers around you after your movement is complete, granting you <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=4\">concealment</a> until the start of your next turn.</p><hr><p><b>Level (+2)</b> The damage increases by 1d6.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "air",
-    "name": "Air"
+    "name": "Импульс"
    },
    {
     "slug": "composite",
-    "name": "Composite"
+    "name": "Композитный"
    },
    {
-    "slug": "fire",
-    "name": "Fire"
-   },
-   {
-    "slug": "impulse",
-    "name": "Impulse"
-   },
-   {
-    "slug": "overflow",
-    "name": "Overflow"
-   },
-   {
-    "slug": "polymorph",
-    "name": "Polymorph"
+    "slug": "metal",
+    "name": "Металл"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4301",
-  "source": "Rage of Elements pg. 36",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/whirling%20grindstone",
+  "source": "Ярость стихий"
  },
- "feat-4212": {
-  "name": "Clear as Air",
-  "html": "<p>Compact layers of air diffract and bend light around your body, making you appear as clear as the sky on a perfect day. You become <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=26\">invisible</a> until the end of your next turn. You can Sustain the impulse. If you use a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=300\">hostile action</a>, the impulse ends after that action is completed. If you activate your kinetic aura, the impulse conceals its elements, though any special effects of your aura might give away your location.</p><p>This impulse weakens if you use it too frequently. Using it again within 10 minutes makes you <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=4\">concealed</a> instead of invisible.</p><hr><p><b>Level (10th)</b> The impulse doesn't end if you take a hostile action, but if you're invisible, you become concealed instead of invisible until the start of your next turn.</p><p><b>Level (16th)</b> Taking a hostile action has no effect on the impulse.</p>",
+ "feat-4271": {
+  "name": "Зимняя вьюга",
+  "html": "Вас окружает ледяная вьюга, по беспощадности не уступающая тем, что случаются в самый разгар зимы. Все поверхности в пределах вашей кинетической ауры покрываются скользким льдом. Двигающееся по льду существо должно преуспеть в проверке Акробатики или испытании Реакции против вашей СЛ импульса – 2, иначе оно немедленно падает. При <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2304\" href=\"https://pf2.ru/actions/step\">Шаге</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2293\" href=\"https://pf2.ru/actions/crawl\">Ползании</a> проверку или испытание совершать не нужно. Вы невосприимчивы к этому эффекту.<br>\nЕсли стоящее на льду существо получает критический удар от вашего <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/502\" href=\"https://pf2.ru/traits/impulse\">импульса</a> <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/732\" href=\"https://pf2.ru/traits/water\">воды</a> или критически проваливает испытание против него, то оно получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/92\" href=\"https://pf2.ru/conditions/slowed\">замедление 1</a> до конца своего следующего хода.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {},
+  "traits": [
+   {
+    "slug": "water",
+    "name": "Вода"
+   },
+   {
+    "slug": "impulse",
+    "name": "Импульс"
+   },
+   {
+    "slug": "primal",
+    "name": "Первобытный"
+   },
+   {
+    "slug": "stance",
+    "name": "Стойка"
+   },
+   {
+    "slug": "cold",
+    "name": "Холод"
+   }
+  ],
+  "url": "https://pf2.ru/feats/winter%20sleet",
+  "source": "Ярость стихий"
+ },
+ "feat-4301": {
+  "name": "Пепельный странник",
+  "html": "Вы распадаетесь клубящимся облаком пепла, после чего совершаете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2305\" href=\"https://pf2.ru/actions/stride\">Перемещение</a> (или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2312\" href=\"https://pf2.ru/actions/fly\">Полёт</a>, если у вас есть скорость полёта). Это перемещение не провоцирует ответные действия; кроме того, в процессе этого перемещения вы можете проходить через занятые пространства и узкие щели, а также игнорируете любую пересечённую и сильно пересечённую местность, которая не способна повлиять на дым. Первое существо, через пространство которого вы проходите во время этого перемещения, получает 3d6 урона огнём (обычное испытание Реакции против вашей классовой СЛ). По завершении перемещения возле вас остаётся завеса из пепла, делающая вас <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/62\" href=\"https://pf2.ru/conditions/concealed\">плохо видимым</a> до начала вашего следующего хода.\n<hr>\n<b>Уровень (+2):</b> урон увеличивается на 1d6.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "air",
-    "name": "Air"
+    "name": "Воздух"
+   },
+   {
+    "slug": "impulse",
+    "name": "Импульс"
+   },
+   {
+    "slug": "composite",
+    "name": "Композитный"
+   },
+   {
+    "slug": "fire",
+    "name": "Огонь"
+   },
+   {
+    "slug": "primal",
+    "name": "Первобытный"
+   },
+   {
+    "slug": "overflow",
+    "name": "Переполнение"
+   },
+   {
+    "slug": "polymorph",
+    "name": "Полиморф"
+   }
+  ],
+  "url": "https://pf2.ru/feats/ash%20strider",
+  "source": "Ярость стихий"
+ },
+ "feat-4212": {
+  "name": "Прозрачен как воздух",
+  "html": "Плотные слои воздуха преломляют и перенаправляют падающий на ваше тело свет, делая вас таким же прозрачным, как небо в ясный день. Вы становитесь <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/83\" href=\"https://pf2.ru/conditions/invisible\">невидимым</a> до конца вашего следующего хода. Вы можете использовать <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддержание</a> для этого импульса. Если вы совершите <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2251\" href=\"https://pf2.ru/rules/hostile actions?rule=2251\">враждебное действие</a>, после его завершения действие импульса прекращается. Если вы активируете кинетическую ауру, импульс скроет внешние проявления её стихийной мощи, хотя любые особые эффекты ауры по-прежнему могут выдать ваше местоположение.<br>\nПри слишком частом использовании эффект импульса оказывается слабее обычного: повторное его применение в течение 10 минут после предыдущего делает вас <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/62\" href=\"https://pf2.ru/conditions/concealed\">плохо видимым</a>, а не невидимым.\n<hr>\n<b>10 уровень:</b> действие импульса не прекращается при совершении враждебного действия, однако если при этом вы были невидимы, то вместо этого становитесь плохо видимым до начала вашего следующего хода.<br>\n<b>16 уровень:</b> совершение враждебного действия никак не сказывается на эффектах импульса.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {},
+  "traits": [
+   {
+    "slug": "air",
+    "name": "Воздух"
    },
    {
     "slug": "illusion",
-    "name": "Illusion"
+    "name": "Иллюзия"
    },
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
+   },
+   {
+    "slug": "primal",
+    "name": "Первобытный"
    },
    {
     "slug": "overflow",
-    "name": "Overflow"
-   },
-   {
-    "slug": "primal",
-    "name": "Primal"
+    "name": "Переполнение"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4212",
-  "source": "Rage of Elements pg. 24",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/clear%20as%20air",
+  "source": "Ярость стихий"
  },
  "feat-4257": {
-  "name": "Consume Power",
-  "html": "<p>You absorb energy and hold it in your kinetic gate. You gain resistance equal to your level to the triggering damage—choose one eligible type of resistance. If this reaction prevents any damage, you gain a status bonus equal to half your level to the damage roll of the next metal impulse you use before the end of your next turn.</p>",
+  "name": "Сохранение энергии",
+  "html": "Вы поглощаете энергию атаки, после чего удерживаете её в своих кинетических вратах. Вы получаете устойчивость к спровоцировавшему урону (выбирая один из соответствующих условию типов устойчивости), равную вашему уровню. Если это ответное действие уменьшило урон хотя бы частично, вы получаете бонус состояния, равный половине вашего уровня, к броску урона от следующего <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/502\" href=\"https://pf2.ru/traits/impulse\">импульса</a> <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/505\" href=\"https://pf2.ru/traits/metal\">металла</a>, использованного вами до конца вашего следующего хода.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You would take acid, electricity, fire, or sonic damage."
+   "Условие": "вы получаете урон звуком, кислотой, огнём или электричеством"
   },
   "traits": [
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "metal",
-    "name": "Metal"
+    "name": "Металл"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4257",
-  "source": "Rage of Elements pg. 30",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/consume%20power",
+  "source": "Ярость стихий"
  },
  "feat-4191": {
-  "name": "Counter Element",
-  "html": "<p>Your absolute dedication to a single element lets you attempt to gain control over it, even when the element is in service to another entity. You attempt to <a href=\"https://2e.aonprd.com/Rules.aspx?ID=371\">counteract</a> the effect, using your kineticist class DC – 10 as your counteract check modifier and half this impulse's level rounded up as the counteract rank. If you counteract the effect, you protect only yourself unless you got a critical success on your counteract check.</p><hr><p><b>Level (12th)</b> If you successfully counteract the effect, you can have it target or affect a different creature within 30 feet of you. If you got a critical success on the counteract check, you can choose the effect's targets or entire area.</p>",
-  "prereqText": "exactly one kinetic element",
-  "prereqHtml": "exactly one kinetic element",
+  "name": "Противодействие стихии",
+  "html": "Благодаря вашей абсолютной преданности одной стихии вы можете попытаться получить над ней контроль даже тогда, когда она служит кому-то другому. Вы пытаетесь <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/3280\" href=\"https://pf2.ru/rules/counteracting?rule=3280\">нейтрализовать</a> эффект, используя в качестве модификатора нейтрализации вашу классовую СЛ кинетика – 10, а в качестве круга нейтрализации — половину уровня этого импульса с округлением вверх. В случае успешной нейтрализации вы избегаете эффекта сами, но не устраняете его для всех остальных, если только вы не получили критический успех.\n<hr>\n<b>Уровень 12:</b> в случае успешной нейтрализации эффекта вы можете сделать его целью или подвергнуть его влиянию другое существо в пределах 30 футов от вас. В случае критического успеха вы можете самостоятельно выбрать новые цели эффекта или новую область его действия.",
+  "prereqText": "только одна кинетическая стихия",
+  "prereqHtml": "только одна кинетическая стихия",
   "fields": {
-   "Trigger": "You're targeted by or in the area of an effect that has the trait matching your kinetic element and originates from an enemy or hazard."
+   "Условие": "вы становитесь целью или находитесь в области эффекта, который обладает дескриптором вашей кинетической стихии и исходит от врага или опасности"
   },
   "traits": [
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4191",
-  "source": "Rage of Elements pg. 22",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/counter%20element",
+  "source": "Ярость стихий"
  },
  "feat-4242": {
-  "name": "Crawling Fire",
-  "html": "<p>You mimic the motions of a beast of your devising, and it becomes real, with a flaming pelt and searing claws. It is Small and appears in an unoccupied space within 30 feet. You can sense from the crawling fire's space as well as your own, using your senses. When you use a fire <a href=\"https://2e.aonprd.com/Traits.aspx?ID=502\">impulse</a>, you can have it originate from the crawling fire instead of you (with the exception of impulses that affect your kinetic aura).</p><p>The creation lasts until the end of your next turn, but you can Sustain it up to 1 minute. Each time you Sustain it, you can have the crawling fire Stride up to 40 feet. The crawling fire can be attacked. It uses your statistics for defenses but is immune to fire. Any damage that would be dealt to the crawling fire is dealt to you instead, though you take damage only once from any ability that includes both you and the creation in the area of effect. If you use Crawling Fire again, any previous one ends.</p><hr><p><b>Level (8th)</b> The fire can be Small or Medium.</p><p><b>Level (10th)</b> The fire can be Small, Medium, or Large.</p><p><b>Level (14th)</b> The fire can be Small, Medium, Large, or Huge.</p>",
+  "name": "Ползучий огонь",
+  "html": "Вы имитируете движения выдуманного вами зверя — и он немедленно материализуется в виде существа с огненной шкурой и раскалёнными когтями. Оно имеет небольшой размер и появляется в свободном пространстве в пределах 30 футов от вас. Вы можете воспринимать окружающее пространство как со своего местоположения, так и с местоположения ползучего огня. Когда вы используете <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/502\" href=\"https://pf2.ru/traits/impulse\">импульс</a> огня, он может исходить от ползучего огня вместо вас (за исключением импульсов, влияющих на вашу кинетическую ауру).<br>\nПолзучий огонь существует до конца вашего следующего хода, но вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддерживать</a> его вплоть до 1 минуты. Когда вы Поддерживаете Ползучий огонь, он может совершить Перемещение на 40 футов. Ползучий огонь может быть выбран целью атаки; он использует ваши показатели защиты, но невосприимчив к огню. Весь урон, который должен быть нанесён ползучему огню, получаете вы, однако если какой-то эффект одновременно затрагивает и вас, и ползучий огонь, вы получаете урон только один раз. Если вы используете Ползучий огонь снова, действие предыдущего немедленно заканчивается.\n<hr>\n<b>8 уровень:</b> огонь может быть небольшим или средним.<br>\n<b>10 уровень:</b> огонь может быть небольшим, средним или крупным.<br>\n<b>14 уровень:</b> огонь может быть небольшим, средним, крупным или огромным.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "fire",
-    "name": "Fire"
-   },
-   {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Манипуляция"
+   },
+   {
+    "slug": "fire",
+    "name": "Огонь"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4242",
-  "source": "Rage of Elements pg. 28",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/crawling%20fire",
+  "source": "Ярость стихий"
  },
  "feat-4287": {
-  "name": "Dash of Herbs",
-  "html": "<p>A small cloud of medicinal herbs heal a creature. The type of herbs depends on which malady you decide to treat: <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=5\">confused</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=46\">disease</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=126\">poison</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=34\">sickened</a>, or injuries. Target one living creature within 30 feet, who regains 2d8+4 HP and can attempt a new save against one malady of the chosen kind. If you chose injuries, instead increase the healing dice to d10s. The creature becomes temporarily immune to Dash of Herbs for 10 minutes.</p><p>Alternatively, you can add the herbs to a dish of food being prepared for up to six people. Creatures who partake in the meal gain the benefits. The herbs' healing effects wear off if not eaten within an hour, though their flavor remains.</p><hr><p><b>Level (+2)</b> The healing increases by 1d8.</p>",
+  "name": "Пригоршня трав",
+  "html": "Вы воплощаете небольшое облачко из лекарственных трав, способных нести исцеление. Вы можете попробовать исцелить одно из следующих недомоганий, для каждого призывая определённые виды трав: <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/578\" href=\"https://pf2.ru/traits/disease\">болезнь</a>, <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/63\" href=\"https://pf2.ru/conditions/confused\">замешательство</a>, <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/91\" href=\"https://pf2.ru/conditions/sickened\">тошнота</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/669\" href=\"https://pf2.ru/traits/poison\">яд</a> или физические раны. Выберите одно живое существо в пределах 30 футов от вас; оно восстанавливает 2d8 + 4 ПЗ и может повторно пройти испытание против одного недомогания выбранного типа. Если вы исцеляете физические раны, существо не проходит никаких испытаний повторно, зато кость исцеления увеличивается до d10. Затем существо становится временно невосприимчивым к Пригоршни трав на 10 минут.<br>\nВы также можете добавить эти травы в качестве приправы к блюду, которое готовится для группы из шести или менее существ. Преимущества импульса получают все, кто отведает блюдо. Если блюдо не будет съедено в течение часа, целебные свойства исчезают, хотя привкус трав и сохраняется.\n<hr>\n<b>Уровень (+2):</b> исцеление увеличивается на 1d8.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "healing",
-    "name": "Healing"
+    "slug": "wood",
+    "name": "Дерево"
+   },
+   {
+    "slug": "vitality",
+    "name": "Жизнь"
    },
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
+   },
+   {
+    "slug": "healing",
+    "name": "Исцеление"
+   },
+   {
+    "slug": "primal",
+    "name": "Первобытный"
    },
    {
     "slug": "plant",
-    "name": "Plant"
-   },
-   {
-    "slug": "primal",
-    "name": "Primal"
-   },
-   {
-    "slug": "vitality",
-    "name": "Vitality"
-   },
-   {
-    "slug": "wood",
-    "name": "Wood"
+    "name": "Растение"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4287",
-  "source": "Rage of Elements pg. 34",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/dash%20of%20herbs",
+  "source": "Ярость стихий"
  },
  "feat-4302": {
-  "name": "Desert Wind",
-  "html": "<p>A vortex of sand and dust surrounds you. Each creature inside your kinetic aura (including you) is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=4\">concealed</a> from any creature outside your kinetic aura, and creatures outside the aura are concealed from creatures inside the aura other than you. Your air impulses carry sands that cut at great speed. When you use a damaging air <a href=\"https://2e.aonprd.com/Traits.aspx?ID=502\">impulse</a> that affects at least one creature in your kinetic aura, that impulse deals 1 additional slashing damage, or 2 if the impulse has a single target.</p><hr><p><b>Level (+2)</b> The extra damage increases by 1, or 2 if the impulse has a single target.</p>",
+  "name": "Пустынный вихрь",
+  "html": "Вас окружает вихрь из песка и пыли. Все существа в пределах вашей кинетической ауры (включая вас) становятся <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/62\" href=\"https://pf2.ru/conditions/concealed\">плохо видимы</a> для существ вне ауры, а существа вне ауры становятся плохо видимы для существ в ауре, помимо вас.\nВаши воздушные импульсы подхватывают режущие плоть песчинки. Когда вы используете наносящий урон <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/502\" href=\"https://pf2.ru/traits/impulse\">импульс</a> <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/527\" href=\"https://pf2.ru/traits/air\">воздуха</a>, который затрагивает хотя бы одно существо в пределах вашей кинетической ауры, этот импульс дополнительно наносит 1 режущий урон (или 2, если импульс имеет только одну цель).\n<hr>\n<b>Уровень (+2):</b> дополнительный урон увеличивается на 1 (на 2, если импульс имеет одну цель).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "air",
-    "name": "Air"
-   },
-   {
-    "slug": "composite",
-    "name": "Composite"
+    "name": "Воздух"
    },
    {
     "slug": "earth",
-    "name": "Earth"
+    "name": "Земля"
    },
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
+   },
+   {
+    "slug": "composite",
+    "name": "Композитный"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    },
    {
     "slug": "stance",
-    "name": "Stance"
+    "name": "Стойка"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4302",
-  "source": "Rage of Elements pg. 36",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/desert%20wind",
+  "source": "Ярость стихий"
  },
  "feat-4272": {
-  "name": "Driving Rain",
-  "html": "<p>Heavy drops of rain batter down, hitting like sling stones and impeding vision. Each creature in a 15-foot burst within 120 feet takes 3d8 bludgeoning damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. Until the start of your next turn, all creatures are <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=4\">concealed</a> while in the area, and all creatures outside the area are concealed to creatures within it.</p><hr><p><b>Level (+2)</b> The damage increases by 1d8.</p>",
+  "name": "Безудержный ливень",
+  "html": "С неба обрушивается стена безудержного ливня, чьи капли не только ухудшают видимость, но и бьют с силой выпущенных из пращи камней. Все существа в 15-футовом взрыве в пределах 120 футов от вас получают 3d8 дробящего урона (обычное испытание Реакции против вашей классовой СЛ). Кроме того, до начала вашего следующего хода все существа в области становятся <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/62\" href=\"https://pf2.ru/conditions/concealed\">плохо видимыми</a>, а все существа вне области становятся плохо видимыми для тех, кто в области.\n<hr>\n<b>Уровень (+2):</b> урон увеличивается на 1d8.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
+    "slug": "water",
+    "name": "Вода"
+   },
+   {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
+   },
+   {
+    "slug": "primal",
+    "name": "Первобытный"
    },
    {
     "slug": "overflow",
-    "name": "Overflow"
-   },
-   {
-    "slug": "primal",
-    "name": "Primal"
-   },
-   {
-    "slug": "water",
-    "name": "Water"
+    "name": "Переполнение"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4272",
-  "source": "Rage of Elements pg. 32",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/driving%20rain",
+  "source": "Ярость стихий"
  },
  "feat-4303": {
-  "name": "Elemental Artillery",
-  "html": "<p>Spinning wood and metal together, you create a rugged wooden ballista. The ballista is Medium and appears in an unoccupied space within 30 feet. It immediately shoots a bolt with a jagged tip of elemental metal. Make an impulse attack roll against the AC of a target within 120 feet. The target takes 3d12 piercing damage on a hit (or double damage on a critical hit).</p><p>The ballista can be shot again, but it must first be reloaded with two Interact actions. The ballista lasts until the end of your next turn, and you can Sustain the impulse. Each time you Sustain it, you can roll the ballista up to 20 feet, shoot it if it's loaded, or contribute 1 action toward reloading it.</p><hr><p><b>Level (+3)</b> The damage increases by 1d12.</p>",
+  "name": "Стихийная артиллерия",
+  "html": "Взывая к дереву и металлу одновременно, вы создаёте прочную деревянную баллисту. Баллиста имеет средний размер и появляется в свободном пространстве в пределах 30 футов от вас, после чего немедленно выпускает болт с зазубренным наконечником из первозданного металла. Пройдите проверку атаки импульсом против КБ цели, находящейся в пределах 120 футов. При успехе цель получает 3d12 колющего урона (двойной урон при критическом успехе). Баллисту можно перезарядить, чтобы выстрелить снова, однако для этого требуется два <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2297\" href=\"https://pf2.ru/actions/interact\">Взаимодействия</a>. Баллиста исчезает в конце вашего следующего хода, но вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддержать</a> импульс, чтобы продлить время её существования. В качестве части каждого Поддержания вы можете либо перекатить баллисту на 20 футов, либо заняться её перезарядкой (это считается за одно Взаимодействие), либо выстрелить из неё, если она уже заряжена.\n<hr>\n<b>Уровень (+3):</b> урон увеличивается на 1d12.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "attack",
-    "name": "Attack"
-   },
-   {
-    "slug": "composite",
-    "name": "Composite"
+    "slug": "wood",
+    "name": "Дерево"
    },
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
+   },
+   {
+    "slug": "composite",
+    "name": "Композитный"
    },
    {
     "slug": "metal",
-    "name": "Metal"
+    "name": "Металл"
    },
    {
     "slug": "primal",
-    "name": "Primal"
-   },
-   {
-    "slug": "wood",
-    "name": "Wood"
+    "name": "Первобытный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4303",
-  "source": "Rage of Elements pg. 36",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/elemental%20artillery",
+  "source": "Ярость стихий"
  },
  "feat-4192": {
-  "name": "Fearsome Familiar",
-  "html": "<p>Your familiar trades places with an elemental from its elemental plane. Summon a common creature that has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=57\">elemental</a> trait and a level no greater than your level – 4. This creature gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=706\">summoned</a> trait. This creature appears in the same space as your familiar, which disappears for the duration of this impulse. You can Sustain this impulse up to 1 minute. When the impulse ends, the familiar appears in the space the summoned elemental occupied. A familiar can endure this process only so often—if you use this impulse on your familiar more than once per day, it dies as soon as it returns the second time.</p>",
-  "prereqText": "a familiar",
-  "prereqHtml": "a familiar",
+  "name": "Устрашающий фамильяр",
+  "html": "Ваш стихийный фамильяр меняется местами с элементалем со своего стихийного плана. Вы <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/520\" href=\"https://pf2.ru/traits/summon\">призываете</a> <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/557\" href=\"https://pf2.ru/traits/common\">обычное</a> существо, которое обладает дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/587\" href=\"https://pf2.ru/traits/elemental\">элементаль</a> и чей уровень не выше вашего уровня – 4. Существо появляется в том же пространстве, где находился ваш фамильяр, который исчезает на время действия этого импульса. Вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддерживать</a> этот импульс вплоть до 1 минуты. Когда действие импульса заканчивается, фамильяр появляется в пространстве, которое занимал призванный элементаль. Фамильяру такой процесс даётся нелегко, и если вы используете этот импульс больше 1 раза в день, то фамильяр умирает, как только возвращается во второй раз.",
+  "prereqText": "фамильяр",
+  "prereqHtml": "фамильяр",
   "fields": {},
   "traits": [
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4192",
-  "source": "Rage of Elements pg. 22",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/fearsome%20familiar",
+  "source": "Ярость стихий"
  },
  "feat-4213": {
-  "name": "Flinging Updraft",
-  "html": "<p>A speeding wind heeds your call, picking someone up and depositing them nearby. Choose a creature within 60 feet of you. The target jumps in any direction, up to a maximum of 30 feet. If the target doesn't land on a space of solid ground within 30 feet of where it started, it falls unless it has a fly Speed but doesn't take any damage from the fall. You choose the distance and direction of the jump.</p><p>If you target an unwilling creature, it attempts a Reflex save against your class DC with the following results.</p><p><b>Success</b> The creature is unaffected.</p><p><b>Failure</b> You make the creature jump up to half the maximum distance.</p><p><b>Critical Failure</b> You make the creature jump up to the maximum distance.</p><hr><p><b>Level (+2)</b> The maximum distance increases by 15 feet.</p>",
+  "name": "Подбрасывающие потоки",
+  "html": "Стремительный ветер откликается на ваш призыв, подхватывая указанное вами существо и перенося его на небольшое расстояние. Выберите существо в пределах 60 футов от вас. Цель совершает прыжок на расстояние вплоть до 30 футов в любом направлении; если она не приземляется на твёрдую поверхность в пределах 30 футов от того места, где находилась, то падает, если только у неё нет скорости полёта; при этом она в любом случае не получает урона от падения. Расстояние и направление прыжка выбираете вы, а не цель.<br>\nЕсли целью является несогласное существо, то оно проходит испытание Реакции против вашей классовой СЛ со следующими эффектами.<br>\n<b>Успех:</b> существо избегает эффекта.<br>\n<b>Провал:</b> вы заставляете существо прыгнуть на расстояние вплоть до половины максимальной дистанции.<br>\n<b>Критический провал:</b> вы заставляете существо прыгнуть на расстояние вплоть до максимальной дистанции.\n<hr>\n<b>Уровень (+2):</b> максимальная дистанция увеличивается на 15 футов.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "air",
-    "name": "Air"
+    "name": "Воздух"
    },
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4213",
-  "source": "Rage of Elements pg. 24",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/flinging%20updraft",
+  "source": "Ярость стихий"
  },
  "feat-4304": {
-  "name": "Jagged Berms",
-  "html": "<p>You conjure up to six cube-shaped mounds of packed earth. Each appears in an unoccupied square within 120 feet, fills its square, and provides cover. A mound has AC 10, Hardness 10, and 20 HP, and is immune to critical hits and precision damage. If destroyed, a mound becomes <a href=\"https://2e.aonprd.com/Rules.aspx?ID=453\">difficult terrain</a>. The mounds last for an unlimited duration, but if you use the impulse again, any previous one ends.</p><p>Sharpened wooden stakes protrude from each mound into adjacent squares. They can project from any of its sides; you choose which sides for each mound. For each square of wooden stakes a creature enters, that creature takes 2d6 piercing damage. Destroying a mound also destroys its stakes.</p><hr><p><b>Level (+2)</b> The HP of each section of the wall increases by 10, and the piercing damage increases by 1d6.</p>",
+  "name": "Шипастый бруствер",
+  "html": "Вы создаёте шесть или менее кубических насыпей из утрамбованной земли. Каждая из них появляется в свободной клетке в пределах 120 футов от вас, полностью заполняя клетку и обеспечивая укрытие. Насыпь имеет КБ 10, твёрдость 10 и 20 ПЗ, а также неуязвима к критическим попаданиям и урону за точность. Если насыпь разрушена, клетка становится пересечённой местностью. Насыпи существуют неограниченное время, но если вы используете этот импульс снова, ранее созданные насыпи немедленно исчезают.<br>\nНасыпи утыканы заострёнными кольями, дотягивающимися до соседних с насыпью клеток. Вы можете выбирать, с каких сторон насыпи они появляются, а с каких нет. Когда существо входит в клетку с кольями, оно получает 2d6 колющего урона. Уничтожение насыпи разрушает и торчащие из неё колья.\n<hr>\n<b>Уровень (+2):</b> ПЗ каждой насыпи увеличивается на 10, а колющий урон — на 1d6.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "composite",
-    "name": "Composite"
+    "slug": "wood",
+    "name": "Дерево"
    },
    {
     "slug": "earth",
-    "name": "Earth"
+    "name": "Земля"
    },
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
-    "slug": "overflow",
-    "name": "Overflow"
+    "slug": "composite",
+    "name": "Композитный"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    },
    {
-    "slug": "wood",
-    "name": "Wood"
+    "slug": "overflow",
+    "name": "Переполнение"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4304",
-  "source": "Rage of Elements pg. 37",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/jagged%20berms",
+  "source": "Ярость стихий"
  },
  "feat-4305": {
-  "name": "Lightning Rod",
-  "html": "<p>You smash a metal rod into your foe and call lightning to it. Attempt a 2-action melee or ranged Elemental Blast using the metal element. On a hit, the target takes an additional 1d12 electricity damage and is skewered with a metal rod, which gives it a –1 circumstance penalty to AC and saves against electricity; the penalty is –2 if the creature also has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=505\">metal</a> trait, is made of metal, or is wearing metal armor. The creature can attempt to pull the rod free using an Interact action, but must succeed at a DC 10 Athletics check.</p><hr><p><b>Level (+6)</b> The electricity damage increases by 1d12.</p>",
+  "name": "Громоотвод",
+  "html": "Вы пронзаете врага металлическим стержнем, через который затем пропускаете разряд электричества. Совершите <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2125\" href=\"https://pf2.ru/actions/elemental blast\">Стихийный удар</a> металла за два действия (в ближнем бою или дистанционный). При попадании цель дополнительно получает 1d12 урона электричеством; кроме того, стержень застревает в её теле, из-за чего она получает ситуативный штраф –1 к КБ и испытаниям против эффектов с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/586\" href=\"https://pf2.ru/traits/electricity\">электричество</a> (–2, если обладает дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/505\" href=\"https://pf2.ru/traits/metal\">металл</a>, состоит из металла или носит металлические доспехи). Чтобы вытащить стержень, существо должно совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2297\" href=\"https://pf2.ru/actions/interact\">Взаимодействие</a> и преуспеть в проверке Атлетики со СЛ 10.\n<hr>\n<b>Уровень (+6):</b> урон электричеством увеличивается на 1d12.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "air",
-    "name": "Air"
-   },
-   {
-    "slug": "composite",
-    "name": "Composite"
+    "name": "Воздух"
    },
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
+   },
+   {
+    "slug": "composite",
+    "name": "Композитный"
    },
    {
     "slug": "metal",
-    "name": "Metal"
+    "name": "Металл"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4305",
-  "source": "Rage of Elements pg. 37",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/lightning%20rod",
+  "source": "Ярость стихий"
  },
  "feat-4306": {
-  "name": "Molten Wire",
-  "html": "<p>Spinning molten iron through a vortex of fire, you trap your foe in searing wires. Make an impulse attack roll against a creature within 15 feet. On a success, the target takes 2d6 slashing damage and is wrapped in molten wire for 1 minute. It is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=3\">clumsy 1</a> and takes 2d4 fire damage at the start of each of its turns, with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save. The wire's <a href=\"https://2e.aonprd.com/Actions.aspx?ID=79\">Escape</a> DC is your class DC. The wire has AC 10 and 75 HP. The impulse ends if the creature Escapes or the wire is destroyed.</p><hr><p><b>Level (+4)</b> The slashing damage increases by 1d6, the fire damage increases by 1d4, and the wire's HP increases by 25.</p>",
+  "name": "Раскалённая проволока",
+  "html": "Пропуская расплавленное железо сквозь огненный вихрь, вы опутываете противника раскалённой проволокой. Совершите проверку атаки импульсом против существа в пределах 15 футов от вас. При успехе цель получает 2d6 режущего урона, и её опутывает проволока, существующая на протяжении 1 минуты. Цель получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/61\" href=\"https://pf2.ru/conditions/clumsy\">неуклюжесть 1</a> и в начале каждого своего хода получает 2d4 урона огнём (обычное испытание Реакции). СЛ <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2296\" href=\"https://pf2.ru/actions/escape\">Освобождения</a> от проволоки равна вашей классовой СЛ. Проволока имеет КБ 10 и 75 ПЗ. Когда существо освобождается или когда проволока уничтожена, действие импульса заканчивается.\n<hr>\n<b>Уровень (+4):</b> режущий урон увеличивается на 1d6, урон огнём — на 1d4, а ПЗ проволоки — на 25.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "attack",
-    "name": "Attack"
+    "name": "Атака"
+   },
+   {
+    "slug": "impulse",
+    "name": "Импульс"
    },
    {
     "slug": "composite",
-    "name": "Composite"
+    "name": "Композитный"
+   },
+   {
+    "slug": "metal",
+    "name": "Металл"
    },
    {
     "slug": "fire",
-    "name": "Fire"
-   },
-   {
-    "slug": "impulse",
-    "name": "Impulse"
-   },
-   {
-    "slug": "metal",
-    "name": "Metal"
+    "name": "Огонь"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4306",
-  "source": "Rage of Elements pg. 37",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/molten%20wire",
+  "source": "Ярость стихий"
  },
  "feat-4307": {
-  "name": "Rising Hurricane",
-  "html": "<p>A hurricane lifts your enemies into the air before bringing them crashing down in a bloody rain. Your hurricane appears in a cylinder that's 40 feet tall, has a 30-foot diameter, and is within 120 feet. All creatures in the area take 2d6 bludgeoning damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Fortitude save against your class DC. Lift any creature that fails its save to any height you choose within the area, move it up to 5 feet in any direction, then drop it. It takes falling damage normally unless it has a fly Speed.</p><hr><p><b>Level (+3)</b> The rain damage increases by 1d6, and the cylinder's height increases by 5 feet.</p>",
+  "name": "Неистовый смерч",
+  "html": "Бушующий вихрь поднимает ваших врагов в воздух, а затем швыряет их обратно на землю. Смерч занимает цилиндр высотой 40 футов и диаметром 30 футов в пределах 120 футов от вас. Все существа в области получают 2d6 дробящего урона (обычное испытание Стойкости против вашей классовой СЛ). При провале испытания существо поднимается на выбранную вами высоту в пределах области, затем перемещается ещё на 5 или менее футов в любом направлении по вашему выбору, после чего падает вниз. Оно получает урон от падения как обычно, если только не обладает скоростью полёта.\n<hr>\n<b>Уровень (+3):</b> урон увеличивается на 1d6, а высота цилиндра — на 5 футов.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "air",
-    "name": "Air"
+    "slug": "water",
+    "name": "Вода"
    },
    {
-    "slug": "composite",
-    "name": "Composite"
+    "slug": "air",
+    "name": "Воздух"
    },
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
+   },
+   {
+    "slug": "composite",
+    "name": "Композитный"
+   },
+   {
+    "slug": "primal",
+    "name": "Первобытный"
    },
    {
     "slug": "overflow",
-    "name": "Overflow"
-   },
-   {
-    "slug": "primal",
-    "name": "Primal"
-   },
-   {
-    "slug": "water",
-    "name": "Water"
+    "name": "Переполнение"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4307",
-  "source": "Rage of Elements pg. 37",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/rising%20hurricane",
+  "source": "Ярость стихий"
  },
  "feat-4308": {
-  "name": "Roiling Mudslide",
-  "html": "<p>You form water and earth into a mudslide that smashes your opponents and coats them in mud. Each creature in a 30-foot cone takes 2d8 bludgeoning damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Fortitude save against your class DC. A creature that fails is also <a href=\"https://2e.aonprd.com/Rules.aspx?ID=451\">pushed</a> 5 feet (or 10 feet on a critical failure) and coated in mud until the end of its next turn. While coated in mud, the creature falls <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=31\">prone</a> at the end of its movement any time it ends a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=114\">move</a> action other than a Crawl or Step. The creature can attempt an <a href=\"https://2e.aonprd.com/Skills.aspx?ID=1\">Acrobatics</a> check or Reflex save against your class DC, avoiding the fall if it succeeds.</p><hr><p><b>Level (+4)</b> The damage increases by 1d8.</p>",
+  "name": "Клокочущий сель",
+  "html": "Соединив воду и землю, вы обрушиваете на врагов селевой поток, облепливающих их скользкой грязью. Все существа в 30-футовом конусе получают 2d8 дробящего урона (обычное испытание Стойкости против вашей классовой СЛ). При провале испытания существо также отталкивается на 5 футов от вас (при критическом провале — на 10 футов) и покрывается грязью до конца своего следующего хода. Покрытое грязью существо по завершении каждого действия с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/658\" href=\"https://pf2.ru/traits/move\">движение</a>, за исключением Ползания и Шага, проходит проверку Акробатики или испытание Реакции против вашей классовой СЛ и при провале <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/88\" href=\"https://pf2.ru/conditions/prone\">распластывается</a>.\n<hr>\n<b>Уровень (+4):</b> урон увеличивается на 1d8.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
-   {
-    "slug": "composite",
-    "name": "Composite"
-   },
-   {
-    "slug": "earth",
-    "name": "Earth"
-   },
-   {
-    "slug": "impulse",
-    "name": "Impulse"
-   },
-   {
-    "slug": "primal",
-    "name": "Primal"
-   },
    {
     "slug": "water",
-    "name": "Water"
+    "name": "Вода"
+   },
+   {
+    "slug": "earth",
+    "name": "Земля"
+   },
+   {
+    "slug": "impulse",
+    "name": "Импульс"
+   },
+   {
+    "slug": "composite",
+    "name": "Композитный"
+   },
+   {
+    "slug": "primal",
+    "name": "Первобытный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4308",
-  "source": "Rage of Elements pg. 37",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/roiling%20mudslide",
+  "source": "Ярость стихий"
  },
  "feat-4227": {
-  "name": "Sand Snatcher",
-  "html": "<p>A figure of sand with grasping arms arises in an unoccupied square within 30 feet. You can choose to make it Small or Medium size, and it can flank. When the sand snatcher appears, you can have it attempt to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=35\">Grapple</a> one creature adjacent to it that's no more than one size larger than it. This Grapple uses your impulse attack roll instead of an <a href=\"https://2e.aonprd.com/Skills.aspx?ID=3\">Athletics</a> check and shares your multiple attack penalty. The sand snatcher lasts until the end of your next turn, and you can Sustain the impulse up to 1 minute. Each time you Sustain the impulse, you can have the sand snatcher either Grapple again or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=93\">Burrow</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=33\">Climb</a>, or Stride up to 20 feet. Attempts to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=79\">Escape</a> its grasp use your class DC.</p><hr><p><b>Level (10th)</b> You can also choose Large size.</p><p><b>Level (14th)</b> You can also choose Large or Huge size.</p>",
+  "name": "Песчаный хватальщик",
+  "html": "В свободной клетке в пределах 30 футов от вас возникает слепленное из песка создание с напоминающими руки конечностями. Оно может быть небольшого или среднего размера (на ваш выбор) и способно брать существ в тиски. Когда песчаный хватальщик появляется, вы можете приказать ему взять в <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2376\" href=\"https://pf2.ru/actions/grapple\">Захват</a> находящееся рядом с ним существо, размер которого не превышает его собственный более чем на одну категорию. Для этого Захвата вы используете проверку атаки импульсом вместо проверки Атлетики; кроме того, он использует ваш штраф за последовательные атаки и увеличивает его значение. Песчаный хватальщик существует до конца вашего следующего хода, но вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддерживать</a> импульс вплоть до 1 минуты. При каждом Поддержании импульса вы можете приказать песчаному хватальщику либо выполнить Захват снова, либо совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2374\" href=\"https://pf2.ru/actions/climb\">Лазание</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2305\" href=\"https://pf2.ru/actions/stride\">Перемещение</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2310\" href=\"https://pf2.ru/actions/burrow\">Рытьё</a> на расстояние до 20 футов. Попытки <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2296\" href=\"https://pf2.ru/actions/escape\">Освободиться</a> из его захвата используют вашу классовую СЛ.\n<hr>\n<b>10 уровень:</b> вы также можете выбрать крупный размер.<br>\n<b>14 уровень:</b> вы также можете выбрать крупный или огромный размер.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "earth",
-    "name": "Earth"
+    "name": "Земля"
    },
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4227",
-  "source": "Rage of Elements pg. 26",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/sand%20snatcher",
+  "source": "Ярость стихий"
  },
  "feat-4258": {
-  "name": "Scrap Barricade",
-  "html": "<p>Ragged pieces of metal weld together into a ramshackle structure. The barricade is up to 30 feet long, 15 feet high, and 1/2 inch thick. It must form within 120 feet in a straight line in an unbroken open space that doesn't pass through any creatures or objects, or the impulse fails. Each 10-foot-by-10-foot section of the wall has AC 10, Hardness 10, and 20 Hit Points, and it's immune to critical hits and precision damage. If any section is destroyed, the entire wall collapses, and each creature adjacent to the wall takes 2d8 slashing damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against  your class DC. The wall lasts until the end of your next turn, but you can Sustain it up to 1 minute.</p><hr><p><b>Level (+2)</b> The maximum length of the wall increases by 10 feet, the HP of each section increases by 10, and the damage when it's destroyed increases by 1d8.</p>",
+  "name": "Баррикада из металлолома",
+  "html": "Вы воплощаете груду искорёженных обломков металла, которая сплавляется в единую ненадёжную конструкцию. Размер баррикады может достигать до 30 футов в длину и до 15 футов в высоту; толщина баррикады — 1/2 дюйма. Баррикаду можно сформировать только в виде прямой линии в свободном пространстве, и она не должна проходить через объекты или существ, в противном случае импульс срывается. Каждый 10-футовый участок баррикады имеет КБ 10, твёрдость 10 и 20 ПЗ; баррикада невосприимчива к критическим ударам и урону за точность. При уничтожении хотя бы одного участка вся баррикада немедленно разрушается, а находящиеся рядом с ней существа получают 2d8 режущего урона (обычное испытание Реакции против вашей классовой СЛ). Баррикада существует до конца вашего следующего хода, но вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддерживать</a> её вплоть до 1 минуты.\n<hr>\n<b>Уровень (+2):</b> максимальная длина увеличивается на 10 футов, ПЗ каждого участка — на 10, а урон при разрушении — на 1d8.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Манипуляция"
    },
    {
     "slug": "metal",
-    "name": "Metal"
-   },
-   {
-    "slug": "overflow",
-    "name": "Overflow"
+    "name": "Металл"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
+   },
+   {
+    "slug": "overflow",
+    "name": "Переполнение"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4258",
-  "source": "Rage of Elements pg. 30",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/scrap%20barricade",
+  "source": "Ярость стихий"
  },
  "feat-4309": {
-  "name": "Steam Knight",
-  "html": "<p>You shape your kinetic aura into swirling armor of steam that scalds your enemies and propels you on super-heated jet streams. A creature can take damage from Steam Knight only once per round. Your steam armor has the following effects. <ul><li>You gain a +10-foot status bonus to your Speed.</li><li>When you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=81\">Leap</a>, you can jump up to your Speed. You don't immediately fall at the end of a jump, provided you Leap again with your next action. If you Leap over a creature and come within 10 feet, that creature takes 2d6 fire damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC.</li><li>At the start of each of your turns, you can emit steam as a free action. It deals 2d6 fire damage to each creature in your kinetic aura with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. A creature that fails is also <a href=\"https://2e.aonprd.com/Rules.aspx?ID=451\">pushed</a> 5 feet.</li></ul></p><hr><p><b>Level (+5)</b> The fire damage from a jump or blast of steam increases by 1d6.</p>",
+  "name": "Паровой рыцарь",
+  "html": "Вы преобразуете свою кинетическую ауру в обжигающий ваших врагов доспех из клубящегося пара, раскалённые струи которого позволяют вам перелетать с места на место. Существо может получить урон от Парового рыцаря только 1 раз за раунд. Импульс обладает следующими эффектами.\n<ul>\n<li>\nВы получаете бонус состояния +10 футов к своей скорости.</li>\n<li>\nСовершая <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2298\" href=\"https://pf2.ru/actions/leap\">Прыжок</a>, вы можете прыгнуть на расстояние вплоть до своей скорости. Вы не падаете сразу по окончании прыжка, если вашим следующим действием будет ещё один Прыжок. Если вы перепрыгиваете через существо, пролетая при этом в пределах 10 футов от него, оно получает 2d6 урона огнём (обычное испытание Реакции против вашей классовой СЛ).</li>\n<li>\nВ начале каждого своего хода вы можете в качестве свободного действия выпустить пар, нанося 2d6 урона огнём всем существам в вашей кинетической ауре (обычное испытание Реакции против вашей классовой СЛ). При провале испытания существо также отталкивается на 5 футов от вас.</li>\n</ul>\n<hr>\n<b>Уровень (+5):</b> урон огнём (как от прыжка, так и от пара) увеличивается на 1d6.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "composite",
-    "name": "Composite"
-   },
-   {
-    "slug": "fire",
-    "name": "Fire"
+    "slug": "water",
+    "name": "Вода"
    },
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
+   },
+   {
+    "slug": "composite",
+    "name": "Композитный"
+   },
+   {
+    "slug": "fire",
+    "name": "Огонь"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    },
    {
     "slug": "stance",
-    "name": "Stance"
-   },
-   {
-    "slug": "water",
-    "name": "Water"
+    "name": "Стойка"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4309",
-  "source": "Rage of Elements pg. 37",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/steam%20knight",
+  "source": "Ярость стихий"
  },
  "feat-4273": {
-  "name": "Torrent in the Blood",
-  "html": "<p>A healing wave splashes across creatures in a 30-foot cone, its cleansing water driving afflictions from the body. Each creature in the area regains 3d8 Hit Points and can attempt a new save against one <a href=\"https://2e.aonprd.com/Traits.aspx?ID=126\">poison</a> or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=46\">disease</a> affliction affecting it; on a failed save, the condition doesn't worsen.</p><p>Each creature that benefited from this impulse becomes temporarily immune to Torrent in the Blood for 10 minutes.</p><hr><p><b>Level (+2)</b> The healing increases by 1d8.</p>",
+  "name": "Животворный поток",
+  "html": "Исцеляющая волна омывает всех существ в 30-футовом конусе, и её очистительные воды изгоняют недуги прочь. Существа в области восстанавливают 3d8 ПЗ и могут заново пройти испытание против одной <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/578\" href=\"https://pf2.ru/traits/disease\">болезни</a> или одного <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/669\" href=\"https://pf2.ru/traits/poison\">яда</a> (в случае провала недуг не прогрессирует). Существа, получившие преимущества от этого импульса, становятся временно невосприимчивыми к нему на 10 минут.\n<hr>\n<b>Уровень (+2):</b> исцеление увеличивается на 1d8.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "healing",
-    "name": "Healing"
-   },
-   {
-    "slug": "impulse",
-    "name": "Impulse"
-   },
-   {
-    "slug": "manipulate",
-    "name": "Manipulate"
-   },
-   {
-    "slug": "overflow",
-    "name": "Overflow"
-   },
-   {
-    "slug": "primal",
-    "name": "Primal"
+    "slug": "water",
+    "name": "Вода"
    },
    {
     "slug": "vitality",
-    "name": "Vitality"
+    "name": "Жизнь"
    },
    {
-    "slug": "water",
-    "name": "Water"
+    "slug": "impulse",
+    "name": "Импульс"
+   },
+   {
+    "slug": "healing",
+    "name": "Исцеление"
+   },
+   {
+    "slug": "manipulate",
+    "name": "Манипуляция"
+   },
+   {
+    "slug": "primal",
+    "name": "Первобытный"
+   },
+   {
+    "slug": "overflow",
+    "name": "Переполнение"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4273",
-  "source": "Rage of Elements pg. 32",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/torrent%20in%20the%20blood",
+  "source": "Ярость стихий"
  },
  "feat-4310": {
-  "name": "Tree of Duality",
-  "html": "<p>An ephemeral tree bursts forth, floating on air in an unoccupied square of your choice within 60 feet. Blooming flowers and fungal growths shed pollen and spores, which a swirling gust of air spreads in a 10-foot emanation around it. The tree lasts until the end of your next turn, and you can Sustain it up to 1 minute. <ul><li><b>Cleansing Pollen</b> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=89\">healing</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=509\">vitality</a>) Each living ally that's in the area or enters it regains 3d4 HP and is then temporarily immune to regaining HP from Tree of Duality for 10 minutes.</li><li><b>Hallucinogenic Spores</b> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=106\">mental</a>) Enemies in the area are <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=7\">dazzled</a>. An enemy that leaves the area remains dazzled until the start of its next turn.</li></ul><details class=\"clarification\"><details-summary> Paizo Clarification</details-summary>For the Tree of Duality impulse, you don't choose just one effect—you get both each time you use the impulse. The different entries are separated with bullets so its effect on allies is clearly separated from its effect on enemies.</details></p><hr><p><b>Level (+2)</b> The healing increases by 1d4.</p>",
+  "name": "Древо двойственности",
+  "html": "В выбранной вами свободной клетке в пределах 60 футов от вас появляется парящее в воздухе призрачное дерево. Его цветы испускают пыльцу, а грибковые наросты — споры, которые разносятся ветром в пределах 10-футовой эманации. Древо существует до конца вашего следующего хода, но вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддерживать</a> его вплоть до 1 минуты.\n<ul>\n<li> <b>Галлюциногенные споры:</b> (<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/647\" href=\"https://pf2.ru/traits/mental\">ментальный</a>): враги в области получают <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/65\" href=\"https://pf2.ru/conditions/dazzled\">растерянность</a>. Покинувший область враг остаётся растерянным до начала своего следующего хода.</li>\n<li>\n<b>Очищающая пыльца:</b> (<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/509\" href=\"https://pf2.ru/traits/vitality\">жизнь</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/623\" href=\"https://pf2.ru/traits/healing\">исцеление</a>): живые союзники, находящиеся в области или входящие в неё, восстанавливают 3d4 ПЗ; после этого союзник становится временно невосприимчивым к исцелению от Древа двойственности на 10 минут.</li>\n</ul>\n<hr>\n<b>Уровень (+2):</b> исцеление увеличивается на 1d4.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "air",
-    "name": "Air"
-   },
-   {
-    "slug": "composite",
-    "name": "Composite"
-   },
-   {
-    "slug": "impulse",
-    "name": "Impulse"
-   },
-   {
-    "slug": "primal",
-    "name": "Primal"
+    "name": "Воздух"
    },
    {
     "slug": "wood",
-    "name": "Wood"
+    "name": "Дерево"
+   },
+   {
+    "slug": "impulse",
+    "name": "Импульс"
+   },
+   {
+    "slug": "composite",
+    "name": "Композитный"
+   },
+   {
+    "slug": "primal",
+    "name": "Первобытный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4310",
-  "source": "Rage of Elements pg. 37",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/tree%20of%20duality",
+  "source": "Ярость стихий"
  },
  "feat-4193": {
-  "name": "Two-Element Infusion",
-  "html": "<p>Slamming one element into another, you combine their strengths. If the next action you use is an <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2125\">Elemental Blast</a>, choose two of your kinetic elements instead of one. The blast gains the traits of both elements and uses the highest range and damage die among the two elements. Half the blast's damage is the damage type of one element, and the other half is the damage type of the other element. If the total damage is an odd number, you choose which element deals the higher damage. Determine the damage amounts before altering the amount due to halving, doubling, resistances, weaknesses, and other calculations. If either element can deal more than one type of damage, you can still choose which damage type to use. You gain any added effects of both elements, such as their critical blast junction effects.</p>",
-  "prereqText": "two or more kinetic elements",
-  "prereqHtml": "two or more kinetic elements",
+  "name": "Смешение двух стихий",
+  "html": "Связав две стихии в одно целое, вы используете сильные стороны обеих. Если вашим следующим действием будет <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2125\" href=\"https://pf2.ru/actions/elemental blast\">Стихийный удар</a>, выберите две кинетических стихии вместо одной. Стихийный удар приобретает дескрипторы обеих стихий и использует самую высокую дистанцию и наибольшую кость урона из двух стихий. Урон делится поровну между стихиями, и каждая его часть имеет соответствующий тип. Если суммарное значение урона — нечётное число, вы сами выбираете, какая стихия наносит больший урон. Разделите урон прежде, чем изменять его за счёт увеличения или уменьшения вдвое, а также до применения устойчивостей, уязвимостей и других свойств. Если выбранные вами стихии способны наносить урон нескольких типов, вы как обычно можете выбрать, какой из типов урона использовать. К импульсу применяются все дополнительные эффекты для обоих элементов (такие как сопряжение кинетического взрыва).",
+  "prereqText": "две или более кинетические стихии",
+  "prereqHtml": "две или более кинетические стихии",
   "fields": {},
   "traits": [
    {
     "slug": "infusion",
-    "name": "Infusion"
+    "name": "Смешение"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4193",
-  "source": "Rage of Elements pg. 22",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/two-element%20infusion",
+  "source": "Ярость стихий"
  },
  "feat-4243": {
-  "name": "Volcanic Escape",
-  "html": "<p>Lava reflexively explodes underneath you and the creature that hurt you. The triggering enemy takes 1d6 fire damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. You <a href=\"https://2e.aonprd.com/Actions.aspx?ID=81\">Leap</a> up to half your Speed in any direction; this movement doesn't trigger reactions.</p><hr><p><b>Level (+4)</b> The damage increases by 1d6.</p>",
+  "name": "Выброс лавы",
+  "html": "Из земли под вами внезапно вырывается сгусток лавы, поражающий того, кто нанёс вам урон. Спровоцировавшее существо получает 1d6 урона огнём (обычное испытание Реакции против вашей классовой СЛ). Вы совершаете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2298\" href=\"https://pf2.ru/actions/leap\">Прыжок</a> в любом направлении на расстояние вплоть до половины вашей скорости; это движение не провоцирует ответных действий.\n<hr>\n<b>Уровень (+4):</b> урон увеличивается на 1d6.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "An enemy in your kinetic aura damages you."
+   "Условие": "находящийся в вашей кинетической ауре враг наносит вам урон"
   },
   "traits": [
    {
-    "slug": "fire",
-    "name": "Fire"
-   },
-   {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
-    "slug": "overflow",
-    "name": "Overflow"
+    "slug": "fire",
+    "name": "Огонь"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
+   },
+   {
+    "slug": "overflow",
+    "name": "Переполнение"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4243",
-  "source": "Rage of Elements pg. 28",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/volcanic%20escape",
+  "source": "Ярость стихий"
  },
  "feat-4228": {
-  "name": "Weight of Stone",
-  "html": "<p>A packed cloud of thundering boulders descends from the sky, beating down everyone in its path. The rain of stone falls in a cylinder 20 feet in diameter and 80 feet high, and the bottom must be within 120 feet of you. Each creature in the area takes 4d8 bludgeoning damage and might be pushed downward, depending on its Reflex save against your class DC.</p><p><b>Critical Success</b> The creature is unaffected.</p><p><b>Success</b> The creature takes half damage.</p><p><b>Failure</b> The creature takes full damage and is <a href=\"https://2e.aonprd.com/Rules.aspx?ID=451\">pushed</a> downward 40 feet without taking falling damage. If it reaches the bottom of the cylinder or the ground, the push ends. If the creature is pushed to the ground, it can't <a href=\"https://2e.aonprd.com/Actions.aspx?ID=94\">Fly</a>, <a href=\"https://2e.aonprd.com/Spells.aspx?ID=170\"><i>levitate</i></a>, or otherwise leave the ground for 1 round.</p><p><b>Critical Failure</b> As failure, but double damage and the distance the creature is pushed is 80 feet.</p><hr><p><b>Level (+2)</b> The damage increases by 1d8.</p>",
+  "name": "Давление камня",
+  "html": "С неба обрушивается град из грохочущих валунов, которые сметают всё на своём пути. Этот каменный ливень идёт в цилиндре диаметром 20 футов и высотой 80 футов, основание которого должно находиться в пределах 120 футов от вас. Все существа в области получают 4d8 дробящего урона и могут быть сброшены вниз в зависимости от результата испытания Реакции против вашей классовой СЛ.<br>\n<b>Критический успех:</b> существо избегает эффекта.<br>\n<b>Успех:</b> существо получает половину урона.<br>\n<b>Провал:</b> существо получает полный урон и отталкивается вниз на 40 футов, но не далее, чем до дна цилиндра или какой-либо твёрдой поверхности; урон от падения оно при этом не получает. Если существо оказывается на твёрдой поверхности, оно не может совершать <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2312\" href=\"https://pf2.ru/actions/fly\">Полёт</a>, использовать <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1584\" href=\"https://pf2.ru/spells/levitate\">левитацию</a> или иным образом подниматься в воздух в течение 1 раунда.<br>\n<b>Критический провал:</b> аналогичен провалу, но существо получает двойной урон, а дистанция, на которую существо отталкивается, увеличивается до 80 футов.\n<hr>\n<b>Уровень (+2):</b> урон увеличивается на 1d8.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "earth",
-    "name": "Earth"
+    "name": "Земля"
    },
    {
     "slug": "impulse",
-    "name": "Impulse"
-   },
-   {
-    "slug": "overflow",
-    "name": "Overflow"
+    "name": "Импульс"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
+   },
+   {
+    "slug": "overflow",
+    "name": "Переполнение"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4228",
-  "source": "Rage of Elements pg. 26",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/weight%20of%20stone",
+  "source": "Ярость стихий"
  },
  "feat-4288": {
-  "name": "Wooden Palisade",
-  "html": "<p>Planks of wood, embellished with carvings, spring forth to form a wall. The palisade is up to 30 feet long, 20 feet high, and 1 inch thick. It must form within 120 feet in a straight line in an unbroken open space that doesn't pass through any creatures or objects, or the impulse fails. When you create the wall, you can choose to create ledges on one side of the wall, 4 feet from the top, with ladders reaching to them from the bottom of the wall.</p><p>Each 10-foot-by-10-foot section of the wall has AC 10, Hardness 10, and 20 Hit Points, and is immune to critical hits and precision damage. The wall lasts until the end of your next turn, but you can Sustain it up to 1 minute.</p><hr><p><b>Level (+2)</b> The maximum length of the wall increases by 10 feet, and the HP of each section increase by 10.</p>",
+  "name": "Резной палисад",
+  "html": "По вашему велению из ниоткуда появляются покрытые резьбой доски, сами собой выстраивающиеся в стену. Образовавшийся частокол может достигать 30 футов в длину, 20 футов в высоту; толщина частокола — 1 дюйм. Частокол можно сформировать только в виде прямой линии в свободном пространстве, и он не должен проходить через объекты или существ, в противном случае импульс срывается. При создании частокола вы можете добавить с одной из его сторон горизонтальные выступы, расположенные в 4 футах от верха частокола, к которым ведут начинающиеся у подножия частокола лестницы.<br>\nКаждый 10-футовый участок частокола имеет КБ 10, твёрдость 10 и 20 ПЗ; частокол невосприимчив к критическим ударам и урону за точность. Частокол существует до конца вашего следующего хода, но вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддерживать</a> его вплоть до 1 минуты.\n<hr>\n<b>Уровень (+2):</b> максимальная длина частокола увеличивается на 10 футов, а ПЗ каждого его участка — на 10.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
-   {
-    "slug": "impulse",
-    "name": "Impulse"
-   },
-   {
-    "slug": "manipulate",
-    "name": "Manipulate"
-   },
-   {
-    "slug": "overflow",
-    "name": "Overflow"
-   },
-   {
-    "slug": "primal",
-    "name": "Primal"
-   },
    {
     "slug": "wood",
-    "name": "Wood"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4288",
-  "source": "Rage of Elements pg. 34",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-4274": {
-  "name": "Call the Hurricane",
-  "html": "<p>Massive waves spiral around you, with you as the eye of the hurricane. The waves appear in a 20-foot emanation, or a 30-foot emanation if you're in a body of water. Each creature in the area takes 6d8 bludgeoning damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. A creature that fails its save is battered by the waves and <a href=\"https://2e.aonprd.com/Rules.aspx?ID=451\">pushed</a> 10 feet (or 20 feet on a critical failure).</p><hr><p><b>Level (+2)</b> The damage increases by 1d8.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "impulse",
-    "name": "Impulse"
-   },
-   {
-    "slug": "overflow",
-    "name": "Overflow"
-   },
-   {
-    "slug": "primal",
-    "name": "Primal"
-   },
-   {
-    "slug": "water",
-    "name": "Water"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4274",
-  "source": "Rage of Elements pg. 32",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-4259": {
-  "name": "Conductive Sphere",
-  "html": "<p>A floating metal ball forms in a space within 30 feet, flashing with electricity. It can't be targeted or damaged. Any of your allies adjacent to it gain resistance to electricity equal to your level and add the <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=303\"><i>shock</i></a> rune to all their Strikes with metal objects. The sphere lasts until the end of your next turn, but you can Sustain it up to 1 minute.</p><p>When you conjure the sphere and the first time you Sustain the impulse on subsequent rounds, you can either have it <a href=\"https://2e.aonprd.com/Actions.aspx?ID=94\">Fly</a> up to 20 feet or deal 1d12 electricity damage to an adjacent creature with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC.</p><hr><p><b>Level (+3)</b> The damage dealt by the sphere increases by 1d12.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "electricity",
-    "name": "Electricity"
+    "name": "Дерево"
    },
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Манипуляция"
+   },
+   {
+    "slug": "primal",
+    "name": "Первобытный"
+   },
+   {
+    "slug": "overflow",
+    "name": "Переполнение"
+   }
+  ],
+  "url": "https://pf2.ru/feats/wooden%20palisade",
+  "source": "Ярость стихий"
+ },
+ "feat-4274": {
+  "name": "Призыв шторма",
+  "html": "В 20-футовой эманации вокруг вас (в 30-футовой, если вы находитесь в воде), словно вокруг ока бури, закручивается спираль из бушующих волн. Существа в области получают 6d8 дробящего урона (обычное испытание Реакции против вашей классовой СЛ). При провале существо также отбрасывается на 10 футов от вас (при критическом провале — на 20 футов).\n<hr>\n<b>Уровень (+2):</b> урон увеличивается на 1d8.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {},
+  "traits": [
+   {
+    "slug": "water",
+    "name": "Вода"
+   },
+   {
+    "slug": "impulse",
+    "name": "Импульс"
+   },
+   {
+    "slug": "primal",
+    "name": "Первобытный"
+   },
+   {
+    "slug": "overflow",
+    "name": "Переполнение"
+   }
+  ],
+  "url": "https://pf2.ru/feats/call%20the%20hurricane",
+  "source": "Ярость стихий"
+ },
+ "feat-4259": {
+  "name": "Проводящая сфера",
+  "html": "В выбранной вами клетке в пределах 30 футов от вас появляется парящий в воздухе металлический шар, по поверхности которого пробегают электрические сполохи. Шар невозможно выбрать целью атаки или иным образом повредить. Ваши союзники, находящиеся рядом с шаром, получают устойчивость к электричеству, равную вашему уровню, а их <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удары</a> металлическими предметами получают эффекты <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2847\" href=\"https://pf2.ru/equipment/shock\">грозовой</a> руны. Проводящая сфера существует до конца вашего следующего хода, но вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддерживать</a> её вплоть до 1 минуты.<br>\nПри создании сферы и первом Поддержании импульса в каждом последующем раунде вы можете либо заставить её перелететь на 20 или менее футов, либо нанести 1d12 урона электричеством находящемуся рядом с ней существу (обычное испытание Реакции против вашей классовой СЛ).\n<hr>\n<b>Уровень (+3):</b> наносимый сферой урон увеличивается на 1d12.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {},
+  "traits": [
+   {
+    "slug": "impulse",
+    "name": "Импульс"
+   },
+   {
+    "slug": "manipulate",
+    "name": "Манипуляция"
    },
    {
     "slug": "metal",
-    "name": "Metal"
+    "name": "Металл"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
+   },
+   {
+    "slug": "electricity",
+    "name": "Электричество"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4259",
-  "source": "Rage of Elements pg. 31",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/conductive%20sphere",
+  "source": "Ярость стихий"
  },
  "feat-4214": {
-  "name": "Cyclonic Ascent",
-  "html": "<p>Whorls of wind surround your lower body, forming a cyclone that lifts you into the air. You gain a fly Speed equal to your land Speed or 30 feet, whichever is greater, for 10 minutes. Unlike with a normal fly Speed, you can move upward without treating it as difficult terrain. In addition, you can remain in the air at the end of your turn if you used an air <a href=\"https://2e.aonprd.com/Traits.aspx?ID=502\">impulse</a> during that turn, even if you didn't use a Fly action that turn.</p><hr><p><b>Level (14th)</b> You can target up to five additional creatures, each of which gains a fly Speed equal to its land Speed or 30 feet, whichever is greater. They don't gain the other benefits.</p>",
+  "name": "Возносящий вихрь",
+  "html": "Возле ваших ног образуется вихрь, который поднимает вас в воздух. Вы на 10 минут получаете скорость полёта, равную либо вашей наземной скорости, либо 30 футам (смотря что выше). В отличие от обычной скорости полёта, эту скорость полёта вы можете использовать для того, чтобы подниматься вверх, не считая это движением по пересечённой местности. Кроме того, если вы в течение хода использовали <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/502\" href=\"https://pf2.ru/traits/impulse\">импульс</a> с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/527\" href=\"https://pf2.ru/traits/air\">воздух</a>, то в конце хода можете остаться в воздухе, даже если не совершали <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2312\" href=\"https://pf2.ru/actions/fly\">Полёт</a>.\n<hr>\n<b>14 уровень:</b> вы можете выбрать пять или менее дополнительных существ, каждое из которых также получает скорость полёта, равную либо его наземной скорости, либо 30 футам (смотря что выше). Других преимуществ импульса ни не получают.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "air",
-    "name": "Air"
+    "name": "Воздух"
    },
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4214",
-  "source": "Rage of Elements pg. 25",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/cyclonic%20ascent",
+  "source": "Ярость стихий"
  },
  "feat-4289": {
-  "name": "Drifting Pollen",
-  "html": "<p>A haze of pollen floats around you. A creature in your kinetic aura when you enter the stance, or who later enters the aura or ends its turn in the aura, attempts at a Fortitude save against your class DC. On a failure, it's <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=34\">sickened 1</a> (sickened 2 on a critical failure) and <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=7\">dazzled</a> until it's no longer sickened. A creature attempts this save no more than once per round and doesn't attempt a new save if already affected.</p>",
+  "name": "Витающая пыльца",
+  "html": "Вас окружает облако высокоаллергенной пыльцы. Существа, находящиеся в вашей кинетической ауре, когда вы принимаете стойку, а также входящие в ауру или заканчивающие в ней свой ход, проходят испытание Стойкости против вашей классовой СЛ. При провале существо получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/91\" href=\"https://pf2.ru/conditions/sickened\">тошноту 1</a> (при критическом провале — тошноту 2) и <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/65\" href=\"https://pf2.ru/conditions/dazzled\">растерянность</a> до тех пор, пока не избавится тошноты. Существо проходит это испытание не чаще 1 раза в раунд и не проходит его повторно, если уже попало под действие эффекта.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
+    "slug": "wood",
+    "name": "Дерево"
+   },
+   {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
+   },
+   {
+    "slug": "primal",
+    "name": "Первобытный"
    },
    {
     "slug": "plant",
-    "name": "Plant"
-   },
-   {
-    "slug": "primal",
-    "name": "Primal"
+    "name": "Растение"
    },
    {
     "slug": "stance",
-    "name": "Stance"
-   },
-   {
-    "slug": "wood",
-    "name": "Wood"
+    "name": "Стойка"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4289",
-  "source": "Rage of Elements pg. 35",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/drifting%20pollen",
+  "source": "Ярость стихий"
  },
  "feat-4194": {
-  "name": "Elemental Overlap",
-  "html": "<p>Though you've dedicated yourself to one element, you learn to mix that element with another. Gain a <a href=\"https://2e.aonprd.com/Feats.aspx?Traits=501\">composite impulse feat</a>  that includes your kinetic element. You can use that impulse even though you can't channel all its elements. The feat's level must be lower than the level at which you selected Elemental Overlap.</p><p><b>Special</b> You can select this feat more than once, choosing a different impulse feat each time.</p>",
-  "prereqText": "exactly one kinetic element",
-  "prereqHtml": "exactly one kinetic element",
+  "name": "Стихийное перекрытие",
+  "html": "Хотя вы посвятили себя одной стихии, вы учитесь объединять её силу с силами других стихий. Вы получаете черту импульса с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/501\" href=\"https://pf2.ru/traits/composite\">композитный</a>, одна из стихий которой — ваша кинетическая стихия. Вы можете использовать этот импульс даже в том случае, если вами выбраны не все требующиеся для него стихии. Уровень выбираемой черты должен быть ниже уровня, на котором вы выбираете Стихийное перекрытие.<br>\n<b>Примечание:</b> вы можете выбрать эту черту повторно, каждый раз получая новую черту импульса.",
+  "prereqText": "только одна кинетическая стихия",
+  "prereqHtml": "только одна кинетическая стихия",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4194",
-  "source": "Rage of Elements pg. 22",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/elemental%20overlap",
+  "source": "Ярость стихий"
  },
  "feat-4275": {
-  "name": "Impenetrable Fog",
-  "html": "<p>Fog condenses in a chaotic, swirling pattern, thick enough that it seems to push back against you. You call forth a fog bank in a 10-foot burst within 120 feet. All creatures in the fog are <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=4\">concealed</a>, and all creatures outside the fog become concealed to creatures within it. The fog is so magically dense it impedes movement, making the area <a href=\"https://2e.aonprd.com/Rules.aspx?ID=453\">difficult terrain</a>. The fog lasts until the end of your next turn, and you can Sustain the impulse up to 1 minute.</p><hr><p><b>Level (+3)</b> You can make the radius of the burst larger. Increase its maximum size by 5 feet.</p>",
+  "name": "Непроницаемый туман",
+  "html": "Вы призываете клубящееся облако тумана, настолько плотного, что в нём увязаешь, словно в трясине. Туман занимает 10-футовый взрыв в пределах 120 футов вас. Все существа в тумане становятся <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/62\" href=\"https://pf2.ru/conditions/concealed\">плохо видимыми</a>, а все существа вне тумана становятся плохо видимыми для тех, кто в тумане. Благодаря сверхъестественной плотности туман затрудняет движение, делая область пересечённой местностью. Туман сохраняется до конца вашего следующего хода, но вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддерживать</a> его вплоть до 1 минуты.\n<hr>\n<b>Уровень (+3):</b> вы можете призвать более крупное облако. Максимальный размер взрыва увеличивается на 5 футов.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
+    "slug": "water",
+    "name": "Вода"
+   },
+   {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "manipulate",
-    "name": "Manipulate"
-   },
-   {
-    "slug": "overflow",
-    "name": "Overflow"
+    "name": "Манипуляция"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    },
    {
-    "slug": "water",
-    "name": "Water"
+    "slug": "overflow",
+    "name": "Переполнение"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4275",
-  "source": "Rage of Elements pg. 33",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/impenetrable%20fog",
+  "source": "Ярость стихий"
  },
  "feat-4244": {
-  "name": "Kindle Inner Flames",
-  "html": "<p>As a candle can light another, you awaken the latent potential to channel fire in other creatures. You shed faint, glowing embers, as do your allies while they're in your kinetic aura. Anyone shedding these embers gains a +1 status bonus to Reflex saves and <a href=\"https://2e.aonprd.com/Skills.aspx?ID=1\">Acrobatics</a> checks and can Step as a free action once per round. When an affected creature takes a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=114\">move</a> action, its Strikes deal an extra 2 fire damage until the end of its turn.</p><hr><p><b>Level (12th)</b> The status bonus to Reflex saves and Acrobatics checks is +2, and the Strikes gain the <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=295\"><i>flaming</i></a> rune instead of the extra 2 fire damage.</p>",
+  "name": "Разжигание внутреннего пламени",
+  "html": "Вы пробуждаете скрытый потенциал управления огнём у других существ, подобно тому, как одна свеча может зажечь другую. От вас, также как и от ваших союзников, находящихся в вашей кинетической ауре, начинают разлетаться крохотные искры пламени. Все, с кем это происходит, получают бонус состояния +1 к испытаниям Реакции и проверкам Акробатики, а также один раз за раунд могут совершать Шаг в качестве свободного действия. Если затронутое существо совершает действие c дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/658\" href=\"https://pf2.ru/traits/move\">движение</a>, его Удары дополнительно наносят 2 урона огнём до конца его хода.\n<hr>\n<b>12 уровень:</b> бонус состояния к испытаниям Реакции и проверкам Акробатики увеличивается до +2, а вместо дополнительного урона огнём Удары получают эффект <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2838\" href=\"https://pf2.ru/equipment/flaming\">огненной</a> руны.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "fire",
-    "name": "Fire"
+    "slug": "impulse",
+    "name": "Импульс"
    },
    {
-    "slug": "impulse",
-    "name": "Impulse"
+    "slug": "fire",
+    "name": "Огонь"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    },
    {
     "slug": "stance",
-    "name": "Stance"
+    "name": "Стойка"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4244",
-  "source": "Rage of Elements pg. 29",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/kindle%20inner%20flames",
+  "source": "Ярость стихий"
  },
  "feat-4195": {
-  "name": "Purify Element",
-  "html": "<p>You turn an element into its purest form. Choose one of your kinetic elements and target up to 1 cubic foot of that element within 30 feet. (One cubic foot of liquid is roughly 8 gallons.) You remove toxins and pollutants from the element as well as anything intruding into the element, such as plant roots in soil. This can't change the grade of a material, alter the form of a manufactured object, or change the structural integrity of the element. If the purification would remove an alchemical or magical pollutant (such as a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=126\">poison</a> or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=38\">curse</a>), Purify Element attempts to <a href=\"https://2e.aonprd.com/Rules.aspx?ID=371\">counteract</a> that impurity, using your class DC — 10 for the counteract check. If it fails to counteract a particular impurity, any further attempt you make to counteract that impurity with Purify Element fails as well.</p>",
+  "name": "Очищение стихии",
+  "html": "Вы преобразуете стихийную материю в её чистейшую форму. Выберите 1 кубический фут пространства в пределах 30 футов, заполненный одной из ваших кинетических стихий (один кубический фут жидкости составляет примерно 8 галлонов, то есть около 30 литров). Вы заставляете исчезнуть все токсины и прочие загрязняющие стихию вещества, а также все посторонние включения, такие как корни растений в почве. Таким образом, однако, невозможно изменить качество материала или форму рукотворного объекта, а также нарушить структурную целостность объекта. Если вы пытаетесь устранить алхимический или магический загрязнитель (например, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/566\" href=\"https://pf2.ru/traits/curse\">проклятие</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/669\" href=\"https://pf2.ru/traits/poison\">яд</a>), Очищение стихии попытается <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/3280\" href=\"https://pf2.ru/rules/counteracting?rule=3280\">нейтрализовать</a> его, используя для проверки нейтрализации вашу классовую СЛ — 10. Если нейтрализация оказывается неуспешной, все дальнейшие попытки нейтрализовать тот же загрязнитель с помощью Очищения стихии также окончатся провалом.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4195",
-  "source": "Rage of Elements pg. 22",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/purify%20element",
+  "source": "Ярость стихий"
  },
  "feat-4260": {
-  "name": "Retch Rust",
-  "html": "<p>You exhale tendrils formed from flakes of rusted metal. All creatures in a 30-foot cone take 4d10 slashing damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Fortitude save against your class DC. A metal creature that fails its save also takes 2d4 <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent slashing damage</a>.</p><hr><p><b>Level (+2)</b> The cloud's slashing damage increases by 1d10 and the persistent damage increases by 1d4.</p>",
+  "name": "Изрыгание ржавчины",
+  "html": "Вы выдыхаете сплошной поток ржавчины. Все существа в 30-футовом конусе получают 4d10 режущего урона (обычное испытание Стойкости против вашей классовой СЛ). Металлические существа при провале испытания также получают 2d4 <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительного режущего урона</a>.\n<hr>\n<b>Уровень (+2):</b> начальный урон увеличивается на 1d10, а продолжительный урон — на 1d4.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "metal",
-    "name": "Metal"
-   },
-   {
-    "slug": "overflow",
-    "name": "Overflow"
+    "name": "Металл"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
+   },
+   {
+    "slug": "overflow",
+    "name": "Переполнение"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4260",
-  "source": "Rage of Elements pg. 31",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/retch%20rust",
+  "source": "Ярость стихий"
  },
  "feat-4290": {
-  "name": "Sanguivolent Roots",
-  "html": "<p>Blood-drinking vines grow from the ground in a 15-foot burst within 120 feet. Each living enemy in the area has its blood drained, taking 3d6 piercing damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Fortitude save against your class DC. Each time the vines drink blood, living creatures in the area who aren't your enemies regain HP equal to half the damage a single creature took; calculate this using the highest damage a single creature took. This is a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=89\">healing</a> <a href=\"https://2e.aonprd.com/Traits.aspx?ID=509\">vitality</a> effect. Your enemies with <a href=\"https://2e.aonprd.com/MonsterAbilities.aspx?ID=42\">void healing</a> in the area take vitality damage in the same amount as the healing. The vines last until the end of your next turn, and you can Sustain the impulse. The first time you Sustain the impulse on subsequent turns, you can repeat the effect.</p><hr><p><b>Level (+2)</b> The damage increases by 1d6.</p>",
+  "name": "Кровожадные корни",
+  "html": "Из земли в 15-футовом взрыве в пределах 120 футов от вас стремительно вырастают охочие до крови лианы. Все живые враги в области получают 3d6 колющего урона (обычное испытание Стойкости против вашей классовой СЛ). Все живые существа в области, не являющиеся вашими врагами, восстанавливают ПЗ в количестве, равном половине урона, полученного тем существом, которому лианы нанесли больше всего урона (этот эффект обладает дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/623\" href=\"https://pf2.ru/traits/healing\">исцеление</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/509\" href=\"https://pf2.ru/traits/vitality\">жизнь</a>); находящиеся в области враги с <a class=\"item-link quicklink link--popup item-link--monsterability\" data-key=\"monsterability/83\" href=\"https://pf2.ru/monsterabilities/void healing\">пустотным исцелением</a> получают урон жизнью в том же объёме. Лианы сохраняются до конца вашего следующего хода, и вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддержать</a> импульс, чтобы продлить их существование. При первом Поддержании импульса в каждом последующем ходу вы можете повторить его эффекты.\n<hr>\n<b>Уровень (+2):</b> урон увеличивается на 1d6.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
+    "slug": "wood",
+    "name": "Дерево"
+   },
+   {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
+   },
+   {
+    "slug": "primal",
+    "name": "Первобытный"
    },
    {
     "slug": "overflow",
-    "name": "Overflow"
+    "name": "Переполнение"
    },
    {
     "slug": "plant",
-    "name": "Plant"
-   },
-   {
-    "slug": "primal",
-    "name": "Primal"
-   },
-   {
-    "slug": "wood",
-    "name": "Wood"
+    "name": "Растение"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4290",
-  "source": "Rage of Elements pg. 35",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/sanguivolent%20roots",
+  "source": "Ярость стихий"
  },
  "feat-4245": {
-  "name": "Solar Detonation",
-  "html": "<p>Blinding flames explode in a swirling sphere! The detonation fills a 20-foot burst within 60 feet of you. Each creature in the area takes 6d6 fire damage, plus 2d6 vitality damage if it has void healing, and can become <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=7\">dazzled</a> or <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=1\">blinded</a> depending on the result of its Reflex save. The light from Solar Detonation is sunlight for creatures with a particular vulnerability to sunlight. Each creature that attempts a save becomes temporarily immune to being dazzled or blinded by Solar Detonation for 10 minutes, but not the impulse's other effects.</p><p><b>Critical Success</b> The creature is unaffected.</p><p><b>Success</b> The creature takes half damage and is dazzled until the start of your next turn.</p><p><b>Failure</b> The creature takes full damage and is blinded until the start of your next turn.</p><p><b>Critical Failure</b> The creature takes double damage and is blinded for 1 minute.</p><hr><p><b>Level (+2)</b> Increase the fire damage by 1d6 and the vitality damage by 1d6.</p>",
+  "name": "Солнечная буря",
+  "html": "Вы призываете бешено вращающуюся сферу, сотканную из ослепительного пламени. Область действия импульса — 20-футовый взрыв в пределах 60 футов от вас. Существа в области получают 6d6 урона огнём и проходят испытание Реакции; существа, обладающие <a class=\"item-link quicklink link--popup item-link--monsterability\" data-key=\"monsterability/83\" href=\"https://pf2.ru/monsterabilities/void healing\">пустотным исцелением</a>, также получают 2d6 урона жизнью. Испускаемый сферой свет считается солнечным для существ, которые к нему уязвимы.\nПосле прохождения испытания существо становится временно невосприимчивым к ослеплению и растерянности от этого импульса на 10 минут (но не к другим его эффектам).<br>\n<b>Критический успех:</b> существо избегает эффекта.<br>\n<b>Успех:</b> существо получает половину урона и <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/65\" href=\"https://pf2.ru/conditions/dazzled\">растерянность</a> до начала вашего следующего хода.<br>\n<b>Провал:</b> существо получает полный урон и <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/59\" href=\"https://pf2.ru/conditions/blinded\">слепоту</a> до начала вашего следующего хода.<br>\n<b>Критический провал:</b> существо получает двойной урон и слепоту на 1 минуту.\n<hr>\n<b>Уровень (+2):</b> урон огнём и урон жизнью увеличиваются на 1d6.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "fire",
-    "name": "Fire"
+    "slug": "vitality",
+    "name": "Жизнь"
    },
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
+   },
+   {
+    "slug": "fire",
+    "name": "Огонь"
+   },
+   {
+    "slug": "primal",
+    "name": "Первобытный"
+   },
+   {
+    "slug": "overflow",
+    "name": "Переполнение"
    },
    {
     "slug": "incapacitation",
-    "name": "Incapacitation"
-   },
-   {
-    "slug": "overflow",
-    "name": "Overflow"
-   },
-   {
-    "slug": "primal",
-    "name": "Primal"
-   },
-   {
-    "slug": "vitality",
-    "name": "Vitality"
+    "name": "Устранение"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4245",
-  "source": "Rage of Elements pg. 29",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/solar%20detonation",
+  "source": "Ярость стихий"
  },
  "feat-4229": {
-  "name": "Spike Skin",
-  "html": "<p>You touch a willing creature, causing its skin to harden and form spiky protrusions. The target gains resistance 4 to all physical damage (except <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=374\">adamantine</a>). Whenever a creature damages the target with an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=199\">unarmed</a> attack or non-<a href=\"https://2e.aonprd.com/Traits.aspx?ID=192\">reach</a> melee weapon, the attacking creature takes 2 piercing damage.</p><p>This impulse lasts for 10 minutes, but each time the target takes physical damage, the duration decreases by 1 minute. The target is temporarily immune to this impulse for 1 hour. If you use Spike Skin again, any previous one ends.</p><hr><p><b>Level (+2)</b> The resistance and damage each increase by 2.</p>",
+  "name": "Шипастая кожа",
+  "html": "Вы касаетесь согласного существа, заставляя его кожу затвердеть и покрыться каменными шипами. Цель получает устойчивость 4 ко всему физическому урону (кроме <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2855\" href=\"https://pf2.ru/equipment/adamantine weapon\">адамантина</a>). Когда цель получает урон от <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">безоружной</a> атаки или от оружия ближнего боя, не обладающего дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/684\" href=\"https://pf2.ru/traits/reach\">длинное</a>, атакующее её существо получает 2 колющего урона.<br>\nДлительность импульса — 10 минут, однако каждый раз, когда цель получает физический урон, оставшаяся длительность уменьшается на 1 минуту. Кроме того, цель импульса становится временно невосприимчивой к нему на 1 час. Если вы используете импульс снова, действие предыдущей Шипастой кожи немедленно заканчивается.\n<hr>\n<b>Уровень (+2):</b> устойчивость и наносимый атакующему существу урон увеличиваются на 2.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "earth",
-    "name": "Earth"
+    "name": "Земля"
    },
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4229",
-  "source": "Rage of Elements pg. 27",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/spike%20skin",
+  "source": "Ярость стихий"
  },
  "feat-4215": {
-  "name": "Storm Spiral",
-  "html": "<p>Dark thunderclouds swirl in a miniature storm, crisscrossed with lightning bolts; a tremendous thunderclap fills the air. The storm appears in a 20-foot burst within 60 feet. Each creature in the area takes 3d12 electricity damage and 1d10 sonic damage, with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. A creature that fails its save is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=8\">deafened</a> until the end of its next turn (or for 1 minute on a critical failure). A creature wearing metal armor or made of metal takes a –1 circumstance penalty to its save.</p><hr><p><b>Level (+3)</b> The electricity damage increases by 1d12.</p>",
+  "name": "Грозовая воронка",
+  "html": "Тёмные грозовые тучи закручиваются в сверкающую молниями миниатюрную бурю, и воздух сотрясает оглушительный раскат грома. Буря появляется в 20-футовом взрыве в пределах 60 футов от вас. Все существа в области получают 3d12 урона электричеством и 1d10 урона звуком (обычное испытание Реакции против вашей классовой СЛ). При провале существо также получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/66\" href=\"https://pf2.ru/conditions/deafened\">глухоту</a> до конца своего следующего хода (при критическом провале — на 1 минуту). Существо, носящее металлическую броню или сделанное из металла, получает ситуативный штраф −1 к испытанию.\n<hr>\n<b>Уровень (+3):</b> урон электричеством увеличивается на 1d12.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "air",
-    "name": "Air"
-   },
-   {
-    "slug": "electricity",
-    "name": "Electricity"
-   },
-   {
-    "slug": "impulse",
-    "name": "Impulse"
-   },
-   {
-    "slug": "overflow",
-    "name": "Overflow"
-   },
-   {
-    "slug": "primal",
-    "name": "Primal"
+    "name": "Воздух"
    },
    {
     "slug": "sonic",
-    "name": "Sonic"
+    "name": "Звук"
+   },
+   {
+    "slug": "impulse",
+    "name": "Импульс"
+   },
+   {
+    "slug": "primal",
+    "name": "Первобытный"
+   },
+   {
+    "slug": "overflow",
+    "name": "Переполнение"
+   },
+   {
+    "slug": "electricity",
+    "name": "Электричество"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4215",
-  "source": "Rage of Elements pg. 25",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/storm%20spiral",
+  "source": "Ярость стихий"
  },
  "feat-4230": {
-  "name": "Swim Through Earth",
-  "html": "<p>The earth parts before you, letting you swim through it. You gain a burrow Speed equal to your land Speed and can immediately <a href=\"https://2e.aonprd.com/Actions.aspx?ID=93\">Burrow</a> once. You don't gain the ability to breathe while in the earth, so you must <a href=\"https://2e.aonprd.com/Rules.aspx?ID=468\">hold your breath</a>. The impulse ends at the end of your next turn, but you can Sustain it up to 1 minute. If you're inside the earth when the impulse ends, you immediately return to the surface directly above you, fall <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=31\">prone</a> when you reach the surface, and are <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=35\">slowed 1</a> until the end of your next turn.</p><hr><p><b>Level (14th)</b> You can burrow through rock and similar dense earthen matter, leaving no tunnels or signs of your passing.</p>",
+  "name": "Скольжение сквозь землю",
+  "html": "Земля расступается перед вами, и вы можете свободно перемещаться в её толще. Вы получаете скорость рытья, равную вашей наземной скорости, и можете немедленно совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2310\" href=\"https://pf2.ru/actions/burrow\">Рытьё</a>. Эта способность не позволяет дышать под землёй, поэтому вам придётся задерживать дыхание. Действие импульса завершается в конце вашего следующего хода, но вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддерживать</a> его вплоть до 1 минуты. Если по окончании действия импульса вы находитесь в толще земли, вас выталкивает на поверхность ровно над вашим текущим местоположением; при этом вы <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/88\" href=\"https://pf2.ru/conditions/prone\">распластываетесь</a> и получаете <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/92\" href=\"https://pf2.ru/conditions/slowed\">замедление 1</a> до конца своего следующего хода.\n<hr>\n<b>14 уровень:</b> вы можете совершать Рытьё для движения сквозь камень и другие плотные породы. При этом вы не оставляете ни туннелей, ни каких-либо следов перемещения.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "earth",
-    "name": "Earth"
+    "name": "Земля"
    },
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4230",
-  "source": "Rage of Elements pg. 27",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/swim%20through%20earth",
+  "source": "Ярость стихий"
  },
  "feat-4196": {
-  "name": "Aura Shaping",
-  "html": "<p>You control the size of your kinetic aura. You can make your kinetic aura's emanation any size from a 5-foot emanation to a 20-foot emanation (you must choose a multiple of 5). You choose the size when you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2124\">Channel Elements</a> and can change it when you use a stance impulse that affects your kinetic aura. Increase the maximum size you can choose by 5 feet at 15th and 20th levels.</p>",
+  "name": "Управление аурой",
+  "html": "Вы способны управлять размерами своей кинетической ауры. Каждый раз, когда вы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2124\" href=\"https://pf2.ru/actions/channel elements\">Проводите стихийную энергию</a> или используете импульс-стойку, который влияет на вашу кинетическую ауру, вы можете задать новый размер для своей кинетической ауры, от 5-футовой эманации до 20-футовой эманации (значение должно быть кратно 5). На 15 и на 20 уровнях максимальный возможный размер эманации увеличивается ещё на 5 футов.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4196",
-  "source": "Rage of Elements pg. 23",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/aura%20shaping",
+  "source": "Ярость стихий"
  },
  "feat-4197": {
-  "name": "Chain Infusion",
-  "html": "<p>The elemental matter in your blast keeps reconstituting itself to travel onward, no matter how many bodies it collides with. If your next action is an <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2125\">Elemental Blast</a> and it hits, attempt a new ranged Elemental Blast from the target against a different creature that's within the blast's range, measuring from the creature you hit. You can keep chaining the blast in this way each time you hit. Your multiple attack penalty applies normally to any blasts in the chain after the first. You can make up to five blasts total, but you can't target the same creature more than once. Roll damage only once and apply it to each creature you hit. (If you start with a melee blast, you still add your Strength to only that blast, not the successive ranged blasts.)</p>",
+  "name": "Цепной стихийный удар",
+  "html": "Сплетённый вами сгусток стихийной материи сохраняет свою форму и продолжает двигаться дальше вне независимости от того, с каким количеством препятствий ему пришлось столкнуться. Если ваше следующее действие — <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2125\" href=\"https://pf2.ru/actions/elemental blast\">Стихийный удар</a>, и он попадает по цели, вы можете совершить ещё один дистанционный Стихийный удар, который исходит от поражённой цели и выбирает целью другое существо, которое находится в пределах дистанции Стихийного удара относительно поражённой цели. Вы можете продлевать цепь после каждого нового попадания, вплоть до пяти Стихийных ударов за одно применение способности, однако не можете выбрать целью одно и то же существо более одного раза. Штраф за последовательные атаки при этом применяется как обычно. Бросок для определения урона совершается только один раз, и вы наносите этот урон каждому существу, в которое вы попали. Если для первоначального Стихийного удара вы совершили проверку атаки импульсом в ближнем бою, то модификатор Силы добавляется только к урону от первого удара, но не к последующим дистанционным ударам.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "infusion",
-    "name": "Infusion"
+    "name": "Смешение"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4197",
-  "source": "Rage of Elements pg. 23",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/chain%20infusion",
+  "source": "Ярость стихий"
  },
  "feat-4198": {
-  "name": "Elemental Transformation",
-  "html": "<p>You open your kinetic gate, but rather than activating your kinetic aura, you instead become overwhelmed with transformative elemental energy. You're affected by an <a href=\"https://2e.aonprd.com/Spells.aspx?ID=98\"><i>elemental form</i></a> spell with the same trait as your kinetic element. You can heighten it to any spell rank up to half your level rounded up.</p>",
-  "prereqText": "exactly one kinetic element",
-  "prereqHtml": "exactly one kinetic element",
+  "name": "Стихийная трансформация",
+  "html": "Открыв свои кинетические врата, вы не активируете кинетическую ауру, а вместо этого преобразуетесь под напором стихийной энергии. На вас накладывается заклинание <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1510\" href=\"https://pf2.ru/spells/elemental form\">форма элементаля</a>, обладающее тем же дескриптором, что и ваша кинетическая стихия. Вы можете повысить круг заклинания вплоть до значения, равного половине вашего уровня с округлением вверх.",
+  "prereqText": "только одна кинетическая стихия",
+  "prereqHtml": "только одна кинетическая стихия",
   "fields": {
-   "Requirements": "Your kinetic gate is deactivated.",
-   "Frequency": "once per day"
+   "Частота": "1 в день",
+   "Требования": "ваша кинетическая аура неактивна"
   },
   "traits": [
    {
-    "slug": "polymorph",
-    "name": "Polymorph"
+    "slug": "primal",
+    "name": "Первобытный"
    },
    {
-    "slug": "primal",
-    "name": "Primal"
+    "slug": "polymorph",
+    "name": "Полиморф"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4198",
-  "source": "Rage of Elements pg. 23",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/elemental%20transformation",
+  "source": "Ярость стихий"
  },
  "feat-4246": {
-  "name": "Architect of Flame",
-  "html": "<p>Flames rise and shape to your will, forming a wall or dome of your design. You create a <a href=\"https://2e.aonprd.com/Spells.aspx?ID=362\"><i>wall of fire</i></a> within 120 feet. In addition to the normal choices, you can make the wall up to 10 feet long and 60 feet high. The wall lasts until the end of your next turn, but you can Sustain it up to 1 minute.</p><hr><p><b>Level (+3)</b> The damage increases by 1d6.</p>",
+  "name": "Архитектор пламени",
+  "html": "В указанном вами месте разгорается пламя, принимающее форму купола или стены. Вы создаёте <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1748\" href=\"https://pf2.ru/spells/wall of fire\">огненную стену</a>. Помимо обычных вариантов вы также можете сделать стену длиной до 10 футов и высотой до 60 футов. Огненная стена существует до конца вашего следующего хода, но вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддерживать</a> её вплоть до 1 минуты.\n<hr>\n<b>Уровень (+3):</b> урон увеличивается на 1d6.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "fire",
-    "name": "Fire"
-   },
-   {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Манипуляция"
    },
    {
-    "slug": "overflow",
-    "name": "Overflow"
+    "slug": "fire",
+    "name": "Огонь"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
+   },
+   {
+    "slug": "overflow",
+    "name": "Переполнение"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4246",
-  "source": "Rage of Elements pg. 29",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/architect%20of%20flame",
+  "source": "Ярость стихий"
  },
  "feat-8977": {
   "name": "Burning Demand",
@@ -2718,495 +2611,479 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-4199": {
-  "name": "Effortless Impulse",
-  "html": "<p>A steady ripple from your kinetic gate maintains one of your impulses. You immediately Sustain one of your active impulses that can be sustained.</p>",
+  "name": "Продолжительный импульс",
+  "html": "Непрерывная пульсация ваших кинетических врат способна поддерживать действие ваших импульсов. Вы немедленно совершаете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддержание</a> для одного из ваших активных импульсов, действие которого может быть поддержано.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "Your turn begins."
+   "Условие": "начинается ваш ход"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4199",
-  "source": "Rage of Elements pg. 23",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/effortless%20impulse",
+  "source": "Ярость стихий"
  },
  "feat-4247": {
-  "name": "Furnace Form",
-  "html": "<p>Opening your kinetic gate, you allow flames to consume your form and leave you a living flame. You gain the benefits of the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=115\"><i>fiery body</i></a> spell (except the ability to cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=236\"><i>ignition</i></a>) until the end of your next turn. You can Sustain the impulse up to 1 minute, and when you do, you can Fly up to half your fly Speed. Your fire <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2125\">Elemental Blasts</a> deal an additional die of damage.</p><hr><p><b>Level (16th)</b> This duration is 1 minute, you can't Sustain the impulse, and you can Dismiss the impulse.</p>",
+  "name": "Облик горнила",
+  "html": "Раскрыв свои кинетические врата, вы позволяете пламени полностью поглотить ваше тело, обращаясь в живой огонь. Вы получаете эффекты заклинания <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1527\" href=\"https://pf2.ru/spells/fiery body\">огненное тело</a> (за исключением способности творить <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1565\" href=\"https://pf2.ru/spells/ignition\">поджигание</a>) до конца вашего следующего хода. Вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддерживать</a> этот импульс вплоть до 1 минуты; при Поддержании импульса вы можете совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2312\" href=\"https://pf2.ru/actions/fly\">Полёт</a> на расстояние вплоть до половины вашей скорости полёта. Ваши <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2125\" href=\"https://pf2.ru/actions/elemental blast\">Стихийные удары</a> огня наносят на одну кость урона больше обычного.\n<hr>\n<b>16 уровень:</b> длительность увеличивается до 1 минуты. Вы не можете Поддерживать импульс, но можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2311\" href=\"https://pf2.ru/actions/dismiss\">Прекратить</a> его досрочно.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "fire",
-    "name": "Fire"
-   },
-   {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Манипуляция"
    },
    {
-    "slug": "polymorph",
-    "name": "Polymorph"
+    "slug": "fire",
+    "name": "Огонь"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
+   },
+   {
+    "slug": "polymorph",
+    "name": "Полиморф"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4247",
-  "source": "Rage of Elements pg. 29",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/furnace%20form",
+  "source": "Ярость стихий"
  },
  "feat-4216": {
-  "name": "Ghosts in the Storm",
-  "html": "<p>Clouds, like eager pets, are drawn to you and to those in your good graces. Fast-moving gray clouds surround you, as well as your allies while they're in your kinetic aura. Anyone surrounded by these clouds gains a +2 status bonus to Reflex saves and <a href=\"https://2e.aonprd.com/Skills.aspx?ID=1\">Acrobatics</a> checks. When an affected creature uses a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=114\">move</a> action, clouds dance around it. Until the start of its next turn, it's <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=4\">concealed</a>, and its Strikes gain the <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=303\"><i>shock</i></a> rune.</p>",
+  "name": "Призраки в буре",
+  "html": "Облака льнут к вам, а также к тем, кто получил ваше благоволение, подобно истосковавшимся по ласке питомцам. Вас и находящихся в вашей кинетической ауре союзников окружают быстро движущиеся серые облака. Все, кто окружён этими облаками, получают бонус состояния +2 к испытаниям Реакции и проверкам Акробатики. Когда такое существо использует действие с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/658\" href=\"https://pf2.ru/traits/move\">движение</a>, облака словно бы танцуют вокруг него; до начала его следующего хода существо становится <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/62\" href=\"https://pf2.ru/conditions/concealed\">плохо видимым</a>, а его <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удары</a> получают эффекты <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2847\" href=\"https://pf2.ru/equipment/shock\">грозовой</a> руны.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "air",
-    "name": "Air"
+    "name": "Воздух"
+   },
+   {
+    "slug": "impulse",
+    "name": "Импульс"
+   },
+   {
+    "slug": "primal",
+    "name": "Первобытный"
+   },
+   {
+    "slug": "stance",
+    "name": "Стойка"
    },
    {
     "slug": "electricity",
-    "name": "Electricity"
-   },
-   {
-    "slug": "impulse",
-    "name": "Impulse"
-   },
-   {
-    "slug": "primal",
-    "name": "Primal"
-   },
-   {
-    "slug": "stance",
-    "name": "Stance"
+    "name": "Электричество"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4216",
-  "source": "Rage of Elements pg. 25",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/ghosts%20in%20the%20storm",
+  "source": "Ярость стихий"
  },
  "feat-4276": {
-  "name": "Glacial Prison",
-  "html": "<p>Intense cold swirls around your foe, covering it in frost that slows it down and turns its body to ice. Target a creature you can observe within 120 feet. It must attempt a Fortitude save against your class DC. The creature is then temporarily immune for 24 hours.</p><p><b>Critical Success</b> The target is unaffected.</p><p><b>Success</b> The target is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=35\">slowed 1</a> until the end of its next turn.</p><p><b>Failure</b> The target is frozen solid. It can't act, its AC is 9, it has Hardness 5, and it's immune to other cold effects, critical hits, and precision damage. This lasts until the end of your next turn, but if the target is affected by a hostile action, this effect ends immediately after that action.</p><p><b>Critical Failure</b> As failure, but after becoming unfrozen, the creature is slowed 1 until the end of its next turn.</p>",
+  "name": "Ледяная тюрьма",
+  "html": "На указанного вами врага обрушивается лютый мороз, из-за которого тот замедляется или и вовсе обращается в ледяную статую. Выберите существо в пределах 120 футов от вас, которое видите. Оно проходит испытание Стойкости против вашей классовой СЛ, после чего становится временно невосприимчивым к этому импульсу на 24 часа.<br>\n<b>Критический успех:</b> цель избегает эффекта.<br>\n<b>Успех:</b> цель получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/92\" href=\"https://pf2.ru/conditions/slowed\">замедление 1</a> до конца своего следующего хода.<br>\n<b>Провал:</b> цель обращается в лёд. Она не может действовать, её КБ равен 9, и она обладает твёрдостью 5 и невосприимчивостью к критическим ударам, урону за точность и всем другим эффектам с дескриптором «холод». Эффект длится до конца вашего следующего хода, но если против цели совершают враждебное действие, эффект заканчивается сразу по завершении этого действия.<br>\n<b>Критический провал:</b> аналогичен провалу, но после размораживания существо получает замедление 1 до конца своего следующего хода.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "cold",
-    "name": "Cold"
+    "slug": "water",
+    "name": "Вода"
    },
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
+   },
+   {
+    "slug": "primal",
+    "name": "Первобытный"
+   },
+   {
+    "slug": "overflow",
+    "name": "Переполнение"
    },
    {
     "slug": "incapacitation",
-    "name": "Incapacitation"
+    "name": "Устранение"
    },
    {
-    "slug": "overflow",
-    "name": "Overflow"
-   },
-   {
-    "slug": "primal",
-    "name": "Primal"
-   },
-   {
-    "slug": "water",
-    "name": "Water"
+    "slug": "cold",
+    "name": "Холод"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4276",
-  "source": "Rage of Elements pg. 33",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/glacial%20prison",
+  "source": "Ярость стихий"
  },
  "feat-4291": {
-  "name": "Hedge Maze",
-  "html": "<p>You sculpt a manicured maze of hedges. Up to 10 hedges spring from the ground where you choose in a 30-foot-square area within 120 feet. Each is 10 feet long, 5 feet wide, and 15 feet tall. The hedges grant standard cover, are difficult terrain, and have a Climb DC of 15. They last until the end of your next turn, and you can Sustain the impulse up to 1 minute</p><p>You can spend 10 minutes using this impulse as an <a href=\"https://2e.aonprd.com/Rules.aspx?ID=469\">exploration</a> activity to instead create a <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1474\"><i>cozy cabin</i></a> with hedges for walls. It lasts for 12 hours, but ends if you use the impulse again.</p>",
+  "name": "Живой лабиринт",
+  "html": "Вы создаёте ухоженный лабиринт из тщательно подстриженных кустов. Вы выбираете 30-футовый квадрат в пределах 120 футов от вас и размещаете в нём 10 или менее участков живой изгороди. Длина каждого участка равна 10 футам, ширина — 5 футам, а высота — 15 футам. Изгородь обеспечивает обычное укрытие и является пересечённой местностью; СЛ Лазания по изгороди равна 15. Лабиринт существует до конца вашего следующего хода, но вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддерживать</a> импульс вплоть до 1 минуты.<br>\nВы также можете использовать этот импульс в качестве <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2594\" href=\"https://pf2.ru/rules/exploration activities?rule=2594\">занятия исследования</a> на 10 минут, чтобы создать <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1474\" href=\"https://pf2.ru/spells/cozy cabin\">уютную хижину</a> со стенами из живой изгороди. Она существует в течение 12 часов, но исчезает, если вы используете импульс снова.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
+    "slug": "wood",
+    "name": "Дерево"
+   },
+   {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Манипуляция"
+   },
+   {
+    "slug": "primal",
+    "name": "Первобытный"
    },
    {
     "slug": "overflow",
-    "name": "Overflow"
+    "name": "Переполнение"
    },
    {
     "slug": "plant",
-    "name": "Plant"
-   },
-   {
-    "slug": "primal",
-    "name": "Primal"
-   },
-   {
-    "slug": "wood",
-    "name": "Wood"
+    "name": "Растение"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4291",
-  "source": "Rage of Elements pg. 35",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/hedge%20maze",
+  "source": "Ярость стихий"
  },
  "feat-4261": {
-  "name": "Rain of Razors",
-  "html": "<p>Razor-sharp slivers of metal fall from the sky. Each creature in a 20-foot burst within 60 feet takes 9d6 slashing damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. The razors embed in all surfaces in the area, making them <a href=\"https://2e.aonprd.com/Rules.aspx?ID=454\">hazardous terrain</a> for 1 minute. A creature that moves through this hazardous terrain takes 3 slashing damage for every square of the area it moves into.</p><hr><p><b>Level (+2)</b> The initial damage increases by 1d6 and the hazardous terrain damage increases by 1.</p>",
+  "name": "Дождь из лезвий",
+  "html": "С неба обрушивается целый ливень из бритвенно-острых обрезков металла. Все существа в 20-футовом взрыве в пределах 60 футов от вас получают 9d6 режущего урона (обычное испытание Реакции против вашей классовой СЛ). Все поверхности в пределах области покрываются вонзившимися в них лезвиями, на 1 минуту превращаясь в опасную местность. Перемещающиеся по этой местности существа получают 3 режущего урона за каждую пройденную клетку.\n<hr>\n<b>Уровень (+2):</b> начальный урон увеличивается на 1d6, а урон от опасной местности — на 1.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "metal",
-    "name": "Metal"
-   },
-   {
-    "slug": "overflow",
-    "name": "Overflow"
+    "name": "Металл"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
+   },
+   {
+    "slug": "overflow",
+    "name": "Переполнение"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4261",
-  "source": "Rage of Elements pg. 31",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/rain%20of%20razors",
+  "source": "Ярость стихий"
  },
  "feat-4231": {
-  "name": "Rattle The Earth",
-  "html": "<p>Striking the ground with the gravity of the deepest rocks, you cause an earthquake. This has the effects of <a href=\"https://2e.aonprd.com/Spells.aspx?ID=95\"><i>earthquake</i></a> but comes from you, with an area of a 60-foot cone or an emanation with the same size as your kinetic aura. You and your space are unaffected by the quake. The fissures are only 10 feet deep, and the DC of the flat check for a collapse is 4 higher.</p><hr><p><b>Level (16th)</b> Fissures are 20 feet deep, and the DC of the flat check is 2 higher.</p><p><b>Level (20th)</b> The fissures and flat check are unchanged from the spell.</p>",
+  "name": "Сотрясение земли",
+  "html": "Ударив по поверхности с мощью самой земной тверди, вы вызываете серию разрушительных подземных толчков. Эффект импульса аналогичен эффекту заклинания <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1507\" href=\"https://pf2.ru/spells/earthquake\">землетрясение</a>, однако он исходит от вас, а его область меняется на 60-футовый конус или на эманацию, совпадающую размерами с вашей кинетической аурой (по вашему выбору). Ни на вас самих, ни на пространство, в котором вы находитесь, землетрясение не действует. Образующиеся разломы имеют глубину 10 футов вместо 40, а СЛ чистой проверки для обрушения строений и потолков на 4 выше обычного.\n<hr>\n<b>16 уровень:</b> глубина разломов увеличивается до 20 футов, а СЛ чистой проверки для обрушения на 2 обычного.<br>\n<b>20 уровень:</b> глубина разломов и СЛ чистой проверки для обрушения идентичны описанным в заклинании.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "earth",
-    "name": "Earth"
+    "name": "Земля"
    },
    {
     "slug": "impulse",
-    "name": "Impulse"
-   },
-   {
-    "slug": "overflow",
-    "name": "Overflow"
+    "name": "Импульс"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
+   },
+   {
+    "slug": "overflow",
+    "name": "Переполнение"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4231",
-  "source": "Rage of Elements pg. 27",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/rattle%20the%20earth",
+  "source": "Ярость стихий"
  },
  "feat-4232": {
-  "name": "Rock Rampart",
-  "html": "<p>Drawing on your connection to the <a href=\"https://2e.aonprd.com/Planes.aspx?ID=5\">Plane of Earth</a>, you form a wall of rock and earth. This has the effect of <a href=\"https://2e.aonprd.com/Spells.aspx?ID=365\"><i>wall of stone</i></a>, but the wall's maximum length is 40 feet. The wall lasts until the end of your next turn, but you can Sustain it up to 1 minute.</p><hr><p><b>Level (+4)</b> The maximum length of the wall increases by 10 feet, and the Hit Points of each section increase by 5.</p>",
+  "name": "Каменный вал",
+  "html": "Используя свою связь с <a class=\"item-link quicklink item-link--plane\" data-key=\"plane/30\" href=\"https://pf2.ru/planes/plane of earth\">Планом земли</a>, вы создаёте сложенную из камня стену. Эффект импульса аналогичен эффекту заклинания <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1751\" href=\"https://pf2.ru/spells/wall of stone\">каменная стена</a>, но максимальная длина стены составляет 40 футов. Стена существует до конца вашего следующего хода, но вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддерживать</a> импульс вплоть до 1 минуты.\n<hr>\n<b>Уровень (+4):</b> максимальная длина стены увеличивается на 10 футов, а ПЗ каждого её участка увеличивается на 5.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "earth",
-    "name": "Earth"
+    "name": "Земля"
    },
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Манипуляция"
+   },
+   {
+    "slug": "primal",
+    "name": "Первобытный"
    },
    {
     "slug": "overflow",
-    "name": "Overflow"
-   },
-   {
-    "slug": "primal",
-    "name": "Primal"
+    "name": "Переполнение"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4232",
-  "source": "Rage of Elements pg. 27",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/rock%20rampart",
+  "source": "Ярость стихий"
  },
  "feat-4277": {
-  "name": "Sea Glass Guardians",
-  "html": "<p>Eerily beautiful elemental water beings race around you, eager to protect and heal you and your allies. Their forms vary and might include eels formed of undulating water or ice crystals whirling in the shape of a jellyfish. The guardians flow around combatants and don't occupy a space. They attempt to intercept all dangers, granting you and your allies within your kinetic aura a +1 status bonus to AC and saving throws.</p><p>If any creature affected is critically hit or critically fails at a saving throw against an attack, effect from an enemy, or hazard and remains above 0 HP, the guardians reach out to heal that creature. The creature regains 4d8+8 Hit Points, and the impulse ends. If the creature is in water, the healing dice are d10s instead of d8s.</p><hr><p><b>Level (+3)</b> The healing increases by 1d8+4.</p>",
+  "name": "Стражи морской глади",
+  "html": "Возле вас снуют одновременно прекрасные и жутковатые элементали воды, стремящиеся защитить и исцелить вас и ваших союзников. Они могут принимать самые разные формы — от сотканных из струящейся воды угрей до напоминающих медуз вихрей из ледяных кристаллов. Стражи ловко обтекают существ и не занимают пространства, стараясь перехватить возможные угрозы и даруя вам и вашим союзникам в пределах кинетической ауры бонус состояния +1 к КБ и испытаниям. Если пользующееся защитой стражей существо получает критический урон или критически проваливает испытание против атаки, опасности или исходящего от противника эффекта, но количество его ПЗ при этом остаётся выше 0, стражи исцеляют это существо на 4d8 + 8 ПЗ; действие импульса при этом завершается. Если существо находится в воде, то кость исцеления увеличивается с d8 до d10.\n<hr>\n<b>Уровень (+3):</b> исцеление увеличивается на 1d8 + 4.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
+    "slug": "water",
+    "name": "Вода"
+   },
+   {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    },
    {
     "slug": "stance",
-    "name": "Stance"
-   },
-   {
-    "slug": "water",
-    "name": "Water"
+    "name": "Стойка"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4277",
-  "source": "Rage of Elements pg. 33",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/sea%20glass%20guardians",
+  "source": "Ярость стихий"
  },
  "feat-4262": {
-  "name": "Shattershields",
-  "html": "<p>Four plates of pitted metal float around you to intercept attacks. You and allies in your kinetic aura gain a +1 circumstance bonus to AC. When any creature with this bonus would take damage from a physical attack, one of the plates reduces the damage by its Hardness of 5. If the damage exceeds the Hardness, that plate is destroyed. You can replenish all destroyed plates as a single action that has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=32\">concentrate</a> trait.</p><hr><p><b>Level (+2)</b> The Hardness increases by 1.</p>",
+  "name": "Фрагментарные щиты",
+  "html": "Возле вас появляются четыре парящих в воздухе пластины изъеденного металла, которые подставляются под атаки ваших врагов. Вы и ваши союзники в пределах кинетической ауры получаете ситуативный бонус +1 к КБ. Когда обладающее этим бонусом существо получает урон от физической атаки, одна из пластин принимает повреждения на себя, уменьшая урон на свою твёрдость, равную 5. Если урон превышает твёрдость, пластина разрушается. Вы можете восстановить все разрушенные пластины при помощи одиночного действия с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/561\" href=\"https://pf2.ru/traits/concentrate\">концентрация</a>.\n<hr>\n<b>Уровень (+2):</b> твёрдость пластин увеличивается на 1.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "metal",
-    "name": "Metal"
+    "name": "Металл"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    },
    {
     "slug": "stance",
-    "name": "Stance"
+    "name": "Стойка"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4262",
-  "source": "Rage of Elements pg. 31",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/shattershields",
+  "source": "Ярость стихий"
  },
  "feat-4217": {
-  "name": "Wiles on the Wind",
-  "html": "<p>Speaking lies, you set them loose upon a drifting wind. You create an auditory illusion that comes from a square within 500 feet and can be as loud as four normal humans talking. The sound can be intricate, including speech or music, though the GM might require you to attempt a check or know a language for it to be convincing. The illusion lasts until the end of your next turn, and you can Sustain the impulse.</p><p>You can have any creature within 40 feet of the illusion, or that comes within 40 feet of it during the duration, attempt a Will save against your class DC. This is a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=106\">mental</a> effect.</p><p><b>Success</b> The creature is unaffected, disbelieves the illusion, and is temporarily immune for 1 hour.</p><p><b>Failure</b> The creature is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=14\">fascinated</a> with the source of the sound until the end of its next turn. When the fascination ends, the creature is temporarily immune for 1 hour.</p><p><b>Critical Failure</b> As failure, but the creature is fascinated for 1 minute or until it <a href=\"https://2e.aonprd.com/Monsters.aspx?ID=267\">disbelieves</a>.</p>",
+  "name": "Ложь на ветру",
+  "html": "Вы произносите откровенную ложь, сопровождая свои слова порывом игривого ветра. Вы создаёте слуховую иллюзию, которая исходит из клетки в пределах 500 футов от вас и максимальная громкость которой сопоставима с разговором четырёх людей. Звук может быть достаточно сложным — например, представлять собой музыку или членораздельную речь, — однако ведущий может потребовать от вас пройти проверку соответствующего навыка или счесть необходимым знание языка для того, чтобы иллюзия была убедительной. Иллюзия сохраняется до конца вашего следующего хода, но вы можете использовать <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддержание</a> для импульса, чтобы продлить его эффекты.<br>\nВы можете заставить любое существо, находящееся в пределах 40 футов от иллюзии в момент её создания или оказавшееся в пределах 40 футов от иллюзии во время её действия, пройти испытание Воли против вашей классовой СЛ; этот эффект обладает дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/647\" href=\"https://pf2.ru/traits/mental\">ментальный</a>.<br>\n<b>Успех:</b> существо избегает эффекта, <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2254\" href=\"https://pf2.ru/rules/reading spells?rule=2254\">разоблачает</a> иллюзию и становится временно невосприимчивым к этому импульсу на 1 час.<br>\n<b>Провал:</b> существо <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/72\" href=\"https://pf2.ru/conditions/fascinated\">заворожено</a> источником звука до конца своего следующего хода. Когда эффект заканчивается, существо временно невосприимчивым к этому импульсу на 1 час.<br>\n<b>Критический провал:</b> аналогичен провалу, но существо заворожено на 1 минуту или пока оно не <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2254\" href=\"https://pf2.ru/rules/reading spells?rule=2254\">разоблачит</a> иллюзию (смотря что раньше).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "air",
-    "name": "Air"
-   },
-   {
-    "slug": "auditory",
-    "name": "Auditory"
+    "name": "Воздух"
    },
    {
     "slug": "illusion",
-    "name": "Illusion"
+    "name": "Иллюзия"
    },
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
+   },
+   {
+    "slug": "auditory",
+    "name": "Слух"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4217",
-  "source": "Rage of Elements pg. 25",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/wiles%20on%20the%20wind",
+  "source": "Ярость стихий"
  },
  "feat-4292": {
-  "name": "Witchwood Seed",
-  "html": "<p>You touch a creature to implant a malignant seed in its body. The creature takes 5d10 piercing damage and other effects depending on its Fortitude save against your class DC. The creature is then temporarily immune for 24 hours. Creatures with the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=77\">fungus</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=125\">plant</a>, or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=508\">wood</a> trait are immune.</p><p><b>Critical Success</b> The creature is unaffected.</p><p><b>Success</b> The creature takes half damage and takes a –10-foot status penalty to all its Speeds until the end of its next turn.</p><p><b>Failure</b> The target takes full damage and is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=3\">clumsy 2</a> and <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=24\">immobilized</a> until the end of its next turn.</p><p><b>Critical Failure</b> The target takes double damage and is clumsy 2 and immobilized. It attempts a new save at the end of each of its turns, ending the effect if it succeeds.</p><hr><p><b>Level (+4)</b> The damage increases by 1d10.</p>",
+  "name": "Семя ведьминого дерева",
+  "html": "Коснувшись существа, вы внедряете в его тело пагубное семя, с огромной скоростью пускающееся в рост. Цель получает 5d10 колющего урона и дополнительные эффекты в зависимости от результата испытания Стойкости против вашей классовой СЛ. Затем она становится временно невосприимчивой к этому импульсу на 24 часа. Существа с дескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/614\" href=\"https://pf2.ru/traits/fungus\">гриб</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/508\" href=\"https://pf2.ru/traits/wood\">дерево</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/668\" href=\"https://pf2.ru/traits/plant\">растение</a> невосприимчивы к эффектам импульса.<br>\n<b>Критический успех:</b> существо избегает эффекта.<br>\n<b>Успех:</b> существо получает половину урона и штраф состояния –10 футов ко всем скоростям до конца своего следующего хода.<br>\n<b>Провал:</b> существо получает полный урон, а также <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/61\" href=\"https://pf2.ru/conditions/clumsy\">неуклюжесть 2</a> и <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/81\" href=\"https://pf2.ru/conditions/immobilized\">неподвижность</a> до конца своего следующего хода.<br>\n<b>Критический провал:</b> существо получает двойной урон, а также неуклюжесть 2 и неподвижность. В конце каждого своего хода она проходит испытание повторно, при успехе избавляясь от эффекта.\n<hr>\n<b>Уровень (+4):</b> урон увеличивается на 1d10.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
+    "slug": "wood",
+    "name": "Дерево"
+   },
+   {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
+   },
+   {
+    "slug": "primal",
+    "name": "Первобытный"
    },
    {
     "slug": "overflow",
-    "name": "Overflow"
-   },
-   {
-    "slug": "plant",
-    "name": "Plant"
+    "name": "Переполнение"
    },
    {
     "slug": "polymorph",
-    "name": "Polymorph"
+    "name": "Полиморф"
    },
    {
-    "slug": "primal",
-    "name": "Primal"
-   },
-   {
-    "slug": "wood",
-    "name": "Wood"
+    "slug": "plant",
+    "name": "Растение"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4292",
-  "source": "Rage of Elements pg. 35",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/witchwood%20seed",
+  "source": "Ярость стихий"
  },
  "feat-4263": {
-  "name": "Alloy Flesh and Steel",
-  "html": "<p>Elemental energy replaces every cell of your body with raw metal. You gain the benefits of the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1369\"><i>ferrous form</i></a> spell (except you can't cast <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1375\"><i>needle darts</i></a>) until the end of your next turn. You can Sustain the impulse up to 1 minute, and when you do, you can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=98\">Raise</a> a metal Shield if you're wielding one. Your metal <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2125\">Elemental Blasts</a> deal an additional die of damage. If you suspend any conditions with Alloy Flesh and Steel, when it ends, you're temporarily immune to Alloy Flesh and Steel for 1 hour.</p><hr><p><b>Level (16th)</b> The resistance is 15.</p>",
+  "name": "Сплав стали и плоти",
+  "html": "Поток стихийной энергии замещает вашу плоть и кровь частицами металла. Вы получаете эффекты заклинания <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1369\" href=\"https://pf2.ru/spells/ferrous form\">железный облик</a> (за исключением возможности творить <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1375\" href=\"https://pf2.ru/spells/needle darts\">иглы-дротики</a>) до конца вашего следующего хода. Вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддерживать</a> этот импульс вплоть до 1 минуты; если вы держите металлический щит, то можете совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2316\" href=\"https://pf2.ru/actions/raise a shield\">Поднятие щита</a> в качестве части Поддержания. Ваши <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2125\" href=\"https://pf2.ru/actions/elemental blast\">Стихийные удары</a> металла наносят на одну кость урона больше обычного. Если вы подавили какие-либо состояния с помощью этого импульса, то после его окончания вы становитесь временно невосприимчивы к нему на 1 час.\n<hr>\n<b>16 уровень:</b> устойчивость от <i>железного облика</i> равна 15.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Манипуляция"
    },
    {
     "slug": "metal",
-    "name": "Metal"
-   },
-   {
-    "slug": "polymorph",
-    "name": "Polymorph"
+    "name": "Металл"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
+   },
+   {
+    "slug": "polymorph",
+    "name": "Полиморф"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4263",
-  "source": "Rage of Elements pg. 31",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/alloy%20flesh%20and%20steel",
+  "source": "Ярость стихий"
  },
  "feat-4233": {
-  "name": "Assume Earth's Mantle",
-  "html": "<p>Enormous pieces of rock cluster around your body. You can Dismiss this impulse.</p><p><ul><li>You become Large if you were smaller. This increases your <a href=\"https://2e.aonprd.com/Traits.aspx?ID=192\">reach</a> by 5 feet (or by 10 feet if you started out Tiny).</li><li>You gain a climb Speed equal to your land Speed, but you can use it only to climb surfaces of earthen matter.</li><li>The armor grants you a +1 circumstance bonus to your Fortitude saves and a +2 circumstance bonus to your Fortitude or Reflex DCs against attempts to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=38\">Shove</a> you, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=40\">Trip</a> you, or knock you <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=31\">prone</a>.</li><li>If your Strength is below +4, this armor raises your Strength to +4. If your Strength is +4 or higher, this armor grants you a +1 item bonus to your Strength.</li><li>If you have the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4221\">Armor in Earth</a> impulse, you can add its effects to Assume Earth's Mantle.</li></ul></p>",
+  "name": "Земная мантия",
+  "html": "Ваше тело облепляют огромные валуны. Вы можете использовать <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2311\" href=\"https://pf2.ru/actions/dismiss\">Прекращение</a> для этого импульса.\n<ul>\n<li>\nВы увеличиваетесь до крупного размера (если до этого были меньше). За счёт увеличения ваша зона досягаемости возрастает на 5 футов (если вы изначально были маленького размера — на 10 футов).</li>\n<li>\nВы получаете скорость лазанья, равную вашей наземной скорости, однако можете её использовать только для подъёма по земляным поверхностям.</li>\n<li>\nПрикрывающие ваше тело камни предоставляют вам ситуативный бонус +1 к испытаниям Стойкости и ситуативный бонус +2 к СЛ Стойкости или СЛ Реакции против попыток <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2380\" href=\"https://pf2.ru/actions/shove\">Толкнуть</a> вас или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2382\" href=\"https://pf2.ru/actions/trip\">Сбить вас с ног</a>, а также против эффектов, которые могут заставить вас <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/88\" href=\"https://pf2.ru/conditions/prone\">распластаться</a>.</li>\n<li>\nЕсли ваша Сила ниже +4, она повышается до +4. Если ваша Сила +4 или выше, вы получаете бонус предмета +1 Силе.</li>\n<li>\nЕсли у вас есть импульс <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4221\" href=\"https://pf2.ru/feats/armor in earth\">Каменная броня</a>, вы можете добавить его эффекты к эффектам этого импульса.</li>\n</ul>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "earth",
-    "name": "Earth"
+    "name": "Земля"
    },
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    },
    {
     "slug": "stance",
-    "name": "Stance"
+    "name": "Стойка"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4233",
-  "source": "Rage of Elements pg. 27",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/assume%20earth's%20mantle",
+  "source": "Ярость стихий"
  },
  "feat-4278": {
-  "name": "Barrier of Boreal Frost",
-  "html": "<p>You form an intricate structure of ice, such as a wall of bricks made of packed snow or a screen of enormous icicles. This has the effect of a <a href=\"https://2e.aonprd.com/Spells.aspx?ID=364\"><i>wall of ice</i></a> spell with a spell rank equal to half your level rounded up. It can only be a wall (not a hemisphere), and you choose whether the ice is transparent or opaque. The wall lasts until the end of your next turn, but you can Sustain it up to 1 minute.</p>",
+  "name": "Пояс северных льдов",
+  "html": "Вы создаёте замысловатую ледяную структуру — например, стену из снежных кирпичей или преграду из гигантских сосулек. Эффект импульса аналогичен эффекту заклинания <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1750\" href=\"https://pf2.ru/spells/wall of ice\">стена льда</a> с кругом заклинания, равным половине вашего уровня (с округлением вверх); вы можете создать только прямую стену (и не можете создать полусферу) и выбираете, будет лёд прозрачным или непрозрачным. Стена существует до конца вашего следующего хода, но вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддерживать</a> её вплоть до 1 минуты.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "cold",
-    "name": "Cold"
+    "slug": "water",
+    "name": "Вода"
    },
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "manipulate",
-    "name": "Manipulate"
-   },
-   {
-    "slug": "overflow",
-    "name": "Overflow"
+    "name": "Манипуляция"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    },
    {
-    "slug": "water",
-    "name": "Water"
+    "slug": "overflow",
+    "name": "Переполнение"
+   },
+   {
+    "slug": "cold",
+    "name": "Холод"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4278",
-  "source": "Rage of Elements pg. 33",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/barrier%20of%20boreal%20frost",
+  "source": "Ярость стихий"
  },
  "feat-4218": {
-  "name": "Body of Air",
-  "html": "<p>Your gathered air consumes your body, leaving only a cloud of living vapor. This has the same effects on you as <a href=\"https://2e.aonprd.com/Spells.aspx?ID=129\"><i>vapor form</i></a>. The effect lasts until the end of your next turn, but you can Sustain the form up to 5 minutes. If you activate your kinetic aura, Body of Air ends.</p><p>You can use Body of Air as a reaction only when the trigger is met, but you can use it as a 2-action activity without the trigger being met.</p><hr><p><b>Level (+1)</b> The resistance increases by 1.</p>",
+  "name": "Воздушное тело",
+  "html": "Собранный вами воздух полностью поглощает ваше тело, оставляя лишь облако живого тумана. Эффект аналогичен эффектам заклинания <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1738\" href=\"https://pf2.ru/spells/vapor form\">газообразность</a> и сохраняется до конца вашего следующего хода, но вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддерживать</a> импульс вплоть до 5 минут. Если вы активируете свою кинетическую ауру, эффект Воздушного тела заканчивается.<br>\nТогда как использовать Воздушное тело в качестве ответного действия вы можете только при выполнении соответствующего условия, вы можете использовать его и в отсутствие требуемых условий в качестве занятия на два действия.\n<hr>\n<b>Уровень (+1):</b> устойчивость от <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1738\" href=\"https://pf2.ru/spells/vapor form\">газообразности</a> увеличивается на 1.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "An enemy you can observe targets you with an attack or other damaging effect."
+   "Условие": "существо, которое вы видите, выбирает вас целью атаки или другого наносящего урон эффекта"
   },
   "traits": [
    {
     "slug": "air",
-    "name": "Air"
+    "name": "Воздух"
    },
    {
     "slug": "impulse",
-    "name": "Impulse"
-   },
-   {
-    "slug": "overflow",
-    "name": "Overflow"
-   },
-   {
-    "slug": "polymorph",
-    "name": "Polymorph"
+    "name": "Импульс"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
+   },
+   {
+    "slug": "overflow",
+    "name": "Переполнение"
+   },
+   {
+    "slug": "polymorph",
+    "name": "Полиморф"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4218",
-  "source": "Rage of Elements pg. 25",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/body%20of%20air",
+  "source": "Ярость стихий"
  },
  "feat-8979": {
   "name": "Liberating Dive",
@@ -3245,432 +3122,420 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-4200": {
-  "name": "Nourishing Gate",
-  "html": "<p>You can sustain yourself on a single drop of elemental dew or the slightest spark from the <a href=\"https://2e.aonprd.com/Planes.aspx?ID=6\">Plane of Fire</a>. You gain a +2 status bonus to saving throws against <a href=\"https://2e.aonprd.com/Traits.aspx?ID=126\">poisons</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=145\">sleep</a>, and effects that would make you <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=28\">paralyzed</a>. You don't need to breathe, eat, or sleep, though you must still take a full night's rest every 24 hours to be able to make your daily preparations. During this time, you remain awake and alert, but you must spend the time meditating or attuning to your kinetic gate rather than engaging in other complex activities. Each kineticist attunes in their own individual way.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=4203\">Elemental Apotheosis</a></p>",
+  "name": "Питательные врата",
+  "html": "Чтобы поддерживать себя в хорошей форме, вам достаточно даже одной капли стихийной росы или крохотной искорки с <a class=\"item-link quicklink item-link--plane\" data-key=\"plane/31\" href=\"https://pf2.ru/planes/plane of fire\">Плана огня</a>. Вы получаете бонус состояния +2 к испытаниям против <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/696\" href=\"https://pf2.ru/traits/sleep\">сна</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/669\" href=\"https://pf2.ru/traits/poison\">яда</a> и эффектов, вызывающих <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/85\" href=\"https://pf2.ru/conditions/paralyzed\">паралич</a>. Вам не нужно дышать, есть и спать, хотя для того, чтобы сделать свои ежедневные приготовления, вам по-прежнему необходим <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2601\" href=\"https://pf2.ru/rules/resting?rule=2601\">полноценный отдых</a>. Во время отдыха вы бодрствуете и не теряете бдительности, однако вы обязаны проводить это время в медитации или в настройке на ваши кинетические врата, а не заниматься иными требующими внимания и усилий делами. Настройка на кинетические врата у каждого кинетика выглядит своим собственным уникальным образом.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4200",
-  "source": "Rage of Elements pg. 23",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/nourishing%20gate",
+  "source": "Ярость стихий"
  },
  "feat-4293": {
-  "name": "Orchard's Endurance",
-  "html": "<p>Patches of bark appear on the skin of you and your nearby allies. You and your allies in your kinetic aura gain resistance 5 to bludgeoning and piercing damage. In addition, you and your affected allies roll flat checks to recover from <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent damage</a> twice and take the higher result; this is a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=76\">fortune</a> effect.</p><hr><p><b>Level (+4)</b> The resistance increases by 2.</p>",
+  "name": "Неувядающая стойкость садов",
+  "html": "Ваша кожа, как и кожа находящихся неподалёку от вас союзников, покрывается плотной корой. Вы и находящиеся в вашей кинетической ауре союзники получаете устойчивость 5 к дробящему и колющему урону. Кроме того, и вы, и все затронутые союзники проходите чистые проверки для избавления от <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительного урона</a> дважды, используя лучший результат; это эффект обладает дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/612\" href=\"https://pf2.ru/traits/fortune\">удача</a>.\n<hr>\n<b>Уровень (+4):</b> устойчивость увеличивается на 2.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
+    "slug": "wood",
+    "name": "Дерево"
+   },
+   {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
+   },
+   {
+    "slug": "primal",
+    "name": "Первобытный"
    },
    {
     "slug": "plant",
-    "name": "Plant"
-   },
-   {
-    "slug": "primal",
-    "name": "Primal"
+    "name": "Растение"
    },
    {
     "slug": "stance",
-    "name": "Stance"
-   },
-   {
-    "slug": "wood",
-    "name": "Wood"
+    "name": "Стойка"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4293",
-  "source": "Rage of Elements pg. 35",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/orchard's%20endurance",
+  "source": "Ярость стихий"
  },
  "feat-4201": {
-  "name": "Rapid Reattunement",
-  "html": "<p>You spend 10 minutes realigning your elemental connections in an elemental trance. Replace one of your impulse feats using the same process as reflow elements. If you have double reflow, you can replace two impulse feats instead of one.</p>",
-  "prereqText": "reflow elements",
-  "prereqHtml": "reflow elements",
+  "name": "Быстрая перенастройка",
+  "html": "Проведя 10 минут в трансе, вы перенастраиваете управляемые вами потоки стихий. Замените одну из своих черт импульсов тем же образом, что и при перенаправлении стихии. Если у вас есть классовая особенность двойное перенаправление, то вы можете заменить две черты импульсов вместо одной.",
+  "prereqText": "перенаправление стихии",
+  "prereqHtml": "перенаправление стихии",
   "fields": {},
   "traits": [
    {
-    "slug": "concentrate",
-    "name": "Concentrate"
+    "slug": "exploration",
+    "name": "Исследование"
    },
    {
-    "slug": "exploration",
-    "name": "Exploration"
+    "slug": "concentrate",
+    "name": "Концентрация"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4201",
-  "source": "Rage of Elements pg. 23",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/rapid%20reattunement",
+  "source": "Ярость стихий"
  },
  "feat-4248": {
-  "name": "Walk Through the Conflagration",
-  "html": "<p>You fall through your own kinetic gate, leaving behind an effigy of flame and reappearing majestically near another fire. You instantly transport yourself, and any items you're wearing and holding, from your current space to a clear space within 120 feet you can observe that's adjacent to an open flame or a creature taking <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent fire damage</a>. If this would bring another creature with you—even if you're carrying it in an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=67\">extradimensional</a> container—the action fails.</p><p>A whorl of fire surrounds you in a 5-foot emanation either before you depart or after you arrive. Each creature in the area takes 4d6 fire damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC.</p><hr><p><b>Level (+3)</b> The fire damage increases by 1d6.</p>",
+  "name": "Шаг сквозь пламя",
+  "html": "<hr>\nВы проваливаетесь сквозь свои кинетические врата, оставляя лишь сотканный из пламени силуэт, после чего величественно появляетесь у другого источника огня. Вы моментально перемещаетесь вместе со всеми предметами, которые носите или держите, из своего пространства в другое свободное пространство в пределах 120 футов, которое вы видите и которое находится рядом с открытым огнём или с получающим <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительный урон огнём</a> существом. Если вы попытаетесь взять с собой другое существо (даже в <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/596\" href=\"https://pf2.ru/traits/extradimensional\">межпространственном</a> контейнере), действие срывается.<br>\nНепосредственно перед вашим исчезновением или сразу после вашего появления (на ваш выбор) в 5-футовой эманации вокруг вас возникает пламенный вихрь. Существа в области получают 4d6 урона огнём (обычное испытание Реакции против вашей классовой СЛ).\n<hr>\n<b>Уровень (+3):</b> урон огнём увеличивается на 1d6.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "fire",
-    "name": "Fire"
-   },
-   {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
-    "slug": "overflow",
-    "name": "Overflow"
+    "slug": "fire",
+    "name": "Огонь"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
+   },
+   {
+    "slug": "overflow",
+    "name": "Переполнение"
    },
    {
     "slug": "teleportation",
-    "name": "Teleportation"
+    "name": "Телепортация"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4248",
-  "source": "Rage of Elements pg. 29",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/walk%20through%20the%20conflagration",
+  "source": "Ярость стихий"
  },
  "feat-4202": {
-  "name": "Imperious Aura",
-  "html": "<p>Your glowing and majestic kinetic aura marks you as a true child of the elements. Use a stance impulse that affects your kinetic aura.</p>",
-  "prereqText": "one or more stance impulses that affect your kinetic aura",
-  "prereqHtml": "one or more <a href=\"https://2e.aonprd.com/Traits.aspx?ID=152\">stance</a> <a href=\"https://2e.aonprd.com/Traits.aspx?ID=502\">impulses</a> that affect your kinetic aura",
+  "name": "Властная аура",
+  "html": "Величие вашей ярко сияющей кинетической ауры выдаёт в вас истинное дитя стихий. Вы используете импульс-стойку, воздействующий на вашу кинетическую ауру.",
+  "prereqText": "хотя бы один Импульс-Стойка, воздействующий на вашу кинетическую ауру",
+  "prereqHtml": "хотя бы один <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/502\" href=\"https://pf2.ru/traits/impulse\">Импульс</a>-<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/701\" href=\"https://pf2.ru/traits/stance\">Стойка</a>, воздействующий на вашу кинетическую ауру",
   "fields": {
-   "Trigger": "Your turn begins."
+   "Условие": "начинается ваш ход"
   },
   "traits": [
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4202",
-  "source": "Rage of Elements pg. 23",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/imperious%20aura",
+  "source": "Ярость стихий"
  },
  "feat-4249": {
-  "name": "All Shall End in Flames",
-  "html": "<p>White-hot fire consumes everything in a cataclysmic sphere of death. The fire fills your choice of a 30-foot burst within 500 feet or a 30-foot emanation. This deals 13d6 fire damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. Any creature dropped to 0 HP by this fire dies, reduced to a pile of ash.</p><p>If you die to this impulse, you return to life at the start of your next turn in the same space. When you return, you have Hit Points equal to double your level.</p><hr><p><b>Level (20th)</b> The damage is 15d6.</p>",
+  "name": "Всё сгинет в огне",
+  "html": "Вы создаёте уничтожающую всё живое сферу из раскалённого добела пламени. Пламя заполняет или 30-футовый взрыв в пределах 500 футов от вас, или 30-футовую эманацию (на ваш выбор). Существа в области получают 13d6 урона огнём (обычное испытание Реакции против вашей классовой СЛ). Если при этом ПЗ существа опускаются до 0, оно немедленно умирает, оставляя лишь кучку пепла. Если от этого импульса умираете вы, то возвращаетесь к жизни в начале вашего следующего хода, на том же месте, где находились перед смертью. Количество ваших ПЗ после воскрешения равно вашему удвоенному уровню.\n<hr>\n<b>20 уровень:</b> урон увеличивается до 15d6.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "death",
-    "name": "Death"
+    "slug": "impulse",
+    "name": "Импульс"
    },
    {
     "slug": "fire",
-    "name": "Fire"
-   },
-   {
-    "slug": "impulse",
-    "name": "Impulse"
-   },
-   {
-    "slug": "overflow",
-    "name": "Overflow"
+    "name": "Огонь"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
+   },
+   {
+    "slug": "overflow",
+    "name": "Переполнение"
+   },
+   {
+    "slug": "death",
+    "name": "Смерть"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4249",
-  "source": "Rage of Elements pg. 29",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/all%20shall%20end%20in%20flames",
+  "source": "Ярость стихий"
  },
  "feat-4264": {
-  "name": "Beasts of Slumbering Steel",
-  "html": "<p>You conjure metal elemental mounts made of interlocking metal pieces. Target up to 5 Medium or smaller willing creatures within 30 feet. Large mounts appear underneath them, and the targets can immediately <a href=\"https://2e.aonprd.com/Actions.aspx?ID=96\">Mount</a> the creatures. Each mount can take four different forms. One form has only a land Speed of 80 feet, and the other forms each have a land Speed of 30 feet with a climb, fly, or swim Speed of 60 feet. Each rider chooses the initial form and can change the form as a single action, which has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=32\">concentration</a> trait.</p><p>The mounts have AC 40, Fortitude +30, Reflex +30, Will +25, and 180 Hit Points. They're <a href=\"https://2e.aonprd.com/Traits.aspx?ID=108\">mindless</a> and immune to bleed, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=89\">healing</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=28\">paralyzed</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=126\">poison</a>, and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=145\">sleep</a>. They can't attack. They remain for 1 minute or until you use this impulse again. You can use this impulse as a 1-minute <a href=\"https://2e.aonprd.com/Skills.aspx?ID=23\">exploration</a> activity to make the duration 1 hour, but this halves the mounts' defenses and HP.</p>",
+  "name": "Звери из дремлющей стали",
+  "html": "Вы создаёте металлических скакунов — элементалей, состоящих из множества сцепленных друг с другом кусочков металла. Выберите до 5 согласных существ среднего или меньшего размера в пределах 30 футов. Под ними появляются крупные скакуны; цели импульса могут немедленно совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2314\" href=\"https://pf2.ru/actions/mount\">Посадку</a> на этих скакунов. Скакуны могут принимать четыре различные формы. Обычная форма обладает наземной скоростью, равной 80 футам, а три других — наземной скоростью, равной 30 футам, и скоростью лазания, полёта или плавания соответственно, равной 60 футам. Каждый наездник самостоятельно выбирает начальную форму и может изменить её в любой момент при помощи одиночного действия с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/561\" href=\"https://pf2.ru/traits/concentrate\">концентрация</a>.<br>\nСкакуны обладают следующими параметрами: КБ 40, Стойкость +30, Реакция +30, Воля +25, 180 ПЗ. Они обладают дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/652\" href=\"https://pf2.ru/traits/mindless\">неразумный</a> и невосприимчивы к <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/623\" href=\"https://pf2.ru/traits/healing\">исцелению</a>, кровотечению, <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/85\" href=\"https://pf2.ru/conditions/paralyzed\">параличу</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/696\" href=\"https://pf2.ru/traits/sleep\">сну</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/669\" href=\"https://pf2.ru/traits/poison\">яду</a>. Кроме того, они не способны совершать атаки. Скакуны существуют 1 минуту или до повторного использования импульса (смотря что раньше). Вы можете использовать этот импульс в качестве <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2594\" href=\"https://pf2.ru/rules/exploration activities?rule=2594\">занятия исследования</a> на 1 минуту, за счёт этого увеличив его длительность до 1 часа, однако при этом показатели защиты и ПЗ скакунов уменьшаются вдвое.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "metal",
-    "name": "Metal"
+    "name": "Металл"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4264",
-  "source": "Rage of Elements pg. 31",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/beasts%20of%20slumbering%20steel",
+  "source": "Ярость стихий"
  },
  "feat-4219": {
-  "name": "Crowned in Tempest's Fury",
-  "html": "<p>You become one with a devastating thunderstorm from the <a href=\"https://2e.aonprd.com/Planes.aspx?ID=4\">Plane of Air</a>, placing a crown of lightning upon your brow. Sparks flash in your eyes, and lightning strikes constantly in the air around you as howling winds lift you from the ground. <ul><li>Any creature that enters your kinetic aura or ends its turn there takes 2d12 electricity damage.</li><li>If you don't have a fly Speed, you gain a 20-foot fly Speed. If you have the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4214\">Cyclonic Ascent</a> impulse, you instead gain that fly Speed and the extra benefits.</li><li>You gain a +10-foot status bonus to all your Speeds.</li><li>Your air <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2125\">Elemental Blasts</a> deal an additional 1d12 electricity damage.</li></ul></p>",
+  "name": "Увенчанный яростью бури",
+  "html": "Вы сливаетесь с разрушительной грозой из <a class=\"item-link quicklink item-link--plane\" data-key=\"plane/29\" href=\"https://pf2.ru/planes/plane of air\">Плана воздуха</a>, и на вашем челе появляется сотканный из молний венец. В ваших глазах мерцают искры, вокруг вас одна за другой вспыхивают молнии, а завывающий ветер поднимает вас над землёй.\n<ul>\n<li>\nСущества, входящие в вашу кинетическую ауру или заканчивающие в ней свой ход, получают 2d12 урона электричеством.</li>\n<li>\nЕсли у вас нет скорости полёта, вы получаете скорость полёта, равную 20 футам. Если у вас есть импульс <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4214\" href=\"https://pf2.ru/feats/cyclonic ascent\">Возносящий вихрь</a>, то вместо этого вы получаете скорость полёта и дополнительные преимущества этого импульса.</li>\n<li>\nВы получаете бонус состояния +10 футов ко всем скоростям.</li>\n<li>\nВаш <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2125\" href=\"https://pf2.ru/actions/elemental blast\">Стихийный удар</a> воздуха дополнительно наносит 1d12 урона электричеством.</li>\n</ul>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "air",
-    "name": "Air"
-   },
-   {
-    "slug": "electricity",
-    "name": "Electricity"
+    "name": "Воздух"
    },
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    },
    {
     "slug": "stance",
-    "name": "Stance"
+    "name": "Стойка"
+   },
+   {
+    "slug": "electricity",
+    "name": "Электричество"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4219",
-  "source": "Rage of Elements pg. 25",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/crowned%20in%20tempest's%20fury",
+  "source": "Ярость стихий"
  },
  "feat-4203": {
-  "name": "Elemental Apotheosis",
-  "html": "<p>You take on an elemental countenance, appearing like a type of elemental of your element. You gain any Speeds listed in the <a href=\"https://2e.aonprd.com/Spells.aspx?ID=98\"><i>elemental form</i></a> spell for your element and gain <a href=\"https://2e.aonprd.com/Rules.aspx?ID=415\">darkvision</a> if you don't already have it. You also gain the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=57\">elemental</a> trait and the trait of your chosen element.</p>",
-  "prereqText": "Nourishing Gate; exactly one kinetic element",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=4200\">Nourishing Gate</a>; exactly one kinetic element",
+  "name": "Стихийный апофеоз",
+  "html": "Вы обретаете стихийный облик, схожий с тем, как обычно выглядят элементали вашей стихии. Вы получаете все Скорости, перечисленные в заклинании <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1510\" href=\"https://pf2.ru/spells/elemental form\">форма элементаля</a> для вашей стихии, а также ночное зрение, если у вас его ещё нет. Кроме того, вы получаете дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/587\" href=\"https://pf2.ru/traits/elemental\">элементаль</a> и дескриптор выбранной вами стихии.",
+  "prereqText": "Питательные врата",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4200\" href=\"https://pf2.ru/feats/nourishing gate\">Питательные врата</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4203",
-  "source": "Rage of Elements pg. 23",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/elemental%20apotheosis",
+  "source": "Ярость стихий"
  },
  "feat-4265": {
-  "name": "Hell of 1,000,000 Needles",
-  "html": "<p>The landscape fills with monumental filaments of metal. The needles lance into a cube 30 feet on a side within 500 feet. Each creature in the area takes 13d6 piercing damage, with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. Each creature that fails its save is impaled, becoming <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=24\">immobilized</a> until it <a href=\"https://2e.aonprd.com/Actions.aspx?ID=79\">Escapes</a> (the DC is your class DC); a creature that critically failed is also <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> as long as it's impaled.</p><p>The hell remains until the end of your next turn, but you can Sustain it up to 1 minute. Using this impulse again ends any previous one. The first time you Sustain it each round, lightning crisscrosses the needles. Each creature in the area takes 3d12 electricity damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. Squares in the area are <a href=\"https://2e.aonprd.com/Rules.aspx?ID=454\">hazardous terrain</a>. A creature takes 6 piercing damage for every square of the area it moves through.</p><hr><p><b>Level (20th)</b> The initial damage is 17d6, and the hazardous terrain damage is 7.</p>",
+  "name": "Бессчётное множество игл",
+  "html": "Указанная вами область покрывается огромными металлическими шипами. Шипы заполняют куб со стороной 30 футов в пределах 500 футов от вас. Существа в области получают 13d6 колющего урона (обычное испытание Реакции против вашей классовой СЛ). При провале существо также получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/81\" href=\"https://pf2.ru/conditions/immobilized\">неподвижность</a> до <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2296\" href=\"https://pf2.ru/actions/escape\">Освобождения</a> (СЛ Освобождения равна вашей классовой СЛ); при критическом провале существо также <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнуто врасплох</a>, пока не избавится от неподвижности.<br>\nЭффект сохраняется до конца вашего следующего хода, но вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддерживать</a> импульс вплоть до 1 минуты. Если вы используете этот импульс снова, действие предыдущего Бессчётного множества игл немедленно заканчивается. При первом Поддержании импульса в каждом раунде по иглам пробегают разряды электричества, и все существа в области получают 3d12 урона электричеством (обычное испытание Реакции против вашей классовой СЛ). Все клетки в пределах области представляют собой опасную местность — существо получает 6 колющего урона за каждую пройденную клетку.\n<hr>\n<b>20 уровень:</b> начальный урон увеличивается до 17d6, а урон от опасной местности — до 7.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
     "slug": "metal",
-    "name": "Metal"
-   },
-   {
-    "slug": "overflow",
-    "name": "Overflow"
+    "name": "Металл"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
+   },
+   {
+    "slug": "overflow",
+    "name": "Переполнение"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4265",
-  "source": "Rage of Elements pg. 31",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/hell%20of%201,000,000%20needles",
+  "source": "Ярость стихий"
  },
  "feat-4250": {
-  "name": "Ignite the Sun",
-  "html": "<p>The fires of creation become yours to control. You create a miniature sun in a 5-foot burst within 500 feet. A creature takes 7d6 fire damage any time it's in the miniature sun, with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. A creature can take this damage no more than once per round. The sun sheds <a href=\"https://2e.aonprd.com/Rules.aspx?ID=407\">bright light</a> in a 500-foot emanation (and <a href=\"https://2e.aonprd.com/Rules.aspx?ID=408\">dim light</a> for another 500 feet); this is sunlight for creatures with a particular vulnerability to sunlight.</p><p>The sun lasts until the end of your next turn, but you can Sustain it up to 1 minute. The first time you Sustain the impulse each round, you can choose to increase the size of the sun's burst by 5 feet, then make it Fly up to 30 feet. The sun can move through creatures, damaging them as described above.</p><p>The sun continually channels fire into you and your allies. You and each of your allies within the sun's light deal an additional 1d6 fire damage with all Strikes, spells that deal fire damage, and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=502\">impulses</a> that deal fire damage (except for Ignite the Sun itself). These aren't cumulative with multiple suns.</p>",
+  "name": "Зажечь солнце",
+  "html": "Вы берёте под свой контроль огни творения и создаёте миниатюрное солнце, занимающее 5-футовый взрыв в пределах 500 футов от вас. Находящиеся в одном с солнцем пространстве существа получают 7d6 урона огнём (обычное испытание Реакции против вашей классовой СЛ). Каждое существо может получить этот урон только 1 раз за раунд.<br>\nСолнце испускает яркий свет в радиусе 500 футов (и тусклый свет ещё на 500 футов). Для существ, уязвимых к солнечному свету, этот свет считается солнечным.<br>\nСолнце существует до конца вашего следующего хода, но вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддерживать</a> его вплоть до 1 минуты. Когда вы впервые за раунд используете Поддержание для этого импульса, вы можете заставить солнце разрастись, увеличивая размер взрыва на 5 футов, а затем перелететь на расстояние вплоть до 30 футов. Во время полёта солнце может проходить сквозь существ, нанося им урон, как описано выше.<br>\nКроме того, солнце непрерывно подпитывает вас и ваших союзников огненной энергией. Вы и все союзники в области света солнца дополнительно наносите 1d6 урона огнём всеми Ударами, заклинаниями, наносящими урон огнём, и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/502\" href=\"https://pf2.ru/traits/impulse\">импульсами</a>, наносящими урон огнём. Этот эффект не распространяется на импульс Зажечь солнце и не суммируется, если зажжено несколько солнц.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "fire",
-    "name": "Fire"
-   },
-   {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
    },
    {
-    "slug": "light",
-    "name": "Light"
+    "slug": "fire",
+    "name": "Огонь"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
+   },
+   {
+    "slug": "light",
+    "name": "Свет"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4250",
-  "source": "Rage of Elements pg. 29",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/ignite%20the%20sun",
+  "source": "Ярость стихий"
  },
  "feat-4220": {
-  "name": "Infinite Expanse of Bluest Heaven",
-  "html": "<p>An illusion of a limitless expanse with an impossibly blue sky makes all within feel the sensation of falling... forever. The vision appears in a 20-foot burst within 100 feet. The illusion lasts until the end of your next turn, but you can Sustain it up to 1 minute. Using this impulse again ends any previous one. Each creature in the area or that later enters it must attempt a Will save against your class DC. Creatures with the air trait are immune. Any effect of the illusion ends for a creature as soon as it leaves the illusion's area or the impulse ends, and the creature then becomes temporarily immune for 1 hour.</p><p><b>Critical Success</b> The creature is unaffected.</p><p><b>Success</b> The creature is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a>.</p><p><b>Failure</b> The creature is off-guard. It is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=17\">fleeing</a> from the illusory sky but is also disoriented; any time it uses an action to attempt to flee, it must succeed at a DC 11 flat check or flee to a space that's still within the illusion. The GM determines where the creatures ends up, but the creature can't stay stationary if it's able to move.</p>",
+  "name": "Бесконечные просторы лазурных небес",
+  "html": "Иллюзия безграничного пространства, где со всех сторон видно лишь невозможно синее небо, заставляет всех оказавшихся в её пределах почувствовать, будто они падают в бездонную пропасть. Иллюзия появляется в 20-футовом взрыве в пределах 100 футов от вас и сохраняется до конца вашего следующего хода, но вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддерживать</a> импульс вплоть до 1 минуты. Если вы используете этот импульс снова, действие предыдущих Бесконечных просторов лазурных небес немедленно заканчивается. Существа, оказавшиеся в области при использовании импульса или попавшие в неё позже, проходят испытание Воли против вашей классовой СЛ. Существа, обладающие дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/527\" href=\"https://pf2.ru/traits/air\">воздух</a>, невосприимчивы к этому эффекту. Как только существо покидает область иллюзии или как только заканчивается действие импульса, все воздействующие на существо эффекты импульса немедленно заканчиваются, и оно становится временно невосприимчивым к этому импульсу на 1 час.<br>\n<b>Критический успех:</b> существо избегает эффекта.<br>\n<b>Успех:</b> существо <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнуто врасплох</a>.<br>\n<b>Провал:</b> существо застигнуто врасплох. Оно впадает в <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/74\" href=\"https://pf2.ru/conditions/fleeing\">панику</a>, причём вид безграничного неба его совершенно дезориентирует. Каждый раз при совершении действия с целью сбежать существо проходит чистую проверку со СЛ 11, и при провале оно должно закончить перемещение, по-прежнему оставаясь в пределах иллюзии. Где именно существо заканчивает движение, определяет ведущий, однако оно не может оставаться на месте, если способно двигаться.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "air",
-    "name": "Air"
-   },
-   {
-    "slug": "illusion",
-    "name": "Illusion"
-   },
-   {
-    "slug": "impulse",
-    "name": "Impulse"
-   },
-   {
-    "slug": "mental",
-    "name": "Mental"
-   },
-   {
-    "slug": "overflow",
-    "name": "Overflow"
-   },
-   {
-    "slug": "primal",
-    "name": "Primal"
+    "name": "Воздух"
    },
    {
     "slug": "visual",
-    "name": "Visual"
+    "name": "Зрение"
+   },
+   {
+    "slug": "illusion",
+    "name": "Иллюзия"
+   },
+   {
+    "slug": "impulse",
+    "name": "Импульс"
+   },
+   {
+    "slug": "mental",
+    "name": "Ментальный"
+   },
+   {
+    "slug": "primal",
+    "name": "Первобытный"
+   },
+   {
+    "slug": "overflow",
+    "name": "Переполнение"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4220",
-  "source": "Rage of Elements pg. 25",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/infinite%20expanse%20of%20bluest%20heaven",
+  "source": "Ярость стихий"
  },
  "feat-4234": {
-  "name": "Rebirth in Living Stone",
-  "html": "<p>Rock overflows from within you to consume your form before cracking open to reveal your body transformed into living stone. You gain 40 temporary Hit Points. You're immune to critical hits and precision damage. You can't be <a href=\"https://2e.aonprd.com/Rules.aspx?ID=451\">pushed, pulled</a>, or tripped while you're standing on earth or stone. Your earth <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2125\">Elemental Blasts</a> deal an additional 1d10 damage of their normal type. These benefits last until the end of your next turn, but you can Sustain them up to 1 minute. After you gain temporary Hit Points from this impulse, you can't do so again for 10 minutes.</p><hr><p><b>Level (20th)</b> You gain 50 temporary Hit Points.</p>",
+  "name": "Оживший камень",
+  "html": "Вы порастаете толстым слоем камня — а затем он раскалывается на части, являя миру тот факт, что ваше тело также обратилось в живой камень. Вы получаете 40 временных ПЗ и становитесь невосприимчивы к критическим ударам и урону за точность. Пока вы стоите на земле или камне, вас невозможно оттолкнуть, притянуть или сбить с ног. Ваш <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2125\" href=\"https://pf2.ru/actions/elemental blast\">Стихийный удар</a> земли дополнительно наносит урона 1d10 того же типа, что и обычно. Эти преимущества сохраняются до конца вашего следующего хода, но вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддерживать</a> импульс вплоть до 1 минуты. Получив временные ПЗ от этого импульса, вы не можете получить их повторно на протяжении 10 минут.\n<hr>\n<b>20 уровень:</b> вы получаете 50 временных ПЗ.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "earth",
-    "name": "Earth"
+    "name": "Земля"
    },
    {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
+   },
+   {
+    "slug": "primal",
+    "name": "Первобытный"
    },
    {
     "slug": "polymorph",
-    "name": "Polymorph"
+    "name": "Полиморф"
    },
    {
-    "slug": "primal",
-    "name": "Primal"
+    "slug": "stance",
+    "name": "Стойка"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4234",
-  "source": "Rage of Elements pg. 27",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/rebirth%20in%20living%20stone",
+  "source": "Ярость стихий"
  },
  "feat-4279": {
-  "name": "Ride the Tsunami",
-  "html": "<p>Booming, crashing walls of water, enough to fill a harbor, smash out ahead of you, overwhelming all in their path. The waves move forward in your choice of a 60-foot cone or 120-foot line. If you're in water, you can increase these waves to a 90-foot cone or 180-foot line. Each creature in the area takes 10d10 bludgeoning damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. A creature that fails its save is <a href=\"https://2e.aonprd.com/Rules.aspx?ID=451\">pushed</a> 20 feet (or 40 feet on a critical failure). Any unattended object of 1 Bulk or less in the area is pushed to the far edge of the area. The sheer mass of water extinguishes all non-magical flames in the area.</p><p>As the wave crashes down, you can catch it to your destination. After the impulse deals damage, you can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=39\">Swim</a> in a straight line to any point in its area before the water disappears.</p>",
+  "name": "На гребне цунами",
+  "html": "Перед вами возникает огромная водяная стена, способная затопить целую гавань, и с рёвом устремляется вперёд, сметая всё на своём пути. Волны распространяются либо в 60-футовом конусе, либо по 120-футовой линии (на ваш выбор). Если вы находитесь в воде, то можете увеличить размер области до 90-футового конуса или 180-футовой линии. Существа в области получают 10d10 дробящего урона (обычное испытание Реакции против вашей классовой СЛ). При провале испытания существо также отталкивает на 20 футов от вас (при критическом провале — на 40 футов). Все оказавшиеся в области бесхозные предметы весом 1 и менее отбрасывается к её дальнему краю. Мощный поток воды также гасит все находящиеся в области немагические огни.<br>\nПри желании вы можете отправиться вслед за волной. После нанесения урона вы можете воспользоваться ещё не успевшей исчезнуть водой, чтобы совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2381\" href=\"https://pf2.ru/actions/swim\">Плавание</a> по прямой линии в любую клетку области.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "impulse",
-    "name": "Impulse"
+    "slug": "water",
+    "name": "Вода"
    },
    {
-    "slug": "overflow",
-    "name": "Overflow"
+    "slug": "impulse",
+    "name": "Импульс"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    },
    {
-    "slug": "water",
-    "name": "Water"
+    "slug": "overflow",
+    "name": "Переполнение"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4279",
-  "source": "Rage of Elements pg. 33",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/ride%20the%20tsunami",
+  "source": "Ярость стихий"
  },
  "feat-4294": {
-  "name": "Rouse the Forest's Fury",
-  "html": "<p>Terrifying trees attack your enemies. Three Large trees appear in unoccupied spaces within 500 feet, at least 15 feet from one another. Each tree has AC 40, Fortitude +33, Reflex +24, Will +30, and 200 HP. The trees can flank, but are unable to move. When the trees appear, each makes a Strike; they share a multiple attack penalty. The tree's melee Strike is a branch that has reach 10 feet; on a hit, the target is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=20\">grabbed</a> by the tree (<a href=\"https://2e.aonprd.com/Actions.aspx?ID=79\">Escape</a> DC 40). The ranged Strike is a hurled fruit, gourd, seed, or stone with a range increment of 60 feet. Either Strike has a +30 attack modifier and deals 4d10+9 bludgeoning damage.</p><p>The trees last until the end of your next turn, and you can Sustain the impulse. Each time you Sustain the impulse, you can have one tree make a Strike.</p><hr><p><b>Level (20th)</b> The attack modifier is +32 and the Strike damage is 5d10+9.</p>",
+  "name": "Пробуждение ярости леса",
+  "html": "Ваших врагов внезапно атакуют кошмарные деревья. Вы призываете три крупных дерева; каждое из них появляется в свободном пространстве в пределах 500 футов от вас, на расстоянии не менее 15 футов друг от друга. Деревья обладают следующими характеристиками: КБ 40, Стойкость +33, Реакция +24, Воля +30, 200 ПЗ. Деревья могут брать существ в тиски, но не способны перемещаться. При появлении каждое дерево совершает <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a>, разделяя общий штраф за последовательные атаки. В ближнем бою дерево может нанести Удар ветвью с зоной досягаемости 10 футов: при попадании цель автоматически оказывается в <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/77\" href=\"https://pf2.ru/conditions/grabbed\">захвате</a> у дерева (СЛ <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2296\" href=\"https://pf2.ru/actions/escape\">Освобождения</a> 40). Дерево также может наносить дистанционные Удары, метая плоды, семена или камни с шагом дистанции 60 футов. Обе атаки имеют модификатор +30 и наносят 4d10 + 9 дробящего урона.<br>\nДеревья существуют до конца вашего следующего хода, но вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддерживать</a> действие импульса. При каждом Поддержании вы можете приказать одному из деревьев совершить Удар.\n<hr>\n<b>20 уровень:</b> модификатор атаки +32, урон 5d10 + 9.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
+    "slug": "wood",
+    "name": "Дерево"
+   },
+   {
     "slug": "impulse",
-    "name": "Impulse"
+    "name": "Импульс"
+   },
+   {
+    "slug": "primal",
+    "name": "Первобытный"
    },
    {
     "slug": "overflow",
-    "name": "Overflow"
+    "name": "Переполнение"
    },
    {
     "slug": "plant",
-    "name": "Plant"
-   },
-   {
-    "slug": "primal",
-    "name": "Primal"
-   },
-   {
-    "slug": "wood",
-    "name": "Wood"
+    "name": "Растение"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4294",
-  "source": "Rage of Elements pg. 35",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/rouse%20the%20forest's%20fury",
+  "source": "Ярость стихий"
  },
  "feat-4235": {
-  "name": "The Shattered Mountain Weeps",
-  "html": "<p>A massive sphere of rock explodes, unleashing a cataclysm of falling debris and deadly shrapnel. Its destruction falls in a 20-foot burst within 120 feet. Creatures in the area take 9d10 bludgeoning damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Fortitude save against your class DC. Those who fail are knocked <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=31\">prone</a>. For the next minute, rocks continue to fall, making the area <a href=\"https://2e.aonprd.com/Rules.aspx?ID=453\">difficult terrain</a> and dealing 3d10 bludgeoning damage to any creature that ends its turn in the area. If you use this impulse again, any previous one ends.</p><hr><p><b>Level (20th)</b> The initial damage is 10d10, and the area damage is 4d10.</p>",
+  "name": "Плач расколотой горы",
+  "html": "Вы создаёте огромную каменную сферу, которая немедленно взрывается, поражая всё вокруг смертоносным ливнем из разлетающихся во все стороны осколков. Осколки накрывают 20-футовый взрыв в пределах 120 футов от вас. Существа в области получают 9d10 дробящего урона (обычное испытание Стойкости против вашей классовой СЛ). При провале существо также <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/88\" href=\"https://pf2.ru/conditions/prone\">распластывается</a>. На протяжении следующей минуты на область продолжают падать подброшенные в воздух обломки, делая её <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2366\" href=\"https://pf2.ru/rules/difficult terrain?rule=2366\">пересечённой местностью</a> и нанося 3d10 дробящего урона всем существам, заканчивающим свой ход в области. Если вы используете импульс снова, действие предыдущего Плача расколотой горы немедленно заканчивается.\n<hr>\n<b>10 уровень:</b> начальный урон увеличивается до 10d10, а урон от падающих обломков — до 4d10.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "earth",
-    "name": "Earth"
+    "name": "Земля"
    },
    {
     "slug": "impulse",
-    "name": "Impulse"
-   },
-   {
-    "slug": "overflow",
-    "name": "Overflow"
+    "name": "Импульс"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
+   },
+   {
+    "slug": "overflow",
+    "name": "Переполнение"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4235",
-  "source": "Rage of Elements pg. 27",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/the%20shattered%20mountain%20weeps",
+  "source": "Ярость стихий"
  },
  "feat-7625": {
   "name": "The Thousand Lashes of the Weeping Willow",
@@ -3709,81 +3574,77 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-4295": {
-  "name": "Turn the Wheel of Seasons",
-  "html": "<p>The seasons shift rapidly. This impulse affects a cube 100 feet in each dimension within 1,000 feet. Choose the starting season. The impulse lasts for 4 rounds, proceeding to the next season at the start of each of your turns. You can't use this impulse again until the previous one ends.</p><p><b>Spring</b> Each ally in the cube gains 20 temporary HP that last until the start of your next turn. Any <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=11\">dying</a> ally rolls a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=375\">recovery check</a>, but can't get worse than a success.</p><p><b>Summer</b> (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=100\">light</a>) Each enemy in the area is exposed to sunlight and must attempt a Reflex save against your class DC. It's unaffected on a critical success, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=7\">dazzled</a> until the start of your next turn on a success, or <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=1\">blinded</a> until the start of your next turn on a failure.</p><p><b>Autumn</b> Leaves and rain make everything in the area <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=4\">concealed</a> until the start of your next turn, and a cold wind makes each enemy in the area <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=35\">slowed 1</a> until the start of your next turn unless it succeeds at a Fortitude save against your class DC.</p><p><b>Winter</b> Each enemy in the aura takes 5d6 cold damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. A creature that fails its save also takes 2d6 <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent cold damage</a>.</p>",
+  "name": "Круговорот времён года",
+  "html": "По вашему повелению времена года сменяют друг друга с поразительной скоростью. Область действия импульса — куб со стороной 100 футов, расположенный в пределах 1000 футов от вас. Выберите время года, с которого начнётся смена сезонов. Импульс длится 4 раунда, и в начале каждого вашего хода текущее время года сменяется на следующее. Вы не можете использовать этот импульс снова, пока не закончится действие предыдущего.<br>\n<b>Весна:</b> союзники в области получают 20 временных ПЗ, которые сохраняются до начала вашего следующего хода. Союзники, находящиеся <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/69\" href=\"https://pf2.ru/conditions/dying\">при смерти</a>, также немедленно проходят проверку восстановления; результат этой проверки не может быть хуже успеха.<br>\n<b>Лето</b> (<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/640\" href=\"https://pf2.ru/traits/light\">свет</a>): врагов в области ослепляет яркий солнечный свет; они проходят испытание Реакции против вашей классовой СЛ. При критическом успехе враг избегает эффекта, при успехе получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/65\" href=\"https://pf2.ru/conditions/dazzled\">растерянность</a> до начала вашего следующего хода, а при провале получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/59\" href=\"https://pf2.ru/conditions/blinded\">ослепление</a> до начала вашего следующего хода.<br>\n<b>Осень:</b> падающие листья и моросящий дождь делают всё находящееся в пределах области <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/62\" href=\"https://pf2.ru/conditions/concealed\">плохо видимым</a> до начала вашего следующего хода, а ледяной ветер заставляет всех врагов в области пройти испытание Стойкости против вашей классовой СЛ; при провале враг получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/92\" href=\"https://pf2.ru/conditions/slowed\">замедление 1</a> до начала вашего следующего хода.<br>\n<b>Зима:</b> враги в области получают 5d6 урона холодом (обычное испытание Реакции против вашей классовой СЛ). При провале враг также получает 2d6 <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительного урона холодом</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
-   {
-    "slug": "impulse",
-    "name": "Impulse"
-   },
-   {
-    "slug": "overflow",
-    "name": "Overflow"
-   },
-   {
-    "slug": "primal",
-    "name": "Primal"
-   },
    {
     "slug": "wood",
-    "name": "Wood"
+    "name": "Дерево"
+   },
+   {
+    "slug": "impulse",
+    "name": "Импульс"
+   },
+   {
+    "slug": "primal",
+    "name": "Первобытный"
+   },
+   {
+    "slug": "overflow",
+    "name": "Переполнение"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4295",
-  "source": "Rage of Elements pg. 35",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/turn%20the%20wheel%20of%20seasons",
+  "source": "Ярость стихий"
  },
  "feat-4280": {
-  "name": "Usurp the Lunar Reins",
-  "html": "<p>The moon has always been connected to the tides, and now you can grasp that connection. You can create massive amounts of water and control these tides, subverting even the moon's sovereignty over the oceans and seas. Choose an area 50 feet long by 50 feet wide within 500 feet, and choose two different effects from the options provided below. The effects take place in the listed order. <ul><li><b>Flood</b> You create a pool of pure, clean water in the area, which coalesces from ambient moisture. This water must be created on a surface—not in air—and flows normally.</li><li><b>Control</b> You tug on the moon to raise or lower the level of bodies of water in the area by 10 feet. If you control a portion of a larger body of water, the water then equalizes normally.</li><li><b>Modulate</b> With a wave of your hand, you create or smooth ripples, making all bodies of water in the area either calm or turbulent. Making it calm turns <a href=\"https://2e.aonprd.com/Rules.aspx?ID=453\">difficult terrain</a> or greater difficult terrain to calm water, and making it turbulent turns calm water into difficult terrain.</li><li><b>Slow</b> By exercising your rightful control over all water, each creature with the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=165\">water</a> trait in the area must succeed at a Fortitude save against your class DC or be <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=35\">slowed 1</a> (or slowed 2 on a critical failure).</li></ul> Flood and control are permanent and non-magical. Modulate and slow last until the end of your next turn, but you can Sustain the impulse to continue them.</p>",
+  "name": "Узурпация лунных поводьев",
+  "html": "Луна всегда была связана с приливами и отливами, и теперь вы способны замкнуть эту связь на себя. Вы можете создавать огромные массы воды и контролировать их поведение, оспаривая власть луны над океанами. Выберите 50-футовый квадрат в пределах 500 футов от вас и два различных эффекта из представленных ниже. Эффекты всегда срабатывают в указанном порядке.\n<ul>\n<li><b>Наводнение:</b> в области образуется бассейн из чистой воды, которая по вашему приказу конденсируется из воздуха. Вы можете создать бассейн только на поверхности (и не можете создать в воздухе), и после появления вода растекается естественным образом.</li>\n<li><b>Контроль:</b> используя свою связь с луной, вы поднимаете или опускаете уровень водоёмов в области на 10 футов. Если вы контролируете лишь часть крупного водоёма, вне пределов области вода выравнивается естественным образом.</li>\n<li><b>Модуляция:</b> взмахом руки вы усиливаете или сглаживаете волнение воды, делая все водоёмы в области либо спокойными, либо бурными. Успокоение превращает пересечённую местность или сильно пересечённую местность в спокойную воду, а создание волн превращает спокойную воду в пересечённую местность.</li>\n<li><b>Замедление:</b> обращаясь к своей власти над водой, вы заставляете всех находящихся в области существ с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/732\" href=\"https://pf2.ru/traits/water\">вода</a> пройти испытание Стойкости против вашей классовой СЛ; при провале существо получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/92\" href=\"https://pf2.ru/conditions/slowed\">замедление 1</a> (при критическом провале —замедление 2).</li>\n</ul>\nЭффекты наводнения и контроля постоянны и не являются магическими. Эффекты модуляции и замедления сохраняются до конца вашего следующего хода, но вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2317\" href=\"https://pf2.ru/actions/sustain\">Поддержать</a> импульс, чтобы продлить их.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "impulse",
-    "name": "Impulse"
+    "slug": "water",
+    "name": "Вода"
    },
    {
-    "slug": "overflow",
-    "name": "Overflow"
+    "slug": "impulse",
+    "name": "Импульс"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    },
    {
-    "slug": "water",
-    "name": "Water"
+    "slug": "overflow",
+    "name": "Переполнение"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4280",
-  "source": "Rage of Elements pg. 33",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/usurp%20the%20lunar%20reins",
+  "source": "Ярость стихий"
  },
  "feat-4204": {
-  "name": "Kinetic Pinnacle",
-  "html": "<p>No one can match the pace at which elements flow from you. You're permanently <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=32\">quickened</a>. You can use your extra action only to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2124\">Channel Elements</a>, use a 1-action <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2125\">Elemental Blast</a>, or use a 1-action <a href=\"https://2e.aonprd.com/Traits.aspx?ID=152\">stance</a> <a href=\"https://2e.aonprd.com/Traits.aspx?ID=502\">impulse</a>.</p>",
+  "name": "Венец кинетики",
+  "html": "Никто не способен сравниться с вами в той скорости, с которой вы пропускаете через себя силу стихий. Вы получаете постоянное <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/89\" href=\"https://pf2.ru/conditions/quickened\">ускорение</a>, но дополнительное действие можете использовать только для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2124\" href=\"https://pf2.ru/actions/channel elements\">Проведения стихийной энергии</a>, а также <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2125\" href=\"https://pf2.ru/actions/elemental blast\">Стихийного удара</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/502\" href=\"https://pf2.ru/traits/impulse\">импульса</a>-<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/701\" href=\"https://pf2.ru/traits/stance\">стойки</a>, совершаемых за одно действие.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4204",
-  "source": "Rage of Elements pg. 23",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/kinetic%20pinnacle",
+  "source": "Ярость стихий"
  },
  "feat-4205": {
-  "name": "Omnikinesis",
-  "html": "<p>You can realign your kinetic gate with a thought. Replace one of your <a href=\"https://2e.aonprd.com/Traits.aspx?ID=502\">impulse</a> feats using the same process as reflow elements. You can replace only one, even if you have double reflow.</p>",
-  "prereqText": "reflow elements",
-  "prereqHtml": "reflow elements",
+  "name": "Омникинез",
+  "html": "Вы в силах перенастроить свои кинетические врата одной лишь силой мысли. Замените одну из своих черт импульсов тем же образом, что и при перенаправлении стихии. Вы можете заменить только одну черту, даже если у вас есть классовая особенность двойное перенаправление.",
+  "prereqText": "Перенаправление стихии",
+  "prereqHtml": "Перенаправление стихии",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=4205",
-  "source": "Rage of Elements pg. 23",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/omnikinesis",
+  "source": "Ярость стихий"
  }
 };

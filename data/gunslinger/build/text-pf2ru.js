@@ -2,42 +2,37 @@
 (window.CLASS_TEXT = window.CLASS_TEXT || {})["pf2ru"] = {
  "root": {
   "name": "Ганслингер",
-  "html": "A master of firearms and crossbows who relies on daring deeds and quick reloads. The way is chosen at 1st level (cards above the tree); some feats need a specific way.<hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=20\">Slinger's Precision</a></h4><p>You have steady precision with guns and crossbows and can use weapons that incorporate them effectively. You deal an extra +2 precision damage with Strikes made using <a href=\"https://2e.aonprd.com/WeaponGroups.aspx?ID=17\">crossbows</a> that don't have the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=374\">repeating</a> trait, and deal an extra 1d4 precision damage on Strikes with <a href=\"https://2e.aonprd.com/WeaponGroups.aspx?ID=16\">firearms</a> that don't have the repeating trait.</p><p>If you have gunslinging legend, you instead deal +3 additional precision damage with Strikes using crossbows that aren't repeating, and you deal an additional 1d6 precision damage with non-repeating firearm Strikes.</p><p>If you are using a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=417\">combination</a> weapon whose ranged form is a firearm or crossbow, you use your proficiency with firearms and crossbows for attacks made with the melee portion of that weapon.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=20\">Stubborn</a></h4><p>You don't like being told what to do, and you don't give up. Your proficiency rank for Will saves increases to expert. When you fail, but don't critically fail, a Will save against an effect that would give you the <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=6\">controlled</a> condition, you can attempt a second save against the effect at the start of your next turn. On a successful second save, the controlled condition ends, though any other effects remain. As normal, failing this second save doesn't allow you to attempt a third save on the subsequent turn.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=20\">Gunslinger Weapon Mastery</a></h4><p>You fully understand the best way to utilize your unique weapons. Your proficiency rank increases to master with simple and martial firearms and crossbows. Your proficiency rank for advanced firearms and crossbows, simple weapons, martial weapons, and unarmed attacks increases to expert. You gain access to the <a href=\"https://2e.aonprd.com/Rules.aspx?ID=235\">critical specialization effects</a> for firearms and crossbows.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=20\">Advanced Deed</a></h4><p>You've learned a powerful new technique of your chosen way. You gain the advanced deed ability of the way you chose at 1st level.</p><p>Gunslinger ways can be found <a href=\"https://2e.aonprd.com/Ways.aspx\">here</a>.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=20\">Blast Dodger</a></h4><p>You've learned to move quickly to avoid explosions, dragon's breath, and worse. Your proficiency rank for Reflex saves increases to master. When you roll a success on a Reflex save, you get a critical success instead.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=20\">Gunslinging Legend</a></h4><p>You've learned unique techniques for wielding firearms and crossbows that give you unmatched skill in their use.  Your proficiency rank increases to legendary with simple and martial firearms and crossbows and to master with advanced firearms and crossbows. Your proficiency rank for simple weapons, martial weapons, and unarmed attacks increases to master.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=20\">Greater Deed</a></h4><p>You've mastered the pinnacle technique of your chosen way. You gain the greater deed ability of the way you chose at 1st level.</p><p>Gunslinger ways can be found <a href=\"https://2e.aonprd.com/Ways.aspx\">here</a>.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=20\">Lead Constitution</a></h4><p>Your body has become accustomed to physical hazards and resistant to ailments. Your proficiency rank for Fortitude saves increases to master. When you roll a success on a Fortitude save, you get a critical success instead.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=20\">Shootist's Edge</a></h4><p>You make shots others find impossible. Your proficiency rank for your gunslinger class DC increases to master. When using a ranged weapon in which you have master or greater proficiency, you ignore the penalty for attacking within the weapon's second and third range increments.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=20",
-  "note": "Описание есть только в оригинале Archives of Nethys."
+  "html": "<h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/gunslinger\">Меткость стрелка</a></h4>Вы обладаете непреклонной точностью во владении огнестрельным оружием и арбалетами и можете эффективно использовать оружие, в состав которого они входят. Вы наносите дополнительные +2 урона за точность Ударами, совершёнными <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/17\" href=\"https://pf2.ru/weapongroups/crossbow\">арбалетами</a> без дескриптора <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/374\" href=\"https://pf2.ru/traits/repeating\">многозарядное</a>, и наносите дополнительные 1d4 урона за точность Ударами, совершёнными <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/16\" href=\"https://pf2.ru/weapongroups/firearm\">огнестрельным оружием</a> без дескриптора многозарядное.\n<br>\nЕсли у вас есть классовая особенность легендарный стрелок, вместо этого вы наносите +3 дополнительного урона за точность Ударами, совершёнными арбалетами, не являющимися многозарядными, и вы наносите дополнительные 1d6 урона за точность Ударами не многозарядным огнестрельным оружием.\n<br>\nЕсли вы используете <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/417\" href=\"https://pf2.ru/traits/combination\">Комбинированное</a> оружие, чья дистанционная форма - огнестрельное оружие или арбалет, вы используете свой уровень умения с огнестрельным оружием и арбалетами для атак, совершённых частями этого оружия, предназначенными для ближнего боя.\n<a class=\"anchor\" id=\"черты-навыков\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/gunslinger\">Упрямство</a></h4>Вам не нравится, когда вам говорят, что нужно делать, и вы не сдаётесь. Ваш уровень умения в испытаниях Воли повышается до экспертного. Когда вы получаете провал, но не критический провал, в испытании Воли против эффекта, который бы подверг вас состоянию <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/64\" href=\"https://pf2.ru/conditions/controlled\">контроль</a>, вы можете бросить повторную проверку против этого эффекта в начале вашего следующего хода. При успешной второй проверке состояние контроль завершается, но любые другие эффекты остаются. Обычно провалившаяся вторая проверка не позволяет вам бросить третью проверку против испытания в следующем ходу.\n<a class=\"anchor\" id=\"черты-народа\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/gunslinger\">Стрелковое оружейное мастерство</a></h4>Вы полностью понимаете, как лучше всего использовать ваше уникальное оружие. Ваш уровень умения для простого и особого огнестрельного оружия и арбалетов повышается до мастерского. Ваш уровень умения для экзотического огнестрельного оружия и арбалетов, простого оружия, особого оружия и безоружных атак повышается до экспертного. Вы получаете доступ к критическим эффектам огнестрельного оружия и арбалетов.\n<a class=\"anchor\" id=\"мастер-внимания\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/gunslinger\">Продвинутый приём</a></h4>Вы узнали новую мощную технику вашего выбранного пути. Вы получаете способность продвинутого приёма пути, который вы выбрали на 1 уровне.\n<br>\nПути стрелка могут быть найдены здесь.\n<a class=\"anchor\" id=\"стрелок-эксперт\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/gunslinger\">Уклоняющийся от взрывов</a></h4>Вы научились быстро двигаться, чтобы избегать взрывов, дыхание дракона и чего похуже. Ваш уровень умения в испытаниях Реакции повышается до мастерского. Когда вы получаете успех в испытании Реакции, он считается для вас критическим успехом.\n<a class=\"anchor\" id=\"легендарный-стрелок\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/gunslinger\">Легендарный стрелок</a></h4>Вы обучились уникальным техникам владения огнестрельным оружием и арбалетами, которые даруют вам бесподобное мастерство в их использовании. Ваш уровень умения для простого и особого огнестрельного оружия и арбалетов повышается до легендарного, а для экзотического огнестрельного оружия и арбалетов до мастерского. Ваш уровень умения для простого оружия, особого оружия и безоружных атак повышается до мастерского.\n<a class=\"anchor\" id=\"эксперт-средней-брони\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/gunslinger\">Улучшенный приём</a></h4>Вы освоили высшую технику вашего пути. Вы получаете способность улучшенного приёма пути, выбранного вами на 1 уровне.\n<br>\n<a class=\"anchor\" id=\"улучшенное-привычное-оружие\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/gunslinger\">Свинцовое сложение</a></h4>По вашим венам течёт порох. Ваш уровень умения в испытаниях Стойкости повышается до мастерского. Когда вы получаете успех в испытании Стойкости, он считается для вас критическим успехом.\n<a class=\"anchor\" id=\"преимущество-стрелка\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/gunslinger\">Преимущество стрелка</a></h4>Вы совершаете выстрелы, которые другим кажутся невозможными. Ваш уровень умения в классовой СЛ стрелка повышается до мастерского. Когда вы используете дистанционное оружие, в котором вы мастер или лучше, вы игнорируете штраф за атаку в пределах второго и третьего шага дистанции оружия.\n<a class=\"anchor\" id=\"легендарное-внимание\">\n</a>",
+  "url": "https://2e.aonprd.com/Classes.aspx?ID=20"
  },
  "group-way": {
   "name": "Путь",
-  "html": "<p>All gunslingers have a particular way they follow, a combination of philosophy and combat style that defines both how they fight and the weapons they excel with. At 1st level, your way grants you an initial deed, a unique reload action called a slinger's reload, and proficiency with a particular skill. You also gain advanced and greater deeds at later levels, as well as access to way-specific feats.</p><p>Gunslinger ways can be found <a href=\"https://2e.aonprd.com/Ways.aspx\">here</a>.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=20"
+  "html": "У всех стрелков есть некий путь, которому они следуют, комбинация философии и боевого стиля, который определяет и то, как они сражаются, и то, каким оружием они превосходно владеют. На 1 уровне ваш путь даёт вам начальный приём, уникальное действие перезарядки под названием Перезарядка стрелка, и умения в определённых навыках. Вы также получаете продвинутый и улучшенный приёмы на более высоких уровнях, а также доступ к чертам, специфичным для каждого пути.\n<br>\nСледующие пути стрелка представлены в этой книге.\n<br>\n<b>Путь скитальца:</b> вы бродите по полю боя, чувствуя себя как дома как в гуще сражения так и вне её.\n<br>\n<b>Путь пистольеро:</b> вы осторожно держите дистанцию в 10 шагов дуэлянта с пистолем в руке.\n<br>\n<b>Путь снайпера:</b> вы практикуете методичный стиль стрельбы, нанося удары из отдалённого укрытия.\n<br>\n<b>Путь авангарда:</b> пы полагаетесь на жестокий боевой стиль который использует тяжёлое вооружение и взрывные атаки.\n<br>\n<a class=\"anchor\" id=\"черты-стрелка\">\n</a>",
+  "url": "https://pf2.ru/classes/gunslinger"
  },
  "way-way-of-the-drifter": {
-  "name": "Way of the Drifter",
-  "html": "<p>You're a wanderer traveling from land to land with your gun and a melee weapon as company. Maybe you learned to fight with blade and pistol as a Shackles pirate, mastered the hand cannon and katana in Minkai, or practiced with a hatchet and clan pistol in Dongun Hold. You win battles by relying on mobility and flexible use of your weapons.</p><p><b>Way Skill</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=1\">Acrobatics</a></p>",
-  "url": "https://2e.aonprd.com/Ways.aspx?ID=1",
-  "source": "Guns & Gears (Remastered)",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Путь скитальца",
+  "html": "Вы — странник, путешествующий из края в край с ружьём и холодным оружием за спиной. Возможно, вы научились сражаться клинком и пистолем, будучи пиратом Кандалов, овладели ручной пушкой и катаной в Минкае или тренировались с топориком и клановым пистолетом в Оплоте Донгуна. Вы побеждаете в битвах благодаря мобильности и гибкому использованию своего арсенала.  <br>\n<b>Перезарядка стрелка:</b> <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/906\" href=\"https://pf2.ru/actions/reloading strike\">Перезаряжающий удар</a>.<br>\n<b>Приём:</b> <i>начальный</i> <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/907\" href=\"https://pf2.ru/actions/into the fray\">Сразу в бой</a>; <i>Продвинутый</i> <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/908\" href=\"https://pf2.ru/actions/finish the job\">Закончить начатое</a>; <i>Улучшенный</i> <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/909\" href=\"https://pf2.ru/actions/drifter's wake\">Прогулка скитальца</a>.<br>\n<b>Навык Пути:</b> Акробатика.\n<h2 class=\"h2-header\">Перезарядка стрелка</h2>\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-906-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-906-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-906-level-ru\"></span>\n    </div>\n    <div id=\"action-906-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-906-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-906-text-ru\"> loading...</div>\n</div>\n</div>\n<h2 class=\"h2-header\">Начальный приём</h2>\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-907-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-907-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-907-level-ru\"></span>\n    </div>\n    <div id=\"action-907-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-907-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-907-text-ru\"> loading...</div>\n</div>\n</div>\n<h2 class=\"h2-header\">Продвинутый приём<span class=\"item-type\">9 уровень</span>\n</h2>\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-908-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-908-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-908-level-ru\"></span>\n    </div>\n    <div id=\"action-908-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-908-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-908-text-ru\"> loading...</div>\n</div>\n</div>\n<h2 class=\"h2-header\">Улучшенный приём<span class=\"item-type\">15 уровень</span>\n</h2>\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-909-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-909-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-909-level-ru\"></span>\n    </div>\n    <div id=\"action-909-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-909-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-909-text-ru\"> loading...</div>\n</div>\n</div>",
+  "url": "https://pf2.ruhttps://pf2.ru/gunslingerways/way%20of%20the%20drifter",
+  "source": "Guns & Gears (Remastered)"
  },
  "way-way-of-the-pistolero": {
-  "name": "Way of the Pistolero",
-  "html": "<p>Whether you're a professional duelist or a pistol-twirling entertainer, you have quick feet and quicker hands that never seem to let you down, and an equally sharp wit and tongue that jab your foes. You might leave a hand free or cultivate the ambidexterity for twin weapons. Either way, you stay close enough to your enemies to leverage your superior reflexes while leaving enough space to safely fire.</p><p><b>Way Skill</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=5\">Deception</a> or <a href=\"https://2e.aonprd.com/Skills.aspx?ID=7\">Intimidation</a></p>",
-  "url": "https://2e.aonprd.com/Ways.aspx?ID=2",
-  "source": "Guns & Gears (Remastered)",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Путь пистольеро",
+  "html": "Будучи профессиональным дуэлянтом или артистом, выделывающим пируэты с пистолем, ваши быстрые ноги и проворные руки вас никогда не подводят, а столь же острый ум и язык колют ваших врагов. Вы можете оставить одну руку свободной или развить свой навык владения парным оружием. В любом случае, вы держитесь достаточно близко к противникам, чтобы использовать ваше превосходство в скорости, но и достаточно далеко, чтобы безопасно вести огонь.<br>\n<b>Перезарядка стрелка:</b> <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/910\" href=\"https://pf2.ru/actions/raconteur's reload\">Перезарядка болтуна</a>.<br>\n<b>Приём:</b> <i>начальный</i> <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/911\" href=\"https://pf2.ru/actions/ten paces\">Десять шагов</a>; <i>Продвинутый</i> <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/912\" href=\"https://pf2.ru/actions/pistoler's retort\">Находчивый ответ</a>; <i>Улучшенный</i> <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/913\" href=\"https://pf2.ru/actions/grim swagger\">Мрачное бахвальство</a>.<br>\n<b>Навык пути:</b> выберите Обман или Запугивание.\n<h2 class=\"h2-header\">Перезарядка стрелка</h2>\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-910-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-910-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-910-level-ru\"></span>\n    </div>\n    <div id=\"action-910-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-910-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-910-text-ru\"> loading...</div>\n</div>\n</div>\n<h2 class=\"h2-header\">Начальный приём</h2>\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-911-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-911-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-911-level-ru\"></span>\n    </div>\n    <div id=\"action-911-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-911-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-911-text-ru\"> loading...</div>\n</div>\n</div>\n<h2 class=\"h2-header\">Продвинутый приём<span class=\"item-type\">9 уровень</span>\n</h2>\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-912-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-912-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-912-level-ru\"></span>\n    </div>\n    <div id=\"action-912-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-912-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-912-text-ru\"> loading...</div>\n</div>\n</div>\n<h2 class=\"h2-header\">Улучшенный приём<span class=\"item-type\">15 уровень</span>\n</h2>\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-913-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-913-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-913-level-ru\"></span>\n    </div>\n    <div id=\"action-913-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-913-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-913-text-ru\"> loading...</div>\n</div>\n</div>",
+  "url": "https://pf2.ruhttps://pf2.ru/gunslingerways/way%20of%20the%20pistolero",
+  "source": "Guns & Gears (Remastered)"
  },
  "way-way-of-the-sniper": {
-  "name": "Way of the Sniper",
-  "html": "<p>You practice a style of shooting that relies on unerring accuracy and perfect placement of your first shot. You keep hidden or at a distance, staying out of the fray and bringing unseen death to your foes.</p><p><b>Way Skill</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=15\">Stealth</a></p>",
-  "url": "https://2e.aonprd.com/Ways.aspx?ID=3",
-  "source": "Guns & Gears (Remastered)",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Путь снайпера",
+  "html": "Вы практикуете стиль стрельбы, основанный на безупречной точности и безукоризненном попадании первого выстрела. Вы держитесь в укрытии или на дистанции, оставаясь вне суматохи боя и неся вашим врагам незаметную смерть.<br>\n<b>Перезарядка стрелка:</b> <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/914\" href=\"https://pf2.ru/actions/covered reload\">Перезарядка в укрытии</a>.<br>\n<b>Приём:</b> <i>начальный</i> <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/915\" href=\"https://pf2.ru/actions/one shot, one kill\">Один выстрел, один труп</a>; <i>Продвинутый</i> <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/916\" href=\"https://pf2.ru/actions/vital shot\">Кровопускающий выстрел</a>; <i>Улучшенный</i> <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/917\" href=\"https://pf2.ru/actions/ghost shot\">Призрачный выстрел</a>.<br>\n<b>Навык Пути:</b> Скрытность.\n<h2 class=\"h2-header\">Перезарядка стрелка</h2>\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-914-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-914-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-914-level-ru\"></span>\n    </div>\n    <div id=\"action-914-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-914-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-914-text-ru\"> loading...</div>\n</div>\n</div>\n<h2 class=\"h2-header\">Начальный приём</h2>\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-915-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-915-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-915-level-ru\"></span>\n    </div>\n    <div id=\"action-915-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-915-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-915-text-ru\"> loading...</div>\n</div>\n</div>\n<h2 class=\"h2-header\">Продвинутый приём<span class=\"item-type\">9 уровень</span>\n</h2>\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-916-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-916-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-916-level-ru\"></span>\n    </div>\n    <div id=\"action-916-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-916-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-916-text-ru\"> loading...</div>\n</div>\n</div>\n<h2 class=\"h2-header\">Улучшенный приём<span class=\"item-type\">15 уровень</span>\n</h2>\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-917-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-917-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-917-level-ru\"></span>\n    </div>\n    <div id=\"action-917-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-917-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-917-text-ru\"> loading...</div>\n</div>\n</div>",
+  "url": "https://pf2.ruhttps://pf2.ru/gunslingerways/way%20of%20the%20sniper",
+  "source": "Guns & Gears (Remastered)"
  },
  "way-way-of-the-spellshot": {
-  "name": "Way of the Spellshot",
-  "html": "<p>Prerequisites: Must be a <a href=\"https://2e.aonprd.com/Classes.aspx?ID=20\">gunslinger</a>.</p><p>You've learned the intricacies of magic and technology, blending the two together with deadly results. You combine a knowledge of arcane theories with a strong connection to your chosen weapon that allows you to manifest unique effects, though your knowledge doesn't extend as far as actual spellcasting. You can imbue energy into your weapon and conjure bullets from thin air. As you progress, you eventually learn to phase bullets through walls or even to teleport yourself along the path of your bullets.</p><p>You must select <a href=\"https://2e.aonprd.com/Feats.aspx?ID=3267\">Spellshot Dedication</a> from the <a href=\"https://2e.aonprd.com/Archetypes.aspx?ID=122\">Spellshot</a> archetype as your 2nd-level class feat.</p><p><b>Way Skill</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=2\">Arcana</a></p>",
-  "url": "https://2e.aonprd.com/Ways.aspx?ID=5",
-  "source": "Guns & Gears (Remastered)",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Путь стрелка-заклинателя",
+  "html": "<b>Условие:</b> вы <a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/20\" href=\"https://pf2.ru/classes/gunslinger?tab=details\">стрелок</a>.<br>\nВы постигли тонкости магии и технологий, слив их воедино в смертоносный синтез. Вы сочетаете знание мистических теорий с глубокой связью с избранным оружием, что позволяет проявлять уникальные эффекты, хотя ваши познания не доходят до истинного колдовства. Вы можете наполнять оружие энергией и создавать пули из ничего. Со временем вы научитесь стрелять пулями сквозь стены или даже телепортироваться вдоль траектории своего выстрела.<br>\nВы должны выбрать <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/3267\" href=\"https://pf2.ru/feats/spellshot dedication\">Посвящение стрелка-заклинателя</a> из архетипа <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/122\" href=\"https://pf2.ru/archetypes/spellshot\">Стрелка-заклинателя</a> в качестве классовой черты 2 уровня.<br>\n<b>Перезарядка стрелка:</b> <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/922\" href=\"https://pf2.ru/actions/thoughtful reload\">Вдумчивая перезарядка</a>.<br>\n<b>Приём:</b> <i>начальный</i> <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/923\" href=\"https://pf2.ru/actions/energy shot\">Энергетический выстрел</a>; <i>Продвинутый</i> <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/924\" href=\"https://pf2.ru/actions/recall ammunition\">Вернуть боеприпас</a>; <i>Улучшенный</i> <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/925\" href=\"https://pf2.ru/actions/dispelling bullet\">Рассеивающая пуля</a>.<br>\n<b>Навык Пути:</b> Мистицизм.\n<h2 class=\"h2-header\">Перезарядка стрелка</h2>\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-922-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-922-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-922-level-ru\"></span>\n    </div>\n    <div id=\"action-922-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-922-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-922-text-ru\"> loading...</div>\n</div>\n</div>\n<h2 class=\"h2-header\">Начальный приём</h2>\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-923-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-923-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-923-level-ru\"></span>\n    </div>\n    <div id=\"action-923-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-923-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-923-text-ru\"> loading...</div>\n</div>\n</div>\n<h2 class=\"h2-header\">Продвинутый приём<span class=\"item-type\">9 уровень</span>\n</h2>\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-924-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-924-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-924-level-ru\"></span>\n    </div>\n    <div id=\"action-924-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-924-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-924-text-ru\"> loading...</div>\n</div>\n</div>\n<h2 class=\"h2-header\">Улучшенный приём<span class=\"item-type\">15 уровень</span>\n</h2>\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-925-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-925-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-925-level-ru\"></span>\n    </div>\n    <div id=\"action-925-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-925-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-925-text-ru\"> loading...</div>\n</div>\n</div>",
+  "url": "https://pf2.ruhttps://pf2.ru/gunslingerways/way%20of%20the%20spellshot",
+  "source": "Guns & Gears (Remastered)"
  },
  "way-way-of-the-triggerbrand": {
   "name": "Way of the Triggerbrand",
@@ -47,11 +42,10 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "way-way-of-the-vanguard": {
-  "name": "Way of the Vanguard",
-  "html": "<p>You practice a unique combat style originated by dwarven siege engineers, using heavy weapons with wide attack areas to blast holes through enemy lines, clear an opening for your allies, and defend the conquered territory.</p><p><b>Way Skill</b> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=3\">Athletics</a></p>",
-  "url": "https://2e.aonprd.com/Ways.aspx?ID=4",
-  "source": "Guns & Gears (Remastered)",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Путь авангарда",
+  "html": "Вы практикуете уникальный боевой стиль, берущий начало у дварфов-осадных инженеров, используя тяжёлое оружие с широкой зоной поражения, чтобы пробивать дыры в рядах врагов, расчищать путь союзникам и удерживать захваченную территорию.<br>\n<b>Перезарядка стрелка:</b> <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/918\" href=\"https://pf2.ru/actions/clear a path\">Расчистить путь</a>.<br>\n<b>Приём:</b> <i>начальный</i> <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/919\" href=\"https://pf2.ru/actions/living fortification\">Живая крепость</a>; <i>Продвинутый</i> <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/920\" href=\"https://pf2.ru/actions/spinning crush\">Крушащее вращение</a>; <i>Улучшенный</i> <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/921\" href=\"https://pf2.ru/actions/siegebreaker\">Напролом!</a>.<br>\n<b>Навык Пути:</b> Атлетика.\n<h2 class=\"h2-header\">Перезарядка стрелка</h2>\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-918-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-918-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-918-level-ru\"></span>\n    </div>\n    <div id=\"action-918-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-918-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-918-text-ru\"> loading...</div>\n</div>\n</div>\n<h2 class=\"h2-header\">Начальный приём</h2>\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-919-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-919-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-919-level-ru\"></span>\n    </div>\n    <div id=\"action-919-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-919-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-919-text-ru\"> loading...</div>\n</div>\n</div>\n<h2 class=\"h2-header\">Продвинутый приём<span class=\"item-type\">9 уровень</span>\n</h2>\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-920-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-920-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-920-level-ru\"></span>\n    </div>\n    <div id=\"action-920-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-920-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-920-text-ru\"> loading...</div>\n</div>\n</div>\n<h2 class=\"h2-header\">Улучшенный приём<span class=\"item-type\">15 уровень</span>\n</h2>\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-921-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-921-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-921-level-ru\"></span>\n    </div>\n    <div id=\"action-921-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-921-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-921-text-ru\"> loading...</div>\n</div>\n</div>",
+  "url": "https://pf2.ruhttps://pf2.ru/gunslingerways/way%20of%20the%20vanguard",
+  "source": "Guns & Gears (Remastered)"
  },
  "theme-shot": {
   "name": "Выстрелы",
@@ -70,95 +64,92 @@
   "html": "Diving for cover, juking and enduring; the Greenwatch feats."
  },
  "feat-3154": {
-  "name": "Blast Lock",
-  "html": "<p>Sometimes taking the shortest distance between two points involves removing an obstacle or two. You shoot your firearm at a lock within 10 feet. Make an attack roll against the DC required to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=70\">Pick the Lock</a>.</p><p><b>Critical Success</b> You open the lock, or you achieve two successes toward opening a complex lock.</p><p><b>Success</b> You open the lock, or you achieve one success toward opening a complex lock.</p><p><b>Failure</b> You fail to open the lock, and your shot makes it harder to open. Future attempts to Pick the Lock or Blast the Lock take a –2 circumstance penalty.</p><p><b>Critical Failure</b> You fail to open the lock, and your shot makes it much harder to open. Future attempts to Pick the Lock or Blast the Lock take a –4 circumstance penalty.</p>",
+  "name": "Прострел замка",
+  "html": "Иногда путь по самой короткой траектории между двумя точками включает в себя удаление пары препятствий. Вы стреляете\nсвоим огнестрельным оружием в замок в пределах 10 футов. Сделайте проверку атаки против СЛ <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2412\" href=\"https://pf2.ru/actions/pick a lock\">Взлома замка</a>.<br>\n<b>Критический успех:</b> вы открываете замок или получаете два успеха для его взлома, для открытия сложного замка.<br>\n<b>Успех:</b> вы открываете замок, или получаете один успех для его взлома, для открытия сложного замка.<br>\n<b>Провал:</b> у вас не получается открыть замок, и ваш выстрел делает это сложнее. Следующие попытки Взлома замка или Прострела замка\nполучают ситуативный штраф -2.<br>\n<b>Критический провал:</b> у вас не получается открыть замок, и ваш выстрел делает это гораздо сложнее. Следующие попытки Взлома замка или\nПрострела замка получают ситуативный штраф -4.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding a loaded firearm."
+   "Требования": "вы используете заряженное огнестрельное оружие"
   },
   "traits": [
    {
     "slug": "attack",
-    "name": "Attack"
+    "name": "Атака"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3154",
-  "source": "Guns & Gears (Remastered) pg. 111",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/blast%20lock",
+  "source": "Пушки и шестерни"
  },
  "feat-3155": {
-  "name": "Cover Fire",
-  "html": "<p>You lay down suppressive fire to protect allies by forcing foes to take cover from your wild attacks. Make a firearm or crossbow Strike; the target must decide before you roll your attack whether it will duck out of the way. If the target ducks, it gains a +2 circumstance bonus to AC against your attack, or a +4 circumstance bonus to AC if it has cover. It also takes a –2 circumstance penalty to ranged attack rolls until the end of its next turn. If the target chooses not to duck, you gain a +1 circumstance bonus to your attack roll for that Strike.</p>",
+  "name": "Прикрывающий огонь",
+  "html": "Вы открываете подавляющий огонь чтобы защитить союзников, заставляя противников прятаться в укрытие от ваших неистовых\nатак. Совершите Удар огнестрельным оружием или арбалетом; цель должна решить прежде чем вы бросите проверку атаки -\nпопытается ли она спрятаться от атаки. Если цель прячется в укрытие, она получает ситуативный бонус +2 к КБ против вашей\nатаки, либо ситуативный бонус +4 к КБ если у неё уже есть укрытие. Она также получает ситуативный штраф -2 к\nдистанционным проверкам атаки до конца своего следующего хода. Если цель не прячется в укрытие, вы получаете ситуативный\nбонус +1 к вашей проверке атаки для этого Удара.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding a loaded firearm or crossbow.",
-   "Frequency": "once per round"
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/121\" href=\"https://pf2.ru/archetypes/sniping duo\">Снайперская пара</a>",
+   "Частота": "1 в раунд",
+   "Требования": "вы используете заряженное огнестрельное оружие или арбалет"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3155",
-  "source": "Guns & Gears (Remastered) pg. 111",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/cover%20fire",
+  "source": "Пушки и шестерни"
  },
  "feat-3156": {
-  "name": "Crossbow Crack Shot",
-  "html": "<p>You’re exceptionally skilled with the <a href=\"https://2e.aonprd.com/WeaponGroups.aspx?ID=17\">crossbow</a>. The first time each round that you Interact to reload a crossbow you are wielding, including Interact actions as part of your slinger’s reload and similar effects, you increase the range increment for your next Strike with that weapon by 10 feet and deal 1 additional precision damage per weapon damage die with that Strike. If your crossbow has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=544\">backstabber</a> trait and you are attacking an <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> target, instead of the normal benefits of this feat backstabber deals 2 additional precision damage per weapon damage die in place of its normal effects.</p>",
+  "name": "Арбалетный стрелок",
+  "html": "Вы особенно хороши с <a class=\"item-link quicklink item-link--weapongroup\" data-key=\"weapongroup/17\" href=\"https://pf2.ru/weapongroups/crossbow\">арбалетами</a>. Каждый раунд, когда вы впервые Взаимодействуете, чтобы перезарядить\nиспользуемый арбалет (включая Взаимодействия как часть вашей перезарядки стрелка и схожих эффектов), вы увеличиваете шаг\nдистанции для вашего следующего Удара этим оружием на 10 футов и наносите 1 дополнительный урон за точность за кость\nурона этим Ударом. Если ваш арбалет обладает дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/544\" href=\"https://pf2.ru/traits/backstabber\">подлое</a> и вы атакуете <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнутое врасплох</a> существо, вместо обычных эффектов этой черты, дескриптор подлое наносит 2 дополнительных урона за точность за\nкость урона вместо своего обычного эффекта.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3156",
-  "source": "Guns & Gears (Remastered) pg. 111",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/crossbow%20crack%20shot",
+  "source": "Пушки и шестерни"
  },
  "feat-3294": {
-  "name": "Dual-Weapon Reload (Gunslinger)",
-  "html": "<p>You carry your ammunition in a way that allows you to reload while holding two weapons. While you’re wielding two one-handed weapons, each in a different hand, you don’t need a free hand to reload a one-handed ranged weapon you’re wielding.</p>",
+  "name": "Парная перезарядка (стрелок)",
+  "html": "Вы носите боеприпасы так, что можете перезаряжать оружие, не освобождая руки. Пока вы держите два одноручных оружия в\nразных руках, вам не нужна свободная рука для перезарядки дистанционного одноручного оружия которое вы используете.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You are wielding two one-handed weapons, each in a different hand, one of which is a ranged weapon."
+   "Требования": "вы используете два одноручных оружия, в разных руках, хотя бы одно из них дистанционное оружие"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3294",
-  "source": "Guns & Gears (Remastered) pg. 111",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/dual-weapon%20reload%20(gunslinger)",
+  "source": "Пушки и шестерни"
  },
  "feat-3157": {
-  "name": "Hit the Dirt!",
-  "html": "<p>You fling yourself out of harm's way. You <a href=\"https://2e.aonprd.com/Actions.aspx?ID=81\">Leap</a>. Your movement gives you a +2 circumstance bonus to AC against the triggering attack. Regardless of whether or not the triggering attack hits, you land <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=31\">prone</a> after completing your Leap.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=3179\">Leap and Fire</a></p>",
+  "name": "Лицом в землю!",
+  "html": "Вы уклоняетесь от опасности. Вы совершаете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2298\" href=\"https://pf2.ru/actions/leap\">Прыжок</a>. Ваше движение даёт вам ситуативный бонус +2 к КБ против\nспровоцировавшей атаки. Независимо от успешности этой атаки, вы падаете <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/88\" href=\"https://pf2.ru/conditions/prone\">распластанным</a> после завершения\nПрыжка.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "A creature you can see attempts a ranged Strike against you."
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/123\" href=\"https://pf2.ru/archetypes/unexpected sharpshooter\">Непредсказуемый стрелок</a>",
+   "Условие": "существо, которое вы можете видеть, совершает по вам дистанционный Удар"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3157",
-  "source": "Guns & Gears (Remastered) pg. 111",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/hit%20the%20dirt!",
+  "source": "Пушки и шестерни"
  },
  "feat-3158": {
-  "name": "Munitions Crafter",
-  "html": "<p>Bullets and bombs can be scarce in some parts, so you’ve learned to make your own. You become trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=37\">Crafting</a> and gain the advanced alchemy benefits. You can use the <a href=\"https://2e.aonprd.com/Rules.aspx?ID=3282\">advanced alchemy benefits</a> to create a number of daily consumables equal to 4 + half your level (rounded up); these consumables must be bombs or alchemical ammunition.</p><p>You gain a <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2724\">formula book</a> that includes the formula for black powder and four 1st-level types of common or uncommon alchemical ammunition or bombs of your choice.</p><p>When crafting alchemical ammunition, including black powder in doses or rounds, using advanced alchemy, you create the ammunition in batches of 4 (meaning that if you were 4th level and used all of your advanced alchemy consumables to create alchemical ammunition, you could create a maximum of 24 rounds). You cannot use advanced alchemy to Craft horns or kegs of black powder.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=3172\">Munitions Machinist</a></p>",
+  "name": "Создатель боеприпасов",
+  "html": "Пули и бомбы могут быть редкостью в некоторых краях, поэтому вы научились создавать собственные. Вы изучаете\nРемесло и получаете преимущества продвинутой алхимии. Вы можете использовать преимущества\nпродвинутой алхимии чтобы создавать каждый день одноразовые предметы количеством равное 4 + половина вашего уровня\n(округлённого вверх); эти одноразовые предметы должны быть бомбами или алхимическими боеприпасами.<br>\nВы получаете <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2724\" href=\"https://pf2.ru/equipment/formula book (blank)\">книгу формул</a> которая включает в себя формулу для чёрного пороха и 4 типов обычных или\nнеобычных алхимических боеприпасов или бомб 1 уровня по вашему выбору.<br>\nПри создании алхимических боеприпасов, включая чёрный порох в порциях или патронах, используя продвинутую алхимию, вы\nсоздаёте эти боеприпасы партиями по 4 штуки (означая что если вы 4 уровня и используете все ваши одноразовые предметы\nпродвинутой алхимии для создания алхимических боеприпасов, вы можете создать максимум 24 патрона). Вы не можете\nиспользовать продвинутую алхимию чтобы Создать рога или бочки чёрного пороха.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3158",
-  "source": "Guns & Gears (Remastered) pg. 111",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/munitions%20crafter",
+  "source": "Пушки и шестерни"
  },
  "feat-3159": {
-  "name": "Sword and Pistol",
-  "html": "<p>You're comfortable wielding a firearm or crossbow in one hand and a melee weapon in the other, combining melee attacks with shots from the firearm. When you make a successful ranged Strike against an enemy within your reach with your one-handed firearm or one-handed crossbow, that enemy is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> against your next melee attack with a one-handed melee weapon.</p><p>When you make a successful melee Strike against an enemy with your one-handed melee weapon, the next ranged Strike you make against that enemy with a one-handed firearm or one-handed crossbow doesn't trigger reactions that would trigger on a ranged attack but not a melee attack, such as <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2256\">Reactive Strike</a>. Either of these benefits is lost if not used by the end of your next turn.</p>",
+  "name": "Меч и пистоль",
+  "html": "Вам комфортно пользоваться огнестрельным оружием или арбалетом в одной руке и оружием ближнего боя в другой, комбинируя\nатаки в ближнем бою с выстрелами из огнестрельного оружия. Когда вы совершаете успешный дистанционный Удар по врагу в\nвашей досягаемости, своим одноручным огнестрельным оружием или одноручным арбалетом, этот противник\n<a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнут врасплох</a> против вашей следующей атаки в ближнем бою с использованием одноручного оружия в\nближнем бою.<br>\nКогда вы совершаете успешный Удар в ближнем бою против врага своим одноручным оружием ближнего боя, то ваш следующий\nдистанционный Удар по противнику одноручным огнестрельным оружием или одноручным арбалетом не провоцирует ответные\nдействия, которые бы сработали на дистанционную атаку, но не на атаку в ближнем бою, как например\n<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2256\" href=\"https://pf2.ru/actions/reactive strike\">Внеочередная атака</a>. Любое из этих преимуществ пропадает, если не использовано до конца вашего следующего\nхода.",
   "prereqText": "",
   "prereqHtml": "",
-  "fields": {},
+  "fields": {
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/120\" href=\"https://pf2.ru/archetypes/pistol phenom\">Пистольный феномен</a>"
+  },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3159",
-  "source": "Guns & Gears (Remastered) pg. 111",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/sword%20and%20pistol",
+  "source": "Пушки и шестерни"
  },
  "feat-9021": {
   "name": "Bullet and a Broadside",
@@ -175,47 +166,45 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-3160": {
-  "name": "Defensive Armaments",
-  "html": "<p>You use bulky firearms or crossbows to shield your body. Any two-handed firearms and two-handed crossbows you wield gain the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=667\">parry</a> trait. If an appropriate weapon already has the parry trait, increase the circumstance bonus to AC it grants when used to parry from +1 to +2. While parrying with your weapon, you are immune to splash damage.</p>",
+  "name": "Защитное вооружение",
+  "html": "Вы используете громоздкое огнестрельное оружие или арбалеты, чтобы защитить своё тело. Любое двуручное огнестрельное\nоружие или арбалет, которое вы используете, получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/667\" href=\"https://pf2.ru/traits/parry\">парирующее</a>. Если подходящее оружие уже\nобладает дескриптором парирующее, увеличьте ситуативный бонус к КБ, который он даёт при парировании, с +1 до +2. Когда\nвы парируете оружием, вы также невосприимчивы к урону брызгами.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3160",
-  "source": "Guns & Gears (Remastered) pg. 111",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/defensive%20armaments",
+  "source": "Пушки и шестерни"
  },
  "feat-3161": {
-  "name": "Fake Out",
-  "html": "<p>With a skilled flourish of your weapon, you force an enemy to acknowledge you as a threat. Make an attack roll to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=75\">Aid</a> the triggering attack. If you dealt damage to that enemy with the same weapon since the start of your last turn, you gain a +1 circumstance bonus to this roll.</p>",
+  "name": "Обманка",
+  "html": "Умелым взмахом оружия вы заставляете врага увидеть в вас угрозу. Совершите проверку атаки, чтобы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2292\" href=\"https://pf2.ru/actions/aid\">Помочь</a>\nспровоцировавшей атаке. Если вы наносили урон этому врагу тем же оружием с начала вашего последнего хода, вы получаете\nситуативный бонус +1 к этой проверке.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding a loaded firearm or crossbow.",
-   "Trigger": "An ally is about to use an action that requires an attack roll, targeting a creature within your weapon's first range increment."
+   "Условие": "союзник собирается совершить действие, требующее проверки атаки, выбрав целью существо в пределах первого",
+   "Требования": "вы используете заряженное огнестрельное оружие или арбалет"
   },
   "traits": [
    {
     "slug": "visual",
-    "name": "Visual"
+    "name": "Зрение"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3161",
-  "source": "Guns & Gears (Remastered) pg. 112",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/fake%20out",
+  "source": "Пушки и шестерни"
  },
  "feat-3162": {
-  "name": "Pistol Twirl",
-  "html": "<p>Your quick gestures and flair for performance distract your opponent, leaving it vulnerable to your follow-up attacks. You <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2390\">Feint</a> against an opponent within the required weapon’s first range increment, rather than an opponent within melee reach. If you succeed, the foe is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> against your melee and ranged attacks, rather than only your melee attacks. On a critical failure, you’re off-guard against the target’s melee and ranged attacks, rather than only its melee attacks.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=3202\">Showstopper</a></p>",
-  "prereqText": "Trained in Deception",
-  "prereqHtml": "Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=5\">Deception</a>",
+  "name": "Вращение пистоля",
+  "html": "Ваши быстрые жесты и склонность к выступлениям отвлекают противника, делая его уязвимым для последующих атак. Вы\nсовершаете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2390\" href=\"https://pf2.ru/actions/feint\">Финт</a> против противника в пределах первого шага дистанции требуемого оружия, а не\nпротив противника в вашей зоне досягаемости. Если вы преуспеваете противник <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнут врасплох</a> против\nваших атак в ближнем бою и дистанционных атак, а не только против атак в ближнем бою. При критическом провале вы\nзастигнуты врасплох против атак в ближнем бою и дистанционных атак, а не только атак в ближнем бою.",
+  "prereqText": "Изученный Обман",
+  "prereqHtml": "Изученный Обман",
   "fields": {
-   "Requirements": "You're wielding a loaded one-handed ranged weapon."
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/117\" href=\"https://pf2.ru/archetypes/bullet dancer\">Пулевой танцор</a>",
+   "Требования": "вы используете заряженное одноручное огнестрельное дистанционное оружие"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3162",
-  "source": "Guns & Gears (Remastered) pg. 112",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/pistol%20twirl",
+  "source": "Пушки и шестерни"
  },
  "feat-4869": {
   "name": "Быстрое выхватывание",
@@ -229,67 +218,69 @@
    {
     "slug": "rogue",
     "name": "Плут"
+   },
+   {
+    "slug": "ranger",
+    "name": "Следопыт"
    }
   ],
   "url": "https://pf2.ru/feats/quick%20draw",
   "source": "Основная книга игрока"
  },
  "feat-3163": {
-  "name": "Risky Reload",
-  "html": "<p>You've practiced a technique for rapidly reloading your firearm, but attempting to use this technique is a dangerous gamble with your firearm's functionality. Interact to reload a firearm, then make a Strike with that firearm. If the Strike fails, the firearm <a href=\"https://2e.aonprd.com/Rules.aspx?ID=1649\">misfires</a>.</p>",
+  "name": "Рискованная перезарядка",
+  "html": "Вы практиковали технику быстрой перезарядки своего огнестрельного оружия, но её применение опасно для его\nфункциональности. Взаимодействуйте для перезарядки огнестрельного оружия, а затем совершите из него Удар. Если Удар не\nуспешен, оружие даёт осечку.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding a firearm."
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/123\" href=\"https://pf2.ru/archetypes/unexpected sharpshooter\">Непредсказуемый стрелок</a>",
+   "Требования": "вы используете огнестрельное оружие"
   },
   "traits": [
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3163",
-  "source": "Guns & Gears (Remastered) pg. 112",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/risky%20reload",
+  "source": "Пушки и шестерни"
  },
  "feat-3164": {
-  "name": "Warning Shot",
-  "html": "<p>Who needs words when the roar of a gun is so much more succinct? You attempt to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=53\">Demoralize</a> a foe by firing your weapon into the air, using the firearm's maximum range rather than the usual range of 30 feet. This check doesn't take the –4 circumstance penalty if the target doesn't share a language with you.</p>",
-  "prereqText": "Trained in Intimidation",
-  "prereqHtml": "Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=7\">Intimidation</a>",
+  "name": "Предупредительный выстрел",
+  "html": "Кому нужны слова, когда рёв пушки настолько более ёмок? Вы проводите проверку <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2395\" href=\"https://pf2.ru/actions/demoralize\">Деморализации</a> против врага,\nвыстрелив своим оружием в воздух, используя максимальную дистанцию огнестрельного оружия вместо обычной дистанции в 30\nфутов. Эта проверка не получает ситуативный штраф -4 если цель не разделяет с вами язык.",
+  "prereqText": "Изученное Запугивание",
+  "prereqHtml": "Изученное Запугивание",
   "fields": {
-   "Requirements": "You're wielding a loaded firearm."
+   "Требования": "вы используете заряженное огнестрельное оружие"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3164",
-  "source": "Guns & Gears (Remastered) pg. 112",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/warning%20shot",
+  "source": "Пушки и шестерни"
  },
  "feat-3165": {
-  "name": "Alchemical Shot",
-  "html": "<p>You've practiced a technique for mixing alchemical bombs with your loaded shot. You Interact to retrieve the bomb (if it's not already in your hand) and pour its contents onto your ammunition, consuming the bomb, then resume your grip on the required weapon. Next, Strike with your firearm. The Strike deals damage of the same type as the bomb (for instance, fire damage for <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=75\">alchemist's fire</a>), and it deals an additional 1d6 <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent damage</a> of the same type as the bomb. If the Strike is a failure, you take 1d6 damage of the same type as the bomb you used, and the firearm <a href=\"https://2e.aonprd.com/Rules.aspx?ID=1649\">misfires</a>.</p><p>The persistent damage increases to 2d6 if the bomb is 11th level or higher, or 3d6 if it's 17th level or higher.</p>",
+  "name": "Алхимический выстрел",
+  "html": "Вы освоили технику смешивания алхимических бомб с заряженным снарядом. Вы Взаимодействуете, чтобы достать бомбу (если\nона ещё не у вас в руке), и выливаете её содержимое на боеприпас, расходуя бомбу, после чего снова хватаете нужное\nоружие. Затем наносите <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> огнестрельным оружием или арбалетом. Удар наносит урон того же типа, что и\nбомба (например, урон от огня для <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/3287\" href=\"https://pf2.ru/equipment/alchemist's fire\">алхимического огня</a>), а также наносит дополнительные 1d6\n<a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительного урона</a> того же типа, что и бомба. Если Удар промахивается, вы получаете 1d6 урона того\nже типа, что и использованная вами бомба, и огнестрельное оружие даёт осечку.<br>\nПродолжительный урон увеличивается до 2d6, если бомба 11 уровня или выше, или до 3d6, если она 17 уровня или выше.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You have an alchemical <a href=\"https://2e.aonprd.com/Equipment.aspx?Category=6&amp;amp;Subcategory=7\">bomb</a> worn or in one hand, and are wielding a firearm or crossbow."
+   "Требования": "вы держите в одной из ваших рук, или на вас надета алхимическая бомба, а другой рукой вы используете"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3165",
-  "source": "Guns & Gears (Remastered) pg. 112",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/alchemical%20shot",
+  "source": "Пушки и шестерни"
  },
  "feat-3166": {
-  "name": "Black Powder Boost",
-  "html": "<p>You fire your weapon as you jump, using the kickback to go farther. You <a href=\"https://2e.aonprd.com/Actions.aspx?ID=81\">Leap</a> and discharge your firearm to add a +10-foot status bonus to the distance traveled. If you spend 2 actions for Black Powder Boost, you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=36\">High Jump</a> or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=37\">Long Jump</a> instead.</p><p><b>Special</b> An ability that allows you to High Jump or Long Jump as a single action (like the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=825\">Quick Jump</a> skill feat) lets you use Black Powder Boost as a single action for those jumps as well.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=3237\">Black Powder Blaze</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=3211\">Reach for the Stars</a></p>",
+  "name": "Пороховой импульс",
+  "html": "Вы стреляете из своего оружия одновременно с прыжком, используя отдачу, чтобы прыгнуть дальше. Вы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2298\" href=\"https://pf2.ru/actions/leap\">Прыгаете</a>\nи разряжаете ваше огнестрельное оружие, чтобы добавить бонус состояния +10 футов к преодолённой дистанции. Если вы\nтратите 2 действия на Пороховой импульс, вы можете вместо этого <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2377\" href=\"https://pf2.ru/actions/high jump\">Прыгнуть в высоту</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2378\" href=\"https://pf2.ru/actions/long jump\">Прыгнуть в длину</a>.<br>\n<b>Примечание:</b> способность, позволяющая вам совершать Прыжок в высоту или Прыжок в длину одним действием (как черта\nнавыка <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5196\" href=\"https://pf2.ru/feats/quick jump\">Быстрый прыжок</a>), позволяет вам использовать Пороховой импульс одним действием и для этих прыжков.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding a loaded firearm."
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/117\" href=\"https://pf2.ru/archetypes/bullet dancer\">Пулевой танцор</a>",
+   "Требования": "вы используете заряженное огнестрельное оружие"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3166",
-  "source": "Guns & Gears (Remastered) pg. 112",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/black%20powder%20boost",
+  "source": "Пушки и шестерни"
  },
  "feat-4053": {
   "name": "Greenwatch Initiate",
@@ -316,17 +307,16 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-3167": {
-  "name": "Instant Backup",
-  "html": "<p>Even as your firearm <a href=\"https://2e.aonprd.com/Rules.aspx?ID=1649\">misfires</a>, you quickly draw a backup. Release the misfired weapon and Interact to draw a different weapon that requires the same number of hands or fewer.</p>",
+  "name": "Моментальная замена",
+  "html": "Даже когда ваше огнестрельное оружие даёт осечку, вы быстро выхватываете запасное. Отпустите давшее осечку оружие и\nВзаимодействуйте чтобы достать другое оружие, требующее то же количество рук или менее.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "Your attack with a firearm misfires."
+   "Условие": "ваша атака огнестрельным оружием даёт осечку"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3167",
-  "source": "Guns & Gears (Remastered) pg. 112",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/instant%20backup",
+  "source": "Пушки и шестерни"
  },
  "feat-4127": {
   "name": "Ostentatious Reload",
@@ -348,17 +338,16 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-3168": {
-  "name": "Paired Shots",
-  "html": "<p>Your shots hit simultaneously. Make two Strikes, one with each of your two ranged weapons, each using your current multiple attack penalty. Both Strikes must have the same target.</p><p>If both attacks hit, combine their damage and then add any applicable effects from both weapons. You add any precision damage, only once, to the attack of your choice. Combine the damage from both Strikes and apply resistances and weaknesses only once. This counts as two attacks when calculating your multiple attack penalty.</p>",
+  "name": "Сдвоенный выстрел",
+  "html": "Ваши выстрелы попадают в цель одновременно. Совершите два Удара, по одному на каждое ваше огнестрельное оружие (из двух\nтребуемых), используя ваш текущий штраф за последовательные атаки. Оба Удара должны иметь одну цель. <br>\nЕсли обе атаки попадают, объедините их урон, и затем примените надлежащие эффекты от обоих оружий. Вы прибавляете любой\nурон за точность лишь один раз, к атаке по вашему выбору. Сложите урон от обоих Ударов и подсчитайте устойчивости и\nуязвимости только один раз. Это считается как две атаки при подсчёте вашего штрафа за последовательные атаки.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding two weapons, each of which can be either a loaded one-handed firearm or loaded one-handed crossbow."
+   "Требования": "вы используете два оружия, каждое из которых может быть либо заряженным одноручным огнестрельным"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3168",
-  "source": "Guns & Gears (Remastered) pg. 112",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/paired%20shots",
+  "source": "Пушки и шестерни"
  },
  "feat-4875": {
   "name": "Перезарядка на ходу",
@@ -368,38 +357,41 @@
   "fields": {
    "Архетипы": "<i>Alkenstar Agent</i>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/238\" href=\"https://pf2.ru/archetypes/archer\">Лучник</a>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/325\" href=\"https://pf2.ru/archetypes/crossbow infiltrator\">дроу-стрелок</a>,  <i>Game Hunter</i>"
   },
-  "traits": [],
+  "traits": [
+   {
+    "slug": "ranger",
+    "name": "Следопыт"
+   }
+  ],
   "url": "https://pf2.ru/feats/running%20reload",
   "source": "Основная книга игрока"
  },
  "feat-3169": {
-  "name": "Advanced Shooter",
-  "html": "<p>You’ve dedicated your training to mastering even the most complex and weird firearms and crossbows from across the world. You gain proficiency with all advanced firearms as if they were martial firearms and with all advanced crossbows as if they were martial crossbows.</p>",
+  "name": "Экзотический стрелок",
+  "html": "Вы посвятили свои тренировки освоению даже самых сложных и странных арбалетов и огнестрельного оружия со всего мира. Ваш\nуровень умения для всего экзотического огнестрельного оружия равен уровню умения для особого огнестрельного оружия, а\nуровень умения всех экзотических арбалетов равен уровню умения особых арбалетов.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3169",
-  "source": "Guns & Gears (Remastered) pg. 113",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/advanced%20shooter",
+  "source": "Пушки и шестерни"
  },
  "feat-3170": {
-  "name": "Cauterize",
-  "html": "<p>You use the smoking barrel of your firearm to sear shut a bleeding wound. Make a Strike with your firearm. You then press the heated barrel to the wounds of you or an ally within reach that is taking persistent bleed damage, giving an immediate flat check to end the bleed with the lower DC for <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">particularly effective assistance</a>.</p>",
+  "name": "Прижечь рану",
+  "html": "Вы используете дымящееся дуло вашего огнестрельного оружия, чтобы прижечь кровоточащее ранение. Совершите Удар вашим\nогнестрельным оружием. Затем вы прислоняете нагретое дуло к ранам находящегося рядом союзника или себя, получающего\nпродолжительный урон кровотечения, мгновенно давая ему чистую проверку, чтобы завершить кровотечение с пониженной СЛ за\n<a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">крайне эффективную помощь</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You're wielding a loaded firearm and you or an adjacent ally are taking <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent bleed damage</a>."
+   "Условие": "вы используете заряженное огнестрельное оружие, и вы или находящийся рядом союзник получаете"
   },
   "traits": [
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3170",
-  "source": "Guns & Gears (Remastered) pg. 113",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/cauterize",
+  "source": "Пушки и шестерни"
  },
  "feat-4054": {
   "name": "Defy Fey",
@@ -426,22 +418,21 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-3171": {
-  "name": "Drifter's Juke",
-  "html": "<p>You move in and out of range to complement your attacks. You Step, make a Strike, Step, and make another Strike. One Strike must be a ranged Strike using your firearm or crossbow, and the other must be a melee Strike using your melee weapon or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=199\">unarmed</a> attack. You can choose not to take one or both Steps.</p>",
-  "prereqText": "way of the drifter",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Ways.aspx?ID=1\">way of the drifter</a>",
+  "name": "Танец скитальца",
+  "html": "Вы входите в досягаемость врага и покидаете её, чтобы дополнить ваши атаки. Вы Шагаете, совершаете Удар, Шагаете, и\nсовершаете ещё один Удар. Один Удар должен быть дистанционным Ударом вашим огнестрельным оружием или арбалетом, а другой\n- Ударом оружием ближнего боя, либо <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">безоружной</a> атакой. Вы можете решить не совершать один или оба Шага.",
+  "prereqText": "путь скитальца",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--gunslingerway\" data-key=\"gunslingerway/1\" href=\"https://pf2.ru/gunslingerways/way of the drifter\">путь скитальца</a>",
   "fields": {
-   "Requirements": "You're wielding a firearm or crossbow in one hand, and your other hand is either wielding a melee weapon or is empty."
+   "Требования": "вы используете огнестрельное оружие или арбалет в одной руке, а ваша другая рука либо использует"
   },
   "traits": [
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3171",
-  "source": "Guns & Gears (Remastered) pg. 113",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/drifter's%20juke",
+  "source": "Пушки и шестерни"
  },
  "feat-4055": {
   "name": "Fey Tracker",
@@ -487,15 +478,14 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-3172": {
-  "name": "Munitions Machinist",
-  "html": "<p>You're adept at crafting ammunition. You gain the <a href=\"https://2e.aonprd.com/Rules.aspx?ID=3282\">Quick Alchemy benefits</a>, creating up to 4 versatile vials during your daily preparations. You can use Quick Alchemy only to create bombs or alchemical ammunition. Using Quick Alchemy to create alchemical ammunition also counts as 1 action toward activating that ammunition.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=3185\">Precious Munitions</a></p>",
-  "prereqText": "Munitions Crafter; Expert in Crafting",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=3158\">Munitions Crafter</a>; Expert in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=4\">Crafting</a>",
+  "name": "Производитель боеприпасов",
+  "html": "Вы знаток в создании боеприпасов. Вы получаете преимущества <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2801\" href=\"https://pf2.ru/actions/quick alchemy\">быстрой алхимии</a> и 4 универсальных пробирки,\nно можете использовать действие <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2801\" href=\"https://pf2.ru/actions/quick alchemy\">Быстрая алхимия</a> только для создания бомб или алхимических боеприпасов.",
+  "prereqText": "Создатель боеприпасов; Экспертное Ремесло",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/3158\" href=\"https://pf2.ru/feats/munitions crafter\">Создатель боеприпасов</a>; Экспертное Ремесло",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3172",
-  "source": "Guns & Gears (Remastered) pg. 113",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/munitions%20machinist",
+  "source": "Пушки и шестерни"
  },
  "feat-4128": {
   "name": "Nightwave Springing Reload",
@@ -516,58 +506,55 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-3173": {
-  "name": "Phalanx Breaker",
-  "html": "<p>You know that to take out an enemy formation, you must punch a hole through its center. Make a ranged Strike with the required weapon against a target within the weapon's first range increment. The target is <a href=\"https://2e.aonprd.com/Rules.aspx?ID=451\">pushed</a> directly back 10 feet (20 feet on a critical hit), and if this pushes the target into an obstacle, the target takes bludgeoning damage equal to half your level.</p>",
-  "prereqText": "way of the vanguard",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Ways.aspx?ID=4\">way of the vanguard</a>",
+  "name": "Разрушитель фаланг",
+  "html": "Вы знаете, что для уничтожения вражеского строя необходимо пробить дыру через его центр. Совершите дистанционный Удар\nтребуемым оружием против цели в пределах первого шага дистанции оружия. Цель отталкиваться прочь на 10 футов (20 футов\nпри критическом попадании), и если цель врезается в препятствие, то она получает дробящий урон, равный половине вашего\nуровня.",
+  "prereqText": "путь авангарда",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--gunslingerway\" data-key=\"gunslingerway/4\" href=\"https://pf2.ru/gunslingerways/way of the vanguard\">путь авангарда</a>",
   "fields": {
-   "Requirements": "You're wielding a two-handed firearm or a two-handed crossbow."
+   "Требования": "вы используете двуручное огнестрельное оружие или двуручный арбалет"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3173",
-  "source": "Guns & Gears (Remastered) pg. 113",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/phalanx%20breaker",
+  "source": "Пушки и шестерни"
  },
  "feat-3174": {
-  "name": "Pistolero's Challenge",
-  "html": "<p>With a stern call, carefully chosen barb, or some other challenging declaration, you demand your foe's attention in a duel. Choose an opponent within 30 feet who you can perceive and can hear you, and make your choice of a <a href=\"https://2e.aonprd.com/Skills.aspx?ID=5\">Deception</a> or <a href=\"https://2e.aonprd.com/Skills.aspx?ID=7\">Intimidation</a> check against the target's Will DC. No matter the result of the check, the foe is temporarily immune to your Pistolero's Challenge until noon the next day.</p><p><b>Success</b> Both you and the opponent gain a +2 status bonus to damage rolls with Strikes made against each other. If you're a master in the skill you used for the check, the status bonus to damage rolls increases to +3, and if you're legendary, it increases to +4. You can have only one challenge in effect at a time; challenging a new opponent ends this effect on any current target. Otherwise, the effect lasts until one of you is defeated, flees, or the encounter ends.</p><p><b>Critical Failure</b> You become <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=19\">frightened 1</a> and can't use this ability again for 1 minute.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=3198\">Come at Me!</a></p>",
-  "prereqText": "way of the pistolero",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Ways.aspx?ID=2\">way of the pistolero</a>",
+  "name": "Вызов пистольеро",
+  "html": "Строгим окликом, аккуратно выбранной колкостью или иным вызывающим заявлением, вы требуете внимания вашего врага в\nдуэли. Выберите противника в пределах 30 футов, которого вы наблюдаете, и кто может вас слышать, и совершите проверку\nОбмана или Запугивания на ваш выбор против СЛ Воли противника. Вне зависимости от результата\nпроверки, противник временно невосприимчив к вашему Вызову пистольеро до полудня следующего дня.<br>\n<b>Успех:</b> вы и выбранный противник получают бонус состояния +2 к броскам урона Ударов против друг друга. Если вы мастер в навыке\nкоторый вы использовали для этой проверки, бонус состояния к броскам урона увеличивается до +3, и если ваше умение в\nэтом навыке легендарно, он увеличивается до +4. <br>\nУ вас может быть лишь один активный вызов; вызов нового противника завершает этот эффект на любой другой текущей цели. В\nином случае, эффект длится пока один из вас не будет повержен, обращён в бегство, либо сцена не закончится.<br>\n<b>Критический провал:</b> вы получаете состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/76\" href=\"https://pf2.ru/conditions/frightened\">испуг 1</a> и не можете использовать эту способность 1 минуту.",
+  "prereqText": "путь пистольеро",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--gunslingerway\" data-key=\"gunslingerway/2\" href=\"https://pf2.ru/gunslingerways/way of the pistolero\">путь пистольеро</a>",
   "fields": {},
   "traits": [
    {
+    "slug": "mental",
+    "name": "Ментальный"
+   },
+   {
     "slug": "auditory",
-    "name": "Auditory"
+    "name": "Слух"
    },
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    },
    {
     "slug": "linguistic",
-    "name": "Linguistic"
-   },
-   {
-    "slug": "mental",
-    "name": "Mental"
+    "name": "Язык"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3174",
-  "source": "Guns & Gears (Remastered) pg. 114",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/pistolero's%20challenge",
+  "source": "Пушки и шестерни"
  },
  "feat-3175": {
-  "name": "Scatter Blast",
-  "html": "<p>You pack your weapon with additional shot and powder, creating a risky but devastating wave of destruction. Make a ranged Strike with the firearm. The firearm's range increment increases by 20 feet and the radius of its scatter increases by 20 feet. The Strike gains the following failure conditions.</p><p><b>Failure</b> The firearm <a href=\"https://2e.aonprd.com/Rules.aspx?ID=1649\">misfires</a>, but it doesn't cause the other critical failure effects listed below.</p><p><b>Critical Failure</b> The firearm misfires and also explodes. It becomes <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=2\">broken</a>, and it deals its normal weapon damage to all creatures in a 20-foot burst centered on the firearm, with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. This damage includes any from the weapon's fundamental and property runes.</p>",
+  "name": "Взрывной разброс",
+  "html": "Вы заряжаете своё оружие дополнительным патроном и чёрным порохом, создав рискованную, но разрушительную волну.\nСовершите дистанционный Удар требуемым огнестрельным оружием. Шаг дистанции огнестрельного оружия увеличивается на 20\nфутов, и радиус его разброса увеличивается на 20 футов. Этот Удар получает следующие эффекты в случае провала.<br>\n<b>Провал:</b> оружие даёт осечку, но не провоцирует ниже приведённые эффекты критического провала.<br>\n<b>Критический провал:</b> оружие даёт осечку, а также взрывается. Оно становится <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/60\" href=\"https://pf2.ru/conditions/broken\">поломанным</a> и наносит свой обычный урон всем\nсуществам в 20-футовом взрыве с центром на огнестрельном оружии, с обычным испытанием Реакции против вашей классовой СЛ.\nЭтот урон включает в себя любой урон от фундаментальных и атрибутивных рун оружия.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding a loaded firearm that has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=413\">scatter</a> trait."
+   "Требования": "вы используете заряженное огнестрельное оружие с <span class=\"rhombus-wrap\">"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3175",
-  "source": "Guns & Gears (Remastered) pg. 114",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/scatter%20blast",
+  "source": "Пушки и шестерни"
  },
  "feat-9025": {
   "name": "Seize an Advantage",
@@ -589,20 +576,19 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-3176": {
-  "name": "Sniper's Aim",
-  "html": "<p>You take an extra moment to carefully sync your aim and breathing, then fire a shot with great accuracy. Make a ranged weapon Strike. You gain a +2 circumstance bonus to this Strike's attack roll and ignore the target's concealment. If you're using a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=409\">kickback</a> firearm, you don't take the normal circumstance penalty on this Strike for not having the required Strength score or firing without using a stabilizer.</p>",
-  "prereqText": "way of the sniper",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Ways.aspx?ID=3\">way of the sniper</a>",
+  "name": "Прицеливание снайпера",
+  "html": "Вы уделяете момент, чтобы тщательно синхронизировать ваш прицел и дыхание, затем делаете выстрел с большой точностью.\nСовершите дистанционный Удар оружием. Вы получаете ситуативный бонус +2 к проверке атаки этого Удара и игнорируете\n<a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/62\" href=\"https://pf2.ru/conditions/concealed\">плохую видимость</a> цели. Если вы используете оружие с <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/847\" href=\"https://pf2.ru/traits/kickback\">отдачей</a>, вы не получаете обычный\nситуативный штраф для этого Удара от недостаточно высокого модификатора Силы или стрельбы без использования\nстабилизатора.",
+  "prereqText": "путь снайпера",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--gunslingerway\" data-key=\"gunslingerway/3\" href=\"https://pf2.ru/gunslingerways/way of the sniper\">путь снайпера</a>",
   "fields": {},
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3176",
-  "source": "Guns & Gears (Remastered) pg. 114",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/sniper's%20aim",
+  "source": "Пушки и шестерни"
  },
  "feat-4038": {
   "name": "Triggerbrand Salvo",
@@ -623,22 +609,21 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-3177": {
-  "name": "Bullet Split",
-  "html": "<p>You carefully align your weapon with the edge of your blade, splitting the projectile in two as you fire to attack two different targets. Make two Strikes, one each against two separate targets. The targets must be adjacent to each other and within your weapon's maximum range. Each of these attacks takes a –2 penalty to the attack roll, but the two count as only one attack when calculating your multiple attack penalty.</p>",
+  "name": "Разделение пули",
+  "html": "Вы аккуратно равняете своё оружие с краем своего клинка, в момент выстрела разделяя снаряд на две части, чтобы атаковать\nдве разные цели. Совершите два Удара, каждый по разным целям. Цели должны находиться рядом друг с другом и в пределах\nмаксимальной дистанции вашего оружия. Каждая из этих атак получает штраф -2 к броску на атаку, но при расчёте штрафа за\nпоследовательные атаки они считаются вместе как одна атака.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding a firearm or crossbow in one hand and a slashing (or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=200\">versatile S</a>) melee weapon in the other."
+   "Требования": "вы используете огнестрельное оружие или арбалет в одной руке и рубящее (или <span class=\"rhombus-wrap\">"
   },
   "traits": [
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3177",
-  "source": "Guns & Gears (Remastered) pg. 114",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/bullet%20split",
+  "source": "Пушки и шестерни"
  },
  "feat-9026": {
   "name": "Cannonball Fall",
@@ -690,65 +675,61 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-3178": {
-  "name": "Grit and Tenacity",
-  "html": "<p>You call upon deep reserves of toughness and mental fortitude to power through an otherwise debilitating effect. Reroll the triggering save with a +2 circumstance bonus; you must use the second result.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=3196\">Unshakable Grit</a></p>",
+  "name": "Выдержка и упорство",
+  "html": "Вы взываете к глубоким резервам крепости и силы духа, чтобы справиться с эффектом, который иначе был бы разрушителен.\nПеребросьте спровоцировавшую проверку с ситуативным бонусом +2; вы должны использовать второй результат.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You fail a Fortitude or Will save.",
-   "Frequency": "once per hour"
+   "Частота": "1 в час",
+   "Условие": "вы провалили испытание Стойкости или Воли"
   },
   "traits": [
    {
     "slug": "fortune",
-    "name": "Fortune"
+    "name": "Удача"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3178",
-  "source": "Guns & Gears (Remastered) pg. 115",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/grit%20and%20tenacity",
+  "source": "Пушки и шестерни"
  },
  "feat-3179": {
-  "name": "Leap and Fire",
-  "html": "<p>You're quick enough to line up a shot even while diving to the ground. When you use your Hit the Dirt! reaction, at any point during your <a href=\"https://2e.aonprd.com/Actions.aspx?ID=81\">Leap</a> you can also make a ranged Strike with a loaded firearm or crossbow, targeting the creature whose attack triggered the reaction.</p>",
-  "prereqText": "Hit the Dirt!",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=3157\">Hit the Dirt!</a>",
+  "name": "Стрельба в прыжке",
+  "html": "Вы достаточно быстры, чтобы прицелиться, даже когда ныряете к земле. Когда вы используете ответное действие Лицом в\nземлю! в любой момент во время своего <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2298\" href=\"https://pf2.ru/actions/leap\">Прыжка</a>, вы также можете совершить дистанционный Удар заряженным\nогнестрельным оружием или арбалетом, выбрав целью существо, чья атака спровоцировала ответное действие.",
+  "prereqText": "Лицом в землю!",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/3157\" href=\"https://pf2.ru/feats/hit the dirt!\">Лицом в землю!</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3179",
-  "source": "Guns & Gears (Remastered) pg. 115",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/leap%20and%20fire",
+  "source": "Пушки и шестерни"
  },
  "feat-3180": {
-  "name": "Smoke Curtain",
-  "html": "<p>You load an extra dose of powder into your shot, causing it to belch a cloud of smoke. You make a Strike with your firearm and create a cloud of smoke in a 20-foot emanation centered on your location. Creatures are <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=4\">concealed</a> while within the smoke, and creatures outside the area are concealed to creatures within the smoke. The smoke dissipates at the start of your next turn. If your Strike is a critical failure, your firearm <a href=\"https://2e.aonprd.com/Rules.aspx?ID=1649\">misfires</a>.</p>",
+  "name": "Дымовая завеса",
+  "html": "Вы заряжаете дополнительную порцию чёрного пороха для вашего выстрела, из-за чего он выпускает облако дыма. Вы\nсовершаете Удар огнестрельным оружием и создаёте облако дыма в 20-футовой эманации с центром в вашей локации. Пока\nсущества в дыму, они находятся в <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/62\" href=\"https://pf2.ru/conditions/concealed\">плохой видимости</a>, а существа вне области - в плохой видимости для\nсуществ в дыму. Дым рассеивается в начале вашего следующего хода. Если ваш Удар был критическим провалом, ваше оружие\nдаёт осечку.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding a loaded firearm and are wearing or holding a dose of black powder."
+   "Требования": "вы используете заряженное огнестрельное оружие и носите либо держите порцию чёрного пороха"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3180",
-  "source": "Guns & Gears (Remastered) pg. 115",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/smoke%20curtain",
+  "source": "Пушки и шестерни"
  },
  "feat-3181": {
-  "name": "Stab and Blast",
-  "html": "<p>You slice or smash your opponent with the melee portion of your weapon before pulling the trigger at point-blank range. Make a melee Strike with the required weapon. If the Strike is successful, you can immediately make a ranged Strike against the same target with a +2 circumstance bonus to the attack roll. This counts as two attacks toward your multiple attack penalty, but you don't apply the multiple attack penalty until after making both attacks.</p>",
+  "name": "Пронзить и взорвать",
+  "html": "Вы режете или громите вашего противника частью оружия, предназначенной для ближнего боя, прежде чем выстрелить в упор.\nСовершите Удар в ближнем бою требуемым оружием. Если Удар успешен, вы можете сразу же совершить дистанционный Удар\nпротив той же цели с ситуативным бонусом +2 к проверке атаки. Это считается за две атаки при подсчёте вашего штрафа за\nпоследовательные атаки, но этот штраф не применяется, пока вы не совершите обе атаки.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding a firearm with an attached <a href=\"https://2e.aonprd.com/Weapons.aspx?ID=186\">bayonet</a> or <a href=\"https://2e.aonprd.com/Weapons.aspx?ID=187\">reinforced stock</a>, a <a href=\"https://2e.aonprd.com/Weapons.aspx?ID=190\">fire lance</a>, or a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=417\">combination</a> weapon."
+   "Требования": "вы используете огнестрельное оружие с прикреплённым <span class=\"rhombus-wrap\">"
   },
   "traits": [
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3181",
-  "source": "Guns & Gears (Remastered) pg. 115",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/stab%20and%20blast",
+  "source": "Пушки и шестерни"
  },
  "feat-4057": {
   "name": "Unseen Passage",
@@ -777,34 +758,33 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-3182": {
-  "name": "Called Shot",
-  "html": "<p>You target a specific area of your foe's anatomy to debilitating effect. Declare a part of your foe's anatomy to target and make a ranged weapon Strike. If you hit and deal damage, the target takes one of the following effects, based on the body part you targeted. The GM should use the stated effects as a guideline when attacking creatures with stranger anatomy—for instance, applying the “arms” effect to a creature's tentacles if those are what the creature uses to attack. <ul><li><b>Arms</b> The target is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=13\">enfeebled 2</a> until the end of your next turn. On a critical hit, it's also enfeebled 1 for 1 minute.</li><li><b>Head</b> The target is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=37\">stupefied 2</a> until the end of your next turn. On a critical hit, it's also stupefied 1 for 1 minute.</li><li><b>Legs</b> The target takes a –10-foot status penalty to its Speeds until the end of your next turn. On a critical hit, it also takes a –5-foot penalty to its Speeds for 1 minute.</li><li><b>Wings</b> If the target is flying using its wings, it immediately falls 20 feet, or 40 feet on a critical hit. The fall is gradual enough that if the target hits the ground, it takes no damage from the fall.</li></ul></p>",
+  "name": "Заказанный выстрел",
+  "html": "Вы целитесь в определённую область анатомии вашего противника, вызывая изнуряющие последствия. Объявите часть анатомии\nвашего противника целью и совершите дистанционный Удар оружием. Если вы попали и нанесли урон, цель получает один из\nследующих эффектов, в зависимости от части тела в которую вы целились. Ведущему стоит использовать указанные эффекты как\nобщие указания при атаках по существам с более странными анатомиями — скажем, применить эффект \"руки\" к щупальцам\nсущества, если это то, что существо использует для совершения атак.\n<ul>\n<li>\n<b>Руки:</b> цель получает состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/71\" href=\"https://pf2.ru/conditions/enfeebled\">слабость 2</a> до конца вашего следующего хода. При критическом\n    успехе, она также ослаблена 1 на 1 минуту.\n  </li>\n<li>\n<b>Голова:</b> цель получает состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/94\" href=\"https://pf2.ru/conditions/stupefied\">ошеломление 2</a> до конца вашего следующего хода. При\n    критическом попадании, она также ошеломлена 1 на 1 минуту.\n  </li>\n<li>\n<b>Ноги:</b> цель получает штраф состояния -10 футов к своим скоростям до конца вашего следующего хода. При\n    критическом попадании, она также получает штраф состояния -5 футов к своим скоростям на 1 минуту.\n  </li>\n<li>\n<b>Крылья:</b> если цель летает используя свои крылья, она сразу же падает 20 футов, или же 40 футов при критическом\n    попадании. Падение достаточно плавное чтобы если цель достигает земли, она не получает урон от падения.\n  </li>\n</ul>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3182",
-  "source": "Guns & Gears (Remastered) pg. 115",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/called%20shot",
+  "source": "Пушки и шестерни"
  },
  "feat-3183": {
-  "name": "Deflecting Shot",
-  "html": "<p>You're always ready to take a quick shot to deflect a weapon or distract a foe enough to render them off target. The ally gains a +2 circumstance bonus to their AC against the triggering attack. You use this reaction after the result of the attack roll is revealed, so you know whether the +2 will make a sufficient difference.</p>",
+  "name": "Отбивающий выстрел",
+  "html": "Вы всегда готовы сделать быстрый выстрел, чтобы отбить оружие или отвлечь противника достаточно, чтобы сбить его с цели.\nЭтот союзник получает ситуативный бонус +2 к своему КБ против спровоцировавшей атаки. Вы используете это ответное\nдействие после того, как результат проверки атаки оглашён, поэтому вы знаете, будет ли этого +2 достаточно, чтобы иметь\nзначение.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding a loaded firearm or crossbow.",
-   "Trigger": "An ally within the first range increment of your firearm or crossbow is hit by an attack, and you can see the attacker."
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/121\" href=\"https://pf2.ru/archetypes/sniping duo\">Снайперская пара</a>*",
+   "Условие": "союзник в пределах первого шага дистанции вашего огнестрельного оружия или арбалета поражён атакой, и вы",
+   "Требования": "вы используете заряженное огнестрельное оружие или арбалет"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3183",
-  "source": "Guns & Gears (Remastered) pg. 115",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/deflecting%20shot",
+  "source": "Пушки и шестерни"
  },
  "feat-4058": {
   "name": "Greenwatcher",
@@ -858,265 +838,251 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-3184": {
-  "name": "Penetrating Fire",
-  "html": "<p>You blast a bullet through one foe and into another. Choose two targets, one of which would give the other lesser cover against your ranged attacks. Make a single ranged Strike with the required weapon against both targets. This attack ignores any lesser cover the nearer target provides the other. Roll damage only once and apply it to each creature you hit. Penetrating Fire counts as two attacks for your multiple attack penalty.</p>",
+  "name": "Пронзающий огонь",
+  "html": "Вы пронзаете пулей одного противника и попадаете в другого. Выберите две цели, одна из которых давала бы другой\nчастичное укрытие от ваших дистанционных атак. Совершите один дистанционный Удар с требуемым оружием против обеих целей.\nЭта атака игнорирует всякое частичное укрытие, которое ближняя цель предоставляла бы дальней. Бросьте кости урона только\nодин раз и примените их к каждому существу, по которому вы попали. Пронзающий огонь считается как две атаки для вашего\nштрафа за последовательные атаки.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding a loaded firearm or crossbow."
+   "Требования": "вы используете заряженное огнестрельное оружие или арбалет"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3184",
-  "source": "Guns & Gears (Remastered) pg. 115",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/penetrating%20fire",
+  "source": "Пушки и шестерни"
  },
  "feat-3185": {
-  "name": "Precious Munitions",
-  "html": "<p>You mix flecks of precious materials you've gathered on your journeys into your custom bullets to bring out those properties in your temporary ammunition. You can use advanced alchemy to create standard-grade <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=374\">adamantine</a>, <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=375\">cold iron</a>, or <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=379\">silver</a> ammunition, spending 1 batch of reagents per piece of ammunition. At 15th level, you can create high-grade adamantine, cold iron, or silver ammunition.</p>",
-  "prereqText": "Munitions Machinist",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=3172\">Munitions Machinist</a>",
+  "name": "Ценные боеприпасы",
+  "html": "Вы добавляете стружку из ценных металлов, собранную во время ваших путешествий, чтобы передать их свойства вашим\nвременным боеприпасам. Вы можете использовать продвинутую алхимию для создания стандартных боеприпасов из\n<a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2855\" href=\"https://pf2.ru/equipment/adamantine weapon\">адамантия</a>, <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2856\" href=\"https://pf2.ru/equipment/cold iron weapon\">холодного железа</a> или <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2860\" href=\"https://pf2.ru/equipment/silver weapon\">серебра</a>, используя 1 ежедневный\nодноразовый предмет за один боеприпас. На 15 уровне вы можете создавать высококачественные боеприпасы из адамантия,\nхолодного железа или серебра.",
+  "prereqText": "Производитель боеприпасов",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/3172\" href=\"https://pf2.ru/feats/munitions machinist\">Производитель боеприпасов</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3185",
-  "source": "Guns & Gears (Remastered) pg. 115",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/precious%20munitions",
+  "source": "Пушки и шестерни"
  },
  "feat-3186": {
-  "name": "Rebounding Assault",
-  "html": "<p>You hurl your melee weapon at an opponent, then fire a bullet into the weapon's hilt, making it bounce back to your grasp. Make a thrown ranged Strike with the melee weapon, then a ranged Strike with your firearm. Both Strikes use your current multiple attack penalty and this counts as two attacks when calculating your multiple attack penalty. If the melee weapon doesn't already have the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=711\">thrown</a> trait, it gains the thrown 10 feet trait during a Rebounding Assault.</p><p>If both attacks are successful, the bolt or bullet hits the thrown melee weapon instead of your target, adding its force into one attack. Combine the damage from both Strikes, using the thrown weapon's damage type, and add an additional 1d6 precision damage. The impact sends the melee weapon rebounding off the target and back to your hand.</p><p>In any circumstance other than both attacks hitting, carry out the individual Strikes normally. The thrown weapon doesn't rebound and remains in the target's space as normal for thrown weapons.</p>",
+  "name": "Отскакивающее нападение",
+  "html": "Вы метаете ваше оружие ближнего боя в противника, а затем запускаете пулю в древко оружия, заставляя его отскочить\nобратно в вашу хватку. Совершите метательный дистанционный Удар оружием ближнего боя, затем дистанционный Удар вашим\nогнестрельным оружием. Оба Удара используют ваш текущий штраф за последовательные атаки, и это считается как две атаки\nпри подсчёте вашего штрафа за последовательные атаки. Если оружие ближнего боя не обладает дескриптором\n<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/711\" href=\"https://pf2.ru/traits/thrown\">метательное</a>, оно получает дескриптор метательное 10 футов на время Отскакивающего нападения.<br>\nЕсли обе атаки успешны, болт или пуля попадают по метательному оружию вместо вашей цели, добавляя собственную энергию\nодной атаке. Суммируйте урон обоих Ударов, используя тип урона метательного оружия, и добавив дополнительные 1d6 урона\nза точность. Из-за силы удара оружие ближнего боя отскакивает от цели и возвращается обратно в вашу руку.<br>\nВ любой ситуации, кроме как при попадании обеих атак, подсчитайте отдельные Удары как обычно. Метательное оружие не\nотскакивает и остаётся в пространстве цели, как обычно для метательного оружия.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding a loaded firearm or loaded crossbow in one hand and a bludgeoning or slashing melee weapon in the other."
+   "Требования": "вы используете заряженное огнестрельное оружие или заряженный арбалет в одной руке и дробящее либо"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3186",
-  "source": "Guns & Gears (Remastered) pg. 115",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/rebounding%20assault",
+  "source": "Пушки и шестерни"
  },
  "feat-3187": {
-  "name": "Redirecting Shot",
-  "html": "<p>Seeing your ally's attack about to go astray, you fire your weapon to right its course. Discharge your firearm and roll a d20. Your ally uses this roll instead of their own, and the attack ignores bonuses the target would gain against the attack from lesser or standard cover.</p>",
+  "name": "Перенаправляющий выстрел",
+  "html": "Видя как атака вашего союзника скоро собьётся с пути, вы стреляете из вашего оружия чтобы подправить её курс. Разрядите\nваше огнестрельное оружие и бросьте d20. Ваш союзник использует этот результат проверки вместо своего, и атака\nигнорирует бонусы, которые получила бы цель против этой атаки от частичного или обычного укрытия.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding a loaded firearm or crossbow.",
-   "Trigger": "An ally misses with a ranged attack that uses a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=195\">thrown</a> weapon or ammunition. The ally must be willing to accept your assistance, you must see the attack's target, and the attack's target must be within the first range increment of your firearm or crossbow."
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/121\" href=\"https://pf2.ru/archetypes/sniping duo\">Снайперская пара</a>*",
+   "Условие": "союзник промахивается дистанционной атакой, использующей <span class=\"rhombus-wrap\">",
+   "Требования": "вы используете заряженное огнестрельное оружие или арбалет"
   },
   "traits": [
    {
     "slug": "fortune",
-    "name": "Fortune"
+    "name": "Удача"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3187",
-  "source": "Guns & Gears (Remastered) pg. 116",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/redirecting%20shot",
+  "source": "Пушки и шестерни"
  },
  "feat-3188": {
-  "name": "Trick Shot",
-  "html": "<p>You shoot not at your foe but at an object nearby. Make a Strike with your firearm against an AC equal to an easy DC for your level. On a success, instead of hitting your foe, your attack hits an object behind or to the side of your target, creating one of the following effects. The GM might determine that a different AC is appropriate or that a particular effect isn't a valid option, such as using the explosive barrel option when there's no such object on the battlefield. The GM should inform you if a Trick Shot is feasible before you spend your actions, since your trained eye can easily recognize loose or volatile objects. <ul><li><b>Dislodge Object</b> Your attack knocks an unattended object of no more than 2 Bulk out of position, moving it up to 10 feet in a direction of your choice. For example, the weapon could knock a wizard's crystal ball off a table.</li><li><b>Explosive Barrel</b> Your attack strikes a barrel of expensive rum, a vial of volatile alchemical fluids, a demonic pustule erupting from the earth, or some other explosive object. The object explodes in a 20-foot burst, and creatures in the area take 6d6 damage with a basic Reflex save against your class DC. The damage type is chosen by the GM, based on the exploding object. Increase the damage by 1d6 for every 2 levels you have above 10th.</li></ul></p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=3239\">Ranged Disarm</a></p>",
+  "name": "Хитрый выстрел",
+  "html": "Вы стреляете не в своего противника, а в объект поблизости. Совершите Удар своим огнестрельным оружием против КБ,\nравного лёгкой СЛ для вашего уровня. В случае успеха, вместо попадания в противника, ваша атака попадает в объект позади\nнего или рядом с ним, производя один из следующих эффектов. Ведущий может изменить КБ на более подходящий или решить,\nчто определённый эффект не может быть реализован, например нельзя использовать взрывоопасную бочку, если на поле боя нет\nподходящего объекта. Ведущий должен сообщить вам, возможен ли Хитрый выстрел, прежде чем вы потратите свои действия,\nпоскольку ваш натренированный глаз может легко распознать незакреплённые или взрывчатые объекты.\n<ul>\n<li>\n<b>Сбить объект:</b> ваша атака сбивает бесхозный объект весом не более 2 с места, сдвигая его вплоть до 10 футов в\n    направлении по вашему выбору. Например, оружие может сбить со стола хрустальный шар волшебника.\n  </li>\n<li>\n<b>Взрывоопасная бочка:</b> ваша атака бьёт по бочке или дорогому рому, бутылке горючей алхимической жидкости,\n    демоническому наросту из земли или другому взрывоопасному объекту. Объект взрывается 20-футовым взрывом, а существа\n    в этой области получают 6d6 урона с обычным испытанием Реакции против вашей классовой СЛ. Тип урона выбирается\n    ведущим в зависимости от взрывающегося объекта. Урон увеличивается на 1d6 за каждые 2 уровня после 10.\n  </li>\n</ul>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding a loaded crossbow or firearm."
+   "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/117\" href=\"https://pf2.ru/archetypes/bullet dancer\">Пулевой танцор</a>*, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/120\" href=\"https://pf2.ru/archetypes/pistol phenom\">Пистольный феномен</a>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/123\" href=\"https://pf2.ru/archetypes/unexpected sharpshooter\">Неожиданно меткий стрелок</a>",
+   "Требования": "вы используете заряженный арбалет или огнестрельное оружие"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3188",
-  "source": "Guns & Gears (Remastered) pg. 116",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/trick%20shot",
+  "source": "Пушки и шестерни"
  },
  "feat-3189": {
-  "name": "Twin Shot Knockdown",
-  "html": "<p>You fire at an enemy while targeting a part of its anatomy that will disrupt its balance. Make two Strikes against the same target, one with each of the required weapons. If both Strikes are successful, the target is also knocked <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=31\">prone</a>.</p>",
+  "name": "Нокдаун парным выстрелом",
+  "html": "Вы стреляете во врага, целясь в часть его анатомии, чтобы нарушить его баланс. Совершите два Удара по одной и той же\nцели, каждый - требуемым оружием. Если оба Удара успешны, цель также <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/88\" href=\"https://pf2.ru/conditions/prone\">распластывается</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding a loaded crossbow or loaded firearm in each hand."
+   "Требования": "вы используете заряженный арбалет или огнестрельное оружие в каждой руке"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3189",
-  "source": "Guns & Gears (Remastered) pg. 116",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/twin%20shot%20knockdown",
+  "source": "Пушки и шестерни"
  },
  "feat-3190": {
-  "name": "Blood in the Air",
-  "html": "<p>Once you've locked on to a target, little can obscure your aim. Make a ranged weapon Strike against the required target. This Strike ignores the target's concealed condition and reduces the flat check for the hidden condition from 11 to 5.</p>",
+  "name": "Кровь на ветру",
+  "html": "Когда вы наведены на цель, мало что может заслонить ваш прицел. Совершите дистанционный Удар оружием против требуемой\nцели. Этот Удар игнорирует состояние плохой видимости цели и снижает чистую проверку за состояние cпрятанный с 11 до 5.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "An enemy you've damaged with a ranged weapon during the last minute is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=4\">concealed</a> or <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=22\">hidden</a> from you."
+   "Требования": "враг, которому вы нанесли урон дистанционным оружием в течение последней минуты, находится в"
   },
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3190",
-  "source": "Guns & Gears (Remastered) pg. 116",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/blood%20in%20the%20air",
+  "source": "Пушки и шестерни"
  },
  "feat-3191": {
-  "name": "Deadeye",
-  "html": "<p>You relax your eyes, taking in the smallest movements of objects, stirring of grass and leaves, and other signs of the presence of hidden things, granting you the ability to locate <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=26\">invisible</a> creatures. Until the start of your next turn, you can see invisible creatures and objects as silhouettes defined by the movement of air, slight depressions in the ground, and other tells that less-keen eyes would overlook, which makes them merely <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=4\">concealed</a> from you.</p>",
+  "name": "Прицельный взор",
+  "html": "Вы расслабляете свои глаза, внимая малейшим движениям объектов вокруг, шелесту травы и листьев и другим признакам\nприсутствия скрытых вещей, что дарует вам способность обнаружить <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/83\" href=\"https://pf2.ru/conditions/invisible\">невидимых</a> существ. До начала вашего\nследующего хода вы можете видеть невидимых существ как силуэты, выделенные движением воздуха, следами на земле или иными\nдеталями, на которые менее зоркие глаза не обратили бы внимания, что делает их лишь <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/62\" href=\"https://pf2.ru/conditions/concealed\">плохо видимыми</a> для\nвас.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3191",
-  "source": "Guns & Gears (Remastered) pg. 117",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/deadeye",
+  "source": "Пушки и шестерни"
  },
  "feat-3192": {
-  "name": "Flesh Wound",
-  "html": "<p>You fire to ensure that even if your shot doesn't land cleanly, it still lands close enough to deal some damage. Make a ranged Strike. It gains the following effect on a failure (though not a critical failure).</p><p><b>Failure</b> Though your attack misses, it still deals one die of damage plus any damage from your weapon specialization class feature. This uses your weapon's normal damage die and damage type. This attack doesn't add extra damage from any other sources or abilities.</p>",
+  "name": "Поверхностная рана",
+  "html": "Вы стреляете, чтобы убедиться, что даже если ваш выстрел не попадёт точно в цель, его всё ещё будет достаточно, чтобы\nнанести некоторый урон. Совершите дистанционный Удар. Он получает следующий эффект при провале (но не при критическом\nпровале).<br>\n<b>Провал:</b> хотя ваша атака промахивается, она всё ещё наносит одну кость урона плюс любой урон от вашей классовой особенности\nпривычного оружия. Это использует обычную кость и тип урона вашего оружия. Эта атака не добавляет никакого\nдополнительного урона от любых других источников или способностей.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3192",
-  "source": "Guns & Gears (Remastered) pg. 117",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/flesh%20wound",
+  "source": "Пушки и шестерни"
  },
  "feat-3193": {
-  "name": "Ricochet Shot",
-  "html": "<p>You bounce your shot off a nearby surface to strike your opponent from an unexpected angle. Attempt a Strike with a firearm or crossbow. When determining whether a target has cover from this Strike, you can choose one solid surface within your weapon’s first range increment to ricochet your shot off of. If you do, you determine the target’s cover from the point where you ricochet your shot instead of from you.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=3207\">Ricochet Master</a></p>",
+  "name": "Рикошетный выстрел",
+  "html": "Вы отражаете ваш выстрел от близлежащей поверхности чтобы сразить вашего противника с неожиданного ракурса. Совершите\nУдар огнестрельным оружием или арбалетом. При определении наличия у цели укрытия от этого Удара, вы можете выбрать одну\nтвёрдую поверхность в пределах первого шага дистанции вашего оружия, от которого отразится ваш выстрел. Если вы это\nделаете, вы определяете укрытие цели от точки, от которой вы совершаете рикошет, а не от вас.",
   "prereqText": "",
   "prereqHtml": "",
-  "fields": {},
+  "fields": {
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/117\" href=\"https://pf2.ru/archetypes/bullet dancer\">Пулевой танцор</a>"
+  },
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3193",
-  "source": "Guns & Gears (Remastered) pg. 117",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/ricochet%20shot",
+  "source": "Пушки и шестерни"
  },
  "feat-3194": {
-  "name": "Shattering Shot",
-  "html": "<p>You fling a bomb into the air and then shoot it with your gun before it falls, raining destruction down over a wide area. If necessary, you Interact to draw the bomb and regrip your weapon. You throw your bomb to the corner of a square within your firearm's first range increment and shoot it with your firearm. All creatures in a 15-foot burst of the bomb take the bomb's normal damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. They don't take any <a href=\"https://2e.aonprd.com/Traits.aspx?ID=150\">splash</a> or <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent damage</a> the bomb would deal normally.</p>",
+  "name": "Раскалывающий выстрел",
+  "html": "Вы швыряете бомбу в воздух, затем стреляете в неё вашим оружием прежде чем она упадёт, обрушивая разрушительный дождь на\nбольшую область. При необходимости вы Взаимодействуете, чтобы выхватить бомбу и сменить хватку на вашем оружии. Вы\nкидаете вашу бомбу в угол клетки в пределах первого шага дистанции вашего огнестрельного оружия и стреляете по ней своим\nогнестрельным оружием. Все существа в 15-футовом взрыве от бомбы получают обычный урон бомбы с обычным испытанием\nРеакции против вашей классовой СЛ. Они не получают никакого урона <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/699\" href=\"https://pf2.ru/traits/splash\">брызгами</a> или\n<a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительного урона</a>, который нанесла бы бомба обычно.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding a loaded firearm or loaded crossbow and are wearing or holding an alchemical <a href=\"https://2e.aonprd.com/Equipment.aspx?Category=6&amp;amp;Subcategory=7\">bomb</a>."
+   "Требования": "вы используете заряженное огнестрельное оружие или арбалет и носите либо держите алхимическую бомбу"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3194",
-  "source": "Guns & Gears (Remastered) pg. 117",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/shattering%20shot",
+  "source": "Пушки и шестерни"
  },
  "feat-3195": {
-  "name": "Shooter's Camouflage",
-  "html": "<p>You specialize in blending into a particular type of environment, able to disappear after taking your shot. Choose either natural or urban terrain. In the chosen terrain, you can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=62\">Hide</a> and <a href=\"https://2e.aonprd.com/Actions.aspx?ID=63\">Sneak</a> even without cover or being <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=4\">concealed</a>.</p>",
-  "prereqText": "Master in Stealth",
-  "prereqHtml": "Master in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=15\">Stealth</a>",
+  "name": "Камуфляж стрелка",
+  "html": "Вы специализировались в смешивании с определённым типом местности, способные исчезнуть после того как вы сделаете\nвыстрел. Выберите естественную либо городскую местность. В выбранной местности, вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2404\" href=\"https://pf2.ru/actions/hide\">Спрятаться</a> и\n<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2405\" href=\"https://pf2.ru/actions/sneak\">Красться</a> даже без укрытия или не находясь в <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/62\" href=\"https://pf2.ru/conditions/concealed\">плохой видимости</a>.",
+  "prereqText": "Мастерская Скрытность",
+  "prereqHtml": "Мастерская Скрытность",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3195",
-  "source": "Guns & Gears (Remastered) pg. 117",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/shooter's%20camouflage",
+  "source": "Пушки и шестерни"
  },
  "feat-3196": {
-  "name": "Unshakable Grit",
-  "html": "<p>You've become hardened by conflict after everything you've faced, and you possess a certain intractable stubbornness. If the reroll granted to you by your Grit and Tenacity reaction is a success, you get a critical success instead; if it's a critical failure, you get a failure instead.</p>",
-  "prereqText": "Grit and Tenacity",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=3178\">Grit and Tenacity</a>",
+  "name": "Несотрясаемая выдержка",
+  "html": "Вас закалил конфликт, после всего того, с чем вы встретились, и у вас появилась определённая, трудноизлечимая упрямость.\nЕсли результат после того, как вы перебросили проверку при использовании вашего ответного действия Выдержка и упорство -\nэто успех, вы получаете эффекты критического успеха; если это критический провал, вы получаете эффект провала.",
+  "prereqText": "Выдержка и упорство",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/3178\" href=\"https://pf2.ru/feats/grit and tenacity\">Выдержка и упорство</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3196",
-  "source": "Guns & Gears (Remastered) pg. 117",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/unshakable%20grit",
+  "source": "Пушки и шестерни"
  },
  "feat-3197": {
-  "name": "Blast Tackle",
-  "html": "<p>You throw yourself at an enemy, bracing your weapon against it and pulling it close before releasing a destructive shot. Attempt to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=35\">Grapple</a>; if you're wielding your weapon in both hands, you Release one hand to do so. If your Grapple succeeds, you can immediately Strike the target of the Grapple with the required weapon, even if it's a two-handed weapon you're holding in one hand. This Strike deals an additional 3d6 precision damage.</p><p>As long the creature remains <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=20\">grabbed</a> or <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=33\">restrained</a>, you can use just one hand to reload the weapon and Strike that creature with it.</p>",
-  "prereqText": "way of the vanguard",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Ways.aspx?ID=4\">way of the vanguard</a>",
+  "name": "Взрывной захват",
+  "html": "Вы бросаетесь на врага, прислоняя своё оружие к нему и притянув его ближе, прежде чем произвести разрушительный выстрел.\nСовершите проверку <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2376\" href=\"https://pf2.ru/actions/grapple\">Захвата</a>; если вы используете ваше оружие в обеих руках, вы Отпускаете для этого одну\nруку. Если ваш Захват успешен, вы можете сразу же Ударить требуемым оружием, даже если это двуручное оружие и вы держите\nего в одной руке. Этот Удар наносит дополнительные 3d6 урона за точность.<br>\nПока это существо остаётся в <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/77\" href=\"https://pf2.ru/conditions/grabbed\">захвате</a> или <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/90\" href=\"https://pf2.ru/conditions/restrained\">обездвиженным</a>, вы можете использовать одну\nруку для перезарядки оружия и Удара существа этим оружием.",
+  "prereqText": "путь авангарда",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--gunslingerway\" data-key=\"gunslingerway/4\" href=\"https://pf2.ru/gunslingerways/way of the vanguard\">путь авангарда</a>",
   "fields": {
-   "Requirements": "You're wielding a two-handed crossbow or a firearm that has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=409\">kickback</a> or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=413\">scatter</a> trait."
+   "Требования": "вы используете двуручный арбалет или огнестрельное оружие с дескриптором <span class=\"rhombus-wrap\">"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3197",
-  "source": "Guns & Gears (Remastered) pg. 117",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/blast%20tackle",
+  "source": "Пушки и шестерни"
  },
  "feat-3198": {
-  "name": "Come at Me!",
-  "html": "<p>You're a legendary duelist, welcoming all challengers, enabling you to challenge many foes even while other challenges are active. There is no longer a limit to the number of Pistolero's Challenges you can have in effect at one time.</p>",
-  "prereqText": "Pistolero's Challenge",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=3174\">Pistolero's Challenge</a>",
+  "name": "Нападайте!",
+  "html": "Вы легендарный дуэлянт, приветствующий всех претендентов, что позволяет вам вызвать множество противников, даже когда\nиные вызовы ещё в силе. У вас больше нет лимита на количество Вызовов пистольеро которые могут быть активны\nодновременно.",
+  "prereqText": "Вызов пистольеро",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/3174\" href=\"https://pf2.ru/feats/pistolero's challenge\">Вызов пистольеро</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3198",
-  "source": "Guns & Gears (Remastered) pg. 117",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/come%20at%20me!",
+  "source": "Пушки и шестерни"
  },
  "feat-3199": {
-  "name": "Dance of Thunder",
-  "html": "<p>Your steps echo with the thunderous retort of exploding black powder as you dance a dance of death. Take any of the following actions you choose in any order: Step, Strike against a target within your firearm's first range increment, and Interact to reload. If you attempted a Strike and it succeeded, you can repeat these three actions again in any order. If you attempted a Strike in the second set and succeeded, you can repeat the actions one last time.</p><p>After using Dance of Thunder, you become fatigued for 1 minute.</p>",
+  "name": "Танец грома",
+  "html": "Ваши шаги отдаются громогласным звуком взрывающегося чёрного пороха, пока вы исполняете танец смерти. Совершите любые из\nпоследующих действий по выбору, в любом порядке: Шагните, Ударьте по цели в пределах первого шага дистанции вашего\nогнестрельного оружия, и Взаимодействуйте чтобы перезарядиться. Если вы совершили Удар и преуспели, вы можете повторить\nэти три действия снова, в любом порядке. Если вы совершили Удар во втором наборе и преуспели, вы можете повторить эти\nдействия один последний раз.<br>\nПосле того как вы используете Танец Грома, вы утомлены на 1 минуту.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding a loaded firearm or crossbow and are not <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=15\">fatigued</a>.",
-   "Frequency": "once per minute"
+   "Частота": "1 в минуту. <b>Требования:</b> вы используете заряженное огнестрельное оружие или арбалет и вы не"
   },
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3199",
-  "source": "Guns & Gears (Remastered) pg. 117",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/dance%20of%20thunder",
+  "source": "Пушки и шестерни"
  },
  "feat-3200": {
-  "name": "Disruptive Blur",
-  "html": "<p>You use cacophonous blasts from your gun or distracting shots from your crossbow to cause momentary diversions, letting you move about the battlefield with impunity. After you make a Strike with a firearm or crossbow, creatures can't take reactions that would be triggered by your movement for the rest of your turn.</p>",
-  "prereqText": "way of the drifter",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Ways.aspx?ID=1\">way of the drifter</a>",
+  "name": "Отвлекающее пятно",
+  "html": "Вы используете оглушительный грохот вашего огнестрельного оружия или отвлекающие выстрелы из вашего арбалета чтобы\nсовершать кратковременные отвлекающие манёвры, позволяя вам двигаться по полю боя безнаказанным. После того как вы\nсовершили Удар огнестрельным оружием или арбалетом, существа не могут совершать ответные действие, которые были бы\nспровоцированы вашим движением на весь ваш оставшийся ход.",
+  "prereqText": "путь скитальца",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--gunslingerway\" data-key=\"gunslingerway/1\" href=\"https://pf2.ru/gunslingerways/way of the drifter\">путь скитальца</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3200",
-  "source": "Guns & Gears (Remastered) pg. 118",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/disruptive%20blur",
+  "source": "Пушки и шестерни"
  },
  "feat-3201": {
-  "name": "Headshot",
-  "html": "<p>You attempt to finish your target with a final, well-placed shot. Make a crossbow or firearm Strike. If you've damaged the target within the last minute with the same weapon and you get a critical success on your attack roll, the target must succeed at a Fortitude save against your class DC or die; this is a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=40\">death</a> and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=93\">incapacitation</a> effect. A creature that survives is temporarily immune for 1 day. Creatures with no head (such as <a href=\"https://2e.aonprd.com/Monsters.aspx?ID=171\">dullahans</a> or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=122\">oozes</a>) are immune to this ability, and creatures with redundant heads (such as <a href=\"https://2e.aonprd.com/Monsters.aspx?ID=204\">ettins</a>) might survive the destruction of a head.</p>",
-  "prereqText": "way of the sniper",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Ways.aspx?ID=3\">way of the sniper</a>",
+  "name": "Выстрел в голову",
+  "html": "Вы пытаетесь добить целью последним, хорошо поставленным выстрелом. Совершите Удар арбалетом или огнестрельным оружием.\nЕсли вы нанесли урон цели в течение последней минуты этим же оружием и ваша проверка атаки Удара была критическим\nуспехом, цель должна преуспеть в испытании Стойкости против вашей классовой СЛ, либо умереть; это эффект\n<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/571\" href=\"https://pf2.ru/traits/death\">смерти</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/631\" href=\"https://pf2.ru/traits/incapacitation\">устранения</a>. Существо, пережившее атаку, временно невосприимчиво к ней на 1 день.\nСущества без головы (такие как <a class=\"item-link quicklink item-link--monster\" data-key=\"monster/2964\" href=\"https://pf2.ru/monsters/dullahan\">дуллахан</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/665\" href=\"https://pf2.ru/traits/ooze\">жижа</a>) невосприимчивы к этой способности, а\nсущества с избыточным количеством голов (такие как <a class=\"item-link quicklink item-link--monster\" data-key=\"monster/204\" href=\"https://pf2.ru/monsters/ettin\">эттин</a>) возможно могут пережить уничтожение одной из\nголов.",
+  "prereqText": "путь снайпера",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--gunslingerway\" data-key=\"gunslingerway/3\" href=\"https://pf2.ru/gunslingerways/way of the sniper\">путь снайпера</a>",
   "fields": {
-   "Requirements": "You're wielding a loaded firearm or crossbow."
+   "Требования": "вы используете заряженное огнестрельное оружие или арбалет"
   },
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3201",
-  "source": "Guns & Gears (Remastered) pg. 118",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/headshot",
+  "source": "Пушки и шестерни"
  },
  "feat-3202": {
-  "name": "Showstopper",
-  "html": "<p>Your twirling weapons create a grand distraction that's difficult to look away from. When using Pistol Twirl to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=48\">Feint</a>, you can target all enemies within your weapon's first range increment who you can perceive and who can see you. You roll one <a href=\"https://2e.aonprd.com/Skills.aspx?ID=5\">Deception</a> check and compare it against each target's Perception DC.</p>",
-  "prereqText": "Pistol Twirl; Master in Deception",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=3162\">Pistol Twirl</a>; Master in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=5\">Deception</a>",
-  "fields": {},
+  "name": "Шоумен",
+  "html": "Ваше вращение оружием прекрасно отвлекает внимание; от этого представления трудно отвести взгляд. При использовании\nВращения пистоля, чтобы совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2390\" href=\"https://pf2.ru/actions/feint\">Отвлекающий манёвр</a>, вы можете выбрать целью всех врагов в пределах\nпервого шага дистанции вашего оружия, которых вы можете видеть и кто может видеть вас. Вы бросаете одну проверку\nОбмана и сравниваете результат со СЛ Внимания каждой цели.",
+  "prereqText": "Вращение пистоля; Мастерский Обман",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/3162\" href=\"https://pf2.ru/feats/pistol twirl\">Вращение пистоля</a>; Мастерский Обман",
+  "fields": {
+   "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/117\" href=\"https://pf2.ru/archetypes/bullet dancer\">Пулевой танцор</a>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/120\" href=\"https://pf2.ru/archetypes/pistol phenom\">Пистольный феномен</a>"
+  },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3202",
-  "source": "Guns & Gears (Remastered) pg. 118",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/showstopper",
+  "source": "Пушки и шестерни"
  },
  "feat-9029": {
   "name": "Think Twice",
@@ -1172,147 +1138,136 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "feat-3203": {
-  "name": "Two-Weapon Fusillade",
-  "html": "<p>You attack with both your weapons in a furious barrage. Strike twice, once with each weapon.</p>",
+  "name": "Парный залп",
+  "html": "Вы атакуете каждым оружием яростным шквалом. Совершите Удар дважды, один раз каждым оружием.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding two weapons, each in a different hand. At least one of these weapons must be a loaded firearm or loaded crossbow."
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/117\" href=\"https://pf2.ru/archetypes/bullet dancer\">Пулевой танцор</a>",
+   "Требования": "вы используете два оружия, каждое в разных руках. Хотя бы одно из этих оружий должно быть заряженным"
   },
   "traits": [
    {
     "slug": "flourish",
-    "name": "Flourish"
+    "name": "Усилие"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3203",
-  "source": "Guns & Gears (Remastered) pg. 118",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/two-weapon%20fusillade",
+  "source": "Пушки и шестерни"
  },
  "feat-3204": {
-  "name": "Fatal Bullet",
-  "html": "<p>You're especially talented at striking your enemies in their most vulnerable areas. When you critically hit with a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=178\">fatal</a> firearm, you deal an additional die of the appropriate size and damage type for the fatal trait after doubling the weapon's damage. For example, after getting a critical hit with a fatal d12 weapon, you add an additional 1d12 damage to the attack after doubling its damage.</p>",
+  "name": "Добивающая пуля",
+  "html": "Вы особенно талантливы в стрельбе по уязвимым местам противника. Когда вы критически попадаете из\n<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/597\" href=\"https://pf2.ru/traits/fatal\">добивающего</a> оружия, вы наносите дополнительную кость соответствующего дескриптору урона и его типа.\nНапример, добившись критического попадания добивающим d12 оружием, после удвоения урона оружия, суммарно вы добавляете к\nатаке дополнительные 2d12 урона.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3204",
-  "source": "Guns & Gears (Remastered) pg. 118",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/fatal%20bullet",
+  "source": "Пушки и шестерни"
  },
  "feat-3205": {
-  "name": "Hair Trigger",
-  "html": "<p>No one can react faster than you can pull your trigger. When using your initial deed, instead of <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2297\">Interacting</a> to draw a weapon, you can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=1167\">Strike</a> with a <a href=\"https://2e.aonprd.com/WeaponGroups.aspx?ID=16\">firearm</a> or <a href=\"https://2e.aonprd.com/WeaponGroups.aspx?ID=17\">crossbow</a> you’re already wielding. If this Strike hits, the target is also <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> until the end of your first turn of the encounter.</p><p><b>Special</b> If your <a href=\"https://2e.aonprd.com/Ways.aspx\">initial deed</a> allows you to Interact to draw a weapon more than once, this feat allows you to replace one of these Interact actions and use the other one to draw a weapon. You can't replace both Interact actions with Strikes, but you can draw a loaded firearm or crossbow with one of the actions and immediately shoot it with the other.</p>",
-  "prereqText": "initial deed that allows you to Interact to draw a weapon",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=20\">initial deed</a> that allows you to Interact to draw a weapon",
+  "name": "На взводе",
+  "html": "Никто не может отреагировать прежде, чем вы нажмёте на спусковой крючок. Когда вы используете свой начальный приём, вы\nможете совершить Удар огнестрельным оружием или арбалетом, который вы уже используете. Если этот Удар попадает, цель\nтакже <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнута врасплох</a> до конца вашего первого хода в сцене.<br>\n<b>Примечание:</b> если ваш начальный приём позволяет вам Взаимодействовать, чтобы достать оружие больше одного раза, эта\nчерта позволяет вам заменить одно из этих Взаимодействий и использовать одно из них, чтобы достать оружие. Вы не можете\nзаменить оба Взаимодействия Ударами, но вы можете достать заряженное огнестрельное оружие или арбалет одним из этих\nдействий и сразу же выстрелить им другим действием.",
+  "prereqText": "начальный приём позволяющий вам Взаимодействовать, чтобы достать оружие",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/20\" href=\"https://pf2.ru/classes/gunslinger?tab=details\">начальный приём</a> позволяющий вам Взаимодействовать, чтобы достать оружие",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3205",
-  "source": "Guns & Gears (Remastered) pg. 118",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/hair%20trigger",
+  "source": "Пушки и шестерни"
  },
  "feat-3206": {
-  "name": "Instant Return",
-  "html": "<p>With a single fluid gesture, you catch a projectile out of the air, load it in your weapon, and shoot it back at the attacker. Interact to load the projectile into your weapon, then make a Strike with the required weapon against the triggering opponent. Since you're using the foe's ammunition, this Strike applies any special effects that ammunition would have (for instance, if it was <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=162\"><i>explosive ammunition</i></a>, it would explode in a burst of fire if your Strike hits).</p>",
+  "name": "Мгновенный возврат",
+  "html": "Одним плавным движением вы хватаете снаряд из воздуха, заряжаете его в своё оружие и стреляете им обратно в атакующего.\nЧтобы зарядить снаряд в оружие, Взаимодействуйте, затем совершите Удар требуемым оружием против спровоцировавшего\nпротивника. Так как вы используете боеприпасы врага, этот Удар применяет любые особые эффекты, которыми бы обладали\nбоеприпасы (например, если бы это был <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2923\" href=\"https://pf2.ru/equipment/explosive ammunition\">взрывной боеприпас</a>, он бы взорвался вспышкой пламени при\nпопадании вашего Удара).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding an unloaded firearm or crossbow.",
-   "Trigger": "An enemy misses you with a ranged attack using a type of ammunition appropriate to your weapon (a bullet if you're wielding a firearm)."
+   "Условие": "враг промахивается по вам дистанционной атакой используя тип боеприпасов, подходящий вашему оружию (пуля,",
+   "Требования": "вы используете незаряженное огнестрельное оружие или арбалет"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3206",
-  "source": "Guns & Gears (Remastered) pg. 119",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/instant%20return",
+  "source": "Пушки и шестерни"
  },
  "feat-3207": {
-  "name": "Ricochet Master",
-  "html": "<p>You have an eye for angles and can find shots that others believe are impossible. When using Ricochet Shot, you can bounce your bullet off up to two solid surfaces within your weapon's first range increment instead of just one.</p><p>In addition, a creature is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=16\">off-guard</a> the first time you attack it with a Ricochet Shot during an encounter.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=3213\">Ricochet Legend</a></p>",
-  "prereqText": "Ricochet Shot",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=3193\">Ricochet Shot</a>",
+  "name": "Мастер рикошета",
+  "html": "Ваш глаз намётан на углы и может найти места для выстрелов, которые другие считают невозможными. Когда вы используете\nРикошетный выстрел, вы можете отразить свою пулю от двух твёрдых поверхностей в пределах первого шага дистанции вашего\nоружия, вместо лишь одной. <br>\nВдобавок, существо <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнуто врасплох</a> в первый раз, когда вы атакуете его Рикошетным выстрелом во\nвремя сцены.",
+  "prereqText": "Рикошетный выстрел",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/3193\" href=\"https://pf2.ru/feats/ricochet shot\">Рикошетный выстрел</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3207",
-  "source": "Guns & Gears (Remastered) pg. 119",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/ricochet%20master",
+  "source": "Пушки и шестерни"
  },
  "feat-3208": {
-  "name": "Final Shot",
-  "html": "<p>You jam a triple charge of black powder into your weapon to unleash a devastating but risky and inaccurate attack. Interact to reload, expending three doses of black powder in addition to your normal black powder or ammunition, then Strike with your firearm against a creature within the weapon's first range increment. If you roll a success, the attack is instead a critical success, but if you roll a failure, the weapon <a href=\"https://2e.aonprd.com/Rules.aspx?ID=1649\">misfires</a>. Regardless of your roll, after the attack you're <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=16\">flat-footed</a> until the start of your next turn and <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=36\">stunned 1</a>.</p>",
+  "name": "Финальный выстрел",
+  "html": "Вы заряжаете тройной заряд чёрного пороха в своё оружие, чтобы сделать разрушительную, но рисковую и неточную атаку.\nВзаимодействуйте для перезарядки, тратя 3 порции чёрного пороха в дополнение к обычному количеству чёрного пороха или\nбоеприпасов, затем совершите Удар своим огнестрельным оружием в существо в пределах первого шага дистанции оружия. Если\nпри броске вы получаете успех, то он считается критическим успехом, но если при броске получаете провал, то оружие даёт\nосечку. Вне зависимости от вашего броска, после этой атаки, вы <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнуты врасплох</a> до начала своего\nследующего хода и <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/93\" href=\"https://pf2.ru/conditions/stunned\">шокированы 1</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're wielding an unloaded firearm."
+   "Требования": "вы используете незаряженное огнестрельное оружие"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3208",
-  "source": "Guns & Gears (Remastered) pg. 119",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/final%20shot",
+  "source": "Пушки и шестерни"
  },
  "feat-3209": {
-  "name": "Piercing Critical",
-  "html": "<p>Your attacks with your preferred weapons deal especially devastating wounds. When you Strike with a firearm or crossbow for which you have legendary proficiency, you critically succeed if you roll a 19 on the die, as long as that result is a success.</p>",
+  "name": "Критическое пронзание",
+  "html": "Ваши атаки с вашим предпочтительным оружием наносят особенно разрушительные ранения. Когда вы Ударяете огнестрельным\nоружием или арбалетом, в котором вы легендарны, вы получаете критический успех, если на d20 выпадает 19, при условии,\nчто этот результат был успехом.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3209",
-  "source": "Guns & Gears (Remastered) pg. 119",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/piercing%20critical",
+  "source": "Пушки и шестерни"
  },
  "feat-3211": {
-  "name": "Reach for the Stars",
-  "html": "<p>The sky's the limit, as long as you've got enough black powder. When you use Black Powder Boost, you can expend additional black powder or ammunition to boost yourself farther. For each dose of black powder or piece of firearm ammunition you spend in addition to your shot, you add another 10 feet to the height or distance of your <a href=\"https://2e.aonprd.com/Actions.aspx?ID=81\">Leap</a>, to a maximum of 5 boosts (a +50-foot status bonus). You must be wearing a dose of black powder or piece of ammunition, or have it in hand, to detonate it for a boost.</p><p>You can choose at which points in your Leap you detonate each boost, allowing you to change direction each time. You must then move in a straight line until you boost again or end your Leap.</p>",
-  "prereqText": "Black Powder Boost",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=3166\">Black Powder Boost</a>",
+  "name": "Дотянуться до звезд",
+  "html": "Пока у вас достаточно чёрного пороха, лишь небо вам предел. Когда вы используете Пороховой импульс, вы можете добавить\nбольше чёрного пороха или боеприпасов, чтобы запустить себя дальше. За каждую порцию чёрного пороха или патрон\nогнестрельного оружия, которые вы тратите вдобавок к вашему выстрелу, вы добавляете ещё 10 футов к высоте или дистанции\nвашего <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2298\" href=\"https://pf2.ru/actions/leap\">Прыжка</a>, с максимумом в 5 усилений (бонус состояния в +50 футов). Вы должны носить порцию чёрного\nпороха или патрон, или держать их в руке, чтобы взорвать их для ускорения.<br>\nВы можете выбрать, в какой момент вашего Прыжка вы взрываете каждую порцию, позволяя вам менять направление каждый раз.\nПосле этого вы должны двигаться по прямой линии, пока вы не взорвёте ещё одну порцию или не завершите Прыжок.",
+  "prereqText": "Пороховой импульс",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/3166\" href=\"https://pf2.ru/feats/black powder boost\">Пороховой импульс</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3211",
-  "source": "Guns & Gears (Remastered) pg. 119",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/reach%20for%20the%20stars",
+  "source": "Пушки и шестерни"
  },
  "feat-3210": {
-  "name": "Unerring Shot",
-  "html": "<p>Your senses are finely tuned to the slightest variations in the air, so much that you can place your shot exactly where you intend to aim it from any range possible with your weapon. When attacking with a ranged weapon in which you have master or greater proficiency, ignore the penalty from its range increment. (The weapon's maximum range is unchanged.) In addition, if your target has cover against your attack with such a weapon, it doesn't gain the bonus to AC if it has lesser cover, gets only the bonus of lesser cover if it has standard cover, or gains only the bonus of standard cover if it has greater cover.</p>",
+  "name": "Безошибочный выстрел",
+  "html": "Ваши чувства тонко настроены на малейшие колебания воздуха, настолько, что вы можете попасть именно туда куда вы\nцелились с любого возможного расстояния вашим оружием. Когда вы атакуете дистанционным оружием, в котором вы мастер или\nлучше, игнорируйте штраф за шаги дистанции. (Максимальная дистанция оружия не изменяется.) Также, если у вашей цели есть\nукрытие против вашей атаки таковым оружием, она не получает бонус к КБ если у неё частичное укрытие, получает лишь бонус\nчастичного укрытия если у неё обычное укрытие, и получает лишь бонус обычного укрытия если у неё есть надёжное укрытие.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3210",
-  "source": "Guns & Gears (Remastered) pg. 119",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/unerring%20shot",
+  "source": "Пушки и шестерни"
  },
  "feat-3212": {
-  "name": "Perfect Readiness",
-  "html": "<p>You prepare to fire with an instinctive speed and muscle memory that go beyond your conscious thoughts. You're permanently <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=32\">quickened</a>. You can use your extra action only to Step or Interact to reload.</p>",
+  "name": "Полная готовность",
+  "html": "Вы готовитесь выстрелить с инстинктивной скоростью и мышечной памятью которые опережают ваше осознанное мышление. Вы\nполучаете постоянное <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/89\" href=\"https://pf2.ru/conditions/quickened\">ускорение</a>. Вы можете использовать ваше дополнительное действие только чтобы\nШагнуть либо использовать Взаимодействие для перезарядки.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3212",
-  "source": "Guns & Gears (Remastered) pg. 119",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/perfect%20readiness",
+  "source": "Пушки и шестерни"
  },
  "feat-3213": {
-  "name": "Ricochet Legend",
-  "html": "<p>The more obstacles between you and your target, the deadlier your shots become, as you ricochet off multiple surfaces to hit them. When using Ricochet Shot, your shot can bounce off of any surface within your weapon's first three range increments and the target can't benefit from cover unless they have total cover on all sides.</p><p>In addition, a creature must attempt a Will save against your class DC the first time in an encounter you attack it with a Ricochet Shot. If it fails, it's <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=36\">stunned 2</a> and is unable to determine where your shot originated.</p>",
-  "prereqText": "Ricochet Master",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=3207\">Ricochet Master</a>",
+  "name": "Легенда рикошета",
+  "html": "Чем больше препятствий между вами и вашей целью, тем смертельней становятся ваши выстрелы, отражающиеся от нескольких\nповерхностей чтобы найти свою цель. Когда вы используете Рикошетный выстрел, ваш выстрел может отскочить от любой\nповерхности в пределах первых трёх шагов дистанции и цель не может получать преимущество от укрытия, если только она не\nобладает полным укрытием со всех сторон.<br>\nВ добавок, существо подвержено испытанию Воли против вашей классовой СЛ первый раз в сцене когда вы атакуете его с\nРикошетным выстрелом. Если оно проваливает испытание, оно получает состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/93\" href=\"https://pf2.ru/conditions/stunned\">шок 2</a> и не способно\nопределить откуда был сделан выстрел.",
+  "prereqText": "Мастер рикошета",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/3207\" href=\"https://pf2.ru/feats/ricochet master\">Мастер рикошета</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3213",
-  "source": "Guns & Gears (Remastered) pg. 119",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/ricochet%20legend",
+  "source": "Пушки и шестерни"
  },
  "feat-3214": {
-  "name": "Slinger's Reflexes",
-  "html": "<p>Your ability to react to unexpected circumstances is preternaturally sharp. At the start of each creature's turn, you gain an additional reaction you can use on only that turn to use a gunslinger reaction.</p>",
+  "name": "Рефлексы стрелка",
+  "html": "Ваша способность реагировать на необычные обстоятельства сверхъестественно остра. В начале хода каждого существа, вы\nполучаете дополнительное ответное действие, которое можете использовать только в этот ход, чтобы совершить ответное\nдействие стрелка.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3214",
-  "source": "Guns & Gears (Remastered) pg. 119",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/slinger's%20reflexes",
+  "source": "Пушки и шестерни"
  }
 };

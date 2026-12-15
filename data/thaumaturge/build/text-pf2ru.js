@@ -2,28 +2,25 @@
 (window.CLASS_TEXT = window.CLASS_TEXT || {})["pf2ru"] = {
  "root": {
   "name": "Тауматург",
-  "html": "A hunter of the supernatural who wields implements and esoterica, exploiting the weaknesses of any foe. Implements are chosen above the tree: the first at 1st level, a second at 5th and a third at 15th.<hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=69\">Esoteric Lore</a></h4><p>Your experience with the unknown has taught you about strange phenomena of every kind. You become trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=41\">Esoteric Lore</a>, a special lore skill that can be used to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2367\">Recall Knowledge</a> regarding haunts, curses, and creatures of any type, but that can't be used to Recall Knowledge of other topics. Unlike a normal Lore skill, you use Charisma as your modifier on Esoteric Lore checks. You also gain the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5142\">Dubious Knowledge</a> skill feat.</p><p>At 3rd level, you become an expert in Esoteric Lore; at 7th level, you become a master in Esoteric Lore; and at 15th level, you become legendary in Esoteric Lore.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Actions.aspx?ID=3545\">Exploit Vulnerability</a></h4><p>You scour your experiences and learning to identify something that might repel your foe. You retrieve an object from your esoterica with the appropriate supernatural qualities, then use your implement to stoke the remnants of its power into a blaze. Select a creature you can see and attempt an <a href=\"https://2e.aonprd.com/Skills.aspx?ID=41\">Esoteric Lore</a> check against a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2629\">standard DC</a> for its level, as you retrieve the right object from your esoterica and use your implement to empower it. You gain the following effects until you Exploit Vulnerabilities again.</p><p><b>Critical Success</b> You remember the creature's weaknesses, and as you empower your esoterica, you have a flash of insight that grants even more knowledge about the creature. You learn all of the creature's resistances, weaknesses, and immunities, including the amounts of the resistances and weaknesses and any unusual weaknesses or vulnerabilities, such as an <a href=\"https://2e.aonprd.com/MonsterFamilies.aspx?ID=452\">oni</a>'s bean panic. You can exploit either the creature's mortal weakness or personal antithesis (see below). Your unarmed and weapon Strikes against the creature also become magical if they weren't already.</p><p><b>Success</b> You recall an important fact about the creature, learning its highest weakness (or one of its highest weaknesses, if it has multiple with the same value) but not its other weaknesses, resistances, or immunities. You can exploit either the creature's mortal weakness or personal antithesis. Your unarmed and weapon Strikes against the creature also become magical if they weren't already.</p><p><b>Failure</b> Failing to recall a salient weakness about the creature, you instead attempt to exploit a more personal vulnerability. You can exploit only the creature’s personal antithesis. Your unarmed and weapon Strikes against the creature also become magical if they weren’t already.</p><p><b>Critical Failure</b> You couldn't remember the right object to use and become distracted while you rummage through your esoterica. You become <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> until the start of your next turn.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=69\">Implement's Empowerment</a></h4><p>The power of your implement can also be turned to the more common task of combat, its power adding to and amplifying the effects of runes and other magical empowerments. When you Strike, you can trace mystic patterns with an implement you're holding to empower the Strike, causing it to deal 2 additional damage per weapon damage die. Channeling the power requires full use of your hands. You don't gain the benefit of implement's empowerment if you are holding anything in either hand other than a single one-handed weapon, other implements, or esoterica, and you must be holding at least one implement to gain the benefit.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=69\">Second Implement</a></h4><p>You've added another implement of power to your toolkit. You choose a second implement, which must be a different type of implement than your first. You gain the initiate benefit of your new implement.</p><p>While you're holding an implement in one hand, you can quickly switch it with another implement you're wearing to use an action from the implement you're switching to. To do so, you can Interact as a free action immediately before executing the implement's action. This allows you to meet requirements of having an implement in hand to use its action. For example, if you had your lantern implement in one hand, a weapon in the other, and a chalice implement you were wearing, you could swap your lantern for your chalice to use its reaction.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=69\">Implement Adept</a></h4><p>You have deepened your connection to one of your implements, unlocking its adept power. Choose one of your implements and gain the adept benefit for that implement.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=69\">Intensify Vulnerability</a></h4><p>You've learned to use your implement to further assault your quarry. You gain the intensify vulnerability benefit of all of your implements, as well as the following action.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=69\">Second Adept</a></h4><p>You've improved your link to your second implement. You gain the adept benefit of your second implement.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=69\">Third Implement</a></h4><p>As you come closer to the culmination of your journey, you gain your final implement, completing your set of three. It must be a different type of implement than your first and second implements. You gain the initiate benefit and intensify vulnerability benefit of your new implement.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=69\">Implement Paragon</a></h4><p>You have unlocked the last secrets of an implement. Choose one of your implements that already gained the adept benefit; you gain the paragon benefit for that implement.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=69\">Unlimited Esoterica</a></h4><p>Your understanding of your esoterica becomes so complete that you can access your mystic tools without even thinking. You can use Exploit Vulnerability or Intensify Vulnerability as a free action, rather than a single action, though still with a frequency of only once per round.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=69",
-  "note": "Описание есть только в оригинале Archives of Nethys."
+  "html": "<h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/thaumaturge\">Знание эзотерики</a></h4>Благодаря обильному опыту общения с неизведанным вы набрались информации о всевозможных необычных явлениях. Вы изучаете\nЗнание эзотерики — особый навык Знания, при помощи которого можно\n<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2367\" href=\"https://pf2.ru/actions/recall knowledge\">Вспомнить информацию</a> о видениях, проклятиях и любых существах; его нельзя использовать для\nчего-либо ещё. В отличие от большинства Знаний, вы добавляете к проверкам Знания (эзотерика) не модификатор Интеллекта,\nа модификатор Харизмы. Кроме того, вы получаете черту навыка <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5142\" href=\"https://pf2.ru/feats/dubious knowledge\">Сомнительные знания</a>.\n<br>\nНа 3 уровне ваш уровень умения для Знания эзотерики повышается до экспертного, на 7 уровне — до мастерского, а на\n15 уровне — до легендарного.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/thaumaturge\">Выявление уязвимостей</a></h4>Вам отлично известно, что у каждого существа есть какая-то своя слабость — и не важно, насколько это существо редко\nвстречается. Подобрав нужную вещь и наделив её толикой силы, вы способны сразить даже самое непобедимое чудовище.\n<br>\nВы получаете действие Выявление уязвимостей.\nВы можете использовать Выявление уязвимостей двумя разными путями: либо уделив особое внимание тем вещам, которые можно\nпротивопоставить всем существам данного вида, либо положиться на импровизацию и, воспользовавшись своими знаниями, выявить особую\nличную уязвимость встреченного существа. И хотя для использования второго метода вы можете обойтись без подробной информации, подобная\nличная уязвимость обычно оказывается слабее общих уязвимостей вида.\n<br>\n<b>Смертельный изъян:</b> вспомнив слабые стороны существа, вы подбираете идейно подходящий предмет из вашей эзотерической коллекции, который позволил бы в\nполной мере воспользоваться обнаруженной уязвимостью. Ваши безоружные Удары и Удары оружием активируют самую сильную из уязвимостей,\nвычисленных вами при помощи Выявления уязвимостей, даже если не наносят урон нужного типа; этот эффект работает не только на цель\nВыявления уязвимостей, но и на всех прочих существ того же вида (но не на других существ с аналогичной уязвимостью). Например, сражаясь\nсо стаей оборотней, вы можете использовать серебряную стружку или толчёный лунный камень, чтобы наносить дополнительный урон за счёт\nуязвимости к серебру любому из оборотней, однако при этом вы не будете наносить дополнительный урон иным существам, даже если\nу них тоже есть уязвимость к серебру.\n<br>\n<b>Личный антитезис:</b> полагаясь на импровизацию, вы демонстрируете существу определённый предмет из вашей эзотерической коллекции, который будет\nнеприятен ему лично: например, почувствовав его склонность к тирании, вы можете воспользоваться обрывком цепи, которая когда-то\nудерживала пленника. Тем самым вы создаёте у существа особую уязвимость: это существо (и только оно) получает уязвимость к вашим\nбезоружным Ударам и Ударам оружием, равную 2 + половина вашего уровня.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/thaumaturge\">Сила орудия</a></h4>Мощь, которой обладает ваше орудие, можно использовать и для вполне обыденных целей — например, чтобы\nусиливать эффекты рун и других зачарований. Совершая Удар, вы можете при помощи орудия чертить в воздухе\nособые мистические узоры; урон от Удара при этом увеличивается на 2 за каждую кость урона оружия. Для того, чтобы\nв должной мере использовать силу орудия, вам требуется полностью задействовать руки; вы не получаете описанного\nпреимущества в том случае, если не держите в руках ни одного орудия или если держите что-либо помимо одноручного оружия,\nорудий и вещиц из вашей эзотерической коллекции.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/thaumaturge\">Второе орудие</a></h4>Вы научились использовать новые орудия. Выберите ещё одно орудие отличного от первого типа. Вы получаете\nпреимущества ознакомления с этим орудием.\n<br>\nКогда вы держите в руке одно орудие, но хотите применить действие, выполняющееся с помощью другого орудия, вы можете быстро\nзаменить одно орудие на другое. При этом вы совершаете Взаимодействие в качестве свободного действия, идущего непосредственно\nперед тем действием, которым вы используете доставаемое орудие; это позволяет выполнить требования по наличию у вас\nв руках определённого орудия. Например, если вы держите в одной руке орудие-фонарь, в другой — оружие, и у вас при себе\nимеется орудие-кубок, то вы можете убрать фонарь, достать вместо него кубок и немедленно использовать действие, для которого\nвам необходимо держать в руках кубок.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/thaumaturge\">Знаток орудий</a></h4>Ваша связь с одним из ваших орудий стала прочнее. Выберите одно из орудий; вы получаете преимущества знатока для\nэтого орудия.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/thaumaturge\">Раскрытие уязвимостей</a></h4>Вы выяснили, как использовать свои орудия для того, чтобы нанести больший вред цели. Вы получаете преимущества\nраскрытия уязвимостей для всех своих орудий, а также следующее действие.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/thaumaturge\">Знаток второго орудия</a></h4>Ваша связь с орудиями стала ещё сильнее. Вы получаете преимущества знатока для второго орудия.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/thaumaturge\">Третье орудие</a></h4>Приблизившись к пику своего развития как тауматурга, вы научились обращаться с ещё одним, третьим орудием. Выберите\nодно орудие отличного от первых двух типа. Вы получаете преимущества ознакомления и преимущества раскрытия уязвимостей\nдля этого орудия.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/thaumaturge\">Эталонное орудие</a></h4>Вы раскрыли все секреты одного из своих орудий. Выберите одно из орудий, с которым вы уже получили преимущества знатока;\nвы получаете преимущества эталонного мастерства для этого орудия.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/thaumaturge\">Виртуозный коллекционер</a></h4>Вы настолько сроднились со своей эзотерической коллекцией, что используете её совершенно машинально. Вы можете\nиспользовать Выявление уязвимостей или Раскрытие уязвимостей в качестве свободного действия; тем не менее, частота\nих использования по-прежнему составляет 1 раз в раунд.\n        </div>\n      </div>\n      <div class=\"non-print\">\n      </div>\n    </div>\n    <div class=\"tab-content\"",
+  "url": "https://2e.aonprd.com/Classes.aspx?ID=69"
  },
  "group-implement": {
   "name": "Инструменты",
-  "html": "<p>Your implement is a special object of symbolic importance: your badge as you treat with the supernatural and a powerful tool if things turn violent. Choose an implement. You begin play with a mundane item of that type, and you gain the initiate benefit for that implement. While an implement is useful to you, it typically has no value if sold. If you acquire a new object of the same general implement type, you can switch your implement to the new object by spending 1 day of downtime with the new item. As you advance as a thaumaturge, you will collect up to three implements and unlock the hidden potential stored within each, so you can mix and match their benefits to suit your situation.</p><p>While your implements are your primary tools in your dealings with the supernatural, you know the value of always being prepared. You constantly collect and carry various smaller mystic objects, bits of materials with paranormal affinities, and items used in folk practices: your esoterica. These might include cold-iron nails, scraps of scrolls and scriptures, fragments of bones purportedly from a saint, and other similar objects. You keep your esoterica in easy-to-access places on your person and are well practiced in brandishing your implement and esoterica together, so you can draw and use esoterica with the same hand you're using to wield an implement.</p><p>Implements can be found <a href=\"https://2e.aonprd.com/Implements.aspx\">here</a></p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=69"
+  "html": "Ваше орудие — предмет большого символического значения. Это и знак, который отличает вас при столкновении со\nсверхъестественным, и мощный инструмент в тех случаях, когда дело доходит до драки. Выберите одно орудие тауматурга.\nВы начинаете игру с обычным предметом выбранного типа и получаете преимущества ознакомления с этим орудием. Хотя\nлично вам орудие приносит немалую пользу, другие им воспользоваться не могут, и потому оно обычно не имеет цены\nпри продаже. Найдя или купив другой предмет того же типа, вы можете сделать его своим новым орудием вместо предыдущего,\nпотратив на это 1 день свободного времени. По мере вашего развития как тауматурга вы сможете собрать коллекцию из\nтрёх различных орудий, комбинируя их возможности в зависимости от того, чего требуют обстоятельства.\n<br>\nХотя ваш основной инструмент при работе со сверхъестественным — это ваше орудие, вы прекрасно понимаете, насколько\nважно быть готовым ко всему. Вы неустанно собираете различные вещицы, обладающие символическим значением, кусочки\nобладающих особыми свойствами материалов и всевозможные предметы, используемые народными знахарями и мистиками. Всё\nэто составляет вашу эзотерическую коллекцию, и входить в неё может практически что угодно: от обрывков магических\nсвитков и кусочков костей святых до гвоздей из холодного железа. Вы всегда стараетесь держать свою коллекцию под рукой,\nи к тому же навострились использовать её одновременно с орудием: вы можете доставать предметы из\nсвоей эзотерической коллекции той же рукой, в которой держите орудие.",
+  "url": "https://pf2.ru/classes/thaumaturge"
  },
  "implement-amulet": {
-  "name": "Amulet",
-  "html": "<p>Amulets are items carried for good luck and protection. Your amulet might be a magical diagram, a religious symbol, a preserved body part such as a rabbit's foot, or a lucky coin. Amulet implements are associated with the harrow suit of shields and the astrological signs of the bridge and the ogre.</p><p>The protective aspects of your amulet can shield you and your allies from harm. You gain the Amulet’s Abeyance reaction.</p><p>Your amulet offers continued protection. When you use Amulet’s Abeyance, you or your ally chooses one type of damage dealt by the triggering attack and gains resistance 5 against that damage type until the start of your next turn. At 15th level, this lingering resistance increases from 5 to 10.</p><p>Your amulet repels the creature’s attempts to harm you. You gain a +2 status bonus to AC and saves against the target of your Exploit Vulnerability.</p><p>Your amulet provides sanctuary even against wide-scale attacks. When you use Amulet's Abeyance, you target yourself and all allies within 15 feet. Each target gains both the initial resistance against the triggering damage and the lingering resistance from your amulet's adept benefit; the allies gain the lingering resistance even if they would not have taken any of the initial triggering damage. If the foe's attack deals multiple damage types, each target can separately choose the damage type to gain lingering resistance against.</p>",
-  "url": "https://2e.aonprd.com/Implements.aspx?ID=17",
-  "source": "Dark Archive (Remastered)",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Амулет",
+  "html": "Амулеты — это предметы, которые носят для защиты от посторонних воздействий или ради того, чтобы привлекать удачу. Ваш амулет может быть,\nнапример, магической диаграммой, символом какой-то религии, мумифицированной частью тела вроде кроличьей лапки или счастливой монеткой.\nОрудия-амулеты ассоциируются с мастью щитов и с астрологическими знаками моста и огра.\n<h2 class=\"h2-header\">Ознакомление</h2>\nЗащитные свойства вашего амулета оберегают от вреда как вас, так и ваших союзников. Вы получаете ответное действие Отпор амулета.\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-3548-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-3548-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-3548-level-ru\"></span>\n    </div>\n    <div id=\"action-3548-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-3548-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-3548-text-ru\"> loading...</div>\n</div>\n</div>\n<h2 class=\"h2-header\">Познание\n<span class=\"item-type\">Уровень 7</span>\n</h2>\nОбережные эффекты вашего амулета сохраняются на протяжении некоторого времени. Когда вы используете Отпор амулета, вы или ваш союзник\nвыбираете один из типов урона, наносимых спровоцировавшей атакой, и получаете устойчивость 5 к этому типу урона до конца вашего\nследующего хода. Начиная с 15 уровня устойчивость увеличивается до 10.\n<h2 class=\"h2-header\">Раскрытие уязвимостей\n<span class=\"item-type\">Уровень 9</span>\n</h2>\nВаш амулет сопротивляется попыткам нанести вам вред. Вы получаете бонус состояния +2 к КБ и испытаниям против цели вашего Выявления\nуязвимостей.\n<h2 class=\"h2-header\">Эталонное мастерство\n<span class=\"item-type\">Уровень 17</span>\n</h2>\nВаш амулет защищает даже от самых массивных атак. Когда вы используете Отпор амулета, целями становитесь и вы, и все союзники в\nрадиусе 15 футов. Все цели получают как начальную устойчивость спровоцировавшему урону, так и продолжительную устойчивость за счёт\nпреимуществ познания; ваши союзники получают продолжительную устойчивость даже в том случае, если не получили урона изначально. Если\nспровоцировавшая атака наносит урон нескольких типов, то каждая из целей может самостоятельно выбирать, к какому из типов урона получить\nустойчивость.",
+  "url": "https://pf2.ruhttps://pf2.ru/thaumaturgeimplements/amulet",
+  "source": "Dark Archive (Remastered)"
  },
  "implement-bell": {
-  "name": "Bell",
-  "html": "<p>Bells symbolize the power that sounds and emotions hold over others, soothing with one tone and startling with another. Bells, drums, finger cymbals, and other percussion instruments are most typical, but these implements can be any type of portable musical instrument that is played with one hand. Bell implements are associated with the astrological signs of the daughter and the blossom.</p><p>You can use your bell implement to create three different kinds of music, each of which weakens a foe in a different way. You gain the Ring Bell activity.</p><p>Your bell resonates powerfully, causing the effect to last longer. The conditions from Ring Bell last 3 rounds instead of 1 round.</p><p>Your reinforced bell can reach into the most basal part of the target's mind, priming it to be vulnerable to the bell's effects. When you successfully Strike the target of your Exploit Vulnerability, your bell implement plays a haunting tone and the creature takes a –2 status penalty on saves against your Ring Bell for 1 round, or a –3 status penalty on a critical hit. This effect has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=541\">auditory</a> trait</p><p>With your mastery of your bell, you can affect many foes with ease. All the condition values from Ring Bell increase to 2 (or 3 on a critical failure). Ring Bell can trigger off the Strike or spell of any enemy, not just the target of your Exploit Vulnerability; however, in that case, the condition lasts only until the start of your next turn.</p>",
-  "url": "https://2e.aonprd.com/Implements.aspx?ID=18",
-  "source": "Dark Archive (Remastered)",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Колокольчик",
+  "html": "Колокольчики символизируют власть звуков и эмоций над окружающей реальностью, даруя покой одной мелодией и приводя в ступор другой. На\nсамом деле, для этого годятся не только колокольчики, но и бубенцы, тамбурины, пальцевые тарелки и любые другие инструменты,\nна которых можно играть одной рукой. Орудия-колокольчики ассоциируются с астрологическими знаками дочери и цветения.\n<h2 class=\"h2-header\">Ознакомление</h2>\nС помощью колокольчика вы умеете наигрывать три различных мелодии, каждая из которых определённым образом ослабляет противника. Вы\nполучаете ответное действие Звон колокольчика.\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-3549-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-3549-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-3549-level-ru\"></span>\n    </div>\n    <div id=\"action-3549-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-3549-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-3549-text-ru\"> loading...</div>\n</div>\n</div>\n<h2 class=\"h2-header\">Познание\n<span class=\"item-type\">Уровень 7</span>\n</h2>\nКолокольчик в ваших руках необычайно сильно резонирует, и отзвуки создаваемых им мелодий некоторое время остаются в воздухе. Эффекты\nЗвона колокольчика длятся 3 раунда вместо 1.\n<h2 class=\"h2-header\">Раскрытие уязвимостей\n<span class=\"item-type\">Уровень 9</span>\n</h2>\nГулкий звон вашего колокольчика пробирает цель до самых костей. Когда вы совершаете успешный Удар против цели вашего Выявления уязвимостей,\nколокольчик издаёт особо зловещий звук, и цель получает штраф состояния –2 к испытаниям против вашего Звона колокольчика на\n1 раунд (при критическом попадании — штраф –3). Этот эффект обладает дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/541\" href=\"https://pf2.ru/traits/auditory\">слух</a>.\n<h2 class=\"h2-header\">Эталонное мастерство\n<span class=\"item-type\">Уровень 17</span>\n</h2>\nВы настолько овладели техникой использования колокольчика, что без труда можете воздействовать на нескольких противников разом. Значение\nвсех состояний, накладываемых вашим Звоном колокольчика, увеличивается до 2 (при критическом провале испытания — до 3). Удары и заклинания,\nсовершаемые не целью вашего Выявления уязвимостей, а другими существами, также провоцируют применение вами Звона колокольчика,\nоднако в таком случае его эффекты сохраняются только до начала вашего следующего хода.",
+  "url": "https://pf2.ruhttps://pf2.ru/thaumaturgeimplements/bell",
+  "source": "Dark Archive (Remastered)"
  },
  "implement-censer": {
   "name": "Censer",
@@ -33,60 +30,52 @@
   "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
  },
  "implement-chalice": {
-  "name": "Chalice",
-  "html": "<p>Chalice implements are vessels that fill with liquid, associating them with healing, nourishment, and life. Your chalice might be a traditional cup or goblet, but it could also be a small amphora, a polished gourd, or even a hollowed-out skull. Chalice implements are associated with the astrological signs of the mother and the newlyweds, as well as the sea dragon.</p><p>While holding your chalice, you can drink from it or feed its liquid to an ally to improve their health. You gain the Drink from the Chalice action.</p><p>The life essence shed from blood empowers your chalice. If you or an ally within 30 feet takes piercing or slashing damage from a foe’s critical hit or takes persistent bleed damage, Drinking from the Chalice before the end of your next turn grants that injured creature greater restoration to make up for its lost vitality. On a sip, the temporary Hit Points granted to the creature increase to twice your level. When drained, the chalice heals the creature 5 Hit Points for each level you have.</p><p>Your reinforced chalice can collect a creature’s life force from a distance to become empowered. While you’re within 30 feet of the target of your Exploit Vulnerability, you increase the effect if someone Drinks from the Chalice. Add additional temporary Hit Points equal to your level if the drinker sips, or add twice your level to the Hit Points regained if the drinker drains the chalice.</p><p>When you or an ally drain the chalice, the overwhelming vitality it's collected helps you overcome many ailments. Reduce the drinker's <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=61\">clumsy</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=71\">enfeebled</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=76\">frightened</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=94\">stupefied</a>, and <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=93\">stunned</a> values by 1. (This reduces the stunned condition only if it has a condition value, not when it has a duration.) The drinker also reduces its drained value by 1, but it can reduce its drained condition by Drinking from the Chalice only once per day.</p><p>In addition, the chalice attempts to <a href=\"https://2e.aonprd.com/Rules.aspx?ID=371\">counteract</a> all poisons, diseases, and curses afflicting the drinker, using half your level rounded up as the counteract rank and your class DC – 10 as the counteract modifier. If the chalice fails to counteract a given affliction for a drinker, it can't attempt to counteract that affliction again until midnight.</p>",
-  "url": "https://2e.aonprd.com/Implements.aspx?ID=19",
-  "source": "Dark Archive (Remastered)",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Чаша",
+  "html": "Чаши созданы для того, чтобы наполнять их жидкостями — причём в первую очередь теми из них, что ассоциируются с исцелением, насыщением и\nжизнью в целом. Ваша чаша может быть как роскошным кубком, так и обычной кружкой; может, это и вовсе небольшая амфора, выдолбленная\nтыква или даже отполированный череп. Орудия-чаши ассоциируются с астрологическими знаками матери и молодожёнов, а также со знаком\nморского дракона.\n<h2 class=\"h2-header\">Ознакомление</h2>\nСобирающаяся в вашей чаше жидкость дарует жизнь. Вы можете как отпить из неё сами, так и дать это сделать находящему рядом союзнику.\nВы получаете действие Испить из чаши.\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-3550-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-3550-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-3550-level-ru\"></span>\n    </div>\n    <div id=\"action-3550-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-3550-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-3550-text-ru\"> loading...</div>\n</div>\n</div>\n<h2 class=\"h2-header\">Познание\n<span class=\"item-type\">Уровень 7</span>\n</h2>\nВаша чаша способна поглощать жизненную энергию, заключённую в пролитой крови. Когда вы или ваш союзник в пределах 30 футов получаете\nколющий или режущий урон от критического удара или продолжительный урон от кровотечения, следующее Испитие из чаши, совершённое до конца\nвашего следующего хода, способно даровать пострадавшему большее исцеление, нежели обычно: при глотке получившее урон существо получает\nвременные ПЗ в количестве, равном вашему удвоенному уровню, а при осушении восстанавливает 5 ПЗ за каждый ваш уровень.\n<h2 class=\"h2-header\">Раскрытие уязвимостей\n<span class=\"item-type\">Уровень 9</span>\n</h2>\nВаша чаша обретает возможность впитывать жизненную силу других существ. Пока вы находитесь в пределах 30 футов от цели вашего Выявления\nуязвимостей, эффект Испития из чаши становится сильнее: при глотке количество получаемых существом временных ПЗ увеличивается на ваш\nуровень, а при осушении количество восстанавливаемых существом ПЗ увеличивается на ваш удвоенный уровень.\n<h2 class=\"h2-header\">Эталонное мастерство\n<span class=\"item-type\">Уровень 17</span>\n</h2>\nНакопленная вашей чашей жизненная энергия помогает преодолевать недуги. Осушившее чашу существо уменьшает значение своего\n<a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/76\" href=\"https://pf2.ru/conditions/frightened\">испуга</a>, <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/61\" href=\"https://pf2.ru/conditions/clumsy\">неуклюжести</a>, <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/94\" href=\"https://pf2.ru/conditions/stupefied\">ошеломления</a>, <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/71\" href=\"https://pf2.ru/conditions/enfeebled\">слабости</a> и <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/93\" href=\"https://pf2.ru/conditions/stunned\">шока</a>\nна 1 (значение шока уменьшается только в том случае, если оно есть; в случае, если он обладает длительностью, длительность не\nуменьшается). Значение <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/68\" href=\"https://pf2.ru/conditions/drained\">истощения</a> также уменьшается на 1, но только 1 раз в день для каждого существа.\n<br>\nКроме того, чаша при этом также пытается нейтрализовать все воздействующие на существо яды, болезни и проклятия, используя\nв качестве круга нейтрализации половину вашего уровня (с округлением вверх), а в качестве модификатора нейтрализации вашу классовую\nСЛ – 10. Если чаше не удаётся нейтрализовать недуг, она может попытаться сделать это повторно только после следующей полуночи.",
+  "url": "https://pf2.ruhttps://pf2.ru/thaumaturgeimplements/chalice",
+  "source": "Dark Archive (Remastered)"
  },
  "implement-lantern": {
-  "name": "Lantern",
-  "html": "<p>Lantern implements shine the light of revelation to part shadows and expose truth. You might use a common glass lantern, torch, paper lantern, or other similar light source. Lantern implements are associated with the harrow suit of stars and the astrological signs of the lantern bearer and the archer.</p><p>While you hold your lantern, its burning light leaves secrets no place to hide. You can light or extinguish your lantern with nothing but a thought, as a free action that has the concentrate trait. While lit, the lantern emits an aura of light in a 20-foot emanation; the aura has the light and magical traits. Everything in the aura is magically lit with bright light regardless of cover, and dim light extends beyond the aura an additional distance equal to the size of the aura. The aura's <a href=\"https://2e.aonprd.com/Rules.aspx?ID=371\">counteract</a> rank against magical darkness is equal to half your level rounded up.</p><p>The lantern's aura attempts to reveal the unseen. You and your allies in the lantern's aura gain a +1 status bonus to visual Perception checks to notice anything that is also within the aura and a +1 status bonus to checks to Recall Knowledge against creatures within the aura, as the light exposes their true natures. During exploration, even if you aren't Searching, the GM rolls a secret check for you to find traps, environmental hazards, haunts, and secrets (such as secret doors). The GM rolls each time a given hazard or secret comes within the lantern's aura. These effects have the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=644\">magical</a> and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=686\">revelation</a> traits.</p><p>In addition to the initiate benefits, when you hold your lantern, its light reveals the invisible and the ethereal. The lantern's aura of light increases to a 30-foot emanation. While you're holding your lantern, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=83\">invisible</a> and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=593\">ethereal</a> creatures within the aura become visible as rippling distortions, though they're still <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=62\">concealed</a>. This doesn't give you any special ability to affect a creature on the Ethereal Plane, but it ensures you're aware of the creatures' presence.</p><p>Your lantern's light flares and burns bright, leaving no shadows in which secrets and enemies can hide. The emanation of your lantern's aura doubles in size. Against the target of your Exploit Vulnerability, the status bonuses from the lantern's initiate benefit increase to +2. The creature takes a –2 status penalty to Deception checks and Stealth checks as long as it's within the aura. Additionally, the target of your Exploit Vulnerability can't be <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=62\">concealed</a> while it's in the lantern's aura, though it still can potentially become <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=79\">hidden</a> or <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=96\">undetected</a> using cover or means other than the concealed condition.</p><p>In addition to the other benefits, your lantern reveals all things as they truly are. The lantern's aura of light increases to a 40-foot emanation. While you're holding your lantern, the GM rolls a secret <a href=\"https://2e.aonprd.com/Rules.aspx?ID=371\">counteract</a> check against any <a href=\"https://2e.aonprd.com/Traits.aspx?ID=629\">illusion</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=657\">morph</a>, or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=670\">polymorph</a> effects that come within the lantern's aura, but only for the purpose of determining whether you and others can see through it (for instance, if the check succeeds against a polymorph spell, you can see the creature's true form, but you don't end the spell). Use half your level rounded up as the counteract rank and your class DC – 10 as the counteract modifier. On a failed counteract check, the lantern can't attempt to counteract that illusion, morph, or polymorph effect again until midnight. You can choose to leave any effect you discover intact instead of counteracting it.</p>",
-  "url": "https://2e.aonprd.com/Implements.aspx?ID=20",
-  "source": "Dark Archive (Remastered)",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Фонарь",
+  "html": "Фонари в силах не только развеять тень и осветить путь, но и позволить узреть истину. Вы можете использовать как классический стеклянный\nфонарь, так и факел, бумажный светильник или иной источник света. Орудия-фонари ассоциируются с мастью звёзд и астрологическими знаками\nсветоносца и лучника.\n<h2 class=\"h2-header\">Ознакомление</h2>\nПока вы держите в руках свой фонарь, его яркий свет не оставляет места для тайн. Вы можете зажечь или погасить фонарь одним лишь\nусилием воли, в качестве свободного действия с дескриптором «концентрация». Пока фонарь горит, он испускает ауру света в 20-футовой\nэманации; аура обладает дескрипторами «магический» и «свет». Всё, что находится в пределах ауры, освещено ярким светом вне\nзависимости от наличия укрытия; кроме того, аура обеспечивает тусклый свет во вдвое большей эманации. При противодействии\nэффектам магической тьмы ранг нейтрализации ауры равен половине вашего уровня (с округлением вверх).\n<br>\nИспускаемое фонарём сияние способно подсветить даже то, что обычно не узреть глазами. Вы и ваши союзники в пределах ауры фонаря получаете\nбонус состояния +1 к основанным на зрении проверкам Внимания для обнаружения всего, что находится в пределах ауры, а также бонус\nсостояния +1 к проверкам с целью Вспомнить информацию о находящихся в пределах ауры существах, поскольку свет раскрывает их истинную суть.\nВо время исследования ведущий совершает за вас тайные проверки для обнаружения попавших в пределы ауры фонаря ловушек, видений, природных\nопасностей и спрятанных объектов (например, потайных дверей) даже в том случае, если вы не заняты Обыском. Эти эффекты обладают\nдескрипторами <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/644\" href=\"https://pf2.ru/traits/magical\">магический</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/686\" href=\"https://pf2.ru/traits/revelation\">разоблачение</a>.\n<h2 class=\"h2-header\">Познание\n<span class=\"item-type\">Уровень 7</span>\n</h2>\nВаш фонарь отныне в силах осветить невидимое и эфирное. Размер ауры света увеличивается до 30-футовой эманации. Пока вы держите фонарь\nв руках, находящиеся в пределах ауры <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/83\" href=\"https://pf2.ru/conditions/invisible\">невидимые</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/593\" href=\"https://pf2.ru/traits/ethereal\">эфирные</a> существа становятся видимыми, хотя и весьма\nискажённо, за счёт чего они по-прежнему остаются <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/62\" href=\"https://pf2.ru/conditions/concealed\">плохо видимы</a>. Этот эффект никак не помогает воздействовать на существ,\nнаходящихся на Эфирном плане, однако позволяет узнать об их присутствии.\n<h2 class=\"h2-header\">Раскрытие уязвимостей\n<span class=\"item-type\">Уровень 9</span>\n</h2>\nВаш фонарь ярко вспыхивает, не оставляя ни малейшей тени, где мог бы спрятаться враг. Аура света, испускаемого вашим фонарём, становится\nкуда больше обычного — размер эманации удваивается. Для проверок, совершённых против цели вашего Выявления уязвимостей, бонусы от\nпреимуществ ознакомления с орудием-фонарём увеличиваются до +2. Пока цель находится в пределах ауры фонаря, она получает штраф\nсостояния –2 к проверкам Обмана и Скрытности, а также не может стать <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/62\" href=\"https://pf2.ru/conditions/concealed\">плохо видимой</a> (хотя по-прежнему может стать\n<a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/79\" href=\"https://pf2.ru/conditions/hidden\">спрятанной</a> или <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/96\" href=\"https://pf2.ru/conditions/undetected\">необнаруженной</a>, воспользовавшись укрытием или иными средствами, не связанными с\nплохой видимостью).\n<h2 class=\"h2-header\">Эталонное мастерство\n<span class=\"item-type\">Уровень 17</span>\n</h2>\nВаш фонарь способен показать вещи такими, какие они есть на самом деле. Размер ауры света увеличивается до 40-футовой эманации. Пока вы\nдержите фонарь в руках, ведущий совершает тайную проверку нейтрализации против каждого эффекта с дескриптором\n<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/629\" href=\"https://pf2.ru/traits/illusion\">иллюзия</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/657\" href=\"https://pf2.ru/traits/morph\">метаморфоза</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/670\" href=\"https://pf2.ru/traits/polymorph\">полиморф</a>, оказавшегося в пределах ауры, но лишь затем, чтобы\nопределить, видите ли вы и другие существа сквозь него или нет (например, успешная проверка нейтрализации против полиморфа позволит\nувидеть истинную форму существа, но сам полиморф не отменит). В качестве круга нейтрализации используется половина вашего уровня (с\nокруглением вверх), а в качестве модификатора нейтрализации — ваша классовая СЛ – 10. Если фонарю не удаётся нейтрализовать эффект,\nон может попытаться сделать это повторно только после следующей полуночи. Обнаружив подобный эффект, вы можете решить оставить его\nнетронутым вместо того, чтобы пытаться нейтрализовать.",
+  "url": "https://pf2.ruhttps://pf2.ru/thaumaturgeimplements/lantern",
+  "source": "Dark Archive (Remastered)"
  },
  "implement-mirror": {
-  "name": "Mirror",
-  "html": "<p>Mirror implements represent misdirection, illusion, and sleight of hand, bending and shifting a perspective and the way you look at things. While larger mirrors hold the same mystic connotations, thaumaturges always choose small, portable, handheld mirrors as implements so they can use them easily while adventuring. Mirror implements are associated with the harrow suit of keys, and the astrological signs of the stranger and the swallow.</p><p>You learn how to use your mirror to project another version of yourself whose realness is a matter of perspective. You gain the Mirror’s Reflection action.</p><p>Your mirror self shatters into punishing shards when damaged. When an enemy adjacent to one of your spaces damages you while your Mirror's Reflection is in effect, you can, as a free action, cause that version of you to explode into mirror shards. This ends Mirror's Reflection (establishing the remaining version of you as the real one) and deals slashing damage to all creatures in a 5-foot emanation around where your mirror self was. The damage is equal to 2 + half your level or the damage of the triggering attack, whichever is lower. You're immune to this damage.</p><p>Reinforcing your mirror lets it play tricks on your enemy's senses as it bends light this way or that. You become <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=62\">concealed</a> to the target of your Exploit Vulnerability as your mirror warps its perceptions. As normal for concealment where your overall location is still obvious, you can't use this concealment to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2404\">Hide</a> or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2405\">Sneak</a>.</p><p>You've become so skilled at reflecting yourself that you can combine making a reflection with your other movements to act right away. When you use Mirror's Reflection, you can have one of your selves immediately <a href=\"https://2e.aonprd.com/Actions.aspx?ID=3259\">Interact</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2301\">Seek</a>, or Strike.</p>",
-  "url": "https://2e.aonprd.com/Implements.aspx?ID=21",
-  "source": "Dark Archive (Remastered)",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Зеркало",
+  "html": "Зеркала символизируют иллюзии, уловки и ловкость рук, а также искажение пространства и его восприятия. Хотя крупные зеркала обладают той\nже мистической подоплёкой, что и маленькие, в качестве орудий тауматурги всегда выбирают портативные варианты, которые удобно держать\nв одной руке — просто потому, что их куда проще использовать во время путешествий. Орудия-зеркала ассоциируются с мастью ключей и\nастрологическими знаками незнакомца и ласточки.\n<h2 class=\"h2-header\">Ознакомление</h2>\nВы научились использовать зеркало для того, чтобы проецировать свою копию, причём кто из вас на самом деле реален — лишь вопрос\nперспективы. Вы получаете действие Отразиться в зеркале.\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-3553-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-3553-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-3553-level-ru\"></span>\n    </div>\n    <div id=\"action-3553-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-3553-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-3553-text-ru\"> loading...</div>\n</div>\n</div>\n<h2 class=\"h2-header\">Познание\n<span class=\"item-type\">Уровень 7</span>\n</h2>\nПри получении урона ваше отражение разлетается на множество осколков. Если во время действия Отражения в зеркале находящийся рядом с\nодной из ваших копий враг наносит вам урон, вы можете в качестве свободного действия заставить эту копию взорваться. Действие Отражения\nв зеркале прекращается (истинной копией оказывается уцелевшая), а все существа в 5-футовой эманации вокруг взорвавшегося отражения\nполучают режущий урон от осколков, равный 2 + половина вашего уровня или урону от спровоцировавшей атаки (смотря что меньше). Вы сами\nневосприимчивы к этому урону.\n<h2 class=\"h2-header\">Раскрытие уязвимостей\n<span class=\"item-type\">Уровень 9</span>\n</h2>\nВаше зеркало способно обмануть чувства противника, преломляя свет тем или иным образом. Вы становитесь <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/62\" href=\"https://pf2.ru/conditions/concealed\">плохо видимы</a>\nдля цели вашего Выявления уязвимостей. Эту плохую видимость нельзя использовать для того, чтобы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2404\" href=\"https://pf2.ru/actions/hide\">Спрятаться</a>\nили <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2405\" href=\"https://pf2.ru/actions/sneak\">Красться</a>, поскольку ваше местоположение остаётся очевидным.\n<h2 class=\"h2-header\">Эталонное мастерство\n<span class=\"item-type\">Уровень 17</span>\n</h2>\nВы столь виртуозно овладели искусством отражения, что научились сочетать создание своей копии с другими движениями. Сразу же после\nиспользования Отражения в зеркале одна из ваших копий может совершить  <i>Взаимодействие</i>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2301\" href=\"https://pf2.ru/actions/seek\">Поиск</a> или Удар.",
+  "url": "https://pf2.ruhttps://pf2.ru/thaumaturgeimplements/mirror",
+  "source": "Dark Archive (Remastered)"
  },
  "implement-regalia": {
-  "name": "Regalia",
-  "html": "<p>Regalia implements represent rulership, leadership, and social connections. While they differ in shape depending on regional customs and markers used to signify authority, common regalia implements are scepters, jeweled orbs, and heraldic banners. Regalia implements are associated with the harrow suit of crowns and the astrological signs of the patriarch and the sovereign dragon.</p><p>While you hold your regalia, you gain an air of authority and bolster the courage of allies who believe in you. Your regalia aids you when you attempt to convince others. You gain a +1 circumstance bonus to Deception, Diplomacy, and Intimidation checks. Allies who can see you can use <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2625\">Follow the Expert</a> to follow you even if you're only trained in a skill and not an expert, due to the competence you clearly exude. When they do, the circumstance bonus they gain from Following the Expert is +1.</p><p>You stoke courage even against impossible odds. While holding your regalia, you gain an inspiring aura affecting you and all allies in a 15-foot emanation who can see you, granting them a +1 status bonus to saving throws against fear. At the end of your turn, at the same time you would reduce your <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=76\">frightened</a> value by 1, you reduce the frightened value of all allies within your inspiring aura by 1. Your aura has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=590\">emotion</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=647\">mental</a>, and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=727\">visual</a> traits.</p><p>Your regalia's power increases, and so do the abilities it grants. The circumstance bonus you gain to Deception, Diplomacy, and Intimidation increases to +2, as long as you have master proficiency in each skill. When others use Follow the Expert to follow you, you grant them a +2 circumstance bonus if you are trained, +3 if you have expert proficiency, or +4 if you have master or legendary proficiency.</p><p>The courage your aura instills grows stronger. The +1 status bonus now applies to all saving throws against mental effects, rather than only against fear, and you and allies in your aura gain a +2 status bonus to damage rolls. At 11th level, this increases to a +3 status bonus to damage rolls, and at 17th level, this increases to a +4 status bonus to damage rolls.</p><p>Your regalia implement makes you seem more confident and inspiring with each success. Whenever you successfully Strike the target of your Exploit Vulnerability, choose an ally that you can see. That ally gains a +1 circumstance bonus to its attack rolls against the creature until the beginning of your next turn. If the attack roll was a critical hit, the circumstance bonus increases to +2.</p><p>Your regalia grants you the true gravitas of rulership, tying together the hearts and minds of your allies and making it impossible for you to leave a bad impression. If you roll a critical failure on a check to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2394\">Coerce</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2392\">Make an Impression</a>, or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2393\">Request</a>, you get a failure instead. When others use Follow the Expert to follow you, you grant them a +3 circumstance bonus if you are trained or +4 if you are an expert or above.</p><p>Allies in your inspiring aura aren't <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> from being flanked unless you too are flanked. If one of your allies in the aura is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=61\">clumsy</a>, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=71\">enfeebled</a>, frightened, <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=91\">sickened</a>, or <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=94\">stupefied</a>, the status penalty your ally takes from the condition is 1 lower than the condition's value as long as the ally remains in the aura, unless you too are affected by the same condition.</p>",
-  "url": "https://2e.aonprd.com/Implements.aspx?ID=22",
-  "source": "Dark Archive (Remastered)",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Регалия",
+  "html": "Регалия — символ власти, лидерства и общественных связей. Хотя их внешний вид может значительно разниться в зависимости от региона,\nк самым известным видам регалий можно отнести скипетры, державы и геральдические знамёна. Орудия-регалии ассоциируются с мастью корон\nи астрологическими знаками патриарха и драконьего владыки.\n<h2 class=\"h2-header\">Ознакомление</h2>\nСжимая в руках регалию, вы излучаете властность, вселяя мужество в сердца полагающихся на вас союзников. Регалия также развивает ваш\nдар убеждения. Вы получаете ситуативный бонус +1 к проверкам Дипломатии, Запугивания и Обмана. Союзники, которые вас видят, могут\n<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2625\" href=\"https://pf2.ru/actions/follow the expert\">Следовать вашему примеру</a>, даже если вы не являетесь экспертом в используемом навыке, а он лишь изучен вами; в таком\nслучае ситуативный бонус от Следования примеру равен +1.\n<br>\nОдного взгляда на вашу регалию достаточно для того, чтобы душа наполнилась решимостью и отвагой. Пока вы держите регалию в руках,\nвас окружает воодушевляющая аура: вы и все ваши союзники в 15-футовой эманации, которые вас видят, получаете бонус состояния +1 к\nиспытаниям против эффектов с дескриптором «ужас». В конце каждого вашего хода, одновременно с тем, когда значение вашего\n<a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/76\" href=\"https://pf2.ru/conditions/frightened\">испуга</a> должно уменьшиться на 1, на 1 уменьшается также и значение испуга всех ваших союзников в пределах ауры. Аура\nобладает дескрипторами  <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/727\" href=\"https://pf2.ru/traits/visual\">зрение</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/647\" href=\"https://pf2.ru/traits/mental\">ментальный</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/590\" href=\"https://pf2.ru/traits/emotion\">эмоции</a>.\n<h2 class=\"h2-header\">Познание\n<span class=\"item-type\">Уровень 7</span>\n</h2>\nВаша регалия набирает силу. Предоставляемый ею ситуативный бонус к проверкам Дипломатии, Запугивания и Обмана увеличивается до +2, если\nвы мастер в используемом для проверки навыке. <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2625\" href=\"https://pf2.ru/actions/follow the expert\">Следующие вашему примеру</a> союзники получают ситуативный бонус +2, если навык\nвами изучен, +3, если вы в нём эксперт, и +4, если вы мастер или легенда.\n<br>\nОкружающая вас воодушевляющая аура также становится сильнее. Аура предоставляет бонус состояния +1 против любых эффектов с дескриптором\n«ментальный»; кроме того, вы и находящиеся в пределах ауры союзники получаете бонус состояния +2 к броскам урона. Начиная с 11 уровня\nэтот бонус увеличивается до +3, а начиная с 17 — до +4.\n<h2 class=\"h2-header\">Раскрытие уязвимостей\n<span class=\"item-type\">Уровень 9</span>\n</h2>\nБлагодаря несомой регалии вы производите всё большее впечатление с каждым последующим успехом. Совершив успешный Удар по цели вашего\nВыявления уязвимостей, выберите союзника, которого видите. Этот союзник получает ситуативный бонус +1 к проверкам атаки против той же\nцели до начала вашего следующего хода; в случае критического попадания бонус увеличивается до +2.\n<h2 class=\"h2-header\">Эталонное мастерство\n<span class=\"item-type\">Уровень 17</span>\n</h2>\nС регалией в руках вы выглядите как прирождённый лидер, соединяющий воедино сердца и умы ваших союзников и не оставляющий места\nдля негативного впечатления. Критические провалы проверок для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2393\" href=\"https://pf2.ru/actions/request\">Просьбы</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2394\" href=\"https://pf2.ru/actions/coerce\">Угрозы</a> и\n<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2392\" href=\"https://pf2.ru/actions/make an impression\">Улучшения впечатления</a> считаются для вас обычными провалами. <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2625\" href=\"https://pf2.ru/actions/follow the expert\">Следующие вашему примеру</a> союзники получают\nситуативный бонус +3, если навык вами изучен, и +4 на экспертном и более высоком уровне умения.\n<br>\nНаходящихся в вашей воодушевляющей ауре союзников невозможно <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнуть врасплох</a> за счёт взятия в тиски, если вы также\nне взяты в тиски. Если на находящегося в вашей воодушевляющей ауре союзника воздействует <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/76\" href=\"https://pf2.ru/conditions/frightened\">испуг</a>,\n<a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/61\" href=\"https://pf2.ru/conditions/clumsy\">неуклюжесть</a>, <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/94\" href=\"https://pf2.ru/conditions/stupefied\">ошеломление</a>, <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/71\" href=\"https://pf2.ru/conditions/enfeebled\">слабость</a> или <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/91\" href=\"https://pf2.ru/conditions/sickened\">тошнота</a>, штрафы состояния\nот этих состояний уменьшаются на 1, если только вы не подвержены тому же самому состоянию.",
+  "url": "https://pf2.ruhttps://pf2.ru/thaumaturgeimplements/regalia",
+  "source": "Dark Archive (Remastered)"
  },
  "implement-shield": {
-  "name": "Shield",
-  "html": "<p>As a universal symbol of defense, a shield wards against a variety of effects and is associated with guardianship, vigilance, and guidance. You can choose only shields with a Bulk of 1 or less as an implement, which allows you to position your shield while managing your esoterica. Shield implements are associated with the harrow suit of shields and the astrological signs of the lantern bearer, the bridge, and the patriarch.</p><p>You gain the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5212\">Shield Block</a> general feat. If your shield implement would be reduced to 0 Hit Points, it’s instead reduced to 1 Hit Point, its circumstance bonus to AC when you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2316\">Raise a Shield</a> is reduced by 1 (this can’t reduce the bonus below 0), and you can’t Shield Block with your shield implement until it loses the broken condition. You can still use your shield as an implement when it has the <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=60\">broken</a> condition.</p><p>At 5th level, whenever you Exploit Vulnerability, you can also Raise a Shield as a free action.</p><p>When you have your shield implement raised, you gain a status bonus to your saves against spells and other magic effects equal to your circumstance bonus to AC from your shield. In addition, damage you take as a result of a spell or magical effect while your Shield is Raised can trigger your <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5212\">Shield Block</a> reaction, even if the damage isn’t physical.</p><p>Every drop of blood you spill bolsters your shield. If you succeed at a Strike against the target of your Exploit Vulnerability, your shield regains a number of Hit Points equal to half your level. If your shield is already at full Hit Points, you instead increase your shield’s Hardness by your Charisma modifier until the beginning of your next turn. These effects aren’t cumulative if you hit with more than one Strike.</p><p>When you have your shield implement raised, the circumstance bonuses from your shield (both to AC and to saves against spells and other magic effects) also apply to all your allies within 15 feet. You can use your Shield Block reaction in defense of yourself or any of your allies within 15 feet.</p>",
-  "url": "https://2e.aonprd.com/Implements.aspx?ID=11",
-  "source": "Battlecry!",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Щит",
+  "html": "Являясь универсальным символом защиты, щит оберегает от различных воздействий и ассоциируется с опекой, бдительностью и руководством. В качестве орудия вы можете выбрать только щиты с массой 1 или менее, что позволяет вам поднимать щит и одновременно с этим пользоваться эзотерикой. Орудия-щиты ассоциируются с мастью щитов и астрологическими знакам светоносца, моста и патриарха.\n<h2 class=\"h2-header\">Ознакомление</h2>\nВы получаете общую черту <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5212\" href=\"https://pf2.ru/feats/shield block\">Блок щитом</a>. Если ПЗ вашего орудия-щита опускаются до 0, вместо этого они уменьшаются до 1, ситуативный бонус к КБ при действии <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2316\" href=\"https://pf2.ru/actions/raise a shield\">Поднимаете щит</a> снижается до 1 (бонус не может уменьшиться до 0), и вы не можете использовать \"Блок щитом\" этим орудием, пока оно находится в состоянии поломка. Вы всё ещё можете использовать щит как орудие, даже если оно <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/60\" href=\"https://pf2.ru/conditions/broken\">поломано</a>.<br>\nНа 5 уровне, когда вы используете \"Выявление уязвимости\", вы также можете совершить действие \"Поднять щит\" как свободное действие.\n<h2 class=\"h2-header\">Познание\n<span class=\"item-type\">Уровень 7</span></h2>\nКогда вы поднимаете своё орудие-щит, вы получаете бонус состояния к испытаниям против заклинаний и других магических эффектов, равный ситуативному бонусe к КБ от вашего щита. Кроме того, урон, который вы получаете от заклинания или магического эффекта, пока ваш щит поднят, может спровоцировать ответное действие <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5212\" href=\"https://pf2.ru/feats/shield block\">Блок щитом</a>, даже если этот урон не является физическим.\n<h2 class=\"h2-header\">Раскрытие уязвимостей\n<span class=\"item-type\">Уровень 9</span></h2>\nКаждая пролитая вами капля крови укрепляет ваш щит. Если вам удастся нанести удар по объекту вашего \"Выявления уязвимости\", ваш щит восстановит количество ПЗ, равное половине вашего уровня. Если у вашего щита уже полные ПЗ, вы увеличиваете его Твёрдость на значение модификатора Харизмы до начала вашего следующего хода. Эти эффекты не суммируются, если вы наносите более одного удара.\n<h2 class=\"h2-header\">Эталонное мастерство\n<span class=\"item-type\">Уровень 17</span></h2>\nКогда вы поднимаете своё орудие-щит, ситуативный бонус от него (как к КБ, так и к испытаниям против заклинаний и других магических эффектов) также распространяется на всех ваших союзников в пределах 15 футов. Вы можете использовать ответное действие \"Блок щитом\" для защиты себя или любого союзника в пределах 15 футов.",
+  "url": "https://pf2.ruhttps://pf2.ru/thaumaturgeimplements/shield",
+  "source": "Battlecry!"
  },
  "implement-tome": {
-  "name": "Tome",
-  "html": "<p>Tome implements embody lost knowledge and otherworldly insights. While a weathered book is most common, tome implements can have as many different form factors as there are ways to store knowledge, from carved clay tablets to bundles of knotted cords. Tome implements are associated with the harrow suit of books and the astrological signs of the stargazer and the underworld dragon.</p><p>While you hold your tome, lines of text appear on the open pages, revealing useful information. While you hold your tome, you gain a +1 circumstance bonus to all skill checks to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2367\">Recall Knowledge</a>.</p><p>During your daily preparations, you can gain the trained proficiency rank in two skills of your choice until you prepare again. You retain the benefit as long as the tome is on your person, even if you aren't holding it. At 3rd level, you're an expert in one of the skills and trained in the other, and at 5th level, you're an expert in both skills. Since these proficiencies are temporary, you can't use them as a prerequisite for a skill increase or a permanent character option like a feat.</p><p>In addition to the initiate benefits, your tome inscribes insights into creatures that you can use to strike them down. While holding your tome, at the start of your turn each round, attempt a check to Recall Knowledge about a creature of your choice that you're observing. If this check succeeds, you gain a +1 circumstance bonus to your next attack roll against that creature before the start of your next turn. When you gain temporary skill proficiencies during your daily preparations, one is at expert proficiency and the other at master proficiency. At 9th level, you have master proficiency in both.</p><p>Your tome's power not only reads a creature's present but even records its future actions. When you use Intensify Vulnerability, roll a d20 and set the result aside. At any time until the start of your next turn, you can use the d20 result you set aside for an attack roll to Strike the target of your Exploit Vulnerability, instead of rolling a new d20; this is a fortune effect.</p><p>In addition to the other benefits, your tome's information alerts you to ambushes and attacks from your foes. While holding your tome, you can always roll a skill check for initiative against creatures or haunts using Esoteric Lore. If you do, you gain a +3 circumstance bonus to your initiative roll.</p><p>The initiate benefit's circumstance bonus to Recall Knowledge from holding your tome increases from +1 to +2. When you succeed at the Recall Knowledge check granted by the tome's adept benefit, the bonus applies to all attack rolls you make before the start of your next turn, not just your next one. Lastly, when you gain temporary skill proficiencies, both are legendary.</p>",
-  "url": "https://2e.aonprd.com/Implements.aspx?ID=23",
-  "source": "Dark Archive (Remastered)",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Фолиант",
+  "html": "Фолианты олицетворяют утраченные знания и явившиеся из иных миров откровения. Хотя чаще всего орудие-фолиант представляет собой обычную\nпотрёпанную книгу, на самом деле для этой роли подходит любой предмет, связанный с идеей хранения информации: от глиняных табличек до\nверёвок с навязанными узелками. Орудия-фолианты ассоциируются с мастью книг и астрологическими знаками звездочёта и подземного дракона.\n<h2 class=\"h2-header\">Ознакомление</h2>\nКогда фолиант находится у вас в руках, на его открытых страницах сами собой появляются строки текста, содержащие какую-то применимую\nв текущей ситуации информацию. Пока вы держите орудие-фолиант, вы получаете ситуативный бонус +1 ко всем проверкам навыков с\nцелью <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2367\" href=\"https://pf2.ru/actions/recall knowledge\">Вспомнить информацию</a>.\n<br>\nВо время ежедневных приготовлений вы можете изучить два навыка по своему выбору; они остаются изученными до ваших следующих ежедневных\nприготовлений. Это преимущество сохраняется, пока орудие-фолиант находится при вас — держать его в руках при этом не обязательно. Начиная\nс 3 уровня вы изучаете один навык и становитесь экспертом в другом, а начиная с 5 уровня становитесь экспертом в обоих навыках. Поскольку\nнавыки изучаются лишь временно, то они не подходят в качестве критерия для получения черт, повышений навыков и прочих постоянных\nособенностей.\n<h2 class=\"h2-header\">Познание\n<span class=\"item-type\">Уровень 7</span>\n</h2>\nНа страницах вашего фолианта можно найти информацию о существах, благодаря которой их проще одолеть. Пока вы держите орудие-фолиант,\nв начале каждого вашего хода вы совершаете проверку с целью <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2367\" href=\"https://pf2.ru/actions/recall knowledge\">Вспомнить информацию</a> о выбранном вами наблюдаемом существе.\nВ случае успеха проверки вы получаете ситуативный бонус +1 к следующей проверке атаки против этого существа, совершённой до начала вашего\nследующего хода. Кроме того, при выборе навыков во время ежедневных приготовлений вы становитесь экспертом в одном и мастером в другом.\nНачиная с 9 уровня вы становитесь мастером в обоих навыках.\n<h2 class=\"h2-header\">Раскрытие уязвимостей\n<span class=\"item-type\">Уровень 9</span>\n</h2>\nВаш фолиант способен не только впитать информацию о текущем состоянии существа, но и предречь его будущие действия. Использовав Раскрытие\nуязвимостей, бросьте d20 и запишите полученный результат. Совершая Удар против цели вашего Выявления уязвимостей до начала вашего\nследующего хода, при проверке атаки вы можете использовать сохранённый результат вместо нового броска d20; этот эффект обладает\nдескриптором «удача».\n<h2 class=\"h2-header\">Эталонное мастерство\n<span class=\"item-type\">Уровень 17</span>\n</h2>\nВ вашем фолианте появляются своевременные предупреждения о готовящихся засадах и предстоящих встречах с врагами. Пока вы держите\nорудие-фолиант в руках, вы можете использовать Знание эзотерики для определения инициативы против существ и видений; вы получаете\nситуативный бонус +3 на такие проверки.\n<br>\nСитуативный бонус от фолианта к проверкам с целью <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2367\" href=\"https://pf2.ru/actions/recall knowledge\">Вспомнить информацию</a> увеличивается до +2. В случае успеха проверки\nполученный бонус к проверкам атаки применяется ко всем атакам, совершённым до начала вашего следующего хода, а не только к следующей.\nКроме того, при выборе навыков во время ежедневных приготовлений вы становитесь легендой в обоих.",
+  "url": "https://pf2.ruhttps://pf2.ru/thaumaturgeimplements/tome",
+  "source": "Dark Archive (Remastered)"
  },
  "implement-wand": {
-  "name": "Wand",
-  "html": "<p>Wand implements are short, lightweight batons, usually made of wood but often incorporating other materials. Due to their association with spellcasters, wand implements are connected to magic and its practice, as well as the direction and manipulation of energy. Wand implements are associated with the astrological signs of the thrush and the sky dragon.</p><p>Your wand slowly collects ambient magic, which you can project at a foe in a barely controlled display of charged energy. When you gain this implement, choose whether your wand is attuned to cold, electricity, or fire. You gain the Fling Magic activity.</p><p>You gain versatility and additional benefits when you fire your wand. The range of Fling Magic increases to 120 feet. Choose a second damage type from the list; whenever you Fling Magic, you can select between either of the two damage types you have chosen. Fling Magic has an additional effect if the target fails its save and takes damage, depending on the type. <ul><li>Cold: The target becomes chilled, taking a –10-foot status penalty to its Speeds for 1 round.</li><li>Electricity: The target is shocked, becoming <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> until the end of your next turn.</li><li>Fire: The target catches flame, taking 1d10 <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent fire damage</a> (or 2d10 on a critical failure). If you have the wand paragon benefit, this increases to 2d10 persistent fire damage (or 4d10 on a critical failure).</li></ul></p><p>Your empowered wand surges with ever-more-powerful magic. When you Fling Magic to damage the target of your Exploit Vulnerability, Fling Magic gains a status bonus to its damage roll equal to your level.</p><p>Your mastery of your wand grants you increased versatility, range, and area. The range of Fling Magic increases to 180 feet. You gain the ability to choose between all three damage types (cold, electricity, and fire) each time you use Fling Magic. When you Fling Magic, you can choose to target a single creature or to affect all creatures in a 20-foot burst.</p>",
-  "url": "https://2e.aonprd.com/Implements.aspx?ID=24",
-  "source": "Dark Archive (Remastered)",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Жезл",
+  "html": "Жезлы — короткие и лёгкие палочки, которые, как правило, изготавливаются из дерева, хотя порой используются и иные материалы. Поскольку\nчаще всего жезлы используются заклинателями, они неизбежно отождествляются с сотворением магии и с управлением энергией в целом.\nОрудия-жезлы ассоциируются с астрологическими знаками дрозда и небесного дракона.\n<h2 class=\"h2-header\">Ознакомление</h2>\nВаш жезл постепенно конденсирует магию из окружающего пространства, и вы можете высвободить её, чтобы швырнуть в противника заряд энергии.\nКогда вы получаете орудие-жезл, выберите стихию, с которой он будет связан — огонь, холод или электричество. Вы получаете занятие\nМагия жезла.\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-3554-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-3554-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-3554-level-ru\"></span>\n    </div>\n    <div id=\"action-3554-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-3554-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-3554-text-ru\"> loading...</div>\n</div>\n</div>\n<h2 class=\"h2-header\">Познание\n<span class=\"item-type\">Уровень 7</span>\n</h2>\nВы научились более универсально использовать свой жезл. Дистанция Магии жезла увеличивается до 120 футов. Выберите вторую стихию из\nсписка доступных для орудий-жезлов; используя Магию жезла, вы можете выбирать, какой из двух типов урона она нанесёт. Кроме того, при\nпровале испытания против Магии жезла на цель воздействует дополнительный эффект, зависящий от используемой стихии.\n<ul>\n<li><b>Огонь:</b> цель загорается, получая 1d10 <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительного урона огнём</a> (2d10 при критическом провале). Если вы\nдостигли уровня эталонного мастерства в обращении с орудием-жезлом, урон увеличивается до 2d10 (4d10 при критическом провале).</li>\n<li><b>Холод:</b> цель покрывается ледяной коркой, получая штраф состояния –10 футов ко всем скоростям на 1 раунд.</li>\n<li><b>Электричество:</b> цель потряхивает от разрядов молнии, и она становится <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнутой врасплох</a>\nдо конца вашего следующего хода.</li>\n</ul>\n<h2 class=\"h2-header\">Раскрытие уязвимостей\n<span class=\"item-type\">Уровень 9</span>\n</h2>\nМагия вашего жезла обретает невиданную мощь. Когда вы используете Магию жезла против цели Выявления уязвимостей, она получает\nбонус состояния к броску урона, равный вашему уровню.\n<h2 class=\"h2-header\">Эталонное мастерство\n<span class=\"item-type\">Уровень 17</span>\n</h2>\nОгромный опыт обращения с орудием-жезлом приносит свои плоды. Дистанция Магии жезла увеличивается до 180 футов. При каждом использовании\nМагии жезла вы можете выбрать любую из трёх стихий (огонь, холод или электричество), и можете не только выбрать целью одно существо,\nно и применить её ко всем существам в 20-футовом взрыве.",
+  "url": "https://pf2.ruhttps://pf2.ru/thaumaturgeimplements/wand",
+  "source": "Dark Archive (Remastered)"
  },
  "implement-weapon": {
-  "name": "Weapon",
-  "html": "<p>Weapon implements are the most direct and confrontational, representing battle, struggle, and potentially violence. You can choose only a one-handed weapon as an implement, which allows you to channel energies into your weapon as well as hold your other implements once you gain them. Weapon implements are associated with the harrow suit of hammers and the astrological signs of the rider and the swordswoman.</p><p>Your weapon trembles slightly in your hand, seeking out your foe's weakness to it and interrupting their actions. You gain the Implement's Interruption reaction.</p><p>At 5th level, when you gain thaumaturgic weapon expertise, your instinctive knowledge of your weapon implement also grants you the weapon's critical specialization effect.</p><p>When your implement lashes out at your foe, even a close miss brings the weapon close enough to do harm. When you use Implement’s Interruption and your Strikes fails (but doesn’t critically fail), you deal 1 damage of the weapon’s normal type, possibly applying any bonus damage due to the target’s weakness.</p><p>Your weapon is drawn to your enemy’s vital spots, almost of its own accord. You gain a +2 status bonus to attack rolls against the target of your Exploit Vulnerability.</p><p>The way your implement connects to your foe makes its interruptions incredibly disruptive. You now disrupt the triggering action on a hit with Implement’s Interruption, rather than needing a critical hit.</p>",
-  "url": "https://2e.aonprd.com/Implements.aspx?ID=25",
-  "source": "Dark Archive (Remastered)",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Оружие",
+  "html": "Оружие — наиболее прямолинейный из всех типов орудий. Оно символизирует сражения, противоборство и готовность к применению насилия. В\nкачестве орудия можно использовать лишь одноручное оружие — это позволяет как направлять в него энергию, так и параллельно использовать\nдругие орудия. Оружие ассоциируется с мастью молотов и астрологическими знаками всадника и мечницы.\n<h2 class=\"h2-header\">Ознакомление</h2>\nВаше оружие всегда рвётся в бой, выискивая слабые места противника и мешая ему действовать. Вы получаете ответное действие Орудийное\nпресечение.\n<br>\nНачиная с 5 уровня, на котором вы получаете классовую особенность эксперт оружия, вы получаете доступ к критическим эффектам своего\nорудия-оружия благодаря инстинктивному пониманию его особенностей.\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-3555-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-3555-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-3555-level-ru\"></span>\n    </div>\n    <div id=\"action-3555-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-3555-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-3555-text-ru\"> loading...</div>\n</div>\n</div>\n<h2 class=\"h2-header\">Познание\n<span class=\"item-type\">Уровень 7</span>\n</h2>\nВ тех случаях, когда ваше оружие само стремится нанести удар, даже, казалось бы, промахнувшаяся атака всё равно может нанести вред врагу.\nЕсли при использовании Орудийного пресечения результатом вашего Удара стал провал (но не критический провал), вы наносите 1 урона обычного\nдля оружия типа; этот урон может быть увеличен за счёт уязвимостей цели.\n<h2 class=\"h2-header\">Раскрытие уязвимостей\n<span class=\"item-type\">Уровень 9</span>\n</h2>\nВаше оружие словно само тянется к жизненно важным органам противника. Вы получаете бонус состояния +2 к проверкам атаки против цели\nвашего Выявления уязвимостей.\n<h2 class=\"h2-header\">Эталонное мастерство\n<span class=\"item-type\">Уровень 17</span>\n</h2>\nСвязь, которую устанавливает ваше оружие с врагами, становится по-настоящему разрушительной. Вы срываете действие, спровоцировавшее\nОрудийное пресечение, даже при обычном попадании, а не только при критическом.",
+  "url": "https://pf2.ruhttps://pf2.ru/thaumaturgeimplements/weapon",
+  "source": "Dark Archive (Remastered)"
  },
  "theme-esoterica": {
   "name": "Эзотерика и слабости",
@@ -101,50 +90,47 @@
   "html": "Calling, linking and empowering implements — up to the thaumaturge's demesne."
  },
  "feat-8353": {
-  "name": "Ammunition Thaumaturgy",
-  "html": "<p>You're so used to handling your <a href=\"https://2e.aonprd.com/Implements.aspx\">implement</a>, weapon, and esoterica in the heat of combat that adding a few bullets or arrows to the mix is no extra burden. You can Interact to reload a weapon using the hand holding your implement.</p>",
+  "name": "Сведущий в боеприпасах",
+  "html": "Вы так наловчились использовать одновременно орудие, оружие и эзотерическую коллекцию, что вам не стоит\nникакого труда добавить к этому набору нескольких стрел или пуль. Вы можете совершать Взаимодействие\nдля перезарядки оружия с использованием руки, в которой держите орудие.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8353",
-  "source": "Dark Archive (Remastered) pg. 42",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/ammunition%20thaumaturgy",
+  "source": "Тёмный архив"
  },
  "feat-8354": {
-  "name": "Diverse Lore",
-  "html": "<p>Your wandering studies mean you've heard rumors or theories about almost every topic... though admittedly, your sources aren't always the most reliable. You can take a –2 penalty to your check to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2367\">Recall Knowledge</a> with Esoteric Lore to Recall Knowledge about any topic, not just the usual topics available for Esoteric Lore. Additionally, when you succeed at your check to Exploit a Vulnerability, compare the result of your Esoteric Lore check to the DC to Recall Knowledge for that creature; if that number would be a success or a critical success, you gain information as if you had succeeded at the Recall Knowledge check.</p>",
+  "name": "Всеобъемлющие знания",
+  "html": "Вы привыкли не пренебрегать никакой информацией, и потому собрали слухи и гипотезы практически по любой\nтеме — другое дело, что многие из ваших источников сложно назвать заслуживающими доверия. Вы можете\n<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2367\" href=\"https://pf2.ru/actions/recall knowledge\">Вспомнить информацию</a>, используя Знание эзотерики, по любой теме, однако в случае,\nесли это не обычная для Знания эзотерики тема, вы получаете штраф –2 к проверке. Кроме того, когда\nвы успешно проходите проверку Знания эзотерики для Выявления уязвимостей, вы сравниваете результат\nпроверки со СЛ Вспоминания информации о цели, и если итог соответствует успеху или критическому\nуспеху, вы получаете информацию о существе, как если бы успешно её Вспомнили.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8354",
-  "source": "Dark Archive (Remastered) pg. 42",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/diverse%20lore",
+  "source": "Тёмный архив"
  },
  "feat-8355": {
-  "name": "Divine Disharmony",
-  "html": "<p>From your collection of religious trinkets, you pull out opposing divine objects—such as the religious symbols of two deities that are hated enemies—and combine them in a display that causes discordant clashes of divine energy that are especially distracting to the faithful. Roll your choice of a Deception or Intimidation check against the Will DC of a creature you can see within 60 feet, with the following results. If the creature is particularly devoted to a deity, such as a cleric, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=551\">celestial</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=655\">monitor</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=600\">fiend</a>, or other creature with divine spells, you gain a +2 circumstance bonus to your skill check. The GM might determine that a creature that despises all deities, such as an <a href=\"https://2e.aonprd.com/MonsterFamilies.aspx?ID=358\">alghollthu</a>, is unaffected.</p><p><b>Critical Success</b> The creature is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> to your attacks until the end of your next turn.</p><p><b>Success</b> The creature is off-guard to your attacks until the end of your current turn.</p>",
+  "name": "Сакральный диссонанс",
+  "html": "Достав из вашей коллекции несколько безделушек, связанных с религией и противоречащих друг другу по духу\n(например, символы двух враждующих божеств), вы объединяете их в композицию, которая вызывает диссонанс\nв течении сакральных энергий и сбивает с толку верующих. Пройдите проверку Запугивания или Обмана против\nСЛ Воли находящегося в пределах 60 футов существа. Если цель особо связана с богами (например, если это\nжрец, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/551\" href=\"https://pf2.ru/traits/celestial\">небожитель</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/655\" href=\"https://pf2.ru/traits/monitor\">наблюдатель</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/600\" href=\"https://pf2.ru/traits/fiend\">бестия</a>) или по иным причинам\nспособна творить сакральные заклинания, вы получаете ситуативный бонус +2 к проверке. Отвергающие богов\nсущества, например <a class=\"item-link quicklink item-link--monsterfamily\" data-key=\"monsterfamily/358\" href=\"https://pf2.ru/monsterfamilies/alghollthu\">альгольту</a>, могут быть не подвержены эффектам черты (на усмотрение\nведущего).\n<br>\n<b>Критический успех:</b> существо <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнуто врасплох</a> для ваших атак до конца вашего\nследующего хода.<br>\n<b>Успех:</b> существо застигнуто врасплох для ваших атак до конца вашего текущего хода.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
+    "slug": "manipulate",
+    "name": "Манипуляция"
+   },
+   {
     "slug": "divine",
-    "name": "Divine"
+    "name": "Сакральный"
    },
    {
     "slug": "esoterica",
-    "name": "Esoterica"
-   },
-   {
-    "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Эзотерика"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8355",
-  "source": "Dark Archive (Remastered) pg. 42",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/divine%20disharmony",
+  "source": "Тёмный архив"
  },
  "feat-5024": {
   "name": "Фамильяр",
@@ -168,85 +154,81 @@
   "source": "Основная книга игрока"
  },
  "feat-8356": {
-  "name": "Haunt Ingenuity",
-  "html": "<p>Your cunning knowledge grants you the ability to notice the emotional echo of a soul that passed on, leaving a haunt in its wake. Even when you aren't <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2630\">Searching</a> while in exploration mode, the GM rolls a secret check for you to notice haunts that usually require you to be Searching.</p><p>You can disable haunts that require master proficiency in a skill as long as you're at least trained in the skill. If you have master proficiency in the skill, you can disable haunts that require a proficiency rank of legendary instead.</p>",
+  "name": "Знаток видений",
+  "html": "Благодаря накопленным знаниям вы способны замечать остаточные эмоциональные отголоски тех душ, что не до конца\nпокинули мир живых. Во время исследования ведущий совершает за вас тайные проверки для обнаружения видений\nдаже в том случае, если вы не заняты <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2630\" href=\"https://pf2.ru/actions/search\">Обыском</a>.\n<br>\nВы можете обезвреживать видения, которые требуют мастерского уровня умения, даже если соответствующий\nнавык вами только изучен. Если же вы умелы в навыке на мастерском уровне, вы можете обезвреживать видения,\nтребующие легендарного уровня умения.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "detection",
-    "name": "Detection"
+    "name": "Обнаружение"
    },
    {
     "slug": "divine",
-    "name": "Divine"
+    "name": "Сакральный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8356",
-  "source": "Dark Archive (Remastered) pg. 42",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/haunt%20ingenuity",
+  "source": "Тёмный архив"
  },
  "feat-8357": {
-  "name": "Root to Life",
-  "html": "<p>Marigold, spider lily, pennyroyal—many primal traditions connect flowers and plants with the boundary between life and death, and you can leverage this association to keep an ally on this side of the line. You place a small plant or similar symbol on an adjacent dying creature, immediately stabilizing them; the creature is no longer <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=69\">dying</a> and is instead unconscious at 0 Hit Points.</p><p>If you spend 2 actions instead of 1, you empower the act further by uttering a quick folk blessing to chase away ongoing pain, adding the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=541\">auditory</a> trait to the action. When you do so, attempt flat checks to remove each source of <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent damage</a> affecting the target; due to the particularly effective assistance, the DC is 10 instead of the usual 15.</p>",
+  "name": "Росток жизни",
+  "html": "Многие первобытные традиции связывают цветы и иные растения — например бархатцы, лилии или болотную мяту —\nс круговоротом жизни и смерти, и вы в состоянии воспользоваться этой ассоциацией, чтобы удержать союзника\nпо эту сторону границы. Вы кладёте засушенное растение или иной подобный символ на существо рядом с вами,\nнаходящееся <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/69\" href=\"https://pf2.ru/conditions/dying\">при смерти</a>; оно немедленно стабилизируется, теряя состояние при смерти,\nно остаётся без сознания и с 0 ПЗ.\n<br>\nПотратив 2 действия вместо 1, вы можете усилить эффект черты, произнеся распространённый в народе наговор,\nкоторый позволяет унять боль; при этом Росток жизни получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/541\" href=\"https://pf2.ru/traits/auditory\">слух</a>. В таком\nслучае вы можете немедленно совершить чистые проверки с целью прекратить каждый из воздействующих\nна цель источников <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительного урона</a>; это считается особо эффективной помощью, так\nчто СЛ проверок составляет 10 вместо обычных 15.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "esoterica",
-    "name": "Esoterica"
-   },
-   {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Манипуляция"
    },
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
+   },
+   {
+    "slug": "esoterica",
+    "name": "Эзотерика"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8357",
-  "source": "Dark Archive (Remastered) pg. 42",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/root%20to%20life",
+  "source": "Тёмный архив"
  },
  "feat-8358": {
-  "name": "Scroll Thaumaturgy",
-  "html": "<p>Your multidisciplinary study of magic means you know how to activate the magic in <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2962\">scrolls</a> with ease. You can activate scrolls of any magical tradition, using your thaumaturge class DC for the scroll's DC, rather than a particular spell DC. If a spell is on the spell list for multiple traditions, you choose which tradition to use at the time you activate the scroll. You can draw and activate scrolls with the same hand holding an implement, much like you can for esoterica.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=8368\">Scroll Esoterica</a></p>",
+  "name": "Сведущий в свитках",
+  "html": "Всесторонне изучая магию, вы научились с лёгкостью использовать <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2962\" href=\"https://pf2.ru/equipment/scroll\">магические свитки</a>. Вы\nможете активировать свитки любой магической традиции, используя классовую СЛ тауматурга в качестве СЛ\nзаклинания. Если заклинание присутствует в нескольких традициях, при активации свитка вы сами выбираете,\nк какой традиции оно будет относиться. Вы можете доставать и активировать свитки той же рукой, в\nкоторой держите орудие, аналогично тому, как пользуетесь эзотерической коллекцией.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8358",
-  "source": "Dark Archive (Remastered) pg. 42",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/scroll%20thaumaturgy",
+  "source": "Тёмный архив"
  },
  "feat-8359": {
-  "name": "Call Implement",
-  "html": "<p>You can tug on the bonds of ownership between yourself and your implement, causing it to find its way back to you. You look down and find that your implement has mysteriously appeared in your free hand, as long as the implement was within 1 mile and on the same plane of existence. If your implement  is attended by another creature, that creature can prevent the implement from teleporting away if it succeeds at a Will save against your class DC. If the creature succeeds, you can't attempt to Call that Implement again until midnight.</p>",
+  "name": "Призыв орудия",
+  "html": "Мысленно потянув за узы, связывающие вас с вашим орудием, вы способны заставить его вернуться к вам в руки.\nПросто посмотрев вниз, вы обнаруживаете, что ваше орудие таинственным образом появилось в вашей руке; для\nэтого оно должно находиться в радиусе 1 мили и на том же плане, что и вы. Если орудие при этом находится\nу другого существа, оно может предотвратить телепортацию, успешно пройдя испытание Воли против вашей\nклассовой СЛ; в таком случае вы не можете использовать Призыв этого орудия снова до следующей полуночи.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You have a free hand."
+   "Требования": "У вас есть свободная рука"
   },
   "traits": [
    {
-    "slug": "arcane",
-    "name": "Arcane"
+    "slug": "manipulate",
+    "name": "Манипуляция"
    },
    {
-    "slug": "manipulate",
-    "name": "Manipulate"
+    "slug": "arcane",
+    "name": "Мистический"
    },
    {
     "slug": "teleportation",
-    "name": "Teleportation"
+    "name": "Телепортация"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8359",
-  "source": "Dark Archive (Remastered) pg. 42",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/call%20implement",
+  "source": "Тёмный архив"
  },
  "feat-4717": {
   "name": "Улучшенный фамильяр",
@@ -257,6 +239,10 @@
    "Архетипы": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/207\" href=\"https://pf2.ru/archetypes/elementalist\">Элементалист</a>, <a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/250\" href=\"https://pf2.ru/archetypes/familiar master\">Хозяин фамильяра</a>,  <i>Shadowcaster</i>"
   },
   "traits": [
+   {
+    "slug": "animist",
+    "name": "Анимист"
+   },
    {
     "slug": "witch",
     "name": "Ведьма"
@@ -278,194 +264,181 @@
   "source": "Основная книга игрока"
  },
  "feat-8360": {
-  "name": "Esoteric Warden",
-  "html": "<p>When you apply antithetical material against a creature successfully, you also ward yourself against its next attacks. When you succeed at your check to Exploit a Vulnerability, you gain a +1 status bonus to your AC against the creature's next attack and a +1 status bonus to your next saving throw against the creature; if you critically succeed, these bonuses are +2 instead. You can gain these bonuses only once per day against a particular creature, and the benefit ends if you Exploit Vulnerability again.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=8377\">Shared Warding</a></p>",
-  "prereqText": "Exploit Vulnerability",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Actions.aspx?ID=3545\">Exploit Vulnerability</a>",
+  "name": "Эзотерическая защита",
+  "html": "Успешно подобрав предмет или материал, позволяющие противодействовать существу, вы также получаете защиту\nот его атак. Преуспев в проверке для Выявления уязвимостей, вы получаете бонус состояния +1 КБ против\nследующей атаки цели и бонус состояния +1 к следующему испытанию против цели; в случае критического успеха\nбонус увеличивается до +2. Вы можете получить эти бонусы только один раз в день для каждого конкретного\nсущества, и теряете их, если используете Выявление уязвимостей снова.",
+  "prereqText": "Выявление уязвимостей",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/3545\" href=\"https://pf2.ru/actions/exploit vulnerability\">Выявление уязвимостей</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8360",
-  "source": "Dark Archive (Remastered) pg. 42",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/esoteric%20warden",
+  "source": "Тёмный архив"
  },
  "feat-8361": {
-  "name": "Talisman Esoterica",
-  "html": "<p>You know how to assemble the supernatural objects in your esoterica into a number of temporary talismans. Each day during your daily preparations, you can make two <a href=\"https://2e.aonprd.com/Equipment.aspx?Category=19\">talismans</a> with an item level no higher than half your level. You must know each talisman's formula. A talisman created this way is a temporary item and loses its magic the next time you make your daily preparations.</p><p>You know the formulas for all common talismans in GM Core of your level or lower. You remember your talisman formulas through oral tradition or mnemonics, so you don't need a formula book for them.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=8371\">Elaborate Talisman Esoterica</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=8380\">Grand Talisman Esoterica</a></p>",
+  "name": "Эзотерические талисманы",
+  "html": "Грамотно скомпоновав несколько предметов из своей эзотерической коллекции, вы можете создать недолговечный\nталисман. Каждый день во время вашей ежедневной подготовки вы можете создать два талисмана с уровнем\nпредмета не выше половины вашего уровня. Вы должны знать формулы этих талисманов. Созданный таким образом\nталисман — временный предмет, который теряет всю магию во время вашей следующей ежедневной подготовки.\n<br>\nВы знаете формулы всех обычных талисманов из <i>«Основной книги ведущего»</i>, чей уровень не превышает\nваш. Вы помните формулы талисманов наизусть, и для них вам не требуется книга формул.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "esoterica",
-    "name": "Esoterica"
+    "name": "Эзотерика"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8361",
-  "source": "Dark Archive (Remastered) pg. 43",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/talisman%20esoterica",
+  "source": "Тёмный архив"
  },
  "feat-8362": {
-  "name": "Turn Away Misfortune",
-  "html": "<p>You perform a superstition, such as casting salt over your shoulder to ward off bad luck. Turn Away Misfortune's fortune trait cancels out the misfortune effect, causing you to roll normally. As normal, you can apply only one fortune ability to a roll, so if you Turned Away Misfortune on an attack roll, you couldn't also use an ability like <a href=\"https://2e.aonprd.com/Feats.aspx?ID=4458\">Halfling Luck</a> to alter the roll further.</p>",
+  "name": "Отведение неудачи",
+  "html": "Вы совершаете некое действие, которое согласно суевериям позволяет отпугнуть неудачу — например, швыряете\nпригоршню соли через левое плечо. За счёт того, что Отведение неудачи обладает дескриптором «удача»,\nоно нейтрализует эффект неудачи и вы совершаете проверку как обычно. Как обычно, вы можете применить к\nпроверке только одну способность с дескриптором «удача», поэтому в случае использования Отведения неудачи\nвы не можете использовать другие способности, которые могут повлиять на ту же проверку (например\n<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/4458\" href=\"https://pf2.ru/feats/halfling luck\">Удачу полурослика</a>).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You would attempt a roll affected by a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=654\">misfortune</a> effect."
+   "Условие": "вы должны совершить проверку, на которую влияет эффект с дескриптором <span class=\"rhombus-wrap\">"
   },
   "traits": [
    {
-    "slug": "esoterica",
-    "name": "Esoterica"
-   },
-   {
-    "slug": "fortune",
-    "name": "Fortune"
-   },
-   {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Манипуляция"
    },
    {
     "slug": "occult",
-    "name": "Occult"
+    "name": "Оккультный"
+   },
+   {
+    "slug": "fortune",
+    "name": "Удача"
+   },
+   {
+    "slug": "esoterica",
+    "name": "Эзотерика"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8362",
-  "source": "Dark Archive (Remastered) pg. 43",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/turn%20away%20misfortune",
+  "source": "Тёмный архив"
  },
  "feat-8363": {
-  "name": "Breached Defenses",
-  "html": "<p>You can find the one weak point in a creature's scales, wards, or armor to get past its resistances. When you succeed at Exploit Vulnerability, you learn about the highest of the creature's resistances that can be bypassed (for example, if the creature has resistance to physical damage except silver),   if the creature has one. If you prefer, you can choose the following benefit instead of one of the usual two benefits from <a href=\"https://2e.aonprd.com/Actions.aspx?ID=3545\">Exploit Vulnerability</a>. <b>Breached Defenses</b> You can choose this benefit only if you succeeded at Exploit Vulnerability and learned the creature has at least one resistance that can be bypassed. Choose one such resistance. Your unarmed and weapon Strikes bypass the chosen resistance.</p>",
-  "prereqText": "Exploit Vulnerability",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Actions.aspx?ID=3545\">Exploit Vulnerability</a>",
+  "name": "Преодоление сопротивлений",
+  "html": "Вы знаете, как найти единственное слабое место в доспехах, чешуе или защитных чарах существа. Преуспев\nв Выявлении уязвимостей, вы также узнаёте о самой значительной устойчивости существа, которую можно обойти\n(например, если существо устойчиво ко всему физическому урону, кроме урона серебром). Кроме того, при\nжелании вы можете использовать следующее преимущество вместо обычных преимуществ\n<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/3545\" href=\"https://pf2.ru/actions/exploit vulnerability\">Выявления уязвимостей</a>.\n<br>\n<b>Преодоление сопротивлений:</b> вы можете использовать это преимущество только в том случае, если\nпреуспели в Выявлении уязвимостей существа, и узнали, что у него есть хотя бы одна устойчивость, которую\nможно обойти. Выберите одну подобную устойчивость. Ваши безоружные Удары и Удары оружием обходят выбранную\nустойчивость.",
+  "prereqText": "Выявление уязвимостей",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/3545\" href=\"https://pf2.ru/actions/exploit vulnerability\">Выявление уязвимостей</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8363",
-  "source": "Dark Archive (Remastered) pg. 43",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/breached%20defenses",
+  "source": "Тёмный архив"
  },
  "feat-8364": {
-  "name": "Instructive Strike",
-  "html": "<p>You attack your foe and analyze how it reacts. Make a Strike. On a hit, you can immediately attempt a check to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2367\">Recall Knowledge</a> about the target. On a critical hit, you gain a +2 circumstance bonus to the check to Recall Knowledge.</p>",
+  "name": "Изучающий удар",
+  "html": "Вы нападаете на врага, тщательно анализируя результат атаки. Совершите Удар. При попадании вы можете\nнемедленно пройти проверку, чтобы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2367\" href=\"https://pf2.ru/actions/recall knowledge\">Вспомнить информацию</a> о цели. При критическом ударе вы также получите ситуативный бонус +2 к попытке Вспомнить информацию.",
   "prereqText": "",
   "prereqHtml": "",
-  "fields": {},
+  "fields": {
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/285\" href=\"https://pf2.ru/archetypes/vindicator\">Воздаятель</a>"
+  },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8364",
-  "source": "Dark Archive (Remastered) pg. 44",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/instructive%20strike",
+  "source": "Тёмный архив"
  },
  "feat-8365": {
-  "name": "Paired Link",
-  "html": "<p>You break a trinket, such as a lodestone or jade pendant, in two, creating a sympathetic link between the halves that bridges distance. During your daily preparations, you perform a short ceremony where you gift one of the two halves to a willing ally. On that ally, you can cast spells and use thaumaturge abilities targeting your paired ally as though you are adjacent to each other, and the ally can cast spells targeting you in the same way. These effects last as long as you and the ally have their half; if either half leaves either of your possessions for even a moment, or if you establish a link with a new ally during your next daily preparations, the link breaks.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=8383\">Seven-Part Link</a></p>",
+  "name": "Обоюдная связь",
+  "html": "Вы разламываете подходящую безделушку, например магнит или нефритовый кулон, на две половинки, создавая\nмежду ними особую связь. Во время ежедневной подготовки вы можете провести короткий ритуал, в ходе\nкоторого дарите одну из двух половинок согласному союзнику. Вы можете сотворять заклинания и применять\nспособности тауматурга, выбирая целью связанного союзника, как если бы находились рядом с ним; аналогичным\nобразом этот союзник может сотворять заклинания, выбирая целью вас. Этот эффект сохраняется до тех пор,\nпока вы храните половинки безделушки; если кто-то из вас по какой-либо причине лишается своей половинки\nхотя бы на мгновение или если вы проводите ритуал для нового союзника, связь немедленно разрывается.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "esoterica",
-    "name": "Esoterica"
+    "slug": "occult",
+    "name": "Оккультный"
    },
    {
     "slug": "fortune",
-    "name": "Fortune"
+    "name": "Удача"
    },
    {
-    "slug": "occult",
-    "name": "Occult"
+    "slug": "esoterica",
+    "name": "Эзотерика"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8365",
-  "source": "Dark Archive (Remastered) pg. 44",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/paired%20link",
+  "source": "Тёмный архив"
  },
  "feat-8366": {
-  "name": "Thaumaturgic Ritualist",
-  "html": "<p>Your studies into the supernatural have resulted in an especially strong knowledge of <a href=\"https://2e.aonprd.com/Rituals.aspx\">rituals</a>. You gain a +2 circumstance bonus to all primary checks to perform a ritual. You learn two uncommon rituals with a rank no higher than half your level; you must meet all prerequisites for casting the ritual to choose it. You can cast these as the primary caster, but you can't teach them to anyone else or allow someone else to serve as primary caster unless they know the ritual as well.</p><p>At 8th level and every 4 levels thereafter, you learn another uncommon ritual with a rank no higher than half your level and for which you meet the prerequisites.</p>",
+  "name": "Сведущий в ритуалах",
+  "html": "Изучая сверхъестественное, вы познали тонкости сотворения ритуалов. Вы получаете ситуативный бонус +2 ко\nвсем основным проверкам для ритуалов. Вы узнаёте два необычных ритуала, круг которых не превышает\nполовины вашего уровня; вы должны соответствовать всем критериям для сотворения ритуала, чтобы его\nвыбрать, и вы не можете обучить кого-либо такому ритуалу или позволить кому-либо быть основным\nзаклинателем, кроме тех случаев, когда основному заклинателю известен этот ритуал.\n<br>\nНачиная с 8 уровня и каждые 4 уровня после этого вы узнаёте ещё по 2 необычных ритуала, к которым\nпредъявляются те же требования, и круг которых также не превышает половины вашего уровня.",
   "prereqText": "",
   "prereqHtml": "",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "uncommon",
-    "name": "Uncommon"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8366",
-  "source": "Dark Archive (Remastered) pg. 44",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "fields": {
+   "Архетип": "<a class=\"item-link quicklink item-link--archetype\" data-key=\"archetype/306\" href=\"https://pf2.ru/archetypes/palatine detective\">Сыщик княжьего ока</a>*"
+  },
+  "traits": [],
+  "url": "https://pf2.ru/feats/thaumaturgic%20ritualist",
+  "source": "Тёмный архив"
  },
  "feat-8367": {
-  "name": "One More Activation",
-  "html": "<p>You've forged a deeper bond to your invested items, allowing you to activate them more than usual. Once each day, you can Activate an Item you've invested even after you've used that activation the maximum number of times for its frequency. You can do so only if the item's level is half your level or lower, the activation has a frequency of once per day or more frequent, and you haven't already used the activation this round.</p>",
+  "name": "Ещё одна активация",
+  "html": "Вам удалось укрепить связь с теми предметами, на которые вы настраиваетесь, и вы способны\nактивировать их чаше обычного. Один раз в день вы можете Активировать предмет, на которой вы настроены,\nдаже если уже использовали максимальное возможное для предмета количество активаций за указанный промежуток\nвремени; вы можете это сделать только в том случае, если уровень предмета не превышает половину вашего\nуровня, частота активации не реже, чем 1 в день, и вы не активировали этот предмет в текущем раунде.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8367",
-  "source": "Dark Archive (Remastered) pg. 44",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/one%20more%20activation",
+  "source": "Тёмный архив"
  },
  "feat-8368": {
-  "name": "Scroll Esoterica",
-  "html": "<p>Your esoterica includes scraps of scriptures, magic tomes, druidic markings, and the like, which you can use to create temporary scrolls. Each day during your daily preparations, you can create a single temporary scroll containing a 1st-rank spell of any tradition. The spell must be common, or you must otherwise have access to it. This scroll is an unstable, temporary item and loses its magic the next time you make your daily preparations if you haven't used it by then. It can't be used to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2366\">Learn the Spell</a>.</p><p>At 8th level, add a second temporary scroll containing a 2nd-rank spell.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=8375\">Elaborate Scroll Esoterica</a></p>",
-  "prereqText": "Scroll Thaumaturgy",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=8358\">Scroll Thaumaturgy</a>",
+  "name": "Эзотерические свитки",
+  "html": "В вашей эзотерической коллекции накопилось немало обрывков священных текстов, мистических фолиантов,\nдруидических рун и иных подобных письменных источников, которые подходят для создания недолговечных\nсвитков. Каждый день во время вашей ежедневной подготовки вы можете создать один временный свиток с\nзаклинанием 1 круга\nлюбой традиции. Заклинание должно быть обычным или вы должны иметь к нему доступ. Этот свиток —\nнестабильный временный предмет, который теряет всю магию во время вашей следующей ежедневной подготовки,\nесли вы его не использовали. С его помощью нельзя совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2366\" href=\"https://pf2.ru/actions/learn a spell\">Изучение заклинания</a>.\n<br>\nНа 8 уровне вы добавляете второй временный свиток с заклинанием 2 круга.",
+  "prereqText": "Сведущий в свитках",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/8358\" href=\"https://pf2.ru/feats/scroll thaumaturgy\">Сведущий в свитках</a>",
   "fields": {},
   "traits": [
    {
     "slug": "esoterica",
-    "name": "Esoterica"
+    "name": "Эзотерика"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8368",
-  "source": "Dark Archive (Remastered) pg. 44",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/scroll%20esoterica",
+  "source": "Тёмный архив"
  },
  "feat-8369": {
-  "name": "Sympathetic Vulnerabilities",
-  "html": "<p>When you apply your will to invoke a vulnerability, the result is more powerful, and the vulnerability ripples out in a web from your main target to affect a broader range of creatures. This has one of two effects, based on the type of vulnerability you invoked.</p><p>While you have mortal weakness applied, your Strikes also apply that weakness against any creature that has that weakness, not just creatures of the exact same kind. For instance, if you used mortal weakness against a cinder dragon to apply its weakness to cold to your Strikes, those Strikes would also apply to the weakness to cold of fire elementals or any other creature with a weakness to cold.</p><p>While you have personal antithesis applied to a non-<a href=\"https://2e.aonprd.com/Traits.aspx?ID=628\">humanoid</a> creature, you can apply your custom weakness to all creatures of the exact same kind. For example, if you used personal antithesis against an <a href=\"https://2e.aonprd.com/Monsters.aspx?ID=2905\">ort</a>, the custom weakness would apply to other orts but not to other types of <a href=\"https://2e.aonprd.com/MonsterFamilies.aspx?ID=389\">devils</a>.</p>",
-  "prereqText": "Exploit Vulnerability mortal weakness or personal antithesis",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Actions.aspx?ID=3545\">Exploit Vulnerability</a> mortal weakness or personal antithesis",
+  "name": "Распространяющаяся уязвимость",
+  "html": "Когда вы усилием воли вызываете у существа уязвимость, она распространяется и на других ваших врагов.\nЭто приводит к одному из следующих эффектов, в зависимости от того, какой тип уязвимости вы выявили.\n<br>\nЕсли вы выявили смертельный изъян, ваши Удары провоцируют срабатывание уязвимости у всех существ, которые\nобладают той же уязвимостью, а не только у существ того же вида. Например, если вы выявили смертельный\nизъян у пепельного дракона и ваши Удары провоцируют срабатывание его уязвимости к холоду, то ваши Удары\nтакже будут провоцировать срабатывание уязвимости к холоду у огненных элементалей и любых других уязвимых\nк холоду существ.\n<br>\nЕсли вы выявили личный антитезис не обладающего дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/628\" href=\"https://pf2.ru/traits/humanoid\">гуманоид</a> существа, вы можете заставить всех существ того же вида обрести такую же уязвимость. Например, если вы выявили личный антитезис <a class=\"item-link quicklink item-link--monster\" data-key=\"monster/2905\" href=\"https://pf2.ru/monsters/ort\">орта</a>, созданная вами уязвимость будет применяться ко всем ортам, но не к иным видам\n<a class=\"item-link quicklink item-link--monsterfamily\" data-key=\"monsterfamily/389\" href=\"https://pf2.ru/monsterfamilies/devil\">дьяволов</a>.",
+  "prereqText": "Выявление уязвимостей (смертельный изъян или личный антитезис)",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/3545\" href=\"https://pf2.ru/actions/exploit vulnerability\">Выявление уязвимостей</a> (смертельный изъян или личный антитезис)",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8369",
-  "source": "Dark Archive (Remastered) pg. 45",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/sympathetic%20vulnerabilities",
+  "source": "Тёмный архив"
  },
  "feat-8370": {
-  "name": "Cursed Effigy",
-  "html": "<p>After your attack, you grab a bit of blood, cut hair, or other piece of the creature's body. You incorporate the material into a premade doll, paper figure, or other effigy to create a sympathetic link that makes it harder to resist your abilities. As long as you are <a href=\"https://2e.aonprd.com/Actions.aspx?ID=3545\">Exploiting Vulnerability</a> against that creature, it takes a –2 status penalty to its saving throws against thaumaturge abilities or items that use your thaumaturge class DC.</p>",
-  "prereqText": "Exploit Vulnerability",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Actions.aspx?ID=3545\">Exploit Vulnerability</a>",
+  "name": "Проклятое подобие",
+  "html": "Воспользовавшись успешным ударом, вы хватаете каплю крови, клок волос или иную частицу тела существа, а\nзатем добавляете собранный материал в заранее подготовленную куклу, бумажную фигурку или иное подобие\nсущества, тем самым создавая особую связь, из-за которой существу становится труднее противостоять вашим\nспособностям. Пока действует <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/3545\" href=\"https://pf2.ru/actions/exploit vulnerability\">Выявление уязвимостей</a> против этого существа, оно получает\nштраф состояния –2 ко всем испытаниям против ваших способностей тауматурга и против предметов, для которых\nвы используете классовую СЛ тауматурга.",
+  "prereqText": "Выявление уязвимостей",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/3545\" href=\"https://pf2.ru/actions/exploit vulnerability\">Выявление уязвимостей</a>",
   "fields": {
-   "Requirements": "Your last action was a successful Strike against the target of your Exploit Vulnerability, and the Strike dealt physical damage."
+   "Требования": "вашим последним действием был успешный Удар по цели вашего Выявления уязвимостей,"
   },
   "traits": [
    {
     "slug": "curse",
-    "name": "Curse"
+    "name": "Проклятие"
    },
    {
     "slug": "esoterica",
-    "name": "Esoterica"
+    "name": "Эзотерика"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8370",
-  "source": "Dark Archive (Remastered) pg. 45",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/cursed%20effigy",
+  "source": "Тёмный архив"
  },
  "feat-8371": {
-  "name": "Elaborate Talisman Esoterica",
-  "html": "<p>As you continue to collect talismanic esoterica, you improve your ability to create temporary talismans. You can create four temporary talismans each day instead of two.</p><p><b>Special</b> You can select this feat a second time if you are 14th level or higher, allowing you to create six talismans each day instead of four.</p>",
-  "prereqText": "Talisman Esoterica",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=8361\">Talisman Esoterica</a>",
+  "name": "Хитроумные эзотерические талисманы",
+  "html": "Чем обширнее ваша эзотерическая коллекция, тем больше талисманов вы можете создать. Вы можете создавать\nчетыре временных талисмана в день вместо двух.\n<br>\n<b>Примечание:</b> вы можете взять эту черту второй раз на 14 уровне. В таком случае вы сможете\nсоздавать шесть талисманов вместо четырёх.",
+  "prereqText": "Эзотерические талисманы",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/8361\" href=\"https://pf2.ru/feats/talisman esoterica\">Эзотерические талисманы</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8371",
-  "source": "Dark Archive (Remastered) pg. 45",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/elaborate%20talisman%20esoterica",
+  "source": "Тёмный архив"
  },
  "feat-5004": {
   "name": "Невероятный фамильяр",
@@ -477,6 +450,10 @@
    {
     "slug": "animist",
     "name": "Анимист"
+   },
+   {
+    "slug": "witch",
+    "name": "Ведьма"
    }
   ],
   "url": "https://pf2.ru/feats/incredible%20familiar",
@@ -490,291 +467,273 @@
   "fields": {
    "Архетип": "<i>Oatia Skysage</i>"
   },
-  "traits": [],
+  "traits": [
+   {
+    "slug": "bard",
+    "name": "Бард"
+   }
+  ],
   "url": "https://pf2.ru/feats/know-it-all",
   "source": "Основная книга игрока"
  },
  "feat-8372": {
-  "name": "Share Weakness",
-  "html": "<p>You select an object from your esoterica that has great personal value to you, such as a locket or treasured ring, and you grant it to an adjacent ally, establishing a personal link that allows your ally to affect an enemy as if they were you. The ally's Strikes apply the weakness from your mortal weakness the same way your Strikes do. This benefit ends when your Exploit Vulnerability ends or you Share Weakness again.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=8388\">Ubiquitous Weakness</a></p>",
-  "prereqText": "Exploit Vulnerability mortal weakness",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Actions.aspx?ID=3545\">Exploit Vulnerability</a> mortal weakness",
+  "name": "Как одно целое",
+  "html": "Выбрав особо значимый для вас предмет из своей эзотерической коллекции — например, медальон или\nдрагоценное кольцо, — вы передаёте его находящемуся рядом союзнику, формируя связь, благодаря которой\nон может воздействовать на врага так же, как и вы сами. Удары выбранного союзника провоцируют срабатывание\nуязвимости от смертельного изъяна аналогично вашим. Действие эффекта заканчивается, если вы используете\nВыявление уязвимостей или Как одно целое снова.",
+  "prereqText": "Выявление уязвимостей (смертельный изъян)",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/3545\" href=\"https://pf2.ru/actions/exploit vulnerability\">Выявление уязвимостей</a> (смертельный изъян)",
   "fields": {
-   "Requirements": "You are <a href=\"https://2e.aonprd.com/Actions.aspx?ID=3545\">Exploiting a creature's Vulnerability</a> using mortal weakness."
+   "Требования": "вы использовали <span class=\"rhombus-wrap\">"
   },
   "traits": [
-   {
-    "slug": "esoterica",
-    "name": "Esoterica"
-   },
    {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Манипуляция"
+   },
+   {
+    "slug": "esoterica",
+    "name": "Эзотерика"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8372",
-  "source": "Dark Archive (Remastered) pg. 45",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/share%20weakness",
+  "source": "Тёмный архив"
  },
  "feat-8373": {
-  "name": "Thaumaturge's Investiture",
-  "html": "<p>Magical equipment and gear are the tools of your trade, and you know you need as many as possible to help you against the supernatural. Thus, mastering the efficient use of such magical equipment is a matter of great importance. You gain the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5161\">Incredible Investiture</a> skill feat, increasing your limit on invested items from 10 to 12. The limit increases to 14 if you have Charisma +4, 16 if you have Charisma +5, 18 if you have Charisma +6, and 20 if you have Charisma +7.</p>",
-  "prereqText": "Charisma +3",
-  "prereqHtml": "Charisma +3",
+  "name": "Настроенность тауматурга",
+  "html": "Магическое снаряжение — основа вашего ремесла, и вы знаете, что чем больше вы его соберёте, тем проще\nвам будет противостоять сверхъестественным угрозам. Вы получаете черту навыка <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5161\" href=\"https://pf2.ru/feats/incredible investiture\">Невероятная настроенность</a>, за счёт чего можете настроиться на 12 предметов вместо 10. Это значение увеличивается\nдо 14, если ваш модификатор Харизмы равен +4, 16, если он равен +5, 18, если он равен +6, и 20, если\nон равен +7.",
+  "prereqText": "Харизма +3",
+  "prereqHtml": "Харизма +3",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8373",
-  "source": "Dark Archive (Remastered) pg. 45",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/thaumaturge's%20investiture",
+  "source": "Тёмный архив"
  },
  "feat-8374": {
-  "name": "Twin Weakness",
-  "html": "<p>As you make an attack augmented by your esoterica, you also press your implement against the creature, applying its weakness as your implement's energies sear the creature's flesh. Make a melee Strike against the target of your Exploit Vulnerability. On any attack roll result but a critical failure, you also press your implement against the creature, automatically dealing the additional damage from Exploit Vulnerability. This is in addition to any damage from your Strike, including the weakness the Strike applies from Exploit Vulnerability. This counts as two attacks when calculating your multiple attack penalty.</p>",
-  "prereqText": "mortal weakness or personal antithesis",
-  "prereqHtml": "mortal weakness or personal antithesis",
+  "name": "Двойная уязвимость",
+  "html": "Совершая усиленную вашей эзотерической коллекцией атаку, вы вдавливаете своё орудие в плоть существа,\nзаставляя его страдать от выявленной вами уязвимости. Совершите Удар в ближнем бою по цели вашего\nВыявления уязвимостей. При любом исходе атаки помимо критического провала вы вдавливаете своё орудие\nв плоть существа, автоматически нанося дополнительный урон от Выявления уязвимостей. Этот урон суммируется\nс уроном Удара, в том числе и с уроном, наносимым за счёт выявленной уязвимости. При определении штрафа за\nпоследовательные атаки использование этой черты считается двумя атаками.",
+  "prereqText": "Смертельный изъян или личный антитезис",
+  "prereqHtml": "Смертельный изъян или личный антитезис",
   "fields": {
-   "Requirements": "You're holding an <a href=\"https://2e.aonprd.com/Implements.aspx\">implement</a> and a weapon, you are using <a href=\"https://2e.aonprd.com/Actions.aspx?ID=3545\">Exploit Vulnerability</a> with mortal weakness or personal antithesis, and the target creature is within reach of both your implement and weapon."
+   "Требования": "вы держите в руках орудие и оружие; вы использовали <span class=\"rhombus-wrap\">"
   },
   "traits": [
    {
     "slug": "esoterica",
-    "name": "Esoterica"
+    "name": "Эзотерика"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8374",
-  "source": "Dark Archive (Remastered) pg. 45",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/twin%20weakness",
+  "source": "Тёмный архив"
  },
  "feat-8375": {
-  "name": "Elaborate Scroll Esoterica",
-  "html": "<p>You've picked up more scraps of magic texts, improving your makeshift scrolls. In addition to your daily scrolls from Scroll Esoterica, add a scroll with a 3rd-rank spell. At 14th level, add a scroll with a 4th-rank spell. At 16th level, add a scroll with a 5th-rank spell.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=8385\">Grand Scroll Esoterica</a></p>",
-  "prereqText": "Scroll Esoterica",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=8368\">Scroll Esoterica</a>",
+  "name": "Хитроумные эзотерические свитки",
+  "html": "Вы собрали целую уйму обрывков различных магических текстов и теперь можете создавать более мощные свитки.\nК уже создаваемым вами за счёт Эзотерических свитков временным свиткам вы добавляете один свиток с\nзаклинанием 3 круга. На 14 уровне вы добавляете свиток с заклинанием 4 круга, а на 16 уровне — свиток с\nзаклинанием 5 круга.",
+  "prereqText": "Эзотерические свитки",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/8368\" href=\"https://pf2.ru/feats/scroll esoterica\">Эзотерические свитки</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8375",
-  "source": "Dark Archive (Remastered) pg. 46",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/elaborate%20scroll%20esoterica",
+  "source": "Тёмный архив"
  },
  "feat-8376": {
-  "name": "Intensify Investiture",
-  "html": "<p>Your bond to your invested items enables you to put more of yourself into them. If you next action is to activate an invested item that has a saving throw DC, you can use your thaumaturge class DC instead of the item's DC if it is higher.</p>",
+  "name": "Усиленная настроенность",
+  "html": "Вы так сроднились с предметами, на которые настраиваетесь, что способны вложить в них частицу самого себя.\nЕсли вашим следующим действием будет Активация предмета с дескриптором «настроенность», которая заставляет\nпроходить испытание, вы можете использовать классовую СЛ тауматурга вместо обычной СЛ предмета.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "once per 10 minutes"
+   "Условие": "1 в 10 минут"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8376",
-  "source": "Dark Archive (Remastered) pg. 46",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/intensify%20investiture",
+  "source": "Тёмный архив"
  },
  "feat-8377": {
-  "name": "Shared Warding",
-  "html": "<p>You ward your allies from the attacks of your foes whenever you apply those protections to yourself. When you gain a status bonus to AC and saves from Esoteric Warden, you can choose to grant the same benefit to all allies within 30 feet.</p>",
-  "prereqText": "Esoteric Warden",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=8360\">Esoteric Warden</a>",
+  "name": "Коллективная защита",
+  "html": "Обретая защиту от эзотерической коллекции, вы распространяете её и на своих друзей. Когда вы получаете\nбонус состояния к КБ и испытаниям от Эзотерической защиты, вы можете предоставить тот же бонус всем\nсоюзникам в радиусе 30 футов.",
+  "prereqText": "Эзотерическая защита",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/8360\" href=\"https://pf2.ru/feats/esoteric warden\">Эзотерическая защита</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8377",
-  "source": "Dark Archive (Remastered) pg. 46",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/shared%20warding",
+  "source": "Тёмный архив"
  },
  "feat-8378": {
-  "name": "Thaumaturge's Demesne",
-  "html": "<p>You have claimed an area or location as your demesne, granting you the ability to ward and protect it. When you select this feat, choose a demesne, an area of no more than 2,000 square feet. You must legitimately own the area or, if its a public area, you must lay claim to the area without anyone contesting it.</p><p>Once you've chosen your demesne, it's automatically protected by an arcane <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1624\"><i>peaceful bubble</i></a> spell with an unlimited duration, heightened to half your level rounded up and using your thaumaturge class DC in place of a spell DC, if necessary. Additionally, the demesne is attended by three <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1631\"><i>phantasmal minions</i></a> (Player Core 349). These phantasmal minions have an unlimited duration; you don't need to concentrate on them, and they aren't summoned minions. You can spend an action, which has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=561\">concentrate</a> trait, to command one to perform a basic task; it continues to perform the task until the task is completed or it's commanded again.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=8389\">Unlimited Demesne</a></p>",
+  "name": "Владения тауматурга",
+  "html": "Вы объявляете определённое место или территорию своими владениями, получая возможность оберегать их. При\nвыборе этой черты выберите свои владения — область площадью не более 2,000 квадратных футов. Вы\nдолжны либо иметь законное право на эту территорию, либо она должна находиться в таком месте, чтобы\nвы могли заявить о своём праве на неё без чьих-либо возражений.\n<br>\nПосле выбора владений на них автоматически накладывается заклинание <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1624\" href=\"https://pf2.ru/spells/peaceful bubble\">защитный пузырь</a>\nмистической традиции с неограниченной длительностью; круг заклинания повышается до половины вашего\nуровня с округлением вверх, а в качестве СЛ используется ваша классовая СЛ тауматурга. Кроме того,\nвладения обслуживают три <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1631\" href=\"https://pf2.ru/spells/phantasmal minion\">фантомных слуги</a>. Фантомные слуги также имеют неограниченную\nдлительность, не являются призванными подручными, и вам не нужно концентрироваться на их поддержании. Вы\nможете потратить действие с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/561\" href=\"https://pf2.ru/traits/concentrate\">концентрация</a>, чтобы приказать слуге выполнять\nкакую-то рутинную задачу; он будет занят ею до тех пор, пока задача не будет выполнена или пока вы\nне отдадите ему иную команду.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "uncommon",
-    "name": "Uncommon"
-   },
-   {
     "slug": "arcane",
-    "name": "Arcane"
+    "name": "Мистический"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8378",
-  "source": "Dark Archive (Remastered) pg. 46",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/thaumaturge's%20demesne",
+  "source": "Тёмный архив"
  },
  "feat-8379": {
-  "name": "Esoteric Reflexes",
-  "html": "<p>Reacting with an implement becomes instinct. At the start of your turn, you gain an additional reaction, which you can use for only reactions granted by your implements.</p>",
-  "prereqText": "an implement that grants a reaction",
-  "prereqHtml": "an implement that grants a reaction",
+  "name": "Рефлексы тауматурга",
+  "html": "Вы используете орудие совершенно рефлекторно. В начале каждого своего хода вы получаете дополнительное\nответное действие, которое можете использовать только для совершения ответных действий, предоставляемых\nвашими орудиями.",
+  "prereqText": "Орудие, дающее ответное действие",
+  "prereqHtml": "Орудие, дающее ответное действие",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8379",
-  "source": "Dark Archive (Remastered) pg. 46",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/esoteric%20reflexes",
+  "source": "Тёмный архив"
  },
  "feat-8380": {
-  "name": "Grand Talisman Esoterica",
-  "html": "<p>You've gained the ability to place multiple talismans on an item. Normally, affixing more than one talisman to an item causes the talismans to be suppressed, but when you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2632\">Affix a Talisman</a>, you can specially treat one item you're working on, allowing it to have two active talismans at once. This special treatment ends if you use Affix a Talisman to treat a new item with this ability.</p>",
-  "prereqText": "Talisman Esoterica",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=8361\">Talisman Esoterica</a>",
+  "name": "Великолепные эзотерические талисманы",
+  "html": "Вы приноровились закреплять несколько талисманов на одном предмете. Когда вы используете\n<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2632\" href=\"https://pf2.ru/actions/affix a talisman\">Закрепление талисмана</a>, вы можете обработать предмет таким образом, чтобы на нём могло\nнаходиться два активных талисмана одновременно (несмотря на то, что обычно добавление нового талисмана\nподавляет эффекты предыдущих). Действие эффекта прекращается, если вы прибегаете к этой черте снова,\nЗакрепляя талисман на другом предмете.",
+  "prereqText": "Эзотерические талисманы",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/8361\" href=\"https://pf2.ru/feats/talisman esoterica\">Эзотерические талисманы</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8380",
-  "source": "Dark Archive (Remastered) pg. 46",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/grand%20talisman%20esoterica",
+  "source": "Тёмный архив"
  },
  "feat-8381": {
-  "name": "Trespass Teleportation",
-  "html": "<p>You can hunt your foe to the ends of creation. You teleport along with the enemy, appearing the same direction and distance from it as you were before it teleported (or the nearest unoccupied space if your destination is occupied). Any allies affected by <a href=\"https://2e.aonprd.com/Feats.aspx?ID=3717\">Share Weakness</a> or <a href=\"https://2e.aonprd.com/Feats.aspx?ID=3733\">Ubiquitous Weakness</a>, if you have those abilities, can spend their reaction to teleport along with the enemy if they're within 120 of the enemy and choose to do so.</p>",
-  "prereqText": "Exploit Vulnerability",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Actions.aspx?ID=3545\">Exploit Vulnerability</a>",
+  "name": "Совместная телепортация",
+  "html": "Вы готовы преследовать врага хоть до самого края Вселенной. Вы телепортируетесь вместе со спровоцировавшим\nпротивником, появляясь в том же направлении и на том же расстоянии от него, что и до телепортации (или в\nближайшем свободном пространстве, если точка назначения занята). Все ваши союзники, на которых воздействуют\nэффекты <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/8372\" href=\"https://pf2.ru/feats/share weakness\">Как одно целое</a> или <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/8388\" href=\"https://pf2.ru/feats/ubiquitous weakness\">В едином строю</a> и которые также находятся в пределах\n120 футов от цели, могут потратить ответное действие, чтобы телепортироваться вслед за целью аналогичным\nобразом.",
+  "prereqText": "Выявление уязвимостей",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/3545\" href=\"https://pf2.ru/actions/exploit vulnerability\">Выявление уязвимостей</a>",
   "fields": {
-   "Requirements": "You are benefiting from Exploit Vulnerability.",
-   "Trigger": "The target of your Exploit Vulnerability is within 120 feet and uses a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=710\">teleportation</a> effect."
+   "Условие": "цель вашего Выявления уязвимостей находится в пределах 120 футов и использует эффект с",
+   "Требования": "вы получаете преимущества от Выявления уязвимостей"
   },
   "traits": [
    {
     "slug": "occult",
-    "name": "Occult"
+    "name": "Оккультный"
    },
    {
     "slug": "teleportation",
-    "name": "Teleportation"
+    "name": "Телепортация"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8381",
-  "source": "Dark Archive (Remastered) pg. 47",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/trespass%20teleportation",
+  "source": "Тёмный архив"
  },
  "feat-8382": {
-  "name": "Implement's Flight",
-  "html": "<p>By weakening your relation to the ground and strengthening your relation to the sky, you've learned to soar through the air, your implement carrying you as surely as any broomstick or pestle. As long as you're holding a thaumaturge implement, you gain a fly Speed equal to your land Speed.</p>",
+  "name": "Летучее орудие",
+  "html": "Ослабив связь с землёй и укрепив связь с небесами, вы обрели способность парить в воздухе, используя\nорудие подобно тому, как некоторые используют метлу или пестик в сочетании со ступой. Пока вы держите\nорудие тауматурга, вы получаете скорость полёта, равную вашей наземной скорости.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "primal",
-    "name": "Primal"
+    "name": "Первобытный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8382",
-  "source": "Dark Archive (Remastered) pg. 47",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/implement's%20flight",
+  "source": "Тёмный архив"
  },
  "feat-8383": {
-  "name": "Seven-Part Link",
-  "html": "<p>Many traditions hold the number seven as significant. By exchanging pieces of a seven-part set of esoterica, you create a magical web by which your allies can affect each other at a distance. When you use Paired Link during your daily preparations, you can exchange linking esoterica with up to six willing allies, keeping one piece for yourself. In addition to the normal effects of Paired Link, if a linked ally casts a spell with a range of touch, they can target linked allies within 30 feet with that spell.</p>",
-  "prereqText": "Paired Link",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=8365\">Paired Link</a>",
+  "name": "Семигранная связь",
+  "html": "Во многих традициях и верованиях число семь обладает особым значением. Разделив с союзниками набор из\nсеми предметов из вашей изотерической коллекции, вы связываете себя и их всех друг с другом. Используя\nОбоюдную связь во время ежедневной подготовки, вы можете передать связывающие предметы шести или\nменее союзникам (седьмой предмет вы оставляете себе). В дополнение к обычным эффектам Обоюдной связи\nкаждый из выбранных союзников при сотворении заклинания с дистанцией «касание» может выбрать целью\nлюбого из связанных союзников, находящегося в пределах 30 футов.",
+  "prereqText": "Обоюдная связь",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/8365\" href=\"https://pf2.ru/feats/paired link\">Обоюдная связь</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8383",
-  "source": "Dark Archive (Remastered) pg. 47",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/seven-part%20link",
+  "source": "Тёмный архив"
  },
  "feat-8384": {
-  "name": "Sever Magic",
-  "html": "<p>You apply a frayed thread, a pinch of fulu ash, or a similar undone charm to your weapon, and swing to break a spell. Make a Strike against an enemy. If you hit and deal damage, you attempt to <a href=\"https://2e.aonprd.com/Rules.aspx?ID=371\">counteract</a> a single spell active on the target (your choice). Your counteract rank is equal to half your level (rounded up), and your counteract check modifier is equal to your class DC – 10.</p>",
+  "name": "Рассечение магии",
+  "html": "Приложив к оружию перетёршуюся нитку, щепоть оставшегося от фулу пепла или иные остатки от отслужившего\nсвоё амулета, вы пытаетесь разрушить магию, действующую на цель вашей атаки. Совершите Удар. Если вы\nпопали и нанести урон, вы пытаетесь нейтрализовать одно воздействующее на цель заклинание\n(на ваш выбор). Ваш модификатор нейтрализации равен вашей классовой СЛ – 10, а круг нейтрализации —\nполовине вашего уровня (с округлением вверх).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're holding an <a href=\"https://2e.aonprd.com/Implements.aspx\">implement</a>."
+   "Требования": "вы держите орудие"
   },
   "traits": [
    {
     "slug": "arcane",
-    "name": "Arcane"
+    "name": "Мистический"
    },
    {
     "slug": "esoterica",
-    "name": "Esoterica"
+    "name": "Эзотерика"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8384",
-  "source": "Dark Archive (Remastered) pg. 47",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/sever%20magic",
+  "source": "Тёмный архив"
  },
  "feat-8385": {
-  "name": "Grand Scroll Esoterica",
-  "html": "<p>You've completed the third and final step in your assimilation of scroll esoterica, granting you daily scrolls of incredible power. In addition to your daily scrolls from Scroll Esoterica and Elaborate Scroll Esoterica, add a single scroll with a 6th-rank spell. At 20th level, add a scroll with a 7th-rank spell.</p>",
-  "prereqText": "Elaborate Scroll Esoterica",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=8375\">Elaborate Scroll Esoterica</a>",
+  "name": "Великолепные эзотерические свитки",
+  "html": "Вы достигли третьей и окончательной ступени в освоении эзотерических свитков, и их сила поистине потрясает.\nК уже создаваемым вами за счёт Эзотерических свитков и Хитроумных эзотерических свитков временным свиткам\nвы добавляете один свиток с заклинанием 6 круга. На 20 уровне вы добавляете свиток с заклинанием 7 круга.",
+  "prereqText": "Хитроумные эзотерические свитки",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/8375\" href=\"https://pf2.ru/feats/elaborate scroll esoterica\">Хитроумные эзотерические свитки</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8385",
-  "source": "Dark Archive (Remastered) pg. 47",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/grand%20scroll%20esoterica",
+  "source": "Тёмный архив"
  },
  "feat-8386": {
-  "name": "Implement's Assault",
-  "html": "<p>Your implement supercharges your weapon to shoot an impossible volley or carve through your foes. Make a Strike with your weapon against each enemy within 30 feet of you. You don't increase your multiple attack penalty until after making all the attacks. If your weapon is a melee weapon and any of the attacks are outside your reach, you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2300\">Release</a> the weapon before the Strikes, and it returns to your grasp after all of them. If your hands are full when the weapon returns, it falls to the ground in your space.</p>",
+  "name": "Орудийный шторм",
+  "html": "Ваше оружие преисполняется исходящей от орудия мощью, позволяя вам совершать массированные залпы или\nпрорубаться через толпу врагов. Совершите Удар оружием по каждому противнику в радиусе 30 футов. Штраф\nза множественные атаки не увеличивается до тех пор, пока вы не совершите все атаки. Если вы используете\nоружие ближнего боя и хотя бы одна цель находится вне зоны вашей досягаемости цели, вы\n<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2300\" href=\"https://pf2.ru/actions/release\">Отпускаете</a> оружие, а затем оно само по себе совершает Удары, возвращаясь обратно к вам в\nруки после того, как атакует все цели. Если по какой-то причине к этому моменту все ваши руки будут заняты,\nоружие падает на землю в занимаемом вами пространстве.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You're holding an <a href=\"https://2e.aonprd.com/Implements.aspx\">implement</a>."
+   "Требования": "вы держите орудие"
   },
   "traits": [
    {
     "slug": "magical",
-    "name": "Magical"
+    "name": "Магический"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8386",
-  "source": "Dark Archive (Remastered) pg. 47",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/implement's%20assault",
+  "source": "Тёмный архив"
  },
  "feat-8387": {
-  "name": "Intense Implement",
-  "html": "<p>You have an exceptional link to your third implement. You gain the adept benefit for your third implement.</p>",
+  "name": "Гуру орудий",
+  "html": "Сила вашей связи с третьим орудием выходит за привычные пределы. Вы получаете преимущества познания для\nсвоего третьего орудия.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8387",
-  "source": "Dark Archive (Remastered) pg. 47",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/intense%20implement",
+  "source": "Тёмный архив"
  },
  "feat-8388": {
-  "name": "Ubiquitous Weakness",
-  "html": "<p>You've nurtured your bonds with your comrades, allowing you to share the benefits of your esoterica. When you use <a href=\"https://2e.aonprd.com/Actions.aspx?ID=3545\">Exploit Vulnerability</a> and choose mortal weakness, select any number of allies within 30 feet of you. Their Strikes apply the weakness from mortal weakness the same way your Strikes do. This benefit ends when you stop benefiting from Exploit Vulnerability. Since this effect depends on magically strengthening your bond to your allies, only allies with whom you've developed a rapport over the course of one or more days gain the benefit.</p>",
-  "prereqText": "Share Weakness",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=8372\">Share Weakness</a>",
+  "name": "В едином строю",
+  "html": "Узы, соединяющие вас и ваших союзников, стали настолько крепки, что позволяют вам делиться эффектами\nэзотерической коллекции с каждым из них. Когда вы используете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/3545\" href=\"https://pf2.ru/actions/exploit vulnerability\">Выявление уязвимостей</a> для\nсмертельного изъяна, вы можете выбрать любое количество союзников в радиусе 30 футов. Их Удары\nпровоцируют срабатывание уязвимости от смертельного изъяна аналогично вашим; этот эффект сохраняется до\nтех пор, пока вы не используете Выявление уязвимостей снова. Вы можете выбрать лишь тех союзников, с\nкем тесно сотрудничали на протяжении хотя бы одного дня — в противном случае узы ещё недостаточно\nокрепли.",
+  "prereqText": "Как одно целое",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/8372\" href=\"https://pf2.ru/feats/share weakness\">Как одно целое</a>",
   "fields": {},
   "traits": [
    {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Манипуляция"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8388",
-  "source": "Dark Archive (Remastered) pg. 47",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/ubiquitous%20weakness",
+  "source": "Тёмный архив"
  },
  "feat-8389": {
-  "name": "Unlimited Demesne",
-  "html": "<p>You can move your demesne here and there, bringing it wherever your journey takes you. Your demesne expands to a maximum of 10,000 square feet. Once per day, you can call your demesne forth, which takes 1 minute. This has the effects of <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2018\"><i>resplendent mansion</i></a>, except that it conjures your demesne from its previous location, with all the benefits of Thaumaturge's Demesne in addition to the those of the spell. You must be able to claim the new area, with the same restrictions as Thaumaturge's Demesne.</p>",
-  "prereqText": "Thaumaturge's Demesne",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=8378\">Thaumaturge's Demesne</a>",
+  "name": "Безграничные владения",
+  "html": "Куда бы не завела вас дорога, вы перемещаете свои владения вместе с собой. Максимальная площадь ваших\nвладений увеличивается до 10,000 квадратных футов. Раз в день вы можете потратить 1 минуту, чтобы призвать\nсвои владения. Это работает аналогично заклинанию <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2018\" href=\"https://pf2.ru/spells/resplendent mansion\">роскошный особняк</a>, за исключением того,\nчто ваши владения призываются с предыдущего местонахождения и сохраняют все преимущества Владений\nтауматурга в дополнение к обычным эффектам <i>роскошного особняка</i>. Вы должны иметь права на новую\nтерриторию, с теми же ограничениями, которые описаны в черте Владения тауматурга.",
+  "prereqText": "Владения тауматурга",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/8378\" href=\"https://pf2.ru/feats/thaumaturge's demesne\">Владения тауматурга</a>",
   "fields": {},
   "traits": [
    {
     "slug": "arcane",
-    "name": "Arcane"
+    "name": "Мистический"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8389",
-  "source": "Dark Archive (Remastered) pg. 47",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/unlimited%20demesne",
+  "source": "Тёмный архив"
  },
  "feat-8390": {
-  "name": "Wonder Worker",
-  "html": "<p>The thaumaturge's path culminates with the working of wonders. Once per day, you can align your esoterica to cast a spell of 8th rank or lower that takes 1, 2, or 3 actions to cast. The spell must be common or one to which you have access. You can choose a spell of any tradition for which you're legendary in the associated skill (Arcana for arcane, Nature for primal, Occultism for occult, or Religion for divine). Use your thaumaturge class DC in place of any necessary spell DC and your thaumaturge class DC – 10 in place of any necessary <a href=\"https://2e.aonprd.com/Rules.aspx?ID=371\">counteract</a> modifier or spell attack modifier.</p>",
-  "prereqText": "Legendary in Arcana, Legendary in Nature, Legendary in Occultism, or Legendary in Religion",
-  "prereqHtml": "Legendary in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=35\">Arcana</a>, Legendary in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=43\">Nature</a>, Legendary in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=44\">Occultism</a>, or Legendary in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=46\">Religion</a>",
+  "name": "Кудесник",
+  "html": "Истинная кульминация пути тауматурга — сотворение чуда. Раз в день вы можете воспользоваться своей\nэзотерической коллекцией для того, чтобы сотворить заклинание 8 или меньшего круга, которое требует\nпотратить на сотворение 1, 2 или 3 действия. Заклинание должно быть обычным или вы должны иметь к нему\nдоступ и относиться к традиции, в навыке которой вы умелы на легендарном уровне (Мистицизм для мистической,\nОккультизм для оккультной, Природа для первобытной и Религия для сакральной). В качестве модификаторов\nатаки заклинанием или нейтрализации используется ваша классовая СЛ тауматурга – 10, а в\nкачестве СЛ заклинаний — ваша классовая СЛ тауматурга.",
+  "prereqText": "Легендарный Мистицизм, легендарная Природа, легендарный Оккультизм или легендарная Религия",
+  "prereqHtml": "Легендарный Мистицизм, легендарная Природа, легендарный Оккультизм или легендарная Религия",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8390",
-  "source": "Dark Archive (Remastered) pg. 47",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/wonder%20worker",
+  "source": "Тёмный архив"
  }
 };

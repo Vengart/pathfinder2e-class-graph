@@ -44,6 +44,22 @@
       }
     ]
   },
+  "pf2ru": {
+    "cards": "implement",
+    "features": {
+      "First Implement and Esoterica": "Первое орудие и эзотерическая коллекция",
+      "Esoteric Lore": "Знание эзотерики",
+      "Exploit Vulnerability": "Выявление уязвимостей",
+      "Implement's Empowerment": "Сила орудия",
+      "Second Implement": "Второе орудие",
+      "Implement Adept": "Знаток орудий",
+      "Intensify Vulnerability": "Раскрытие уязвимостей",
+      "Second Adept": "Знаток второго орудия",
+      "Third Implement": "Третье орудие",
+      "Implement Paragon": "Эталонное орудие",
+      "Unlimited Esoterica": "Виртуозный коллекционер"
+    }
+  },
   "themes": [
     "theme-esoterica",
     "theme-talisman",

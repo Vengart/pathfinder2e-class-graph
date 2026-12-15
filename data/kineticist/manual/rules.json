@@ -48,6 +48,25 @@
       }
     ]
   },
+  "pf2ru": {
+    "cards": "kineticistelement",
+    "features": {
+      "Kinetic Gate": "Кинетические врата",
+      "Kinetic Aura": "Кинетическая аура",
+      "Impulses": "Импульсы",
+      "Elemental Blast": "Стихийный удар",
+      "Base Kinesis": "Базовый кинез",
+      "Extract Element": "Извлечение стихии",
+      "Gate's Threshold": "Порог врат",
+      "Kinetic Durability": "Кинетическая прочность",
+      "Kinetic Quickness": "Кинетическая стремительнось",
+      "Reflow Elements": "Перенаправление стихии",
+      "Kinetic Mastery": "Кинетик-мастер",
+      "Double Reflow": "Двойное перенаправление",
+      "Final Gate": "Последние врата",
+      "Kinetic Legend": "Кинетик-легенда"
+    }
+  },
   "themes": [
     "theme-kinesis",
     "theme-air",

@@ -2,89 +2,78 @@
 (window.CLASS_TEXT = window.CLASS_TEXT || {})["pf2ru"] = {
  "root": {
   "name": "Психик",
-  "html": "An occult spellcaster whose magic comes from the mind itself: amped psi cantrips and an unleashed psyche. The conscious and subconscious minds are chosen at 1st level (cards above the tree).<hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=68\">Psychic Spellcasting</a></h4><p>You access the vast well of power that resides within your own mind, calling forth psychic magic with nothing but thought and will. You are a spellcaster and can cast <a href=\"https://2e.aonprd.com/SpellLists.aspx?Tradition=3\">occult</a> spells using the <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2233\">Cast a Spell</a> activity. You don't need to utter incantations to cast your spells, instead exerting your mind toward your intended effect as described in your subconscious mind class feature. Your spells still have clear and noticeable visual and auditory manifestations, as normal for a spellcaster. Each day, you can cast one 1st-rank spell. You must know spells to cast them, and you learn them via the spell repertoire class feature. The number of spells you can cast each day is called your spell slots.</p><p>As you increase in level as a psychic, your number of spells per day increases, as does the highest rank of spells you can cast, as shown on the Psychic Spells per Day table. Some of your spells require you to attempt a spell attack roll to see how effective they are, or have your enemies roll against your spell DC (typically by attempting a saving throw), Since your key attribute is determined by your subconscious mind, your spell attack rolls and spell DCs use the modifier for the attribute stated in your subconscious mind.</p><p>When you get spell slots of 2nd rank and higher, you can fill those slots with stronger versions of lower-rank spells. This increases the spell's rank, heightening it to match the spell slot. You must have a spell in your spell repertoire at the rank you want to cast in order to heighten it to that rank. Many spells have specific improvements when they are heightened to certain ranks. The signature spells class feature lets you heighten certain spells freely.</p><p>Some of your spells are cantrips. A cantrip is a special type of spell that doesn't use spell slots. You can cast a cantrip at will, any number of times per day. A cantrip is automatically heightened to half your level rounded up— this is usually equal to the highest rank of psychic spell slot you have. For example, as a 1st-level psychic, your cantrips are 1st-rank spells, and as a 5th-level psychic, your cantrips are 3rd-rank spells. As a psychic, you get the ability to improve some of your cantrips with special benefits and psi amps. Over the course of your career, your choice of conscious mind class feature gives you extra cantrips, benefits and psi amps for cantrips, and a collection of unique psi cantrips.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=68\">Psi Cantrips and Amps</a></h4><p>The magic of your mind manifests as psi cantrips, which you can modify by spending Focus Points. Like other cantrips, you can cast psi cantrips as often as you like, and they are automatically heightened to half your level rounded up. Your psi cantrips are in addition to the cantrips you choose from the occult list as part of your psychic spellcasting. Generally, only feats can give you more psi cantrips. Unlike other cantrips, you can't swap out psi cantrips gained from psychic feats at a later level, unless you swap out the specific feat via retraining. At 1st level, you learn three psi cantrips determined by your choice of conscious mind; one is a unique psi cantrip and two are common cantrips, typically from the occult spellcasting tradition, that you always cast as psi cantrips. You automatically gain more psi cantrips as you progress in your career as a psychic.</p><p>You start with a focus pool of 2 <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2228\">Focus Points</a>. However, unlike other spellcasters, you don't gain focus spells that cost Focus Points to cast. Instead, you use your Focus Points to boost or modify your psi cantrips by applying amps—specialized thoughtforms that alter the expression of your psychic power. Each of your psi cantrips has a special amp heading. Whenever you cast a psi cantrip, you can amp it by spending 1 Focus Point as a free action. If the next action you take is to cast the psi cantrip, you add the amp effect. If the spell is a reaction or triggered free action, instead spend the Focus Point as part of that action to add the amped effect.You can also gain additional amps through feats, allowing you to substitute a psi cantrip's normal amp effect for another one. You choose which amp to use, if you choose to use any, each time you cast a psi cantrip. Unless otherwise noted, you can apply only one amp to a given psi cantrip.</p><p>You refill your focus pool during your daily preparations, and you can regain Focus Points by spending 10 minutes using the Refocus activity to explore your mind, whether via meditation, practicing a craft or activity that gives you the mental space to self-reflect, or talking through your thoughts and feelings with yourself or another. If you've spent Focus Points only to amp psi cantrips or fuel psychic abilities since the last time you Refocused, you regain 2 Focus Points instead of 1. If you've spent Focus Points on focus spells or abilities other than those from the psychic class (for instance, to cast a focus spell you gained from an archetype), you regain only 1 Focus Point.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=68\">Unleash Psyche</a></h4><p>When one thins the barrier between their inner mind and the outer world, one can unleash true psychic power. However, the mind wasn’t meant to tap its full strength for long, leading to backlash once your unleashed psyche ends.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=68\">Clarity of Focus</a></h4><p>Your deepening connection to your mind grants you more power to fuel your psi amps. Increase the number  of Focus Points in your focus pool by 1. As normal, this ability can't increase the size of your focus pool above 3 points.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=68\">Precognitive Reflexes</a></h4><p>Minor precognition ensures you can react to threats slightly before they occur. Your proficiency rank for Reflex saves increases to expert.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=68\">Walls of Will</a></h4><p>Your practiced mind resists external influence. Your proficiency rank for Will saves increases to master.  When you succeed at a Will save, you get a critical  success instead.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=68\">Personal Barrier</a></h4><p>Subtle telekinetic fields dampen and deflect incoming blows. Your proficiency rank in unarmored defense increases to expert.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=68\">Fortress of Will</a></h4><p>Your trained mind is as a fortress that none can breach. Your proficiency rank for Will saves increases to legendary. When you critically fail a Will save, you get a failure instead. When you fail a Will save against a damaging effect, you take half damage.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=68\">Infinite Mind</a></h4><p>Anything you can imagine is now within the realm of possibility. Add two common 10th-rank occult spells to your repertoire; you gain a single 10th-rank spell slot you can use to cast one of those two spells using psychic spellcasting. You don't gain more 10th-rank spells as you level up, unlike other spell slots, and you can't use 10th-rank slots with abilities that give you more spell slots or that let you cast spells without expending spell slots. You can take the Mind over Matter psychic feat to gain a second slot.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=68",
-  "note": "Описание есть только в оригинале Archives of Nethys."
+  "html": "<h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/psychic\">Заклинания экстрасенса</a></h4>Вы способны обращаться к тому огромному источнику силы, что скрыт в вашем собственном разуме, и благодаря этому творите магию\nодним лишь усилием воли. Вы заклинатель и можете творить заклинания оккультной традиции, используя занятие <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2233\" href=\"https://pf2.ru/rules/casting spells?rule=2233\">Сотворение заклинания</a>.\nВ отличие от других заклинателей, вам не нужно произносить слова силы — вам достаточно лишь сосредоточить свой разум на\nжелаемом результате, как это описано в классовой особенности подсознание экстрасенса. Тем не менее, ваши заклинания по-прежнему\nобладают заметными визуальными проявлениями и издают характерные звуки, как и у всех прочих заклинателей.\nКаждый день вы можете сотворить одно известное вам\nзаклинание 1 круга. Заклинания изучаются при помощи классовой особенности репертуар заклинаний. Количество ежедневно\nдоступных вам для сотворения заклинаний называется вашими ячейками заклинаний.\n<br>\nПо мере роста экстрасенса в уровне ваше количество заклинаний\nв день будет увеличиваться, максимальный круг доступных для\nсотворения заклинаний также будет расти (см. таблицу).\nДля определения эффективности некоторых заклинаний может потребоваться проверка атаки заклинанием или бросок\nврага против вашей СЛ заклинаний (как правило, испытание).\nВаша ключевая характеристика зависит от вашего подсознания, поэтому\nдля проверок атаки заклинанием и СЛ заклинаний используется модификатор той характеристики, которая указана в выбранном\nвами подсознании экстрасенса.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/psychic\">Пси-фокусы и усиления</a></h4>Сила вашего разума позволяет вам творить особые пси-фокусы, которые отличаются от обычных тем, что вы можете модифицировать\nих, потратив ФП. Вы можете использовать пси-фокусы неограниченно, как и любые другие, и они также автоматически повышается\nдо значения круга, равного половине вашего уровня. Пси-фокусы изучаются в дополнение к тем, которые вы получаете благодаря\nклассовой особенности заклинания экстрасенса; новые пси-фокусы, как правило, вы можете изучить только при помощи специальных\nчерт. Изученные пси-фокусы нельзя заменить подобно обычным — для этого необходимо Переподготовить черту, благодаря которой\nвы изучили пси-фокус. На 1 уровне вы изучаете 3 пси-фокуса, перечень которых зависит от выбранного вами сознания экстрасенса;\nодин из них — уникальный пси-фокус, а 2 других — обычные фокусы, которые вы используете в качестве пси-фокусов и которые, как\nправило, относятся к оккультной традиции заклинаний. По мере своего роста в уровне вы также автоматически изучаете новые\nпси-фокусы.\n<br>\nВначале ваш запас ФП равен 2, однако при этом вы не владеете <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2228\" href=\"https://pf2.ru/rules/focus spells?rule=2228\">фокальными заклинаниями</a> — вместо этого вы\nтратите ФП для того, чтобы модифицировать свои пси-фокусы при помощи усилений. Усиления — это особые мыслеформы, которые\nкаким-то образом изменяют проявления ваших ментальных сил. В описании каждого пси-фокуса есть раздел, обозначенный как\n«Усиление»; перед тем, как сотворить пси-фокус, вы можете усилить его, потратив 1 ФП в качестве свободного действия, и\nесли следующим вашим действием будет Сотворение пси-фокуса, вы добавляете к его обычным эффектам эффекты усиления (если\nпси-фокус сотворяется в качестве ответного действия или свободного действия, требующего для применения особых условий, вы\nможете потратить ФП на его усиление в качестве части этого действия). Вы также можете получить доступ к альтернативным\nусилениям при помощи различных черт — в таком случае вы можете заменить обычный эффект усиления пси-фокуса на альтернативный,\nвыбирая желаемый эффект каждый раз, когда сотворяете пси-фокус. Если не указано иное, к одному пси-фокусу можно применить\nтолько одно усиление.\n<br>\nВы восстанавливаете все ФП во время ежедневной подготовки, а также можете восстановить 1 ФП, если потратите 10 минут на\nзанятие Фокусировка, чтобы обратиться к глубинам своего разума; как именно вы это делаете, зависит от вас — вы можете\nпросто медитировать, а можете заниматься каким-то рукоделием или иным образом пытаться поймать нужный настрой, например,\nобсуждая свои мысли и свои чувства с кем-то посторонним. Если с момента последней Фокусировки вы тратили ФП только на то,\nчтобы усиливать пси-фокусы или применять особые способности экстрасенса, вы восстанавливаете 2 ФП вместо 1 (если же вы\nтратили ФП на какие-то иные способности, полученные не благодаря классу экстрасенса — например, на сотворение полученного\nот архетипа фокального заклинания, — вы восстанавливаете 1 ФП, как обычно).<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/psychic\">Открытие разума</a></h4>Лишь истончив до предела границу между своим внутренним миром и окружающей реальностью, экстрасенс может продемонстрировать\nсвою истинную мощь. Однако разуму подобный расход энергии даётся нелегко, и после того, как высвобожденный всплеск силы\nиссякнет, экстрасенса ждут негативные последствия.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/psychic\">Ясный разум</a></h4>Чем прочнее становится ваша связь с глубинами вашего разума, тем больше фокусов вы способны усилить. Ваш максимум ФП\nувеличивается на 1 (но не более, чем до 3).<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/psychic\">Эксперт Реакции</a></h4>Незначительные способности к предвидению будущего позволяют вам реагировать на угрозы прежде, чем они возникнут.\nВаш уровень умения в испытаниях Реакции повышается до экспертного.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/psychic\">Стена воли</a></h4>Ваш натренированный разум без труда сопротивляется внешнему воздействию. Ваш уровень умения в испытаниях Воли\nповышается до мастерского. Когда вы получаете успех в испытании Воли, он считается для вас критическим успехом.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/psychic\">Доспех экстрасенса</a></h4>Окружающие вас телекинетические поля ослабляют, а порой и вовсе отражают обрушивающиеся на вас удары.\nВаш уровень умения для защиты без брони повышается до экспертного.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/psychic\">Крепость воли</a></h4>Ваш натренированный разум подобен крепости, чью оборону никто в силах прорвать. Ваш уровень умения в испытаниях Воли\nповышается до легендарного. Когда вы получаете критический провал в испытании Воли, он\nсчитается для вас обычным провалом. Когда вы получаете провал\n(но не критический провал) в испытании Воли против наносящего урон эффекта, получаемый вами урон уменьшается вдвое.<hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/psychic\">Безграничный разум</a></h4>Если вы в состоянии что-то представить — значит, это что-то по-настоящему возможно. Добавьте в свой репертуар два\nобычных оккультных заклинания 10 круга. Вы\nполучаете одну ячейку 10 круга, которую можете потратить\nна сотворение одного из этих заклинаний в качестве заклинания\nэкстрасенса. Вы не можете использовать ячейки 10 круга в сочетании со способностями, дающими дополнительные ячейки заклинаний\nили позволяющими творить заклинания без затрат ячеек. Повышая уровень, вы не получаете дополнительных ячеек\n10 круга, но можете взять черту Разум превыше материи, чтобы получить вторую такую ячейку.",
+  "url": "https://2e.aonprd.com/Classes.aspx?ID=68"
  },
  "group-conscious": {
   "name": "Сознание",
-  "html": "<p>Whatever the subconscious source of a psychic's power, all find that a specific external manifestation of their magic comes most easily to them. This conscious outward expression adds several additional spells to your spell repertoire and grants you three psi cantrips. Two of these cantrips are common spells, though you gain an extra benefit with them that other spellcasters don't get, and the last is unique to your conscious mind. You also get two more unique psi cantrips at higher levels. Choose a conscious.</p><p>Conscious mind options can be found <a href=\"https://2e.aonprd.com/ConsciousMinds.aspx\">here</a></p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=68"
+  "html": "Вне зависимости от того, каким образом функционирует его подсознание, каждый экстрасенс рано или поздно понимает, какое\nименно внешнее проявление магии даётся ему легче всего. В зависимости от особенностей вашего сознания вы добавляете\nнесколько определённых заклинаний в ваш репертуар, а также изучаете три пси-фокуса. Два из них — обычные заклинания,\nкоторые получают дополнительные преимущества, недоступные прочим заклинателям, тогда как третий уникален, и изучить его\nможет только экстрасенс с определённым типом сознания. Кроме того, на более высоких уровнях вы получаете\nещё два уникальных пси-фокуса. Выберите одно сознание экстрасенса.",
+  "url": "https://pf2.ru/classes/psychic"
  },
  "mind-the-distant-grasp": {
-  "name": "The Distant Grasp",
-  "html": "<p>Motion characterizes the physical—a boulder falls, creatures move, the world turns. You believe the truest form of mind over matter is therefore to move things as well, wielding telekinesis as an arm that can grasp the furthest and finest of objects.</p><p><b>Granted Spells</b></p><ul><li><b>1st</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2573\">Kinetic Ram</a></li><li><b>2nd</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1717\">Telekinetic Maneuver</a></li><li><b>3rd</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1997\">Gravity Well</a></li><li><b>4th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1534\">Fly</a></li><li><b>5th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1716\">Telekinetic Haul</a></li><li><b>6th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2577\">Poltergeist's Fury</a></li><li><b>7th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2582\">Telekinetic Bombardment</a></li><li><b>8th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2570\">Falling Sky</a></li><li><b>9th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1572\">Implosion</a></li></ul><p><b>Standard Psi Cantrips</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1715\">Telekinetic Hand</a> and <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1718\">Telekinetic Projectile</a></p><p><b>Surface Psi Cantrip</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2547\">Telekinetic Rend</a></p><p><b>Deeper Psi Cantrip (Level 6)</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2548\">Vector Screen</a></p><p><b>Deepest Psi Cantrip (Level 10)</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2549\">Dancing Blade</a></p><p>Your <i>telekinetic hand</i> can carry up to 1 Bulk instead of only light Bulk. If the spell is heightened to 3rd rank or higher, its maximum Bulk is 2. If the spell is heightened to 7th rank or higher, its maximum Bulk is 3. It also gains the following amp.</p><p><b>Amp</b> You create a multitude of telekinetic hands that grip onto a creature and move it about. Target a creature of Medium size or smaller with the amped spell instead of an object. You attempt to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2380\">Shove</a> the target in a direction of your choice, rolling a spell attack roll against its Fortitude DC instead of an Athletics check. The creature takes a –10-foot circumstance penalty to its Speeds until the spell ends. Starting the round after you Cast the Spell, the first time each round you Sustain the Spell, you can attempt to Shove the creature again.</p><p><b>Amp Heightened (4th)</b> You can attempt to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2383\">Disarm</a> the creature instead of attempting to Shove it. If you knock an item out of the creature's grasp in this way, the telekinetic hand immediately grabs it. Any effect of the <i>telekinetic hand</i> on the creature ends, and the spell now carries the item, just like you had picked it up with an unamped <i>telekinetic hand</i>.</p><p>Your <i>telekinetic projectiles</i> can fly much further away. Increase the range of <i>telekinetic projectile</i> to 60 feet. It also gains the following amp.</p><p><b>Amp</b> You fling objects with even more force, driving your opponents backwards in a hail of objects. On a success, you push the target 5 feet away from you, and on a critical success, you push the target 10 feet away from you in addition to dealing double damage.</p><p><b>Amp Heightened (+1)</b> The damage increases by 2d6 instead of by 1d6.</p>",
-  "url": "https://2e.aonprd.com/ConsciousMinds.aspx?ID=7",
-  "source": "Dark Archive (Remastered)",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Удалённая хватка",
+  "html": "Весь материальный мир состоит из движения — камни падают вниз, живые существа перемещаются с место на место, да и сами планеты непрерывно\nвращаются. Вы убеждены в том, что истинная власть разума над материей заключается в способности передвигать вещи одной лишь силой воли,\nи развили удивительные способности к телекинезу, научившись мысленно манипулировать даже самыми хрупкими предметами — даже если они\nнаходятся довольно далеко от вас.\n<span class=\"in-box-ability\"><b>Дарованные заклинания:</b> 1 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2573\" href=\"https://pf2.ru/spells/kinetic ram\">кинетический таран</a>; 2 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1717\" href=\"https://pf2.ru/spells/telekinetic maneuver\">телекинетический манёвр</a>;\n3 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1997\" href=\"https://pf2.ru/spells/gravity well\">гравитационный колодец</a>; 4 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1534\" href=\"https://pf2.ru/spells/fly\">полёт</a>; 5 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1716\" href=\"https://pf2.ru/spells/telekinetic haul\">телекинетическая ноша</a>;\n6 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2577\" href=\"https://pf2.ru/spells/poltergeist's fury\">ярость полтергейста</a>; 7 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2582\" href=\"https://pf2.ru/spells/telekinetic bombardment\">телекинетический обстрел</a>; 8 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2570\" href=\"https://pf2.ru/spells/falling sky\">обрушение небес</a>;\n9 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1572\" href=\"https://pf2.ru/spells/implosion\">схлопывание</a>.</span>\n<b>Обычные пси-фокусы:</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1715\" href=\"https://pf2.ru/spells/telekinetic hand\">телекинетическая рука</a> и <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1718\" href=\"https://pf2.ru/spells/telekinetic projectile\">телекинетический снаряд</a>.\n<br>\n<b>Уникальные пси-фокусы:</b> поверхностный — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2547\" href=\"https://pf2.ru/spells/telekinetic rend\">телекинетическое раздирание</a>; глубинный — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2548\" href=\"https://pf2.ru/spells/vector screen\">защитный экран</a>;\nглубочайший — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2549\" href=\"https://pf2.ru/spells/dancing blade\">танцующий клинок</a>.\n<h2 class=\"h2-header\">Телекинетическая рука</h2>\nВаша <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1715\" href=\"https://pf2.ru/spells/telekinetic hand\">телекинетическая рука</a> способна передвигать объекты весом 1 или менее, а не только объекты лёгкого веса. Если заклинание\nповышено до 3 и большего круга, максимальный вес увеличивается до 2, а если до 7 и большего круга — до 3. Кроме того, вы можете усилить\nего описанным ниже способом.\n<br>\n<b>Усиление:</b> вы создаёте множество телекинетических рук, которые вцепляются в существо и пытаются сдёрнуть его с места. Целью заклинания\nстановится существо среднего или меньшего размера, а не объект. Вы совершаете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2380\" href=\"https://pf2.ru/actions/shove\">Толчок</a> против цели, пытаясь сдвинуть её\nв выбранном вами направлении и используя проверку атаки заклинанием вместо проверки Атлетики. Существо также получает ситуативный штраф\n–10 футов ко всем скоростям, пока длится заклинание. Когда вы впервые в каждом раунде, начиная со следующего после сотворения заклинания\nраунда, используете Поддержание заклинания, вы можете совершить ещё один Толчок против той же цели.\n<br>\n<b>Повышенное усиление (4 круг):</b> вы можете совершить <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2383\" href=\"https://pf2.ru/actions/disarm\">Разоружение</a> цели вместо того, чтобы её Толкать.\nЕсли при этом вам удаётся выбить предмет из её рук, ваша телекинетическая рука немедленно его хватает, после чего действие заклинания\nна существе прекращается, и рука начинает переносить выбитый предмет, как если бы вы использовали обычный, а не усиленный вариант заклинания.\n<h2 class=\"h2-header\">Телекинетический снаряд</h2>\nВаши телекинетические снаряды способны пролететь куда дальше обычного. Дистанция вашего <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1718\" href=\"https://pf2.ru/spells/telekinetic projectile\">телекинетического снаряда</a>\nувеличивается до 60 футов. Кроме того, вы можете усилить его описанным ниже способом.\n<br>\n<b>Усиление:</b> вы швыряете предметы с такой силой, что при успешном поражении цели способны отшвырнуть её прочь. При попадании вы\nотталкиваете цель на 5 футов от себя, а при критическом попадании — на 10 футов от себя (в дополнение к удвоению урона).\n<br>\n<b>Повышенное усиление (+1):</b> урон увеличивается на 2d6 вместо 1d6.",
+  "url": "https://pf2.ruhttps://pf2.ru/psychicconsciousminds/the%20distant%20grasp",
+  "source": "Dark Archive (Remastered)"
  },
  "mind-the-infinite-eye": {
-  "name": "The Infinite Eye",
-  "html": "<p>The true strength of the mind lies in the knowledge it contains, with each new observation contributing to the totality of its experiences. To grow your experiences—and with them, your power—you devote yourself to observing as much as possible, casting your senses through space and time with clairvoyance and precognition.</p><p><b>Granted Spells</b></p><ul><li><b>1st</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1709\">Sure Strike</a></li><li><b>2nd</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1445\">Augury</a></li><li><b>3rd</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1588\">Locate</a></li><li><b>4th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1466\">Clairvoyance</a></li><li><b>5th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1661\">Scouting Eye</a></li><li><b>6th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1727\">Truesight</a></li><li><b>7th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1726\">True Target</a></li><li><b>8th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1734\">Unrelenting Observation</a></li><li><b>9th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1537\">Foresight</a></li></ul><p><b>Standard Psi Cantrips</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1485\">Detect Magic</a> and <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1549\">Guidance</a></p><p><b>Surface Psi Cantrip</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2550\">Glimpse Weakness</a></p><p><b>Deeper Psi Cantrip (Level 6)</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2551\">Omnidirectional Scan</a></p><p><b>Deepest Psi Cantrip (Level 10)</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2552\">Foresee the Path</a></p><p>You have the kind of fine control over your magical senses that other spellcasters can only dream of. When you cast <i>detect magic</i>, you're aware of any creature in the emanation affected by a spell or carrying a magic item, and you determine the main location of magic within any magical hazard in the emanation (with the normal restrictions on detecting <a href=\"https://2e.aonprd.com/Traits.aspx?ID=629\">illusions</a>). This typically manifests as an alteration to your vision, such as seeing a soft aura around the creature or hazard. Sensing these phenomena doesn't make it clear which spell is on a creature, nor which of its items are magical. Your <i>detect magic</i> also gains the following amp.</p><p><b>Amp</b> Your pulse of detection magic helps you gain a sense of nearby magic's strengths or weaknesses. When you detect the presence of magic on an enemy or hazard, you gain a +1 status bonus to saves against magic originating from that enemy or hazard for 3 rounds. If you find magic from multiple sources with a single casting of <i>detect magic</i>, you get the bonus against all of them.</p><p><b>Amp Heightened (7th)</b> The status bonus to saves against magic increases to +2.</p><p>Your clairvoyant gaze extends further than most, allowing you to guide your allies from a greater distance. The range of <i>guidance</i> increases to 120 feet. It also gains the following amp.</p><p><b>Amp</b> You can project a flash of insight to your ally in the nick of time to save them from failure. Amped <i>guidance</i> doesn't cause a creature to become temporarily immune to <i>guidance</i>, and a creature can be targeted by amped guidance even if it is temporarily immune to <i>guidance</i>.</p><p>You can cast an amped <i>guidance</i> spell as a reaction triggered when your ally fails or critically fails an attack roll, Perception check, saving throw, or skill check, and the bonus from guidance would change the failure to a success or the critical failure to a normal failure. The bonus from <i>guidance</i> applies retroactively to their check.</p><p><b>Amp Heightened (6th)</b> The bonus from the spell increases to +2.</p>",
-  "url": "https://2e.aonprd.com/ConsciousMinds.aspx?ID=8",
-  "source": "Dark Archive (Remastered)",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Безграничное око",
+  "html": "Вы полагаете, что истинная сила разума заключается в его способности хранить знания, и убеждены, что любое наблюдение способно\nпополнить багаж накопленного опыта. Вы стараетесь не упустить ничего из происходящего вокруг, полагаясь в этом не только на привычные\nорганы чувств, но также на ясновидение и предсказание будущего. В конце концов, любая мелочь может сделать вас опытнее — а значит, сильнее.\n<span class=\"in-box-ability\"><b>Дарованные заклинания:</b> 1 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1709\" href=\"https://pf2.ru/spells/sure strike\">верный удар</a>; 2 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1445\" href=\"https://pf2.ru/spells/augury\">гадание</a>; 3 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1588\" href=\"https://pf2.ru/spells/locate\">указатель</a>;\n4 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1466\" href=\"https://pf2.ru/spells/clairvoyance\">ясновидение</a>; 5 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1661\" href=\"https://pf2.ru/spells/scouting eye\">глаз-разведчик</a>; 6 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1727\" href=\"https://pf2.ru/spells/truesight\">истинное зрение</a>;\n7 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1726\" href=\"https://pf2.ru/spells/true target\">верная цель</a>; 8 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1734\" href=\"https://pf2.ru/spells/unrelenting observation\">неусыпное наблюдение</a>; 9 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1537\" href=\"https://pf2.ru/spells/foresight\">предвидение</a>.</span>\n<b>Обычные пси-фокусы:</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1549\" href=\"https://pf2.ru/spells/guidance\">наставление</a> и <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1485\" href=\"https://pf2.ru/spells/detect magic\">обнаружение магии</a>.\n<br>\n<b>Уникальные пси-фокусы:</b> поверхностный — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2550\" href=\"https://pf2.ru/spells/glimpse weakness\">видение уязвимости</a>; глубинный — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2551\" href=\"https://pf2.ru/spells/omnidirectional scan\">всесторонний поиск</a>;\nглубочайший — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2552\" href=\"https://pf2.ru/spells/foresee the path\">предсказание пути</a>.\n<h2 class=\"h2-header\">Наставление</h2>\nВы видите всё куда более отчётливо, чем большинство других существ, и благодаря этому способны направлять союзников со значительно большего\nрасстояния. Дистанция вашего <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1549\" href=\"https://pf2.ru/spells/guidance\">наставления</a> увеличивается до 120 футов. Кроме того, вы можете усилить его описанным ниже способом.\n<br>\n<b>Усиление:</b> вы способны даровать союзнику озарение за миг до того, как его настигнет неудача. Существо, ставшее целью усиленного\n<a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1549\" href=\"https://pf2.ru/spells/guidance\">наставления</a>, не получает временной невосприимчивости к дальнейшим <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1549\" href=\"https://pf2.ru/spells/guidance\">наставлениям</a>; кроме того, целью усиленного\n<a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1549\" href=\"https://pf2.ru/spells/guidance\">наставления</a> можно выбрать даже временно невосприимчивое к <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1549\" href=\"https://pf2.ru/spells/guidance\">наставлению</a> существо.\n<br>\nВы можете сотворить усиленное <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1549\" href=\"https://pf2.ru/spells/guidance\">наставление</a> в качестве ответного действия, условием которого является провал или критический\nпровал проверки атаки, Внимания, навыка или испытания вашим союзником, если благодаря бонусу от <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1549\" href=\"https://pf2.ru/spells/guidance\">наставления</a> провал станет\nуспехом или критический провал станет обычным провалом; в таком случае бонус к проверке от <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1549\" href=\"https://pf2.ru/spells/guidance\">наставления</a> применяется задним\nчислом.\n<br>\n<b>Повышенное усиление (6 круг):</b> бонус состояния от <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1549\" href=\"https://pf2.ru/spells/guidance\">наставления</a> увеличивается до +2.\n<h2 class=\"h2-header\">Обнаружение магии</h2>\nВаше чутьё на магию столь развито, что остальным заклинателям остаётся лишь тихо завидовать. Когда вы сотворяете\n<a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1485\" href=\"https://pf2.ru/spells/detect magic\">обнаружение магии</a>, вы немедленно узнаёте о том, какие из оказавшихся в эманации существ имеют при себе магические предметы\nили находятся под действием заклинаний; вы также чувствуете расположение магии, которая сокрыта в магических опасностях (с обычными\nограничениями для обнаружения <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/629\" href=\"https://pf2.ru/traits/illusion\">иллюзий</a>). В большинстве случаев эти эффекты проявляются для вас визуально — например, вы\nможете видеть лёгкую ауру, окружающее существо или опасность. При этом вы не способны различить, какие именно заклинания наложены на\nсущество или какие из имеющихся при нём предметов являются магическими. Кроме того, вы можете усилить своё <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1485\" href=\"https://pf2.ru/spells/detect magic\">обнаружение магии</a>\nописанным ниже способом.\n<br>\n<b>Усиление:</b> обострив свои чувства, вы можете распознать сильные и слабые стороны окружающей вас магии. Если вы обнаружили наличие\nмагии у противника или у опасности, вы получаете бонус состояния +1 к испытаниям против магии, исходящей от этого противника или опасности,\nна 3 раунда. Если вы обнаружили, что магия исходит от нескольких источников, вы получаете этот бонус для каждого из них.\n<br>\n<b>Повышенное усиление (7 круг):</b> бонус состояния к испытаниям против магии увеличивается до +2.",
+  "url": "https://pf2.ruhttps://pf2.ru/psychicconsciousminds/the%20infinite%20eye",
+  "source": "Dark Archive (Remastered)"
  },
  "mind-the-oscillating-wave": {
-  "name": "The Oscillating Wave",
-  "html": "<p>Energy can't be created or destroyed, only transferred or changed—whenever you use your magic to add or remove energy, you must then balance it with the opposing force. While this allows you to invert your spells to cast a scorching <i>frostbite</i> or frozen <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1530\"><i>fireball</i></a>, it also means your spells alternate between fire and cold in equal measure. The first time in an encounter that you cast a granted spell or standard psi cantrip from your conscious mind, decide whether you're adding energy or removing it. Once you add energy, you must remove energy the next time you cast one of these spells, and vice versa. When you Refocus, you restore yourself to a neutral state, allowing you to once again freely choose whether you add or remove energy on your next spell.</p><p><b>Granted Spells</b></p><ul><li><b>1st</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1457\">Breathe Fire</a></li><li><b>2nd</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1450\">Blazing Bolt</a></li><li><b>3rd</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1530\">Fireball</a></li><li><b>4th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2001\">Ice Storm</a></li><li><b>5th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1559\">Howling Blizzard</a></li><li><b>6th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2506\">Frozen Fog</a></li><li><b>7th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1746\">Volcanic Eruption</a></li><li><b>8th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1444\">Arctic Rift</a></li><li><b>9th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1521\">Falling Stars</a></li></ul><p><b>Standard Psi Cantrips</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1539\">Frostbite</a> and <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1565\">Ignition</a></p><p><b>Surface Psi Cantrip</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2553\">Thermal Stasis</a></p><p><b>Deeper Psi Cantrip (Level 6)</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2554\">Entropic Wheel</a></p><p><b>Deepest Psi Cantrip (Level 10)</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2555\">Redistribute Potential</a></p><p>Energy can't be created or destroyed, only transferred or changed—whenever you use your magic to add or remove energy, you must then balance it with the opposing force. While this allows you to invert your spells to cast a scorching <i>frostbite</i> or frozen <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1530\"><i>fireball</i></a>, it also means your spells alternate between fire and cold in equal measure. The first time in an encounter that you cast a granted spell or standard psi cantrip from your conscious mind, decide whether you're adding energy or removing it. Once you add energy, you must remove energy the next time you cast one of these spells, and vice versa. When you Refocus, you restore yourself to a neutral state, allowing you to once again freely choose whether you add or remove energy on your next spell.</p><p><b>Adding Energy:</b> The ability gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=604\">fire</a> trait and any damage it deals is fire damage. It loses any traits matching damage types it no longer deals.</p><p><b>Removing Energy:</b> The ability gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=555\">cold</a> trait and any damage it deals is cold damage. It loses any traits matching damage types it no longer deals.</p><p><b>Mindshift:</b> When you use an action that has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=900\">mindshift</a> trait, you can choose to add or remove energy to it instead of making it mental. Alter it as normal for adding or removing energy and change any save it requires to a Reflex save.</p><p>You can freeze people from even farther away. The range of your <i>frostbite</i> increases to 120 feet. Your <i>frostbite</i> also gains the following amp.</p><p><b>Amp</b> You drain thermal energy at a distance, using what you plunder to replenish yourself. The orb deals 3d4 cold damage. You gain temporary Hit Points equal to half the damage the target takes (after applying resistances and the like). You lose any remaining temporary Hit Points after 1 minute.</p><p><b>Amp Heightened (+1)</b> The initial damage increases by 2d4 instead of 1d4. The weakness on a critical failure increases by 1.</p><p>You can drastically increase the heat against targets at a distance. When using <i>ignition</i> as a ranged attack, increase the range to 60 feet. When using <i>ignition</i> as a melee attack, your reach increases by 5 feet. Your <i>ignition</i> also gains the following amp.</p><p><b>Amp</b> You project pure heat that causes a target to combust. The initial damage changes to 1d10 fire damage plus 1 fire splash damage. When using amped <i>ignition</i> as a melee attack, increase the damage dice of the initial damage from d10s to d12s. You are not harmed by splash damage from amped <i>ignition</i>.</p><p><b>Amp Heightened (+1)</b> Instead of using ignition's normal heightened entry, the initial damage increases by 1d10 (1d12 for melee) and the splash damage increases by 1. The <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent fire damage</a> on a critical hit increases by 1d4.</p>",
-  "url": "https://2e.aonprd.com/ConsciousMinds.aspx?ID=9",
-  "source": "Dark Archive (Remastered)",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Кипучая волна",
+  "html": "В основе всего сущего лежит энергия. И хотя она может представать в самых различных формах и передаваться от одной сущности другой,\nна деле она фундаментальна и неизбывна — и является наичистейшим строительным материалом из всех возможных. Вы же способны управлять\nтечением энергии, и можете как сконцентрировать её в одной точке, чтобы спровоцировать взрыв, так и впитать её в себя, вызывая резкое\nохлаждение. Что вы по-прежнему не в силах, так это создать энергию из ничего или избавиться от неё навсегда, и потому ваша магия\nобречена на вечное колебание между теплом и холодом.\n<span class=\"in-box-ability\"><b>Дарованные заклинания:</b> 1 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1457\" href=\"https://pf2.ru/spells/breathe fire\">огненное дыхание</a>; 2 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1450\" href=\"https://pf2.ru/spells/blazing bolt\">всполох пламени</a>; 3 круг —\n<a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1530\" href=\"https://pf2.ru/spells/fireball\">огненный шар</a>; 4 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2001\" href=\"https://pf2.ru/spells/ice storm\">ледяная буря</a>; 5 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1559\" href=\"https://pf2.ru/spells/howling blizzard\">воющая вьюга</a>; 6 круг —\n<a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2506\" href=\"https://pf2.ru/spells/frozen fog\">ледяной туман</a>; 7 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1746\" href=\"https://pf2.ru/spells/volcanic eruption\">извержение вулкана</a>; 8 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1444\" href=\"https://pf2.ru/spells/arctic rift\">полярный разлом</a>; 9 круг —\n<a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1521\" href=\"https://pf2.ru/spells/falling stars\">метеориты</a>.</span>\n<b>Обычные пси-фокусы:</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1539\" href=\"https://pf2.ru/spells/frostbite\">обморожение</a> и <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1565\" href=\"https://pf2.ru/spells/ignition\">поджигание</a>.\n<br>\n<b>Уникальные пси-фокусы:</b> поверхностный — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2553\" href=\"https://pf2.ru/spells/thermal stasis\">температурная стабильность</a>; глубинный — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2554\" href=\"https://pf2.ru/spells/entropic wheel\">колесо энтропии</a>;\nглубочайший — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2555\" href=\"https://pf2.ru/spells/redistribute potential\">перераспределение энергий</a>.\n<h3 class=\"h3-header\">Сохранение энергии</h3>\nЭнергию невозможно создать или уничтожить — её можно лишь изменить или передать. После того, как вы прибавляете недостающую или изымаете\nлишнюю энергию при помощи своих магических сил, вам необходимо уравновесить то, что вы сделали, противоположенным деянием. И хотя благодаря\nсвоим способностям вы можете создать обжигающее <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1539\" href=\"https://pf2.ru/spells/frostbite\">обморожение</a> или ледяной <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1530\" href=\"https://pf2.ru/spells/fireball\">огненный шар</a>, вы вынуждены обращаться\nк огню и к холоду попеременно. Когда вы впервые за сцену применяете дарованное заклинание или обычный пси-фокус, вы должны решить,\nприбавляете ли вы энергию или изымаете её. Если вы решили прибавить энергию, при следующем применении этих заклинаний вы будете обязаны\nеё изъять, и наоборот. Использовав Фокусировку, вы возвращаетесь в нейтральное состояние, и при очередном использовании подобных заклинаний\nвновь сможете выбрать, прибавить ли энергию или изъять её.\n<br>\n<b>Прибавление энергии:</b> способность приобретает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/604\" href=\"https://pf2.ru/traits/fire\">огонь</a>, а весь наносимый ею урон заменяется на урон огнём.\nТакже она теряет все дескрипторы, связанные с типами урона, которые заменяются на урон огнём.\n<br>\n<b>Изъятие энергии:</b> способность приобретает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/555\" href=\"https://pf2.ru/traits/cold\">холод</a>, а весь наносимый ею урон заменяется на урон холодом.\nТакже она теряет все дескрипторы, связанные с типами урона, которые заменяются на урон холодом.\n<br>\n<b>Переосмысление:</b> при использования действия с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/900\" href=\"https://pf2.ru/traits/mindshift\">переосмысление</a> вы можете прибавить или изъять энергию\nвместо того, чтобы делать его ментальным. В таком случае дескрипторы и урон изменяются как обычно для прибавления и изъятия энергии,\nа все испытания заменяются на испытания Реакции.\n<h2 class=\"h2-header\">Обморожение</h2>\nВы в состоянии заморозить даже тех, кто находится на значительном расстоянии от вас. Дистанция вашего <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1539\" href=\"https://pf2.ru/spells/frostbite\">обморожения</a>\nувеличивается до 120 футов. Кроме того, вы можете усилить его описанным ниже способом.\n<br>\n<b>Усиление:</b> поглотив тепловую энергию, вы используете её для того, чтобы восстановить собственные силы. Сфера наносит 3d4 урона\nхолодом (вместо обычных 2d4), а вы получаете временные ПЗ в количестве половины полученного целью урона (после применения устойчивостей\nи тому подобного). Временные ПЗ исчезают через 1 минуту.\n<br>\n<b>Повышенное усиление (+1):</b> начальный урон увеличивается на 2d4 вместо 1d4, а уязвимость при критическом провале увеличивается\nна 1.\n<h2 class=\"h2-header\">Поджигание</h2>\nВы способны управлять энергией тепла издалека. Если вы используете <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1565\" href=\"https://pf2.ru/spells/ignition\">поджигание</a> в качестве дистанционной атаки, его дальность\nувеличивается до 60 футов. Если вы используете <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1565\" href=\"https://pf2.ru/spells/ignition\">поджигание</a> в качестве атаки в ближнем бою, ваша зона досягаемости считается\nна 5 футов больше обычного. Кроме того, вы можете усилить своё <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1565\" href=\"https://pf2.ru/spells/ignition\">поджигание</a> описанным ниже способом.\n<br>\n<b>Усиление:</b> вы источаете такой жар, что цель буквально вспыхивает на месте. Начальный урон заменяется на 1d10 урона огнём и 1 урона\nогнём брызгами. При использовании усиленного <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1565\" href=\"https://pf2.ru/spells/ignition\">поджигания</a> в качестве атаки в ближнем бою размер кости урона увеличивается с\nd10 до d12. Вы не получаете урона от брызг, созданных вашим усиленным <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1565\" href=\"https://pf2.ru/spells/ignition\">поджиганием</a>.\n<br>\n<b>Повышенное усиление (+1):</b> вместо обычных эффектов повышения начальный урон <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1565\" href=\"https://pf2.ru/spells/ignition\">поджигания</a> увеличивается на 1d10 (1d12\nпри использовании в ближнем бою), урон брызгами увеличивается на 1, а <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительный урон огнём</a> при критическом ударе\nувеличивается на 1d4.",
+  "url": "https://pf2.ruhttps://pf2.ru/psychicconsciousminds/the%20oscillating%20wave",
+  "source": "Dark Archive (Remastered)"
  },
  "mind-the-silent-whisper": {
-  "name": "The Silent Whisper",
-  "html": "<p>Every mind murmurs constantly, and the static from those nearby reverberates in your head like wind through leaves. What better focus for your magic then, than the very thoughts of those around you? Your versatile telepathic abilities let you soothe and communicate with your allies or control your enemies.</p><p><b>Granted Spells</b></p><ul><li><b>1st</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1603\">Mindlink</a></li><li><b>2nd</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1691\">Stupefy</a></li><li><b>3rd</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1555\">Heroism</a></li><li><b>4th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1719\">Telepathy</a></li><li><b>5th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1710\">Synaptic Pulse</a></li><li><b>5th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1665\">Sending</a></li><li><b>7th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2040\">Visions of Danger</a></li><li><b>8th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1730\">Uncontrollable Dance</a></li><li><b>9th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2036\">Telepathic Demand</a></li></ul><p><b>Standard Psi Cantrips</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1482\">Daze</a> and <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1598\">Message</a></p><p><b>Surface Psi Cantrip</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2556\">Forbidden Thought</a></p><p><b>Deeper Psi Cantrip (Level 6)</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2557\">Shatter Mind</a></p><p><b>Deepest Psi Cantrip (Level 10)</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2558\">Contagious Idea</a></p><p>You can <i>daze</i> from a great distance, your thoughts resounding like a siren in your foes' minds. The range increases to 120 feet. Your <i>daze</i> also gains the following amp.</p><p><b>Amp</b> Your spell cracks the target's mental defenses, leaving it susceptible to further psychic attack. The spell's damage changes to 1d10. If the target fails its Will save, until the end of its next turn, it gains weakness 1 to mental damage and takes a –1 status penalty to Will saves. On a critical failure, the weakness is 3 (in addition to the target being <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=93\">stunned</a> 1). The weakness applies before <i>daze</i> deals damage.</p><p><b>Amp Heightened (+2)</b> The spell's damage increases by 2d10, and the weakness on a failure or critical failure increases by 1.</p><p>Your <i>message</i> spell can travel up to 120 feet to reach the target, bending around walls and obstacles; this means you don't need a straight line of effect or line of sight to cast <i>message</i> as long as you know the target's space and there is an unblocked path of 120 feet or less that can reach them. You can cast <i>message</i> in a purely telepathic manner, causing the spell to lose the auditory trait. It also gains the following amp.</p><p><b>Amp</b> Your telepathic message allows you to coordinate your actions while you pass on information. The target of the message can immediately spend its reaction to Step or Stride.</p><p><b>Amp Heightened (4th)</b> The target of the message can choose to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2380\">Shove</a>, Strike, or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2382\">Trip</a> with its reaction instead.</p>",
-  "url": "https://2e.aonprd.com/ConsciousMinds.aspx?ID=10",
-  "source": "Dark Archive (Remastered)",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Беззвучный шёпот",
+  "html": "Вокруг всякого существа, которое способно к размышлениям, непрерывно вьются обрывки его мыслей. Вы улавливаете эти отголоски, и для вас\nих шум подобен несмолкающему шелесту ветра в кронах деревьев. Однако что может послужить лучшим проводником для вашей магии, чем образы,\nрождающиеся в разумах тех, кто вас окружает? Благодаря развитым телепатическим способностям вы в состоянии как общаться с союзниками,\nдаруя им внутренний покой, так и брать под контроль своих врагов.\n<span class=\"in-box-ability\"><b>Дарованные заклинания:</b> 1 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1603\" href=\"https://pf2.ru/spells/mindlink\">связь разумов</a>; 2 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1691\" href=\"https://pf2.ru/spells/stupefy\">ошеломление</a>;\n3 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1555\" href=\"https://pf2.ru/spells/heroism\">героизм</a>; 4 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1719\" href=\"https://pf2.ru/spells/telepathy\">телепатия</a>; 5 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1710\" href=\"https://pf2.ru/spells/synaptic pulse\">нейронный импульс</a>, <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1665\" href=\"https://pf2.ru/spells/sending\">послание</a>;\n7 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2040\" href=\"https://pf2.ru/spells/visions of danger\">опасные видения</a>; 8 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1730\" href=\"https://pf2.ru/spells/uncontrollable dance\">безудержная пляска</a>; 9 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2036\" href=\"https://pf2.ru/spells/telepathic demand\">телепатическое требование</a>.</span>\n<b>Обычные пси-фокусы:</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1598\" href=\"https://pf2.ru/spells/message\">сообщение</a> и <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1482\" href=\"https://pf2.ru/spells/daze\">ступор</a>.\n<br>\n<b>Уникальные пси-фокусы:</b> поверхностный — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2556\" href=\"https://pf2.ru/spells/forbidden thought\">запретная мысль</a>; глубинный — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2557\" href=\"https://pf2.ru/spells/shatter mind\">разрушение разума</a>;\nглубочайший — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2558\" href=\"https://pf2.ru/spells/contagious idea\">заразительная идея</a>.\n<h2 class=\"h2-header\">Сообщение</h2>\nВаши <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1598\" href=\"https://pf2.ru/spells/message\">сообщения</a> способны достигать даже тех адресатов, которые находятся вне вашего поля зрения. Вы можете сотворить\n<a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1598\" href=\"https://pf2.ru/spells/message\">сообщение</a>, даже если у вас нет линии досягаемости и линии видимости до цели, но при этом вы знаете, в каком пространстве\nнаходится цель заклинания, и вам известен свободный путь до неё, длина которого составляет не более 120 футов. Вы также можете сотворить\n<a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1598\" href=\"https://pf2.ru/spells/message\">сообщение</a>, полагаясь исключительно на телепатию, благодаря чему оно теряет дескриптор «слух». Кроме того, вы можете\nусилить его описанным ниже способом.\n<br>\n<b>Усиление:</b> благодаря своевременному обмену информацией вам с союзниками проще координировать свои действия. Получатель\n<a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1598\" href=\"https://pf2.ru/spells/message\">сообщения</a> может немедленно использовать ответное действие, чтобы совершить Перемещение или Шаг.\n<br>\n<b>Повышенное усиление (4 круг):</b> получатель <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1598\" href=\"https://pf2.ru/spells/message\">сообщения</a> может совершить не только Перемещение или Шаг, но также\n<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2382\" href=\"https://pf2.ru/actions/trip\">Сбивание с ног</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2380\" href=\"https://pf2.ru/actions/shove\">Толчок</a> или Удар.\n<h2 class=\"h2-header\">Ступор</h2>\nЕсли вы того пожелаете, ваши мысли по громкости могут не уступать грохоту набата. Дистанция вашего <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1482\" href=\"https://pf2.ru/spells/daze\">ступора</a> увеличивается\nдо 120 футов. Кроме того, вы можете усилить его описанным ниже способом.\n<br>\n<b>Усиление:</b> ваше заклинание оставляет брешь в ментальной защите цели, делая её более уязвимой для дальнейших атак на разум. Начальный\nурон <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1482\" href=\"https://pf2.ru/spells/daze\">ступора</a> заменяется на 1d10. Если цель проваливает испытание Воли, она получает уязвимость 1 к ментальному урону и\nштраф состояния –1 к испытаниям Воли до конца её следующего хода (при критическом провале — уязвимость 3, в дополнение к обычному\n<a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/93\" href=\"https://pf2.ru/conditions/stunned\">шоку</a> 1). Цель приобретает эту уязвимость перед тем, как получает урон от <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1482\" href=\"https://pf2.ru/spells/daze\">ступора</a> (соответственно, она\nприменяется в том числе к наносимому <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1482\" href=\"https://pf2.ru/spells/daze\">ступором</a> урону).\n<br>\n<b>Повышенное усиление (+2):</b> урон увеличивается на 2d10, а уязвимость при провале и критическом провале увеличивается на 1.",
+  "url": "https://pf2.ruhttps://pf2.ru/psychicconsciousminds/the%20silent%20whisper",
+  "source": "Dark Archive (Remastered)"
  },
  "mind-the-tangible-dream": {
-  "name": "The Tangible Dream",
-  "html": "<p>You pull colors and shapes from the depth of your mind, projecting impossible creations into the world as tapestries of astral thread or sculptures of force and light.</p><p><b>Granted Spells</b></p><ul><li><b>1st</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1500\">Dizzying Colors</a></li><li><b>2nd</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1577\">Invisibility</a></li><li><b>3rd</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2579\">Sea of Thought</a></li><li><b>4th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1981\">Containment</a></li><li><b>5th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2569\">Etheric Shards</a></li><li><b>6th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2023\">Scintillating Safeguard</a></li><li><b>7th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1640\">Project Image</a></li><li><b>8th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1980\">Confusing Colors</a></li><li><b>9th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2018\">Resplendent Mansion</a></li></ul><p><b>Standard Psi Cantrips</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1528\">Figment</a> and <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1671\">Shield</a></p><p><b>Surface Psi Cantrip</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2559\">Imaginary Weapon</a></p><p><b>Deeper Psi Cantrip (Level 6)</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2560\">Astral Rain</a></p><p><b>Deepest Psi Cantrip (Level 10)</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2561\">Hologram Cage</a></p><p>Your minor illusions shift and dance in a way that draws the eye. The range of <i>figment</i> increases to 60 feet. When you Sustain the spell, you can move the apparent sound or vision up to 15 feet. You can then attempt to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2387\">Create a Diversion</a> as usual. Those creatures who disbelieved the illusion aren't affected by this diversion. Your <i>figment</i> also gains the following amp.</p><p><b>Amp</b> When you amp the spell, you can create a particularly distracting illusion as part of its normal effects. Choose an unoccupied square within the spell's range. The illusion in that square provides flanking for a single melee attack made before the beginning of your next turn. If you Sustain the spell, the details of the illusion change and shift to keep your enemies unsettled; the flanking illusion's duration extends until the beginning of your next turn and you can move it to any unoccupied square in the spell's range. The flanking illusion can't provide its benefit against any creature who has disbelieved the <i>figment</i>.</p><p>Your <i>shield</i> spell can be deployed on behalf of others. When you cast <i>shield</i>, you can choose a target ally within 30 feet to gain the benefits of the spell instead of you. The option to <a href=\"https://2e.aonprd.com/Feats.aspx?ID=5212\">Shield Block</a> with the spell is up to you and uses your reaction, not the target's. Your <i>shield</i> also gains the following amp.</p><p><b>Amp</b> You create a layered barrier of three <i>shields</i> to improve your defenses. The duration increases to sustained up to 1 minute. The shield still lowers at the start of each of your turns, but you can raise it again when you Sustain the Spell.</p><p>When you Shield Block with this spell, one of the three layers breaks and you cease to gain the bonus to AC, but the spell doesn't end. You can keep using the spell until the final layer breaks; once it does, the spell ends and you can't cast shield or amped <i>shield</i> again for 10 minutes. You can choose to break additional layers when you Shield Block with this spell to improve your defenses. If you break two layers instead of one, increase the Hardness to 1-1/2 × the normal amount (7 at 1st rank, 15 at 3rd rank, 22 at 5th rank, 30 at 7th rank, and 37 at 9th rank). If you break all three layers, increase the Hardness to double the normal amount.</p>",
-  "url": "https://2e.aonprd.com/ConsciousMinds.aspx?ID=11",
-  "source": "Dark Archive (Remastered)",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Воплощённая грёза",
+  "html": "Вы оперируете цветами и абстрактными формами, которые рождаются в глубинах вашего разума, и воплощаете в материальном мире удивительные\nтворения, такие как сотканные из астральных нитей гобелены или состоящие из чистой силы и лучей света скульптуры.\n<span class=\"in-box-ability\"><b>Дарованные заклинания:</b> 1 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1500\" href=\"https://pf2.ru/spells/dizzying colors\">цветные брызги</a>; 2 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1577\" href=\"https://pf2.ru/spells/invisibility\">невидимость</a>; 3 круг —\n<a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2579\" href=\"https://pf2.ru/spells/sea of thought\">Море мыслей</a>; 4 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1981\" href=\"https://pf2.ru/spells/containment\">заточение</a>; 5 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2569\" href=\"https://pf2.ru/spells/etheric shards\">эфирные осколки</a>; 6 круг —\n<a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2023\" href=\"https://pf2.ru/spells/scintillating safeguard\">блистающий заслон</a>; 7 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1640\" href=\"https://pf2.ru/spells/project image\">проекция образа</a>; 8 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1980\" href=\"https://pf2.ru/spells/confusing colors\">ошеломляющие цвета</a>; 9 круг —\n<a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2018\" href=\"https://pf2.ru/spells/resplendent mansion\">роскошный особняк</a>.</span>\n<b>Обычные пси-фокусы:</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1528\" href=\"https://pf2.ru/spells/figment\">вымысел</a> и <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1671\" href=\"https://pf2.ru/spells/shield\">щит</a>.\n<br>\n<b>Уникальные пси-фокусы:</b> поверхностный — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2559\" href=\"https://pf2.ru/spells/imaginary weapon\">воображаемое оружие</a>; глубинный — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2560\" href=\"https://pf2.ru/spells/astral rain\">астральный дождь</a>;\nглубочайший — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2561\" href=\"https://pf2.ru/spells/hologram cage\">иллюзорная клетка</a>.\n<h2 class=\"h2-header\">Вымысел</h2>\nСоздаваемые вами иллюзии столь красочны и подвижны, что на них трудно не обратить внимание. Дистанция вашего <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1528\" href=\"https://pf2.ru/spells/figment\">вымысла</a>\nувеличивается до 60 футов. Использовав Поддержание заклинания, вы можете передвинуть изображение или источник звука на расстояние вплоть\nдо 15 футов, после чего попытаться произвести <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2387\" href=\"https://pf2.ru/actions/create a diversion\">Отвлекающий манёвр</a>, как обычно. Существа, разоблачившие иллюзию, этому\nОтвлекающему манёвру не подвержены. Кроме того, вы можете усилить свой <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1528\" href=\"https://pf2.ru/spells/figment\">вымысел</a> описанным ниже способом.\n<br>\n<b>Усиление:</b> вы создаёте особо привлекающую чужое внимание иллюзию. Выберите свободную клетку в пределах дистанции. Иллюзия в этой\nклетке помогает брать ваших противников в тиски, однако только для одной атаки, совершенной до начала вашего следующего хода. Когда\nвы Поддерживаете усиленный <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1528\" href=\"https://pf2.ru/spells/figment\">вымысел</a>, детали и расположение иллюзии продолжают сбивать ваших врагов с толку, за счёт чего\nдлительность эффекта продлевается до конца вашего следующего хода; при этом вы можете переместить её в любую свободную клетку в пределах\nдистанции. Иллюзия не помогает брать в тиски существ, которые успешно её разоблачили.\n<h2 class=\"h2-header\">Щит</h2>\nВаши магические <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1671\" href=\"https://pf2.ru/spells/shield\">щиты</a> могут прикрывать не только вас, но и других существ. При сотворении <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1671\" href=\"https://pf2.ru/spells/shield\">щита</a> вы можете\nвыбрать находящегося в пределах 30 футов союзника, и он получит преимущества заклинания вместо вас. При этом решение о том,\n<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5212\" href=\"https://pf2.ru/feats/shield block\">Блокировать ли щитом</a> получаемый урон, по-прежнему принимаете вы, и именно вы должны использовать ответное действие. Кроме\nтого, вы можете усилить свой <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1671\" href=\"https://pf2.ru/spells/shield\">щит</a> описанным ниже способом.\n<br>\n<b>Усиление:</b> вы создаёте особо прочный трёхслойный <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/3174\" href=\"https://pf2.ru/rules/shields?rule=3174\">щит</a>. Длительность заклинания становится поддерживаемой до 1 минуты.\nв начале каждого вашего хода щит опускается, но вы можете поднять его вновь при помощи Поддержания заклинания.\n<br>\nКогда вы используете <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5212\" href=\"https://pf2.ru/feats/shield block\">Блок щитом</a> для усиленного <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/3174\" href=\"https://pf2.ru/rules/shields?rule=3174\">щита</a>, разбивается лишь один из трёх слоёв: вы перестаёте получать\nбонус к КБ, но действие заклинания не прекращается, и свой ход вы сможете использовать <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/3174\" href=\"https://pf2.ru/rules/shields?rule=3174\">щит</a> снова. Действие заклинания\nпрекращается только после того, как разобьётся третий слой; после этого вы не можете сотворить как обычный, так и усиленный <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/3174\" href=\"https://pf2.ru/rules/shields?rule=3174\">щит</a>\nна протяжении 10 минут. Кроме того, при <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5212\" href=\"https://pf2.ru/feats/shield block\">Блокировании щитом</a> вы можете принять удар на несколько слоёв разом. Если вы решаете\nпожертвовать двумя слоями <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/3174\" href=\"https://pf2.ru/rules/shields?rule=3174\">щита</a>, его твёрдость возрастает в 1,5 раза (до 7 на 1 круге, 15 на 3 круге, 22 на 5 круге, 30 на 7\nкруге и 37 на 9 круге), а если всеми тремя — удваивается.",
+  "url": "https://pf2.ruhttps://pf2.ru/psychicconsciousminds/the%20tangible%20dream",
+  "source": "Dark Archive (Remastered)"
  },
  "mind-the-unbound-step": {
-  "name": "The Unbound Step",
-  "html": "<p>The mind can flit from thought to thought; why too shouldn't you? You focus on motion in a higher order of spatial dimensions, not just the typical three, allowing for versatile abilities that alter positioning.</p><p><b>Granted Spells</b></p><ul><li><b>1st</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2037\">Thoughtful Gift</a></li><li><b>2nd</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1514\">Enlarge</a></li><li><b>3rd</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2578\">Rally Point</a></li><li><b>4th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1724\">Translocate</a></li><li><b>5th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2032\">Strange Geometry</a></li><li><b>6th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1978\">Collective Transposition</a></li><li><b>7th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2574\">Momentary Recovery</a></li><li><b>8th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1644\">Quandary</a></li><li><b>9th</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2566\">Bilocation</a></li></ul><p><b>Standard Psi Cantrips</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2576\">Phase Bolt</a> and <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2583\">Warp Step</a></p><p><b>Surface Psi Cantrip</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2562\">Distortion Lens</a></p><p><b>Deeper Psi Cantrip (Level 6)</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2563\">Ghostly Shift</a></p><p><b>Deepest Psi Cantrip (Level 10)</b> <a href=\"https://2e.aonprd.com/Spells.aspx?ID=2564\">Tesseract Tunnel</a></p><p>Your <i>phase bolt</i> temporarily sends the target's cover out of phase if it hits. On a success, reduce the target's circumstance bonus to AC (if any) by 1 until the beginning of your next turn. Your <i>phase bolt</i> also gains the following amp.</p><p><b>Amp</b> Your bolt leaves phase completely, becoming invisible and intangible until it's already embedded in the target—giving the impression it simply teleported itself into place. The target is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> against the attack. Additionally, the bolt ignores an amount of Hardness or resistance to piercing damage equal to half the spell's rank. On a critical success, the target can't be affected by <a href=\"https://2e.aonprd.com/Traits.aspx?ID=710\">teleportation</a> effects until the start of your next turn.</p><p><b>Amp Heightened (+1)</b> The bolt’s damage increases by 2d4 instead of 1d4.</p><p>You warp space more compactly, granting you a +10-foot status to your Speed instead of a +5-foot status bonus when you <i>warp step</i>. The spell also gains the following amp.</p><p><b>Amp</b> Space contracts with hardly a thought, letting you Cast the Spell as a single action.</p><p><b>Amp Heightened (4th)</b> You twist space so completely you don't need to travel the interposing distance. You can choose to instead teleport to a space within your line of sight and line of effect with a range equal to your double your Speed (after applying the status bonus from warp step). This grants the spell the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=710\">teleportation</a> trait.</p>",
-  "url": "https://2e.aonprd.com/ConsciousMinds.aspx?ID=12",
-  "source": "Dark Archive (Remastered)",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Неудержимый шаг",
+  "html": "Если разум способен мгновенно перескакивать от одной мысли к другой, то почему бы подобной способностью не обладать и вам самим? Вы\nпривыкли не ограничиваться тремя привычными измерениями, используя для перемещений куда большее их число, и за счёт этого приобрели\nряд способностей, позволяющих манипулировать положением существ и предметов в пространстве.\n<span class=\"in-box-ability\"><b>Дарованные заклинания:</b> 1 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2037\" href=\"https://pf2.ru/spells/thoughtful gift\">полезный подарок</a>; 2 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1514\" href=\"https://pf2.ru/spells/enlarge\">увеличение</a>; 3 круг —\n<a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2578\" href=\"https://pf2.ru/spells/rally point\">точка сбора</a>; 4 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1724\" href=\"https://pf2.ru/spells/translocate\">транслокация</a>; 5 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2032\" href=\"https://pf2.ru/spells/strange geometry\">причудливая геометрия</a>; 6 круг —\n<a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1978\" href=\"https://pf2.ru/spells/collective transposition\">коллективная перестановка</a>; 7 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2574\" href=\"https://pf2.ru/spells/momentary recovery\">мгновенное восстановление</a>; 8 круг — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1644\" href=\"https://pf2.ru/spells/quandary\">головоломка</a>; 9 круг —\n<a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2566\" href=\"https://pf2.ru/spells/bilocation\">раздвоение</a>.</span>\n<b>Обычные пси-фокусы:</b> <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2583\" href=\"https://pf2.ru/spells/warp step\">искажённые шаги</a> и <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2576\" href=\"https://pf2.ru/spells/phase bolt\">межфазный снаряд</a>.\n<br>\n<b>Уникальные пси-фокусы:</b> поверхностный — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2562\" href=\"https://pf2.ru/spells/distortion lens\">преломляющая линза</a>; глубинный — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2563\" href=\"https://pf2.ru/spells/ghostly shift\">призрачный облик</a>;\nглубочайший — <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2564\" href=\"https://pf2.ru/spells/tesseract tunnel\">пространственный тоннель</a>.\n<h2 class=\"h2-header\">Искажённые шаги</h2>\nИспользуя <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2583\" href=\"https://pf2.ru/spells/warp step\">искажённые шаги</a>, вы сжимаете пространство ещё сильнее обычного, получая бонус состояния +10 футов к скорости вместо\n+5. Кроме того, вы можете усилить их описанным ниже способом.\n<br>\n<b>Усиление:</b> сжатие пространства даётся вам без малейшего труда, за счёт чего вы можете Сотворить это заклинание в качестве\nодиночного действия.\n<br>\n<b>Повышенное усиление (4 круг):</b> вы настолько овладели техникой искажения окружающей реальности, что вам не нужно физически преодолевать\nжелаемый путь. Вместо этого вы можете просто телепортироваться в пространство, находящееся в пределах вашей удвоенной скорости (с учётом\nбонуса от <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2576\" href=\"https://pf2.ru/spells/phase bolt\">искажённых шагов</a>), до которого у вас есть линия досягаемости и линия видимости. Заклинание при этом\nприобретает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/710\" href=\"https://pf2.ru/traits/teleportation\">телепортация</a>.\n<h2 class=\"h2-header\">Межфазный снаряд</h2>\nДостигнув цели, ваш <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2576\" href=\"https://pf2.ru/spells/phase bolt\">межфазный снаряд</a> создаёт недолговечную брешь в пространстве, позволяющую игнорировать её укрытие.\nПосле успешной атаки вашим <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2576\" href=\"https://pf2.ru/spells/phase bolt\">межфазным снарядом</a> ситуативный бонус к КБ цели (если он есть) уменьшается на 1 до начала вашего\nследующего хода. Кроме того, вы можете усилить его описанным ниже способом.\n<br>\n<b>Усиление:</b> выпущенный вами <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/2576\" href=\"https://pf2.ru/spells/phase bolt\">межфазный снаряд</a> сразу же исчезает из обычного пространства и остаётся невидимым и\nнеосязаемым, пока не вонзится в цель, словно он к ней просто-напросто телепортируется. Цель становится <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнут врасплох</a>\nдля этой атаки, а снаряд игнорирует твёрдость цели и её сопротивление колющему урону в количестве, равному кругу заклинания. Кроме того, в\nслучае критического попадания цель становится невосприимчивой к эффектам с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/710\" href=\"https://pf2.ru/traits/teleportation\">телепортация</a> до начала вашего\nследующего хода.\n<br>\n<b>Повышенное усиление (+1):</b> урон снаряда увеличивается на 2d4 вместо 1d4.",
+  "url": "https://pf2.ruhttps://pf2.ru/psychicconsciousminds/the%20unbound%20step",
+  "source": "Dark Archive (Remastered)"
  },
  "group-subconscious": {
   "name": "Подсознание",
-  "html": "<p>A psychic's power is born in the depths of their psyche, far from the surface. Your subconscious mind might represent the way your power comes to you naturally, or it may be a framework you use to safely access the infinite potential of your mind. Either way, your subconscious mind fundamentally shapes how you access and wield psychic magic. Choose a subconscious mind. This choice will determine your key attribute, thoughtforms you use while casting, and an action you can take while you have Unleashed your Psyche.</p><p>Subconscious mind options can be found <a href=\"https://2e.aonprd.com/SubconsciousMinds.aspx\">here</a>.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=68"
+  "html": "Сила, которой пользуется экстрасенс, берёт своё начало в глубинах его разума. Ваше подсознание — это то, благодаря чему\nвы получаете возможность пользоваться магией разума, и именно от него зависит, каким образом вы это\nделаете. Вы можете как использовать определённый структурный подход, позволяющий безопасно обращаться к дремлющей в вашем\nразуме мощи, так и изливать её естественным путём, впав в нужное эмоциональное состояние. Выберите одно подсознание\nэкстрасенса; оно определяет вашу ключевую характеристику, используемые при сотворении заклинаний мыслеформы, а также то,\nкаким образом вы можете влиять на мир в то время, пока ваш разум открыт.",
+  "url": "https://pf2.ru/classes/psychic"
  },
  "subconscious-emotional-acceptance": {
-  "name": "Emotional Acceptance",
-  "html": "<p>The mind's truths come not in learned words or mathematical formulas but in deeper feelings and sensations. Emotions unlock the door to your power—you might consider your heart the source of your strength, or you might find that the infinite complexity felt in a moment expresses your power more efficiently than any string of mystic words ever could.</p><p>Your thoughtforms are emotions. You might summon the sense of freedom to buoy you through the air or let fear grip your heart even as you plant it in another's mind. Emotion thoughtforms tend to impart abstract or vivid effects to your visual and auditory spell manifestations as well as more intangible flashes of emotion, such as swirls of joyous color or a sense of growing melancholy.</p><p><b>Key Attribute</b> Your key attribute is Charisma.</p><p><b>Psyche Action</b> <a href=\"https://2e.aonprd.com/Actions.aspx?ID=3539\">Restore the Mind</a></p>",
-  "url": "https://2e.aonprd.com/SubconsciousMinds.aspx?ID=5",
-  "source": "Dark Archive (Remastered)",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Принятие эмоций",
+  "html": "Истинные откровения, которые дарует разум — это не премудрые высказывания и математические формулы, а\nподнимающиеся из глубин личности чувства и эмоции. Именно благодаря им вы и способны обращаться к своей силе. Вы можете считать, что\nисточником вашей мощи является ваше сердце, а можете полагать, что бесконечная многогранность каждого мига существования куда лучше\nвыражает устройство вашей магии, чем сколь угодно хитроумные слова силы.\n<br>\nВаши мыслеформы — это ваши эмоции. Вы можете обратиться к своему чувству свободы, чтобы воспарить в воздух, а можете позволить страху\nсковать ледяными оковами вашу душу  — и передать эти ощущения кому-то другому. Благодаря эмоциональным мыслеформам ваши заклинания,\nкак правило, обладают яркими и довольно абстрактными визуальными и звуковыми проявлениями, которые сопровождаются едва уловимыми\nотголосками эмоций. Это может быть, например, радостное буйство красок, или же тёмные волны меланхолии.\n<br>\n<b>Ключевая характеристика:</b> вашей ключевой характеристикой является Харизма.<br>\n<b>Экстрасенсорная способность:</b> исцеление разума.\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-3539-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-3539-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-3539-level-ru\"></span>\n    </div>\n    <div id=\"action-3539-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-3539-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-3539-text-ru\"> loading...</div>\n</div>\n</div>",
+  "url": "https://pf2.ruhttps://pf2.ru/psychicsubconsciousminds/emotional%20acceptance",
+  "source": "Dark Archive (Remastered)"
  },
  "subconscious-gathered-lore": {
-  "name": "Gathered Lore",
-  "html": "<p>Many psychics are self-taught, frantically improvising how to best control their abilities before their power overwhelms them. Not you. Tutored by a mentor or classically trained at a facility for psychic development, you've learned techniques and teachings for best harnessing the mind, cataloging each expression of psychic power with a specific teaching, anecdote, or phrase.</p><p>Your thoughtforms are mantras you associate with a given spell, which you mentally repeat as you cast. You might silently utter a teaching of resilience as you spin force into a barrier or hear the first three notes of a traveling song as you slip through space. Mantra thoughtforms often produce runes or symbols from your learnings that are unique to each spell you cast, causing your spell manifestations to resemble those of conventional spellcasters to a much greater degree than those of other psychics.</p><p><b>Key Attribute</b> Your key attribute is Intelligence.</p><p><b>Psyche Action</b> <a href=\"https://2e.aonprd.com/Actions.aspx?ID=3540\">Recall the Teachings</a></p>",
-  "url": "https://2e.aonprd.com/SubconsciousMinds.aspx?ID=6",
-  "source": "Dark Archive (Remastered)",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Накопленные знания",
+  "html": "Многие экстрасенсы — самоучки, которые вынуждены отчаянно импровизировать, пытаясь научиться контролировать свои способности прежде, чем\nподнимающаяся из глубин их личности сила возьмёт верх. Многие — но не вы. Занимаясь ли с наставником или пройдя полноценный курс обучения\nв центре развития экстрасенсорных способностей, вы освоили техники, позволяющие наилучшим образом контролировать свой разум. С каким бы\nпроявлением внутренних сил вы не столкнулись, у вас всегда найдётся способ его охарактеризовать — если не учением, так крылатой фразой\nили популярным анекдотом.\n<br>\nВаши мыслеформы — мантры, каждую из которых вы связываете с определённым заклинанием. Если вам необходимо сотворить что-то определённое,\nвы вспоминаете соответствующую мантру. Вы можете, к примеру, безмолвно нашёптывать предание о стойкости защитников крепости, направляя\nсилу на поддержание магического барьера, или мысленно напевать первые строки дорожной песни, прибегая к телепортации. Когда вы творите\nзаклинания, они обычно сопровождаются появлением рун и других символов, которые отображают ваши знания и соответствуют используемым вами\nмыслеформам-мантрам. За счёт этого проявления ваших заклинаний куда сильнее, чем у других экстрасенсов, напоминают проявления магии более\nтрадиционных заклинателей.\n<br>\n<b>Ключевая характеристика:</b> вашей ключевой характеристикой является Интеллект.<br>\n<b>Экстрасенсорная способность:</b> обратиться к учению.\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-3540-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-3540-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-3540-level-ru\"></span>\n    </div>\n    <div id=\"action-3540-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-3540-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-3540-text-ru\"> loading...</div>\n</div>\n</div>",
+  "url": "https://pf2.ruhttps://pf2.ru/psychicsubconsciousminds/gathered%20lore",
+  "source": "Dark Archive (Remastered)"
  },
  "subconscious-precise-discipline": {
-  "name": "Precise Discipline",
-  "html": "<p>Determine intended outcome. Align thoughts. Identify and resolve distractions. Manifest. Intentional focus is the key to unleashing your abilities, whether that's because your power naturally tends to precise, discrete effects, or because you've adopted strict discipline to ensure your mind can change the world only when you intend it to.</p><p>Your thoughtforms are calculations you make to determine the forces you need to call upon. Perhaps you mentally weigh the mass of an object against the force of gravity to levitate it or you might determine exactly how much energy is needed for an object to combust. Calculation thoughtforms tend to impart ordered visual and auditory effects to your spell manifestation, such as regular tessellations of light, mathematical spirals, or harmonic tones.</p><p><b>Key Attribute</b> Your key attribute is Intelligence.</p><p><b>Psyche Action</b> <a href=\"https://2e.aonprd.com/Actions.aspx?ID=3541\">Calculate Threats</a></p>",
-  "url": "https://2e.aonprd.com/SubconsciousMinds.aspx?ID=7",
-  "source": "Dark Archive (Remastered)",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Безупречная дисциплина",
+  "html": "Определить желаемый результат. Согласовать свои мысли. Выявить и устранить отвлекающие факторы. Воплотить свои желания в жизнь. Ключ\nк раскрытию ваших способностей — это постоянная концентрация. Возможно, вы от рождения склонны к точности и привыкли нацеливаться на\nрезультат, а может быть вам пришлось выработать внутреннюю дисциплину ради того, чтобы ваш разум влиял на окружающий мир только тогда,\nкогда вам это угодно.\n<br>\nВаши мыслеформы — это вычисления, которые вы производите ради того, что определить, сколько и каким образом необходимо приложить силы.\nНапример, вы можете прикидывать массу объекта, чтобы поднять его в воздух вопреки силе земного тяготения, а можете подсчитывать количество\nэнергии, необходимой для того, чтобы его сжечь. За счёт мыслеформ-вычислений звуковые и визуальные проявления ваших заклинаний, как\nправило, строго упорядочены, и представляют собой симметричные световые узоры, фрактальные спирали или градиентные цветовые переливы.\n<br>\n<b>Ключевая характеристика:</b> вашей ключевой характеристикой является Интеллект.<br>\n<b>Экстрасенсорная способность:</b> исчисление угроз.\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-3541-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-3541-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-3541-level-ru\"></span>\n    </div>\n    <div id=\"action-3541-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-3541-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-3541-text-ru\"> loading...</div>\n</div>\n</div>",
+  "url": "https://pf2.ruhttps://pf2.ru/psychicsubconsciousminds/precise%20discipline",
+  "source": "Dark Archive (Remastered)"
  },
  "subconscious-wandering-reverie": {
-  "name": "Wandering Reverie",
-  "html": "<p>The subconscious is by definition buried below the surface. Thus, only by stripping away the clamor and interference of everyday thought can you bring this more fundamental part of your mind to bear. Whether through sleep, self-hypnosis, or special exercises to empty your mind, you've found a way to access a deeper, more chaotic state of free association that better channels your psychic power.</p><p>Your thoughtforms come from your imagination, images, and sensations your mind freely associates. You might have a passing daydream of small creatures bringing you an object as you telekinetically attract it or you may blink to find you've teleported to your desired location. Spell manifestations from imagination thoughtforms have surreal or indistinct qualities, and the exact details fade quickly from observers' memory, as sensations from a dream.</p><p><b>Key Attribute</b> Your key attribute is Charisma.</p><p><b>Psyche Action</b> <a href=\"https://2e.aonprd.com/Actions.aspx?ID=3542\">Fade into Daydreams</a></p>",
-  "url": "https://2e.aonprd.com/SubconsciousMinds.aspx?ID=8",
-  "source": "Dark Archive (Remastered)",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Витание в мечтах",
+  "html": "Подсознание, по сути своей, не может пребывать на поверхности. Таким образом, чтобы обратиться к нему, вам нужно сперва отстраниться от\nшума и забот повседневности. Для того, чтобы задействовать свои умения, вы прибегаете к самогипнозу и особым упражнениям для очищения\nразума, или же попросту вспоминаете привидевшиеся вам сны — главное, чтобы ничто не мешало свободному току абстрактных ассоциаций,\nлежащему в основе ваших экстрасенсорных сил.\n<br>\nВаши мыслеформы берут своё начало в вашем воображении, в бесконечном потоке образов и ощущений. Необходимость подтянуть к себе предмет\nпри помощи телекинеза может ассоциироваться у вас с крохотными существами, которые приносили вам что-то в увиденном накануне сне, а\nпорой вы можете и вовсе на мгновение выпасть из реальности, а после обнаружить, что вы перенеслись в то место, о котором только что\nдумали. Используемые вами воображаемые мыслеформы приводят к тому, что проявления вашей магии выглядят смутно и сюрреалистично, а все\nих хоть сколько-то чёткие детали практически сразу же стираются из памяти, подобно тому, как после пробуждения забываются сны.\n<br>\n<b>Ключевая характеристика:</b> вашей ключевой характеристикой является Харизма.<br>\n<b>Экстрасенсорная способность:</b> растворение в мечтах.\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"action-3542-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"action-3542-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"action-3542-level-ru\"></span>\n    </div>\n    <div id=\"action-3542-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"action-3542-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"action-3542-text-ru\"> loading...</div>\n</div>\n</div>",
+  "url": "https://pf2.ruhttps://pf2.ru/psychicsubconsciousminds/wandering%20reverie",
+  "source": "Dark Archive (Remastered)"
  },
  "theme-psyche": {
   "name": "Усиления и психея",
@@ -99,56 +88,52 @@
   "html": "Spell repertoire, signature spells and limitless potential."
  },
  "feat-8310": {
-  "name": "Ancestral Mind",
-  "html": "<p>By unraveling memories and connections passed down from your progenitors and buried within your unconscious mind, you learn to convert your inherent magic into psychic power. You can cast any innate spells you know from an ancestry feat or heritage using your psychic spellcasting and thoughtforms. When you do so, the spell's tradition becomes occult, if it wasn't already, and you can use your psychic spellcasting attribute modifier instead of Charisma to determine your spell attack modifier and spell DC.</p>",
+  "name": "Разум предков",
+  "html": "Обращаясь к скрытой в глубинах вашего подсознания памяти предков, вы трансформируете унаследованную вами\nмагию в магию разума. Вы можете творить врождённые заклинания, полученные вами от родословной и черт\nнарода, как заклинания экстрасенса — с использованием мыслеформ. При этом традиция заклинания меняется на\nоккультную, и вы можете использовать модификатор своей ключевой характеристики экстрасенса вместо\nмодификатора Харизмы при определении модификатора атаки заклинанием и СЛ заклинания.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8310",
-  "source": "Dark Archive (Remastered) pg. 24",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/ancestral%20mind",
+  "source": "Тёмный архив"
  },
  "feat-8311": {
-  "name": "Counter Thought",
-  "html": "<p>When a foe Casts a Spell that has the mental trait and you can see its manifestations, you can use your own mental magic to disrupt it. You expend one of your spell slots to counter the triggering creature's casting of a spell with the mental trait. You lose your spell slot as if you had cast the triggering spell; this spell slot must be one for which you could Cast a Spell with the mental trait. You then attempt to <a href=\"https://2e.aonprd.com/Rules.aspx?ID=371\">counteract</a> the triggering spell.</p>",
+  "name": "Противодействие мыслью",
+  "html": "Когда противник Сотворяет заклинание с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/647\" href=\"https://pf2.ru/traits/mental\">ментальный</a> и его магические проявления\nоказываются в зоне вашей видимости, вы можете воспользоваться собственной аналогичной магией для\nнейтрализации. Вы тратите\nодну из своих ячеек заклинаний, чтобы не дать спровоцировавшему это ответное действие противнику\nсотворить заклинание. Вы тратите ячейку, как если бы сотворили спровоцировавшее заклинание; это должна\nбыть ячейка, с использованием которой можете сотворить заклинание с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/647\" href=\"https://pf2.ru/traits/mental\">ментальный</a>.\nЗатем вы пытаетесь нейтрализовать заклинание, спровоцировавшее это ответное действие.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You have an unexpended spell slot you could use to Cast a Spell with the mental trait.",
-   "Trigger": "A creature Casts a Spell with the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=647\">mental</a> trait."
+   "Условие": "существо сотворяет заклинание с дескриптором <span class=\"rhombus-wrap\">",
+   "Требования": "У вас есть неизрасходованная ячейка заклинания, с использованием которой вы можете"
   },
   "traits": [
    {
     "slug": "occult",
-    "name": "Occult"
+    "name": "Оккультный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8311",
-  "source": "Dark Archive (Remastered) pg. 24",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/counter%20thought",
+  "source": "Тёмный архив"
  },
  "feat-8312": {
-  "name": "Mental Buffer",
-  "html": "<p>Your mind deflects some amount of harm from attacks that induce pain or manipulate your mind directly. You gain resistance to mental damage equal to half your level (minimum 1). This resistance increases to equal to your level while your <a href=\"https://2e.aonprd.com/Actions.aspx?ID=3538\">Psyche is Unleashed</a>.</p>",
+  "name": "Ментальная преграда",
+  "html": "Ваш разум самостоятельно защищает себя от атак, которые пытаются воздействовать на него напрямую или\nкоторые причиняют боль. Вы получаете устойчивость к ментальному урону, равную половине вашего уровня\n(минимум 1). Пока ваш <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/3538\" href=\"https://pf2.ru/actions/unleash psyche\">разум открыт</a>, значение устойчивости\nувеличивается до вашего уровня.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8312",
-  "source": "Dark Archive (Remastered) pg. 24",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/mental%20buffer",
+  "source": "Тёмный архив"
  },
  "feat-8313": {
-  "name": "Psychic Rapport",
-  "html": "<p>Your telepathic sensitivity intensifies when you're affected by mental magic, making it easier for you to link to other creatures. After you Cast a Spell with the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=647\">mental</a> trait, until the start of your next turn, you gain a +1 circumstance bonus to Deception, Diplomacy, and Intimidation checks, and to Perception checks to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2302\">Sense Motive</a>.</p>",
+  "name": "Чувствительность экстрасенса",
+  "html": "Под воздействием ментальной магии ваша телепатическая чувствительность возрастает, что облегчает\nвзаимодействие с другими существами. Сотворив заклинание с дескриптором  <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/647\" href=\"https://pf2.ru/traits/mental\">ментальный</a>, вы\nполучаете ситуативный бонус +1 к проверкам Дипломатии, Запугивания и Обмана, а также Внимания для\n<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2302\" href=\"https://pf2.ru/actions/sense motive\">Проницательности</a>, до конца вашего следующего хода.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8313",
-  "source": "Dark Archive (Remastered) pg. 24",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/psychic%20rapport",
+  "source": "Тёмный архив"
  },
  "feat-4580": {
   "name": "Дополнительные фокусы",
@@ -157,6 +142,10 @@
   "prereqHtml": "",
   "fields": {},
   "traits": [
+   {
+    "slug": "bard",
+    "name": "Бард"
+   },
    {
     "slug": "witch",
     "name": "Ведьма"
@@ -182,205 +171,194 @@
   "source": "Основная книга игрока"
  },
  "feat-8314": {
-  "name": "Mental Balm",
-  "html": "<p>Your spells release soothing mental waves. Use this amp in place of a psi cantrip's normal amp entry. You can use this amp only on a psi cantrip that targets or affects you or one or more of your allies and doesn't target or affect any enemies.</p><hr><p><b>Amp</b> You or one ally within 30 feet gains a +2 status bonus to Will saves against <a href=\"https://2e.aonprd.com/Traits.aspx?ID=590\">emotion</a> effects for 1 minute. You can also have the amped psi cantrip attempt to <a href=\"https://2e.aonprd.com/Rules.aspx?ID=371\">counteract</a> one effect imposing the <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=76\">frightened</a> condition on yourself or the chosen ally, or an effect imposing the <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=94\">stupefied</a> condition that has a duration of 1 hour or less. If you successfully counteract the effect, you remove only the frightened and stupefied conditions, not any other part of the effect.</p>",
+  "name": "Бальзам для рассудка",
+  "html": "От ваших заклинаний расходятся успокаивающие разум волны. Вы можете использовать следующее усиление вместо\nобычного усиления пси-фокуса. Это усиление можно использовать только для тех пси-фокусов, которые выбирают\nцелями или иным образом воздействуют на вас или хотя бы одного вашего союзника и не воздействуют на ваших\nврагов.\n<hr>\n<b>Усиление:</b> вы или находящийся в пределах 30 футов союзник получаете бонус состояния +2 к испытаниям\nВоли против эффектов с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/590\" href=\"https://pf2.ru/traits/emotion\">эмоции</a> на 1 минуту. Кроме того, вы можете попробовать\nнейтрализовать один из воздействующих на цель эффектов с длительностью не более 1 часа,\nкоторый накладывает на неё <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/76\" href=\"https://pf2.ru/conditions/frightened\">испуг</a> или <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/94\" href=\"https://pf2.ru/conditions/stupefied\">ошеломление</a>. При успехе\nнейтрализации цель избавляется от испуга и ошеломления, однако прочие составляющие эффекта продолжают\nдействовать.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
+    "slug": "mental",
+    "name": "Ментальный"
+   },
+   {
     "slug": "amp",
-    "name": "Amp"
+    "name": "Усиление"
    },
    {
     "slug": "emotion",
-    "name": "Emotion"
-   },
-   {
-    "slug": "mental",
-    "name": "Mental"
+    "name": "Эмоции"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8314",
-  "source": "Dark Archive (Remastered) pg. 24",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/mental%20balm",
+  "source": "Тёмный архив"
  },
  "feat-8315": {
-  "name": "Psi Burst",
-  "html": "<p>With a passing thought, you direct violent psychic energies at a nearby creature. Target one creature within 30 feet. It takes 1d4 bludgeoning damage with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2297\">basic</a> Reflex save. At 3rd level and every 2 levels thereafter, the damage increases by 1d4.</p>",
+  "name": "Психический импульс",
+  "html": "Лёгким мановением мысли вы направляете на врага поток бушующей ментальной энергии. Выберите целью одно\nсущество в пределах 30 футов; оно получает 1d4 дробящего урона (<a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2297\" href=\"https://pf2.ru/rules/basic saving throws?rule=2297\">обычное испытание</a> Реакции).\nНа 3 уровне и каждые 2 последующих уровня урон увеличивается на 1d4.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Frequency": "once per round"
+   "Частота": "1 в раунд"
   },
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
-   },
-   {
-    "slug": "mindshift",
-    "name": "Mindshift"
+    "name": "Концентрация"
    },
    {
     "slug": "occult",
-    "name": "Occult"
+    "name": "Оккультный"
    },
    {
     "slug": "psyche",
-    "name": "Psyche"
+    "name": "Открытый разум"
+   },
+   {
+    "slug": "mindshift",
+    "name": "Переосмысление"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8315",
-  "source": "Dark Archive (Remastered) pg. 24",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/psi%20burst",
+  "source": "Тёмный архив"
  },
  "feat-8316": {
-  "name": "Warp Space",
-  "html": "<p>You use your magic to bend space, causing your spell to strike from a strange vector. Use this amp in place of a psi cantrip's normal amp entry. The amped psi cantrip must have a range.</p><hr><p><b>Amp</b> Choose a square within 30 feet to which you have line of effect and line of sight. Determine your spell’s line of effect and line of sight from there, as well as whether creatures have cover against the spell. The spell can exceed its normal range as measured from you, as long as it’s within its normal range from the square you chose.</p>",
+  "name": "Искривление пространства",
+  "html": "Особым образом приложив магическую силу, вы заставляете пространство искривиться, за счёт чего ваше\nзаклинание движется по нестандартной траектории. Вы можете использовать следующее усиление вместо\nобычного усиления пси-фокуса. У усиливаемого пси-фокуса должна быть указана дистанция.\n<hr>\n<b>Усиление:</b> выберите клетку в пределах 30 футов, до которой у вас есть линия досягаемости и линия\nвидимости. Линия досягаемости и линия видимости сотворяемого заклинания рассчитываются не от вас,\nа из этой клетки; аналогично определяется наличие укрытия от заклинания. Заклинание также может выходить\nза пределы указанной дистанции от вас, пока находится в пределах дистанции от выбранной клетки.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "amp",
-    "name": "Amp"
+    "name": "Усиление"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8316",
-  "source": "Dark Archive (Remastered) pg. 24",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/warp%20space",
+  "source": "Тёмный архив"
  },
  "feat-8317": {
-  "name": "Astral Tether",
-  "html": "<p>You spin out a thread of psychic energy that connects you to an ally, using it as a conduit for your abilities. Choose a willing creature within 60 feet and connect to it. Whenever you would gain a benefit from a psychic amp, you can have the amp affect the tethered creature instead. You can do so only if the amp grants a distinct benefit, not if it alters the amped spell.</p><p>The tether can't be severed physically but breaks if the distance between you and the tethered ally ever exceeds 60 feet, if you become unconscious, or if you use Astral Tether again.</p>",
+  "name": "Астральные узы",
+  "html": "Вы сплетаете нить из психической энергии, которая соединяет вас с одним из ваших союзников, позволяя\nиспользовать его в качестве проводника для ваших способностей. Выберите согласное существо в пределах\n60 футов; каждый раз, когда вы должны получить преимущества от усиления пси-фокуса, вы можете вместо\nэтого передать эти преимущества связанному с вами существу. Этот эффект работает только в том случае,\nесли усиление даёт самостоятельное преимущество, и не работает, если оно только изменяет эффекты\nусиливаемого фокуса.\n<br>\nНить невозможно разорвать внешним воздействием, однако она рвётся сама, если связанный\nсоюзник оказывается за пределами 60 футов от вас, если вы оказываетесь без сознания или если вы снова\nприменяете Астральные узы.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "occult",
-    "name": "Occult"
+    "name": "Оккультный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8317",
-  "source": "Dark Archive (Remastered) pg. 24",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/astral%20tether",
+  "source": "Тёмный архив"
  },
  "feat-8318": {
-  "name": "Homing Beacon",
-  "html": "<p>As your spell strikes a target, you plant a beacon in the target's mind that announces its presence to those nearby. Use this amp in place of a psi cantrip's normal amp entry. The amped cantrip must be one that has one or more targets and must either require a spell attack roll or have a saving throw.</p><hr><p><b>Amp</b> Choose one creature hit by the spell (if the spell has a spell attack roll) or that fails its save against the spell (if the spell requires a save). A psychic beacon emits from the creature's location, making it easier to notice the creature as the mind and attention of onlookers is subtly drawn to it. For 1 minute, if the target would be <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=83\">invisible</a>, it's instead merely <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=62\">concealed</a>, and if it would be concealed, it's no longer concealed.</p>",
+  "name": "Ментальный ориентир",
+  "html": "Когда ваше заклинание поражает цель, вы внедряете в её сознание маячок, который чувствуют все, кто\nоказываются неподалёку. Вы можете использовать следующее усиление вместо обычного усиления пси-фокуса.\nУсиливаемый фокус должен иметь одну или несколько целей и требовать либо проверку атаки заклинанием,\nлибо прохождение испытания.\n<hr>\n<b>Усиление:</b> выберите одно из поражённых заклинанием (если заклинание требует проверку атаки\nзаклинанием) или одно из проваливших испытание (если заклинание требует пройти испытание) существ. К\nнему прикрепляется ментальный маячок, который привлекает внимание окружающих и тем самым упрощает его\nобнаружение. На протяжении следующей 1 минуты, если цель <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/83\" href=\"https://pf2.ru/conditions/invisible\">невидима</a>, она вместо этого\nстановится <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/62\" href=\"https://pf2.ru/conditions/concealed\">плохо видимой</a>; если она плохо видима, она перестаёт быть плохо видимой.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "amp",
-    "name": "Amp"
+    "name": "Усиление"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8318",
-  "source": "Dark Archive (Remastered) pg. 24",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/homing%20beacon",
+  "source": "Тёмный архив"
  },
  "feat-8319": {
-  "name": "Psi Strikes",
-  "html": "<p>You siphon residual psychic energies from your spell into one weapon you're wielding or one of your unarmed attacks and when you unleash your mind, the energies flare to match. The attack deals an extra 1d6 force damage until the end of the current turn. If your <a href=\"https://2e.aonprd.com/Actions.aspx?ID=3538\">Psyche is Unleashed</a>, this benefit instead lasts until your psyche subsides.</p>",
+  "name": "Удары экстрасенса",
+  "html": "Вы наделяете используемое вами оружие или одну из своих безоружных атак либо остаточной энергией заклинания,\nлибо частицей источаемой вашим открытым разумом мощи. Выбранная атака дополнительно наносит 1d6 урона силой\nдо конца текущего хода (если вы Сотворили заклинание) или до тех пор, пока ваш разум не закроется (если вы\n<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/3538\" href=\"https://pf2.ru/actions/unleash psyche\">Открыли разум</a>).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "Your most recent action was to Cast a Spell or to Unleash your Psyche.",
-   "Frequency": "once per turn"
+   "Частота": "1 в ход",
+   "Требования": "вашим последним действием было Открытие разума или Сотворение заклинания"
   },
   "traits": [
    {
     "slug": "mindshift",
-    "name": "Mindshift"
+    "name": "Переосмысление"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8319",
-  "source": "Dark Archive (Remastered) pg. 25",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/psi%20strikes",
+  "source": "Тёмный архив"
  },
  "feat-8320": {
-  "name": "Thoughtform Summoning",
-  "html": "<p>You can create a prototypical creature from the depths of your imagination instead of calling one from elsewhere. Whenever you summon a creature, you can choose to instead create a psychic construct of that creature. This grants it resistance to physical damage equal to half its level, weakness 5 to force and mental damage, and the ability to pass through enemies' spaces without needing to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2370\">Tumble Through</a> (though it can't end its turn in an occupied space).</p>",
+  "name": "Воображаемый призыв",
+  "html": "Вместо того, чтобы призывать существо из иных мест, вы способны извлечь его образ из глубин своего\nвоображения. Когда вы используете призыв существа, вы можете вместо этого создать его ментальный слепок\n— в таком случае существо получает устойчивость к физическому урону, равную половине его уровня, уязвимость\n5 к силе и ментальному урону, а также способность проходить сквозь занимаемое врагами пространство без\nиспользования <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2370\" href=\"https://pf2.ru/actions/tumble through\">Переката</a> (однако закончить ход в занятой клетке оно по-прежнему не может).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8320",
-  "source": "Dark Archive (Remastered) pg. 25",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/thoughtform%20summoning",
+  "source": "Тёмный архив"
  },
  "feat-8321": {
-  "name": "Violent Unleash",
-  "html": "<p>The force of your mind unleashing itself releases a violent shock wave that batters your enemies. You deal 2d6 force damage to all creatures in a 20-foot emanation, with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2297\">basic</a> Reflex save.</p><p>At 5th level and every 2 levels thereafter, the damage increases by 1d6.</p>",
+  "name": "Неистовый выплеск",
+  "html": "Когда вы отворяете свой разум, от вас расходится мощная ударная волна. Вы наносите 2d6\nурона силой всем существам в 20-футовой эманации (<a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2297\" href=\"https://pf2.ru/rules/basic saving throws?rule=2297\">обычное испытание</a> Реакции).\n<br>\n На 5 уровне и каждые 2 последующих уровня урон увеличивается на 1d6.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "Your previous action was to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=3538\">Unleash your Psyche</a>."
+   "Требования": "вашим последним действием было <span class=\"rhombus-wrap\">"
   },
   "traits": [
    {
-    "slug": "mindshift",
-    "name": "Mindshift"
+    "slug": "occult",
+    "name": "Оккультный"
    },
    {
-    "slug": "occult",
-    "name": "Occult"
+    "slug": "mindshift",
+    "name": "Переосмысление"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8321",
-  "source": "Dark Archive (Remastered) pg. 25",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/violent%20unleash",
+  "source": "Тёмный архив"
  },
  "feat-8322": {
-  "name": "Inertial Barrier",
-  "html": "<p>Your spell leaves behind barriers that reduce shock and motion. Use this amp in place of a psi cantrip's normal amp entry.</p><hr><p><b>Amp</b> You or one target of the spell gains resistance to physical damage equal to 2 + the spell’s rank until the start of your next turn.</p>",
+  "name": "Сдерживающий барьер",
+  "html": "Ваше заклинание формирует телекинетическую оболочку, которая смягчает силу ударов. Вы можете использовать\nследующее усиление вместо обычного усиления пси-фокуса.\n<hr>\n<b>Усиление:</b> вы или одна из целей заклинания получаете устойчивость к физическому урону, равную 2 +\nкруг заклинания, до начала вашего следующего хода.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "amp",
-    "name": "Amp"
+    "slug": "occult",
+    "name": "Оккультный"
    },
    {
-    "slug": "occult",
-    "name": "Occult"
+    "slug": "amp",
+    "name": "Усиление"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8322",
-  "source": "Dark Archive (Remastered) pg. 25",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/inertial%20barrier",
+  "source": "Тёмный архив"
  },
  "feat-8323": {
-  "name": "Parallel Breakthrough",
-  "html": "<p>You expand your mind beyond your area of psychic specialty. You gain a 1st-rank psi cantrip for a <a href=\"https://2e.aonprd.com/ConsciousMinds.aspx\">conscious mind</a> other than your own; this can be either the unique surface cantrip or one of the common cantrips and the accompanying amp. If you choose a common cantrip, you also gain the special benefit granted by that conscious mind when casting the cantrip without an amp. You don't gain any other benefits of that conscious mind, such as additional spells known.</p>",
+  "name": "Расширение сознания",
+  "html": "Вы расширяете привычные границы, выходя за пределы своей специализации. Вы получаете пси-фокус 1 круга\nот сознания экстрасенса, отличного от вашего; это может быть как уникальный для сознания фокус, так и\nобычный фокус вместе с характерным для сознания усилением. В случае, если вы выбираете обычный фокус, вы\nтакже получаете особое преимущество, которое предоставляет выбранное сознание экстрасенса при использовании\nэтого фокуса. Вы не получаете никаких других преимуществ выбранного сознания (таких как дополнительные\nизвестные заклинания).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8323",
-  "source": "Dark Archive (Remastered) pg. 25",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/parallel%20breakthrough",
+  "source": "Тёмный архив"
  },
  "feat-8324": {
-  "name": "Sixth Sense",
-  "html": "<p>Your psychic abilities also allow you to detect the lingering thoughts of spirits and similar entities. While you're exploring but not <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2630\">Searching</a>, the GM rolls a secret check for you to find haunts that usually require Searching, as well as spirits, creatures on the Ethereal Plane, and beings made entirely of spiritual essence, such as celestials, fiends, and monitors.</p><p>You can also potentially notice ethereal creatures and spirits inside solid objects, provided they are within 30 feet of you. This applies while Searching, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2301\">Seeking</a>, and on the automatic secret check from Sixth Sense. You can still notice spirits only on a successful check, and you can't see them if they're more than 5 feet inside an object.</p><p>When you notice a creature with your Sixth Sense, you also learn its location, making it <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=79\">hidden</a> to you if it had been <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=96\">undetected</a>.</p>",
+  "name": "Шестое чувство",
+  "html": "Ваши экстрасенсорные способности позволяют вам ощущать обрывки мыслей духов и иных подобных сущностей.\nВо время исследования ведущий совершает за вас тайные проверки для обнаружения видений, духов и существ,\nсостоящих из чистой духовной энергии (таких, как небожители, бестии и наблюдатели) или находящихся на\nЭфирном плане, даже в том случае, если вы не заняты <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2630\" href=\"https://pf2.ru/actions/search\">Обыском</a>.\n<br>\nВы также способны заметить эфирных существ и духов, скрывающихся внутри твёрдых объектов, если они находятся в\nпределах 30 футов от вас; это работает при <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2301\" href=\"https://pf2.ru/actions/seek\">Поиске</a>, при Обыске и в случае автоматической\nпроверки от Шестого чувства. Вы замечаете их только при успешной проверке, и не можете увидеть, если\nони находятся на глубине более 5 футов.\n<br>\nКогда вы замечаете существо при помощи Шестого чувства, вы узнаёте о его местоположении, и если оно было\nдля вас <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/96\" href=\"https://pf2.ru/conditions/undetected\">необнаруженным</a>, то вместо этого становится <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/79\" href=\"https://pf2.ru/conditions/hidden\">спрятанным</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "occult",
-    "name": "Occult"
+    "name": "Оккультный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8324",
-  "source": "Dark Archive (Remastered) pg. 26",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/sixth%20sense",
+  "source": "Тёмный архив"
  },
  "feat-4602": {
   "name": "Невозмутимый заклинатель",
@@ -389,6 +367,10 @@
   "prereqHtml": "",
   "fields": {},
   "traits": [
+   {
+    "slug": "bard",
+    "name": "Бард"
+   },
    {
     "slug": "witch",
     "name": "Ведьма"
@@ -422,259 +404,244 @@
   "source": "Основная книга игрока"
  },
  "feat-8325": {
-  "name": "Strain Mind",
-  "html": "<p>You strain your body beyond its limits to use an amp even when your mental power is depleted. You add an amp that costs 1 Focus Point to the spell. Instead of paying the normal Focus Point cost, you lose Hit Points equal to four times the spell rank of the amped psi cantrip as you bleed from your nose or suffer some other visible sign of strain.</p>",
+  "name": "Напряжение разума",
+  "html": "Вы выжимаете из своего организма последние резервы, чтобы использовать усиление невзирая на ментальное\nистощение. Вы добавляете к сотворяемому заклинанию усиление со стоимостью 1 ФП, однако вместо того, чтобы\nтратить ФП, вы теряете ПЗ в количестве, равном умноженному на четыре кругу усиливаемого пси-фокуса. При\nприменении черты у вас идёт кровь из носа или появляются иные видимые признаки перенапряжения.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You have 0 Focus Points.",
-   "Trigger": "You cast a psi cantrip.",
-   "Frequency": "once per hour"
+   "Частота": "1 в час",
+   "Условие": "вы сотворяете пси-фокус",
+   "Требования": "У вас 0 ФП"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8325",
-  "source": "Dark Archive (Remastered) pg. 26",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/strain%20mind",
+  "source": "Тёмный архив"
  },
  "feat-8326": {
-  "name": "Brain Drain",
-  "html": "<p>With a wresting of will, you siphon off a creature's mental energy to replenish your own. One non-mindless creature within 30 feet must attempt a Will save against your spell DC.</p><p><b>Success</b> The creature is unaffected.</p><p><b>Failure</b> The creature is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=94\">stupefied</a> 1 for 1 minute, and you regain 1 Focus Point, up to your normal maximum. You can't use Brain Drain again until after the next time you make your daily preparations.</p><p><b>Critical Failure</b> As failure, but the creature is stupefied 2.</p>",
+  "name": "Поглощение рассудка",
+  "html": "Обращая свою волю против чужой, вы отнимаете у существа ментальную энергию, намереваясь подпитать ею\nсобственные запасы. Выберите одно не обладающее дескриптором «неразумное» существо в пределах 30 футов;\nоно проходит испытание Воли против вашей СЛ заклинаний.\n<br>\n<b>Успех:</b> существо избегает эффекта.<br>\n<b>Провал:</b> существо получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/94\" href=\"https://pf2.ru/conditions/stupefied\">ошеломление</a> 1 на 1 минуту, а вы восстанавливаете 1 ФП\n(не более максимума). Вы не можете использовать Поглощение рассудка снова до следующей ежедневной подготовки.<br>\n<b>Критический провал:</b> аналогичен провалу, но ошеломление 2.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "mental",
-    "name": "Mental"
+    "name": "Ментальный"
    },
    {
     "slug": "occult",
-    "name": "Occult"
+    "name": "Оккультный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8326",
-  "source": "Dark Archive (Remastered) pg. 26",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/brain%20drain",
+  "source": "Тёмный архив"
  },
  "feat-8327": {
-  "name": "Dark Persona's Presence",
-  "html": "<p>When you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=3538\">Unleash your Psyche</a>, all your rage and pain—the portion of your psyche dedicated to cruel retribution—come along with it.</p><p>The force of your dark persona's negativity batters constantly against all creatures in a 30-foot emanation when you Unleash your Psyche and for as long as your Psyche is Unleashed. A creature must attempt a Will save against your spell DC the first time it enters the emanation, or if it's in the emanation when you take this action; it doesn't need to attempt a save again, even if it leaves the emanation and returns. A creature frightened by your Dark Persona's Presence can't decrease its frightened value below 1 while within the emanation.</p><p><b>Critical Success</b> The creature is unaffected.</p><p><b>Success</b> The target is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=76\">frightened</a> 1.</p><p><b>Failure</b> The target is frightened 2.</p><p><b>Critical Failure</b> The target is frightened 3.</p><p>While your Psyche is Unleashed, your dark persona cares only for destruction. You can Cast a Spell only if it can directly damage an enemy or object or can impose a detrimental condition or penalty on one.</p>",
+  "name": "Недоброе присутствие",
+  "html": "Стоит вам открыть разум, как вся ваша ярость и боль — та часть вашего рассудка, которая жаждет жестокого\nвозмездия — выплёскиваются наружу.\n<br>\nПока ваш разум остаётся открыт, от вас исходит 30-футовая эманация недобрых эмоций. Впервые оказавшиеся\nв области существа проходят испытание Воли против СЛ ваших заклинаний; даже если существо выходит из\nобласти и входит в неё снова, оно не должно проходить испытание повторно. Существа, получившие испуг\nот вашего Недоброго присутствия, не могут уменьшить его значение ниже 1 до тех пор, пока остаются в\nпределах эманации.\n<br>\n<b>Критический успех:</b> существо избегает эффекта.<br>\n<b>Успех:</b> существо получает <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/76\" href=\"https://pf2.ru/conditions/frightened\">испуг</a> 1.<br>\n<b>Провал:</b> существо получает испуг 2.<br>\n<b>Критический провал:</b> существо получает испуг 3.<br>\nКроме того, пока ваш разум остаётся открыт, тёмная сторона вашей души берёт верх, не желая ничего, кроме\nразрушения. Вы можете творить только те заклинания, которые наносят непосредственный урон существам или\nпредметам или накладывают на них негативные состояния или иные штрафы.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You Unleash your Psyche."
+   "Условие": "вы совершаете <span class=\"rhombus-wrap\">"
   },
   "traits": [
    {
     "slug": "aura",
-    "name": "Aura"
+    "name": "Аура"
    },
    {
-    "slug": "emotion",
-    "name": "Emotion"
+    "slug": "mental",
+    "name": "Ментальный"
    },
    {
     "slug": "fear",
-    "name": "Fear"
+    "name": "Ужас"
    },
    {
-    "slug": "mental",
-    "name": "Mental"
+    "slug": "emotion",
+    "name": "Эмоции"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8327",
-  "source": "Dark Archive (Remastered) pg. 26",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/dark%20persona's%20presence",
+  "source": "Тёмный архив"
  },
  "feat-8328": {
-  "name": "Mental Static",
-  "html": "<p>Your thoughts sting back when a lesser mind tries to invade your own. You deal mental damage equal to your level to the triggering creature. If you so desire, you can also send the creature a single mental image to coincide with the damage, such as a watchful eye or the dread of floating in an infinite sea.</p>",
+  "name": "Мысленный укол",
+  "html": "Ощутив, что в ваш разум пытается вторгнуться более слабое сознание, вы наносите ответный удар.\nСпровоцировавшее существо получает ментальный урон, равный вашему уровню. При желании вы можете также\nпереслать ему ментальный образ, сочетающийся с наносимым уроном — например, суровый бдительный глаз или\nужас, испытываемый при плавании в безбрежном океане.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You roll a critical success on a Will save against a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=647\">mental</a> effect from a creature."
+   "Условие": "вы получаете критический успех в испытании Воли против исходящего от существа эффекта с"
   },
   "traits": [
    {
     "slug": "mental",
-    "name": "Mental"
+    "name": "Ментальный"
    },
    {
     "slug": "nonlethal",
-    "name": "Nonlethal"
+    "name": "Несмертельное"
    },
    {
     "slug": "occult",
-    "name": "Occult"
+    "name": "Оккультный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8328",
-  "source": "Dark Archive (Remastered) pg. 27",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/mental%20static",
+  "source": "Тёмный архив"
  },
  "feat-8329": {
-  "name": "Remove Presence",
-  "html": "<p>Your spell reaches into the mind of a creature and removes you from it. The amped cantrip must be one that has one or more targets and must either require a spell attack roll or have a saving throw. Use this amp in place of the psi cantrip's normal amp entry.</p><hr><p><b>Amp</b> Choose one target of the spell or one creature in its area. If that enemy fails its save or the spell hits it, you become undetected by that creature, disappearing from its senses for 1 minute or until you use a hostile action. This is similar to being <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=83\">invisible</a>, but effects like <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1663\"><i>see the unseen</i></a> don't reveal you—you're affecting the target's mind, not its vision. <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1727\"><i>Truesight</i></a> can still see through this illusion if the counteract check succeeds.</p>",
+  "name": "Иллюзия отсутствия",
+  "html": "Проникнув в разум существа, ваше заклинание стирает оттуда информацию о вашем присутствии. Вы можете\nиспользовать следующее усиление вместо обычного усиления пси-фокуса. Усиливаемый фокус должен иметь одну\nили несколько целей и требовать либо проверку атаки заклинанием, либо прохождение испытания.\n<hr>\n<b>Усиление:</b> выберите одну из целей заклинания или одно попавшее в область заклинания существо.\nЕсли заклинание попадает в цель или если она проваливает испытание, вы становитесь для неё\n<a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/96\" href=\"https://pf2.ru/conditions/undetected\">необнаруженными</a>, и её чувства не способны обнаружить вас на протяжении 1 минуты или до\nтех пор, пока вы не совершите враждебное действие. Это эффект аналогичен <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/83\" href=\"https://pf2.ru/conditions/invisible\">невидимости</a>,\nоднако вас не помогают обнаружить даже эффекты, подобные <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1663\" href=\"https://pf2.ru/spells/see the unseen\">видению невидимого</a>, поскольку вы\nисчезаете из разума цели, а не из поля её зрения. Вас по-прежнему можно обнаружить при помощи\n<a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1727\" href=\"https://pf2.ru/spells/truesight\">истинного зрения</a> в случае успешной проверки нейтрализации.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
-   {
-    "slug": "amp",
-    "name": "Amp"
-   },
    {
     "slug": "illusion",
-    "name": "Illusion"
+    "name": "Иллюзия"
    },
    {
     "slug": "mental",
-    "name": "Mental"
+    "name": "Ментальный"
    },
    {
     "slug": "occult",
-    "name": "Occult"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8329",
-  "source": "Dark Archive (Remastered) pg. 27",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-8330": {
-  "name": "Thoughtsense",
-  "html": "<p>You can detect the flickers of mental activity let off by all thinking creatures. You gain thoughtsense as a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2408\">vague sense</a> that has a range of 30 feet—like all vague senses, it's only about as precise as an average human's sense of smell, meaning you generally can predict only if a creature is present. Your thoughtsense detects only thinking creatures, so a creature that is unthinking or otherwise immune to mental effects (such as many constructs and oozes) can't be perceived using your thoughtsense, regardless of how precise it is.</p><p>While your <a href=\"https://2e.aonprd.com/Actions.aspx?ID=3538\">Psyche is Unleashed</a>, your thoughtsense upgrades to an <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2407\">imprecise sense</a>, letting you use it to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2301\">Seek</a> out creatures.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "mental",
-    "name": "Mental"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8330",
-  "source": "Dark Archive (Remastered) pg. 27",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-8331": {
-  "name": "Whispering Steps",
-  "html": "<p>Your spell leaves a lingering connection between you and a creature—one through which you can nudge the creature's mind this way or that. The amped cantrip must take 2 or more actions to cast, target one or more creatures, and either require a spell attack roll or have a saving throw. Use this amp in place of the psi cantrip's normal amp entry.</p><hr><p><b>Amp</b> Choose one enemy who is a target of the spell. If that enemy fails its save or the spell hits it, you whisper in the creature's mind, forcing it to Stride up to half its Speed in a direction of your choosing; as this is forced movement, you can't force the creature to move into hazardous terrain, off a ledge, or the like. After it moves, the creature becomes temporarily immune to this amp for 24 hours.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [
+    "name": "Оккультный"
+   },
    {
     "slug": "amp",
-    "name": "Amp"
-   },
+    "name": "Усиление"
+   }
+  ],
+  "url": "https://pf2.ru/feats/remove%20presence",
+  "source": "Тёмный архив"
+ },
+ "feat-8330": {
+  "name": "Чутьё на мысли",
+  "html": "Вы улавливаете исходящие от мыслящих существ отзвуки ментальной активности. Вы получаете\nдополнительный способ восприятия — чутьё на мысли с радиусом 30 футов. Как и другие\nдополнительные способы восприятия, оно чем-то напоминает человеческое обоняние, и потому, как правило,\nв лучшем случае позволяет узнать о присутствии ранее незамеченного существа. Чутьё на мысли позволяет\nобнаруживать только мыслящих существ, так что с его помощью невозможно ощутить присутствие существ, которые\nне мыслят или по каким-то иным причинам невосприимчивы к эффектам с дескриптором «ментальный» (например\nжиж или конструкции).\n<br>\nПока ваш [[action/3538|разум открыт], ваше чутьё на мысли становится вспомогательным способом восприятия вместо дополнительного, что позволяет вам использовать его для\n<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2301\" href=\"https://pf2.ru/actions/seek\">Поиска</a> существ.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {},
+  "traits": [
    {
     "slug": "mental",
-    "name": "Mental"
-   },
+    "name": "Ментальный"
+   }
+  ],
+  "url": "https://pf2.ru/feats/thoughtsense",
+  "source": "Тёмный архив"
+ },
+ "feat-8331": {
+  "name": "Нашёптанный путь",
+  "html": "Ваше заклинание создаёт устойчивую связь между вами и другим существом, при помощи которой вы можете\nсклонить его разум в ту или иную сторону. Вы можете использовать следующее усиление вместо обычного\nусиления пси-фокуса. Усиливаемый фокус должен иметь одну или несколько целей и требовать либо проверку\nатаки заклинанием, либо прохождение испытания, а на его сотворение должно уходить не менее 2 действий.\n<hr>\n<b>Усиление:</b> выберите одну из целей заклинания. Если заклинание попадает в цель или если она проваливает\nиспытание, вы мысленно убеждаете её совершить Перемещение на расстояние вплоть до половины её\nскорости в выбранном вами направлении. Это считается принудительным перемещением, и вы не можете\nзаставить существо переместиться в опасную местность, сброситься с обрыва и так далее. После окончания\nперемещения существо временно невосприимчиво к этому усилению на 24 часа.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {},
+  "traits": [
    {
     "slug": "mental",
-    "name": "Mental"
+    "name": "Ментальный"
    },
    {
     "slug": "occult",
-    "name": "Occult"
+    "name": "Оккультный"
+   },
+   {
+    "slug": "amp",
+    "name": "Усиление"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8331",
-  "source": "Dark Archive (Remastered) pg. 27",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/whispering%20steps",
+  "source": "Тёмный архив"
  },
  "feat-8332": {
-  "name": "Dream Guise",
-  "html": "<p>You Stride into a willing ally's space, at which point both of your appearances shift into a shared third appearance, usually one that looks like a mix of the two of you. Then, either you or your ally Strides. You each maintain the merged appearance. Creatures who are observing this know what happened, but still must <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2301\">Seek</a> or otherwise engage with the illusion to attempt to disbelieve it and determine which of you is which. Otherwise, they can't tell the difference and have an equal chance to target each of you (DC 11 flat check). This illusion ends as soon as either you or the ally you're merged with acts.</p>",
+  "name": "Живое сновидение",
+  "html": "Вы совершаете Перемещение, которое заканчиваете в пространстве согласного союзника, после чего ваши\nобличья перемешиваются, создавая единый облик, который, как правило, выглядит как смесь ваших истинных.\nПосле этого либо вы, либо ваш союзник совершаете Перемещение, причём каждый из вас\nсохраняет новый слившийся облик. Все очевидцы понимают,\nчто произошло, но по-прежнему должны разоблачить иллюзию, совершив <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2301\" href=\"https://pf2.ru/actions/seek\">Поиск</a> или иное\nвзаимодействие, чтобы понять, кто из вас кто. Пока это не произойдёт, вас невозможно различить, и при\nатаке есть равный шанс выбрать целью любого из вас (чистая проверка со СЛ 11). Действие иллюзии\nзаканчивается, как только вы или союзник, с которым вы слились, совершаете какое-либо действие.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "<a href=\"https://2e.aonprd.com/SubconsciousMinds.aspx?ID=8\">wandering reverie</a> subconscious mind"
+   "Требования": "<a class=\"item-link quicklink item-link--psychicsubconsciousmind\" data-key=\"psychicsubconsciousmind/8\" href=\"https://pf2.ru/psychicsubconsciousminds/wandering reverie\">Витание в мечтах</a>"
   },
   "traits": [
    {
     "slug": "illusion",
-    "name": "Illusion"
+    "name": "Иллюзия"
    },
    {
     "slug": "occult",
-    "name": "Occult"
+    "name": "Оккультный"
    },
    {
     "slug": "psyche",
-    "name": "Psyche"
+    "name": "Открытый разум"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8332",
-  "source": "Dark Archive (Remastered) pg. 27",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/dream%20guise",
+  "source": "Тёмный архив"
  },
  "feat-8333": {
-  "name": "Emotional Surge",
-  "html": "<p>Your heart soars, increasing your power for a moment. You gain a +2 status bonus to attack rolls and skill checks until the start of your next turn.</p>",
+  "name": "Всплеск эмоций",
+  "html": "Ваше сердце ликует, и вы чувствуете прилив сил. Вы получаете бонус состояния +2 к проверкам атак и навыков\nдо начала вашего следующего хода.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "<a href=\"https://2e.aonprd.com/SubconsciousMinds.aspx?ID=5\">emotional acceptance</a> subconscious mind"
+   "Требования": "<a class=\"item-link quicklink item-link--psychicsubconsciousmind\" data-key=\"psychicsubconsciousmind/5\" href=\"https://pf2.ru/psychicsubconsciousminds/emotional acceptance\">Принятие эмоций</a>"
   },
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
+   },
+   {
+    "slug": "psyche",
+    "name": "Открытый разум"
    },
    {
     "slug": "emotion",
-    "name": "Emotion"
-   },
-   {
-    "slug": "psyche",
-    "name": "Psyche"
+    "name": "Эмоции"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8333",
-  "source": "Dark Archive (Remastered) pg. 27",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/emotional%20surge",
+  "source": "Тёмный архив"
  },
  "feat-8334": {
-  "name": "Impose Order (Psychic)",
-  "html": "<p>You bring discipline to your mind and magic, ensuring that you don't under-perform. Until the end of your turn, instead of rolling dice for damage, count each damage die as average damage rounded up (3 for d4, 4 for d6, 5 for d8, 6 for d10, and 7 for d12).</p>",
+  "name": "Совершенный порядок",
+  "html": "Вы приводите свой разум и свою магию в идеальный порядок, тем самым гарантируя, что ваши действия\nбудут эффективны. До конца вашего хода вместо того, чтобы бросать кости для определения урона, вы\nиспользуете средний результат бросков с округлением вверх (3 для d4, 4 для d6, 5 для d8, 6 для d10,\n7 для d12).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "<a href=\"https://2e.aonprd.com/SubconsciousMinds.aspx?ID=7\">precise discipline</a> subconscious mind"
+   "Требования": "<a class=\"item-link quicklink item-link--psychicsubconsciousmind\" data-key=\"psychicsubconsciousmind/7\" href=\"https://pf2.ru/psychicsubconsciousminds/precise discipline\">Безупречная дисциплина</a>"
   },
   "traits": [
    {
-    "slug": "fortune",
-    "name": "Fortune"
+    "slug": "psyche",
+    "name": "Открытый разум"
    },
    {
-    "slug": "psyche",
-    "name": "Psyche"
+    "slug": "fortune",
+    "name": "Удача"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8334",
-  "source": "Dark Archive (Remastered) pg. 27",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/impose%20order%20(psychic)",
+  "source": "Тёмный архив"
  },
  "feat-8335": {
-  "name": "Scour the Library",
-  "html": "<p>Seeing an enemy's attack, you quickly consult multiple scraps of lore in your mind, synthesizing them into the perfect plan. Make a check to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2367\">Recall Knowledge</a> (using an appropriate skill) about one creature within 60 feet. On a success, in addition to the normal benefits, you gain a +1 circumstance bonus to your next attack roll against that creature and to your AC against the creature's next attack. On a critical success, the bonuses are +2.</p>",
+  "name": "Воображаемая библиотека",
+  "html": "Наблюдая за действиями противника, вы соединяете воедино все обрывки подходящих знаний, подготавливая\nидеальный план. Совершите проверку с целью <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2367\" href=\"https://pf2.ru/actions/recall knowledge\">Вспомнить информацию</a> о существе, находящемся\nв пределах 60 футов от вас (с использованием соответствующего навыка). В случае успеха помимо обычных\nэффектов вы также получаете ситуативный бонус +1 к следующей проверке атаки против этого существа и к\nвашему КБ против следующей атаки этого существа; в случае критического успеха бонус увеличивается до +2.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "<a href=\"https://2e.aonprd.com/SubconsciousMinds.aspx?ID=6\">gathered lore</a> subconscious mind"
+   "Требования": "<a class=\"item-link quicklink item-link--psychicsubconsciousmind\" data-key=\"psychicsubconsciousmind/6\" href=\"https://pf2.ru/psychicsubconsciousminds/gathered lore\">Накопленные знания</a>"
   },
   "traits": [
    {
     "slug": "psyche",
-    "name": "Psyche"
+    "name": "Открытый разум"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8335",
-  "source": "Dark Archive (Remastered) pg. 27",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/scour%20the%20library",
+  "source": "Тёмный архив"
  },
  "feat-6109": {
   "name": "Дополнительные фирменные заклинания",
@@ -682,298 +649,286 @@
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
-  "traits": [],
+  "traits": [
+   {
+    "slug": "sorcerer",
+    "name": "Чародей"
+   }
+  ],
   "url": "https://pf2.ru/feats/signature%20spell%20expansion",
   "source": "Основная книга игрока 2"
  },
  "feat-8336": {
-  "name": "Amp Focus",
-  "html": "<p>You've glimpsed the furthest recesses of your mind. When you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2621\">Refocus</a>, you regain all your Focus Points (even if you spent them on something other than amps).</p>",
+  "name": "Усиленная фокусировка",
+  "html": "Вам довелось заглянуть практически в каждый уголок своего разума. При Фокусировке вы полностью\nвосстанавливаете ФП (даже если тратили их на что-то помимо усилений).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8336",
-  "source": "Dark Archive (Remastered) pg. 28",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/amp%20focus",
+  "source": "Тёмный архив"
  },
  "feat-8337": {
-  "name": "Foreseen Failure",
-  "html": "<p>You see your spell fail to take hold to disastrous end, then snap back to reality—it was all a precognition, and you know to try a different spell. Your spell is expended, but you can Cast a Spell that requires the same number of actions as the triggering spell or fewer to cast. The second spell must be a different spell than the first.</p>",
+  "name": "Предвидение неудачи",
+  "html": "Вы видите, как ваше заклинание не срабатывает с самыми катастрофическими последствиями... а затем\nвозвращаетесь в реальность — всё это было лишь предвидением, которое позволило вам вовремя осознать,\nчто следует использовать другое заклинание. Хотя ваше предыдущее заклинание остаётся израсходованным, вы\nможете Сотворить новое заклинание, для сотворения которого требуется столько же или меньше действий, чем\nна сотворение спровоцировавшего заклинания; это должно быть другое заклинание — вы не можете сотворить\nто же самое заклинание повторно.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "A spell you cast has no effect because you critically failed all your spell attack rolls or because all targets critically succeeded at their saving throws.",
-   "Frequency": "once per day"
+   "Частота": "1 в день",
+   "Условие": "сотворённое вами заклинание не имеет эффекта за счёт того, что вы критически провалили все"
   },
   "traits": [
    {
-    "slug": "fortune",
-    "name": "Fortune"
+    "slug": "occult",
+    "name": "Оккультный"
    },
    {
-    "slug": "occult",
-    "name": "Occult"
+    "slug": "fortune",
+    "name": "Удача"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8337",
-  "source": "Dark Archive (Remastered) pg. 28",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/foreseen%20failure",
+  "source": "Тёмный архив"
  },
  "feat-8338": {
-  "name": "No!!!",
-  "html": "<p>The shock of seeing your ally near death breaks whatever limits exist in your mind, sending your power spilling forth. If your psyche is currently unleashed, you can immediately use a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=901\">psyche</a> action that takes 1 action or less to use. If your psyche is not currently unleashed, you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=3538\">Unleash your Psyche</a>, which remains unleashed until the end of your next turn. You can ignore Unleash Psyche's requirement of needing to have Cast a Spell on your previous turn, but you still can't Unleash your Psyche if you're <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=94\">stupefied</a> or for 2 rounds after your psyche subsides.</p>",
+  "name": "Нет!!!",
+  "html": "Шок от вида союзника, оказавшегося на грани гибели, срывает все установленные в вашем разуме ограничения,\nи ваша сила выплёскивается наружу. Если ваш разум уже открыт, вы можете немедленно использовать любое действие с\nдескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/901\" href=\"https://pf2.ru/traits/psyche\">Открытый разум</a>, на совершение которого требуется потратить не более 1 действия.\nЕсли ваш разум ещё не открыт, вы совершаете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/3538\" href=\"https://pf2.ru/actions/unleash psyche\">Открытие разума</a>, оставаясь в соответствующем\nсостоянии до конца вашего следующего хода; при этом вы можете игнорировать требование Открытия разума по\nСотворению заклинания в предыдущий ход, однако по-прежнему не способны его совершить, если вы\n<a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/94\" href=\"https://pf2.ru/conditions/stupefied\">ошеломлены</a> или если не прошло 2 раундов с тех пор, как ваш разум закрылся.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "A non-minion ally within 60 feet is reduced to 0 Hit Points."
+   "Условие": "ПЗ союзника без дескриптора «подручный», находящегося в пределах 60 футов от вас,"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8338",
-  "source": "Dark Archive (Remastered) pg. 28",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/no!!!",
+  "source": "Тёмный архив"
  },
  "feat-8339": {
-  "name": "Psi Catastrophe",
-  "html": "<p>You stop holding your power back, unleashing it all in a catastrophic blast. All creatures in a 20-foot emanation take 1d6 bludgeoning damage per level with a basic Reflex save. Your psyche subsides as your power is expended.</p>",
+  "name": "Ментальный взрыв",
+  "html": "Вы ослабляете контроль над своей силой, и она вырывается наружу яростным вихрем. Все существа в\n20-футовой эманации получают 1d6 дробящего урона за каждый ваш уровень (<a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2297\" href=\"https://pf2.ru/rules/basic saving throws?rule=2297\">обычное испытание</a>\nРеакции). Из-за истощения сил ваш разум закрывается.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
+   },
+   {
+    "slug": "occult",
+    "name": "Оккультный"
+   },
+   {
+    "slug": "psyche",
+    "name": "Открытый разум"
    },
    {
     "slug": "mindshift",
-    "name": "Mindshift"
-   },
-   {
-    "slug": "occult",
-    "name": "Occult"
-   },
-   {
-    "slug": "psyche",
-    "name": "Psyche"
+    "name": "Переосмысление"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8339",
-  "source": "Dark Archive (Remastered) pg. 28",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/psi%20catastrophe",
+  "source": "Тёмный архив"
  },
  "feat-8340": {
-  "name": "Conscious Spell Specialization",
-  "html": "<p>You become more adept with the spells that are always in your mind. You gain an additional spell slot of 1st, 2nd, 3rd, and 4th ranks. You can use these spell slots to cast only a spell granted by your conscious mind.</p><p>At 18th level, you also gain an additional 5th-rank spell slot, with the same restrictions.</p>",
+  "name": "Укрепление сознания",
+  "html": "Вы становитесь искуснее в тех заклинаниях, которые постоянно блуждают в вашем разуме. Вы получаете по\nдополнительной ячейке 1, 2, 3 и 4 кругов. Эти ячейки вы можете тратить только на сотворение заклинаний,\nполученных вами от сознания экстрасенса.\n<br>\n На 18 уровне вы получаете дополнительную ячейку 5 круга (с теми же ограничениями).",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8340",
-  "source": "Dark Archive (Remastered) pg. 28",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/conscious%20spell%20specialization",
+  "source": "Тёмный архив"
  },
  "feat-8341": {
-  "name": "Deep Roots",
-  "html": "<p>Your mind-control spells send burrowing mental roots that tear at your target's mind when they're removed or run their course. When you Cast a Spell that imposes the <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=64\">controlled</a> condition or otherwise forces the target to take certain actions (such as <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1470\"><i>command</i></a>), you can choose one target that critically failed its save. When that target finishes fulfilling any commands issued by your spell, or when the spell is dispelled or counteracted, the target takes 1d6 mental damage per rank of the spell.</p>",
+  "name": "Глубокие корни",
+  "html": "Ваши контролирующие разум заклинания пускают ментальные корни в разуме целей, и когда заклинание снимают\nили когда оно растворяется само по себе, на их месте остаются зияющие проплешины. Сотворяя заклинание,\nкоторое накладывает на цель <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/64\" href=\"https://pf2.ru/conditions/controlled\">контроль</a> или заставляет его предпринимать определённые\nдействия (например <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1470\" href=\"https://pf2.ru/spells/command\">приказ</a>), вы можете выбрать одно критически провалившее испытание\nсущество. Как только цель совершит все предписанные заклинанием действия (или как только заклинание\nбудет нейтрализовано), она получает 1d6 ментального урона за каждый круг заклинания.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8341",
-  "source": "Dark Archive (Remastered) pg. 28",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/deep%20roots",
+  "source": "Тёмный архив"
  },
  "feat-8342": {
-  "name": "Shatter Space",
-  "html": "<p>The sheer power of your magic fractures reality. Use this amp in place of a psi cantrip's normal amp entry. The cantrip must be one that takes 2 or more actions to cast.</p><hr><p><b>Amp</b> You or one target of the spell are surrounded by a spiral of torn space. This is an aura, and you choose the radius of the emanation, up to 20 feet. A creature that starts its turn in the aura or enters the aura during its turn takes 1d6 slashing damage for every rank of the amped psi cantrip, with a basic Reflex save against your spell DC. If the creature critically fails, the torn space throws it off balance and it falls <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=88\">prone</a>. The aura lasts until the beginning of your next turn. You can choose whether the aura affects the creature emitting it.</p>",
+  "name": "Искажение реальности",
+  "html": "Ваша магия столь сильна, что искажает окружающую реальность. Вы можете использовать следующее усиление вместо\nобычного усиления пси-фокуса. На сотворение усиливаемого фокуса должно уходить не менее 2 действий.\n<hr>\n<b>Усиление:</b> вас или одну из целей заклинания окружает спираль перекрученного пространства — аура с\nразмером эманации вплоть до 20 футов (точное значение выбираете вы). Существо, начинающее свой ход в ауре или\nоказывающееся в ней во время своего хода, получает 1d6 режущего урона за каждый круг усиленного пси-фокуса\n(<a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2297\" href=\"https://pf2.ru/rules/basic saving throws?rule=2297\">обычное испытание</a> Реакции со СЛ, равной СЛ ваших заклинаний); при критическом провале\nсущество распластывается, запутавшись в искорёженном пространстве. Аура сохраняется до начала вашего\nследующего хода. Влияет ли аура на существо, от которого она исходит, определяете вы сами.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "amp",
-    "name": "Amp"
+    "name": "Усиление"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8342",
-  "source": "Dark Archive (Remastered) pg. 28",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/shatter%20space",
+  "source": "Тёмный архив"
  },
  "feat-8343": {
-  "name": "Constant Levitation",
-  "html": "<p>Your power has unbound you from the earth below. You're affected by a constant <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1534\"><i>fly</i></a> spell, and when your <a href=\"https://2e.aonprd.com/Actions.aspx?ID=3538\">Psyche is Unleashed</a>, you gain a +10-foot status bonus to your fly Speed.</p>",
+  "name": "Постоянная левитация",
+  "html": "Благодаря своей силе вы больше не привязаны к земле. Вы получаете постоянный эффект заклинания\n<a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1534\" href=\"https://pf2.ru/spells/fly\">полёт</a>; пока ваш [[action/3538|разум открыт], вы получаете бонус состояния +10 футов к скорости полёта.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8343",
-  "source": "Dark Archive (Remastered) pg. 29",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/constant%20levitation",
+  "source": "Тёмный архив"
  },
  "feat-8344": {
-  "name": "Target of Psychic Ire",
-  "html": "<p>Your magic saturates your surroundings with hateful psychic energy. Use this amp in place of a psi cantrip's normal amp entry. The cantrip must be one that takes 2 or more actions to cast and targets a creature.</p><hr><p><b>Amp</b> Choose one target of the spell. Psychic phenomena turn themselves on the target—typically, objects fling themselves at the creature. At the beginning of each of the target's turns, it takes 1d4 bludgeoning damage for each spell rank of the psi cantrip this amp was added to, with a basic Reflex save. The target remains marked by psychic ire for 3 rounds. The effect persists even if you fall unconscious or leave the area.</p>",
+  "name": "Гнев экстрасенса",
+  "html": "Ваша магия наполняет окружающее пространство испытываемой вами яростью. Вы можете использовать\nследующее усиление вместо обычного усиления пси-фокуса. Усиливаемый фокус должен иметь целью хотя бы одно\nсущество, а на его сотворение должно уходить не менее 2 действий.\n<hr>\n<b>Усиление:</b> выберите одну из целей заклинания. Она начинает страдать от постоянно проявляющихся\nпаранормальных явлений — как правило, её атакуют сами по себе срывающиеся с места предметы.\nВ начале каждого своего хода цель получает 1d4 дробящего урона за каждый круг усиленного пси-фокуса\n(<a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2297\" href=\"https://pf2.ru/rules/basic saving throws?rule=2297\">обычное испытание</a> Реакции). Эффект сохраняется на протяжении 3 раундов и даже в том\nслучае, если вы оказываетесь без сознания или покидаете область.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "amp",
-    "name": "Amp"
+    "slug": "occult",
+    "name": "Оккультный"
    },
    {
-    "slug": "occult",
-    "name": "Occult"
+    "slug": "amp",
+    "name": "Усиление"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8344",
-  "source": "Dark Archive (Remastered) pg. 29",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/target%20of%20psychic%20ire",
+  "source": "Тёмный архив"
  },
  "feat-8345": {
-  "name": "Wandering Thoughts",
-  "html": "<p>When your <a href=\"https://2e.aonprd.com/Actions.aspx?ID=3538\">Psyche is Unleashed</a>, each burst of magic you cast also folds space around you, and you travel through one of those folds. You teleport 15 feet to a square you can see.</p>",
+  "name": "Блуждающая мысль",
+  "html": "Пока ваш <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/3538\" href=\"https://pf2.ru/actions/unleash psyche\">разум открыт</a>, от каждого всплеска вашей магии окружающее вас пространство идёт\nскладками, и при желании вы можете просочиться через одну из них. Вы телепортируетесь в видимое вами\nпространство на расстояние до 15 футов.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Requirements": "You used your most recent action to Cast a Spell.",
-   "Frequency": "once per round"
+   "Частота": "1 в раунд",
+   "Требования": "вашим последним действием было Сотворение заклинания"
   },
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "occult",
-    "name": "Occult"
+    "name": "Оккультный"
    },
    {
     "slug": "psyche",
-    "name": "Psyche"
+    "name": "Открытый разум"
    },
    {
     "slug": "teleportation",
-    "name": "Teleportation"
+    "name": "Телепортация"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8345",
-  "source": "Dark Archive (Remastered) pg. 29",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/wandering%20thoughts",
+  "source": "Тёмный архив"
  },
  "feat-8346": {
-  "name": "All in your Head",
-  "html": "<p>Flames scouring at your body, venom coursing through your veins—you refuse to believe they exist, and nothing can affect you if you don't believe in it. You attempt a Will save against the triggering effect, instead of a Reflex or Fortitude save. You don't gain the benefits of fortress of will or walls of will on this save.</p>",
+  "name": "Это всё в твоей голове",
+  "html": "Если вы во что-то не верите — значит, это не может на вас повлиять, будь то обжигающее ваше тело пламя\nили блуждающий по вашим венам яд. Вы можете пройти испытание Воли вместо спровоцировавшего испытания\nСтойкости или Реакции, однако при этом не получаете преимуществ от классовых особенностей стена воли\nи крепость воли.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You’re about to attempt a Fortitude save or a Reflex save."
+   "Условие": "вы должны пройти испытание Стойкости или Реакции"
   },
   "traits": [
    {
     "slug": "psyche",
-    "name": "Psyche"
+    "name": "Открытый разум"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8346",
-  "source": "Dark Archive (Remastered) pg. 29",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/all%20in%20your%20head",
+  "source": "Тёмный архив"
  },
  "feat-8347": {
-  "name": "Cranial Detonation",
-  "html": "<p>As your overwhelming psyche fells a creature, you use its flickering consciousness to detonate psychic energy from the creature's head. Each enemy you reduced to 0 Hit Points dies and its head explodes. Each exploding head generates a shock wave in a 15-foot emanation around that enemy. Each creature in any of the emanations takes 10d6 bludgeoning damage with a basic Reflex save. If this damage reduces an enemy to 0 Hit Points, its head also explodes, potentially damaging more creatures and potentially causing more detonations. A given creature can take damage only once from a single use of Cranial Detonation.</p>",
+  "name": "Взрыв мозга",
+  "html": "Когда потоки исходящей от вас ментальной энергии повергают существо, вы можете усилить мерцание его\nугасающего сознания, чтобы заставить его голову взорваться. Все спровоцировавшие существа немедленно\nумирают, и от каждого из них расходится 15-футовая эманация, наносящая 10d6 дробящего урона всем оказавшимся\nв её пределах существам (<a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2297\" href=\"https://pf2.ru/rules/basic saving throws?rule=2297\">обычное испытание</a> Реакции). Если полученный урон снижает ПЗ\nсущества до 0, его голова также взрывается, что может привести к поражению новых целей и продолжению\nцепочки взрывов. За одно применение Взрыва мозга каждое существо может получить урон лишь единожды.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You successfully reduce one or more non-mindless enemies to 0 Hit Points with a spell.",
-   "Frequency": "once per round"
+   "Частота": "1 в раунд",
+   "Условие": "вы снижаете ПЗ одного или нескольких не обладающих дескриптором «неразумный» противников"
   },
   "traits": [
    {
-    "slug": "death",
-    "name": "Death"
+    "slug": "psyche",
+    "name": "Открытый разум"
    },
    {
     "slug": "mindshift",
-    "name": "Mindshift"
+    "name": "Переосмысление"
    },
    {
-    "slug": "psyche",
-    "name": "Psyche"
+    "slug": "death",
+    "name": "Смерть"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8347",
-  "source": "Dark Archive (Remastered) pg. 29",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/cranial%20detonation",
+  "source": "Тёмный архив"
  },
  "feat-8350": {
-  "name": "Twin Psyche",
-  "html": "<p>You've segmented your psyche so it can operate in tandem. When you <a href=\"https://2e.aonprd.com/Actions.aspx?ID=3538\">Unleash your Psyche</a>, you can double its duration.</p>",
+  "name": "Парный разум",
+  "html": "Вы разделили свой рассудок на две части, которые могут работать сообща. Совершая\n[[action/3538|Открытие разума], вы можете увеличить его длительность вдвое.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8350",
-  "source": "Dark Archive (Remastered) pg. 29",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/twin%20psyche",
+  "source": "Тёмный архив"
  },
  "feat-8352": {
-  "name": "Automatic Psychic Action",
-  "html": "<p>Your power wants to be free. You're permanently <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=89\">quickened</a>, and can use the additional action only for psyche actions.</p>",
+  "name": "Неутомимый разум",
+  "html": "Ваша сила так и рвётся на свободу. Вы получаете постоянное <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/89\" href=\"https://pf2.ru/conditions/quickened\">ускорение</a>, однако полученное\nдополнительное действие можете использовать только для совершения действий с дескриптором\n<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/901\" href=\"https://pf2.ru/traits/psyche\">открытый разум</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8352",
-  "source": "Dark Archive (Remastered) pg. 29",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/automatic%20psychic%20action",
+  "source": "Тёмный архив"
  },
  "feat-8348": {
-  "name": "Become Thought",
-  "html": "<p>You shed some of your material form, becoming a being of pure thought. This has the following effects. <ul><li>You gain resistance 10 to physical damage but weakness 5 to mental damage.</li><li>You can change your appearance on a whim. This takes a single action, which has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=561\">concentrate</a> trait, has the effects of <a href=\"https://2e.aonprd.com/Spells.aspx?ID=1568\"><i>illusory disguise</i></a>, and lasts until you change your appearance again.</li><li>Once per year, when you die, you automatically return to life the next day as long as one living sentient creature on your plane remembers you; the memories enable you to reconstruct yourself from their thoughts. You appear in the vicinity of the creature that remembers you most strongly.</li></ul></p>",
+  "name": "Обращение в мысль",
+  "html": "Вы избавляетесь от материального облика, обращаясь в чистую мысль. Это приводит к следующим эффектам.\n<ul>\n<li>Вы получаете устойчивость 10 к физическому урону и уязвимость 5 к ментальному урону.</li>\n<li>Вы способны менять свою внешность. Для этого требуется совершить одиночное действие с дескриптором\n<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/561\" href=\"https://pf2.ru/traits/concentrate\">концентрация</a>; эффект аналогичен эффекту заклинания <a class=\"item-link quicklink link--popup item-link--spell\" data-key=\"spell/1568\" href=\"https://pf2.ru/spells/illusory disguise\">иллюзорный облик</a> и\nсохраняется до тех пор, пока вы не решите изменить внешность вновь.</li>\n<li>Если вы умираете, на следующий день вы возвращаетесь к жизни, при условии, что вас помнит хотя бы\nодно находящееся на том же плане существо — вы восстанавливаетесь на основе его воспоминаний.\nЭтот эффект срабатывает не чаще 1 раза в год, и вы возрождаетесь неподалёку от того существа, которое\nпомнит вас лучше всех.\n</li>\n</ul>",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8348",
-  "source": "Dark Archive (Remastered) pg. 29",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/become%20thought",
+  "source": "Тёмный архив"
  },
  "feat-8349": {
-  "name": "Mind over Matter",
-  "html": "<p>Your mind's limits are only what you imagine them to be. You gain an additional 10th-rank spell slot.</p>",
+  "name": "Разум превыше материи",
+  "html": "Ваш разум ограничен лишь пределами вашего воображения. Вы получаете дополнительную ячейку заклинания\n10 круга.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8349",
-  "source": "Dark Archive (Remastered) pg. 29",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/mind%20over%20matter",
+  "source": "Тёмный архив"
  },
  "feat-8351": {
-  "name": "Unlimited Potential",
-  "html": "<p>The laws of magic can limit your mind only if you think you need them, and you've grown past the need for such limits. If your next action is to Cast a Spell of 5th rank or lower that has no duration, you don't expend the prepared spell as you cast it.</p>",
+  "name": "Бесконечный потенциал",
+  "html": "Законы магии могут ограничить ваш разум только тогда, когда вы сами считаете, что это необходимо —\nа вы переросли потребность в подобных ограничениях. Если вашим следующим действием будет Сотворение\nзаклинания 5 круга или ниже без длительности, вы не расходуете ячейку при сотворении.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Frequency": "once per minute"
+   "Частота": "1 в минуту"
   },
   "traits": [
    {
     "slug": "concentrate",
-    "name": "Concentrate"
+    "name": "Концентрация"
    },
    {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Манипуляция"
    },
    {
     "slug": "spellshape",
-    "name": "Spellshape"
+    "name": "Метамагия"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=8351",
-  "source": "Dark Archive (Remastered) pg. 29",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/unlimited%20potential",
+  "source": "Тёмный архив"
  }
 };

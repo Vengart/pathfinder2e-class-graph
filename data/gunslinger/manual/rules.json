@@ -41,6 +41,21 @@
       "prereqSuffix": ""
     }
   },
+  "pf2ru": {
+    "cards": "way",
+    "features": {
+      "Gunslinger's Way": "Путь стрелка",
+      "Slinger's Precision": "Меткость стрелка",
+      "Stubborn": "Упрямство",
+      "Gunslinger Weapon Mastery": "Стрелковое оружейное мастерство",
+      "Advanced Deed": "Продвинутый приём",
+      "Blast Dodger": "Уклоняющийся от взрывов",
+      "Gunslinging Legend": "Легендарный стрелок",
+      "Greater Deed": "Улучшенный приём",
+      "Lead Constitution": "Свинцовое сложение",
+      "Shootist's Edge": "Преимущество стрелка"
+    }
+  },
   "themes": [
     "theme-shot",
     "theme-reload",

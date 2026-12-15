@@ -49,6 +49,25 @@
       }
     ]
   },
+  "pf2ru": {
+    "cards": [
+      "consciousmind",
+      "subconsciousmind"
+    ],
+    "features": {
+      "Conscious Mind": "Сознание экстрасенса",
+      "Subconscious Mind": "Подсознание экстрасенса",
+      "Psychic Spellcasting": "Заклинания экстрасенса",
+      "Psi Cantrips and Amps": "Пси-фокусы и усиления",
+      "Unleash Psyche": "Открытие разума",
+      "Clarity of Focus": "Ясный разум",
+      "Precognitive Reflexes": "Эксперт Реакции",
+      "Walls of Will": "Стена воли",
+      "Personal Barrier": "Доспех экстрасенса",
+      "Fortress of Will": "Крепость воли",
+      "Infinite Mind": "Безграничный разум"
+    }
+  },
   "themes": [
     "theme-psyche",
     "theme-mind",

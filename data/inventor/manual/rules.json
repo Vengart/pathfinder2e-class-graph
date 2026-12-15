@@ -45,6 +45,25 @@
       "prereqSuffix": " innovation"
     }
   },
+  "pf2ru": {
+    "cards": "innovation",
+    "features": {
+      "Innovation": "Инновация",
+      "Overdrive": "Перегрузка",
+      "Explode": "Взрыв",
+      "Peerless Inventor": "Непревзойдённый изобретатель",
+      "Expert Overdrive": "Экспертная перегрузка",
+      "Reconfigure": "Перенастройка",
+      "Breakthrough Innovation": "Прорывная инновация",
+      "Master Overdrive": "Мастерская перегрузка",
+      "Offensive Boost": "Наступательный импульс",
+      "Complete Reconfiguration": "Полная перенастройка",
+      "Legendary Overdrive": "Легендарная перегрузка",
+      "Revolutionary Innovation": "Революционная инновация",
+      "Juggernaut": "Твердь наковальни",
+      "Infinite Invention": "Безграничное изобретательство"
+    }
+  },
   "themes": [
     "theme-innovation",
     "theme-construct",

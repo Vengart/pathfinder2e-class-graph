@@ -2,42 +2,37 @@
 (window.CLASS_TEXT = window.CLASS_TEXT || {})["pf2ru"] = {
  "root": {
   "name": "Изобретатель",
-  "html": "A genius tinkerer who builds an innovation — armor, a construct, a weapon or a light mortar — and pushes it with overdrive and explosions. The innovation is chosen at 1st level (cards above the tree).<hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=19\">Overdrive</a></h4><p>You have a bevy of smaller devices of your own invention, from muscle stimulants to concussive pistons. When it's necessary, you can throw them into overdrive to assist you in combat.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=19\">Explode</a></h4><p>Your innovation is a creation barely held together by your own engineering, always on the edge of completely falling apart. Though this adds risk, it also means you can coax it to perform far beyond its design specifications using special <a href=\"https://2e.aonprd.com/Traits.aspx?ID=416\">unstable</a> actions.</p><p>While inventors can learn various unstable actions over their career, all at least know how to make their innovation Explode.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=19\">Peerless Inventor</a></h4><p>You are constantly inventing, and your skill at crafting is unimpeachable. You gain the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=798\">Inventor</a> skill feat, even if you don't meet its prerequisites.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=19\">Expert Overdrive</a></h4><p>You've increased your skill in crafting, and you can put your devices into a more powerful state of overdrive. You become an expert in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=4\">Crafting</a>, and on a successful use of Overdrive, you increase the additional damage by 1.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=19\">Reconfigure</a></h4><p>You've become an expert in all crafts and are always adjusting your inventions. You can attempt to change the modifications on your <a href=\"https://2e.aonprd.com/Innovations.aspx\">innovation</a> by spending 1 day of downtime tinkering with it and attempting a <a href=\"https://2e.aonprd.com/Skills.aspx?ID=4\">Crafting</a> check, with a high DC for your level. On a success, you can change one modification you've chosen for your innovation to a different modification of the same kind (initial, breakthrough, or revolutionary).</p><p>If you have any <a href=\"https://2e.aonprd.com/Traits.aspx?ID=410\">modification</a> feats, on a successful check you can choose to instead retrain a modification feat to a different modification feat. The new feat has to meet the standard restrictions for retraining.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=19\">Breakthrough Innovation</a></h4><p>You've made a breakthrough in your field of study and discovered a powerful new way to enhance your <a href=\"https://2e.aonprd.com/Innovations.aspx\">innovation</a>. Choose a breakthrough modification of your innovation's type to apply to your innovation. You can choose an initial modification of your innovation's type instead if you prefer.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=19\">Master Overdrive</a></h4><p>Your mastery of invention and crafting enhances your Overdrive even further. You become a master in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=4\">Crafting</a>, and on a successful Overdrive, you increase the additional damage by a total of 2, replacing the increase from expert overdrive.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=19\">Offensive Boost</a></h4><p>You've made additions to your innovation to upgrade your offensive capabilities. Your improvements make any Strikes that rely on your innovation deal an additional 1d6 damage, with a type determined by the boost you choose. If your innovation is <a href=\"https://2e.aonprd.com/Innovations.aspx?ID=1\">armor</a>, the boost applies to your melee unarmed Strikes and to your melee Strikes with one weapon you choose during daily preparations; if your innovation is a <a href=\"https://2e.aonprd.com/Innovations.aspx?ID=2\">construct</a>, the boost applies to your construct companion's Strikes; and if your innovation is a <a href=\"https://2e.aonprd.com/Innovations.aspx?ID=3\">weapon</a>, the boost applies to your Strikes with your innovation. You can spend downtime to switch to a different boost in the same way as switching your modification. Choose one of the following boosts, with the damage type in parentheses. <ul><li><b>Chill (Cold)</b>: Your innovation rapidly absorbs heat, creating an intense chill.</li><li><b>Ignition (Fire)</b>: Your innovation shoots out jets of searing flame.</li><li><b>Jolt (Electricity)</b>: Your innovation jolts foes with charges of electricity.</li><li><b>Momentum (Bludgeoning)</b>: Your innovation slams into foes with added momentum.</li><li><b>Saws (Slashing)</b>: Your innovation reveals spinning sawblades during your attacks.</li><li><b>Spike (Piercing)</b>: Your innovation reveals wicked spikes during your attacks.</li><li><b>Vitriol (Acid)</b>: Your innovation releases spurts of caustic acid.</li></ul></p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=19\">Complete Reconfiguration</a></h4><p>When it comes to crafting and tinkering, you've become incredibly adept at changing your modifications to adjust your <a href=\"https://2e.aonprd.com/Innovations.aspx\">innovation's</a> functionality. When you spend downtime to reconfigure your innovation and succeed at your <a href=\"https://2e.aonprd.com/Skills.aspx?ID=4\">Crafting</a> check, you can swap any number of modifications, swap your offensive boost, or retrain any number of <a href=\"https://2e.aonprd.com/Traits.aspx?ID=410\">modification</a> feats, rather than one. You still must swap a modification only with one of the same type (initial, breakthrough, or revolutionary).</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=19\">Legendary Overdrive</a></h4><p>Your peerless inventing and <a href=\"https://2e.aonprd.com/Skills.aspx?ID=4\">Crafting</a> ability has supercharged your Overdrives. You become legendary in Crafting, and on a successful Overdrive, you increase the additional damage by a total of 3, replacing the increase from master overdrive.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=19\">Revolutionary Innovation</a></h4><p>You are an unparalleled genius and have discovered a technique that will revolutionize your chosen field—or at least for the time being, your <a href=\"https://2e.aonprd.com/Innovations.aspx\">innovation</a>! Choose a revolutionary modification to apply to your innovation. You can also choose an initial or breakthrough modification of the same type instead, if you prefer.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=19\">Juggernaut</a></h4><p>Your body is accustomed to physical hardship and resistant to ailments. Your proficiency rank for Fortitude saves increases to master. When you roll a success on a Fortitude save, you get a critical success instead.</p><hr><h4 class=\"sub-ability\"><a href=\"https://2e.aonprd.com/Classes.aspx?ID=19\">Infinite Invention</a></h4><p>Your ability to adjust your innovation has reached impossible heights, and you can use these skills to make major adjustments in your spare time. During your daily preparations, you automatically fix your innovation if it's destroyed or <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=2\">broken</a>, and you can change to a different innovation (<a href=\"https://2e.aonprd.com/Innovations.aspx?ID=1\">armor</a>, <a href=\"https://2e.aonprd.com/Innovations.aspx?ID=2\">construct</a>, <a href=\"https://2e.aonprd.com/Innovations.aspx?ID=3\">weapon</a>, or other type you have access to) and change your modifications and offensive boost.</p><p>If you have any feats that had your previous innovation as a prerequisite, you can't use them until you retrain the feats as normal. However, it takes you only 1 day of downtime to retrain such a feat into a feat that has your new innovation as a prerequisite, instead of 1 week.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=19",
-  "note": "Описание есть только в оригинале Archives of Nethys."
+  "html": "<h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/inventor\">Перегрузка</a></h4>У вас есть множество небольших устройств собственного изобретения, от мышечных стимуляторов до ударных поршней. При необходимости, вы можете перегрузить их для помощи в бою.\n<a class=\"anchor\" id=\"инновация\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/inventor\">Взрыв</a></h4>Ваша инновация - это творение, которое едва держится вместе только благодаря вашей собственной инженерии, и оно всегда на грани развалиться на части. Пусть это и добавляет риска, это также означает, что вы можете заставить его работать далеко за пределами проектных спецификаций, используя специальные <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/416\" href=\"https://pf2.ru/traits/unstable\">нестабильные</a> действия.\n<br>\nВ то время как изобретатели за свою карьеру могут научиться различным нестабильным действиям, все они, по крайней мере, знают, как заставить свои инновации Взорваться.\n<a class=\"anchor\" id=\"непревзойдённый-изобретатель\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/inventor\">Непревзойдённый изобретатель</a></h4>Вы постоянно изобретаете, и ваше мастерство в ремесле не подлежит сомнению. Вы получаете черту навыка <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/5164\" href=\"https://pf2.ru/feats/inventor\">Изобретатель</a>, даже если не соответствуете её предварительным требованиям.\n<a class=\"anchor\" id=\"блок-щитом\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/inventor\">Экспертная перегрузка</a></h4>Вы увеличили свой навык ремесла и можете устроить своим устройствам ещё более мощную перегрузку.  Ваш уровень Ремесла становится экспертным, и при успешном использовании Перегрузки, вы можете увеличить дополнительный урон на 1.\n<a class=\"anchor\" id=\"общие-черты\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/inventor\">Перенастройка</a></h4>Вы становитесь экспертом всех ремёсел и постоянно корректируете свои инновации. Вы можете попытаться изменить модификацию своей инновации, проведя за работой 1 день свободного времени и совершив проверку Ремесла со сложной СЛ для вашего уровня. При успехе, вы можете заменить одну модификацию вашей инновации на другую, того же вида (начальную, прорывную или революционную).\n<br>\nЕсли у вас есть черты с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/410\" href=\"https://pf2.ru/traits/modification\">модификация</a>, то вместо этого при успешной проверке вы можете решить переподготовить черту модификации, заменив её на другую черту с таким дескриптором. Новая черта должна соответствовать стандартным ограничениям переобучения.\n<a class=\"anchor\" id=\"повышение-навыков\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/inventor\">Прорывная инновация</a></h4>Вы совершили прорыв в своей области исследований и открыли новый мощный способ усовершенствования своей инновации. Выберите прорывную модификацию для подходящего вида инновации, чтобы применить её к своей инновации. При желании вы можете вместо этого выбрать начальную модификацию для типа вашей инновации.\n<a class=\"anchor\" id=\"молниеносные-рефлексы\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/inventor\">Мастерская перегрузка</a></h4>Ваше изобретательское мастерство и ремесло улучшили вашу Перегрузку ещё сильнее. Ваш уровень умения в Ремесле повышается до мастерского, и при успешной Перегрузке вы повышаете дополнительный урон на 2, заменяя увеличение от экспертной перегрузки.\n<a class=\"anchor\" id=\"привычное-оружие\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/inventor\">Наступательный импульс</a></h4>Вы внесли дополнения в свою инновацию, чтобы улучшить ваши наступательные возможности. Благодаря вашим улучшениям, любые Удары, использующие вашу инновацию, наносят дополнительные 1d6 урона, с типом, определяемым выбранным усилением.  Если у вас <a class=\"item-link quicklink item-link--inventorinnovation\" data-key=\"inventorinnovation/1\" href=\"https://pf2.ru/inventorinnovations/armor\">инновация брони</a>, то усиление применяется к вашим безоружным Ударам ближнего боя и к Ударам ближнего боя с одним оружием, которое вы выбираете во время своих ежедневных приготовлений; если у вас <a class=\"item-link quicklink item-link--inventorinnovation\" data-key=\"inventorinnovation/2\" href=\"https://pf2.ru/inventorinnovations/construct\">инновация конструкта</a>, то усиление применяется к Ударам вашего конструкта-компаньона; и если у вас <a class=\"item-link quicklink item-link--inventorinnovation\" data-key=\"inventorinnovation/3\" href=\"https://pf2.ru/inventorinnovations/weapon\">инновация оружия</a>,то усиление применяется к вашим Ударам своей инновацией. Вы можете потратить немного свободного времени, чтобы заменить его на другое усиление так же, как и с заменой модификации. Выберите одно из следующих усилений, в скобках указан тип урона.\n<ul>\n<li>\n<b>Охлаждение (Холод):</b> ваша инновация стремительно поглощает тепло, создавая интенсивное охлаждение.\n </li>\n<li>\n<b>Воспламенение (Огонь):</b> ваша инновация выпускает струи опаляющего пламени.\n </li>\n<li>\n<b>Разряд (электричество):</b> ваша инновация встряхивает противников электрическими разрядами.\n </li>\n<li>\n<b>Импульс (дробящий):</b> ваша инновация ударяет врагов дополнительным импульсом.\n </li>\n<li>\n<b>Пилы (рубящий):</b> во время ваших атак, ваша инновация выпускает вращающиеся лезвия пилы.\n </li>\n<li>\n<b>Шипы (колющий):</b> во время ваших атак, нововведение выпускает зловещие шипы.\n </li>\n<li>\n<b>Купорос (кислота):</b> во время ваших атак, ваша инновация выпускает едкую кислоту.\n </li>\n</ul>\n<a class=\"anchor\" id=\"эксперт-средней-брони\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/inventor\">Полная перенастройка</a></h4>Что касается ремесла и возни с механизмами, то вы стали невероятно искусны в изменении своих модификаций для настройки функциональности своей инновации. Когда вы проводите свободное время для Перенастройки своей инновации и совершаете успешную проверку Ремесла, то вы можете заменить любое количество модификаций, заменить Наступательный импульс или переподготовить любое количество черт с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/410\" href=\"https://pf2.ru/traits/modification\">модификация</a>, а не только одной. Вы все ещё должны заменять модификации только на тот же тип (начальная, прорывная или революционная).\n<a class=\"anchor\" id=\"мастер-оружия-изобретателя\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/inventor\">Легендарная перегрузка</a></h4>Ваша непревзойдённая изобретательность и умение Ремесла сверхусилили ваши Перегрузки. Ваш уровень умения в Ремесле повышается до легендарного, и при успешной Перегрузке вы увеличиваете дополнительный урон на 3, заменяя повышение урона от Мастерской перегрузки.\n<a class=\"anchor\" id=\"революционная-инновация\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/inventor\">Революционная инновация</a></h4>Вы - непревзойдённый гений и открыли метод, который произведёт революцию в выбранной вами области или, по крайней мере, на данный момент, в вашей инновации! Выберите революционную модификацию для применения к вашей инновации. При желании вместо этого вы также можете выбрать начальную или прорывную модификацию того же типа.\n<a class=\"anchor\" id=\"мастерство-изобретательности\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/inventor\">Твердь наковальни</a></h4>Ваше тело столь же крепко сколь железо. Ваш уровень умения в испытаниях Стойкости повышается до мастерского. Когда вы получаете успех в испытании Стойкости, он считается для вас критическим успехом.\n<a class=\"anchor\" id=\"безграничное-изобретательство\">\n</a><hr><h4 class=\"sub-ability\"><a href=\"https://pf2.ru/classes/inventor\">Безграничное изобретательство</a></h4>Ваше умение настраивать свои инновации достигла невозможных высот, и в свободное время вы можете использовать эти навыки для внесения серьёзных изменений. Во время своей ежедневной подготовки вы автоматически чините свою инновацию, если она уничтожена или <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/60\" href=\"https://pf2.ru/conditions/broken\">сломана</a>, и можете поменять её на другую инновацию (<a class=\"item-link quicklink item-link--inventorinnovation\" data-key=\"inventorinnovation/1\" href=\"https://pf2.ru/inventorinnovations/armor\">инновация брони</a>, <a class=\"item-link quicklink item-link--inventorinnovation\" data-key=\"inventorinnovation/2\" href=\"https://pf2.ru/inventorinnovations/construct\">инновация конструкта</a>, <a class=\"item-link quicklink item-link--inventorinnovation\" data-key=\"inventorinnovation/3\" href=\"https://pf2.ru/inventorinnovations/weapon\">инновация оружия</a> или другой тип, к которому у вас есть доступ) и изменить свои модификации и Наступательный импульс.\n<br>\nЕсли у вас есть какие-либо черты, предварительным условием которых была ваша предыдущая инновация, то вы не сможете их использовать, пока не переподготовите их обычным способом. Однако, чтобы переподготовить на черту, имеющую в качестве предварительного условия вашу новую инновацию, вам потребуется всего 1 день свободного времени, а не 1 неделя.\n<a class=\"anchor\" id=\"мастер-средней-брони\">\n</a>",
+  "url": "https://2e.aonprd.com/Classes.aspx?ID=19"
  },
  "group-innovation": {
   "name": "Изобретение",
-  "html": "<p>While you're always creating inventions, there's one that represents your preeminent work, the one that you hope—with refinement—might change the world. Choose one innovation. Your innovation's level is equal to your level. If your innovation is destroyed, you can spend 1 day of downtime and attempt a <a href=\"https://2e.aonprd.com/Skills.aspx?ID=4\">Crafting</a> check with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=554\">high DC for your level</a>; on a success, you rebuild it. An innovation only works due to your constant maintenance and tinkering, and therefore has no market Price.</p><p>Innovations can be found <a href=\"https://2e.aonprd.com/Innovations.aspx\">here</a>.</p>",
-  "url": "https://2e.aonprd.com/Classes.aspx?ID=19"
+  "html": "Хотя вы постоянно создаёте изобретения, есть одно, которое олицетворяет вашу выдающуюся работу, то, которое, как вы надеетесь, при доработке может изменить мир. Выберите одну инновацию. Уровень вашей инновации равен вашему уровню. Если ваша инновация уничтожена, вы можете потратить 1 день свободного времени и совершить проверку Ремесла со сложной СЛ для вашего уровня; при успехе вы восстанавливаете её. Инновация работает только благодаря вашей постоянной возне с ней и обслуживанию, и поэтому не имеет рыночной Цены.\n<br>\n<a class=\"anchor\" id=\"взрыв\">\n</a>",
+  "url": "https://pf2.ru/classes/inventor"
  },
  "innovation-armor": {
-  "name": "Armor",
-  "html": "<p>Your innovation is a cutting-edge suit of medium armor with a variety of attached gizmos and devices. Choose one of the sets of statistics on Table 2–2: Innovation Armor Statistics for your innovation armor (or choose another set of innovation armor statistics to which you have access).</p><h4>Table 2-2: Innovation Armor Statistics</h4><p><table><tr><td><b>Medium Armor</b></td><td><b>AC Bonus</b></td><td><b>Dex Cap</b></td><td><b>Check Penalty</b></td><td><b>Speed Penalty</b></td><td><b>Strength</b></td><td><b>Bulk</b></td><td><b>Group</b></td><td><b>Armor Traits</b></td></tr> <tr><td>Power suit</td><td>+5</td><td>+1</td><td>-2</td><td>-5 feet</td><td>3</td><td>2</td><td>composite</td><td>—</td></tr> <tr><td>Subterfuge suit</td><td>+2</td><td>+4</td><td>-1</td><td>—</td><td>0</td><td>1</td><td>composite</td><td>—</td></tr></table></p><p>Your innovation armor can have fundamental and property runes added to it in the same way as ordinary armor. Because of the unique features of your innovation, everyone except you is untrained in it, even if they would normally be trained (or better) in medium armor.</p><p>Choose one initial armor modification to apply to your innovation, either from the following or from other initial armor modifications to which you have access.</p><ul><li><b>Harmonic Oscillator</b> You designed your armor to inaudibly thrum at just the right frequency to create interference against force and sound waves. You gain resistance equal to 3 + half your level to <a href=\"https://2e.aonprd.com/Traits.aspx?ID=75\">force</a> and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=147\">sonic</a> damage. When under the effects of Overdrive, the resistance increases by 2.</li><li><b>Metallic Reactance</b> The metals in your armor are carefully alloyed to ground electricity and protect from acidic chemical reactions. You gain resistance equal to 3 + half your level to <a href=\"https://2e.aonprd.com/Traits.aspx?ID=3\">acid</a> and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=56\">electricity</a> damage. When under the effects of Overdrive, the resistance increases by 2.</li><li><b>Muscular Exoskeleton (Power Suit Only)</b> Your armor supports your muscles with a carefully crafted exoskeleton. When you send your armor into overdrive, the exoskeleton supplements your feats of athletics as well. When under the effects of Overdrive, you gain a +1 circumstance bonus to <a href=\"https://2e.aonprd.com/Skills.aspx?ID=3\">Athletics</a> checks; if you're a master in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=4\">Crafting</a>, this increases to a +2 circumstance bonus.</li><li><b>Otherworldly Protection</b> Just because you prefer science doesn’t mean you can’t build your armor with materials and gizmos designed to protect against otherworldly attacks. You gain resistance equal to 3 + half your level to <a href=\"https://2e.aonprd.com/Traits.aspx?ID=510\">void</a> damage, or to <a href=\"https://2e.aonprd.com/Traits.aspx?ID=509\">vitality</a> damage if you have void healing (such as if you’re a dhampir). You gain the same amount of resistance to <a href=\"https://2e.aonprd.com/Traits.aspx?ID=737\">spirit</a> damage. If you are <a href=\"https://2e.aonprd.com/Traits.aspx?ID=519\">sanctified</a> (such as by also being a champion or cleric dedicated to a deity who allows or enforces sanctification) this resistance applies to <a href=\"https://2e.aonprd.com/Traits.aspx?ID=521\">unholy</a> damage (if you are sanctified holy) or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=517\">holy</a> damage (if you are sanctified unholy), regardless of what other traits the damage has</li><li><b>Phlogistonic Regulator</b> A layer of insulation within your armor protects you from rapid temperature fluctuations. You gain resistance equal to half your level to <a href=\"https://2e.aonprd.com/Traits.aspx?ID=27\">cold</a> and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=72\">fire</a> damage. When under the effects of Overdrive, the resistance increases by 2.</li><li><b>Speed Boosters</b> You have boosters in your armor that increase your Speed. You gain a +5-foot status bonus to your Speed, which increases to a +10-foot status bonus when under the effects of Overdrive.</li><li><b>Subtle Dampeners (Subterfuge Suit Only)</b> You've designed your armor to help you blend in and dampen noise slightly. When you send your armor into overdrive, the dampeners increase their effect, improving your <a href=\"https://2e.aonprd.com/Skills.aspx?ID=15\">Stealth</a>. When under the effects of Overdrive, you gain a +1 circumstance bonus to Stealth checks. If you're a master in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=4\">Crafting</a>, this increases to a +2 circumstance bonus.</li><li><b>Antimagic Plating</b> Whether you used some clever adaptation of the magic-negating skymetal known as noqual or created magical protections of your own design, you've strengthened your armor against magic. While wearing the armor, you gain a +1 circumstance bonus to all saving throws against spells and to AC against spells. Against spells that target the armor directly (like <a href=\"https://2e.aonprd.com/Spells.aspx?ID=694\"><i>heat metal</i></a>), you instead gain a +4 circumstance bonus to all saving throws and to AC.</li><li><b>Camouflage Pigmentation (Subterfuge Suit Only)</b> You've modified your armor's exterior to let you blend into your surroundings with ease, as long as you stay still. While wearing your armor, you can <a href=\"https://2e.aonprd.com/Actions.aspx?ID=62\">Hide</a> even without cover or concealment, as the pigmentation shifts to match your surroundings.</li><li><b>Dense Plating</b> You have encased your armor in robust plating. While wearing your armor, you gain resistance to slashing damage equal to half your level.</li><li><b>Enhanced Resistance</b> You've improved upon your initial modification's ability to resist damage. The resistance from your initial armor modification adds your full level, instead of half your level (for instance, phlogistonic regulator's resistance would increase to your level). If you have more than one initial modification that gives resistance, choose which one this applies to.</li><li><b>Heavy Construction (Power Suit Only)</b> You've expanded your innovation into a heavy bulwark, and your groundbreaking design ensures you don't take any of the drawbacks for such heavy defenses. Your innovation becomes heavy armor, and your proficiency in your innovation armor (but no other heavy armor) advances to be equal to your proficiency in medium armor. If your Strength modifier is at least +3, you remove the Speed penalty entirely instead of reducing it to –5 feet. The armor's adjusted statistics are: AC Bonus +5; Dex Cap +1; Check Penalty –2; Speed Penalty –10 feet; Strength +3; Bulk 3; Group plate; Armor Traits <a href=\"https://2e.aonprd.com/Traits.aspx?ID=549\">bulwark</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=474\">entrench melee and ranged</a></li><li><b>Hyper Boosters</b> You've improved your speed boosters' power through a breakthrough that significantly increases the energy flow without risking exploding. You gain a +10-foot status bonus to your Speed, which increases to a +20-foot status bonus when you're in Overdrive. If you're legendary in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=4\">Crafting</a>, it instead increases to a +30-foot status bonus when you're in Overdrive. You must have the speed boosters modification to select this modification.</li><li><b>Layered Mesh</b> You've woven an incredibly powerful network of interlocking mesh around your armor, which catches piercing attacks and diffuses them. While wearing your armor, you gain resistance to piercing damage equal to half your level.</li><li><b>Tensile Absorption</b> You've enhanced the tensile capabilities of your armor, enabling it to bend with bludgeoning attacks. While wearing your armor, you gain resistance to bludgeoning damage equal to half your level.</li><li><b>Automated Impediments</b> Your armor uses electromagnetic fields, subharmonic distortions, or other techniques to make it difficult for those close to you to move unless you allow it. While wearing your armor, all spaces adjacent to you are difficult terrain for your enemies.</li><li><b>Energy Barrier</b> Your armor's defenses ablate any kind of energy coming your way. While wearing your armor, you gain resistance to all energy damage (<a href=\"https://2e.aonprd.com/Traits.aspx?ID=524\">acid</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=555\">cold</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=586\">electricity</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=604\">fire</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=610\">force</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=697\">sonic</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=509\">vitality</a>, and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=510\">void</a> damage) equal to 2 + half your level. You must have the harmonic oscillator, metallic reactance, or phlogistonic regulator modification to select this modification.</li><li><b>Incredible Resistance</b> You've improved upon your breakthrough modification's ability to resist damage. Choose one of the following breakthrough modifications your innovation has: dense plating, layered mesh, or tensile absorption. Increase the resistance you gain from that modification to be equal to your level, instead of half your level.</li><li><b>Multisensory Mask (Subterfuge Suit Only)</b> You've built a multisensory mask over your armor that protects you by distorting your figure from all senses, leaving behind only a hazy image, muffled sounds, and so forth. While wearing the armor, you gain <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=4\">concealment</a> against all creatures, even if they are using a nonvisual <a href=\"https://2e.aonprd.com/Rules.aspx?ID=411\">precise sense</a>, such as a bat's echolocation. As normal for effects that leave your location obvious, you can't use this concealment to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=62\">Hide</a> or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=63\">Sneak</a>. If you use a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=300\">hostile action</a>, the concealment ends until you restore the mask as a single action, which has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=104\">manipulate</a> trait.</li><li><b>Perfect Fortification (Power Suit Only)</b> You've outfitted your armor with such heavy fortifications that deadly attacks often lose their edge. Each time you're critically hit while wearing the armor, attempt a DC 13 flat check. On a success, it becomes a normal hit. This isn't cumulative with <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=285\"><i>fortification</i></a> runes or other abilities that reduce critical hits with a flat check. Additionally, you gain resistance 2 + half your level against precision damage.</li><li><b>Physical Protections</b> Your armor has so many adjustments and precautions that it can guard against all physical damage. While wearing your armor, you gain resistance to all physical damage (bludgeoning, piercing, and slashing damage, as well as persistent bleed damage) equal to half your level. You must have the dense plating, layered mesh, or tensile absorption breakthrough modification to select this modification.</li><li><b>Rune Capacity</b> Whether you've done some dabbling in <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=276\">orichalcum</a> alloys or found another engineering solution, you've built your innovation in such a way that it can hold an additional property rune. Your innovation can have one more property rune than a normal item of its kind (to a maximum of four property runes with a +3 potency armor).</li></ul>",
-  "url": "https://2e.aonprd.com/Innovations.aspx?ID=1",
-  "source": "Guns & Gears (Remastered)",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Броня",
+  "html": "Ваша инновация - передовой комплект средней брони с множеством прикреплённых штуковин и устройств. Выберите для своей инновационной брони один из наборов характеристик в Таблице: Параметры инновационной брони (или выберите другой набор параметров инновационной брони, к которому у вас есть доступ).\n<h5 class=\"h5-header\">Таблица: Параметры инновационной брони</h5>\n<table class=\"inner\">\n<tbody>\n<tr>\n<td><b>Средняя броня</b></td><td><b>Бонус КБ</b></td><td><b>Макс. Лвк</b></td><td><b>Штраф к навыкам</b></td><td><b>Штраф к скорости</b></td><td><b>Сила</b></td><td><b>Вес</b></td><td><b>Группа</b></td><td><b>Дескрипторы брони</b></td></tr>\n<tr>\n<td>Силовой комплект</td><td>+5</td><td>+1</td><td>-2</td><td>-5 футов</td><td>+3</td><td>2</td><td>Композитная</td><td>—</td></tr>\n<tr>\n<td>Диверсионный комплект</td><td>+2</td><td>+4</td><td>-1</td><td>—</td><td>0</td><td>1</td><td>Композитная</td><td>—</td></tr>\n</tbody>\n</table>\nВаша инновационная броня может иметь фундаментальные и атрибутивные руны, добавленные к ней так же, как и к обычной броне. Из-за уникальных особенностей вашей инновации ваша инновационная броня ни для кого не изучена кроме вас, даже если обычно они владеют умением ношения средней брони на изученном уровне или выше.<br>\n Выберите 1 начальную модификацию брони, применяемую к вашей инновации, либо из перечисленных ниже, либо из других начальных модификаций брони, к которым у вас есть доступ.\n<ul>\n<li>\n<b>Гармонический осциллятор:</b> вы спроектировали свою броню так, чтобы она неслышно гудела на нужной частоте, создавая помехи против силовых и звуковых волн. Вы получаете устойчивость к урону <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/610\" href=\"https://pf2.ru/traits/force\">силой</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/697\" href=\"https://pf2.ru/traits/sonic\">звуком</a>, равную 3 + половина вашего уровня. Под действием Перегрузки устойчивость увеличивается на 2.</li>\n<li>\n<b>Реактивность металла:</b> металлы в вашей броне тщательно сплавлены для заземления электричества и защиты от кислотных химических реакций. Вы получаете устойчивость к урону <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/524\" href=\"https://pf2.ru/traits/acid\">кислотой</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/586\" href=\"https://pf2.ru/traits/electricity\">электричеством</a>, равную 3 + половина вашего уровня. Под действием Перегрузки устойчивость увеличивается на 2.</li>\n<li>\n<b>Мышечный экзоскелет (Только силовой комплект):</b> ваша броня поддерживает ваши мышцы с помощью тщательно изготовленного экзоскелета. Когда вы Перегружаете броню, экзоскелет дополняет ваши атлетические способности. Под действием Перегрузки вы получаете ситуативный бонус +1 к проверкам Атлетики; если вы мастер Ремесла, то этот бонус увеличивается до +2.</li>\n<li>\n<b>Потусторонняя защита:</b> то, что вы предпочитаете науку, ещё не значит, что вы не можете создать свою броню из тщательно подобранных материалов и штуковин, предназначенных для защиты от потусторонних атак. Вы получаете устойчивость к урону <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/510\" href=\"https://pf2.ru/traits/void\">пустотой</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/509\" href=\"https://pf2.ru/traits/vitality\">жизнью</a>, если у вас есть пустотное исцеление (например, если вы дампир), равную 3 + половина вашего уровня. Вы получаете такую же устойчивость к урону <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/737\" href=\"https://pf2.ru/traits/spirit\">духом</a>. Если вы имеете дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/519\" href=\"https://pf2.ru/traits/sanctified\">освящённый</a> (например, будучи также поборником или жрецом, посвящённым божеству, которое допускает или принуждает к освящению) эта устойчивость применяется и к <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/521\" href=\"https://pf2.ru/traits/unholy\">нечестивому</a> урону (как если бы вы были освящённым святым) или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/517\" href=\"https://pf2.ru/traits/holy\">священному</a> (как если бы вы были нечестивым святым), вне зависимости от других дескрипторов, которыми обладает урон.</li>\n<li>\n<b>Флогистоновый регулятор:</b> слой изоляции в броне защищает вас от резких перепадов температуры. Вы получаете устойчивость к урону <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/555\" href=\"https://pf2.ru/traits/cold\">холодом</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/604\" href=\"https://pf2.ru/traits/fire\">огнём</a> равную половине вашего уровня. Под действием Перегрузки устойчивость увеличивается на 2.</li>\n<li>\n<b>Увеличители скорости:</b> В вашей броне есть ускорители, увеличивающие вашу скорость. Вы получаете бонус состояния +5 футов к своей скорости. Под действием Перегрузки бонеус к скорости увеличивается до +10 футов.</li>\n<li>\n<b>Демпферы неуловимости (Только диверсионный комплект):</b> вы разработали свою броню, чтобы помогать вам сливаться с окружением и немного приглушать шум. При перегрузке демпферы усиливают свой эффект, улучшая вашу Скрытность. Под действием Перегрузки вы получаете ситуативный бонус +1 к проверкам Скрытности. Если вы мастер Ремесла, то этот бонус увеличивается до +2.</li>\n</ul>\n<h2 class=\"h2-header\">Прорывная инновация<span class=\"item-type\">7 уровень</span>\n</h2>\n<ul>\n<li>\n<b>Антимагические пластины:</b> использовали ли вы какую-то хитроумную адаптацию небесного металла отталкивающего магию, известного как ноквал, или создали магическую защиту собственной разработки, вы укрепили свои доспехи против магии. Пока вы носите эту броню, вы получаете ситуативный бонус +1 ко всем испытаниям против заклинаний и КБ против заклинаний. Против заклинаний, направленных непосредственно на броню, вы вместо этого получаете ситуативный бонус +4 ко всем испытаниям и КБ.</li>\n<li>\n<b>Камуфляжная пигментация (Только диверсионный комплект):</b> вы модифицировали внешний вид своей брони, чтобы легко сливаться с окружающей средой, пока вы остаётесь неподвижны. При ношении вашей брони, вы можете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2404\" href=\"https://pf2.ru/actions/hide\">Спрятаться</a> даже без укрытия или не будучи плохо видимым, так как расцветка меняется в соответствии с вашей окружающей обстановкой.</li>\n<li>\n<b>Плотные пластины:</b> вы заключили свою броню в прочную оболочку. Нося свои доспехи, вы получаете устойчивость к режущему урону, равную половине вашего уровня.</li>\n<li>\n<b>Усиленная устойчивость:</b> вы улучшили возможности своей начальной модификации к устойчивости к урону. Устойчивость от вашей начальной модификации брони добавляет ваш полный уровень, а не половину уровня (например, устойчивость флогистонового регулятора увеличится до вашего уровня). Если у вас более одной начальной модификации дающей устойчивость, выберите одну к которой будет применён этот эффект.</li>\n<li>\n<b>Тяжёлая конструкция (Только силовой комплект):</b> вы расширили свою инновацию до тяжёлой защиты, и ваша новаторская разработка гарантирует, что вы не получите ни одного из недостатков такой тяжёлой защиты. Ваша инновация становится тяжёлой бронёй, а ваше умение ношения инновационной брони (но не другой тяжёлой брони) становится равным вашему умению средней брони. Если ваш модификатор Силы хотя бы +3, вы полностью убираете штраф скорости, а не снижаете его на 5 футов. Скорректированные параметры доспеха становятся: <b>Бонус КБ:</b> +5. <b>Макс.Лвк</b> +1. <b>Штраф к навыкам:</b> -2. <b>Штраф к скорости:</b> -10 футов. <b>Сила</b> +3. <b>Вес:</b> 3. <b>Группа:</b> <a class=\"item-link quicklink item-link--armorgroup\" data-key=\"armorgroup/4\" href=\"https://pf2.ru/armorgroups/plate\">латная</a>, <b>Дескрипторы</b> брони <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/474\" href=\"https://pf2.ru/traits/entrench\">укрепление</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/549\" href=\"https://pf2.ru/traits/bulwark\">закрытая</a>.</li>\n<li>\n<b>Гипер-ускорители:</b> вы улучшили мощь своих увеличителей скорости благодаря открытию, который значительно увеличивает поток энергии без риска взрыва. Вы получаете бонус состояния +10 футов к скорости, который при Перегрузке увеличивается до +20 футов. Если у вас легендарное Ремесло, то во время Перегрузки бонус состояния увеличивается до +30 футов. Для выбора этой модификации вы должны иметь модификацию увеличители скорости.</li>\n<li>\n<b>Слоистые ячейки:</b> вы сплели вокруг своей брони невероятно мощную сеть из сцепленных между собой ячеек, которая улавливает колющие атаки и рассеивает их. При ношении вашей брони, вы получаете устойчивость к колющему урону, равную половине вашего уровня.</li>\n<li>\n<b>Растяжимое поглощение:</b> вы усилили растяжимость своей брони. При ношении вашей брони, вы получаете устойчивость к дробящему урону, равную половине вашего уровня.</li>\n</ul>\n<h2 class=\"h2-header\">Революционные модификации<span class=\"item-type\">15 уровень</span>\n</h2>\n<ul>\n<li>\n<b>Автоматические преграды:</b> ваша броня использует электромагнитные поля, субгармонические искажения или другие техники, чтобы затруднить движение тех, кто находится рядом с вами, если только вы не позволите это. При ношении вашей брони, всё пространство рядом с вами становятся для ваших врагов пересечённой местностью.</li>\n<li>\n<b>Энергетический барьер:</b> защитные свойства брони поглощают любой вид энергии, попадающей в вас. При ношении вашей брони, вы получаете устойчивость ко всему энергетическому урону (урон <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/524\" href=\"https://pf2.ru/traits/acid\">кислотой</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/555\" href=\"https://pf2.ru/traits/cold\">холодом</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/586\" href=\"https://pf2.ru/traits/electricity\">электричеством</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/604\" href=\"https://pf2.ru/traits/fire\">огнём</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/610\" href=\"https://pf2.ru/traits/force\">силой</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/697\" href=\"https://pf2.ru/traits/sonic\">звуком</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/510\" href=\"https://pf2.ru/traits/void\">пустотой</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/509\" href=\"https://pf2.ru/traits/vitality\">жизнью</a>) равную 2 + половина вашего уровня. Чтобы выбрать эту модификацию, вы должны обладать модификацией гармонический осциллятор, реактивность металла или флогистоновый регулятор.</li>\n<li>\n<b>Невероятное устойчивость:</b> вы улучшили способность вашей прорывной модификации противостоять урону. Выберите одну из следующих имеющихся прорывных модификаций, которыми обладает ваша инновация: плотные пластины, слоистые ячейки или растяжимое поглощение. Повысьте устойчивость, которую вы получаете от этой модификации, чтобы она равнялась вашему уровню, а не половине вашего уровня.</li>\n<li>\n<b>Мультисенсорная маска  (Только диверсионный комплект):</b> вы создали мультисенсорную маску поверх брони, которая защищает вас, искажая ваше присутствие от всех чувств восприятия, оставляя лишь смутный образ, приглушённые звуки и так далее. При ношении вашей брони, вы получаете <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/62\" href=\"https://pf2.ru/conditions/concealed\">плохую видимость</a> от всех существ, даже если они используют точные способа восприятия отличные от зрения, например эхолокацию летучей мыши. Как обычно для эффектов, которые оставляют ваше местоположение очевидным, вы не можете использовать эту плохую видимость, чтобы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2404\" href=\"https://pf2.ru/actions/hide\">Спрятаться</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2405\" href=\"https://pf2.ru/actions/sneak\">Красться</a>. Если вы используете враждебное действие, плохая видимость заканчивается, пока вы не восстановите маску одиночным действием с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/645\" href=\"https://pf2.ru/traits/manipulate\">манипуляция</a>.</li>\n<li>\n<b>Идеальное укрепление (только силовой комплект):</b> вы оснастили свою броню такими мощными укреплениями, что смертоносные атаки часто теряют своё преимущество. При ношении вашей брони, каждый раз, когда по вам наносят критическое попадание, совершите чистую проверку СЛ 13. При успехе оно становится обычным попаданием. Этои эффект не суммируется с эффектом [[equipment/285|защитной] руны или другими способностями, которые каким-либо образом изменяют критические попадания с чистой проверкой. В добавок вы получаете устойчивость к урону за точность, равную 2 + половина вашего уровня.</li><li> <b>Физические защиты:</b> ваша броня имеют столько настроек и мер предосторожности, что может защитить от любого физического урона. При ношении вашей брони вы получаете устойчивость ко всему физическому урону (дробящий, колющий, и режущий урон, а также продолжительный урон от кровотечения) равную половине вашего уровня. Чтобы выбрать эту модификацию, вы должны иметь прорывную модификацию плотные пластины, слоистые ячейки или растяжимое поглощение.</li><li> <b>Рунная вместимость:</b> независимо от того, занимались ли вы сплавами <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2919\" href=\"https://pf2.ru/equipment/orichalcum\">орихалка</a> или нашли другое инженерное решение, вы создали свою инновацию таким образом, что она может содержать дополнительную атрибутивную руну. Ваша инновация может иметь на 1 атрибутивную руну больше, чем обычный предмет своего вида (до максимума в четыре атрибутивные руны с +3 усиленным доспехом).</li>\n</ul>",
+  "url": "https://pf2.ruhttps://pf2.ru/inventorinnovations/armor",
+  "source": "Guns & Gears (Remastered)"
  },
  "innovation-construct": {
-  "name": "Construct",
-  "html": "<p>Your innovation is a mechanical creature, such as a clockwork construct made of cogs and gears. It's a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=1600\">prototype construct companion</a>, and you can adjust most of its base statistics by taking feats at higher levels, such as <a href=\"https://2e.aonprd.com/Feats.aspx?ID=3055\">Advanced Companion</a>. If you use the <a href=\"https://2e.aonprd.com/Actions.aspx?ID=901\">Overdrive</a> action, your construct gains the same Overdrive benefits you do, and it also takes the same amount of fire damage on a critical failure.</p><p>The full rules for Construct Compainions can be found <a href=\"https://2e.aonprd.com/Rules.aspx?ID=1602\">here</a></p><p>You know how to spend additional time directing, controlling, or programming your construct innovation for a more complex plan of action. You can spend 2 actions to Command instead of 1 when commanding your construct companion; your construct companion can then use an additional action (normally 3 actions, rather than 2).</p><p>Choose one initial construct modification to apply to your innovation, either from the following or from other initial construct modifications to which you have access. These modifications alter the construct's abilities or form.</p><ul><li><b>Accelerated Mobility</b> Actuated legs, efficient gears in the wheels or treads, or add-on boosters make your construct faster. Your innovation's Speed increases to 40 feet.</li><li><b>Amphibious Construction</b> Increased buoyancy, rudders, and a means of propulsion like a fluked tail or powerful propeller make your construct able to travel in water. Your innovation gains a swim Speed of 25 feet.</li><li><b>Increased Size</b> You built your construct innovation bigger than most. Your construct is Large. If you have this modification and your construct innovation becomes an advanced construct companion or otherwise gains the ability to become Large, you can immediately change increased size to a different initial construct modification.</li><li><b>Manual Dexterity</b> Your construct innovation has articulated hands or similar appendages with significant manual dexterity. It can perform manipulate actions with up to two of its limbs. As normal for a companion, it still can't wield weapons or held items that don't have the companion trait, and it can't activate items.</li><li><b>Projectile Launcher</b> Your construct has a mounted dart launcher, embedded cannon, or similar armament. Your innovation gains a ranged <a href=\"https://2e.aonprd.com/Traits.aspx?ID=199\">unarmed</a> attack that deals 1d4 bludgeoning or piercing damage (you choose when you pick this modification). The attack has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=191\">propulsive</a> trait and a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=248\">range increment</a> of 30 feet.</li><li><b>Sensory Array</b> Additional sensory devices give your innovation <a href=\"https://2e.aonprd.com/Rules.aspx?ID=416\">low-light vision</a> and <a href=\"https://2e.aonprd.com/Rules.aspx?ID=415\">darkvision</a>, as well as <a href=\"https://2e.aonprd.com/Rules.aspx?ID=412\">imprecise</a> <a href=\"https://2e.aonprd.com/MonsterAbilities.aspx?ID=40\">tremorsense</a> out to a range of 30 feet.</li><li><b>Wonder Gears</b> You map specialized skills into your construct's crude intelligence. Your innovation becomes trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=7\">Intimidation</a>, <a href=\"https://2e.aonprd.com/Skills.aspx?ID=15\">Stealth</a>, and <a href=\"https://2e.aonprd.com/Skills.aspx?ID=16\">Survival</a>.</li><li><b>Advanced Weaponry</b> You've powered up your construct's weaponry. Choose one of your construct's <a href=\"https://2e.aonprd.com/Traits.aspx?ID=199\">unarmed</a> attacks to gain your choice of one initial <a href=\"https://2e.aonprd.com/Innovations.aspx?ID=3\">weapon modification</a>, chosen any initial weapon modifications to which you have access. The unarmed attack must meet any requirements for the chosen traits (such as being a melee attack for entangling form), and since it's an unarmed attack, it can never meet certain requirements, such as being a simple weapon for complex simplicity.</li><li><b>Antimagic Construction</b> Whether you used some clever adaptation of the magic-negating skymetal known as noqual or created magical protections entirely of your own devising, you've made your innovation highly resilient to spells. Your construct innovation gains a +2 circumstance bonus to all saving throws and AC against spells.</li><li><b>Climbing Limbs</b> With appendages that can claw or create suction, your construct becomes a capable climber. Your innovation gains a climb Speed equal to half its land Speed.</li><li><b>Durable Construction</b> Your innovation is solidly built; it can take significant punishment before being destroyed. Increase its maximum HP by your level.</li><li><b>Marvelous Gears</b> Your innovation gains expert proficiency in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=7\">Intimidation</a>, <a href=\"https://2e.aonprd.com/Skills.aspx?ID=15\">Stealth</a>, and <a href=\"https://2e.aonprd.com/Skills.aspx?ID=16\">Survival</a>. For any of these skills in which it was already an expert (because of being an advanced construct companion, for example), it gains master proficiency instead. If you have the revolutionary innovation class feature, these proficiencies improve to master, or legendary if your construct innovation was already an expert. You must have the wonder gears modification to select this modification.</li><li><b>Turret Configuration</b> Your innovation can transform from a mobile construct to a stationary turret. Your construct companion can transform as a single action, which has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=104\">manipulate</a> trait, turning into a turret in its space (or transforming back from a turret into its normal configuration). While it's a turret, your innovation is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=24\">immobilized</a>, but the damage die from its projectile launcher increases to 1d6 and the range increment increases to 60 feet. You must have the projectile launcher modification to select this modification.</li><li><b>Flight Chassis</b> You fit your construct with a means of flight, such as adding rotors or rebuilding it with wings and a lightweight construction. Your innovation gains a fly Speed of 25 feet.</li><li><b>Miracle Gears</b> As you perfect your innovation's cortex, it becomes much more intelligent. Its Intelligence modifier increases by 2, and it learns a language of your choice from among the languages you know. Your construct gains the ability to use actions that require greater Intelligence, like <a href=\"https://2e.aonprd.com/Actions.aspx?ID=52\">Coerce</a> and <a href=\"https://2e.aonprd.com/Actions.aspx?ID=22\">Decipher Writing</a>. Finally, your construct becomes legendary in two Intelligence- or Charisma-based skills of your choice. You must have the marvelous gears modification to select this modification.</li><li><b>Resistant Coating</b> Your innovation is hard to damage by any means. It gains resistance 5 to all damage (except <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=374\">adamantine</a>).</li><li><b>Runic Keystone</b> You've incorporated a device similar to a <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=247\"><i>runestone</i></a> into your innovation, allowing it to hold a property rune, even though it isn't a weapon or suit of armor. An armor property rune affects your innovation itself if it would affect the wearer of the armor. A weapon property rune grants whatever properties it would normally grant to a weapon to your innovation's unarmed attacks, following all the requirements as normal (for instance, a <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=308\"><i>vorpal</i></a> rune would only apply to slashing melee unarmed attacks); if the rune affects only ranged attacks, it has no effect unless your innovation has a built-in ranged attack (from the projectile launcher initial modification, for example). If the rune would affect the physical shape or appearance of the weapon or armor itself, like <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=286\"><i>glamered</i></a>, the rune has no effect when etched into your construct.</li><li><b>Wall Configuration</b> Your innovation can transform from a mobile construct to a stationary battlefield emplacement. It can unfold as a 2-action activity that has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=104\">manipulate</a> trait, changing from its usual form into a thin, straight wall of metal and gears up to 10 feet tall and 30 feet long. The wall must extend through your innovation's original space. While your construct is a wall, it can't take any actions except to use the same activity to transform back, and it can't defend itself easily, making it <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=16\">flat-footed</a> and giving it an additional –2 status penalty to its AC. The wall blocks line of sight and effect unless your innovation has half its maximum HP or fewer, at which point holes in the wall allow creatures to see through and attack with cover, and Tiny creatures to slip through.</li></ul>",
-  "url": "https://2e.aonprd.com/Innovations.aspx?ID=2",
-  "source": "Guns & Gears (Remastered)",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Конструкция",
+  "html": "Ваша инновация — механическое существо, например, заводная конструкция из механизмов и шестерёнок. Это прототип конструкции-спутника, и вы можете изменять большинство её исходных параметров, взяв черты на дальнейших уровнях, например, <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/3055\" href=\"https://pf2.ru/feats/advanced construct companion\">Продвинутая конструкция-спутник</a>. Если вы используете действие <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/901\" href=\"https://pf2.ru/actions/overdrive\">Перегрузка</a>, то ваша конструкция получает те же преимущества Перегрузки, что и вы, а при критическом провале получает такое же количество урона огнём.<br>\n Вы знаете как потратить дополнительное время на то, чтобы направлять, контролировать или программировать свой инновационный конструкт для более сложного плана действий. Вы можете потратить 2 действия на Команду вместо 1, при отдаче команд своей конструкции-спутнику; тогда ваша конструкция-спутник может использовать ещё одно дополнительное действие (т.е. чаще всего 3 действия, а не 2).<br>\n Выберите 1 начальную модификацию конструкта, применяемую к вашей инновации, либо из перечисленных ниже, либо из других начальных модификаций конструкта, к которым у вас есть доступ. Эти модификации изменяют навыки или форму конструкта.\n<ul>\n<li>\n<b>Ускоренная мобильность:</b> двигающиеся ноги, эффективные шестерёнки в колёсах или гусеницах либо дополнительные ускорители делают вашего конструкта быстрее. Скорость вашей инновации увеличивается до 40 футов.</li>\n<li>\n<b>Земноводная конструкция:</b> увеличенная плавучесть, рули и средства приведения в движение, такие как крыльчатый хвост или мощный пропеллер, позволяют вашему конструкту передвигаться в воде. Ваша инновация получает скорость плавания 25 футов.</li>\n<li>\n<b>Увеличенный размер:</b> вы создали свою инновационную конструкцию намного больше, чем другие. Ваш конструкт крупный. Если у вас есть эта модификация и ваша инновационная конструкция становится продвинутой конструкцией-спутником или иным образом получает способность делающую её крупной, вы можете немедленно заменить увеличенный размер другой начальной модификацией конструкта.</li>\n<li>\n<b>Ловкость рук:</b> ваша инновационная конструкция имеет шарнирные руки или подобные устройства со значительной подвижностью. Она может выполнять действия манипуляции при помощи своих двух конечностей. Как и в правилах для питомца, она не может использовать оружие или держать предметы, не имеющие дескриптора <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/558\" href=\"https://pf2.ru/traits/companion\">питомец</a>, а также не может активировать предметы.</li>\n<li>\n<b>Пусковая установка:</b> В вашей конструкции установлен метатель дротиков, встроенная пушка или иное подобное вооружение. Ваша инновация получает дистанционную <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">безоружную</a> атаку, которая наносит 1d4 дробящего или колющего урона (на ваш выбор при получении модификации). Эта атака имеет дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/677\" href=\"https://pf2.ru/traits/propulsive\">убойное</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/248\" href=\"https://pf2.ru/traits/range\">шаг дистанции</a> 30 футов.</li>\n<li>\n<b>Набор сенсоров:</b> дополнительные сенсорные устройства даруют вашей инновации сумеречное и ночное зрение, а также вспомогательное чувство <a class=\"item-link quicklink link--popup item-link--monsterability\" data-key=\"monsterability/82\" href=\"https://pf2.ru/monsterabilities/tremorsense\">виброчувствительность</a> с дистанцией 30 футов.</li>\n<li>\n<b>Изумительные шестерёнки:</b> вы закладываете специализированные навыки в ограниченный интеллект вашей конструкции. Ваша инновация изучает Запугивание, Скрытность и Выживание.</li>\n</ul>\n<h2 class=\"h2-header\">Прорывные модификации<span class=\"item-type\">7 уровень</span>\n</h2>\n<ul>\n<li>\n<b>Продвинутое вооружение:</b> вы усилили вооружение своей конструкции. Выберите одну из <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">безоружных</a> атак конструкции. Эта атака получает одну из начальных <a class=\"item-link quicklink item-link--inventorinnovation\" data-key=\"inventorinnovation/3\" href=\"https://pf2.ru/inventorinnovations/weapon\">инноваций оружия</a> на ваш выбор, или ту, к которой у вас есть доступ. Безоружная атака должна соответствовать требованиям для выбираемого дескриптора (например, быть атакой ближнего боя для Опутывающей формы) и так как это безоружная атака, она никогда не может соответствовать определённым требованиям, как, например, быть простым оружием для инновации сложная простота.</li>\n<li>\n<b>Антимагическая конструкция:</b> использовали ли вы какую-то хитроумную адаптацию небесного металла, отталкивающего магию, известного как ноквал, или создали магическую защиту собственной разработки, вы укрепили свою конструкцию-спутника против магии. Ваша инновационная конструкция получает ситуативный бонус +2 ко всем испытаниям и СЛ против заклинаний.</li>\n<li>\n<b>Лазающие конечности:</b> С конечностями, которые могут зацепляться или присасываться, ваша конструкция становится способным скалолазом. Ваша инновация получает скорость лазания, равную половине своей наземной скорости.</li>\n<li>\n<b>Прочная конструкция:</b> ваша инновация сконструирована очень прочной; она должна получить серьёзный урон, прежде чем будет уничтожена. Увеличьте её максимальные ПЗ количество, равное вашему уровню.</li>\n<li>\n<b>Чудесные шестерёнки:</b> ваша инновация повышает свой уровень умения до экспертного в Запугивании, Скрытности и Выживании. Для любых из этих навыков, в которых она уже эксперт (например, из-за становления продвинутой конструкцией-спутником), её умение в этих навыках становится мастерским. Если у вас есть особенность класса Революционная инновация, эти уровни умения улучшаются до мастерских или легендарных, при условии, что ваш инновационный конструкт уже был экспертом. Для выбора этой модификации у вас должна быть модификация изумительные шестерёнки.</li>\n<li>\n<b>Конфигурация турели:</b> ваша инновация может трансформироваться из мобильной конструкции в стационарную турель. Ваша конструкция-спутник может трансформироваться одним действием с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/645\" href=\"https://pf2.ru/traits/manipulate\">манипуляция</a> в турель в своём пространстве (или трансформироваться из турели обратно в обычную конфигурацию). Пока та является турелью, то она <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/81\" href=\"https://pf2.ru/conditions/immobilized\">неподвижна</a>, но кость урона её Пусковой установки увеличивается до 1d6, а шаг дистанции увеличивается до 60 футов. Для выбора этой модификации у вас должна быть модификация пусковая установка.</li>\n</ul>\n<h2 class=\"h2-header\">Революционные модификации<span class=\"item-type\">15 уровень</span>\n</h2>\n<ul>\n<li>\n<b>Лётное шасси:</b> вы оснащаете свою конструкцию средствами для полёта, например, добавляете роторы или перестраиваете её с помощью крыльев и облегчённой конструкции. Ваша инновация получает скорость полёта 25 футов.</li>\n<li>\n<b>Удивительные шестерёнки:</b> По мере того как вы совершенствуете кортекс вашей инновации, она становится гораздо более разумной. Её модификатор Интеллекта увеличивается на 2, и она изучает один язык на ваш выбор из числа известных вам. Ваша конструкция получает возможность использовать действия, требующие высшего Интеллекта, например, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2394\" href=\"https://pf2.ru/actions/coerce\">Угроза</a> и <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2363\" href=\"https://pf2.ru/actions/decipher writing\">Расшифровка</a>. Наконец, ваша конструкция повышает свой уровень умения до легендарного в 2 навыках на основе Интеллекта или Харизмы на ваш выбор. Чтобы выбрать эту модификацию, у вас должна быть модификация чудесные шестерёнки.</li>\n<li>\n<b>Защитное покрытие:</b> вашу инновацию трудно повредить любыми средствами. Она получает устойчивость 5 ко всему урону (кроме <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2855\" href=\"https://pf2.ru/equipment/adamantine weapon\">адамантина</a>).</li>\n<li>\n<b>Руническая основа:</b> вы встроили в свою инновацию устройство, похожее на <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/3003\" href=\"https://pf2.ru/equipment/runestone\">рунный камень</a>, что позволяет ей содержать атрибутивную руну, даже не будучи оружием или доспехом. Атрибутивная руна доспехов влияет на саму инновацию, как если бы она влияла на носителя доспехов. Атрибутивная руна оружия даёт безоружным атакам вашей инновации те свойства, которые она обычно даёт оружию, соблюдая все нормальные требования (например, <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2853\" href=\"https://pf2.ru/equipment/vorpal\">стрижающая</a> руна применяется только к режущим безоружным атакам ближнего боя); если руна влияет только на дистанционные атаки, она не имеет эффекта, если только ваша инновация не оснащена встроенной дистанционной атакой (например, от начальной модификации пусковая установка). Если руна влияет на физическую форму или внешний вид оружия или доспехов, как, например, <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2791\" href=\"https://pf2.ru/equipment/raiment\">обманчивая</a>, то эта руна не даёт эффекта, если она начертана на вашей конструкции.</li>\n<li>\n<b>Конфигурации стены:</b> ваша инновация может трансформироваться из мобильной конструкции в стационарное боевое сооружение. В качестве занятия на 2 действия, имеющего дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/645\" href=\"https://pf2.ru/traits/manipulate\">манипуляция</a>, она может превратиться из своей обычной формы в тонкую прямую стену из металла и шестерёнок высотой вплоть до 10 футов и длиной 30 футов. Стена должна проходить через начальное пространство вашей инновации. Пока ваша конструкция является стеной, она не может совершать никаких действий, кроме как использовать то же самое занятие, чтобы трансформироваться обратно, и не может защищать себя, становясь <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнутой врасплох</a> и получая дополнительный штраф состояния -2 к КБ. Стена блокирует линию видимости и линию досягаемости, пока у вашей инновации не останется половина её максимальных ПЗ или меньше, с этого момента дыры в стене позволяют существам видеть сквозь неё и атаковать из укрытия, а маленьким существам - пробираться сквозь неё.</li>\n</ul>",
+  "url": "https://pf2.ruhttps://pf2.ru/inventorinnovations/construct",
+  "source": "Guns & Gears (Remastered)"
  },
  "innovation-light-mortar": {
-  "name": "Light Mortar",
-  "html": "<p><i>Nethys Note: This innovation is a part of the <a href=\"https://2e.aonprd.com/Archetypes.aspx?ID=329\">Munitions Master</a> archetype.</i></p><p>Your innovation is a mounted siege weapon called a <a href=\"https://2e.aonprd.com/SiegeWeapons.aspx?ID=36\">light mortar </a> that weighs 2 Bulk. Whether it propels its payload via an elaborate mechanism or explosive reagents, it's capable of dealing immense damage. Your light mortar requires an <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2297\">Interact</a> action to deploy it before you can Aim, Load, or Launch it, and it includes its own wheeled platform that it is mounted on as part of the deployment. It can be packed back up for easy transport as a 2-action activity with the manipulate trait and either worn as a backpack or carried in one hand while packed. Because of the light mortar's smaller size, the Move Siege Engine activity takes only 1 action when it is deployed.</p><p>Your light mortar begins as a 1st-level siege weapon with the statistics shown below. It deals an additional die of damage at 5th level and every 4 levels thereafter. When you Launch your light mortar, the Reflex save is equal to your class DC. Its AC is equal to your inventor class DC and it has Hardness 5. It has trained proficiency in Reflex and Fortitude saves, using your Intelligence modifier to calculate these bonuses. It has 10 Hit Points, plus a number of Hit Points equal to 2 plus your Intelligence modifier for each level you have. Its Broken Threshold is equal to half its total Hit Points (rounded down).</p><p>At 5th level, your light mortar's Hardness increases to 10. At 10th level it increases to 15 and its proficiency rank in Reflex and Fortitude saves increases to expert. At 15th level, its Hardness increases to 20, and its proficiency rank in Reflex and Fortitude saves increases to master.</p><p>Your <a href=\"https://2e.aonprd.com/SiegeWeapons.aspx?ID=36\">innovation</a> fires small cannonballs called carry shot. A group of 10 carry shot, which weighs 1 Bulk, can be purchased for 5 sp from most shops that sell ammunition.</p><p>Choose one initial light mortar modification to apply to your innovation, either from the following or from other initial light mortar modifications to which you have access. These modifications alter the abilities or form of your light mortar.</p><ul><li><b>Contained Shrapnel</b> You alter your light mortar’s ammunition to prevent fragments of it from flying outward on impact. Your innovation gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=661\">nonlethal</a> trait. You can choose whether to apply the nonlethal trait on each Launch.</li><li><b>Enhanced Shrapnel</b> You alter your light mortar’s ammunition to change the way it shatters on impact, spraying nearby creatures with a hail of razor-sharp pieces. Your innovation gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=724\">versatile P</a> and versatile S traits. You can choose whether to apply one of these traits on each Launch with your innovation.</li><li><b>Spring-Loaded</b> You’ve designed your innovation with springs to quickly unfold and extend components, optimizing it for quick deployment. You can deploy your light mortar as a free action.</li><li><b>Blanching Chamber</b> You embed tiny metal filings into ammunition in the firing chamber of your light mortar. These filings remain embedded in the fragments of the ammunition after it shatters on impact. Your ammunition counts as <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2916\">cold iron</a> and <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=2920\">silver</a>.</li><li><b>Earthbreaker</b> Each time you Launch, you can choose to alter the ammunition to direct the brunt of the explosion downward, dealing half damage but creating <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2366\">difficult terrain</a> in the blast area.</li><li><b>Narrow Blast</b> You alter your ammunition so that the force of the impact is directed in a narrow band. Each time you Launch you can choose to have the explosion form a 20-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2386\">cone</a> instead of a 10-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2385\">burst</a>. This cone must originate at the point of impact and can be directed either directly away from you or 45 degrees to either side of that.</li><li><b>Enhanced Damage</b> As the <a href=\"https://2e.aonprd.com/Innovations.aspx?ID=3\">revolutionary weapon modification</a> of the same name.</li><li><b>Impossible Alloy</b> As the <a href=\"https://2e.aonprd.com/Innovations.aspx?ID=3\">revolutionary weapon modification</a> of the same name, except that the alloy is embedded in your ammunition on launch.</li><li><b>Precise Blast</b> You have such precise control over your light mortar that you can wrap the blast of impact around your allies without harming them. When you Launch, you can select a number of squares up to your Intelligence modifier to exclude from the blast area.</li></ul>",
-  "url": "https://2e.aonprd.com/Innovations.aspx?ID=4",
-  "source": "Battlecry!",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Лёгкая мортира",
+  "html": "Ваша инновация — это стационарное <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/1622\" href=\"https://pf2.ru/rules/siege weapons?rule=1622\">осадное орудие</a> под названием лёгкая мортира, Весом 2. Выталкивая снаряды с помощью сложного механизма или взрывчатых реагентов, она способна наносить огромный урон. Ваша лёгкая мортира требует действия <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2297\" href=\"https://pf2.ru/actions/interact\">Взаимодействие</a> для развёртывания перед тем, как вы сможете Прицелиться, Зарядить и Запустить её, и включает собственную колёсную платформу, на которой она установлена, как часть развёртывания. Её можно свернуть для удобной транспортировки в качестве занятия на 2 действия с дескриптором <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/645\" href=\"https://pf2.ru/traits/manipulate\">манипуляция</a> и носить как рюкзак или нести в одной руке в сложенном состоянии. Из-за меньшего размера лёгкой мортиры занятие <i>Перемещение осадного орудия</i> требует всего 1 действие, когда она развёрнута.<br>\nВаша лёгкая мортира начинается как осадное орудие 1 уровня с характеристиками, показанными ниже. Она наносит дополнительную кость урона на 5 уровне и каждые 4 уровня после этого. Когда вы Запускаете вашу лёгкую мортиру, испытание Реакции равно вашей СЛ класса. Её КБ равен вашей СЛ класса изобретателя, и она имеет <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2183\" href=\"https://pf2.ru/rules/hardness?rule=2183\">Твёрдость</a> 5. Она имеет изученное владение испытаниями Реакции и Стойкости, используя ваш модификатор Интеллекта для расчёта этих бонусов. Она имеет 10 ПЗ плюс количество ПЗ, равное 2 + ваш модификатор Интеллекта за каждый ваш уровень. Её предел прочности равен половине её общих ПЗ (округлённой вниз).<br>\n На 5 уровне Твёрдость вашей лёгкой мортиры увеличивается до 10. На 10 уровне она увеличивается до 15, а уровень владения испытаниями Реакции и Стойкости повышается до экспертного. На 15 уровне её Твёрдость увеличивается до 20, а уровень владения испытаниями Реакции и Стойкости повышается до мастерского.<br>\nВаша <a class=\"item-link quicklink item-link--siegeweapon\" data-key=\"siegeweapon/36\" href=\"https://pf2.ru/siegeweapons/light mortar\">лёгкая мортира</a> стреляет небольшими пушечными ядрами, называемыми «носимыми снарядами». Набор из 10 носимых снарядов весом 1 можно приобрести за 5 см в большинстве магазинов, продающих боеприпасы. <br>\nВыберите одну начальную модификацию лёгкой мортиры для применения к вашей инновации, либо из следующих, либо из других начальных модификаций лёгкой мортиры, к которым у вас есть доступ. Эти модификации изменяют способности или форму вашей лёгкой мортиры.\n<div class=\"viewbox\">\n<div class=\"viewbox--item-box item-box\" id=\"siegeweapon-36-ru-item-box\">\n    <div class=\"item-header\">\n        <span class=\"item-header-name\" id=\"siegeweapon-36-name-ru\"></span>\n        <span class=\"item-header-level\" id=\"siegeweapon-36-level-ru\"></span>\n    </div>\n    <div id=\"siegeweapon-36-is-not-translated\"></div>\n    <div class=\"item-traits\" id=\"siegeweapon-36-traits-ru\"></div>\n    <div class=\"item-box-in\"  id=\"siegeweapon-36-text-ru\"> loading...</div>\n</div>\n</div>\n<h2 class=\"h2-header\">Прорывная инновация<span class=\"item-type\">7 уровень</span>\n</h2>\n<ul>\n<li>\n<b>Камера химической обработки:</b> вы встраиваете крошечные металлические опилки в боеприпасы в зарядной камере вашей лёгкой мортиры. Эти опилки остаются в обломках боеприпаса после его разрушения при ударе. Ваши боеприпасы считаются <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2916\" href=\"https://pf2.ru/equipment/cold iron\">холодным железом</a> и <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2920\" href=\"https://pf2.ru/equipment/silver\">серебром</a>.</li>\n<li>\n<b>Земледробитель:</b> каждый раз при Запуске вы можете изменить боеприпас, чтобы направить основную силу взрыва вниз, нанося половину урона, но создавая <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2366\" href=\"https://pf2.ru/rules/difficult terrain?rule=2366\">пересечённая местность</a> в области взрыва.</li>\n<li>\n<b>Узконаправленный взрыв:</b> вы изменяете свои боеприпасы так, чтобы сила удара направлялась узкой полосой. Каждый раз при Запуске вы можете выбрать, чтобы взрыв имел форму <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2386\" href=\"https://pf2.ru/rules/cone?rule=2386\">конуса</a> 20 футов вместо <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2385\" href=\"https://pf2.ru/rules/burst?rule=2385\">взрыва</a> 10 футов. Этот конус должен исходить из точки удара и может быть направлен прямо от вас или под углом 45 градусов в любую сторону от этого направления.</li>\n</ul>\n<h2 class=\"h2-header\">Революционная инновация<span class=\"item-type\">15 уровень</span>\n</h2>\n<ul>\n<li>\n<b>Увеличенный урон:</b> как у <a class=\"item-link quicklink item-link--inventorinnovation\" data-key=\"inventorinnovation/3\" href=\"https://pf2.ru/inventorinnovations/weapon\">оружия</a> (одноимённая модификация).</li>\n<li>\n<b>Невозможный сплав:</b> как у <a class=\"item-link quicklink item-link--inventorinnovation\" data-key=\"inventorinnovation/3\" href=\"https://pf2.ru/inventorinnovations/weapon\">оружия</a> за исключением того, что сплав встраивается в боеприпас при Запуске.</li>\n<li>\n<b>Точный взрыв:</b> у вас такой точный контроль над вашей лёгкой мортирой, что вы можете направить взрыв вокруг союзников, не причиняя им вреда. При Запуске вы можете выбрать количество квадратов, равное вашему модификатору Интеллекта, чтобы исключить их из области взрыва.</li>\n</ul>",
+  "url": "https://pf2.ruhttps://pf2.ru/inventorinnovations/light%20mortar",
+  "source": "Battlecry!"
  },
  "innovation-weapon": {
-  "name": "Weapon",
-  "html": "<p>Your innovation is a complex and impossible-looking weapon augmented by numerous mechanisms. It begins with the same statistics as a level 0 common simple or martial weapon of your choice, or another level 0 simple or martial weapon to which you have access. You can instead use the statistics of a level 0 advanced weapon of your choice; you treat this as a martial weapon for the purposes of proficiency but you do not gain an initial weapon modification. An innovation weapon can have <a href=\"https://2e.aonprd.com/Equipment.aspx?Category=23&amp;Subcategory=25\">fundamental</a> and <a href=\"https://2e.aonprd.com/Equipment.aspx?Category=23&amp;Subcategory=27\">property</a> runes added to it in the same way as an ordinary weapon. Because of the unique features of your innovation, everyone except you is untrained in it, even if they would normally be trained (or better) in simple or martial weapons. If you use the <a href=\"https://2e.aonprd.com/Actions.aspx?ID=901\">Overdrive</a> action, you can choose to change the additional damage from Overdrive to fire damage.</p><p>Choose one initial weapon modification to apply to your innovation, either from the following or from other initial weapon modifications to which you have access. These modifications grant additional weapon traits, sometimes with extra abilities. A modification might give your weapon the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=724\">versatile</a> trait with a damage type that the weapon could already deal, either from its base damage type or from an existing versatile trait. In that case, if you select that modification, you can instead choose to give the weapon the versatile trait for a different damage type: bludgeoning, piercing, or slashing.</p><ul><li><b>Blunt Shot (Ranged Only)</b> Your weapon innovation can file the edges off your ammunition and adjust the blunt force of the shot to deliver an attack that can batter as much as pierce, or even knock an opponent right off their feet. Your innovation gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=401\">concussive</a> and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=681\">ranged trip</a> traits.</li><li><b>Complex Simplicity (Simple Weapon Only)</b> Increase your innovation’s weapon damage die by one step (d4 to d6, d6 to d8, d8 to d10, d10 to d12). In addition, it gains two of the following traits of your choice: <a href=\"https://2e.aonprd.com/Traits.aspx?ID=724\">versatile</a> B, versatile P, versatile S, or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=784\">razing</a>.</li><li><b>Dynamic Weighting (One-handed Melee Weapon Only; Can't Have the Agile, Attached, or Free-hand Trait)</b> Your weapon is modified to be heavier and easier to manipulate or retrieve. Your innovation gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=718\">two-hand</a> trait, with a damage die one size higher than the weapon’s normal weapon damage die size (for instance, a longsword would gain the two-hand d10 trait). Your innovation also gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=724\">versatile</a> B trait. If it was a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=711\">thrown</a> weapon, it gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=804\">tethered</a> trait.</li><li><b>Entangling Form (Melee Only)</b> You’ve altered your weapon to including tangling wires or straps, or to have a flexible construction. Your innovation gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=577\">disarm</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=619\">grapple</a>, and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=716\">trip</a> traits.</li><li><b>Hampering Spikes (Melee Only)</b> You've added long, snagging spikes to your weapon, which you can use to impede your foes' movement. Your innovation gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=344\">hampering</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=716\">trip</a>, and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=200\">versatile P</a> traits.</li><li><b>Hefty Composition (Melee Only)</b> Blunt surfaces and sturdy construction make your weapon hefty and mace-like. Your innovation gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=694\">shove</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=784\">razing</a>, and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=724\">versatile</a> B traits.</li><li><b>Modular Head</b> You've constructed a multi-purpose, adjustable striking surface for your weapon, or you've made special ammunition you can swiftly alter. Your innovation gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=271\">modular</a> trait for bludgeoning, piercing, and slashing. When you Interact to use the modular trait, you can also choose to give the weapon the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=188\">nonlethal</a> trait if it doesn't currently have it, or to remove that trait if it's currently nonlethal.</li><li><b>Pacification Tools (Melee Only)</b> Softer materials make your weapon suited to knock out instead of kill, and special protrusions let you catch weapons and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=577\">disarm</a> your foes. Your innovation gains the disarm, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=806\">hampering</a>, and nonlethal traits. You can choose whether to apply the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=661\">nonlethal</a> trait on each attack with your innovation.</li><li><b>Razor Prongs (Melee Only)</b> You can knock down and slash your foes with sharp, curved blades. Your innovation gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=844\">tearing</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=716\">trip</a>, and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=724\">versatile</a> S traits.</li><li><b>Segmented Frame</b> Hinges, clamps, and telescoping parts make your innovation collapsible and adjustable. It gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=271\">modular</a> trait for bludgeoning, piercing, and slashing. You can Interact to collapse the item down to light Bulk or to return it to your normal form. When it's collapsed to light Bulk, it has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=327\">concealable</a> trait, which grants you a +2 circumstance bonus to <a href=\"https://2e.aonprd.com/Skills.aspx?ID=15\">Stealth</a> checks and DCs to hide or conceal the weapon.</li><li><b>Advanced Design</b> Your weapon innovation uses the statistics of a level 0 advanced weapon of your choice. It must be common or you must have access to it. You treat this as a martial weapon for the purposes of proficiency.</li><li><b>Advanced Rangefinder (Ranged Only)</b> A carefully tuned scope or targeting device makes your weapon especially good at hitting weak points. Your innovation gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=544\">backstabber</a> trait and increases its range increment by 20 feet.</li><li><b>Aerodynamic Construction (Melee Only)</b> You carefully engineer the shape of your weapon to maintain its momentum in attacks against successive targets. Your innovation gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=194\">sweep</a> trait and the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=200\">versatile S</a> trait.</li><li><b>Inconspicuous Appearance (Melee Only)</b> Your innovation is built for easy concealment and surprise attacks. It gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=172\">backstabber</a> and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=200\">versatile P</a> traits. If the weapon has light Bulk, it also gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=327\">concealable</a> trait.</li><li><b>Integrated Gauntlet (One-Handed Weapon Only; Can't Have the Two-Hand Trait or the Fatal Aim Trait)</b> Combining your weapon with a <a href=\"https://2e.aonprd.com/Weapons.aspx?ID=4\">gauntlet</a>, you make it so you can quickly switch between attacking with your weapon and tinkering using your hands. Your innovation gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=181\">free-hand</a> trait.</li><li><b>Manifold Alloy</b> You've devised several alloys that contain useful properties of various metals, and you replace a number of parts of your weapon or its ammunition with pieces from these alloys. Your weapon innovation is <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=375\">cold iron</a> and <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=379\">silver</a>. This means you deal more damage to a variety of supernatural creatures, such as demons, devils, and fey.</li><li><b>Rope Shot (Ranged Only)</b> Your weapon can shoot projectiles that split into simple ropes or nets around your foes’ legs to trip your targets, and you can climb using the grappling hooks built into the weapon. Your weapon innovation gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=347\">climbing</a> and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=681\">ranged trip</a> traits, as well as the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=804\">tethered</a> trait if it is <a href=\"https://2e.aonprd.com/Traits.aspx?ID=711\">thrown</a>.</li><li><b>Tangle Line (Thrown Only)</b> Your weapon has an extensible line that you can use to knock your enemies over, recall the weapon to your hand and even parry attacks. Your innovation gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=667\">parry</a>, <a href=\"https://2e.aonprd.com/Traits.aspx?ID=681\">ranged trip</a>, and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=804\">tethered</a> traits.</li><li><b>Attack Refiner</b> Your weapon makes minute recalibrations after every missed attack to ensure the next lands with vicious efficacy. Your innovation gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=545\">backswing</a> and <a href=\"https://2e.aonprd.com/Traits.aspx?ID=611\">forceful</a> traits.</li><li><b>Deadly Strike</b> Through precise calculation, you’ve found the perfect way for your weapon to deal damage on a well-placed strike. Your innovation gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=570\">deadly</a> d8 trait. If your innovation was already deadly, increase the die by up to two die sizes (d6 to d10, d8 to d12), to a maximum of deadly d12</li><li><b>Enhanced Damage</b> You've made your innovation more powerful than other weapons of its kind. Increase your innovation's weapon damage die by one step (d4 to d6, d6 to d8, d8 to d10, d10 to d12). As normal, you can't increase your die by more than one size, so this modification isn't cumulative with complex simplicity.</li><li><b>Extensible Weapon (Melee only)</b> You've found a way to construct your weapon so that it can extend while leaving its balance unchanged. Your innovation gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=192\">reach</a> trait. If the weapon already had the reach trait, it increases your reach by an additional 10 feet, instead of the usual additional 5 feet.</li><li><b>Impossible Alloy</b> Other inventors claim it's not even technically possible, but you've managed to create several metal alloys that seem to work for only you. These alloys can damage opponents vulnerable to any one of the seven skymetals. Your innovation is treated as all seven skymetals (<a href=\"https://2e.aonprd.com/Equipment.aspx?ID=1405\">abysium</a>, <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=271\">adamantine</a>, <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=1410\">djezet</a>, <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=1415\">inubrix</a>, <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=1419\">noqual</a>, <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=276\">orichalcum</a>, and <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=1423\">siccatite</a>). This means you deal more damage to a variety of creatures, though you don't apply any of the other special effects for weapons made of those skymetals.</li><li><b>Momentum Enhancer</b> A special device lets your weapon move with uncanny speed. Your innovation gains the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=526\">agile</a> trait; if it had the reload ability, you can reload once per round as a free action.</li><li><b>Omnirange Stabilizers (Ranged only)</b> You've modified your innovation to be dangerous and effective at any range. If your innovation had the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=201\">volley</a> trait, remove the volley trait. Otherwise, increase your innovation's <a href=\"https://2e.aonprd.com/Traits.aspx?ID=248\">range increment</a> by 50 feet or an amount equal to the weapon's base range increment, whichever is more.</li><li><b>Rune Capacity</b> Whether you've dabbled with <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=276\">orichalcum</a> or found another engineering solution, you've built your innovation in such a way that it can hold an additional property rune. Your innovation can have one more property rune than a normal item of its kind (to a maximum of four property runes with a +3 potency weapon).</li></ul>",
-  "url": "https://2e.aonprd.com/Innovations.aspx?ID=3",
-  "source": "Guns & Gears (Remastered)",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "name": "Оружие",
+  "html": "Ваша инновация - это сложное и невероятно выглядящее оружие, усиленное многочисленными механизмами. В начале оно имеет те же характеристики, что и обычное простое или особое оружие 0 уровня на ваш выбор, или иное простое или особое оружие 0 уровня, к которому у вас есть доступ. Также вместо этого вы можете использовать характеристики экзотического оружия 0 уровня по вашему выбору; для вас оно считается особым оружием, когда вы определяете уровень владения им, но вы не получаете начальные модификации оружия. Инновационное оружие может иметь фундаментальные и атрибутивные руны, добавленные к нему тем же способом, что и к обычному оружию.\nИз-за уникальных особенностей вашей инновации ваша инновационная броня ни для кого не изучена кроме вас, даже если обычно они владеют умением ношения средней брони на изученном уровне или выше.\nИз-за уникальных особенностей вашей инновации ваше инновационное оружие ни для кого не изучено кроме вас, даже если обычно они владеют простым или особым оружием на изученном уровне или выше. Если вы используете действие <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/901\" href=\"https://pf2.ru/actions/overdrive\">Перегрузка</a>, то вы можете на свой выбор заменить дополнительный урон от Перегрузки на урон огнём. <br>\nВыберите 1 начальную модификацию оружия, применяемую к вашей инновации, либо из перечисленных ниже, либо из других начальных модификаций оружия, к которым у вас есть доступ. Эти модификации даруют дополнительные дескрипторы оружия, иногда с дополнительными способностями. Модификация может дать вашему оружию дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/724\" href=\"https://pf2.ru/traits/versatile\">универсальное</a> с типом урона которое оружие уже может наносить, либо как исходный тип урона оружия, либо из-за уже присутствующего дескриптора универсальное. В этом случае, если вы выбрали эту модификацию, вы можете решить придать оружию дескриптор универсальное для иного типа урона: дробящий, колющий, или режущий.\n<ul>\n<li>\n<b>Притуплённый выстрел (только для дистанционного оружия):</b> ваше инновационное оружие может подпилить острия ваших боеприпасов и отрегулировать ударную силу таким образом, чтобы выстрел мог как отбить, так и пронзить насквозь или даже сбить противника с ног. Ваша инновация получает дескрипторы <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/846\" href=\"https://pf2.ru/traits/concussive\">сотрясающее</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/681\" href=\"https://pf2.ru/traits/ranged trip\">дистанционное сбивающее</a>.</li>\n<li>\n<b>Сложная простота (только для простого оружия):</b> вы увеличиваете кость урона вашего оружия на одну ступень (d4 до d6, d6 до d8, d8 до d10, d10 до d12). Также, оно получает два дескриптора на выбор: <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/724\" href=\"https://pf2.ru/traits/versatile\">универсальное Д</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/724\" href=\"https://pf2.ru/traits/versatile\">универсальное Ко</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/724\" href=\"https://pf2.ru/traits/versatile\">универсальное Р</a>, или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/784\" href=\"https://pf2.ru/traits/razing\">сокрушающее</a>.</li>\n<li>\n<b>Динамичная нагрузка (только для одноручного оружия ближнего боя; не может быть <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/526\" href=\"https://pf2.ru/traits/agile\">быстрым</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/539\" href=\"https://pf2.ru/traits/attached\">прикрепляемым</a> или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/613\" href=\"https://pf2.ru/traits/free-hand\">наручным</a>):</b> ваше оружие модифицировано таким образом, чтобы оно было тяжелее, для того, чтобы им было легче манипулировать и выхватывать. Ваша инновация получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/718\" href=\"https://pf2.ru/traits/two-hand\">полуторное</a>, с костью урона на одну ступень выше, чем обычно у такого оружия (к примеру, длинный меч получит дескриптор полуторное d10). Также, ваша инновация получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/724\" href=\"https://pf2.ru/traits/versatile\">универсальное Д</a>. Если оружие <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/711\" href=\"https://pf2.ru/traits/thrown\">метательное</a>, оно получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/804\" href=\"https://pf2.ru/traits/tethered\">подвесное</a>.</li>\n<li>\n<b>Опутывающая форма (только для оружия ближнего боя):</b> вы изменили своё оружие, включив в его конструкцию путающиеся проволоки или ремни, или придав ему гибкую конструкцию. Ваша инновация получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/577\" href=\"https://pf2.ru/traits/disarm\">разоружающее</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/619\" href=\"https://pf2.ru/traits/grapple\">хваткое</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/716\" href=\"https://pf2.ru/traits/trip\">сбивающее</a>.</li>\n<li>\n<b>Мешающие шипы (только для оружия ближнего боя):</b> вы добавили к своему оружию длинные зазубренные шипы, которые вы можете использовать, чтобы затруднять передвижение ваших врагов. Ваша инновация получает дескрипторы <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/806\" href=\"https://pf2.ru/traits/hampering\">замедляющее</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/716\" href=\"https://pf2.ru/traits/trip\">сбивающее</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/724\" href=\"https://pf2.ru/traits/versatile\">универсальное Ко</a>.</li>\n<li>\n<b>Увесистое строение (только для оружия ближнего боя):</b> тупые поверхности и прочная конструкция делают ваше оружие увесистым и похожим на булаву. Ваша инновация получает дескрипторы <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/694\" href=\"https://pf2.ru/traits/shove\">толкающее</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/784\" href=\"https://pf2.ru/traits/razing\">сокрушающее</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/724\" href=\"https://pf2.ru/traits/versatile\">универсальное Д</a>.</li>\n<li>\n<b>Модульное навершие:</b> вы создали многоцелевую, регулируемую ударную поверхность для своего оружия или изготовили специальные боеприпасы, которые можно быстро переделать. Ваша инновация получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/807\" href=\"https://pf2.ru/traits/modular\">модульное</a> для дробящего, колющего, и режущего урона. Когда вы Взаимодействуете с оружием, чтобы использовать дескриптор модульное, вы также можете добавить дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/661\" href=\"https://pf2.ru/traits/nonlethal\">несмертельное</a> к оружию, если оно не обладает таковым, или убрать этот дескриптор, если в данный момент она им обладает.</li>\n<li>\n<b>Усмиряющие приборы (только для оружия ближнего боя):</b> более мягкие материалы делают ваше оружие пригодным для того, чтобы вырубать, а не убивать, а специальные выступы позволяют вам ловить оружие и разоружать ваших противников. Ваша инновация получает дескрипторы <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/577\" href=\"https://pf2.ru/traits/disarm\">разоружающее</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/806\" href=\"https://pf2.ru/traits/hampering\">замедляющее</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/661\" href=\"https://pf2.ru/traits/nonlethal\">несмертельное</a>. Вы можете выбрать применять ли дескриптор несмертельное при каждой атаке своей инновацией.</li>\n<li>\n<b>Острые зубцы (только для оружия ближнего боя):</b> вы можете сбивать с ног и рубить своих врагов острыми изогнутыми лезвиями. Ваша инновация получает дескрипторы <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/784\" href=\"https://pf2.ru/traits/razing\">сокрушающее</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/716\" href=\"https://pf2.ru/traits/trip\">сбивающее</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/724\" href=\"https://pf2.ru/traits/versatile\">универсальное Р</a>.</li>\n<li>\n<b>Сегментированная структура:</b> шарниры, зажимы и телескопические детали делают вашу инновацию складываемой и регулируемой. Она получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/807\" href=\"https://pf2.ru/traits/modular\">модульное</a> для дробящего, колющего и режущего урона. Взаимодействием вы можете складывать предмет до лёгкой веса или вернуть его в обычную форму. Когда оружие складывается до лёгкого веса, оно получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/560\" href=\"https://pf2.ru/traits/concealable\">скрываемое</a>, который даёт вам ситуативный бонус +2 при проверках Скрытности и СЛ, когда вы пытаетесь спрятать или сокрыть это оружие.</li>\n<li>\n<b>Экзотический дизайн:</b> ваше инновационное оружие использует характеристики экзотического оружия 0 уровня на ваш выбор. Оно должно быть распространённым, или вы должны иметь к нему доступ. Для определения уровня умения это оружие считается для вас особым.</li>\n</ul>\n<h2 class=\"h2-header\">Прорывные модификации<span class=\"item-type\">7 уровень</span>\n</h2>\n<ul>\n<li>\n<b>Продвинутый дальномер (только для дистанционного оружия):</b> тщательно настроенный оптический прицел или устройство наведения делают ваше оружие особенно эффективным при поражении слабых мест. Ваша инновация получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/544\" href=\"https://pf2.ru/traits/backstabber\">подлое</a>, а её шаг дистанции увеличивается на 20 футов.</li>\n<li>\n<b>Аэродинамическая конструкция (только для оружия ближнего боя):</b> вы тщательно прорабатываете форму своего оружия, чтобы сохранить его импульс при атаках по последовательным целям. Ваша инновация получает дескрипторы <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/708\" href=\"https://pf2.ru/traits/sweep\">размашистое</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/724\" href=\"https://pf2.ru/traits/versatile\">универсальное Р</a>.</li>\n<li>\n<b>Неприметная наружность (только для оружия ближнего боя):</b> ваша инновация создана для лёгкой маскировки и внезапных атак. Она получает дескрипторы <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/544\" href=\"https://pf2.ru/traits/backstabber\">подлое</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/724\" href=\"https://pf2.ru/traits/versatile\">универсальное Ко</a>. Если у вашей инновации лёгкий вес, она также получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/560\" href=\"https://pf2.ru/traits/concealable\">скрываемое</a>.</li>\n<li>\n<b>Встроенная перчатка (только для одноручного оружия ближнего боя; не может обладать дескрипторами добивающий прицел или полуторное):</b> объединив ваше оружие с <a class=\"item-link quicklink link--popup item-link--weapon\" data-key=\"weapon/359\" href=\"https://pf2.ru/weapons/gauntlet\">латной рукавицей</a>, вы настроили всё так, что теперь можете быстро переключаться между атакой своим оружием и действиями, которые вы совершаете руками. Ваша инновация получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/613\" href=\"https://pf2.ru/traits/free-hand\">наручное</a>.</li>\n<li>\n<b>Многообразие сплавов:</b> вы разработали несколько сплавов, которые содержат полезные свойства различных металлов, и заменяете ряд деталей своего оружия или боеприпасов к нему деталями из этих сплавов. Ваша инновация считается <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2856\" href=\"https://pf2.ru/equipment/cold iron weapon\">оружием из холодного железа</a> и <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2860\" href=\"https://pf2.ru/equipment/silver weapon\">серебряным оружием</a>. Это означает, что вы наносите больше урона различным сверхъестественным существам, таким как демоны, дьяволы и феи.</li>\n<li>\n<b>Верёвочный выстрел (только для дистанционного оружия):</b> ваше оружие может стрелять снарядами, которые превращаются в простые верёвки или сети, обвивающиеся вокруг ног ваших врагов, заставляя их терять равновесие. Кроме того, вы также можете карабкаться, используя встроенные в оружие захватные крюки. Ваша инновация получает дескрипторы  <i>лазающее</i> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/681\" href=\"https://pf2.ru/traits/ranged trip\">дистанционное сбивающее</a>, а также получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/804\" href=\"https://pf2.ru/traits/tethered\">подвесное</a>, если она является <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/711\" href=\"https://pf2.ru/traits/thrown\">метательным</a> оружием.</li>\n<li>\n<b>Запутывающий шнур (только для метального оружия):</b> У вашего оружия есть растяжка, с помощью которой вы можете сбивать врагов с ног, возвращать оружие в исходное положение и даже парировать атаки. Ваша инновация получает дескрипторы <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/667\" href=\"https://pf2.ru/traits/parry\">парирующее</a>, <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/681\" href=\"https://pf2.ru/traits/ranged trip\">дистанционное сбивающее</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/804\" href=\"https://pf2.ru/traits/tethered\">подвесное</a>.</li>\n</ul>\n<h2 class=\"h2-header\">Революционные модификации<span class=\"item-type\">15 уровень</span>\n</h2>\n<ul>\n<li>\n<b>Корректировщик атаки:</b> ваше оружие производит тщательную перекалибровку после каждой промахнувшейся атаки, чтобы обеспечить максимальную эффективность следующей. Ваша инновация получает дескрипторы <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/545\" href=\"https://pf2.ru/traits/backswing\">инерционное</a> и <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/611\" href=\"https://pf2.ru/traits/forceful\">напористое</a>.</li>\n<li>\n<b>Смертоносный удар:</b> благодаря точному расчёту вы нашли идеальную форму для своего оружия, чтобы при удачно выполненном ударе наносить огромный урон. Ваша инновация получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/570\" href=\"https://pf2.ru/traits/deadly\">смертоносное d8</a>. Если ваше оружие уже было смертоносным, увеличьте кость урона этого дескриптора на две ступени (d6 до d10, d8 до d12), до максимального значения в смертоносное d12.</li>\n<li>\n<b>Увеличенный урон:</b> вы сделали свою инновацию более мощной, чем другое оружие её вида. Увеличьте кость урона вашего оружия на одну ступень (d4 до d6, d6 до d8, d8 до d10, d10 до d12). Как обычно, вы не можете увеличить свою кость урона более чем на одну ступень, поэтому эта модификация не складывается со сложной простотой.</li>\n<li>\n<b>Удлиняющееся оружие (только для оружия ближнего боя):</b> вы нашли способ сконструировать своё оружие таким образом, чтобы оно могло удлиняться, при этом оставляя свой баланс неизменным. Ваша инновация получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/684\" href=\"https://pf2.ru/traits/reach\">длинное</a>. Если ваше оружие уже обладало этим дескриптором, то он увеличивает вашу зону досягаемости на дополнительные 10 футов, вместо обычных 5 футов.</li>\n<li>\n<b>Невозможный сплав:</b> другие изобретатели утверждают, что это даже технически невозможно, но вам удалось создать несколько металлических сплавов, которые, похоже, работают только для вас. Эти сплавы могут наносить урон противникам, уязвимым к любому из семи небесных металлов. Ваша инновация считается всеми семью небесными металлами: ( <i>абизиумом</i>, <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2915\" href=\"https://pf2.ru/equipment/adamantine\">адамантином</a>, <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/1410\" href=\"https://pf2.ru/equipment/djezet\">джезетом</a>, <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/1415\" href=\"https://pf2.ru/equipment/inubrix\">инубриксом</a>,  <i>ноквалом</i>, <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2919\" href=\"https://pf2.ru/equipment/orichalcum\">орихалком</a> и  <i>сиккатитом</i>). Это означает, что вы наносите больше урона различным существам, хотя и не применяете никаких других эффектов свойственных оружию, изготовленному их этих небесных металлов.</li>\n<li>\n<b>Усилитель инерции (только для оружия ближнего боя):</b> специальное устройство позволяет вашему оружию двигаться со сверхъестественной скоростью. Ваша инновация получает дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/526\" href=\"https://pf2.ru/traits/agile\">быстрое</a>; если у него есть способность перезарядка, вы можете перезаряжаться 1 раз в раунд за свободное действие.</li>\n<li>\n<b>Вседиапазонные стабилизаторы (только для дистанционного оружия):</b> вы изменили свою инновацию, сделав её опасной и эффективной на любом расстоянии. Если у вашей инновации есть дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/730\" href=\"https://pf2.ru/traits/volley\">залповое</a>, то уберите его. В ином случае, увеличьте <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/248\" href=\"https://pf2.ru/traits/range\">шаг дистанции</a> вашей инновации на 50 футов или на расстояние, равное исходному шагу дистанции оружия, в зависимости от того, что больше.</li>\n<li>\n<b>Рунная вместимость:</b> независимо от того, работали ли вы с <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2919\" href=\"https://pf2.ru/equipment/orichalcum\">орихалком</a> или нашли иное инженерное решение, вы настроили свою инновацию таким образом, чтобы она могла содержать дополнительную атрибутивную руну. Ваша инновация может содержать на одну атрибутивную руну больше, чем обычный предмет её вида (с максимумом в 4 атрибутивные руны для +3 усиленного оружия).</li>\n</ul>",
+  "url": "https://pf2.ruhttps://pf2.ru/inventorinnovations/weapon",
+  "source": "Guns & Gears (Remastered)"
  },
  "theme-innovation": {
   "name": "Изобретение",
@@ -56,873 +51,799 @@
   "html": "Tampering, reverse engineering and gadgets for every occasion."
  },
  "feat-3044": {
-  "name": "Built-In Tools",
-  "html": "<p>You've built tools into your innovation so you can access and use them easily. When you take this feat, choose up to two sets of tools you own, such as <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=58\">thieves' tools</a> or <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=25\">healer's tools</a>, that weigh a total of 2 Bulk or less. These tools become part of your innovation. The innovation's Bulk doesn't increase from this addition. As long as you are wielding, wearing, or adjacent to your innovation, you have the same quick access to these tools as the tools you are wearing, and they don't count against the usual limit of tools you can wear.</p>",
+  "name": "Встроенные инструменты",
+  "html": "Вы встроили инструменты в свою инновацию, чтобы к ним можно было легко получить доступ и использовать их. Когда вы\nберёте эту черту, выберите вплоть до двух имеющихся у вас наборов инструментов (например, <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2758\" href=\"https://pf2.ru/equipment/thieves' toolkit\">инструменты вора</a> или <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2727\" href=\"https://pf2.ru/equipment/healer's toolkit\">инструменты лекаря</a>), чей общий вес не превышает 2. Эти инструменты становятся частью вашей\nинновации. Вес инновации не увеличивается из-за их добавления. Пока вы владеете, носите или находитесь рядом со своей\nинновацией, у вас есть быстрый доступ к этим инструментам, как если бы вы носили их на себе, и они не учитываются при\nобычном ограничении надеваемых инструментов.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "modification",
-    "name": "Modification"
+    "name": "Модификация"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3044",
-  "source": "Guns & Gears (Remastered) pg. 24",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/built-in%20tools",
+  "source": "Пушки и шестерни"
  },
  "feat-3045": {
-  "name": "Explosive Leap",
-  "html": "<p>You aim an explosion from your innovation downward to launch yourself into the air. You jump up to 30 feet in any direction without touching the ground. You must land on a space of solid ground, or else you fall after using your next action. As normal for effects where you fall after using your next action, you still fall at the end of your turn, even if you don't use any further actions that turn.</p><p><b>Special</b> If your innovation is a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=109\">minion</a>, it can take this action rather than you.</p>",
+  "name": "Взрывной прыжок",
+  "html": "Вы направляете взрыв из своей инновации вниз, чтобы подбросить себя в воздух. Вы прыгаете в любом направлении, на\nрасстояние вплоть до 30 футов, не касаясь земли. Вы должны приземлиться в пространстве с твёрдой землёй, иначе вы\nпадаете после использования своего следующего действия. Как обычно для эффектов, в которых вы падаете после\nиспользования следующего действия, вы все ещё падаете в конце своего хода, даже если не используете дальнейших действий\nв этот ход.<br>\n<b>Примечание:</b> если ваша инновация является <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/653\" href=\"https://pf2.ru/traits/minion\">подручным</a>, то это действие может выполнить он, а не вы.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
-   {
-    "slug": "fire",
-    "name": "Fire"
-   },
    {
     "slug": "move",
-    "name": "Move"
+    "name": "Движение"
    },
    {
     "slug": "unstable",
-    "name": "Unstable"
+    "name": "Нестабильный"
+   },
+   {
+    "slug": "fire",
+    "name": "Огонь"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3045",
-  "source": "Guns & Gears (Remastered) pg. 24",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/explosive%20leap",
+  "source": "Пушки и шестерни"
  },
  "feat-3046": {
-  "name": "Haphazard Repair",
-  "html": "<p>You quickly fix your innovation, at the cost of its stability. You <a href=\"https://2e.aonprd.com/Actions.aspx?ID=42\">Repair</a> your innovation almost immediately. You don't have to place the innovation on a flat surface, but you do need to be adjacent to it (including holding or wearing it), as well as having a <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=43\">repair kit</a> as normal.</p>",
+  "name": "Ремонт на скорую руку",
+  "html": "Вы быстро поправляете свою инновацию ценой её стабильности. Вы почти мгновенно <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2384\" href=\"https://pf2.ru/actions/repair\">ремонтируете</a> свою\nинновацию. Вам не нужно опускать инновацию на плоскую поверхность, но вы должны находится рядом с ней (в том числе,\nдержать или носить её), а также, как обычно обладать <a class=\"item-link quicklink link--popup item-link--equipment\" data-key=\"equipment/2747\" href=\"https://pf2.ru/equipment/repair toolkit\">ремонтным набором</a>.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "unstable",
-    "name": "Unstable"
+    "name": "Нестабильный"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3046",
-  "source": "Guns & Gears (Remastered) pg. 25",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/haphazard%20repair",
+  "source": "Пушки и шестерни"
  },
  "feat-3047": {
-  "name": "No! No! I Created You!",
-  "html": "<p>You appeal to your construct companion's bond with its creator to have it break free of a controlling effect. Attempt to <a href=\"https://2e.aonprd.com/Rules.aspx?ID=371\">counteract</a> the effect that confused or controlled your construct companion, using your <a href=\"https://2e.aonprd.com/Skills.aspx?ID=4\">Crafting</a> modifier for the counteract check and half your level rounded up for the counteract level.</p>",
-  "prereqText": "construct companion",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Rules.aspx?ID=1600\">construct companion</a>",
+  "name": "Нет! нет! я тебя создал!",
+  "html": "Вы обращаетесь к связи конструкции-спутника со своим создателем, чтобы освободить её от эффекта контроля. Попытайтесь\n<a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/3280\" href=\"https://pf2.ru/rules/counteracting?rule=3280\">нейтрализовать</a> эффект, который приводит вашу конструкцию-спутника <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/63\" href=\"https://pf2.ru/conditions/confused\">в замешательство</a> или\n<a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/64\" href=\"https://pf2.ru/conditions/controlled\">контролирует</a> её, используя для проверки нейтрализации свой модификатор Ремесла и половину\nвашего уровня, округлённую в большую сторону, для круга нейтрализации.",
+  "prereqText": "Конструкция-спутник",
+  "prereqHtml": "Конструкция-спутник",
   "fields": {
-   "Trigger": "Your construct companion would become <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=5\">confused</a> or <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=6\">controlled</a>.",
-   "Frequency": "once per minute"
+   "Архетип": "лепидштадтский хирург",
+   "Частота": "1 в минуту",
+   "Условие": "ваша конструкция бы получила состояние <span class=\"rhombus-wrap\">"
   },
   "traits": [
-   {
-    "slug": "auditory",
-    "name": "Auditory"
-   },
    {
     "slug": "concentrate",
-    "name": "Concentrate"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3047",
-  "source": "Guns & Gears (Remastered) pg. 25",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-3048": {
-  "name": "Prototype Companion",
-  "html": "<p>You have created a construct companion, and while it might not be an innovation, it serves as a trustworthy <a href=\"https://2e.aonprd.com/Traits.aspx?ID=109\">minion</a>. You gain a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=1602\">prototype construct companion</a>.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3048",
-  "source": "Guns & Gears (Remastered) pg. 25",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-3049": {
-  "name": "Tamper",
-  "html": "<p>You tamper with a foe's weapon or armor, using a free hand. Choose either a weapon held by an enemy in your reach or a suit of armor worn by an enemy in your reach. Attempt a <a href=\"https://2e.aonprd.com/Skills.aspx?ID=4\">Crafting</a> check against the enemy's Reflex DC.</p><p><b>Critical Success</b> Your tampering is incredibly effective. If you tampered with a weapon, the enemy takes a –2 circumstance penalty to attack rolls and damage rolls with that weapon. If you tampered with armor, the armor hampers the enemy's movement, making the enemy flat-footed and inflicting a –10-foot penalty to its Speeds. The effect lasts until the enemy Interacts to remove it, regardless of which one you used.</p><p><b>Success</b> Your tampering is temporarily effective. As critical success, but the effect ends at the start of your next turn, even if the enemy doesn't Interact to end it.</p><p><b>Critical Failure</b> Your tampering backfires dramatically, creating a small explosion from your own tools or gear. You take fire damage equal to your level.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "manipulate",
-    "name": "Manipulate"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3049",
-  "source": "Guns & Gears (Remastered) pg. 25",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-3050": {
-  "name": "Variable Core",
-  "html": "<p>You adjust your innovation's core, changing the way it explodes. When you choose this feat, select acid, cold, or electricity. Your innovation's core runs on that power source. When using the <a href=\"https://2e.aonprd.com/Actions.aspx?ID=902\">Explode</a> action, or any time your innovation explodes on a critical failure and damages you, change the damage type from fire damage to the type you chose.</p><p>If you have the offensive boost class feature and retrain Variable Core to a different damage type, you can also switch to a different offensive boost that deals the same damage type if you wish.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "modification",
-    "name": "Modification"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3050",
-  "source": "Guns & Gears (Remastered) pg. 25",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-3051": {
-  "name": "Collapse Armor",
-  "html": "<p>You've modified your armor innovation to collapse into a more compact form so you can don or remove it in an instant. If you’re wearing your innovation when you Collapse your Armor, you remove it instantly, and it compresses into its compact form, after which it latches onto your body, typically by attaching to a belt, bandoleer, or other convenient carrying surface as a nondescript satchel. If your armor is stowed and carried on your person in its compact form when you take this action, it unfolds back into its armor form onto your body.</p><p>In compact form, your armor innovation is easier to carry, with a Bulk 1 lower than the Bulk listed for it, to a minimum of light Bulk (carried armor normally has a Bulk 1 higher than listed in the armor entry).</p>",
-  "prereqText": "armor innovation",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Innovations.aspx?ID=1\">armor innovation</a>",
-  "fields": {
-   "Requirements": "You are wearing your armor innovation, or holding it in both hands in its compact form (see text)."
-  },
-  "traits": [
-   {
-    "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Концентрация"
    },
-   {
-    "slug": "modification",
-    "name": "Modification"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3051",
-  "source": "Guns & Gears (Remastered) pg. 25",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-3052": {
-  "name": "Collapse Construct",
-  "html": "<p>You've modified your construct companion and built it out of light materials, enabling you to collapse it into a carrying case or other compact and innocuous form. Either your construct or you (if you're adjacent to it) can Collapse your Construct to turn it into its compact form or back into its normal form.</p><p>In compact form, your construct can't act but is easily carried, with a Bulk of 2 if it's Small, 4 if it's Medium, or 8 if it's Large. The compact form has wheels, so you can easily drag it behind you at half your Speed (rather than the usual slower Speed for dragging).</p>",
-  "prereqText": "construct innovation",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Innovations.aspx?ID=2\">construct innovation</a>",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "manipulate",
-    "name": "Manipulate"
-   },
-   {
-    "slug": "modification",
-    "name": "Modification"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3052",
-  "source": "Guns & Gears (Remastered) pg. 25",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-7073": {
-  "name": "Oil Fire",
-  "html": "<p>Your armor includes flame-resistant gauntlets with oil-filled finger joints. These joints can split apart, dousing your opponent in flammable oil and then igniting it. The opponent must attempt a Reflex save against your class DC.</p><p><b>Critical Success</b> The grab ends.</p><p><b>Success</b> The grab ends, and the target takes 1 <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=86\">persistent fire damage</a>.</p><p><b>Failure</b> The target takes persistent fire damage equal to half your level.</p><p><b>Critical Failure</b> The target takes persistent fire damage equal to your level.</p>",
-  "prereqText": "armor innovation",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Innovations.aspx?ID=1\">armor innovation</a>",
-  "fields": {
-   "Requirements": "You have a foe <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=77\">grabbed</a>."
-  },
-  "traits": [
-   {
-    "slug": "fire",
-    "name": "Fire"
-   },
-   {
-    "slug": "manipulate",
-    "name": "Manipulate"
-   },
-   {
-    "slug": "unstable",
-    "name": "Unstable"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7073",
-  "source": "Tian Xia Character Guide pg. 110",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-3053": {
-  "name": "Reverse Engineer",
-  "html": "<p>You are incredibly skilled at reverse engineering items to learn their formulas or disassembling them just to disable them. If you are using the <a href=\"https://2e.aonprd.com/Rules.aspx?ID=1921\">Critical Crafting</a> alternate rules and you get a critical success on your Crafting check to reverse engineer an item, you can reassemble the original item with one of the critical success crafting benefits (as determined by your GM.) Furthermore, you can use Crafting instead of Thievery to Disable a Device or Pick a Lock.</p>",
-  "prereqText": "Trained in Crafting",
-  "prereqHtml": "Trained in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=4\">Crafting</a>",
-  "fields": {},
-  "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3053",
-  "source": "Guns & Gears (Remastered) pg. 25",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-3054": {
-  "name": "Searing Restoration",
-  "html": "<p>They told you there was no way that explosions could heal people, but they were fools… Fools who didn't understand your brilliance! You create a minor explosion from your innovation, altering the combustion to cauterize wounds using vaporized medicinal herbs. You or a living creature adjacent to you regains 1d10 Hit Points. In addition, the creature you heal can attempt an immediate flat check to recover from a single source of <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent bleed damage</a>, with the DC reduction from appropriate assistance.</p><p>At 3rd level, and every 2 levels thereafter, increase the healing by 1d10.</p><p><b>Special</b> If your innovation is a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=109\">minion</a>, it can take this action rather than you, though because it's not a living creature, it can't use the ability on itself.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "fire",
-    "name": "Fire"
-   },
-   {
-    "slug": "healing",
-    "name": "Healing"
-   },
-   {
-    "slug": "manipulate",
-    "name": "Manipulate"
-   },
-   {
-    "slug": "unstable",
-    "name": "Unstable"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3054",
-  "source": "Guns & Gears (Remastered) pg. 26",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-7074": {
-  "name": "Wukong Extension",
-  "html": "<p>Invoking the name of <a href=\"https://2e.aonprd.com/Deities.aspx?ID=316\">Sun Wukong’s</a> extending cudgel, <a href=\"https://2e.aonprd.com/Equipment.aspx?ID=3481\">Ruyi Bang</a>, you activate hidden levers and cranks in your innovation, making it swiftly extend outward like a battering ram. Make a melee <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strike</a> with your weapon innovation; your reach for that Strike is 30 feet.</p>",
-  "prereqText": "weapon innovation",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Innovations.aspx?ID=3\">weapon innovation</a>",
-  "fields": {
-   "Access": "Tian Xia origin or worshipper of Sun Wukong"
-  },
-  "traits": [
-   {
-    "slug": "uncommon",
-    "name": "Uncommon"
-   },
-   {
-    "slug": "manipulate",
-    "name": "Manipulate"
-   },
-   {
-    "slug": "unstable",
-    "name": "Unstable"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7074",
-  "source": "Tian Xia Character Guide pg. 110",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-3055": {
-  "name": "Advanced Construct Companion",
-  "html": "<p>You've upgraded your construct companion's power and decision-making ability. It becomes an <a href=\"https://2e.aonprd.com/Rules.aspx?ID=1612\">advanced construct companion</a>. During an encounter, even if you don't use the <a href=\"https://2e.aonprd.com/Rules.aspx?ID=1600\">Command a Construct</a> action, your construct companion can still use 1 action on your turn that round to Stride or Strike.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=3065\">Incredible Construct Companion</a></p>",
-  "prereqText": "construct companion",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Rules.aspx?ID=1600\">construct companion</a>",
-  "fields": {},
-  "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3055",
-  "source": "Guns & Gears (Remastered) pg. 26",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-3056": {
-  "name": "Diving Armor",
-  "html": "<p>You've modified your armor with fins, rotors, and other devices to make it easy for you to move through the water, plus mechanical gills that can help you extract breathable air from water. While wearing your armor innovation, you can breathe underwater and gain a swim Speed equal to your land Speed.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=7077\">Xidao Sea Mine Drop</a></p>",
-  "prereqText": "armor innovation",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Innovations.aspx?ID=1\">armor innovation</a>",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "modification",
-    "name": "Modification"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3056",
-  "source": "Guns & Gears (Remastered) pg. 26",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-3057": {
-  "name": "Dual-Form Weapon",
-  "html": "<p>Your innovation has replaceable interlocking pieces that you can use to transform it into another type of weapon. When you select this feat, choose a level 0 weapon. It must be either a common weapon or another to which you have access. This weapon becomes your innovation's second configuration.</p><p>Select a new set of weapon modifications for this new configuration. You can spend two Interact actions to switch your weapon innovation between the two configurations. These actions don't need to be taken consecutively, but if you've provided the first and not the second, the weapon is non-functional as it is stranded between states. Your weapon's Bulk is always the greater Bulk of the two configurations, regardless of which configuration it's in—if one weapon is smaller than the other, you still need to keep any weapon parts on hand. Any runes on your weapon innovation affect the second weapon configuration as long as it would normally qualify for  them.</p>",
-  "prereqText": "weapon innovation; expert overdrive",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Innovations.aspx?ID=3\">weapon innovation</a>; expert overdrive",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "modification",
-    "name": "Modification"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3057",
-  "source": "Guns & Gears (Remastered) pg. 26",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-7075": {
-  "name": "Duo Dragon Kick",
-  "html": "<p>You’ve practiced an impressive spin technique with your construct, automatically attacking in tandem as you launch each other through the air. You Command your construct companion to fight alongside you, after which you both <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2298\">Leap</a> in the same direction, making an unarmed <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strike</a> at the start or end of the Leap; this uses your companion’s actions for the turn. If the Strikes both hit the same creature, combine their damage for the purposes of <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2893\">resistances</a> and weaknesses.</p><p><b>Unstable</b> Function You spin farther and higher, though the extreme movement risks discombobulating your innovation. Add the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=416\">unstable</a> trait to Duo Dragon Kick. Increase the distance of your Leaps by 10 feet if horizontal or 5 feet if vertical.</p>",
-  "prereqText": "construct innovation",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Innovations.aspx?ID=2\">construct innovation</a>",
-  "fields": {
-   "Requirements": "Your construct innovation is adjacent to you."
-  },
-  "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7075",
-  "source": "Tian Xia Character Guide pg. 110",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-3058": {
-  "name": "Gadget Specialist",
-  "html": "<p>Rather than just using your gadgets for various boosts and tweaks, you also craft a few specific temporary consumable gadgets each day. You gain the formulas for three common or uncommon <a href=\"https://2e.aonprd.com/Equipment.aspx?Category=15&amp;Subcategory=71\">gadgets</a>. Each day during your daily preparations, you can create two temporary gadgets from your formula book. Gadgets prepared in this way don't cost you any resources to <a href=\"https://2e.aonprd.com/Actions.aspx?ID=43\">Craft</a> and don't have any sale value. They are temporary items and fall apart the next time you make your daily preparations if you haven't already used them.</p><p>If you're a master in Crafting, you can create three gadgets per day, and you gain three additional common or uncommon gadget formulas. If you're legendary in Crafting, you can create four gadgets per day, and you gain another additional three common or uncommon gadget formulas, for a total of nine.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=3074\">Contingency Gadgets</a>, <a href=\"https://2e.aonprd.com/Feats.aspx?ID=3068\">Ubiquitous Gadgets</a></p>",
-  "prereqText": "Expert in Crafting",
-  "prereqHtml": "Expert in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=4\">Crafting</a>",
-  "fields": {},
-  "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3058",
-  "source": "Guns & Gears (Remastered) pg. 26",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-3059": {
-  "name": "Megaton Strike",
-  "html": "<p>You activate gears, explosives, and other hidden mechanisms in your innovation to make a powerful attack. You make a Strike, dealing an extra die of weapon damage. If you're at least 10th level, increase this to two extra dice, and if you're at least 18th level, increase it to three extra dice. The type of Strike you can make depends on your innovation. <ul><li><b>Armor</b> You Strike with a melee unarmed attack or a melee weapon. To use a melee weapon for this, you must have prepared it in advance with special contraptions when you make your daily preparations.</li><li><b>Construct</b> Your minion innovation Strikes.</li><li><b>Weapon</b> You Strike with your weapon innovation.</li></ul> <b>Unstable Function</b> You put even more force into the Strike, though you risk stress fractures to your innovation. Add the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=416\">unstable</a> trait to Megaton Strike. The Strike deals another extra damage die, for a total of two extra dice at 4th level, three at 10th level, and four at 18th level.</p><p><b>Special</b> If your innovation is a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=109\">minion</a>, it can take this action rather than you.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=3064\">Gigaton Strike</a></p>",
-  "prereqText": "armor, construct, or weapon innovation",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Innovations.aspx?ID=1\">armor</a>, <a href=\"https://2e.aonprd.com/Innovations.aspx?ID=2\">construct</a>, or <a href=\"https://2e.aonprd.com/Innovations.aspx?ID=3\">weapon</a> innovation",
-  "fields": {},
-  "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3059",
-  "source": "Guns & Gears (Remastered) pg. 27",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-3060": {
-  "name": "Clockwork Celerity",
-  "html": "<p>You can use unstable clockwork devices in your innovation to push your invention to act more quickly. You are <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=32\">quickened</a> for this turn. How you can use the extra action depends on your innovation. <ul><li><b>Armor</b> You can use the extra action to Step, Stride, or use another movement action granted by your innovation (such as Swim if you have the <a href=\"https://2e.aonprd.com/Feats.aspx?ID=3056\">Diving Armor</a> feat).</li><li><b>Construct</b> You can use the extra action to Command your construct innovation (or to provide 1 of the actions if you spend 2 actions to Command your construct).</li><li><b>Weapon</b> You can use the extra action to Strike with your innovation or Reload your innovation.</li></ul></p>",
-  "prereqText": "armor, construct, or weapon innovation",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Innovations.aspx?ID=1\">armor</a>, <a href=\"https://2e.aonprd.com/Innovations.aspx?ID=2\">construct</a>, or <a href=\"https://2e.aonprd.com/Innovations.aspx?ID=3\">weapon</a> innovation",
-  "fields": {
-   "Trigger": "Your turn begins."
-  },
-  "traits": [
-   {
-    "slug": "manipulate",
-    "name": "Manipulate"
-   },
-   {
-    "slug": "unstable",
-    "name": "Unstable"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3060",
-  "source": "Guns & Gears (Remastered) pg. 27",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-3061": {
-  "name": "Construct Shell",
-  "html": "<p>You've adjusted your construct innovation so that when you ride it, special plates, hollows, or similar form partial barriers around you to add additional protection. You have lesser cover from all attacks when mounted on your construct innovation, not just from attacks where the construct would be in the way. Additionally, if your construct uses an emanation while you're riding on it, such as <a href=\"https://2e.aonprd.com/Actions.aspx?ID=902\">Explode</a>, you can choose not to be affected by the emanation.</p>",
-  "prereqText": "construct innovation",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Innovations.aspx?ID=2\">construct innovation</a>",
-  "fields": {},
-  "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3061",
-  "source": "Guns & Gears (Remastered) pg. 27",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-3062": {
-  "name": "Megavolt",
-  "html": "<p>You bleed off some electric power from your innovation in the shape of a damaging bolt. Creatures in a 20-foot line from your innovation take 3d4 electricity damage, with a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=329\">basic</a> Reflex save against your class DC. The electricity damage increases by 1d4 at 8th level and every 2 levels thereafter.</p><p><b>Unstable Function</b> You overload and supercharge the voltage even higher. Add the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=416\">unstable</a> trait to Megavolt. The area increases to a 60-foot line and the damage increases from d4s to d12s.</p><p>If you have the breakthrough innovation class feature, you can choose a 60-foot or 90-foot line for the area when you use an unstable Megavolt; if you also have the revolutionary innovation class feature, you can choose a 60-foot, 90-foot, or 120-foot line.</p><p><b>Special</b> If your innovation is a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=109\">minion</a>, it can take this action rather than you.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=3076\">Gigavolt</a></p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "electricity",
-    "name": "Electricity"
-   },
-   {
-    "slug": "manipulate",
-    "name": "Manipulate"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3062",
-  "source": "Guns & Gears (Remastered) pg. 27",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-7076": {
-  "name": "Silk Bracelet",
-  "html": "<p>Taking inspiration from <a href=\"https://2e.aonprd.com/Deities.aspx?ID=281\">Desna’s</a> image as a giant silk moth in Tian Xia, you’ve attached a bracelet to your innovation that generates ultra-strong silk strands mixed with venom. You can unleash this substance as part of an attack. Make a melee <a href=\"https://2e.aonprd.com/Actions.aspx?ID=2306\">Strike</a>. If it hits, the target takes damage from the Strike as normal and must attempt a Fortitude save against your class DC with the following effects.</p><p><b>Critical Success</b> The target is unaffected.</p><p><b>Success</b> The silk imposes a –10 foot status penalty to all the target’s Speeds for 1 round.</p><p><b>Failure</b> As success, and the target takes an additional 1d4 <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=86\">persistent poison damage</a>. The poison damage increases to 2d4 at 12th level and 3d4 at 18th level.</p><p><b>Critical Failure</b> As failure, and the target is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=81\">immobilized</a> until the end of their next turn.</p>",
-  "prereqText": "armor innovation, construct innovation, or weapon innovation",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Innovations.aspx?ID=1\">armor innovation</a>, <a href=\"https://2e.aonprd.com/Innovations.aspx?ID=2\">construct innovation</a>, or <a href=\"https://2e.aonprd.com/Innovations.aspx?ID=3\">weapon innovation</a>",
-  "fields": {
-   "Access": "Tian Xia origin"
-  },
-  "traits": [
-   {
-    "slug": "uncommon",
-    "name": "Uncommon"
-   },
-   {
-    "slug": "manipulate",
-    "name": "Manipulate"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7076",
-  "source": "Tian Xia Character Guide pg. 110",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-3063": {
-  "name": "Visual Fidelity",
-  "html": "<p>You've found a way to use a hodgepodge combination of devices to enhance your visual abilities in every situation. You gain <a href=\"https://2e.aonprd.com/Rules.aspx?ID=415\">darkvision</a> and <a href=\"https://2e.aonprd.com/Rules.aspx?ID=416\">low-light vision</a>, and you can see <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=26\">invisible</a> creatures and objects as translucent shapes, though these shapes are indistinct enough to be <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=4\">concealed</a> to you.</p><p>If an effect would give you the <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=1\">blinded</a> condition, the effect must attempt a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=371\">counteract</a> check against your class DC, with your counteract level equaling half your level, rounded up. On a failed counteract check, you aren't blinded—your various devices are able to compensate.</p>",
-  "prereqText": "",
-  "prereqHtml": "",
-  "fields": {},
-  "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3063",
-  "source": "Guns & Gears (Remastered) pg. 27",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-7077": {
-  "name": "Xidao Sea Mine Drop",
-  "html": "<p>You've rigged your armor innovation with a gizmo that can safely synthesize two sea mines a day, holding them in a protected compartment. You must be submerged in water to use this action, and the mines only detonate if they're underwater.</p><p>You off-load a mine onto an unoccupied square within your reach. The mine is primed to explode when a Small or larger creature moves into its square, or when you Interact to Activate your gizmo's remote detonation button, which explodes a single mine up to 50 feet away. As a 1-minute activity, you can hide a mine. Creatures can detect a hidden mine as they would any trap or hazard, using your Craft DC as the Stealth DC. If you don't Conceal the mine, its position is obvious.</p><p>Any creature in a 5-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2387\">emanation</a> around the mine when it detonates takes 3d4 bludgeoning damage and 1d4 piercing damage, with a basic Reflex save against your class DC. The bludgeoning damage of your mines increases by 1d4 at 8th level and every 2 levels thereafter. Any mines that haven't detonated when you make your daily preparations become inert and harmless.</p><p><b>Unstable Function</b> You push the safety limits of your gizmo, forcing it to synthesize and launch additional sea mines, exceeding the daily limit. Add the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=416\">unstable</a> trait to Xidao Sea Mine Drop. You create up to 3 additional sea mines that you can immediately deploy in different unoccupied spaces up to 30 feet away.</p>",
-  "prereqText": "Diving Armor",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=3056\">Diving Armor</a>",
-  "fields": {
-   "Access": "Tian Xia origin"
-  },
-  "traits": [
-   {
-    "slug": "uncommon",
-    "name": "Uncommon"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7077",
-  "source": "Tian Xia Character Guide pg. 110",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-3064": {
-  "name": "Gigaton Strike",
-  "html": "<p>When you use a full-power Megaton Strike, you can knock your foe back. When you succeed at your Strike while using an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=416\">unstable</a> Megaton Strike, your target must attempt a Fortitude save against your class DC.</p><p><b>Critical Success</b> The creature is unaffected.</p><p><b>Success</b> The creature is pushed back 5 feet.</p><p><b>Failure</b> The creature is pushed back 10 feet.</p><p><b>Critical Failure</b> The creature is pushed back 20 feet.</p><p><b>Special</b> If your innovation is a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=109\">minion</a>, this benefit applies on its unstable Megaton Strikes.</p>",
-  "prereqText": "Megaton Strike",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=3059\">Megaton Strike</a>",
-  "fields": {},
-  "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3064",
-  "source": "Guns & Gears (Remastered) pg. 27",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-7078": {
-  "name": "Guardian Lion Roar",
-  "html": "<p>Your innovation is augmented with plates shaped to resemble the gaping maws of guardian lions, which you can energize to expel a stream of sonic energy reminiscent of a lion’s powerful roar. All creatures in a 20-foot line from your innovation take 2d8 sonic damage with a basic Fortitude save against your class DC. Creatures that fail this save become <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> for 1 round. The damage from this effect increases by 1d8 at 10th level and every 2 levels thereafter.</p><p><b>Unstable Function</b> You press concealed switches in the guardian lions’ plates, extending their reach and power. Add the unstable trait to Guardian Lion Roar. The range of your roar increases to a 60-foot line. Creatures that succeed (but not critically succeed) at their save also become off-guard for 1 round. On a critical failure when attempting the flat check for this unstable action, you take sonic damage equal to your level instead of fire damage.</p><p><b>Special</b> If your innovation is a minion, it can take this action rather than you.</p>",
-  "prereqText": "armor innovation, construct innovation, or weapon innovation",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Innovations.aspx?ID=1\">armor innovation</a>, <a href=\"https://2e.aonprd.com/Innovations.aspx?ID=2\">construct innovation</a>, or <a href=\"https://2e.aonprd.com/Innovations.aspx?ID=3\">weapon innovation</a>",
-  "fields": {},
-  "traits": [
    {
     "slug": "auditory",
-    "name": "Auditory"
-   },
-   {
-    "slug": "sonic",
-    "name": "Sonic"
+    "name": "Слух"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7078",
-  "source": "Tian Xia Character Guide pg. 111",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/no!%20no!%20i%20created%20you!",
+  "source": "Пушки и шестерни"
  },
- "feat-3065": {
-  "name": "Incredible Construct Companion",
-  "html": "<p>Thanks to your continual tinkering, your construct companion has advanced to an astounding new stage of engineering, enhancing all its attributes. Your construct companion becomes an <a href=\"https://2e.aonprd.com/Rules.aspx?ID=1613\">incredible construct companion</a>.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=3079\">Paragon Companion</a></p>",
-  "prereqText": "Advanced Construct Companion",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=3055\">Advanced Construct Companion</a>",
+ "feat-3048": {
+  "name": "Прототипный спутник",
+  "html": "Вы создали конструкцию-спутника, и пусть она и не является инновацией, но это не мешает её быть вашим верным\n<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/653\" href=\"https://pf2.ru/traits/minion\">подручным</a>. Вы получаете Прототипную конструкцию-спутника.",
+  "prereqText": "",
+  "prereqHtml": "",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3065",
-  "source": "Guns & Gears (Remastered) pg. 28",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/prototype%20companion",
+  "source": "Пушки и шестерни"
  },
- "feat-3066": {
-  "name": "Manifold Modifications",
-  "html": "<p>You've modified your innovation using clever workarounds, so you can include another initial modification without compromising its structure. Your innovation gains an additional initial modification from the list for <a href=\"https://2e.aonprd.com/Innovations.aspx\">innovations</a> of its type.</p>",
-  "prereqText": "initial modification",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=19\">initial modification</a>",
+ "feat-3049": {
+  "name": "Вмешательство",
+  "html": "Вы портите оружие или броню противника свободной рукой. Выберите оружие в руках врага или его броню, находящиеся в вашей\nзоне досягаемости. Совершите проверку Ремесла против СЛ Реакции противника.<br>\n<b>Критический успех:</b> ваше вмешательство невероятно эффективно. Если целью было оружие, противник получит ситуативную штраф –2 к проверкам\nатаки и броскам урона этим оружием. Если целью была броня, она затрудняет передвижение противника, сделав его\n<a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнутым врасплох</a> и давая ему штраф –10 футов к его скоростям. Эффект длится до тех пор, пока\nпротивник <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2297\" href=\"https://pf2.ru/actions/interact\">Взаимодействием</a> не устранит его, независимо от того, какой эффект был использован.<br>\n<b>Успех:</b> ваше вмешательство действует временно. Аналогично Критическому успеху, но эффект заканчивается в начале вашего\nследующего хода, даже если противник не использовал Взаимодействие, чтобы его убрать.<br>\n<b>Критический провал:</b> ваше вмешательство приводит к серьёзным обратным последствиям, создавая небольшой взрыв из ваших собственных\nинструментов или снаряжения. Вы получаете урон огнём, равный вашему уровню.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {},
+  "traits": [
+   {
+    "slug": "manipulate",
+    "name": "Манипуляция"
+   }
+  ],
+  "url": "https://pf2.ru/feats/tamper",
+  "source": "Пушки и шестерни"
+ },
+ "feat-3050": {
+  "name": "Вариативное ядро",
+  "html": "Вы настраиваете ядро своей инновации, изменяя способ её взрыва. Когда вы берете эту черту, выберите кислоту, холод или\nэлектричество. Ядро вашей инновации работает от этого источника питания. При использовании действия <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/902\" href=\"https://pf2.ru/actions/explode\">Взрыв</a>\nили в тот момент, когда ваша инновация взорвётся при критическом провале и нанесёт вам урон, измените тип урона с огня\nна тот, что вы выбрали. <br>\nЕсли у вас есть классовая особенность Наступательный импульс, то при переподготавливаете Вариативное ядро на другой тип\nурона вы также можете переключиться на другой Наступательный импульс, который наносит тот же тип урона, если захотите.",
+  "prereqText": "",
+  "prereqHtml": "",
   "fields": {},
   "traits": [
    {
     "slug": "modification",
-    "name": "Modification"
+    "name": "Модификация"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3066",
-  "source": "Guns & Gears (Remastered) pg. 28",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/variable%20core",
+  "source": "Пушки и шестерни"
  },
- "feat-3067": {
-  "name": "Overdrive Ally",
-  "html": "<p>You quickly fling some of your powered-up mechanisms to an ally, sharing your benefits with them briefly. Choose an ally within 30 feet. Until the end of their next turn, that ally's Strikes deal additional damage equal to half your Intelligence modifier, or your full Intelligence modifier if you were in critical overdrive. The ally doesn't gain the increased damage from expert, master, or legendary overdrive.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=3077\">Shared Overdrive</a></p>",
-  "prereqText": "Overdrive",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Actions.aspx?ID=901\">Overdrive</a>",
+ "feat-3051": {
+  "name": "Складная броня",
+  "html": "Вы модифицировали свою инновационную броню так, чтобы она могла складываться в более компактную форму и вы могли\nмоментально надевать или снимать её. В случае, если вы носите свою инновацию при Складывании брони, вы моментально\nснимаете броню и она складывается в свою компактную форму, после чего она закрепляется на вашем теле, как правило,\nприкрепляясь к ремню, патронташу или другой удобной поверхности для переноски в виде невзрачной сумки. Если ваша броня\nубрана и находится при вас в компактном виде, когда вы выполняете это действие, она раскладывается обратно в форму брони\nна вашем теле.<br>\nВ компактной форме вашу инновационную броню легче переносить, так как её Вес уменьшается на 1 по сравнению с её обычным\nвесом, вплоть до лёгкого Веса (обычно если вы несёте броню в руках или где-то ещё, её вес на 1 больше указанного).",
+  "prereqText": "инновация брони",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--inventorinnovation\" data-key=\"inventorinnovation/1\" href=\"https://pf2.ru/inventorinnovations/armor\">инновация брони</a>",
   "fields": {
-   "Requirements": "You are currently in overdrive."
+   "Требования": "вы носите свою инновационную броню или держите её двумя руками в её компактной форме (см. текст)"
   },
   "traits": [
    {
     "slug": "manipulate",
-    "name": "Manipulate"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3067",
-  "source": "Guns & Gears (Remastered) pg. 28",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-3068": {
-  "name": "Ubiquitous Gadgets",
-  "html": "<p>They thought you had used up all your devices, but they thought wrong! You have a few more <a href=\"https://2e.aonprd.com/Equipment.aspx?Category=15&amp;Subcategory=71\">gadgets</a> up your sleeve than others expect. Increase the number of temporary gadgets you can create each day by 2.</p><p><b>Special</b> You can select this feat a second time if you are 14th level or higher.</p>",
-  "prereqText": "Gadget Specialist",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=3058\">Gadget Specialist</a>",
-  "fields": {},
-  "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3068",
-  "source": "Guns & Gears (Remastered) pg. 28",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-3069": {
-  "name": "Distracting Explosion",
-  "html": "<p>Your enemies think they can concentrate on something else while you're nearby? Oh, you'll give them a distraction, all right! Make a melee Strike against the triggering creature with a weapon or <a href=\"https://2e.aonprd.com/Traits.aspx?ID=199\">unarmed</a> attack that is benefiting from your offensive boost. This Strike doesn't count toward your multiple attack penalty, and your multiple attack penalty doesn't apply to this Strike.</p><p><b>Unstable Function</b> You pull out all the stops to create an explosive distraction. Add the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=416\">unstable</a> trait to Distracting Explosion. If the attack hits, you disrupt the triggering concentrate action.</p><p><b>Special</b> If your innovation is a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=109\">minion</a>, it can take this reaction instead of you, even though minions can't normally take reactions or act when it's not their turn. It uses your reaction for the turn to do so.</p>",
-  "prereqText": "offensive boost",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=19\">offensive boost</a>",
-  "fields": {
-   "Trigger": "A creature within your reach uses a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=32\">concentrate</a> action."
-  },
-  "traits": [
-   {
-    "slug": "manipulate",
-    "name": "Manipulate"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3069",
-  "source": "Guns & Gears (Remastered) pg. 28",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-3070": {
-  "name": "Electrify Armor",
-  "html": "<p>You electrify your armor to punish foes who dare to attack you. For 1 round, any creature that touches you, or that hits you with a melee <a href=\"https://2e.aonprd.com/Traits.aspx?ID=199\">unarmed</a> attack or a non-<a href=\"https://2e.aonprd.com/Traits.aspx?ID=192\">reach</a> melee weapon attack, takes 1d4 electricity damage. The effect ends if you cease wearing your armor innovation.</p><p>If you have the revolutionary innovation class feature, the damage increases to 2d4.</p><p><b>Unstable Function</b> You create an unstable chain reaction, sending countless sparks dancing across your armor. Add the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=416\">unstable</a> trait to Electrify Armor. The effects last for 1 minute instead of 1 round, and the damage dice increase from d4s to d12s.</p>",
-  "prereqText": "armor innovation",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Innovations.aspx?ID=1\">armor innovation</a>",
-  "fields": {
-   "Requirements": "You are wearing your armor innovation."
-  },
-  "traits": [
-   {
-    "slug": "manipulate",
-    "name": "Manipulate"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3070",
-  "source": "Guns & Gears (Remastered) pg. 29",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-7079": {
-  "name": "Geobukseon Retaliation",
-  "html": "<p>Your armor has a retractable spike-covered shell reminiscent of Hwanggot’s heavily armored geobukseon, or “turtle ships.” The shell unfolds across your body, giving you a +4 circumstance bonus to AC and <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2318\">resistance</a> 2 to bludgeoning, piercing, and slashing damage until the end of your next turn. Spiked chains propelled by small bursts of black powder also erupt from the shell, dealing 3d4 piercing damage plus 2 <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=86\">persistent fire damage</a> (basic Reflex save against your class DC) to all creatures in a 5-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2387\">emanation</a>.</p>",
-  "prereqText": "armor innovation",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Innovations.aspx?ID=1\">armor innovation</a>",
-  "fields": {
-   "Trigger": "You would take damage.",
-   "Access": "Tian Xia origin"
-  },
-  "traits": [
-   {
-    "slug": "uncommon",
-    "name": "Uncommon"
-   },
-   {
-    "slug": "fire",
-    "name": "Fire"
+    "name": "Манипуляция"
    },
    {
     "slug": "modification",
-    "name": "Modification"
+    "name": "Модификация"
+   }
+  ],
+  "url": "https://pf2.ru/feats/collapse%20armor",
+  "source": "Пушки и шестерни"
+ },
+ "feat-3052": {
+  "name": "Складная конструкция",
+  "html": "Вы модифицировали свою конструкцию-спутника и изготовили её из лёгких материалов, что позволяет вам складывать её в\nчемодан или другую компактную и безвредную форму. Либо ваша конструкция, либо вы сами (если вы находитесь рядом) можете\nСложить вашу Конструкцию, чтобы придать ей более компактную форму или вернуть её в нормальную форму.<br>\nВ компактной форме ваша конструкция не может действовать, но её легче переносить, так как её Вес равен 2 при Небольшом\nразмере, 4 при Среднем и 8 при Крупном. У этой формы есть колёса, так что вы можете тащить её за собой с половиной\nскорости (вместо обычно замедленной скорости при <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2159\" href=\"https://pf2.ru/rules/dragging?rule=2159\">Перетаскивании</a>).",
+  "prereqText": "инновация конструкта",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--inventorinnovation\" data-key=\"inventorinnovation/2\" href=\"https://pf2.ru/inventorinnovations/construct\">инновация конструкта</a>",
+  "fields": {},
+  "traits": [
+   {
+    "slug": "manipulate",
+    "name": "Манипуляция"
+   },
+   {
+    "slug": "modification",
+    "name": "Модификация"
+   }
+  ],
+  "url": "https://pf2.ru/feats/collapse%20construct",
+  "source": "Пушки и шестерни"
+ },
+ "feat-7073": {
+  "name": "Масляный пожар",
+  "html": "В состав вашей брони входят огнеупорные перчатки с маслонаполнителями в суставах пальцев. Эти суставы могут разъединиться, облив вашего противника горючим маслом, а затем воспламенить его. Противник должен пройти испытание Реакции против СЛ вашего класса.<br>\n<b>Критический успех:</b> противник вырывается из захвата.<br>\n<b>Успех:</b> противник вырывается из захвата, но получает 1 <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительный урон огнём</a>.<br>\n<b>Провал:</b> противник получает продолжительный урон огнём, равный половине вашего уровня.<br>\n<b>Критический провал:</b> противник получает продолжительный урон огнём, равный вашему уровню.",
+  "prereqText": "инновация брони",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--inventorinnovation\" data-key=\"inventorinnovation/1\" href=\"https://pf2.ru/inventorinnovations/armor\">инновация брони</a>",
+  "fields": {
+   "Требования": "вы держите противника в <span class=\"rhombus-wrap\">"
+  },
+  "traits": [
+   {
+    "slug": "manipulate",
+    "name": "Манипуляция"
    },
    {
     "slug": "unstable",
-    "name": "Unstable"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7079",
-  "source": "Tian Xia Character Guide pg. 111",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-3071": {
-  "name": "Helpful Tinkering",
-  "html": "<p>You don't just tinker with your own innovation, you fiddle with your allies' weapons as well (for their benefit, of course). Choose an ally in your reach and one of their weapons. Attempt a <a href=\"https://2e.aonprd.com/Skills.aspx?ID=4\">Crafting</a> check against a high DC for your level.</p><p><b>Success</b> For 1 minute, the chosen ally's Strikes with the chosen weapon gain the same offensive boost your innovation has.</p><p><b>Critical Failure</b> Your ally takes damage of the type and amount that your offensive boost normally deals on a successful Strike.</p>",
-  "prereqText": "offensive boost",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=19\">offensive boost</a>",
-  "fields": {
-   "Frequency": "once per 10 minutes"
-  },
-  "traits": [
-   {
-    "slug": "manipulate",
-    "name": "Manipulate"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3071",
-  "source": "Guns & Gears (Remastered) pg. 29",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-3072": {
-  "name": "Lock On",
-  "html": "<p>Aha! You lock on to your enemy's weak point to assist your construct companion in destroying it. When you Lock On, designate an enemy you can see. If your next action is to Command your construct, the construct gains a +2 circumstance bonus to attack rolls against the designated enemy until the end of the turn. If you use 2 actions for the Command, the bonus is instead a +3 circumstance bonus, or a +4 circumstance bonus if you're legendary in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=4\">Crafting</a>.</p>",
-  "prereqText": "construct innovation",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Innovations.aspx?ID=2\">construct innovation</a>",
-  "fields": {},
-  "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3072",
-  "source": "Guns & Gears (Remastered) pg. 29",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-3073": {
-  "name": "Boost Modulation",
-  "html": "<p>You aren't satisfied with keeping to just one kind of boost from your constant tinkering, so you've learned to modulate between several possibilities at once. Choose two additional <a href=\"https://2e.aonprd.com/Classes.aspx?ID=19\">offensive boosts</a>. You can use an Interact action to change the offensive boost currently affecting your weapon, choosing between the one you chose for the class feature and the two you chose for this modification. If your weapon has the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=271\">modular</a> trait, you can swap the offensive boost as part of the Interact action you take to use that trait.</p>",
-  "prereqText": "offensive boost",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=19\">offensive boost</a>",
-  "fields": {},
-  "traits": [
-   {
-    "slug": "manipulate",
-    "name": "Manipulate"
-   }
-  ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3073",
-  "source": "Guns & Gears (Remastered) pg. 29",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
- },
- "feat-7080": {
-  "name": "Celestial Cacophony",
-  "html": "<p>Your weapon contains a detonation chamber that launches fireworks, sparklers, and black powder pellets that sizzle, twist, and scatter on the ground in a cacophonous manner liable to annoy the entire Celestial Court. All creatures in a 15-foot <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2386\">cone</a> extending from your innovation take 3d4 fire damage and 3d4 <a href=\"https://2e.aonprd.com/Traits.aspx?ID=697\">sonic</a> damage with a basic Fortitude save against your class DC; both the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=604\">fire</a> and sonic damage increase by 1d4 at 14th level and every 2 levels thereafter. The area affected by the cone becomes <a href=\"https://2e.aonprd.com/Rules.aspx?ID=2366\">difficult terrain</a> until the start of your next turn. Creatures moving through this area must succeed at a Reflex save against your class DC or take 2d4 <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=86\">persistent fire damage</a>.</p><p><b>Unstable Function</b> You rattle your weapon violently to make it belch out even more pyrotechnics. Add the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=416\">unstable</a> trait to Celestial Cacophony. The area increases to a 30-foot cone, and all damage dice increase from d4s to d8s.</p>",
-  "prereqText": "weapon innovation",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Innovations.aspx?ID=3\">weapon innovation</a>",
-  "fields": {
-   "Access": "Tian Xia origin"
-  },
-  "traits": [
-   {
-    "slug": "uncommon",
-    "name": "Uncommon"
+    "name": "Нестабильный"
    },
    {
     "slug": "fire",
-    "name": "Fire"
+    "name": "Огонь"
+   }
+  ],
+  "url": "https://pf2.ru/feats/oil%20fire",
+  "source": "Тянь-Ша. Руководство по персонажам"
+ },
+ "feat-3053": {
+  "name": "Реверс-инженер",
+  "html": "Вы невероятно искусны в реинжиниринге элементов ради изучения их формулы или в их разборке для их обезвреживания. Если\nвы используете вариантные правила Критического Ремесла и получаете Критический успех при проверке Ремесла при попытке\nперепроектировать предмет, вы можете собрать исходный предмет заново с помощью одного из преимуществ критического успеха\n(по решению ведущего). Кроме того, вы можете использовать Ремесло вместо Воровства для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2411\" href=\"https://pf2.ru/actions/disable a device\">Отключения устройства</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2412\" href=\"https://pf2.ru/actions/pick a lock\">Взлома замка</a>.",
+  "prereqText": "Экспертное Ремесло",
+  "prereqHtml": "Экспертное Ремесло",
+  "fields": {},
+  "traits": [],
+  "url": "https://pf2.ru/feats/reverse%20engineer",
+  "source": "Пушки и шестерни"
+ },
+ "feat-3054": {
+  "name": "Обжигающее восстановление",
+  "html": "Они говорили вам, что взрывы никоим образом не могут исцелять людей, но они были глупцами… Глупцами, которые не понимали\nвашего гения! Вы создаёте небольшой взрыв из вашей инновации, изменяя режим горения, чтобы прижигать раны с помощью\nиспарившихся лекарственных трав. Вы или существо рядом с вами восстанавливает 1d10 ПЗ. Кроме того, существо, которое вы\nисцеляете, может совершить мгновенную чистую проверку, чтобы избавиться от одного источника\n<a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">Продолжительного урона кровотечением</a>, со сниженной СЛ от эффективной помощи.<br>\nНа 3 уровне и через каждые 2 уровня после этого исцеление увеличивается на 1d10.<br>\n<b>Примечание:</b> если ваша инновация - <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/653\" href=\"https://pf2.ru/traits/minion\">подручный</a>, она может выполнить это действие вместо вас, однако,\nтак как она не живое существо, то не может использовать это умение на себе.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {},
+  "traits": [
+   {
+    "slug": "healing",
+    "name": "Исцеление"
    },
    {
     "slug": "manipulate",
-    "name": "Manipulate"
+    "name": "Манипуляция"
    },
    {
+    "slug": "unstable",
+    "name": "Нестабильный"
+   },
+   {
+    "slug": "fire",
+    "name": "Огонь"
+   }
+  ],
+  "url": "https://pf2.ru/feats/searing%20restoration",
+  "source": "Пушки и шестерни"
+ },
+ "feat-7074": {
+  "name": "Расширение Укуна",
+  "html": "Призывая имя <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/316\" href=\"https://pf2.ru/deities/sun wukong (the monkey king)\">Сунь Укуна (Царя Обезьян)</a>, а также его оружия Руйи Бана, вы активируете скрытые рычаги и механизмы в своём изобретении, заставляя его быстро выдвигаться вперёд, подобно тарану. Совершите удар ближнего боя своим оружейным изобретением. Досягаемость для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удара</a> вашей инновацией в ближнем бою составляет 30 футов.",
+  "prereqText": "Инновации оружия",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--inventorinnovation\" data-key=\"inventorinnovation/3\" href=\"https://pf2.ru/inventorinnovations/weapon\">Инновации оружия</a>",
+  "fields": {
+   "Доступ": "персонаж родом из Тянь-Ша или последователь <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/316\" href=\"https://pf2.ru/deities/sun wukong (the monkey king)\">Сунь Укуна (Царя Обезьян)</a>"
+  },
+  "traits": [
+   {
+    "slug": "manipulate",
+    "name": "Манипуляция"
+   },
+   {
+    "slug": "unstable",
+    "name": "Нестабильный"
+   }
+  ],
+  "url": "https://pf2.ru/feats/wukong%20extension",
+  "source": "Тянь-Ша. Руководство по персонажам"
+ },
+ "feat-3055": {
+  "name": "Продвинутая конструкция-спутник",
+  "html": "Вы улучшили силу вашей конструкции-спутника и её способность принимать решения. Она становится <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/1612\" href=\"https://pf2.ru/rules/advanced construct companions?rule=1612\">Продвинутой конструкцией-спутником</a>. Во время сцены, даже если вы не использовали действие «Команда», ваша конструкция-спутник может совершить 1 действие во время вашего хода, чтобы <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2305\" href=\"https://pf2.ru/actions/stride\">Переместиться</a> или\n<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Ударить</a>.\n<div class=\"viewbox\">",
+  "prereqText": "Конструкция-спутник",
+  "prereqHtml": "Конструкция-спутник",
+  "fields": {},
+  "traits": [],
+  "url": "https://pf2.ru/feats/advanced%20construct%20companion",
+  "source": "Пушки и шестерни"
+ },
+ "feat-3056": {
+  "name": "Водолазная броня",
+  "html": "Вы модифицировали свою броню плавниками, роторами и другими устройствами, чтобы облегчить передвижение в воде, а также\nснабдили её механическими жабрами, которые помогают извлекать пригодный для дыхания воздух из воды. Нося эту инновацию,\nвы можете дышать под водой и получаете скорость плавания, равную вашей наземной скорости.",
+  "prereqText": "инновация брони",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--inventorinnovation\" data-key=\"inventorinnovation/1\" href=\"https://pf2.ru/inventorinnovations/armor\">инновация брони</a>",
+  "fields": {},
+  "traits": [
+   {
+    "slug": "modification",
+    "name": "Модификация"
+   }
+  ],
+  "url": "https://pf2.ru/feats/diving%20armor",
+  "source": "Пушки и шестерни"
+ },
+ "feat-3057": {
+  "name": "Оружие двойной формы",
+  "html": "Вы создали свою инновацию из сменных, сцепляющихся частей, которые можно использовать для его превращения в полностью\nдругой тип оружия. Когда вы выбираете эту черту, выберите простое или особое оружие 0 или 1 уровня. Это должно быть\nпростое оружие или другое, к которому у вас есть доступ. Это оружие становится второй конфигурацией вашей инновации.<br>\nВыберите новый набор модификаций оружия для этой новой конфигурации. Вы можете потратить два действия\n<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2297\" href=\"https://pf2.ru/actions/interact\">Взаимодействия</a>, чтобы переключать своё инновационное оружие между этими двумя конфигурациями. Эти\nдействия не обязательно должны выполняться последовательно, но если вы выполнили первое действие без второго, то оружие\nбудет нефункциональным, поскольку оно находится в промежуточном состоянии. Вес вашего оружия всегда равен большему Весу\nиз двух конфигураций, независимо от того, в какой конфигурации оно находится - если одно оружие меньше другого, вам все\nравно нужно держать под рукой все части оружия. Любые руны вашего инновационного оружия влияют на вторую конфигурацию,\nпока это соответствует обычным требованиям этого оружия.",
+  "prereqText": "инновация оружия",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--inventorinnovation\" data-key=\"inventorinnovation/3\" href=\"https://pf2.ru/inventorinnovations/weapon\">инновация оружия</a>",
+  "fields": {},
+  "traits": [
+   {
+    "slug": "modification",
+    "name": "Модификация"
+   }
+  ],
+  "url": "https://pf2.ru/feats/dual-form%20weapon",
+  "source": "Пушки и шестерни"
+ },
+ "feat-7075": {
+  "name": "Двойной драконий пинок",
+  "html": "Вы освоили впечатляющую вращательную технику боя вместе со своей конструкцией. Атакуя в унисон, вы в едином рывке двигаетесь по воздуху для нанесения совместного удара. Вы отдаёте Приказ своей конструкции-спутнику сражаться вместе с вами, после чего вы оба совершаете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2298\" href=\"https://pf2.ru/actions/leap\">Прыжок</a> в одном направлении, совершая безоружный <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> в начале или в конце Прыжка. Эта атака использует действия вашего компаньона на ход. Если оба Удара попадают по одному существу, объедините их урон для подсчёта с учётом <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2893\" href=\"https://pf2.ru/rules/immunities, weaknesses, and resistances?rule=2893\">уязвимостей и устойчивостей</a>.<br>\n<b>Нестабильная функция:</b> ваше вращение перемещает вас дальше и выше, чем обычное движение.  В то же время такая экстремальная обстановка рискует дезориентировать ваше изобретение. Добавьте дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/416\" href=\"https://pf2.ru/traits/unstable\">нестабильный</a> к Двойному драконьему пинку. Увеличьте дистанцию ваших Прыжков на 10 футов для горизонтального прыжка или на 5 футов для вертикального.",
+  "prereqText": "инновация конструкта",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--inventorinnovation\" data-key=\"inventorinnovation/2\" href=\"https://pf2.ru/inventorinnovations/construct\">инновация конструкта</a>",
+  "fields": {
+   "Требования": "ваша инновация конструкта находится рядом с вами"
+  },
+  "traits": [],
+  "url": "https://pf2.ru/feats/duo%20dragon%20kick",
+  "source": "Тянь-Ша. Руководство по персонажам"
+ },
+ "feat-3058": {
+  "name": "Специалист гаджетов",
+  "html": "Вместо того чтобы просто использовать свои гаджеты для различных улучшений и настроек, вы также создаёте несколько\nспециальных одноразовых гаджетов каждый день. Вы изучаете формулы трёх обычных или необычных гаджетов. Каждый день во\nвремя вашей ежедневной подготовки вы можете создать два временных гаджета из вашей книги формул. Гаджеты, который\nизготовлены таким способом, не требуют никаких ресурсов для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2385\" href=\"https://pf2.ru/actions/craft\">Создания</a> и не имеют рыночной стоимости. Они\nявляются временными предметами и разваливаются в следующую вашу ежедневную подготовку, если вы не использовали их. <br>\nЕсли вы мастер Ремесла, вы можете создать три гаджета ежедневно, а также вы получаете три дополнительных формулы обычных\nили необычных гаджетов. Если вы умелы в Ремесле на легендарном уровне, вы можете создавать четыре гаджета за день, и вы\nтакже получаете ещё три дополнительные формулы обычных или необычных гаджетов, имея 9 в общей сложности.",
+  "prereqText": "Экспертное Ремесло",
+  "prereqHtml": "Экспертное Ремесло",
+  "fields": {},
+  "traits": [],
+  "url": "https://pf2.ru/feats/gadget%20specialist",
+  "source": "Пушки и шестерни"
+ },
+ "feat-3059": {
+  "name": "Мегатонный удар",
+  "html": "Вы активируете приводы, взрывчатку и другие скрытые механизмы в своей инновации, чтобы совершить мощную атаку. Вы\nсовершаете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a>, нанося дополнительную кость урона оружием. Если вы как минимум 10 уровня, увеличьте это\nзначение до двух дополнительных костей урона, а если вы 18 уровня и больше - увеличьте урон на 3 дополнительных кости.\nТип Удара, который вы можете совершить, зависит от вашей инновации.\n<ul>\n<li>\n<b>Броня:</b> вы наносите Удар в ближнем бою безоружной атакой или оружием. Чтобы использовать для этого оружие\n    ближнего боя, вы должны заранее подготовить его с помощью специальных приспособлений во время ежедневной подготовки.\n  </li>\n<li>\n<b>Конструкт:</b> ваша инновация-конструкт наносит Удар.\n  </li>\n<li>\n<b>Оружие:</b> вы наносите Удар своим инновационным оружием.\n  </li>\n</ul>\n<b>Нестабильная функция:</b> вы вкладываете ещё больше мощи в Удар, хотя рискуете подвергнуть свою инновацию стрессовым\nвоздействиям. Добавьте дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/416\" href=\"https://pf2.ru/traits/unstable\">Нестабильный</a> к Мегатонному удару. Удар наносит ещё 1 дополнительную\nкость урона, итого 2 дополнительные кости на 4 уровне, 3 на 10 уровне и 4 на 18 уровне.<br>\n<b>Примечание:</b> если ваша инновация является <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/653\" href=\"https://pf2.ru/traits/minion\">подручным</a>, то он может совершить это действие вместо вас.",
+  "prereqText": "инновация брони, инновация конструкта или инновация оружия",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--inventorinnovation\" data-key=\"inventorinnovation/1\" href=\"https://pf2.ru/inventorinnovations/armor\">инновация брони</a>, <a class=\"item-link quicklink item-link--inventorinnovation\" data-key=\"inventorinnovation/2\" href=\"https://pf2.ru/inventorinnovations/construct\">инновация конструкта</a> или\n<a class=\"item-link quicklink item-link--inventorinnovation\" data-key=\"inventorinnovation/3\" href=\"https://pf2.ru/inventorinnovations/weapon\">инновация оружия</a>",
+  "fields": {},
+  "traits": [],
+  "url": "https://pf2.ru/feats/megaton%20strike",
+  "source": "Пушки и шестерни"
+ },
+ "feat-3060": {
+  "name": "Заводная стремительность",
+  "html": "Вы можете использовать нестабильные часовые механизмы в своей инновации, чтобы ускорить её работу. Вы получаете\n<a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/89\" href=\"https://pf2.ru/conditions/quickened\">ускорение</a> в этот ход. То, на что вы можете потратить это дополнительное действие, зависит от вашей\nинновации.\n<ul>\n<li>\n<b>Броня:</b> вы можете потратить дополнительное действие на <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2304\" href=\"https://pf2.ru/actions/step\">Шаг</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2305\" href=\"https://pf2.ru/actions/stride\">Перемещение</a> или на\n    другое действие передвижения, которое даётся вашей инновацией (например <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2381\" href=\"https://pf2.ru/actions/swim\">Плавание</a> если у вас есть\n    черта <a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/3056\" href=\"https://pf2.ru/feats/diving armor\">Водолазная броня</a>).\n  </li>\n<li>\n<b>Конструкт:</b> вы можете потратить дополнительное действие, чтобы отдать Команду своему инновационному конструкту\n    (или добавить 1 из действий, если вы тратите 2 действия на Команду своему конструкту).\n  </li>\n<li>\n<b>Оружие:</b> вы можете потратить дополнительное действие на <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> своей инновацией или на её\n    <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2196\" href=\"https://pf2.ru/rules/reload?rule=2196\">Перезарядку</a>.\n  </li>\n</ul>",
+  "prereqText": "инновация брони, инновация конструкта или инновация оружия",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--inventorinnovation\" data-key=\"inventorinnovation/1\" href=\"https://pf2.ru/inventorinnovations/armor\">инновация брони</a>, <a class=\"item-link quicklink item-link--inventorinnovation\" data-key=\"inventorinnovation/2\" href=\"https://pf2.ru/inventorinnovations/construct\">инновация конструкта</a> или\n<a class=\"item-link quicklink item-link--inventorinnovation\" data-key=\"inventorinnovation/3\" href=\"https://pf2.ru/inventorinnovations/weapon\">инновация оружия</a>",
+  "fields": {
+   "Условие": "начинается ваш ход"
+  },
+  "traits": [
+   {
+    "slug": "manipulate",
+    "name": "Манипуляция"
+   },
+   {
+    "slug": "unstable",
+    "name": "Нестабильный"
+   }
+  ],
+  "url": "https://pf2.ru/feats/clockwork%20celerity",
+  "source": "Пушки и шестерни"
+ },
+ "feat-3061": {
+  "name": "Панцирь конструкции",
+  "html": "Вы изменили свой конструкт так, что когда вы едете на нём, специальные пластины, впадины или что-то подобное формируют\nвокруг вас частичные барьеры для дополнительной защиты. Когда вы верхом на своём инновационном конструкте, у вас есть\nчастичное укрытие от всех атак, а не только от атак, где конструкт находится у них на пути. Кроме того, если ваш\nконструкт использует эманацию, когда вы едете на нём, например <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/902\" href=\"https://pf2.ru/actions/explode\">Взрыв</a>, вы можете выбрать, чтобы эта\nэманация не действовала на вас.",
+  "prereqText": "инновация конструкта",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--inventorinnovation\" data-key=\"inventorinnovation/2\" href=\"https://pf2.ru/inventorinnovations/construct\">инновация конструкта</a>",
+  "fields": {},
+  "traits": [],
+  "url": "https://pf2.ru/feats/construct%20shell",
+  "source": "Пушки и шестерни"
+ },
+ "feat-3062": {
+  "name": "Мегавольт",
+  "html": "Вы отводите немного электрической мощи от своей инновации в форме разряда, наносящего урон. Существа в 20-футовой линии\nот вашей инновации получают 3d4 урона электричеством с обычным испытанием Реакции против вашей классовой СЛ. Урон\nэлектричеством увеличивается на 1d4 на 8 уровне и каждые 2 уровня после него.<br>\n<b>Нестабильная функция:</b> вы перегружаете напряжение ещё сильнее. Добавьте к Мегавольту дескриптор\n<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/416\" href=\"https://pf2.ru/traits/unstable\">нестабильный</a>. Область увеличивается до 60-футовой линии, а кости урона увеличиваются с d4 до d12.<br>\nЕсли у вас есть классовая особенность Прорывная инновация, то при использовании нестабильного Мегавольта вы можете\nвыбрать областью 60-футовую или 90-футовую линию; если у вас есть классовая особенность Революционная инновация, то\nможете выбрать областью 60-футовую, 90-футовую или 120-футовую линию.<br>\n<b>Примечание:</b> если ваша инновация является <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/653\" href=\"https://pf2.ru/traits/minion\">подручным</a>, то он может совершить это действие вместо вас.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {},
+  "traits": [
+   {
+    "slug": "manipulate",
+    "name": "Манипуляция"
+   },
+   {
+    "slug": "electricity",
+    "name": "Электричество"
+   }
+  ],
+  "url": "https://pf2.ru/feats/megavolt",
+  "source": "Пушки и шестерни"
+ },
+ "feat-7076": {
+  "name": "Шёлковый браслет",
+  "html": "Вдохновляясь образом <a class=\"item-link quicklink item-link--deity\" data-key=\"deity/281\" href=\"https://pf2.ru/deities/desna\">Дезны</a>, принимающей облик гигантской шёлковой моли в Тянь-Ша, вы прикрепили к своему изобретению браслет, который создаёт сверхпрочные шёлковые нити, смешанные с ядом. Вы можете выпустить это вещество как часть атаки, совершив <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> в ближнем бою. При попадании цель получает урон от Удара как обычно и должна пройти испытание Стойкости против вашей классовой СЛ со следующими эффектами.<br>\n<b>Критический успех:</b> цель избегает эффекта.<br>\n<b>Успех:</b> шёлк накладывает штраф состояния –10 футов ко всем скоростям цели на 1 раунд.<br>\n<b>Провал:</b> при провале цель получает дополнительно 1d4 <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительного урона ядом</a>. Урон ядом увеличивается до 2d4 на 12 уровне и до 3d4 на 18 уровне.<br>\n<b>Критический провал:</b> аналогичен провалу, и цель получает состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/81\" href=\"https://pf2.ru/conditions/immobilized\">неподвижность</a> до конца её следующего хода.",
+  "prereqText": "инновация брони, инновация конструкта или инновация оружия",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--inventorinnovation\" data-key=\"inventorinnovation/1\" href=\"https://pf2.ru/inventorinnovations/armor\">инновация брони</a>, <a class=\"item-link quicklink item-link--inventorinnovation\" data-key=\"inventorinnovation/2\" href=\"https://pf2.ru/inventorinnovations/construct\">инновация конструкта</a> или <a class=\"item-link quicklink item-link--inventorinnovation\" data-key=\"inventorinnovation/3\" href=\"https://pf2.ru/inventorinnovations/weapon\">инновация оружия</a>",
+  "fields": {
+   "Доступ": "персонаж родом из Тянь-Ша"
+  },
+  "traits": [
+   {
+    "slug": "manipulate",
+    "name": "Манипуляция"
+   }
+  ],
+  "url": "https://pf2.ru/feats/silk%20bracelet",
+  "source": "Тянь-Ша. Руководство по персонажам"
+ },
+ "feat-3063": {
+  "name": "Визуальное качество",
+  "html": "Вы нашли способ использовать мешанину из устройств для улучшения своих зрительных способностей в любой ситуации. Вы\nполучаете ночное зрение и сумеречное зрение, и вы можете видеть <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/83\" href=\"https://pf2.ru/conditions/invisible\">невидимых</a> существ и предметы как\nполупрозрачные формы, хотя эти фигуры достаточно нечёткие, чтобы восприниматься вами в <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/62\" href=\"https://pf2.ru/conditions/concealed\">плохой видимости</a>.<br>\nЕсли какой-то эффект дал вам состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/59\" href=\"https://pf2.ru/conditions/blinded\">слепота</a>, то этот эффект должен пройти проверку нейтрализации\nпротив вашей классовой СЛ, с вашим кругом нейтрализации равным половине вашего уровня, округлённую в большую сторону.\nПри проваленной проверке нейтрализации вы не слепнете, так как ваши разнообразные устройства компенсируют это.",
+  "prereqText": "",
+  "prereqHtml": "",
+  "fields": {},
+  "traits": [],
+  "url": "https://pf2.ru/feats/visual%20fidelity",
+  "source": "Пушки и шестерни"
+ },
+ "feat-7077": {
+  "name": "Установка морских мин сидао",
+  "html": "Вы оснастили своё броневое изобретение устройством, которое может безопасно синтезировать две морские мины в день, храня их в защищённом отсеке. Вы должны находиться под водой, чтобы использовать это действие, и мины взрываются только под водой.<br>\nВы размещаете мину на свободную клетку в пределах вашей досягаемости. Мина взводится для взрыва, когда существо небольшого или большего <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2359\" href=\"https://pf2.ru/rules/size, space, and reach?rule=2359\">размера</a> перемещается на её клетку, или когда вы Взаимодействуете для Активации кнопки дистанционного подрыва вашего устройства, которая взрывает одну мину на расстоянии до 50 футов. В ходе 1 минутной активности вы можете спрятать мину. Существа могут обнаружить спрятанную мину так же, как любую ловушку или опасность, используя СЛ вашего Ремесла как СЛ Скрытности. Если вы не Скрываете мину, её положение очевидно.<br>\nЛюбое существо в пределах 5-футовой <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2387\" href=\"https://pf2.ru/rules/emanation?rule=2387\">эманации</a> вокруг мины при её детонации получает 3d4 дробящего урона и 1d4 колющего урона, проходя обычное испытание Реакции против вашей классовой СЛ. Дробящий урон ваших мин увеличивается на 1d4 на 8 уровне и каждые 2 уровня после этого. Любые мины, которые не взорвались к моменту вашей ежедневной подготовки, становятся инертными и безопасными.<br>\n<b>Нестабильная функция:</b> вы выходите за пределы норм безопасности вашего устройства, заставляя его синтезировать и запускать дополнительные морские мины, превышая дневной лимит. Добавьте дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/416\" href=\"https://pf2.ru/traits/unstable\">нестабильный</a> к Установке морских мин сидао. Вы создаёте до 3 дополнительных морских мины, которые можете немедленно разместить на разных свободных пространствах на расстоянии до 30 футов.",
+  "prereqText": "Водолазная броня",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/3056\" href=\"https://pf2.ru/feats/diving armor\">Водолазная броня</a>",
+  "fields": {
+   "Доступ": "персонаж родом из Тянь-Ша"
+  },
+  "traits": [],
+  "url": "https://pf2.ru/feats/xidao%20sea%20mine%20drop",
+  "source": "Тянь-Ша. Руководство по персонажам"
+ },
+ "feat-3064": {
+  "name": "Гигатонный удар",
+  "html": "Когда вы используете полностью заряженный Мегатонный удар, вы можете оттолкнуть своих противников. Когда вы успешно\nсовершаете <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a>, используя <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/416\" href=\"https://pf2.ru/traits/unstable\">Нестабильный</a> Мегатонный удар, ваша цель должна пройти испытание\nСтойкости против вашей классовой СЛ.<br>\n<b>Критический успех:</b> существо избегает эффекта.<br>\n<b>Успех:</b> существо отталкивается назад на 5 футов.<br>\n<b>Провал:</b> существо отталкивается назад на 10 футов.<br>\n<b>Критический провал:</b> существо отталкивается назад на 20 футов.<br>\n<b>Примечание:</b> если ваша инновация является <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/653\" href=\"https://pf2.ru/traits/minion\">подручным</a>, то этот эффект применяется к его нестабильному\nМегатонному удару.",
+  "prereqText": "Мегатонный удар",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/3059\" href=\"https://pf2.ru/feats/megaton strike\">Мегатонный удар</a>",
+  "fields": {},
+  "traits": [],
+  "url": "https://pf2.ru/feats/gigaton%20strike",
+  "source": "Пушки и шестерни"
+ },
+ "feat-7078": {
+  "name": "Рёв сторожевого льва",
+  "html": "Ваше изобретение усилено пластинами в форме открытых пастей сторожевых львов. Вы можете зарядить их для испускания потока звуковой энергии, напоминающего мощный рык льва. Все существа в пределах 20-футовой <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2388\" href=\"https://pf2.ru/rules/line?rule=2388\">линии</a> от вашего изобретения получают 2d8 урона <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2308\" href=\"https://pf2.ru/rules/step 2: damage type?rule=2308\">звуком</a>, совершая обычное испытание Стойкости против вашей классовой СЛ. Существа, провалившие это испытание, становятся <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнутыми врасплох</a> на 1 раунд. Урон от этого эффекта увеличивается на 1d8 на 10 уровне и каждые 2 уровня после этого.<br>\n<b>Нестабильная функция:</b> вы нажимаете скрытые переключатели в пластинах сторожевого льва, увеличивая их досягаемость и мощность. Добавьте дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/416\" href=\"https://pf2.ru/traits/unstable\">нестабильный</a> к Рёву сторожевого льва. Дистанция вашего рёва увеличивается до 60-футовой линии. Существа, которые успешно (но не критически успешно) прошли испытание, также становятся застигнутыми врасплох на 1 раунд. Ваше изобретение усилено пластинами в форме открытых пастей сторожевых львов. Вы можете зарядить их для испускания потока звуковой энергии, напоминающего мощный рык льва.<br>\n<b>Примечание:</b> если ваше изобретение является спутником, оно может совершить это действие вместо вас.",
+  "prereqText": "инновация брони, инновация конструкта или инновация оружия",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--inventorinnovation\" data-key=\"inventorinnovation/1\" href=\"https://pf2.ru/inventorinnovations/armor\">инновация брони</a>, <a class=\"item-link quicklink item-link--inventorinnovation\" data-key=\"inventorinnovation/2\" href=\"https://pf2.ru/inventorinnovations/construct\">инновация конструкта</a> или <a class=\"item-link quicklink item-link--inventorinnovation\" data-key=\"inventorinnovation/3\" href=\"https://pf2.ru/inventorinnovations/weapon\">инновация оружия</a>",
+  "fields": {},
+  "traits": [
+   {
     "slug": "sonic",
-    "name": "Sonic"
+    "name": "Звук"
+   },
+   {
+    "slug": "auditory",
+    "name": "Слух"
+   }
+  ],
+  "url": "https://pf2.ru/feats/guardian%20lion%20roar",
+  "source": "Тянь-Ша. Руководство по персонажам"
+ },
+ "feat-3065": {
+  "name": "Невероятная конструкция-спутник",
+  "html": "Благодаря вашей продолжительной возне с конструкцией-спутником, она достигла нового, поразительного этапа инженерной\nмысли, улучшив все свои характеристики. Ваша конструкция-спутник становится <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/1613\" href=\"https://pf2.ru/rules/incredible construct companions?rule=1613\">Невероятной конструкцией-спутником</a>.\n<div class=\"viewbox\">",
+  "prereqText": "Продвинутая конструкция-спутник",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/3055\" href=\"https://pf2.ru/feats/advanced construct companion\">Продвинутая конструкция-спутник</a>",
+  "fields": {},
+  "traits": [],
+  "url": "https://pf2.ru/feats/incredible%20construct%20companion",
+  "source": "Пушки и шестерни"
+ },
+ "feat-3066": {
+  "name": "Многообразие модификаций",
+  "html": "Вы улучшаете вашу инновацию, используя изобретательные ухищрения, так что теперь вы можете добавить в него другую\nначальную модификацию, не нарушая его структуры. Ваша инновация получает дополнительную начальную модификацию из списка\nмодификаций, соответствующих типу инновации.",
+  "prereqText": "изобретатель",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/19\" href=\"https://pf2.ru/classes/inventor?tab=details\">изобретатель</a>",
+  "fields": {},
+  "traits": [
+   {
+    "slug": "modification",
+    "name": "Модификация"
+   }
+  ],
+  "url": "https://pf2.ru/feats/manifold%20modifications",
+  "source": "Пушки и шестерни"
+ },
+ "feat-3067": {
+  "name": "Перегрузка союзника",
+  "html": "Вы быстро перекидываете часть своих заряженных механизмов союзнику, ненадолго делясь с ним своими преимуществами.\nВыберите союзника в пределах 30 футов. До конца его следующего хода, его <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удары</a> наносят дополнительный\nурон, равный половине вашего модификатора Интеллекта или полному модификатору вашего Интеллекта, если вы были в\nКритической перегрузке. Союзник не получает увеличенный урон от Экспертной, Мастерской или Легендарной перегрузки.",
+  "prereqText": "Перегрузка",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/901\" href=\"https://pf2.ru/actions/overdrive\">Перегрузка</a>",
+  "fields": {
+   "Требования": "вы находитесь в состоянии Перегрузки"
+  },
+  "traits": [
+   {
+    "slug": "manipulate",
+    "name": "Манипуляция"
+   }
+  ],
+  "url": "https://pf2.ru/feats/overdrive%20ally",
+  "source": "Пушки и шестерни"
+ },
+ "feat-3068": {
+  "name": "Вездесущие гаджеты",
+  "html": "Они думали, что вы использовали все свои устройства, но они ошибались! У вас в рукаве есть чуть больше гаджетов, чем\nожидают окружающие. Увеличьте количество временных гаджетов, которые вы можете создавать каждый день, на 2.<br>\n<b>Примечание:</b> вы можете выбрать эту способность второй раз, если вы 14 уровня или больше.",
+  "prereqText": "Специалист гаджетов",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/3058\" href=\"https://pf2.ru/feats/gadget specialist\">Специалист гаджетов</a>",
+  "fields": {},
+  "traits": [],
+  "url": "https://pf2.ru/feats/ubiquitous%20gadgets",
+  "source": "Пушки и шестерни"
+ },
+ "feat-3069": {
+  "name": "Отвлекающий взрыв",
+  "html": "Ваши противники думают, что могут сконцентрироваться на чём-то другом, пока вы рядом? Ох, вы их ещё как отвлечёте!\nНанесите <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> по спровоцировавшему существу оружием ближнего боя или <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">безоружной</a> атакой,\nкоторые получают преимущество от вашего Наступательного импульса. Этот Удар не считается к вашему штрафу за\nпоследовательные атаки, и ваш штраф за последовательные атаки не применяется к этому Удару.<br>\n<b>Нестабильная функция:</b> вы делаете всё возможное, чтобы создать взрывное отвлечение. Добавьте дескриптор\n<a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/416\" href=\"https://pf2.ru/traits/unstable\">нестабильный</a> к Отвлекающему взрыву. Если атака попадает, вы срываете спровоцировавшее действие с\nконцентрацией.<br>\n<b>Примечание:</b> если ваша инновация является <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/653\" href=\"https://pf2.ru/traits/minion\">подручным</a>, то он может совершить это ответное действие\nвместо вас, несмотря на то, что подручные обычно не могут совершать ответные действия или действовать вне своего хода.\nОн использует ваше ответное действие на этот ход, чтобы сделать это.",
+  "prereqText": "Изобретатель",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/19\" href=\"https://pf2.ru/classes/inventor?tab=details\">Изобретатель</a>",
+  "fields": {
+   "Условие": "существо в зоне вашей досягаемости использует действие с дескриптором <span class=\"rhombus-wrap\">"
+  },
+  "traits": [
+   {
+    "slug": "manipulate",
+    "name": "Манипуляция"
+   }
+  ],
+  "url": "https://pf2.ru/feats/distracting%20explosion",
+  "source": "Пушки и шестерни"
+ },
+ "feat-3070": {
+  "name": "Электризовать броню",
+  "html": "Вы электризуете свою броню, чтобы наказать врагов, посмевших атаковать вас. На 1 раунд любые существа, которые\nприкасаются к вам или бьют вас <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/719\" href=\"https://pf2.ru/traits/unarmed\">безоружной</a> атакой ближнего боя или не <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/684\" href=\"https://pf2.ru/traits/reach\">длинным</a> оружием\nближнего боя, получают 1d4 урона электричеством. Эффект заканчивается, если вы перестаёте носить свою инновационную\nброню.<br>\nЕсли у вас есть классовая особенность Революционная инновация, урон увеличивается до 2d4.<br>\n<b>Нестабильная функция:</b> вы создаёте нестабильную цепную реакцию, выпускающую бесчисленные искры, пляшущие на вашей\nброне. Добавьте дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/416\" href=\"https://pf2.ru/traits/unstable\">Нестабильный</a> к Электризовать броню. Эффект длиться 1 минуту вместо 1 раунда, а\nкости урона увеличиваются с d4 до d12.",
+  "prereqText": "инновация брони",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--inventorinnovation\" data-key=\"inventorinnovation/1\" href=\"https://pf2.ru/inventorinnovations/armor\">инновация брони</a>",
+  "fields": {
+   "Требования": "вы носите свою инновационную броню"
+  },
+  "traits": [
+   {
+    "slug": "manipulate",
+    "name": "Манипуляция"
+   }
+  ],
+  "url": "https://pf2.ru/feats/electrify%20armor",
+  "source": "Пушки и шестерни"
+ },
+ "feat-7079": {
+  "name": "Возмездие геобуксона",
+  "html": "Ваша броня имеет выдвижную оболочку, покрытую шипами, напоминающую тяжёлобронированные геобуксоны Хванггота или «черепашьи корабли». Оболочка разворачивается по вашему телу, давая вам ситуативный бонус +4 к КБ и <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2318\" href=\"https://pf2.ru/rules/resistance?rule=2318\">устойчивость</a> 2 к дробящему, колющему и режущему урону до конца вашего следующего хода. Шипастые цепи, приводимые в движение небольшими взрывами чёрного пороха, также вырываются из оболочки, нанося 3d4 колющего урона и 2 <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительного урона огнём</a> всем существам в пределах 5-футовой <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2387\" href=\"https://pf2.ru/rules/emanation?rule=2387\">эманации</a>.",
+  "prereqText": "инновация брони",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--inventorinnovation\" data-key=\"inventorinnovation/1\" href=\"https://pf2.ru/inventorinnovations/armor\">инновация брони</a>",
+  "fields": {
+   "Доступ": "персонаж родом из Тянь-Ша",
+   "Условие": "вы получаете урон"
+  },
+  "traits": [
+   {
+    "slug": "modification",
+    "name": "Модификация"
+   },
+   {
+    "slug": "unstable",
+    "name": "Нестабильный"
+   },
+   {
+    "slug": "fire",
+    "name": "Огонь"
+   }
+  ],
+  "url": "https://pf2.ru/feats/geobukseon%20retaliation",
+  "source": "Тянь-Ша. Руководство по персонажам"
+ },
+ "feat-3071": {
+  "name": "Союзное усиление",
+  "html": "Вы возитесь не только со своей инновацией, но и с оружием союзников (разумеется, для их же пользы). Выберите союзника в\nвашей зоне досягаемости и одно из его оружий. Совершите проверку Ремесла против высокой СЛ для вашего\nуровня.<br>\n<b>Успех:</b> на 1 минуту, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удары</a> выбранного союзника с выбранным оружием получают такой же Наступательный импульс, как и\nу вашей инновации.<br>\n<b>Критический провал:</b> ваш союзник получает урон такого же типа и количества, что и обычно причиняет ваш Наступательный импульс при успешном\nУдаре.",
+  "prereqText": "Наступательный импульс",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/19\" href=\"https://pf2.ru/classes/inventor?tab=details\">Наступательный импульс</a>",
+  "fields": {
+   "Частота": "1 в 10 минут"
+  },
+  "traits": [
+   {
+    "slug": "manipulate",
+    "name": "Манипуляция"
+   }
+  ],
+  "url": "https://pf2.ru/feats/helpful%20tinkering",
+  "source": "Пушки и шестерни"
+ },
+ "feat-3072": {
+  "name": "Точное указание",
+  "html": "Ага! Вы точно указываете на слабые места ваших противников, чтобы помочь своему конструкту уничтожить их. При Точном\nуказании, обозначьте врага, которого можете видеть. Если ваше следующее действие - Команда своему конструкту, то он до\nконца хода получает ситуативный бонус +2 к броскам атаки против обозначенного врага. Если вы используете 2 действия для\nКоманды, то ситуативный бонус равен +3 или, если у вас легендарное Ремесло, то +4.",
+  "prereqText": "Инновация конструкта",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--inventorinnovation\" data-key=\"inventorinnovation/2\" href=\"https://pf2.ru/inventorinnovations/construct\">Инновация конструкта</a>",
+  "fields": {},
+  "traits": [],
+  "url": "https://pf2.ru/feats/lock%20on",
+  "source": "Пушки и шестерни"
+ },
+ "feat-3073": {
+  "name": "Модуляция усиления",
+  "html": "Вас не устраивает постоянное использование только одного вида импульса, поэтому вы научились модулировать между\nнесколькими возможностями одновременно. Выберите два дополнительных <a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/19\" href=\"https://pf2.ru/classes/inventor?tab=details\">наступательных импульса</a>. Вы можете\nиспользовать действие <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2297\" href=\"https://pf2.ru/actions/interact\">Взаимодействие</a>, чтобы изменить наступательный импульс, который воздействует на\nваше оружие в данный момент, на тот, что вы выбрали классовой особенностью или на те два, что вы выбрали дополнительно. Если у\nвашего оружия есть дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/807\" href=\"https://pf2.ru/traits/modular\">Модульное</a>, то вы можете изменить наступательный импульс частью\nВзаимодействия для использования этого дескриптора.",
+  "prereqText": "наступательный импульс",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/19\" href=\"https://pf2.ru/classes/inventor?tab=details\">наступательный импульс</a>",
+  "fields": {},
+  "traits": [
+   {
+    "slug": "manipulate",
+    "name": "Манипуляция"
+   }
+  ],
+  "url": "https://pf2.ru/feats/boost%20modulation",
+  "source": "Пушки и шестерни"
+ },
+ "feat-7080": {
+  "name": "Небесная какофония",
+  "html": "Ваше оружие содержит камеру детонации, запускающую фейерверки, бенгальские огни и гранулы чёрного пороха, которые шипят, извиваются и разбрасываются по земле с оглушительным грохотом, способным разозлить весь Небесный Двор. Все существа в пределах 15-футового <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2386\" href=\"https://pf2.ru/rules/cone?rule=2386\">конуса</a>, исходящего от вашего изобретения, получают 3d4 урона <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/604\" href=\"https://pf2.ru/traits/fire\">огнём</a> и 3d4 урона <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/697\" href=\"https://pf2.ru/traits/sonic\">звуком</a> (обычное испытание Стойкости против вашей классовой СЛ). Урон как огнём, так и звуком увеличивается на 1d4 на 14 уровне и каждые 2 уровня после этого. Зона, поражённая конусом, становится <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/2366\" href=\"https://pf2.ru/rules/difficult terrain?rule=2366\">пересечённой местностью</a> до начала вашего следующего хода. Существа, перемещающиеся через эту зону, должны успешно пройти испытание Реакции против вашей классовой СЛ или получить 2d4 <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительного урона огнём</a>.<br>\n<b>Нестабильная функция:</b> вы энергично трясёте оружием, заставляя его испускать ещё больше пиротехнических снарядов. Добавьте дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/416\" href=\"https://pf2.ru/traits/unstable\">нестабильный</a> к Небесной какофонии. Зона увеличивается до 30-футового конуса, а все кости урона увеличиваются с d4 до d8.",
+  "prereqText": "инновация оружия",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--inventorinnovation\" data-key=\"inventorinnovation/3\" href=\"https://pf2.ru/inventorinnovations/weapon\">инновация оружия</a>",
+  "fields": {
+   "Доступ": "персонаж родом из Тянь-Ша"
+  },
+  "traits": [
+   {
+    "slug": "sonic",
+    "name": "Звук"
    },
    {
     "slug": "visual",
-    "name": "Visual"
+    "name": "Зрение"
+   },
+   {
+    "slug": "manipulate",
+    "name": "Манипуляция"
+   },
+   {
+    "slug": "fire",
+    "name": "Огонь"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=7080",
-  "source": "Tian Xia Character Guide pg. 111",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/celestial%20cacophony",
+  "source": "Тянь-Ша. Руководство по персонажам"
  },
  "feat-3074": {
-  "name": "Contingency Gadgets",
-  "html": "<p>You are too brilliant to be caught off guard, and you always have just the right gadget for the situation. When you prepare your <a href=\"https://2e.aonprd.com/Equipment.aspx?Category=15&amp;Subcategory=71\">gadgets</a> during your daily preparations, you can choose to leave one of them as a contingency gadget that you keep ready for just this situation, rather than declaring which gadget you're making. You can pull the contingency gadget out using an Interact action, at which point you must choose which gadget you had prepared as a contingency.</p><p>If you're legendary in <a href=\"https://2e.aonprd.com/Skills.aspx?ID=4\">Crafting</a>, you can leave two contingency gadgets during your daily preparations, instead of just one.</p>",
-  "prereqText": "Gadget Specialist",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=3058\">Gadget Specialist</a>",
+  "name": "Экстренные гаджеты",
+  "html": "Вы слишком гениальны, чтобы вас можно было застать врасплох, и у вас всегда под рукой есть подходящий для ситуации\nгаджет. Когда вы подготавливаете свои гаджеты во время ежедневной подготовки, вы можете оставить один из них как\nэкстренный, который вы держите при себе на крайний случай, вместо того, чтобы указывать, какой конкретно гаджет вы\nделаете. Вы можете вытащить экстренный гаджет действием <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2297\" href=\"https://pf2.ru/actions/interact\">Взаимодействие</a>, в этот момент вы должны выбрать,\nкакое именно устройство вы подготовили в качестве экстренного.<br>\nЕсли у вы владеете Ремеслом на легендарном уровне, вы можете оставить два гаджета в качестве экстренных во\nвремя ежедневной подготовки, а не один.",
+  "prereqText": "Специалист гаджетов",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/3058\" href=\"https://pf2.ru/feats/gadget specialist\">Специалист гаджетов</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3074",
-  "source": "Guns & Gears (Remastered) pg. 29",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/contingency%20gadgets",
+  "source": "Пушки и шестерни"
  },
  "feat-3075": {
-  "name": "Deep Freeze",
-  "html": "<p>You vent a jet of supercooled fluid from your innovation, damaging a foe and slowing it down. Target one creature within 60 feet. That creature takes cold damage equal to your level, with effects depending on its Reflex save.</p><p><b>Critical Success</b> The target is unaffected.</p><p><b>Success</b> The target takes half damage and takes a –5-foot status penalty to its Speeds for 1 round.</p><p><b>Failure</b> The target takes full damage and takes a –10-foot status penalty to its Speeds for 1 round.</p><p><b>Critical Failure</b> The target takes double damage, is <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=35\">slowed 1</a> for 1 round, and takes a –15-foot status penalty to its Speeds for 1 round. <b>Unstable Function</b> Your innovation discharges an enormous cone of supercooled fluid, potentially causing cascading failures. Add the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=416\">unstable</a> trait to Deep Freeze. The ability affects all creatures within a 60-foot cone instead of a single target, and it deals cold damage equal to double your level instead of equal to your level.</p><p>If you have the revolutionary innovation class feature, you can choose a 60-foot or 90-foot cone when you use an unstable Deep Freeze.</p><p><b>Special</b> If your innovation is a <a href=\"https://2e.aonprd.com/Traits.aspx?ID=109\">minion</a>, it can take this action rather than you.</p>",
+  "name": "Глубокая заморозка",
+  "html": "Вы выпускаете струю ледяной жидкости из своей инновации, нанося урон противникам и замедляя их. Выберите одно существо в\nпределах 60 футов. Это существо получает урон холодом, равный вашему уровню, с эффектами, зависящими от результата его\nиспытания Реакции.<br>\n<b>Критический успех:</b> цель избегает эффекта.<br>\n<b>Успех:</b> цель получает половину урона и штраф –5 к скоростям на 1 раунд.<br>\n<b>Провал:</b> цель получает полный урон и штраф –10 к скоростям на 1 раунд.<br>\n<b>Критический провал:</b> цель получает двойной урон, состояние <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/92\" href=\"https://pf2.ru/conditions/slowed\">замедление 1</a>, а также штраф –15 к скоростям на 1 раунд.<br>\n<b>Нестабильная функция:</b> ваша инновация выбрасывает огромный поток ледяной жидкости, что может привести к каскадному\nсбою. Добавьте дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/416\" href=\"https://pf2.ru/traits/unstable\">нестабильный</a> к \"Глубокой заморозке\". Способность затрагивает всех существ в\nпределах 60-футового конуса вместо одной цели и наносит урон холодом, равный вашему удвоенному уровню.<br>\nЕсли у вас есть классовая особенность Революционная инновация, вы можете выбрать 60-футовый или 90-футовый конус, когда\nприменяете Глубокую заморозку.<br>\n<b>Примечание:</b> если ваша инновация является <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/653\" href=\"https://pf2.ru/traits/minion\">подручным</a>, то он может совершить это действие вместо вас.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {},
   "traits": [
    {
-    "slug": "cold",
-    "name": "Cold"
+    "slug": "manipulate",
+    "name": "Манипуляция"
    },
    {
-    "slug": "manipulate",
-    "name": "Manipulate"
+    "slug": "cold",
+    "name": "Холод"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3075",
-  "source": "Guns & Gears (Remastered) pg. 29",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/deep%20freeze",
+  "source": "Пушки и шестерни"
  },
  "feat-3076": {
-  "name": "Gigavolt",
-  "html": "<p>When you unleash electricity from your innovation, you can bounce it off obstacles, creating a field of electric death. When you use Megavolt, each time your line of electricity hits a solid barrier, such as a wall, it bounces off at an angle of your choice and continues until you have reached the full length of the line. Even if a creature is in the area from multiple bounces, it takes the damage only once.</p>",
-  "prereqText": "Megavolt",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=3062\">Megavolt</a>",
+  "name": "Гигавольт",
+  "html": "Когда вы высвобождаете электричество из своей инновации, оно может отскакивать от препятствий, создавая поле\nэлектрической смерти. При использовании Мегавольта, каждый раз, когда линия электроэнергии натыкается на прочную\nпреграду, например на стену, она отражается под выбранным вами углом и продолжает движение до тех пор, пока не достигнет\nполной длинны. Даже если через существо проходит несколько таких отскакиваний, оно получает урон только один раз.",
+  "prereqText": "Мегавольт",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/3062\" href=\"https://pf2.ru/feats/megavolt\">Мегавольт</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3076",
-  "source": "Guns & Gears (Remastered) pg. 30",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/gigavolt",
+  "source": "Пушки и шестерни"
  },
  "feat-3077": {
-  "name": "Shared Overdrive",
-  "html": "<p>You've experimented enough on your teammates to transfer a substantial number of powered-up gizmos to them, enabling one of your allies to benefit from the full effects and duration of your <a href=\"https://2e.aonprd.com/Actions.aspx?ID=901\">Overdrive</a>. The first time you use Overdrive Ally during a given Overdrive, the effect lasts for the remainder of the duration of your Overdrive, instead of just until the end of the target's next turn. Any further uses of Overdrive Ally during the same Overdrive have their normal duration, per Overdrive Ally.</p><p><a href=\"https://2e.aonprd.com/Feats.aspx?ID=3089\">Ubiquitous Overdrive</a></p>",
-  "prereqText": "Overdrive Ally",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=3067\">Overdrive Ally</a>",
+  "name": "Разделённая перегрузка",
+  "html": "Вы достаточно поэкспериментировали со своими товарищами, чтобы передать им значительное количество усиленных\nприспособлений, позволяя одному из ваших союзников в полной мере воспользоваться эффектами и продолжительностью вашей\n<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/901\" href=\"https://pf2.ru/actions/overdrive\">Перегрузки</a>. Когда вы впервые используете Перегрузку союзника во время действующей Перегрузки, эффект\nсохраняется до конца вашей Перегрузки, а не до конца следующего хода цели. Любые последующие использования Перегрузки\nсоюзника во время той же Перегрузки имеют обычную длительность для этого действия.",
+  "prereqText": "Перегрузка союзника",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/3067\" href=\"https://pf2.ru/feats/overdrive ally\">Перегрузка союзника</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3077",
-  "source": "Guns & Gears (Remastered) pg. 30",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/shared%20overdrive",
+  "source": "Пушки и шестерни"
  },
  "feat-3078": {
-  "name": "Explosive Maneuver",
-  "html": "<p>Thanks to a hidden experimental feature you built into your weapon, your weapon explosively deploys levers, tangling hooks, or similar mechanisms to provide significant assistance when you perform a combat maneuver. When you use Explosive Maneuver, choose <a href=\"https://2e.aonprd.com/Actions.aspx?ID=35\">Grapple</a>, <a href=\"https://2e.aonprd.com/Actions.aspx?ID=38\">Shove</a>, or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=40\">Trip</a>. Your weapon innovation must have a weapon trait that matches the action you chose (for instance, to choose Grapple, your weapon must have the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=184\">grapple</a> trait). You take the chosen action against the same foe as your previous successful Strike, using the same multiple attack penalty as your previous successful Strike. You still increase your multiple attack penalty after the Grapple, Shove, or Trip, as normal.</p>",
-  "prereqText": "weapon innovation",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Innovations.aspx?ID=3\">weapon innovation</a>",
+  "name": "Взрывной манёвр",
+  "html": "Благодаря потайной экспериментальной функции, которую вы встроили в своё оружие, оно взрывом выпускает упоры,\nцепляющиеся крюки или похожие механизмы, оказывая значительную помощь при выполнении боевого приёма. Когда вы\nиспользуете Взрывной манёвр, выберите <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2376\" href=\"https://pf2.ru/actions/grapple\">Захват</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2380\" href=\"https://pf2.ru/actions/shove\">Толчок</a> или <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2382\" href=\"https://pf2.ru/actions/trip\">Сбивание с ног</a>. Ваше\nоружие должно иметь дескриптор, соответствующий выбранному действию (например, для Захвата ваше оружие должно иметь\nдескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/619\" href=\"https://pf2.ru/traits/grapple\">Хваткое</a>). Вы выполняете выбранное действие против того же противника, которого вы до этого\nуспешно Ударили, используя тот же штраф за последовательные атаки, что и ваш предыдущий успешный Удар. Вы, как обычно,\nувеличиваете свой штраф за последовательные атаки после Захвата, Толчка или Сбивания с ног.",
+  "prereqText": "инновация оружия",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--inventorinnovation\" data-key=\"inventorinnovation/3\" href=\"https://pf2.ru/inventorinnovations/weapon\">инновация оружия</a>",
   "fields": {
-   "Requirements": "Your last action was a successful Strike against a foe using your weapon innovation."
+   "Требования": "вашим прошлым действием был успешный Удар по противнику с помощью вашего инновационного оружия"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3078",
-  "source": "Guns & Gears (Remastered) pg. 30",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/explosive%20maneuver",
+  "source": "Пушки и шестерни"
  },
  "feat-3079": {
-  "name": "Paragon Companion",
-  "html": "<p>Your construct companion has reached the pinnacle of form and function. Your construct companion becomes a <a href=\"https://2e.aonprd.com/Rules.aspx?ID=1614\">paragon construct companion</a>.</p>",
-  "prereqText": "Incredible Construct Companion",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=3065\">Incredible Construct Companion</a>",
+  "name": "Эталонный спутник",
+  "html": "Ваша конструкция-спутник достигла вершины совершенства формы и функциональности. Она становится <a class=\"item-link quicklink link--popup item-link--rules\" data-key=\"rules/1614\" href=\"https://pf2.ru/rules/paragon construct companions?rule=1614\">Эталонной конструкцией-спутником</a>.\n<div class=\"viewbox\">",
+  "prereqText": "Невероятная конструкция-спутник",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/3065\" href=\"https://pf2.ru/feats/incredible construct companion\">Невероятная конструкция-спутник</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3079",
-  "source": "Guns & Gears (Remastered) pg. 30",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/paragon%20companion",
+  "source": "Пушки и шестерни"
  },
  "feat-3080": {
-  "name": "Soaring Armor",
-  "html": "<p>Whether through a release of jets of flame, propeller blades, sonic bursts, streamlined aerodynamic structure, electromagnetic fields, or some combination of the above, you've managed to free your innovation from the bonds of gravity! While wearing your innovation, you gain a fly Speed equal to your land Speed.</p>",
-  "prereqText": "armor innovation",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Innovations.aspx?ID=1\">armor innovation</a>",
+  "name": "Парящая броня",
+  "html": "С помощью струй пламени, лопастей пропеллера, звуковых взрывов, обтекаемой аэродинамической структуры, электромагнитных\nполей или какой-либо комбинации из вышеперечисленного, вам удалось освободить свою инновацию от оков гравитации! Когда\nваша инновация надета, вы получаете скорость полёта, равную вашей наземной скорости.",
+  "prereqText": "инновация брони",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--inventorinnovation\" data-key=\"inventorinnovation/1\" href=\"https://pf2.ru/inventorinnovations/armor\">инновация брони</a>",
   "fields": {},
   "traits": [
    {
     "slug": "modification",
-    "name": "Modification"
+    "name": "Модификация"
    }
   ],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3080",
-  "source": "Guns & Gears (Remastered) pg. 30",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/soaring%20armor",
+  "source": "Пушки и шестерни"
  },
  "feat-3081": {
-  "name": "Unstable Redundancies",
-  "html": "<p>You've built triple redundancies into your innovation and added all sorts of buffers to protect it from the harm of your unstable experiments. You automatically succeed at the triggering flat check.</p><p>You can't rely on your Unstable Redundancies again until you spend 10 minutes setting them back up. If you spend 10 minutes retuning your innovation so you can use unstable actions again, you can set up your Unstable Redundancies during the same time.</p>",
+  "name": "Нестабильное резервирование",
+  "html": "Вы встроили в свою инновацию утроенную отказоустойчивость и добавили всевозможные буферы, чтобы защитить её от вреда\nваших нестабильных экспериментов. Вы получаете автоматический успех сработавшей чистой проверки.<br>\nВы не можете полагаться на Нестабильное резервирование снова, пока не потратите 10 минут на её обратную установку. Если\nвы проводите 10 минут за перенастройкой своей инновации, чтобы снова использовать нестабильные действия, вы можете в\nтечение этого же времени установить Нестабильное резервирование.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "You would attempt the flat check for an <a href=\"https://2e.aonprd.com/Traits.aspx?ID=416\">unstable</a> action, but you haven't rolled the flat check yet."
+   "Условие": "вы должны совершить чистую проверку для <span class=\"rhombus-wrap\">"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3081",
-  "source": "Guns & Gears (Remastered) pg. 31",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/unstable%20redundancies",
+  "source": "Пушки и шестерни"
  },
  "feat-3082": {
-  "name": "Just the Thing!",
-  "html": "<p>Need to balance on a razor's edge, force open an iron door, or persuade a dragon to negotiate? Never fear! No matter the situation, you always have just the thing. You attempt a skill action that takes 1 minute or less to complete, using the same number of actions or amount of time as normal. However, as you take the action, describe a device you pull out and use to accomplish the skill. The specifics of how you accomplish this are up to you, but they should fit the challenge at hand. For instance, you might use gravitic stabilizers to balance on the razor's edge, a force battering ram gizmo to open the iron door, or a device that produces an aroma with the ability to pacify wyrms to persuade the dragon. Using an invention in this way lets you alter how you calculate the skill check used in the action. Instead of the normal skill modifier associated with that skill action, you use your <a href=\"https://2e.aonprd.com/Skills.aspx?ID=4\">Crafting</a> modifier.</p>",
+  "name": "То, что нужно!",
+  "html": "Вам нужно пройтись по острию бритвы, выломать железную дверь или убедить дракона на переговоры? Не бойтесь! Вне\nзависимости от ситуации, у вас всегда есть то что нужно. Вы совершаете действие навыка, которое занимает 1 минуту или\nменьше для выполнения, используя то же количество действий или времени как обычно. Однако, когда вы совершаете действие,\nопишите устройство которое вы достаёте и используете чтобы выполнить задачу. Детали того как вы исполняете задачу\nзависят от вас, но они должны быть уместны для предстоящей задачи. К примеру, возможно вы используете гравитационные\nстабилизаторы чтобы балансировать на острие бритвы, или некую силовую таранную штуковину чтобы открыть железную дверь,\nили устройство вырабатывающее аромат со способностью усмирять змиев чтобы убедить дракона. Использование изобретения\nэтим способом позволяет вам изменить то как вы подсчитываете проверку навыка использованное в действии. Заместо обычного\nмодификатора навыка соответствующего этому действию навыка, вы используете ваш модификатор Ремесла.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Frequency": "once per hour"
+   "Частота": "1 в час"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3082",
-  "source": "Guns & Gears (Remastered) pg. 31",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/just%20the%20thing!",
+  "source": "Пушки и шестерни"
  },
  "feat-3083": {
-  "name": "Persistent Boost",
-  "html": "<p>Your innovation sets foes on fire, covers them in acid, leaves barbed thorns behind, or otherwise deals persistent damage to your foes that sticks around long after you deliver your boosted attack. When you or your construct innovation damage a foe with offensive boost, that foe also takes 1d8 <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=29\">persistent damage</a> of the same damage type as the offensive boost damage.</p>",
-  "prereqText": "offensive boost",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Classes.aspx?ID=19\">offensive boost</a>",
+  "name": "Продолжительное усиление",
+  "html": "Ваша инновация поджигает врагов, покрывает их кислотой, оставляет на них колючие шипы или как-то иначе причиняет\nпротивникам продолжительный урон, который сохраняется ещё долго после того, как вы произвели усиленную атаку. Когда вы\nили ваш конструкт наносите урон врагу с помощью Наступательного импульса, этот враг также получает 1d8\n<a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/86\" href=\"https://pf2.ru/conditions/persistent damage\">продолжительного урона</a> того же типа, что он получил от наступательного импульса.",
+  "prereqText": "Наступательный импульс",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--class_\" data-key=\"class_/19\" href=\"https://pf2.ru/classes/inventor?tab=details\">Наступательный импульс</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3083",
-  "source": "Guns & Gears (Remastered) pg. 31",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/persistent%20boost",
+  "source": "Пушки и шестерни"
  },
  "feat-3084": {
-  "name": "You Failed to Account for… This!",
-  "html": "<p>When your foes try to attack you, you always seem to have some outlandish invention you can pull out at the last second to protect you from whatever attack they throw at you. Describe a device you’re attempting to use to protect yourself from the foe’s attack—for instance, when attacked by an <a href=\"https://2e.aonprd.com/Monsters.aspx?ID=2976\">elemental hurricane's</a> lightning lash Strike, you might pull out a specially grounded lightning rod from that time you tried to power an invention by harnessing a thunderstorm! Using an invention to defend in this way means that the attack roll for the triggering attack targets your <a href=\"https://2e.aonprd.com/Skills.aspx?ID=37\">Crafting</a> DC instead of your AC.</p><p>Since you’re using your Crafting DC instead of your AC, any penalties to your AC don’t apply, but this doesn’t remove any conditions or other effects that are causing you such penalties. For instance, if you were <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=58\">off-guard</a> and used an invention to defend against a sneak attack, you’d still take the extra precision damage if you were hit, even though the –2 penalty to AC from being off-guard wouldn’t apply to your Crafting DC.</p>",
+  "name": "Ты не учёл... это!",
+  "html": "Когда ваши враги атакуют вас, у вас каждый раз находится диковинное изобретение, которое вы можете выхватить в последнюю\nсекунду, чтобы защититься от чего бы на вас не обрушилось. Опишите устройство, которое вы пытаетесь использовать, чтобы\nзащититься от атаки врага — к примеру, при Ударе электрическим разрядом <a class=\"item-link quicklink item-link--monster\" data-key=\"monster/802\" href=\"https://pf2.ru/monsters/shocker lizard\">электрического ящера</a> вы,\nвероятно, достаёте специально заземлённый громоотвод, который у вас был с тех пор, как вы пытались зарядить устройство,\nобуздав энергию грозы! Использование изобретения для защиты этим способом значит, что проверка атаки для\nспровоцировавшей атаки сравнивается с вашей СЛ Ремесла вместо вашего КБ.<br>\nТак как вы используете свою СЛ Ремесла вместо вашего КБ, штрафы к вашему КБ не применяются, но это не удаляет никаких\nсостояний или прочих эффектов, налагающих такие штрафы. К примеру, если вы <a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/58\" href=\"https://pf2.ru/conditions/off-guard\">застигнуты врасплох</a> и\nиспользовали изобретение против атаки исподтишка, вы всё равно получаете дополнительный урон за точность, если по вам\nпопали, даже если -2 штраф к КБ из-за того, что вы застигнуты врасплох, не был бы применён к вашей СЛ Ремесла.",
   "prereqText": "",
   "prereqHtml": "",
   "fields": {
-   "Trigger": "A creature you can see targets you with an attack against your AC."
+   "Условие": "существо, которое вы видите, выбрало вас целью при атаке против вашего КБ"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3084",
-  "source": "Guns & Gears (Remastered) pg. 31",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/you%20failed%20to%20account%20for%E2%80%A6%20this!",
+  "source": "Пушки и шестерни"
  },
  "feat-3085": {
-  "name": "Devastating Weaponry",
-  "html": "<p>You release a volley of projectiles from your weapon, or power it to fly in every direction across the battlefield and Strike multiple creatures. Make a Strike with your weapon innovation against each foe within 30 feet of you. Don't increase your multiple attack penalty until after making all the attacks. If your innovation is a melee weapon and any of the attacks are outside your reach, you Release the weapon before the Strikes, and it returns to your grasp after all of them. If your hands are full when the weapon returns, it falls to the ground in your space. As normal, if your weapon innovation requires one or more actions to <a href=\"https://2e.aonprd.com/Traits.aspx?ID=254\">reload</a> between Strikes, you can't use it to make multiple attacks with Devastating Weaponry.</p>",
-  "prereqText": "weapon innovation",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Innovations.aspx?ID=3\">weapon innovation</a>",
+  "name": "Сокрушительное вооружение",
+  "html": "Вы выпускаете залп снарядов из своего оружия или заставляете его летать во всех направлениях по полю боя, чтобы поразить\nмножество существ. Совершите <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> с помощью вашего инновационного оружия по каждому противнику в пределах\n30 футов от вас. Не увеличиваете свой штраф за последовательные атаки до того момента, как завершите это действие. Если\nваша инновация - оружие ближнего боя и любая из атак находится вне вашей зоны досягаемости, вы\n<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2300\" href=\"https://pf2.ru/actions/release\">Отпускаете</a> оружие перед Ударами, и оно возвращается в вашу руку после всех атак. Если ваши руки заняты в\nмомент возврата оружия, оно падает на землю в вашем пространстве. Как обычно, если вашему инновационному оружию между\nУдарами требуется одно или несколько действий для <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/254\" href=\"https://pf2.ru/traits/reload\">Перезарядки</a>, вы не можете использовать его для\nмножественных атак при помощи Сокрушительного вооружения.",
+  "prereqText": "инновация оружия",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--inventorinnovation\" data-key=\"inventorinnovation/3\" href=\"https://pf2.ru/inventorinnovations/weapon\">инновация оружия</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3085",
-  "source": "Guns & Gears (Remastered) pg. 31",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/devastating%20weaponry",
+  "source": "Пушки и шестерни"
  },
  "feat-3086": {
-  "name": "Engine of Destruction",
-  "html": "<p>Your construct unleashes a broad swath of devastation by separating its limbs, deploying hidden armaments, or using a similar technique to wreak havoc. You Command your innovation. Instead of its normal actions, it Strides once, then makes a Strike against each foe within 30 feet of it with a +2 circumstance bonus to its attack rolls. The multiple attack penalty doesn't increase until after the construct makes all the attacks.</p>",
-  "prereqText": "construct innovation",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Innovations.aspx?ID=2\">construct innovation</a>",
+  "name": "Двигатель разрушения",
+  "html": "Ваш конструкт высвобождает широкую полосу разрушений, отделяя свои конечности, пуская в ход скрытое вооружение или\nиспользуя подобную технику, чтобы посеять хаос. Вы даёте Команду своей инновации. Вместо своих обычных действий она\n<a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2305\" href=\"https://pf2.ru/actions/stride\">Перемещается</a> один раз, затем совершает <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> по всем противникам в пределах 30 футов от неё\nс ситуативным бонусом +2 к броскам атаки. Штраф за последовательные атаки не увеличивается до тех пор, пока конструкт не\nсовершит все атаки.",
+  "prereqText": "инновация конструкта",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--inventorinnovation\" data-key=\"inventorinnovation/2\" href=\"https://pf2.ru/inventorinnovations/construct\">инновация конструкта</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3086",
-  "source": "Guns & Gears (Remastered) pg. 31",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/engine%20of%20destruction",
+  "source": "Пушки и шестерни"
  },
  "feat-3087": {
-  "name": "Negate Damage",
-  "html": "<p>Your armor innovation activates various devices you prepared ahead of time, and you use one of them to reduce the damage you would take by 15.</p><p><b>Unstable Function</b> You activate all the precautions at once, violently repelling the incoming attack to blunt its force. Add the <a href=\"https://2e.aonprd.com/Traits.aspx?ID=416\">unstable</a> trait to Negate Damage and reduce the damage you would take by 50.</p>",
-  "prereqText": "armor innovation",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Innovations.aspx?ID=1\">armor innovation</a>",
+  "name": "Отрицание урона",
+  "html": "Ваша инновационная броня активирует различные устройства, которые вы заранее подготовили, и вы используете одно из них,\nчтобы уменьшить урон, который вы должны получить, на 15.<br>\n<b>Нестабильная функция:</b> вы одновременно принимаете все меры предосторожности, яростно отражая приближающуюся атаку,\nчтобы уменьшить её мощь. Добавьте дескриптор <a class=\"item-link quicklink link--popup item-link--trait\" data-key=\"trait/416\" href=\"https://pf2.ru/traits/unstable\">Нестабильный</a> к Отрицанию урона и уменьшите урон, который вы\nдолжны получить, на 50.",
+  "prereqText": "инновация брони",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--inventorinnovation\" data-key=\"inventorinnovation/1\" href=\"https://pf2.ru/inventorinnovations/armor\">инновация брони</a>",
   "fields": {
-   "Trigger": "You would take damage"
+   "Условие": "вы получите урон"
   },
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3087",
-  "source": "Guns & Gears (Remastered) pg. 31",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/negate%20damage",
+  "source": "Пушки и шестерни"
  },
  "feat-3088": {
-  "name": "Full Automation",
-  "html": "<p>You become so entwined with your innovations that you can use them without a second thought. You're permanently <a href=\"https://2e.aonprd.com/Conditions.aspx?ID=32\">quickened</a>. How you can use the extra action depends on your innovation. <ul><li><b>Armor</b> Your armor responds to the most subtle stimuli to move you in the right direction as long as you are wearing it. You can use the extra action to Stride, Step, or use a form of movement provided by your innovation (such as <a href=\"https://2e.aonprd.com/Actions.aspx?ID=94\">Fly</a> or <a href=\"https://2e.aonprd.com/Actions.aspx?ID=39\">Swim</a>).</li><li><b>Construct</b> Your ability to command your construct becomes instinctive. You can use the extra action to Command your construct innovation (or to provide 1 of the actions if you choose to spend 2 actions to Command your construct).</li><li><b>Weapon</b> Your weapon becomes easier to wield with deadly efficacy, almost as if it is an extension of your body. It speeds effortlessly toward whatever target you choose as long as you are holding it. You can use the extra action to Strike with your innovation.</li></ul></p>",
-  "prereqText": "armor, construct, or weapon innovation",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Innovations.aspx?ID=1\">armor</a>, <a href=\"https://2e.aonprd.com/Innovations.aspx?ID=2\">construct</a>, or <a href=\"https://2e.aonprd.com/Innovations.aspx?ID=3\">weapon</a> innovation",
+  "name": "Полная автоматизация",
+  "html": "Вы становитесь настолько связаны со своей инновацией, что можете использовать её, не задумываясь. Вы получаете вечное\n<a class=\"item-link quicklink link--popup item-link--condition\" data-key=\"condition/89\" href=\"https://pf2.ru/conditions/quickened\">ускорение</a>. То, как вы можете использовать дополнительное действие, зависит от вашей инновации.\n<ul>\n<li>\n<b>Броня:</b> ваша броня реагирует на самые незаметные раздражители, чтобы двигать вас в нужном направлении, пока вы\n    её носите. Вы можете использовать дополнительное действие для <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2305\" href=\"https://pf2.ru/actions/stride\">Перемещения</a>, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2304\" href=\"https://pf2.ru/actions/step\">Шага</a> или\n    другого способа перемещения, который даёт вам ваша инновация (например, <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2312\" href=\"https://pf2.ru/actions/fly\">Полёта</a> или\n    <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2381\" href=\"https://pf2.ru/actions/swim\">Плавания</a>).\n  </li>\n<li>\n<b>Конструкт:</b> ваша способность отдавать команды своему конструкту становится инстинктивной. Вы можете\n    использовать дополнительное действие, чтобы отдать Команду своему инновационному конструкту (или добавить 1 из\n    действий, если вы тратите 2 действия на Команду своему конструкту).\n  </li>\n<li>\n<b>Оружие:</b> вашим оружием становится легче владеть со смертельной эффективностью, словно оно является продолжением\n    вашего тела. Пока вы держите его в руках, оно без усилий устремляется к любой выбранной вами цели. Вы можете\n    использовать дополнительное действие, чтобы нанести <a class=\"item-link quicklink link--popup item-link--action\" data-key=\"action/2306\" href=\"https://pf2.ru/actions/strike\">Удар</a> своей инновацией.\n  </li>\n</ul>",
+  "prereqText": "инновация брони, инновация конструкта или инновация оружия",
+  "prereqHtml": "<a class=\"item-link quicklink item-link--inventorinnovation\" data-key=\"inventorinnovation/1\" href=\"https://pf2.ru/inventorinnovations/armor\">инновация брони</a>, <a class=\"item-link quicklink item-link--inventorinnovation\" data-key=\"inventorinnovation/2\" href=\"https://pf2.ru/inventorinnovations/construct\">инновация конструкта</a> или\n<a class=\"item-link quicklink item-link--inventorinnovation\" data-key=\"inventorinnovation/3\" href=\"https://pf2.ru/inventorinnovations/weapon\">инновация оружия</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3088",
-  "source": "Guns & Gears (Remastered) pg. 32",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/full%20automation",
+  "source": "Пушки и шестерни"
  },
  "feat-3089": {
-  "name": "Ubiquitous Overdrive",
-  "html": "<p>You prepare a variety of incredible gizmos on each of your allies, linking them together through careful modification to enable you to power them up all at once. During your daily preparations, select up to six willing allies. Whenever you Overdrive, you grant the benefits of your overdrive to any of these allies you choose who are within 30 feet of you. The allies don't gain the increased damage from expert, master, or legendary overdrive.</p>",
-  "prereqText": "Shared Overdrive",
-  "prereqHtml": "<a href=\"https://2e.aonprd.com/Feats.aspx?ID=3077\">Shared Overdrive</a>",
+  "name": "Вездесущая перегрузка",
+  "html": "Вы готовите множество невероятных штуковин для каждого из своих союзников, соединяя их вместе с помощью тщательной\nмодификации, чтобы активировать их все одновременно. Во время ежедневной подготовки, выберите вплоть до шести согласных\nсоюзников. Когда вы совершаете Перегрузку, вы даёте преимущества этой перегрузки любым из выбранных вами союзников,\nкоторые находятся в пределах 30 футов от вас. Они не получают увеличенный урон от экспертной, мастерской или легендарной\nперегрузки.",
+  "prereqText": "Разделённая перегрузка",
+  "prereqHtml": "<a class=\"item-link quicklink link--popup item-link--feat\" data-key=\"feat/3077\" href=\"https://pf2.ru/feats/shared overdrive\">Разделённая перегрузка</a>",
   "fields": {},
   "traits": [],
-  "url": "https://2e.aonprd.com/Feats.aspx?ID=3089",
-  "source": "Guns & Gears (Remastered) pg. 32",
-  "note": "На pf2.ru этой черты нет — показан оригинал Archives of Nethys."
+  "url": "https://pf2.ru/feats/ubiquitous%20overdrive",
+  "source": "Пушки и шестерни"
  }
 };
