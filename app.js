@@ -1654,16 +1654,51 @@ function setTermLabels() {
 /**
  * Выпадающий список классов — как на стартовой странице (home.js): по редкости, внутри — по английскому
  * названию, чтобы при смене перевода классы оставались на местах. Названия — в текущем переводе.
+ * Раскладка тоже как там: обычные — колонками слева (сколько влезает в ширину окна, ряды поровну),
+ * необычные и редкие — двумя колонками справа, в тех же рядах. Узкое окно — все разделы друг под другом.
  */
+const MENU_SIDE_COLS = 2;
+function classMenuCols(common) {
+    const ITEM = 152, SPACER = 12;   // ширина пункта и промежуток между разделами (style.css .class-menu)
+    const n = Math.min(6, Math.floor((window.innerWidth - 40 - SPACER) / ITEM) - MENU_SIDE_COLS);
+    return n >= 2 ? Math.ceil(common / Math.ceil(common / n)) : 0;
+}
 function buildClassMenu() {
     const RARITIES = [['common', 'Обычные'], ['uncommon', 'Необычные'], ['rare', 'Редкие']];
-    const item = (c) => `<a class="class-item${c.id === CLASS_ID ? ' active' : ''}" href="?class=${c.id}"` +
+    const item = (c, style = '') => `<a class="class-item${c.id === CLASS_ID ? ' active' : ''}" href="?class=${c.id}"${style}` +
         `${c.id === CLASS_ID ? ' aria-current="page"' : ''}><span class="class-item-art"${c.image ? ` style="background-image:url('images/${esc(c.image)}')"` : ''}></span>${esc(c.id === CLASS_ID ? NODES.get('root').name : c.names[lang] || c.names.aon)}</a>`;
-    $('#class-menu').innerHTML = '<a class="class-item class-home" href="?">Все классы</a>' + RARITIES.map(([rarity, title]) => {
-        const list = CLASSES.filter((c) => c.rarity === rarity).sort((a, b) => a.names.aon.localeCompare(b.names.aon, 'en'));
-        return list.length ? `<div class="class-menu-group rarity-${rarity}">${title}</div>${list.map(item).join('')}` : '';
-    }).join('');
+    const groups = RARITIES.map(([rarity, title]) => ({ rarity, title,
+        list: CLASSES.filter((c) => c.rarity === rarity).sort((a, b) => a.names.aon.localeCompare(b.names.aon, 'en')) }))
+        .filter((g) => g.list.length);
+    const menu = $('#class-menu');
+    const cols = classMenuCols(groups[0].list.length);
+    menu.classList.toggle('class-menu-grid', !!cols);
+    if (!cols) {
+        menu.style.gridTemplateColumns = '';
+        menu.innerHTML = '<a class="class-item class-home" href="?">Все классы</a>' +
+            groups.map((g) => `<div class="class-menu-group rarity-${g.rarity}">${g.title}</div>${g.list.map((c) => item(c)).join('')}`).join('');
+        return;
+    }
+    // ряд 1 — «Все классы», ряд 2 — заголовки; разделы справа идут друг под другом в своих двух колонках
+    const at = (row, col, span = 1) => ` style="grid-row:${row};grid-column:${col} / span ${span}"`;
+    let html = `<a class="class-item class-home" href="?"${at(1, 1, cols + 1 + MENU_SIDE_COLS)}>Все классы</a>`;
+    let sideRow = 2;
+    groups.forEach((g, gi) => {
+        const side = gi > 0, width = side ? MENU_SIDE_COLS : cols, col0 = side ? cols + 2 : 1;
+        const row0 = side ? sideRow : 2;
+        html += `<div class="class-menu-group rarity-${g.rarity}"${at(row0, col0, width)}>${g.title}</div>`;
+        html += g.list.map((c, i) => item(c, at(row0 + 1 + Math.floor(i / width), col0 + (i % width)))).join('');
+        if (side) sideRow = row0 + 1 + Math.ceil(g.list.length / width);
+    });
+    menu.style.gridTemplateColumns = `repeat(${cols}, minmax(140px, 1fr)) 12px repeat(${MENU_SIDE_COLS}, minmax(140px, 1fr))`;
+    menu.innerHTML = html;
 }
+// число колонок меню зависит от ширины окна
+window.addEventListener('resize', () => {
+    const want = classMenuCols(CLASSES.filter((c) => c.rarity === 'common').length);
+    const now = $('#class-menu').style.gridTemplateColumns.match(/^repeat\((\d+)/)?.[1];
+    if (String(want || '') !== String(now || '')) buildClassMenu();
+});
 function setupClass() {
     const root = NODES.get('root');
     document.title = `${META.className} — дерево черт`;

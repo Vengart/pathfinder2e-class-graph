@@ -14,13 +14,13 @@
     --c-border-hi: #4a4b52;     /* граница при наведении, неактивные линии */
     --c-text: #ececec;          /* основной текст: 13.9:1 на фоне */
     --c-text-2: #a8a8a8;        /* вторичный текст: 6.9:1 на фоне, 5.9:1 на карточке */
-    --c-accent: #d4a24c;        /* единственный акцент: 7.1:1 на фоне, 6.1:1 на карточке */
-    --c-accent-hi: #e2b768;     /* акцент при наведении */
-    --c-accent-bg: #3a3224;     /* тихая подложка выбранного */
-    --c-on-accent: #1e1f22;     /* текст на акцентной кнопке: 7.1:1 */
+    --c-accent: #f08a3c;        /* единственный акцент (оранжевый, как в Pathbuilder): 6.7:1 на фоне, 5.7:1 на карточке */
+    --c-accent-hi: #f6a462;     /* акцент при наведении */
+    --c-accent-bg: #3d2c1f;     /* тихая подложка выбранного */
+    --c-on-accent: #1e1f22;     /* текст на акцентной кнопке: 6.7:1 */
     --c-muted: #73747b;         /* закрытые узлы: обводка (3.5:1 на фоне) */
     --c-line: #6b6c73;          /* связи (3.2:1 на фоне) */
-    --c-line-avail: #9c7b3f;    /* связь от взятого к доступному — приглушённый акцент */
+    --c-line-avail: #a8642f;    /* связь от взятого к доступному — приглушённый акцент */
     --c-danger: #e0796f;        /* ошибки и запреты: 5.6:1 на фоне, 4.8:1 на карточке */
 
     /* смысловые цвета, которые нужны правилам поборника и редкости черт — приглушённые */
@@ -95,7 +95,7 @@
 
     /* тройки для полупрозрачных цветов: rgb(var(--rgb-…) / a) */
     --rgb-shadow: 0 0 0;
-    --rgb-accent: 212 162 76;
+    --rgb-accent: 240 138 60;
     --rgb-ember: var(--rgb-accent);
     --rgb-ember-deep: var(--rgb-accent);
     --rgb-glow: var(--rgb-accent);
@@ -689,6 +689,9 @@ code { font-size: 0.92em; color: var(--text-dim); }
 }
 .class-menu-group.rarity-uncommon { color: var(--c-uncommon); }
 .class-menu-group.rarity-rare { color: var(--c-rare); }
+/* раскладка как на стартовой (app.js, buildClassMenu): колонок больше — пункты чуть плотнее */
+.class-menu-grid .class-item:not(.class-home) { padding-inline: 6px; gap: 6px; }
+.class-menu-grid .class-menu-group { padding-top: var(--sp-3); }
 @media (max-width: 720px) { .class-menu { grid-template-columns: repeat(2, minmax(140px, 1fr)); } }
 
 /* уровень: число со стрелками по бокам */
@@ -1296,7 +1299,7 @@ input[type=search]:focus { outline: none; border-color: var(--bronze-hi); box-sh
 html.home-mode, html.home-mode body { overflow: auto; height: auto; min-height: 100%; }
 body.home-mode > :not(.home-page):not(script) { display: none !important; }
 /* размер карточки один для всех переводов: ширина задана, под название — две строки, под подпись и сборку — по строке */
-.home-page { --card-w: 132px; --card-gap: var(--sp-3); width: max-content; max-width: 100%; margin: 0 auto; padding: var(--sp-5) var(--sp-5) var(--sp-6); box-sizing: border-box; }
+.home-page { --card-w: 120px; --card-gap: var(--sp-3); --row-gap: 34px; --side-gap: var(--sp-5); width: max-content; max-width: 100%; margin: 0 auto; padding: var(--sp-5) var(--sp-5) var(--sp-6); box-sizing: border-box; }
 .home-hdr { display: flex; flex-wrap: wrap; align-items: flex-end; gap: var(--sp-4); margin-bottom: var(--sp-5); }
 .home-hdr h1 { font-size: var(--fs-4xl); }
 .home-hdr .lang-switch { margin-left: auto; }
@@ -1311,6 +1314,23 @@ body.home-mode > :not(.home-page):not(script) { display: none !important; }
 }
 .rarity-uncommon h2 { color: var(--c-uncommon); }
 .rarity-rare h2 { color: var(--c-rare); }
+/* общая сетка (home.js): заголовок раздела занимает промежуток над первым рядом своих карточек */
+.home-grid { display: grid; column-gap: var(--card-gap); row-gap: var(--row-gap); padding-top: var(--row-gap); }
+.home-head {
+    align-self: start;
+    height: var(--row-gap);
+    margin: calc(-1 * var(--row-gap)) 0 0;
+    box-sizing: border-box;
+    display: flex;
+    align-items: flex-end;
+    font-size: var(--fs-lg);
+    color: var(--c-text-2);
+    /* черта раздела — на 8px выше карточек */
+    background: linear-gradient(var(--c-border), var(--c-border)) left calc(100% - var(--sp-2)) / 100% 1px no-repeat;
+    padding-bottom: calc(var(--sp-2) + 6px);
+}
+.home-head.rarity-uncommon { color: var(--c-uncommon); }
+.home-head.rarity-rare { color: var(--c-rare); }
 .class-grid { display: grid; grid-template-columns: repeat(6, var(--card-w)); gap: var(--card-gap); }
 .home-col-side .class-grid { grid-template-columns: repeat(2, var(--card-w)); }
 .class-card {
@@ -1318,7 +1338,7 @@ body.home-mode > :not(.home-page):not(script) { display: none !important; }
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: var(--sp-4) var(--sp-2) var(--sp-3);
+    padding: var(--sp-3) var(--sp-2) var(--sp-2);
     background: var(--c-surface);
     border: 1px solid var(--c-border);
     border-radius: var(--r-md);
@@ -1327,12 +1347,12 @@ body.home-mode > :not(.home-page):not(script) { display: none !important; }
     text-decoration: none;
     transition: border-color 0.15s, background 0.15s;
 }
-.rarity-uncommon .class-card { --ring: var(--c-uncommon); }
-.rarity-rare .class-card { --ring: var(--c-rare); }
+.rarity-uncommon .class-card, .class-card.rarity-uncommon { --ring: var(--c-uncommon); }
+.rarity-rare .class-card, .class-card.rarity-rare { --ring: var(--c-rare); }
 .class-card:hover, .class-card:focus-visible { --ring: var(--c-accent); background: var(--c-surface-hi); border-color: var(--c-accent); outline: none; }
 .class-card-art {
-    width: 76px;
-    height: 76px;
+    width: 68px;
+    height: 68px;
     flex: none;
     margin-bottom: var(--sp-2);
     border-radius: var(--r-round);
@@ -1341,13 +1361,11 @@ body.home-mode > :not(.home-page):not(script) { display: none !important; }
     transition: border-color 0.15s;
 }
 .class-card-name {
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    display: block;
     width: 100%;
-    height: 2.6em;
+    height: 1.6em;
     overflow: hidden;
-    font: 600 var(--fs-lg) / 1.15 var(--font-head);
+    font: 600 var(--fs-lg) / 1.6 var(--font-head);
     text-transform: uppercase;
     letter-spacing: var(--ls-caps);
     white-space: nowrap; /* в одну строку: длинные названия уменьшает home.js (fitNames) */
@@ -1356,8 +1374,8 @@ body.home-mode > :not(.home-page):not(script) { display: none !important; }
 .class-card-en, .class-card-build { height: 1.4em; font-size: var(--fs-xs); line-height: 1.4; white-space: nowrap; }
 .class-card-en { color: var(--c-text-2); }
 .class-card-build { color: var(--c-accent); }
-/* уже экрана: необычные и редкие — под обычными, в ряду сколько поместится */
-@media (max-width: 1260px) {
+/* уже экрана (общая сетка home.js не помещается и с 4 колонками): необычные и редкие — под обычными */
+@media (max-width: 860px) {
     .home-page { width: auto; max-width: 960px; }
     .home-main { flex-direction: column; gap: var(--sp-5); }
     .home-col { width: 100%; }
