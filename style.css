@@ -869,6 +869,8 @@ h2 {
 /* список вариантов: выбранный — акцентная полоса слева */
 .nav-list { list-style: none; margin: var(--sp-1) 0 0; padding: 0; display: grid; gap: 2px; }
 .nav-row { display: flex; align-items: center; gap: var(--sp-1); }
+/* черта перед вариантами классовых архетипов в группе выбора */
+.nav-sep { height: 0; margin: var(--sp-1) 0; border-top: 1px solid var(--c-border-hi); }
 .nav-item {
     position: relative;
     flex: 1;

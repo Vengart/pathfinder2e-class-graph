@@ -6,7 +6,7 @@ window.CLASS_DATA = {
   "classGen": "волшебника",
   "source": "https://2e.aonprd.com/Classes.aspx?ID=39",
   "sourceName": "Archives of Nethys",
-  "fetchedAt": "2026-12-14T05:38:26.374Z",
+  "fetchedAt": "2026-12-15T23:35:23.624Z",
   "featLevels": [
    2,
    4,
@@ -30,6 +30,11 @@ window.CLASS_DATA = {
   "cardGroups": [
    {
     "id": "group-school",
+    "compact": true
+   },
+   {
+    "id": "group-sin",
+    "showWith": "school-thassilonian-rune-magic",
     "compact": true
    },
    {
@@ -414,7 +419,8 @@ window.CLASS_DATA = {
    "kind": "option",
    "group": "group-school",
    "level": 1,
-   "requires": []
+   "requires": [],
+   "archetype": "runelord"
   },
   {
    "image": "wizard/Class_Wizard_Abjuration_Badge_Icon.png",
@@ -452,7 +458,10 @@ window.CLASS_DATA = {
    "kind": "option",
    "group": "group-thesis",
    "level": 1,
-   "requires": []
+   "requires": [],
+   "forbids": [
+    "school-thassilonian-rune-magic"
+   ]
   },
   {
    "image": "wizard/Animal_Handling_Icon.png",
@@ -460,7 +469,10 @@ window.CLASS_DATA = {
    "kind": "option",
    "group": "group-thesis",
    "level": 1,
-   "requires": []
+   "requires": [],
+   "forbids": [
+    "school-thassilonian-rune-magic"
+   ]
   },
   {
    "image": "wizard/Arcana_Icon.png",
@@ -468,7 +480,10 @@ window.CLASS_DATA = {
    "kind": "option",
    "group": "group-thesis",
    "level": 1,
-   "requires": []
+   "requires": [],
+   "forbids": [
+    "school-thassilonian-rune-magic"
+   ]
   },
   {
    "image": "wizard/Sleight_of_Hand_Icon.png",
@@ -476,7 +491,10 @@ window.CLASS_DATA = {
    "kind": "option",
    "group": "group-thesis",
    "level": 1,
-   "requires": []
+   "requires": [],
+   "forbids": [
+    "school-thassilonian-rune-magic"
+   ]
   },
   {
    "image": "wizard/Quarterstaves_Icon.png",
@@ -484,7 +502,120 @@ window.CLASS_DATA = {
    "kind": "option",
    "group": "group-thesis",
    "level": 1,
-   "requires": []
+   "requires": [],
+   "forbids": [
+    "school-thassilonian-rune-magic"
+   ]
+  },
+  {
+   "image": "wizard/Magic_Weapon_Icon.webp",
+   "id": "thesis-personal-rune",
+   "kind": "option",
+   "group": "group-thesis",
+   "level": 1,
+   "requires": [
+    [
+     "school-thassilonian-rune-magic"
+    ]
+   ],
+   "archetype": "Runelord"
+  },
+  {
+   "image": null,
+   "id": "group-sin",
+   "kind": "group",
+   "level": 0
+  },
+  {
+   "image": "wizard/Eyebite_Panicked_Icon.webp",
+   "id": "sin-envy",
+   "kind": "option",
+   "group": "group-sin",
+   "nameEn": "Envy",
+   "level": 1,
+   "requires": [
+    [
+     "school-thassilonian-rune-magic"
+    ]
+   ]
+  },
+  {
+   "image": "wizard/Vampiric_Touch_Icon.webp",
+   "id": "sin-gluttony",
+   "kind": "option",
+   "group": "group-sin",
+   "nameEn": "Gluttony",
+   "level": 1,
+   "requires": [
+    [
+     "school-thassilonian-rune-magic"
+    ]
+   ]
+  },
+  {
+   "image": "monk/Flesh_to_Gold_Icon.webp",
+   "id": "sin-greed",
+   "kind": "option",
+   "group": "group-sin",
+   "nameEn": "Greed",
+   "level": 1,
+   "requires": [
+    [
+     "school-thassilonian-rune-magic"
+    ]
+   ]
+  },
+  {
+   "image": "wizard/Instinctive_Charm_Icon.webp",
+   "id": "sin-lust",
+   "kind": "option",
+   "group": "group-sin",
+   "nameEn": "Lust",
+   "level": 1,
+   "requires": [
+    [
+     "school-thassilonian-rune-magic"
+    ]
+   ]
+  },
+  {
+   "image": "wizard/Crown_of_Madness_Icon.webp",
+   "id": "sin-pride",
+   "kind": "option",
+   "group": "group-sin",
+   "nameEn": "Pride",
+   "level": 1,
+   "requires": [
+    [
+     "school-thassilonian-rune-magic"
+    ]
+   ]
+  },
+  {
+   "image": "wizard/Slow_Icon.webp",
+   "id": "sin-sloth",
+   "kind": "option",
+   "group": "group-sin",
+   "nameEn": "Sloth",
+   "level": 1,
+   "requires": [
+    [
+     "school-thassilonian-rune-magic"
+    ]
+   ]
+  },
+  {
+   "image": "monk/Wrathful_Smite_Icon.webp",
+   "id": "sin-wrath",
+   "kind": "option",
+   "group": "group-sin",
+   "nameEn": "Wrath",
+   "level": 1,
+   "requires": [
+    [
+     "school-thassilonian-rune-magic"
+    ]
+   ]
   },
   {
    "image": "wizard/Disintegrate_Icon.webp",

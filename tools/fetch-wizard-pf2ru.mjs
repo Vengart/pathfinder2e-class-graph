@@ -5,7 +5,8 @@
 //   node tools/fetch-wizard-pf2ru.mjs --force  — перекачать
 //
 // Граф не меняется: черты сопоставляются по id (на pf2.ru и AoN они совпадают), при расхождении —
-// по английскому названию; школы и диссертации — по названию карточки.
+// по английскому названию; школы и диссертации — по названию карточки; грехи рунного лорда — разделы
+// страницы класса по русскому заголовку (SINS).
 // Результат: data/wizard/source/pf2ru.json; затем node tools/build-wizard.mjs пересобирает data/wizard/build/.
 // ============================================================
 
@@ -61,10 +62,22 @@ const pick = (cards, list) => {
 const schools = pick(parseItemCards(details, 'wizardarcaneschool'), aon.schools);
 const theses = pick(parseItemCards(details, 'wizardarcanethesis'), aon.theses);
 
+// ---------- грехи рунного лорда: разделы <h2>Грех</h2> на странице класса (до следующего <h2>) ----------
+const SINS = { Envy: 'Зависть', Gluttony: 'Чревоугодие', Greed: 'Алчность', Lust: 'Похоть', Pride: 'Гордыня', Sloth: 'Лень', Wrath: 'Гнев' };
+const sins = {};
+for (const [en, ru] of Object.entries(SINS)) {
+    const at = details.search(new RegExp(`<h2[^>]*>\\s*${ru}\\s*</h2>`));
+    if (at < 0) { console.log(`  ! нет раздела греха «${ru}»`); continue; }
+    const start = details.indexOf('</h2>', at) + 5;
+    const next = details.slice(start).search(/<h2|<footer|<div class="file-container"/);
+    const body = details.slice(start, next >= 0 ? start + next : undefined).replace(/<a class="anchor--link"[^>]*>\s*<\/a>/g, '');
+    sins[en] = { name: ru, html: cleanHtml(body).replace(/^(<br>\s*)+|(<br>\s*)+$/g, '').trim() };
+}
+
 const out = {
     source: `${BASE}/classes/wizard`,
     fetchedAt: new Date().toISOString(),
-    feats, schools, theses,
+    feats, schools, theses, sins,
 };
 await writeSource('wizard', 'pf2ru', out);
 console.log(`черт ${Object.keys(feats).length}/${aon.feats.length}, школ ${Object.keys(schools).length}/${aon.schools.length}, ` +

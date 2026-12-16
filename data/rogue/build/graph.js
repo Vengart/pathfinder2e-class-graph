@@ -282,7 +282,8 @@ window.CLASS_DATA = {
    "nameEn": "Avenger",
    "level": 1,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "archetype": "Avengers"
   },
   {
    "image": "wizard/Minor_Illusion_Icon.webp",

@@ -21,7 +21,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import vm from 'node:vm';
 import { readSource, readManual, writeBuild, isMain, classDir, ROOT } from './class-build.mjs';
-import { slugify } from './aon-common.mjs';
+import { slugify, classArchetypeOf } from './aon-common.mjs';
 import { foundryFeats, foundryCards, nameKey } from './foundry-text.mjs';
 
 /** Граф класса cls из скачанных данных raw. */
@@ -81,8 +81,11 @@ export async function buildAonClassGraph(cls, raw) {
             const tradition = SUB.anyTradition?.includes(o.name) ? 'any' : SUB.traditionLabel
                 && html.match(new RegExp(`(?:${SUB.traditionLabel})</b>\\s*(?:<a [^>]*>)?(arcane|divine|occult|primal)`, 'i'))?.[1].toLowerCase();
             if (SUB.traditionLabel && !tradition) warnings.push(`${o.name}: традиция («${SUB.traditionLabel}») не найдена`);
+            // вариант классового архетипа (Avenger у плута, Bloodrager у варвара) — в сайдбаре после черты
+            const archetype = classArchetypeOf(o.html);
             options.push(add({ id, kind: 'option', group: SUB.group, name: o.name, nameEn: o.name, level: 1,
-                url: o.url, html, source: o.source, rarity: o.rarity, requires: [], ...(tradition ? { tradition } : {}) }));
+                url: o.url, html, source: o.source, rarity: o.rarity, requires: [], ...(tradition ? { tradition } : {}),
+                ...(archetype ? { archetype } : {}) }));
         }
     }
     /** Карточка-вариант считается и другой карточкой (орден культивации — орденом листа). */
@@ -121,8 +124,9 @@ export async function buildAonClassGraph(cls, raw) {
             if (!set.length) warnings.push(`${c.group}: карточек категории «${c.category}» нет — запустите fetch-class-aon.mjs`);
             for (const o of set) {
                 // levelByType: уровень карточки по её типу (тактики командира: Expert — 7, Master — 15, Legendary — 19); иначе — уровень с AoN (руны)
+                const archetype = classArchetypeOf(o.html);
                 add({ id: `${c.prefix}-${o.slug}`, kind: 'option', group: c.group, name: o.name, nameEn: o.name, level: c.levelByType?.[o.type] || o.level || 1,
-                    url: o.url, html: o.html, source: o.source, rarity: o.rarity, requires: [] });
+                    url: o.url, html: o.html, source: o.source, rarity: o.rarity, requires: [], ...(archetype ? { archetype } : {}) });
             }
             continue;
         }

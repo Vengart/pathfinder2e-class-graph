@@ -5,6 +5,8 @@
 //   • data/wizard/source/pf2ru.json   — pf2.ru (tools/fetch-wizard-pf2ru.mjs);
 //   • data/wizard/manual/doc-yura.json — перевод Дока и Юры (pf2e.ru), переписанный со скриншотов
 //                                       Foundry VTT (images/foundryDocTranslation, в git не входят);
+//   • data/wizard/source/doc-features.json — особенности класса (описание корня и групп) в переводе Дока и Юры:
+//                                       из файлов перевода модуля pf2e-ru в Foundry (только чтение);
 //   • data/wizard/manual/labels.json   — подписи тем, групп и корня (texts) и пометки (notes).
 // Чего нет в переводе, остаётся оригиналом AoN на английском (с пометкой): сами не переводим
 // и из соседнего перевода не берём — так видно, какой контент в переводе ещё не добавлен.
@@ -12,6 +14,7 @@
 // ============================================================
 
 import { readSource, readManual } from './class-build.mjs';
+import { foundryHtml } from './foundry-text.mjs';
 
 export async function wizardTranslations(graph, labels) {
     const ru = await readSource('wizard', 'pf2ru');
@@ -32,6 +35,36 @@ export async function wizardTranslations(graph, labels) {
         fields: r.fields, traits: (r.traits || []).filter((t) => t.slug !== 'wizard'), url: r.url, source: r.source,
     });
 
+    /** Описание корня (арканная связь и её действие) и групп (школа, диссертация) в переводе Дока и Юры. */
+    let docF = null;
+    try { docF = await readSource('wizard', 'doc-features'); } catch { /* нет файла — останется оригинал AoN */ }
+    const docFeature = (en) => (docF?.features[en] ? { name: docF.features[en].name, html: foundryHtml(docF.features[en].description, docF) } : null);
+    const docFeatureHtml = (id) => {
+        if (id === 'root') {
+            const bond = docFeature('Arcane Bond'), drain = docFeature('Drain Bonded Item');
+            return bond && `<h4 class="sub-ability">${bond.name}</h4>${bond.html}` +
+                (drain ? `<h4 class="sub-ability">${drain.name}</h4>${drain.html}` : '');
+        }
+        if (id === 'group-school') return docFeature('Arcane School')?.html;
+        if (id === 'group-thesis') return docFeature('Arcane Thesis')?.html;
+        // группа греха — особенность «Рунный лорд» до вложенных разделов (школа, личная руна)
+        if (id === 'group-sin') return runelordDoc()?.intro;
+        return null;
+    };
+    /** «Рунный лорд» Дока и Юры: вступление и раздел «Арканная связь и личная руна». */
+    const runelordDoc = () => {
+        // делим исходный текст Foundry по <h3> (foundryHtml делает из заголовков жирные абзацы)
+        const raw = docF?.features.Runelord?.description;
+        if (!raw) return null;
+        const heads = [...raw.matchAll(/<h3>([\s\S]*?)<\/h3>/g)];
+        const rune = heads.find((h) => /личная руна/i.test(h[1]));
+        const runeEnd = rune && heads.find((h) => h.index > rune.index);
+        return {
+            intro: foundryHtml(raw.slice(0, heads[0]?.index ?? raw.length), docF),
+            rune: rune ? foundryHtml(raw.slice(rune.index + rune[0].length, runeEnd?.index ?? raw.length), docF) : null,
+        };
+    };
+
     const out = { pf2ru: {}, doc: {} };
     const stats = { pf2ru: { own: 0, fallback: 0 }, doc: { own: 0, fallback: 0 } };
 
@@ -44,6 +77,18 @@ export async function wizardTranslations(graph, labels) {
             // Док и Юра (дескрипторы в Foundry английские — остаются как в оригинале AoN)
             if (d) { out.doc[n.id] = fromDoc(d); stats.doc.own++; }
             else { out.doc[n.id] = { note: NOTE.noDocText }; stats.doc.fallback++; }
+        } else if (n.kind === 'option' && n.group === 'group-sin') {
+            // грехи рунного лорда: pf2.ru — разделы страницы волшебника, Док и Юра — особенности класса в Foundry
+            const r = ru.sins?.[n.nameEn];
+            out.pf2ru[n.id] = r ? { name: r.name, html: r.html, url: ru.source } : { note: NOTE.noRuText.replace('этой черты', 'этого варианта') };
+            const d = docFeature(n.nameEn);
+            out.doc[n.id] = d ? { name: d.name, html: d.html, note: null } : { note: NOTE.noDocText.replace('Этой способности', 'Этого варианта') };
+            if (d) stats.doc.own++;
+        } else if (n.kind === 'option' && n.id === 'thesis-personal-rune') {
+            // личная руна рунного лорда: на pf2.ru её нет; у Дока и Юры — раздел особенности «Рунный лорд»
+            out.pf2ru[n.id] = { note: NOTE.noRuText.replace('этой черты', 'этого варианта') };
+            const rune = runelordDoc()?.rune;
+            out.doc[n.id] = rune ? { name: 'Личная руна', html: rune, note: null } : { note: NOTE.noDocText.replace('Этой способности', 'Этого варианта') };
         } else if (n.kind === 'option') {
             const list = n.group === 'group-school' ? 'schools' : 'theses';
             const r = ru[list][n.name];
@@ -66,7 +111,9 @@ export async function wizardTranslations(graph, labels) {
         } else {
             for (const lang of ['pf2ru', 'doc']) {
                 const own = OWN[lang][n.id];
-                if (own) out[lang][n.id] = { ...own, ...(n.kind === 'group' || n.kind === 'root' ? { note: NOTE.ownEn } : {}) };
+                const docHtml = lang === 'doc' && docFeatureHtml(n.id);
+                if (docHtml) out[lang][n.id] = { ...own, html: docHtml, note: null };
+                else if (own) out[lang][n.id] = { ...own, ...(n.kind === 'group' || n.kind === 'root' ? { note: NOTE.ownEn } : {}) };
             }
         }
     }

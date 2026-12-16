@@ -690,7 +690,13 @@ function buildChoiceBar() {
         cardEls.set(gid, head.querySelector('.choice-head'));
         const list = document.createElement('ul');
         list.className = 'nav-list';
-        for (const o of DATA.nodes.filter((x) => x.group === gid)) {
+        // варианты классовых архетипов (Avenger, Bloodrager, рунный лорд…) — в конце группы, после черты
+        const opts = DATA.nodes.filter((x) => x.group === gid);
+        const ordered = [...opts.filter((x) => !x.archetype), ...opts.filter((x) => x.archetype)];
+        for (const o of ordered) {
+            if (o.archetype && o === ordered.find((x) => x.archetype) && ordered[0] !== o) {
+                list.insertAdjacentHTML('beforeend', '<li class="nav-sep" role="separator" title="Классовые архетипы"></li>');
+            }
             const li = document.createElement('li');
             li.className = 'nav-row';
             const c = document.createElement('button');

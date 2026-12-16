@@ -66,6 +66,10 @@
         "name": "Arcane School",
         "hint": "Pick one school. The School of Unified Magical Theory grants an extra 1st-level wizard feat."
       },
+      "group-sin": {
+        "name": "Runelord Sin",
+        "hint": "Pick one sin to specialize in."
+      },
       "group-thesis": {
         "name": "Arcane Thesis",
         "hint": "Pick one thesis."
@@ -111,6 +115,10 @@
         "name": "Школа магии",
         "hint": "Выберите одну школу. Школа единой магической теории даёт дополнительную черту волшебника 1 уровня."
       },
+      "group-sin": {
+        "name": "Грех рунного лорда",
+        "hint": "Выберите один грех."
+      },
       "group-thesis": {
         "name": "Магическая диссертация",
         "hint": "Выберите одну диссертацию."
@@ -147,6 +155,10 @@
       "group-school": {
         "name": "Арканная школа",
         "hint": "Выберите одну школу. Учение единой магической теории даёт дополнительную способность волшебника 1 уровня."
+      },
+      "group-sin": {
+        "name": "Грех рунного лорда",
+        "hint": "Выберите один грех."
       },
       "group-thesis": {
         "name": "Диссертация",

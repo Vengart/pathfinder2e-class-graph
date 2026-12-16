@@ -131,3 +131,15 @@ export function featFromDoc(d, remapId = new Map()) {
         html: aonToHtml(body),
     };
 }
+
+/**
+ * Классовый архетип, без которого вариант подкласса не взять: первый абзац описания на AoN —
+ * «This Racket can be taken by <a …Archetypes.aspx?ID=282>Avengers</a>» или «…only by wizards with the
+ * <a …>runelord</a> class archetype». Возвращает название архетипа из ссылки или null.
+ */
+export function classArchetypeOf(html = '') {
+    const first = html.match(/^\s*<p>([\s\S]*?)<\/p>/)?.[1] || '';
+    const link = first.match(/<a href="[^"]*Archetypes\.aspx\?ID=\d+">([^<]+)<\/a>/);
+    if (!link || !/can (only )?be (taken|learned)|class archetype/i.test(first)) return null;
+    return link[1].trim();
+}

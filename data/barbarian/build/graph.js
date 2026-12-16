@@ -291,7 +291,8 @@ window.CLASS_DATA = {
    "nameEn": "Bloodrager",
    "level": 1,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "archetype": "Bloodragers"
   },
   {
    "image": "wizard/Blight_Icon.webp",

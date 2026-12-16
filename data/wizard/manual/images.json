@@ -34,7 +34,15 @@
     "thesis-improved-familiar-attunement": "wizard/Animal_Handling_Icon.png",
     "thesis-spell-blending": "wizard/Arcana_Icon.png",
     "thesis-spell-substitution": "wizard/Sleight_of_Hand_Icon.png",
-    "thesis-staff-nexus": "wizard/Quarterstaves_Icon.png"
+    "thesis-staff-nexus": "wizard/Quarterstaves_Icon.png",
+    "thesis-personal-rune": "wizard/Magic_Weapon_Icon.webp",
+    "sin-envy": "wizard/Eyebite_Panicked_Icon.webp",
+    "sin-gluttony": "wizard/Vampiric_Touch_Icon.webp",
+    "sin-greed": "monk/Flesh_to_Gold_Icon.webp",
+    "sin-lust": "wizard/Instinctive_Charm_Icon.webp",
+    "sin-pride": "wizard/Crown_of_Madness_Icon.webp",
+    "sin-sloth": "wizard/Slow_Icon.webp",
+    "sin-wrath": "monk/Wrathful_Smite_Icon.webp"
   },
   "feats": {
     "Reach Spell": "wizard/Witch_Bolt_Icon.webp",

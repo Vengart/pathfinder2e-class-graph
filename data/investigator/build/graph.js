@@ -293,7 +293,8 @@ window.CLASS_DATA = {
    "nameEn": "Esoterica",
    "level": 1,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "archetype": "Palatine Detectives"
   },
   {
    "image": "300px-Cure_Wounds.webp",

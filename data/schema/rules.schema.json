@@ -280,6 +280,17 @@
       "$ref": "#/definitions/nodeId",
       "description": "волшебник: диссертация, дающая фамильяра"
     },
+    "runelord": {
+      "type": "object",
+      "description": "волшебник: классовый архетип «Рунный лорд» — его школа, группа выбора греха и диссертация «личная руна»",
+      "additionalProperties": false,
+      "required": ["school", "group", "thesis"],
+      "properties": {
+        "school": { "$ref": "#/definitions/nodeId" },
+        "group": { "$ref": "#/definitions/nodeId" },
+        "thesis": { "$ref": "#/definitions/nodeId" }
+      }
+    },
     "passivePrereq": {
       "type": "array",
       "items": {

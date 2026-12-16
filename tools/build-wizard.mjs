@@ -14,6 +14,7 @@
 // // ============================================================
 
 import { computeTreeLayout, GEOMETRY } from './tree-layout.mjs';
+import { classArchetypeOf } from './aon-common.mjs';
 import { readSource, readManual, writeBuild, isMain } from './class-build.mjs';
 import { wizardTranslations } from './build-wizard-i18n.mjs';
 import { writeWizardFoundry } from './build-wizard-foundry.mjs';
@@ -28,6 +29,8 @@ const LA = labels.texts.aon;
 export const MAX_LEVEL = rules.class.maxLevel;
 const SCHOOL_UNIFIED = rules.schoolUnified;
 const THESIS_FAMILIAR = rules.thesisFamiliar;
+/** Классовый архетип «Рунный лорд»: его школа, группа выбора греха и диссертация «личная руна». */
+const RUNELORD = rules.runelord;
 
 const THEMES = rules.themes.map((id) => ({ id, name: LA[id].name, html: LA[id].html, image: images.nodes[id] }));
 const THEME_ORDER = rules.themes;
@@ -66,17 +69,33 @@ export function buildWizardGraph(raw) {
     // --- Школа магии ---
     add({ id: 'group-school', kind: 'group', level: 0, html: raw.features.school, ...LA['group-school'] });
     for (const s of raw.schools) {
+        // школа классового архетипа (тассилонская — только для рунного лорда) — в сайдбаре после черты
+        const archetype = classArchetypeOf(s.html);
         add({ id: cardId('school', s.slug), kind: 'option', group: 'group-school', name: s.name, short: shortSchool(s.name),
-            level: 1, url: s.url, html: s.html, source: s.source, requires: [] });
+            level: 1, url: s.url, html: s.html, source: s.source, requires: [], ...(archetype ? { archetype } : {}) });
     }
     if (!nodes.some((n) => n.id === SCHOOL_UNIFIED)) warnings.push(`нет школы ${SCHOOL_UNIFIED}`);
 
     // --- Магическая диссертация ---
     add({ id: 'group-thesis', kind: 'group', level: 0, html: raw.features.thesis, ...LA['group-thesis'] });
     for (const t of raw.theses) {
+        // у рунного лорда вместо диссертации — личная руна: обычные диссертации с его школой несовместимы
         add({ id: `thesis-${t.slug}`, kind: 'option', group: 'group-thesis', name: t.name, level: 1,
-            url: t.url, html: t.html, source: t.source, requires: [] });
+            url: t.url, html: t.html, source: t.source, requires: [], ...(raw.runelord ? { forbids: [RUNELORD.school] } : {}) });
     }
+
+    // --- Рунный лорд: личная руна (вместо диссертации) и выбор греха — при школе тассилонской рунной магии ---
+    const RL = raw.runelord;
+    if (RL) {
+        if (!nodes.some((n) => n.id === RUNELORD.school)) warnings.push(`нет школы ${RUNELORD.school} для рунного лорда`);
+        add({ id: RUNELORD.thesis, kind: 'option', group: 'group-thesis', name: RL.personalRune.name, level: 1, url: RL.url,
+            html: RL.personalRune.html, source: RL.source, requires: [[RUNELORD.school]], archetype: RL.name });
+        add({ id: RUNELORD.group, kind: 'group', level: 0, html: RL.html, url: RL.url, ...LA[RUNELORD.group] });
+        for (const s of RL.sins) {
+            add({ id: `sin-${s.slug}`, kind: 'option', group: RUNELORD.group, name: s.name, nameEn: s.name, level: 1,
+                url: RL.url, html: s.html, source: RL.source, requires: [[RUNELORD.school]] });
+        }
+    } else warnings.push('нет данных рунного лорда (raw.runelord) — запустите fetch-wizard-aon.mjs');
     if (!nodes.some((n) => n.id === THESIS_FAMILIAR)) warnings.push(`нет диссертации ${THESIS_FAMILIAR}`);
 
     for (const th of THEMES) add({ id: th.id, kind: 'hub', name: th.name, level: 0, image: th.image, html: th.html, requires: [] });

@@ -311,7 +311,8 @@ window.CLASS_DATA = {
    "nameEn": "Vindication",
    "level": 1,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "archetype": "Vindicators"
   },
   {
    "image": "fighter/Hunters_Mark_Icon.webp",

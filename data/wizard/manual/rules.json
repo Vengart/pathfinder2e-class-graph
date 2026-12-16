@@ -139,9 +139,19 @@
       "level": 1
     }
   ],
+  "runelord": {
+    "school": "school-thassilonian-rune-magic",
+    "group": "group-sin",
+    "thesis": "thesis-personal-rune"
+  },
   "cardGroups": [
     {
       "id": "group-school",
+      "compact": true
+    },
+    {
+      "id": "group-sin",
+      "showWith": "school-thassilonian-rune-magic",
       "compact": true
     },
     {
