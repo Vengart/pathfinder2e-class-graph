@@ -88,6 +88,13 @@
                 "description": "подпись фильтра в сайдбаре"
               }
             }
+          },
+          "tiers": {
+            "type": "object",
+            "description": "подзаголовки групп множественного выбора по типу карточки (tier узла): тип → подпись",
+            "additionalProperties": {
+              "type": "string"
+            }
           }
         }
       }

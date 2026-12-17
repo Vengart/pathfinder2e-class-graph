@@ -126,7 +126,9 @@ export async function buildAonClassGraph(cls, raw) {
                 // levelByType: уровень карточки по её типу (тактики командира: Expert — 7, Master — 15, Legendary — 19); иначе — уровень с AoN (руны)
                 const archetype = classArchetypeOf(o.html);
                 add({ id: `${c.prefix}-${o.slug}`, kind: 'option', group: c.group, name: o.name, nameEn: o.name, level: c.levelByType?.[o.type] || o.level || 1,
-                    url: o.url, html: o.html, source: o.source, rarity: o.rarity, requires: [], ...(archetype ? { archetype } : {}) });
+                    url: o.url, html: o.html, source: o.source, rarity: o.rarity, requires: [], ...(archetype ? { archetype } : {}),
+                    // tier: тип карточки (тактики: Mobility, Offensive, Expert…) — подзаголовки списка в сайдбаре
+                    ...(c.levelByType && o.type ? { tier: o.type } : {}) });
             }
             continue;
         }

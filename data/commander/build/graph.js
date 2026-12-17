@@ -216,6 +216,13 @@ window.CLASS_DATA = {
      "fSpellshape": "выделить формы заклинаний (Spellshape)",
      "fLegacy": "доремастерные черты (Legacy)",
      "fUnholy": "нечестивые (Unholy)"
+    },
+    "tiers": {
+     "Mobility": "Mobility Tactics",
+     "Offensive": "Offensive Tactics",
+     "Expert": "Expert Tactics",
+     "Master": "Master Tactics",
+     "Legendary": "Legendary Tactics"
     }
    },
    {
@@ -234,6 +241,13 @@ window.CLASS_DATA = {
      "fSpellshape": "выделить метамагию",
      "fLegacy": "доремастерные черты",
      "fUnholy": "нечестивые"
+    },
+    "tiers": {
+     "Mobility": "Маневрирующие тактики",
+     "Offensive": "Наступательные тактики",
+     "Expert": "Экспертные тактики",
+     "Master": "Мастерские тактики",
+     "Legendary": "Легендарные тактики"
     }
    },
    {
@@ -252,6 +266,13 @@ window.CLASS_DATA = {
      "fSpellshape": "выделить формы заклинаний",
      "fLegacy": "доремастерные способности",
      "fUnholy": "нечестивые"
+    },
+    "tiers": {
+     "Mobility": "Мобильные тактики",
+     "Offensive": "Наступательные тактики",
+     "Expert": "Экспертные тактики",
+     "Master": "Мастерские тактики",
+     "Legendary": "Легендарные тактики"
     }
    }
   ]
@@ -280,7 +301,8 @@ window.CLASS_DATA = {
    "nameEn": "Alley-oop",
    "level": 7,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Expert"
   },
   {
    "image": "fighter/Brutal_Critical_Icon.webp",
@@ -290,7 +312,8 @@ window.CLASS_DATA = {
    "nameEn": "Bloody Guillotine",
    "level": 19,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Legendary"
   },
   {
    "image": "fighter/Stalkers_Flurry_Icon.webp",
@@ -300,7 +323,8 @@ window.CLASS_DATA = {
    "nameEn": "Buckle-cut blitz",
    "level": 7,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Expert"
   },
   {
    "image": "fighter/Manoeuvring_Attack_Melee_Icon.webp",
@@ -310,7 +334,8 @@ window.CLASS_DATA = {
    "nameEn": "Coordinating Maneuvers",
    "level": 1,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Offensive"
   },
   {
    "image": "wizard/Animate_Dead_Icon.webp",
@@ -320,7 +345,8 @@ window.CLASS_DATA = {
    "nameEn": "Corpse Crenellation",
    "level": 15,
    "rarity": "uncommon",
-   "requires": []
+   "requires": [],
+   "tier": "Master"
   },
   {
    "image": "monk/Tigers_Bloodlust_Icon.webp",
@@ -330,7 +356,8 @@ window.CLASS_DATA = {
    "nameEn": "Cry Havoc!",
    "level": 19,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Legendary"
   },
   {
    "image": "fighter/Step_of_the_Wind_Disengage_Icon.webp",
@@ -340,7 +367,8 @@ window.CLASS_DATA = {
    "nameEn": "Defensive Retreat",
    "level": 1,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Mobility"
   },
   {
    "image": "fighter/Menacing_Attack_Melee_Icon.webp",
@@ -350,7 +378,8 @@ window.CLASS_DATA = {
    "nameEn": "Demoralizing Charge",
    "level": 7,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Expert"
   },
   {
    "image": "fighter/Two-Weapon_Fighting_Icon.webp",
@@ -360,7 +389,8 @@ window.CLASS_DATA = {
    "nameEn": "Double Team",
    "level": 1,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Offensive"
   },
   {
    "image": "monk/Power_Word_Kill_Icon.webp",
@@ -370,7 +400,8 @@ window.CLASS_DATA = {
    "nameEn": "End it!",
    "level": 1,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Offensive"
   },
   {
    "image": "fighter/Piercing_Shot_Icon.webp",
@@ -380,7 +411,8 @@ window.CLASS_DATA = {
    "nameEn": "Executioner's Volley",
    "level": 19,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Legendary"
   },
   {
    "image": "fighter/Action_Surge_Icon.webp",
@@ -390,7 +422,8 @@ window.CLASS_DATA = {
    "nameEn": "For Talmandor! For Freedom!",
    "level": 19,
    "rarity": "rare",
-   "requires": []
+   "requires": [],
+   "tier": "Legendary"
   },
   {
    "image": "wizard/Arcane_Gate_Icon.webp",
@@ -400,7 +433,8 @@ window.CLASS_DATA = {
    "nameEn": "Gather to Me!",
    "level": 1,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Mobility"
   },
   {
    "image": "fighter/Arcane_Shot_Seeking_Arrow_Icon.webp",
@@ -410,7 +444,8 @@ window.CLASS_DATA = {
    "nameEn": "Insta-Ballista",
    "level": 19,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Legendary"
   },
   {
    "image": "wizard/Mirror_Image_Icon.webp",
@@ -420,7 +455,8 @@ window.CLASS_DATA = {
    "nameEn": "Mirrored Wall",
    "level": 15,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Master"
   },
   {
    "image": "monk/Mountain_Icon.webp",
@@ -430,7 +466,8 @@ window.CLASS_DATA = {
    "nameEn": "Mountaineering Training",
    "level": 1,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Mobility"
   },
   {
    "image": "monk/Water_Whip_Icon.webp",
@@ -440,7 +477,8 @@ window.CLASS_DATA = {
    "nameEn": "Naval Training",
    "level": 1,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Mobility"
   },
   {
    "image": "wizard/Dimension_Door_Icon.webp",
@@ -450,7 +488,8 @@ window.CLASS_DATA = {
    "nameEn": "Passage of Lines",
    "level": 1,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Mobility"
   },
   {
    "image": "fighter/Flurry_of_Blows_Push_Icon.webp",
@@ -460,7 +499,8 @@ window.CLASS_DATA = {
    "nameEn": "Pincer Attack",
    "level": 1,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Offensive"
   },
   {
    "image": "fighter/Frenzied_Strike_Icon.webp",
@@ -470,7 +510,8 @@ window.CLASS_DATA = {
    "nameEn": "Piranha Assault",
    "level": 15,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Master"
   },
   {
    "image": "fighter/Mobile_Shot_Icon.webp",
@@ -480,7 +521,8 @@ window.CLASS_DATA = {
    "nameEn": "Pop, Drop, and Lock",
    "level": 15,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Master"
   },
   {
    "image": "fighter/Protection_Icon.webp",
@@ -490,7 +532,8 @@ window.CLASS_DATA = {
    "nameEn": "Protective Screen",
    "level": 1,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Mobility"
   },
   {
    "image": "fighter/Volley_Icon.webp",
@@ -500,7 +543,8 @@ window.CLASS_DATA = {
    "nameEn": "Ready, Aim, Fire!",
    "level": 15,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Master"
   },
   {
    "image": "fighter/Crossbow_Expert_Point-Blank_Icon.webp",
@@ -510,7 +554,8 @@ window.CLASS_DATA = {
    "nameEn": "Reload!",
    "level": 1,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Offensive"
   },
   {
    "image": "monk/Rage_Bear_Heart_Icon.webp",
@@ -520,7 +565,8 @@ window.CLASS_DATA = {
    "nameEn": "Roaring Charge",
    "level": 15,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Master"
   },
   {
    "image": "wizard/Vampiric_Touch_Icon.webp",
@@ -530,7 +576,8 @@ window.CLASS_DATA = {
    "nameEn": "Sanguine Revitalization",
    "level": 19,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Legendary"
   },
   {
    "image": "fighter/Horde_Breaker_Ranged_Icon.webp",
@@ -540,7 +587,8 @@ window.CLASS_DATA = {
    "nameEn": "Seek and Destroy",
    "level": 7,
    "rarity": "uncommon",
-   "requires": []
+   "requires": [],
+   "tier": "Expert"
   },
   {
    "image": "monk/Cloak_of_Shadows_Icon.webp",
@@ -550,7 +598,8 @@ window.CLASS_DATA = {
    "nameEn": "Shadows in the Moonlight",
    "level": 1,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Mobility"
   },
   {
    "image": "wizard/Shield_spell_Icon.webp",
@@ -560,7 +609,8 @@ window.CLASS_DATA = {
    "nameEn": "Shields Up!",
    "level": 1,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Offensive"
   },
   {
    "image": "wizard/Grease_Icon.webp",
@@ -570,7 +620,8 @@ window.CLASS_DATA = {
    "nameEn": "Slip and Sizzle",
    "level": 7,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Expert"
   },
   {
    "image": "fighter/Great_Weapon_Master_Bonus_Damage_Icon.webp",
@@ -580,7 +631,8 @@ window.CLASS_DATA = {
    "nameEn": "Strike Hard!",
    "level": 1,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Offensive"
   },
   {
    "image": "fighter/Dread_Ambusher_Melee_Icon.webp",
@@ -590,7 +642,8 @@ window.CLASS_DATA = {
    "nameEn": "Stupefying Raid",
    "level": 7,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Expert"
   },
   {
    "image": "fighter/Trip_Attack_Melee_Icon.webp",
@@ -600,7 +653,8 @@ window.CLASS_DATA = {
    "nameEn": "Tactical Takedown",
    "level": 1,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Offensive"
   },
   {
    "image": "fighter/Sharpshooter_Low_Ground_Icon.webp",
@@ -610,7 +664,8 @@ window.CLASS_DATA = {
    "nameEn": "Take the High Ground",
    "level": 7,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Expert"
   },
   {
    "image": "fighter/Topple_the_Big_Folk_Icon.webp",
@@ -620,7 +675,8 @@ window.CLASS_DATA = {
    "nameEn": "The Bigger They Are",
    "level": 15,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Master"
   },
   {
    "image": "magus/Spiritual_Weapon_Greatsword_Icon.webp",
@@ -630,7 +686,8 @@ window.CLASS_DATA = {
    "nameEn": "Valkyrie's Charge",
    "level": 19,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Legendary"
   },
   {
    "image": "fighter/Prepare_Icon.webp",
@@ -640,7 +697,8 @@ window.CLASS_DATA = {
    "nameEn": "Wait for It...",
    "level": 7,
    "rarity": "uncommon",
-   "requires": []
+   "requires": [],
+   "tier": "Expert"
   },
   {
    "image": "fighter/Turn_the_Tide_Icon.webp",

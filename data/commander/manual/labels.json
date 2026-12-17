@@ -17,6 +17,13 @@
         "fSpellshape": "выделить формы заклинаний (Spellshape)",
         "fLegacy": "доремастерные черты (Legacy)",
         "fUnholy": "нечестивые (Unholy)"
+      },
+      "tiers": {
+        "Mobility": "Mobility Tactics",
+        "Offensive": "Offensive Tactics",
+        "Expert": "Expert Tactics",
+        "Master": "Master Tactics",
+        "Legendary": "Legendary Tactics"
       }
     },
     {
@@ -35,6 +42,13 @@
         "fSpellshape": "выделить метамагию",
         "fLegacy": "доремастерные черты",
         "fUnholy": "нечестивые"
+      },
+      "tiers": {
+        "Mobility": "Маневрирующие тактики",
+        "Offensive": "Наступательные тактики",
+        "Expert": "Экспертные тактики",
+        "Master": "Мастерские тактики",
+        "Legendary": "Легендарные тактики"
       }
     },
     {
@@ -53,6 +67,13 @@
         "fSpellshape": "выделить формы заклинаний",
         "fLegacy": "доремастерные способности",
         "fUnholy": "нечестивые"
+      },
+      "tiers": {
+        "Mobility": "Мобильные тактики",
+        "Offensive": "Наступательные тактики",
+        "Expert": "Экспертные тактики",
+        "Master": "Мастерские тактики",
+        "Legendary": "Легендарные тактики"
       }
     }
   ],

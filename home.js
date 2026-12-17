@@ -39,20 +39,19 @@
     document.body.appendChild(page);
     const main = page.querySelector('.home-main');
 
-    /** Колонок под необычные и редкие справа. */
-    const SIDE_COLS = 2;
+    /** Больше 6 колонок обычных не делаем: страница вытянута вниз, а не вширь (как в меню классов). */
+    const MAX_COLS = 6;
     /**
-     * Сколько колонок обычных классов помещается в ширину окна (вместе с двумя колонками справа). Чем шире
-     * окно, тем больше колонок и меньше рядов — при 1280px все классы видны без прокрутки. 0 — узкое окно:
-     * разделы друг под другом (style.css, @media).
+     * Сколько колонок обычных классов помещается в ширину окна. Справа от них — необычные и редкие,
+     * каждые своей колонкой в одну карточку. 0 — узкое окно: разделы друг под другом (style.css, @media).
      */
-    function mainCols(common) {
+    function mainCols(common, sides) {
         const css = getComputedStyle(page);
         const px = (v) => parseFloat(css.getPropertyValue(v));
         const card = px('--card-w'), gap = px('--card-gap'), spacer = px('--side-gap');
         const room = document.documentElement.clientWidth - 2 * parseFloat(css.paddingLeft);
-        for (let n = Math.min(common, 13); n >= 4; n--) {
-            if ((n + SIDE_COLS) * card + (n + SIDE_COLS) * gap + spacer > room) continue;
+        for (let n = Math.min(common, MAX_COLS); n >= 4; n--) {
+            if ((n + sides) * card + (n - 1) * gap + sides * spacer > room) continue;
             // ряды поровну: при 12 колонках на 26 классов вышло бы 12 + 12 + 2 — берём 9 + 9 + 8
             return Math.ceil(common / Math.ceil(common / n));
         }
@@ -76,28 +75,15 @@
         const lists = RARITIES.map(([rarity, title]) => ({ rarity, title,
             list: INDEX.classes.filter((c) => c.rarity === rarity).sort((a, b) => a.names.aon.localeCompare(b.names.aon, 'en')) }))
             .filter((g) => g.list.length);
-        cols = mainCols(lists[0].list.length);
+        cols = mainCols(lists[0].list.length, lists.length - 1);
+        const section = (g, width) => `<section class="home-group rarity-${g.rarity}"><h2>${g.title}</h2>` +
+            `<div class="class-grid"${width ? ` style="grid-template-columns:repeat(${width}, var(--card-w))"` : ''}>${g.list.map(card).join('')}</div></section>`;
         if (cols) {
-            // одна сетка на всё: ряды карточек общие, заголовок раздела — в промежутке над его первым рядом,
-            // поэтому карточки справа (необычные, редкие) стоят вровень с рядами обычных
-            const at = (row, col, span = 1) => `style="grid-row:${row};grid-column:${col} / span ${span}"`;
-            let html = '';
-            lists.forEach((g, gi) => {
-                const side = gi > 0;
-                const width = side ? SIDE_COLS : cols;
-                const col0 = side ? cols + 2 : 1;          // колонка cols + 1 — промежуток между разделами
-                const row0 = side ? (gi === 1 ? 1 : lists[gi - 1].lastRow + 1) : 1;
-                html += `<h2 class="home-head rarity-${g.rarity}" ${at(row0, col0, width)}>${g.title}</h2>`;
-                g.list.forEach((c, i) => {
-                    html += card(c).replace('<a class="class-card"', `<a class="class-card rarity-${g.rarity}" ${at(row0 + Math.floor(i / width), col0 + (i % width))}`);
-                });
-                g.lastRow = row0 + Math.ceil(g.list.length / width) - 1;
-            });
-            main.innerHTML = `<div class="home-grid" style="grid-template-columns:repeat(${cols}, var(--card-w)) var(--side-gap) repeat(${SIDE_COLS}, var(--card-w))">${html}</div>`;
+            // разделы рядом, заголовки — в одну линию сверху, поэтому ряды карточек у всех разделов на одной высоте
+            main.innerHTML = lists.map((g, gi) => section(g, gi ? 1 : cols)).join('');
         } else {
-            const groups = lists.map((g) => `<section class="home-group rarity-${g.rarity}"><h2>${g.title}</h2><div class="class-grid">${g.list.map(card).join('')}</div></section>`);
             // обычные — сверху, необычные и редкие — под ними
-            main.innerHTML = `<div class="home-col">${groups[0]}</div><div class="home-col home-col-side">${groups.slice(1).join('')}</div>`;
+            main.innerHTML = `<div class="home-col">${section(lists[0])}</div><div class="home-col home-col-side">${lists.slice(1).map((g) => section(g)).join('')}</div>`;
         }
         fitNames();
         for (const b of page.querySelectorAll('.lang-btn')) {
@@ -118,7 +104,7 @@
     document.fonts?.ready.then(fitNames);
     // ширина окна изменилась — может поменяться число колонок
     window.addEventListener('resize', () => {
-        if (mainCols(INDEX.classes.filter((c) => c.rarity === 'common').length) !== cols) render();
+        if (mainCols(INDEX.classes.filter((c) => c.rarity === 'common').length, new Set(INDEX.classes.map((c) => c.rarity)).size - 1) !== cols) render();
         else fitNames();
     });
     page.querySelector('.lang-switch').addEventListener('click', (ev) => {
@@ -127,7 +113,18 @@
         lang = b.dataset.lang;
         try { localStorage.setItem(LANG_KEY, lang); } catch { /* нет доступа */ }
         render();
+        // то же сообщение, что на странице класса (app.js, toast)
+        toast(`Локализация: ${INDEX.langs.find((l) => l.id === lang).title}`);
     });
+    let toastTimer = 0;
+    function toast(msg) {
+        const t = document.getElementById('toast');
+        if (!t) return;
+        t.textContent = msg;
+        t.className = 'toast';
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => t.classList.add('hidden'), 3200);
+    }
     document.title = 'Деревья классовых черт PF2e';
     render();
 })();

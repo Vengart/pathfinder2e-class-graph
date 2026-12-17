@@ -689,11 +689,19 @@ function buildChoiceBar() {
         sec.appendChild(head);
         cardEls.set(gid, head.querySelector('.choice-head'));
         const list = document.createElement('ul');
-        list.className = 'nav-list';
+        // группа, где берут несколько вариантов (тактики, руны, элементы…), — компактный список с галочками,
+        // а не крупные строки, как у выбора подкласса
+        const multi = isMulti(gid);
+        list.className = multi ? 'nav-list checklist' : 'nav-list';
         // варианты классовых архетипов (Avenger, Bloodrager, рунный лорд…) — в конце группы, после черты
         const opts = DATA.nodes.filter((x) => x.group === gid);
-        const ordered = [...opts.filter((x) => !x.archetype), ...opts.filter((x) => x.archetype)];
+        let ordered = [...opts.filter((x) => !x.archetype), ...opts.filter((x) => x.archetype)];
+        // в списке с галочками — по ступеням прогрессии: тип карточки (tier) или уровень, с подзаголовками
+        const tiers = multi ? tierList(ordered) : [];
+        if (tiers.length > 1) ordered = tiers.flatMap((t) => t.items);
         for (const o of ordered) {
+            const tier = tiers.length > 1 && tiers.find((t) => t.items[0] === o);
+            if (tier) list.insertAdjacentHTML('beforeend', `<li class="nav-tier" data-tier="${esc(tier.key)}" data-tier-level="${tier.level}">${esc(tierLabel(tier.key, tier.level))}</li>`);
             if (o.archetype && o === ordered.find((x) => x.archetype) && ordered[0] !== o) {
                 list.insertAdjacentHTML('beforeend', '<li class="nav-sep" role="separator" title="Классовые архетипы"></li>');
             }
@@ -703,7 +711,7 @@ function buildChoiceBar() {
             c.type = 'button';
             c.className = `nav-item choice-card rarity-${o.rarity || 'common'}`;
             c.dataset.id = o.id;
-            c.innerHTML = (o.image ? `<span class="nav-icon" style="background-image:url('images/${o.image}')" aria-hidden="true"></span>` : '') +
+            c.innerHTML = (multi ? '<span class="nav-check" aria-hidden="true"></span>' : '') + (o.image ? `<span class="nav-icon" style="background-image:url('images/${o.image}')" aria-hidden="true"></span>` : '') +
                 `<span class="nav-name">${esc(o.name)}</span>` +
                 (o.sanct ? `<span class="badge b-${o.sanct}" title="Нужно освящение «${o.sanct === 'holy' ? 'священный' : 'нечестивый'}»"></span>` : '');
             li.appendChild(c);
@@ -735,6 +743,27 @@ function buildChoiceBar() {
         hideTooltip();
         render();
     });
+}
+/**
+ * Ступени прогрессии в группе с несколькими вариантами: по типу карточки (tier — тактики командующего:
+ * Mobility, Offensive, Expert…), иначе по уровню (руны рунотворца). Порядок — по уровню, при равном — как в данных.
+ */
+function tierList(opts) {
+    const map = new Map();
+    for (const o of opts) {
+        const key = o.tier || String(o.level || 1);
+        if (!map.has(key)) map.set(key, { key, level: o.level || 1, items: [] });
+        map.get(key).items.push(o);
+    }
+    const known = Object.keys(langInfo()?.tiers || {});
+    const rank = (t) => (known.includes(t.key) ? known.indexOf(t.key) : 99);
+    return [...map.values()].sort((a, b) => a.level - b.level || rank(a) - rank(b));
+}
+/** Подзаголовок ступени: название типа из перевода (labels.json → tiers) или «Начальные» / «С N-го уровня». */
+function tierLabel(key, level) {
+    const name = langInfo()?.tiers?.[key];
+    if (name) return level > 1 ? `${name} · ${level} ур.` : name;
+    return level > 1 ? `С ${level}-го уровня` : 'Начальные';
 }
 // раскрытие разделов сайдбара (группы выбора, «Черты», «Поиск», «Как пользоваться»)
 $('#panel').addEventListener('click', (ev) => {
@@ -1622,6 +1651,7 @@ function refreshTexts() {
         const name = el.querySelector('.nav-name');
         if (name) name.textContent = n.name;
     }
+    for (const h of document.querySelectorAll('#choice-groups .nav-tier')) h.textContent = tierLabel(h.dataset.tier, +h.dataset.tierLevel);
     for (const b of document.querySelectorAll('#choice-groups [data-more]')) {
         const n = NODES.get(b.dataset.more);
         b.title = `Описание: ${n.name}`;
@@ -1655,12 +1685,11 @@ function setTermLabels() {
  * Выпадающий список классов — как на стартовой странице (home.js): по редкости, внутри — по английскому
  * названию, чтобы при смене перевода классы оставались на местах. Названия — в текущем переводе.
  * Раскладка тоже как там: обычные — колонками слева (сколько влезает в ширину окна, ряды поровну),
- * необычные и редкие — двумя колонками справа, в тех же рядах. Узкое окно — все разделы друг под другом.
+ * справа от них необычные и редкие — каждые своей колонкой. Узкое окно — все разделы друг под другом.
  */
-const MENU_SIDE_COLS = 2;
-function classMenuCols(common) {
+function classMenuCols(common, sides) {
     const ITEM = 152, SPACER = 12;   // ширина пункта и промежуток между разделами (style.css .class-menu)
-    const n = Math.min(6, Math.floor((window.innerWidth - 40 - SPACER) / ITEM) - MENU_SIDE_COLS);
+    const n = Math.min(6, Math.floor((window.innerWidth - 40 - sides * SPACER) / ITEM) - sides);
     return n >= 2 ? Math.ceil(common / Math.ceil(common / n)) : 0;
 }
 function buildClassMenu() {
@@ -1671,7 +1700,8 @@ function buildClassMenu() {
         list: CLASSES.filter((c) => c.rarity === rarity).sort((a, b) => a.names.aon.localeCompare(b.names.aon, 'en')) }))
         .filter((g) => g.list.length);
     const menu = $('#class-menu');
-    const cols = classMenuCols(groups[0].list.length);
+    const sides = groups.length - 1;
+    const cols = classMenuCols(groups[0].list.length, sides);
     menu.classList.toggle('class-menu-grid', !!cols);
     if (!cols) {
         menu.style.gridTemplateColumns = '';
@@ -1679,23 +1709,20 @@ function buildClassMenu() {
             groups.map((g) => `<div class="class-menu-group rarity-${g.rarity}">${g.title}</div>${g.list.map((c) => item(c)).join('')}`).join('');
         return;
     }
-    // ряд 1 — «Все классы», ряд 2 — заголовки; разделы справа идут друг под другом в своих двух колонках
+    // ряд 1 — «Все классы», ряд 2 — заголовки разделов, дальше пункты; разделы стоят рядом, через промежуток
     const at = (row, col, span = 1) => ` style="grid-row:${row};grid-column:${col} / span ${span}"`;
-    let html = `<a class="class-item class-home" href="?"${at(1, 1, cols + 1 + MENU_SIDE_COLS)}>Все классы</a>`;
-    let sideRow = 2;
+    let html = `<a class="class-item class-home" href="?"${at(1, 1, cols + 2 * sides)}>Все классы</a>`;
     groups.forEach((g, gi) => {
-        const side = gi > 0, width = side ? MENU_SIDE_COLS : cols, col0 = side ? cols + 2 : 1;
-        const row0 = side ? sideRow : 2;
-        html += `<div class="class-menu-group rarity-${g.rarity}"${at(row0, col0, width)}>${g.title}</div>`;
-        html += g.list.map((c, i) => item(c, at(row0 + 1 + Math.floor(i / width), col0 + (i % width)))).join('');
-        if (side) sideRow = row0 + 1 + Math.ceil(g.list.length / width);
+        const width = gi ? 1 : cols, col0 = gi ? cols + 2 * gi : 1;
+        html += `<div class="class-menu-group rarity-${g.rarity}"${at(2, col0, width)}>${g.title}</div>`;
+        html += g.list.map((c, i) => item(c, at(3 + Math.floor(i / width), col0 + (i % width)))).join('');
     });
-    menu.style.gridTemplateColumns = `repeat(${cols}, minmax(140px, 1fr)) 12px repeat(${MENU_SIDE_COLS}, minmax(140px, 1fr))`;
+    menu.style.gridTemplateColumns = `repeat(${cols}, minmax(140px, 1fr))` + ' 12px minmax(140px, 1fr)'.repeat(sides);
     menu.innerHTML = html;
 }
 // число колонок меню зависит от ширины окна
 window.addEventListener('resize', () => {
-    const want = classMenuCols(CLASSES.filter((c) => c.rarity === 'common').length);
+    const want = classMenuCols(CLASSES.filter((c) => c.rarity === 'common').length, new Set(CLASSES.map((c) => c.rarity)).size - 1);
     const now = $('#class-menu').style.gridTemplateColumns.match(/^repeat\((\d+)/)?.[1];
     if (String(want || '') !== String(now || '')) buildClassMenu();
 });
