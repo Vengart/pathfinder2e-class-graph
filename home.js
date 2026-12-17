@@ -125,6 +125,6 @@
         clearTimeout(toastTimer);
         toastTimer = setTimeout(() => t.classList.add('hidden'), 3200);
     }
-    document.title = 'Деревья классовых черт PF2e';
+    document.title = 'PF2e — деревья классов';
     render();
 })();

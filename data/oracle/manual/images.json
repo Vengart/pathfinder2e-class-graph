@@ -1,7 +1,7 @@
 {
   "$schema": "../../schema/images.schema.json",
   "nodes": {
-    "root": "wizard/Class_Cleric_Knowledge_Badge_Icon.png",
+    "root": "wizard/Class_Sorcerer_Shadow_Magic_Badge_Icon.png",
     "mystery-ancestors": "wizard/Animate_Dead_Icon.webp",
     "mystery-ash": "wizard/Burning_Hands_Icon.webp",
     "mystery-battle": "fighter/Martial_Adept_Icon.webp",

@@ -102,10 +102,10 @@ window.CLASS_DATA = {
    "crossings": 0
   },
   "bounds": {
-   "minX": -738,
-   "maxX": 738,
-   "minY": -1040,
-   "maxY": 1710
+   "minX": -747,
+   "maxX": 741,
+   "minY": -1820,
+   "maxY": 1190
   },
   "grid": {
    "halves": [
@@ -113,28 +113,52 @@ window.CLASS_DATA = {
      "v": -1,
      "after": -44,
      "start": -365,
-     "minX": -400,
-     "maxX": 400,
+     "minX": -727,
+     "maxX": 721,
      "rows": [
       {
-       "level": 10,
+       "level": 1,
        "y": -430
       },
       {
-       "level": 12,
+       "level": 2,
        "y": -560
       },
       {
-       "level": 14,
+       "level": 4,
        "y": -690
       },
       {
-       "level": 16,
+       "level": 6,
        "y": -820
       },
       {
-       "level": 18,
+       "level": 8,
        "y": -950
+      },
+      {
+       "level": 10,
+       "y": -1080
+      },
+      {
+       "level": 12,
+       "y": -1210
+      },
+      {
+       "level": 14,
+       "y": -1340
+      },
+      {
+       "level": 16,
+       "y": -1470
+      },
+      {
+       "level": 18,
+       "y": -1600
+      },
+      {
+       "level": 20,
+       "y": -1730
       }
      ]
     },
@@ -142,8 +166,8 @@ window.CLASS_DATA = {
      "v": 1,
      "after": 86,
      "start": 365,
-     "minX": -718,
-     "maxX": 718,
+     "minX": -400,
+     "maxX": 400,
      "rows": [
       {
        "level": 1,
@@ -168,22 +192,6 @@ window.CLASS_DATA = {
       {
        "level": 10,
        "y": 1080
-      },
-      {
-       "level": 12,
-       "y": 1210
-      },
-      {
-       "level": 14,
-       "y": 1340
-      },
-      {
-       "level": 16,
-       "y": 1470
-      },
-      {
-       "level": 20,
-       "y": 1600
       }
      ]
     }
@@ -487,7 +495,8 @@ window.CLASS_DATA = {
    "nameEn": "The Brave",
    "level": 3,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Exemplar Root Epithet"
   },
   {
    "image": "fighter/Feinting_Attack_Icon.webp",
@@ -497,7 +506,8 @@ window.CLASS_DATA = {
    "nameEn": "The Cunning",
    "level": 3,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Exemplar Root Epithet"
   },
   {
    "image": "fighter/Evasive_Footwork_Icon.webp",
@@ -507,7 +517,8 @@ window.CLASS_DATA = {
    "nameEn": "The Deft",
    "level": 3,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Exemplar Root Epithet"
   },
   {
    "image": "wizard/Bone_Chill_Icon.webp",
@@ -517,7 +528,8 @@ window.CLASS_DATA = {
    "nameEn": "The Mournful",
    "level": 3,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Exemplar Root Epithet"
   },
   {
    "image": "fighter/Intimidating_Presence_Icon.webp",
@@ -527,7 +539,8 @@ window.CLASS_DATA = {
    "nameEn": "The Proud",
    "level": 3,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Exemplar Root Epithet"
   },
   {
    "image": "magus/Daylight_Icon.webp",
@@ -537,7 +550,8 @@ window.CLASS_DATA = {
    "nameEn": "The Radiant",
    "level": 3,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Exemplar Root Epithet"
   },
   {
    "image": null,
@@ -553,7 +567,8 @@ window.CLASS_DATA = {
    "nameEn": "Born of the Bones of the Earth",
    "level": 7,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Exemplar Dominion Epithet"
   },
   {
    "image": "monk/Tranquility_Icon.webp",
@@ -563,7 +578,8 @@ window.CLASS_DATA = {
    "nameEn": "Dancer in the Seasons",
    "level": 7,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Exemplar Dominion Epithet"
   },
   {
    "image": "wizard/Ottos_Irresistible_Dance_Icon.webp",
@@ -573,7 +589,8 @@ window.CLASS_DATA = {
    "nameEn": "Of Verse Unbroken",
    "level": 7,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Exemplar Dominion Epithet"
   },
   {
    "image": "fighter/Weapon_Master_Icon.webp",
@@ -583,7 +600,8 @@ window.CLASS_DATA = {
    "nameEn": "Peerless under Heaven",
    "level": 7,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Exemplar Dominion Epithet"
   },
   {
    "image": "monk/Flurry_of_Moths_Icon.webp",
@@ -593,7 +611,8 @@ window.CLASS_DATA = {
    "nameEn": "Plunderer of the Hive’s Riches",
    "level": 7,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Exemplar Dominion Epithet"
   },
   {
    "image": "monk/Destructive_Wave_Icon.webp",
@@ -603,7 +622,8 @@ window.CLASS_DATA = {
    "nameEn": "Restless as the Tides",
    "level": 7,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Exemplar Dominion Epithet"
   },
   {
    "image": "wizard/Feign_Death_Icon.webp",
@@ -613,7 +633,8 @@ window.CLASS_DATA = {
    "nameEn": "Trespasser in Death’s Realm",
    "level": 7,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Exemplar Dominion Epithet"
   },
   {
    "image": "wizard/Thunderwave_Icon.webp",
@@ -623,7 +644,8 @@ window.CLASS_DATA = {
    "nameEn": "Whose Cry is Thunder",
    "level": 7,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Exemplar Dominion Epithet"
   },
   {
    "image": null,
@@ -639,7 +661,8 @@ window.CLASS_DATA = {
    "nameEn": "Healer of the World",
    "level": 15,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Exemplar Sovereignty Epithet"
   },
   {
    "image": "wizard/Training_in_War_and_Song_Icon.webp",
@@ -649,7 +672,8 @@ window.CLASS_DATA = {
    "nameEn": "Teacher of Heroes",
    "level": 15,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Exemplar Sovereignty Epithet"
   },
   {
    "image": "wizard/Globe_of_Invulnerability_Icon.webp",
@@ -659,7 +683,8 @@ window.CLASS_DATA = {
    "nameEn": "The Last Ruler",
    "level": 15,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Exemplar Sovereignty Epithet"
   },
   {
    "image": "wizard/Darkness_Icon.webp",
@@ -669,7 +694,8 @@ window.CLASS_DATA = {
    "nameEn": "Thief of Moonlight",
    "level": 15,
    "rarity": "common",
-   "requires": []
+   "requires": [],
+   "tier": "Exemplar Sovereignty Epithet"
   },
   {
    "image": "monk/Touch_of_the_Storm_Icon.webp",
@@ -677,8 +703,8 @@ window.CLASS_DATA = {
    "kind": "hub",
    "level": 0,
    "requires": [],
-   "x": -318,
-   "y": 300,
+   "x": -127,
+   "y": -300,
    "captionSide": "right",
    "captionW": 160
   },
@@ -688,7 +714,7 @@ window.CLASS_DATA = {
    "kind": "hub",
    "level": 0,
    "requires": [],
-   "x": 318,
+   "x": 0,
    "y": 300,
    "captionSide": "right",
    "captionW": 133
@@ -699,7 +725,7 @@ window.CLASS_DATA = {
    "kind": "hub",
    "level": 0,
    "requires": [],
-   "x": 0,
+   "x": 321,
    "y": -300,
    "captionSide": "right",
    "captionW": 160
@@ -717,8 +743,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-spark",
    "theme": "theme-spark",
-   "x": -218,
-   "y": 430,
+   "x": 173,
+   "y": -430,
    "captionSide": "below",
    "captionW": 150
   },
@@ -735,8 +761,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-spark",
    "theme": "theme-spark",
-   "x": -18,
-   "y": 430,
+   "x": -227,
+   "y": -430,
    "captionSide": "below",
    "captionW": 150
   },
@@ -753,7 +779,7 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-ikon",
    "theme": "theme-ikon",
-   "x": 418,
+   "x": -100,
    "y": 430,
    "captionSide": "below",
    "captionW": 105
@@ -771,8 +797,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-spark",
    "theme": "theme-spark",
-   "x": -418,
-   "y": 430,
+   "x": -27,
+   "y": -430,
    "captionSide": "below",
    "captionW": 150
   },
@@ -789,7 +815,7 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-ikon",
    "theme": "theme-ikon",
-   "x": 18,
+   "x": 100,
    "y": 560,
    "captionSide": "below",
    "captionW": 150
@@ -807,7 +833,7 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-ikon",
    "theme": "theme-ikon",
-   "x": 218,
+   "x": -300,
    "y": 560,
    "captionSide": "below",
    "captionW": 147
@@ -825,8 +851,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-spark",
    "theme": "theme-spark",
-   "x": -418,
-   "y": 560,
+   "x": -227,
+   "y": -560,
    "captionSide": "below",
    "captionW": 147
   },
@@ -843,7 +869,7 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-ikon",
    "theme": "theme-ikon",
-   "x": 418,
+   "x": -100,
    "y": 560,
    "captionSide": "below",
    "captionW": 150
@@ -861,7 +887,7 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-ikon",
    "theme": "theme-ikon",
-   "x": 618,
+   "x": -300,
    "y": 690,
    "captionSide": "below",
    "captionW": 150
@@ -879,7 +905,7 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-ikon",
    "theme": "theme-ikon",
-   "x": 18,
+   "x": 300,
    "y": 690,
    "captionSide": "below",
    "captionW": 150
@@ -897,7 +923,7 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-ikon",
    "theme": "theme-ikon",
-   "x": 218,
+   "x": -100,
    "y": 690,
    "captionSide": "below",
    "captionW": 147
@@ -915,7 +941,7 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-ikon",
    "theme": "theme-ikon",
-   "x": 418,
+   "x": 100,
    "y": 690,
    "captionSide": "below",
    "captionW": 150
@@ -933,8 +959,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-spark",
    "theme": "theme-spark",
-   "x": -218,
-   "y": 690,
+   "x": -227,
+   "y": -690,
    "captionSide": "below",
    "captionW": 150
   },
@@ -951,7 +977,7 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-ikon",
    "theme": "theme-ikon",
-   "x": 18,
+   "x": 100,
    "y": 820,
    "captionSide": "below",
    "captionW": 150
@@ -969,8 +995,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-spark",
    "theme": "theme-spark",
-   "x": -418,
-   "y": 820,
+   "x": -27,
+   "y": -820,
    "captionSide": "below",
    "captionW": 116
   },
@@ -987,7 +1013,7 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-ikon",
    "theme": "theme-ikon",
-   "x": 418,
+   "x": -100,
    "y": 820,
    "captionSide": "below",
    "captionW": 150
@@ -1005,8 +1031,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-spark",
    "theme": "theme-spark",
-   "x": -218,
-   "y": 820,
+   "x": -227,
+   "y": -820,
    "captionSide": "below",
    "captionW": 150
   },
@@ -1023,7 +1049,7 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-ikon",
    "theme": "theme-ikon",
-   "x": 218,
+   "x": 300,
    "y": 820,
    "captionSide": "below",
    "captionW": 150
@@ -1041,7 +1067,7 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-ikon",
    "theme": "theme-ikon",
-   "x": 618,
+   "x": -300,
    "y": 820,
    "captionSide": "below",
    "captionW": 150
@@ -1059,7 +1085,7 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-ikon",
    "theme": "theme-ikon",
-   "x": 418,
+   "x": -100,
    "y": 950,
    "captionSide": "below",
    "captionW": 150
@@ -1081,8 +1107,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-spark",
    "theme": "theme-spark",
-   "x": -618,
-   "y": 950,
+   "x": -27,
+   "y": -950,
    "captionSide": "below",
    "captionW": 150
   },
@@ -1104,8 +1130,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-spark",
    "theme": "theme-spark",
-   "x": -18,
-   "y": 950,
+   "x": -427,
+   "y": -950,
    "captionSide": "below",
    "captionW": 150
   },
@@ -1126,8 +1152,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-spark",
    "theme": "theme-spark",
-   "x": -418,
-   "y": 950,
+   "x": 173,
+   "y": -950,
    "captionSide": "below",
    "captionW": 150
   },
@@ -1149,8 +1175,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-spark",
    "theme": "theme-spark",
-   "x": 182,
-   "y": 950,
+   "x": -627,
+   "y": -950,
    "captionSide": "below",
    "captionW": 126
   },
@@ -1172,8 +1198,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-spark",
    "theme": "theme-spark",
-   "x": -218,
-   "y": 950,
+   "x": -227,
+   "y": -950,
    "captionSide": "below",
    "captionW": 150
   },
@@ -1190,7 +1216,7 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-ikon",
    "theme": "theme-ikon",
-   "x": 418,
+   "x": 100,
    "y": 1080,
    "captionSide": "below",
    "captionW": 150
@@ -1208,8 +1234,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-spark",
    "theme": "theme-spark",
-   "x": -418,
-   "y": 1080,
+   "x": -27,
+   "y": -1080,
    "captionSide": "below",
    "captionW": 150
   },
@@ -1226,8 +1252,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-spark",
    "theme": "theme-spark",
-   "x": -218,
-   "y": 1080,
+   "x": -227,
+   "y": -1080,
    "captionSide": "below",
    "captionW": 150
   },
@@ -1244,7 +1270,7 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-ikon",
    "theme": "theme-ikon",
-   "x": 218,
+   "x": -100,
    "y": 1080,
    "captionSide": "below",
    "captionW": 150
@@ -1262,8 +1288,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-myth",
    "theme": "theme-myth",
-   "x": -100,
-   "y": -430,
+   "x": 221,
+   "y": -1080,
    "captionSide": "below",
    "captionW": 150
   },
@@ -1280,8 +1306,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-myth",
    "theme": "theme-myth",
-   "x": 100,
-   "y": -560,
+   "x": 221,
+   "y": -1210,
    "captionSide": "below",
    "captionW": 147
   },
@@ -1298,8 +1324,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-spark",
    "theme": "theme-spark",
-   "x": -418,
-   "y": 1210,
+   "x": -227,
+   "y": -1210,
    "captionSide": "below",
    "captionW": 150
   },
@@ -1316,8 +1342,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-spark",
    "theme": "theme-spark",
-   "x": -218,
-   "y": 1210,
+   "x": -27,
+   "y": -1210,
    "captionSide": "below",
    "captionW": 116
   },
@@ -1334,8 +1360,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-myth",
    "theme": "theme-myth",
-   "x": -100,
-   "y": -560,
+   "x": 421,
+   "y": -1210,
    "captionSide": "below",
    "captionW": 147
   },
@@ -1352,8 +1378,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-spark",
    "theme": "theme-spark",
-   "x": -418,
-   "y": 1340,
+   "x": -27,
+   "y": -1340,
    "captionSide": "below",
    "captionW": 150
   },
@@ -1370,8 +1396,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-myth",
    "theme": "theme-myth",
-   "x": 100,
-   "y": -690,
+   "x": 221,
+   "y": -1340,
    "captionSide": "below",
    "captionW": 150
   },
@@ -1388,8 +1414,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-myth",
    "theme": "theme-myth",
-   "x": -100,
-   "y": -690,
+   "x": 421,
+   "y": -1340,
    "captionSide": "below",
    "captionW": 150
   },
@@ -1406,8 +1432,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-myth",
    "theme": "theme-myth",
-   "x": 100,
-   "y": -820,
+   "x": 621,
+   "y": -1470,
    "captionSide": "below",
    "captionW": 137
   },
@@ -1424,8 +1450,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-myth",
    "theme": "theme-myth",
-   "x": -100,
-   "y": -820,
+   "x": 421,
+   "y": -1470,
    "captionSide": "below",
    "captionW": 150
   },
@@ -1442,8 +1468,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-myth",
    "theme": "theme-myth",
-   "x": 300,
-   "y": -820,
+   "x": 221,
+   "y": -1470,
    "captionSide": "below",
    "captionW": 150
   },
@@ -1460,8 +1486,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-myth",
    "theme": "theme-myth",
-   "x": -300,
-   "y": -820,
+   "x": 21,
+   "y": -1470,
    "captionSide": "below",
    "captionW": 150
   },
@@ -1478,8 +1504,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-spark",
    "theme": "theme-spark",
-   "x": -218,
-   "y": 1470,
+   "x": -227,
+   "y": -1470,
    "captionSide": "below",
    "captionW": 150
   },
@@ -1496,8 +1522,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-myth",
    "theme": "theme-myth",
-   "x": 300,
-   "y": -950,
+   "x": 421,
+   "y": -1600,
    "captionSide": "below",
    "captionW": 150
   },
@@ -1514,8 +1540,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-myth",
    "theme": "theme-myth",
-   "x": 100,
-   "y": -950,
+   "x": 221,
+   "y": -1600,
    "captionSide": "below",
    "captionW": 150
   },
@@ -1532,8 +1558,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-myth",
    "theme": "theme-myth",
-   "x": -100,
-   "y": -950,
+   "x": 21,
+   "y": -1600,
    "captionSide": "below",
    "captionW": 150
   },
@@ -1550,8 +1576,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-myth",
    "theme": "theme-myth",
-   "x": -300,
-   "y": -950,
+   "x": 621,
+   "y": -1600,
    "captionSide": "below",
    "captionW": 105
   },
@@ -1568,8 +1594,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-spark",
    "theme": "theme-spark",
-   "x": -418,
-   "y": 1600,
+   "x": -227,
+   "y": -1730,
    "captionSide": "below",
    "captionW": 150
   },
@@ -1586,8 +1612,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "theme-spark",
    "theme": "theme-spark",
-   "x": -218,
-   "y": 1600,
+   "x": -27,
+   "y": -1730,
    "captionSide": "below",
    "captionW": 150
   },
@@ -1608,8 +1634,8 @@ window.CLASS_DATA = {
    "forbids": [],
    "parentId": "feat-7187",
    "theme": "theme-spark",
-   "x": -18,
-   "y": 1600,
+   "x": -427,
+   "y": -1730,
    "captionSide": "below",
    "captionW": 150
   }
@@ -1627,15 +1653,15 @@ window.CLASS_DATA = {
     ],
     [
      0,
-     190
+     -190
     ],
     [
-     -318,
-     190
+     -127,
+     -190
     ],
     [
-     -318,
-     300
+     -127,
+     -300
     ]
    ]
   },
@@ -1651,14 +1677,6 @@ window.CLASS_DATA = {
     ],
     [
      0,
-     190
-    ],
-    [
-     318,
-     190
-    ],
-    [
-     318,
      300
     ]
    ]
@@ -1675,6 +1693,14 @@ window.CLASS_DATA = {
     ],
     [
      0,
+     -190
+    ],
+    [
+     321,
+     -190
+    ],
+    [
+     321,
      -300
     ]
    ]
@@ -1686,16 +1712,24 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -318,
-     300
+     -127,
+     -300
     ],
     [
-     -318,
-     430
+     -127,
+     -340
     ],
     [
-     -218,
-     430
+     73,
+     -340
+    ],
+    [
+     73,
+     -430
+    ],
+    [
+     173,
+     -430
     ]
    ]
   },
@@ -1706,24 +1740,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -318,
-     300
+     -127,
+     -300
     ],
     [
-     -318,
-     390
+     -127,
+     -430
     ],
     [
-     -118,
-     390
-    ],
-    [
-     -118,
-     430
-    ],
-    [
-     -18,
-     430
+     -227,
+     -430
     ]
    ]
   },
@@ -1734,15 +1760,15 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     318,
+     0,
      300
     ],
     [
-     318,
+     0,
      430
     ],
     [
-     418,
+     -100,
      430
     ]
    ]
@@ -1754,16 +1780,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -318,
-     300
+     -127,
+     -300
     ],
     [
-     -318,
-     430
+     -127,
+     -430
     ],
     [
-     -418,
-     430
+     -27,
+     -430
     ]
    ]
   },
@@ -1774,23 +1800,15 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     318,
+     0,
      300
     ],
     [
-     318,
-     520
-    ],
-    [
-     118,
-     520
-    ],
-    [
-     118,
+     0,
      560
     ],
     [
-     18,
+     100,
      560
     ]
    ]
@@ -1802,15 +1820,23 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     318,
+     0,
      300
     ],
     [
-     318,
+     0,
+     520
+    ],
+    [
+     -200,
+     520
+    ],
+    [
+     -200,
      560
     ],
     [
-     218,
+     -300,
      560
     ]
    ]
@@ -1822,16 +1848,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -318,
-     300
+     -127,
+     -300
     ],
     [
-     -318,
-     560
+     -127,
+     -560
     ],
     [
-     -418,
-     560
+     -227,
+     -560
     ]
    ]
   },
@@ -1842,15 +1868,15 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     318,
+     0,
      300
     ],
     [
-     318,
+     0,
      560
     ],
     [
-     418,
+     -100,
      560
     ]
    ]
@@ -1862,23 +1888,23 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     318,
+     0,
      300
     ],
     [
-     318,
+     0,
      650
     ],
     [
-     518,
+     -200,
      650
     ],
     [
-     518,
+     -200,
      690
     ],
     [
-     618,
+     -300,
      690
     ]
    ]
@@ -1890,23 +1916,23 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     318,
+     0,
      300
     ],
     [
-     318,
+     0,
      650
     ],
     [
-     118,
+     200,
      650
     ],
     [
-     118,
+     200,
      690
     ],
     [
-     18,
+     300,
      690
     ]
    ]
@@ -1918,15 +1944,15 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     318,
+     0,
      300
     ],
     [
-     318,
+     0,
      690
     ],
     [
-     218,
+     -100,
      690
     ]
    ]
@@ -1938,15 +1964,15 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     318,
+     0,
      300
     ],
     [
-     318,
+     0,
      690
     ],
     [
-     418,
+     100,
      690
     ]
    ]
@@ -1958,16 +1984,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -318,
-     300
+     -127,
+     -300
     ],
     [
-     -318,
-     690
+     -127,
+     -690
     ],
     [
-     -218,
-     690
+     -227,
+     -690
     ]
    ]
   },
@@ -1978,23 +2004,15 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     318,
+     0,
      300
     ],
     [
-     318,
-     780
-    ],
-    [
-     118,
-     780
-    ],
-    [
-     118,
+     0,
      820
     ],
     [
-     18,
+     100,
      820
     ]
    ]
@@ -2006,16 +2024,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -318,
-     300
+     -127,
+     -300
     ],
     [
-     -318,
-     820
+     -127,
+     -820
     ],
     [
-     -418,
-     820
+     -27,
+     -820
     ]
    ]
   },
@@ -2026,15 +2044,15 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     318,
+     0,
      300
     ],
     [
-     318,
+     0,
      820
     ],
     [
-     418,
+     -100,
      820
     ]
    ]
@@ -2046,16 +2064,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -318,
-     300
+     -127,
+     -300
     ],
     [
-     -318,
-     820
+     -127,
+     -820
     ],
     [
-     -218,
-     820
+     -227,
+     -820
     ]
    ]
   },
@@ -2066,15 +2084,23 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     318,
+     0,
      300
     ],
     [
-     318,
+     0,
+     780
+    ],
+    [
+     200,
+     780
+    ],
+    [
+     200,
      820
     ],
     [
-     218,
+     300,
      820
     ]
    ]
@@ -2086,23 +2112,23 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     318,
+     0,
      300
     ],
     [
-     318,
+     0,
      780
     ],
     [
-     518,
+     -200,
      780
     ],
     [
-     518,
+     -200,
      820
     ],
     [
-     618,
+     -300,
      820
     ]
    ]
@@ -2114,15 +2140,15 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     318,
+     0,
      300
     ],
     [
-     318,
+     0,
      950
     ],
     [
-     418,
+     -100,
      950
     ]
    ]
@@ -2134,24 +2160,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -318,
-     300
+     -127,
+     -300
     ],
     [
-     -318,
-     910
+     -127,
+     -950
     ],
     [
-     -518,
-     910
-    ],
-    [
-     -518,
-     950
-    ],
-    [
-     -618,
-     950
+     -27,
+     -950
     ]
    ]
   },
@@ -2162,24 +2180,24 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -318,
-     300
+     -127,
+     -300
     ],
     [
-     -318,
-     910
+     -127,
+     -860
     ],
     [
-     -118,
-     910
+     -327,
+     -860
     ],
     [
-     -118,
-     950
+     -327,
+     -950
     ],
     [
-     -18,
-     950
+     -427,
+     -950
     ]
    ]
   },
@@ -2190,16 +2208,24 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -318,
-     300
+     -127,
+     -300
     ],
     [
-     -318,
-     950
+     -127,
+     -860
     ],
     [
-     -418,
-     950
+     73,
+     -860
+    ],
+    [
+     73,
+     -950
+    ],
+    [
+     173,
+     -950
     ]
    ]
   },
@@ -2210,24 +2236,24 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -318,
-     300
+     -127,
+     -300
     ],
     [
-     -318,
-     910
+     -127,
+     -860
     ],
     [
-     82,
-     910
+     -527,
+     -860
     ],
     [
-     82,
-     950
+     -527,
+     -950
     ],
     [
-     182,
-     950
+     -627,
+     -950
     ]
    ]
   },
@@ -2238,16 +2264,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -318,
-     300
+     -127,
+     -300
     ],
     [
-     -318,
-     950
+     -127,
+     -950
     ],
     [
-     -218,
-     950
+     -227,
+     -950
     ]
    ]
   },
@@ -2258,15 +2284,15 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     318,
+     0,
      300
     ],
     [
-     318,
+     0,
      1080
     ],
     [
-     418,
+     100,
      1080
     ]
    ]
@@ -2278,16 +2304,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -318,
-     300
+     -127,
+     -300
     ],
     [
-     -318,
-     1080
+     -127,
+     -1080
     ],
     [
-     -418,
-     1080
+     -27,
+     -1080
     ]
    ]
   },
@@ -2298,16 +2324,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -318,
-     300
+     -127,
+     -300
     ],
     [
-     -318,
-     1080
+     -127,
+     -1080
     ],
     [
-     -218,
-     1080
+     -227,
+     -1080
     ]
    ]
   },
@@ -2318,15 +2344,15 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     318,
+     0,
      300
     ],
     [
-     318,
+     0,
      1080
     ],
     [
-     218,
+     -100,
      1080
     ]
    ]
@@ -2338,16 +2364,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     0,
+     321,
      -300
     ],
     [
-     0,
-     -430
+     321,
+     -1080
     ],
     [
-     -100,
-     -430
+     221,
+     -1080
     ]
    ]
   },
@@ -2358,16 +2384,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     0,
+     321,
      -300
     ],
     [
-     0,
-     -560
+     321,
+     -1210
     ],
     [
-     100,
-     -560
+     221,
+     -1210
     ]
    ]
   },
@@ -2378,16 +2404,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -318,
-     300
+     -127,
+     -300
     ],
     [
-     -318,
-     1210
+     -127,
+     -1210
     ],
     [
-     -418,
-     1210
+     -227,
+     -1210
     ]
    ]
   },
@@ -2398,16 +2424,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -318,
-     300
+     -127,
+     -300
     ],
     [
-     -318,
-     1210
+     -127,
+     -1210
     ],
     [
-     -218,
-     1210
+     -27,
+     -1210
     ]
    ]
   },
@@ -2418,16 +2444,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     0,
+     321,
      -300
     ],
     [
-     0,
-     -560
+     321,
+     -1210
     ],
     [
-     -100,
-     -560
+     421,
+     -1210
     ]
    ]
   },
@@ -2438,16 +2464,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -318,
-     300
+     -127,
+     -300
     ],
     [
-     -318,
-     1340
+     -127,
+     -1340
     ],
     [
-     -418,
-     1340
+     -27,
+     -1340
     ]
    ]
   },
@@ -2458,16 +2484,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     0,
+     321,
      -300
     ],
     [
-     0,
-     -690
+     321,
+     -1340
     ],
     [
-     100,
-     -690
+     221,
+     -1340
     ]
    ]
   },
@@ -2478,16 +2504,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     0,
+     321,
      -300
     ],
     [
-     0,
-     -690
+     321,
+     -1340
     ],
     [
-     -100,
-     -690
+     421,
+     -1340
     ]
    ]
   },
@@ -2498,16 +2524,24 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     0,
+     321,
      -300
     ],
     [
-     0,
-     -820
+     321,
+     -1380
     ],
     [
-     100,
-     -820
+     521,
+     -1380
+    ],
+    [
+     521,
+     -1470
+    ],
+    [
+     621,
+     -1470
     ]
    ]
   },
@@ -2518,16 +2552,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     0,
+     321,
      -300
     ],
     [
-     0,
-     -820
+     321,
+     -1470
     ],
     [
-     -100,
-     -820
+     421,
+     -1470
     ]
    ]
   },
@@ -2538,24 +2572,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     0,
+     321,
      -300
     ],
     [
-     0,
-     -730
+     321,
+     -1470
     ],
     [
-     200,
-     -730
-    ],
-    [
-     200,
-     -820
-    ],
-    [
-     300,
-     -820
+     221,
+     -1470
     ]
    ]
   },
@@ -2566,24 +2592,24 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     0,
+     321,
      -300
     ],
     [
-     0,
-     -730
+     321,
+     -1380
     ],
     [
-     -200,
-     -730
+     121,
+     -1380
     ],
     [
-     -200,
-     -820
+     121,
+     -1470
     ],
     [
-     -300,
-     -820
+     21,
+     -1470
     ]
    ]
   },
@@ -2594,16 +2620,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -318,
-     300
+     -127,
+     -300
     ],
     [
-     -318,
-     1470
+     -127,
+     -1470
     ],
     [
-     -218,
-     1470
+     -227,
+     -1470
     ]
    ]
   },
@@ -2614,24 +2640,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     0,
+     321,
      -300
     ],
     [
-     0,
-     -860
+     321,
+     -1600
     ],
     [
-     200,
-     -860
-    ],
-    [
-     200,
-     -950
-    ],
-    [
-     300,
-     -950
+     421,
+     -1600
     ]
    ]
   },
@@ -2642,16 +2660,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     0,
+     321,
      -300
     ],
     [
-     0,
-     -950
+     321,
+     -1600
     ],
     [
-     100,
-     -950
+     221,
+     -1600
     ]
    ]
   },
@@ -2662,16 +2680,24 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     0,
+     321,
      -300
     ],
     [
-     0,
-     -950
+     321,
+     -1510
     ],
     [
-     -100,
-     -950
+     121,
+     -1510
+    ],
+    [
+     121,
+     -1600
+    ],
+    [
+     21,
+     -1600
     ]
    ]
   },
@@ -2682,24 +2708,24 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     0,
+     321,
      -300
     ],
     [
-     0,
-     -860
+     321,
+     -1510
     ],
     [
-     -200,
-     -860
+     521,
+     -1510
     ],
     [
-     -200,
-     -950
+     521,
+     -1600
     ],
     [
-     -300,
-     -950
+     621,
+     -1600
     ]
    ]
   },
@@ -2710,16 +2736,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -318,
-     300
+     -127,
+     -300
     ],
     [
-     -318,
-     1600
+     -127,
+     -1730
     ],
     [
-     -418,
-     1600
+     -227,
+     -1730
     ]
    ]
   },
@@ -2730,16 +2756,16 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -318,
-     300
+     -127,
+     -300
     ],
     [
-     -318,
-     1600
+     -127,
+     -1730
     ],
     [
-     -218,
-     1600
+     -27,
+     -1730
     ]
    ]
   },
@@ -2750,20 +2776,20 @@ window.CLASS_DATA = {
    "primary": true,
    "points": [
     [
-     -218,
-     1470
+     -227,
+     -1470
     ],
     [
-     -118,
-     1470
+     -327,
+     -1470
     ],
     [
-     -118,
-     1600
+     -327,
+     -1730
     ],
     [
-     -18,
-     1600
+     -427,
+     -1730
     ]
    ]
   }

@@ -1,7 +1,7 @@
 {
   "$schema": "../../schema/images.schema.json",
   "nodes": {
-    "root": "wizard/Class_Fighter_Eldritch_Knight_Badge_Icon.png",
+    "root": "wizard/Class_Wizard_Abjuration_Badge_Icon.png",
     "rune-atryl-rune-of-fire": "wizard/Fire_Bolt_Icon.webp",
     "rune-baruiel-rune-of-holds-bravery": "monk/Steel_Will_Icon.webp",
     "rune-camonica-rune-of-perplexity": "wizard/Confusion_Icon.webp",

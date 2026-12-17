@@ -1,7 +1,7 @@
 {
   "$schema": "../../schema/images.schema.json",
   "nodes": {
-    "root": "wizard/Class_Wizard_Divination_Badge_Icon.png",
+    "root": "wizard/Class_Rogue_Arcane_Trickster_Badge_Icon.png",
     "method-alchemical-sciences": "wizard/Experimental_Alchemy_Icon.webp",
     "method-empiricism": "wizard/Expert_Divination_Icon.webp",
     "method-forensic-medicine": "300px-Cure_Wounds.webp",

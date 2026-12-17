@@ -1,6 +1,6 @@
 // ============================================================
 // Раскладка «дерево со стволами»: часть тем растёт от корня вверх, часть — вниз.
-// У каждого уровня черт — ровно одна строка в своей половине дерева, шаг строк везде одинаковый.
+// У каждого уровня черт — ровно одна строка; сетка уровней в обеих половинах общая и без пропусков.
 //
 //   ур.4    o─┐   o─┐        ← у цепочки свой ствол на границе дорожек
 //   ур.2  o─┤─o   ├─o
@@ -47,6 +47,8 @@ const SLICE = 10;          // контур темы считается поло�
 const RESTARTS = 24;       // перебор сочетаний: столько случайных начал…
 const ITERS = 500;         // …и столько улучшающих шагов от каждого
 const COST_W = 15;         // цена изгибов и обходов связей (в пикселях ширины за единицу)
+const EMPTY_W = 4;         // пустая строка у корня половины стоит как столько лишних строк
+const EVEN_LEVELS = [1, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20];   // уровни классовых черт
 
 export function captionBox(n) {
     if (n.kind === 'root') return { w: 0, h: 0 };
@@ -68,12 +70,22 @@ export function computeTreeLayout(nodes, edges, { log = false, themeOrder = THEM
     const variants = new Map(hubs.map((hub) => [hub, themeVariants(hub, byId, kids)]));
     const levelsOf = new Map(hubs.map((hub) => [hub, [...new Set([...variants.get(hub)[0].place.keys()].map((id) => byId.get(id).level))]]));
 
-    /** Строки половины дерева: только уровни её тем. */
+    // Общая сетка уровней: одинаковая в обеих половинах и без пропусков — уровень, на котором
+    // у половины нет черт, остаётся пустой строкой (после 16-го — 18-й, а не сразу 20-й).
+    // Ветка, начинающаяся поздно (с 10-го), стоит на строке своего уровня, а не у самой темы.
+    const allLevels = [...new Set(hubs.flatMap((h) => levelsOf.get(h)))];
+    const gridLevels = [...new Set([...allLevels, ...EVEN_LEVELS.filter((l) => l >= Math.min(...allLevels) && l <= Math.max(...allLevels))])]
+        .sort((a, b) => a - b);
+
+    /** Строки половины дерева: общая сетка от первого уровня до последнего уровня её тем. */
     function halfFrame(cols, v) {
-        const levels = [...new Set(cols.flatMap((h) => levelsOf.get(h)))].sort((a, b) => a - b);
+        const own = cols.flatMap((h) => levelsOf.get(h));
+        const levels = gridLevels.filter((l) => l <= Math.max(-Infinity, ...own));
         const hy = v * G.HUB_Y;
         const rowY = new Map(levels.map((lv, i) => [lv, hy + v * (i + 1) * G.ROW]));
-        return { levels, hy, rowY, v, key: levels.join(',') };
+        // пустые строки у самого корня половины — дерево там выглядит оборванным
+        const empty = levels.filter((l) => l < Math.min(Infinity, ...own)).length;
+        return { levels, hy, rowY, v, empty, key: levels.join(',') };
     }
 
     /** Узлы и связи одной темы со стволом в x = hx. */
@@ -153,7 +165,7 @@ export function computeTreeLayout(nodes, edges, { log = false, themeOrder = THEM
             const pack = packHalf(contours);
             parts.push({ v, cols, frame, pack });
             width = Math.max(width, pack.width);
-            rows += frame.levels.length;
+            rows += frame.levels.length + EMPTY_W * frame.empty;
         }
         const height = rows * G.ROW + 2 * G.HUB_Y;
         const score = width + height + 0.2 * Math.abs(parts[0].pack.width - parts[1].pack.width) + COST_W * cost;

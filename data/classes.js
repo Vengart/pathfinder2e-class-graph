@@ -146,7 +146,7 @@ window.CLASS_INDEX = {
     "pf2ru": "Следователь",
     "doc": "Сыщик"
    },
-   "image": "wizard/Class_Wizard_Divination_Badge_Icon.png"
+   "image": "wizard/Class_Rogue_Arcane_Trickster_Badge_Icon.png"
   },
   {
    "id": "alchemist",
@@ -206,7 +206,7 @@ window.CLASS_INDEX = {
     "pf2ru": "Оракул",
     "doc": "Оракул"
    },
-   "image": "wizard/Class_Cleric_Knowledge_Badge_Icon.png"
+   "image": "wizard/Class_Sorcerer_Shadow_Magic_Badge_Icon.png"
   },
   {
    "id": "sorcerer",
@@ -306,7 +306,7 @@ window.CLASS_INDEX = {
     "pf2ru": "Рунотворец",
     "doc": "Рунотворец"
    },
-   "image": "wizard/Class_Fighter_Eldritch_Knight_Badge_Icon.png"
+   "image": "wizard/Class_Wizard_Abjuration_Badge_Icon.png"
   }
  ]
 };

@@ -86,7 +86,7 @@ window.CLASS_DATA = {
   "bounds": {
    "minX": -1122,
    "maxX": 1149,
-   "minY": -1560,
+   "minY": -1690,
    "maxY": 1840
   },
   "grid": {
@@ -131,8 +131,12 @@ window.CLASS_DATA = {
        "y": -1340
       },
       {
-       "level": 18,
+       "level": 16,
        "y": -1470
+      },
+      {
+       "level": 18,
+       "y": -1600
       }
      ]
     },
@@ -1813,7 +1817,7 @@ window.CLASS_DATA = {
    "parentId": "feat-3166",
    "theme": "theme-melee",
    "x": -1002,
-   "y": -1470,
+   "y": -1600,
    "captionSide": "below",
    "captionW": 150
   },
@@ -3715,11 +3719,11 @@ window.CLASS_DATA = {
     ],
     [
      -1102,
-     -1470
+     -1600
     ],
     [
      -1002,
-     -1470
+     -1600
     ]
    ]
   },
