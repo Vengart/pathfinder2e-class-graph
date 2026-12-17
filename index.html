@@ -2,102 +2,144 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <title>PF2e Skill Tree</title>
-    <script src="script.js" defer></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>PF2e — деревья классов</title>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link href="fonts/fonts.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div id="ui-layer">
-        <!-- Выпадающий список Побуждений -->
-        <div class="dropdown-section">
-            <button class="dropdown-toggle" onclick="toggleDropdown('tenets-dropdown')">
-                ▼ Побуждения
-            </button>
-            <div id="tenets-dropdown" class="dropdown-content">
-                <div class="ui-section">
-                    <h3 style="margin: 0 0 10px 0; font-size: 12px; color: #999;">Нейтральные</h3>
-                    <div class="card" onclick="toggleDeck('справедливость')">Справедливость</div>
-                    <div class="card" onclick="toggleDeck('освобождение')">Освобождение</div>
-                    <div class="card" onclick="toggleDeck('повиновение')">Повиновение</div>
-                </div>
-
-                <div class="ui-section">
-                    <h3 style="margin: 0 0 10px 0; font-size: 12px; color: #999;">Святые</h3>
-                    <div class="card" onclick="toggleDeck('величие')">Величие</div>
-                    <div class="card" onclick="toggleDeck('искупление')">Искупление</div>
-                </div>
-
-                <div class="ui-section">
-                    <h3 style="margin: 0 0 10px 0; font-size: 12px; color: #999;">Нечестивые</h3>
-                    <div class="card" onclick="toggleDeck('осквернение')">Осквернение</div>
-                    <div class="card" onclick="toggleDeck('неравенство')">Неравенство</div>
-                </div>
-            </div>
-        </div>
-
-        <!-- Выпадающий список Заклинаний и Редкости -->
-        <div class="dropdown-section">
-            <button class="dropdown-toggle" onclick="toggleDropdown('spells-dropdown')">
-                ▼ Заклинания преданности
-            </button>
-            <div id="spells-dropdown" class="dropdown-content">
-                <div class="ui-section">
-                    <div class="card" onclick="toggleDeck('щиты-духа')">Щиты духа</div>
-                    <div class="card" onclick="toggleDeck('наложение-рук')">Наложение рук</div>
-                    <div class="card" onclick="toggleDeck('касание-пустоты')">Касание пустоты</div>
-                </div>
-            </div>
-        </div>
-
-        <!-- Выпадающий список Благословений Преданного -->
-        <div class="dropdown-section">
-            <button class="dropdown-toggle" onclick="toggleDropdown('blessings-dropdown')">
-                ▼ Благословения Преданного
-            </button>
-            <div id="blessings-dropdown" class="dropdown-content">
-                <div class="ui-section">
-                    <div class="card" onclick="toggleDeck('вооружение')">Вооружение</div>
-                    <div class="card" onclick="toggleDeck('щит')">Щит</div>
-                    <div class="card" onclick="toggleDeck('проворность')">Проворность</div>
-                </div>
-            </div>
-        </div>
-
-        <!-- Выпадающий список Редкости -->
-        <div class="dropdown-section">
-            <button class="dropdown-toggle" onclick="toggleDropdown('rarity-dropdown')">
-                ▼ Редкость
-            </button>
-            <div id="rarity-dropdown" class="dropdown-content">
-                <div class="ui-section">
-                    <div class="card rarity-card-обычный" onclick="toggleRarity('обычный')">⭐ Обычный</div>
-                    <div class="card rarity-card-необычный" onclick="toggleRarity('необычный')">✨ Необычный</div>
-                    <div class="card rarity-card-редкий" onclick="toggleRarity('редкий')">💎 Редкий</div>
-                </div>
-            </div>
-        </div>
-
-        <div class="ui-section">
-            <button class="card" onclick="savePositions()" style="background: #2e7d32;">💾 Save</button>
-            <button class="card" onclick="resetPositions()" style="background: #c62828;">🔄 Reset</button>
-        </div>
-    </div>
-
-    <div id="level-selector">
-        <label for="playerLevelInput">Уровень:</label>
-        <input type="number" id="playerLevelInput" min="1" max="20" value="1" onchange="setPlayerLevel(this.value)">
-        <span id="levelDisplay">1</span>
-    </div>
-    
-    <div id="error-message" class="error-message-hidden"></div>
-    <div id="zoom-indicator">1x</div>
-    <div id="viewport">
-        <div id="tree-container">
-            <svg id="connections-layer"></svg>
+    <!-- Холст дерева -->
+    <div id="viewport" tabindex="0" aria-label="Дерево черт">
+        <div id="world">
+            <svg id="rings-layer" width="1" height="1" aria-hidden="true"></svg>
+            <!-- линии «Текущий уровень» в обеих половинах дерева (позицию ставит app.js) -->
+            <div id="level-lines" aria-hidden="true"></div>
+            <svg id="edges-layer" width="1" height="1" aria-hidden="true"></svg>
             <div id="nodes-layer"></div>
         </div>
-        
-        
     </div>
+
+    <!-- Шапка (закреплена сверху): класс (выпадающий список), перевод, уровень, действия со сборкой -->
+    <header id="app-header">
+        <button id="panel-toggle" class="icon-btn" title="Свернуть панель" aria-label="Свернуть панель">‹</button>
+        <div class="crest" aria-hidden="true"></div>
+        <div class="hdr-title">
+            <div class="class-pick">
+                <button type="button" id="class-btn" class="class-btn" aria-haspopup="true" aria-expanded="false" aria-controls="class-menu" title="Выбрать класс">
+                    <h1 id="class-name">Поборник</h1><span class="class-caret" aria-hidden="true"></span>
+                </button>
+                <nav id="class-menu" class="class-menu frame" aria-label="Класс" hidden></nav>
+            </div>
+            <div class="hdr-sub">дерево классовых черт · PF2e <span id="class-note" class="class-note"></span></div>
+        </div>
+        <!-- уровень персонажа: число 1–20, стрелки рядом и ↑/↓ на клавиатуре -->
+        <div class="hdr-level">
+            <label for="level">Уровень</label>
+            <div class="stepper">
+                <button type="button" class="step-btn" data-step="-1" title="Уровень ниже" aria-label="Уровень ниже">▼</button>
+                <input id="level" type="number" min="1" max="20" step="1" value="1" inputmode="numeric" aria-label="Уровень персонажа">
+                <button type="button" class="step-btn" data-step="1" title="Уровень выше" aria-label="Уровень выше">▲</button>
+            </div>
+        </div>
+        <!-- Перевод текстов: AoN / pf2.ru / Док и Юра (кнопки строит app.js, если у класса есть переводы) -->
+        <div id="lang-switch" class="lang-switch" role="radiogroup" aria-label="Перевод" hidden></div>
+        <div class="hdr-actions">
+            <button type="button" id="btn-share" class="btn" title="Скопировать ссылку на эту сборку">Экспорт</button>
+            <button type="button" id="btn-reset" class="btn btn-danger" data-reset title="Сбросить сборку (Ctrl+Z — отменить)">Сброс</button>
+            <button type="button" id="btn-fit" class="btn" title="Показать всё дерево (клавиша 0)">Центрировать</button>
+        </div>
+    </header>
+
+    <!-- Левая панель: сборка -->
+    <aside id="panel">
+        <div class="panel-body">
+            <!-- Группы выбора класса (школа и диссертация волшебника, освящение и призвание поборника…) -->
+            <div id="choice-groups" aria-label="Выбор при создании персонажа"></div>
+
+            <section class="block" data-sec-block="feats">
+                <h2 class="sec-head"><button type="button" class="sec-toggle" data-sec="feats" aria-expanded="true"><span>Черты</span> <span id="feat-count" class="muted"></span><span class="nav-sign" aria-hidden="true"></span></button></h2>
+                <ol id="feat-list" class="feat-list"></ol>
+                <p id="feat-empty" class="muted small">Пока ничего не выбрано.</p>
+            </section>
+
+            <section class="block" data-sec-block="search">
+                <h2 class="sec-head"><button type="button" class="sec-toggle" data-sec="search" aria-expanded="true"><span>Поиск и фильтры</span><span class="nav-sign" aria-hidden="true"></span></button></h2>
+                <input id="search" type="search" placeholder="Название черты…" autocomplete="off">
+                <div class="filters">
+                    <label data-filter="uncommon"><input type="checkbox" id="f-common"> <span data-term="fCommon">только обычные</span></label>
+                    <label data-filter="unholy"><input type="checkbox" id="f-unholy" checked> <span data-term="fUnholy">нечестивые</span></label>
+                    <label><input type="checkbox" id="f-avail"> <span data-term="fAvail">только доступные</span></label>
+                    <label data-filter="spellshape"><input type="checkbox" id="f-spellshape"> <span data-term="fSpellshape">выделить формы заклинаний</span></label>
+                    <label data-filter="legacy"><input type="checkbox" id="f-legacy"> <span data-term="fLegacy">доремастерные черты</span></label>
+                </div>
+            </section>
+        </div>
+    </aside>
+
+    <!-- Правая панель: подробности -->
+    <aside id="details" class="frame hidden" aria-live="polite">
+        <button id="details-close" class="icon-btn" aria-label="Закрыть">✕</button>
+        <div id="details-content"></div>
+    </aside>
+
+    <!-- Всплывающая подсказка -->
+    <div id="tooltip" class="tooltip hidden" role="tooltip"></div>
+    <div id="toast" class="toast hidden"></div>
+    <!-- Подтверждение: доремастерная ветка (meta.legacyThemes) -->
+    <dialog id="legacy-dialog" class="frame">
+        <form method="dialog">
+            <h3 id="legacy-dialog-title">Доремастерные черты</h3>
+            <p>Ветка «<span id="legacy-dialog-branch"></span>» собрана из <span id="legacy-dialog-what">черт</span>, изданных до ремастера (Legacy). В текущих правилах их не убрали, но они могут не сочетаться с правилами ремастера — согласуйте их с мастером.</p>
+            <p class="muted small">Разрешение запоминается; отключить его можно галочкой «<span id="legacy-dialog-filter">доремастерные черты</span>» в фильтрах.</p>
+            <div class="dialog-actions">
+                <button value="cancel" class="btn">Отмена</button>
+                <button value="ok" class="btn btn-primary">Понимаю, разблокировать</button>
+            </div>
+        </form>
+    </dialog>
+    <!-- Компактная легенда: состояния узлов и виды связей -->
+    <details id="map-legend" class="frame" open>
+        <summary>Легенда</summary>
+        <ul>
+            <li><span class="lg-node lg-on"></span>взято</li>
+            <li><span class="lg-node lg-avail"></span>можно взять</li>
+            <li><span class="lg-node lg-locked"><span class="lock-badge"></span></span>закрыто</li>
+            <li><span class="lg lg-req"></span>обязательное условие</li>
+            <li><span class="lg lg-or"></span>одно из условий (или)</li>
+            <li><span class="lg lg-taken"></span>путь к взятым</li>
+        </ul>
+    </details>
+    <div id="zoom-ctl">
+        <button class="icon-btn" data-zoom="1.25" aria-label="Приблизить">+</button>
+        <button class="icon-btn" data-zoom="0.8" aria-label="Отдалить">−</button>
+    </div>
+    <!-- список классов: порядок, редкость, названия, значки (tools/build-class-index.mjs) -->
+    <script src="data/classes.js"></script>
+    <script>
+        // класс из адреса (?class=wizard): сначала граф класса (data/<класс>/build/graph.js),
+        // затем тексты всех его переводов (список — в meta.langs графа) и приложение.
+        // Без класса (или с неизвестным) — стартовая страница с карточками классов (home.js).
+        (function () {
+            var known = window.CLASS_INDEX.classes.map(function (c) { return c.id; });
+            var cls = new URLSearchParams(location.search).get('class');
+            function load(src, onload) {
+                var s = document.createElement('script');
+                s.src = src;
+                s.async = false;
+                if (onload) s.onload = onload;
+                document.body.appendChild(s);
+            }
+            if (known.indexOf(cls) < 0) { load('home.js'); return; }
+            var dir = 'data/' + cls + '/build/';
+            load(dir + 'graph.js', function () {
+                var langs = (window.CLASS_DATA && window.CLASS_DATA.meta.langs) || [];
+                langs.forEach(function (l) { load(dir + 'text-' + l.id + '.js'); });
+                load('app.js');
+                // ?dev — выбор иконок узлов (dev/image-picker.js, нужен node tools/serve.mjs)
+                if (new URLSearchParams(location.search).has('dev')) load('dev/image-picker.js');
+            });
+        })();
+    </script>
 </body>
 </html>
